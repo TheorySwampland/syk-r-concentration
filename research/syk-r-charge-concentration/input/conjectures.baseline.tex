@@ -1,0 +1,380 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Concentration Conjectures for the Standard N=2 SYK Model}}
+
+\newtheorem{conjecture}{Conjecture}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\RC}{\mathrm{RC}}
+\newcommand{\GCW}{\mathrm{GCW}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+
+\title{Concentration Conjectures\\
+for the Standard $\mathcal N=2$ SYK Model}
+\author{}
+\date{27 September 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This document states three concentration conjectures with their complete
+domains and quantifiers.  RC specifies the cohomology in every nonzero-index
+residue, GCW specifies its closed central window, and E3 additionally fixes
+the exceptional endpoint multiplicities for cubic supercharges.  For each
+fixed odd interaction order, the all-dimensional RC and GCW statements are
+equivalent.  Their general truth, and the full cubic endpoint selector,
+remain conjectural in the primary sources reviewed on the date above.
+The definitions and logical relations below do not require the companion
+research manuscript.
+\end{abstract}
+
+\section{Model and conventions}
+
+Throughout, $q$ is an odd integer with $q\geq3$, and $N$ is an integer
+with $N\geq q$.  Set
+\[
+  V_N=\CC^N,\qquad E_N=\Lambda^\bullet V_N,\qquad
+  C\in\Lambda^qV_N,\qquad d_C(\alpha)=C\wedge\alpha.
+\]
+Exterior powers and binomial coefficients outside $0\leq p\leq N$ are
+zero.  Since the field has characteristic zero and $q$ is odd,
+$C\wedge C=0$.  Define
+\begin{equation}
+  H_C^p=
+  \frac{\ker(d_C:\Lambda^pV_N\to\Lambda^{p+q}V_N)}
+       {\operatorname{im}(d_C:\Lambda^{p-q}V_N\to\Lambda^pV_N)},
+  \qquad h_C^p=\dim_{\CC}H_C^p.
+  \label{eq:cohomology}
+\end{equation}
+These cohomology groups describe the zero-energy BPS states of the standard
+one-flavor $\mathcal N=2$ SYK model.  The degree $p$ is the fermion number.
+The differential preserves $p\bmod q$, giving residue complexes
+$K_a(C)$ for $a=0,\ldots,q-1$.
+
+The Euler index and center set of a residue are
+\begin{align}
+  \chi_a(N,q)
+  &=\sum_{\substack{0\leq p\leq N\\p\equiv a\ ({\rm mod}\ q)}}
+       (-1)^{(p-a)/q}\binom Np,\label{eq:index}\\
+  \operatorname{Cent}_{N,q}(a)
+  &=\argmin_{\substack{0\leq p\leq N\\p\equiv a\ ({\rm mod}\ q)}}
+       \left|p-\frac N2\right|.\label{eq:center}
+\end{align}
+The physical fermion-parity index is $I_a=(-1)^a\chi_a$.
+
+\emph{Generic} means that a property holds on a nonempty Zariski-open
+subset of the full affine space $\Lambda^q\CC^N$.  Such a set is dense,
+and its complement has Lebesgue measure zero.  Consequently the property
+holds almost surely for any coupling law absolutely continuous on the full
+complex coefficient space.  This assertion does not cover distributions
+confined to a prescribed sparse or structured subspace.  Every $(N,q)$ has
+its own parameter space and its own generic open set.
+
+\begin{lemma}[Exact index facts]
+\label{lem:index}
+If $p_a=a+j_aq$ is the unique degree nearest $N/2$ in residue $a$, then
+$(-1)^{j_a}\chi_a(N,q)>0$.  Moreover,
+\begin{equation}
+  \chi_a(N,q)=0
+  \quad\Longleftrightarrow\quad
+  N\text{ is odd and }a\equiv\frac{N-q}{2}\pmod q.
+  \label{eq:zero-index}
+\end{equation}
+In this case the two nearest degrees are $(N-q)/2$ and $(N+q)/2$.
+\end{lemma}
+
+\begin{proof}[Proof sketch]
+Put $u_n(x)=\binom{n}{(n+x)/2}$ when the lower argument is an integer
+between $0$ and $n$, and put $u_n(x)=0$ otherwise.  The image sum
+\[
+  F_n(x)=\sum_{k\in\mathbb Z}(-1)^ku_n(x+2kq)
+\]
+satisfies the nearest-neighbor walk recurrence, starts at the origin,
+and vanishes at $x=\pm q$.  It therefore counts walks confined to
+$-q<x<q$.  Reindexing gives
+$(-1)^{j_a}\chi_a=F_N(2p_a-N)$.  A nearest degree has
+$|2p_a-N|\leq q$; strict inequality allows a confined walk, while equality
+is exactly the tied case and gives zero.
+\end{proof}
+
+\section{The concentration statements}
+
+\begin{conjecture}[RC: finite-$N$ $R$-charge concentration]
+\label{conj:RC}
+For every odd integer $q\geq3$ and every integer $N\geq q$, there exists
+a nonempty Zariski-open dense subset
+$U^{\RC}_{N,q}\subset\Lambda^q\CC^N$ such that the following holds.
+For every $C\in U^{\RC}_{N,q}$ and every $a\in\{0,\ldots,q-1\}$ with
+$\chi_a(N,q)\neq0$, write
+$\operatorname{Cent}_{N,q}(a)=\{p_a\}$.  Then, for every integer
+$0\leq p\leq N$ with $p\equiv a\pmod q$,
+\begin{equation}
+  h_C^p=
+  \begin{cases}
+    |\chi_a(N,q)|,&p=p_a,\\
+    0,&p\neq p_a.
+  \end{cases}
+  \label{eq:RC}
+\end{equation}
+\end{conjecture}
+
+The center is unique by Lemma~\ref{lem:index}; that clause is not an
+additional conjecture.  The conjectural content is the cohomological
+support and multiplicity.  At one fixed odd dimension, RC places no
+condition on the zero-index residue.  This all-finite-$N$ statement is a
+sharpening of the macroscopic-index, large-Hilbert-space proposal in
+Ref.~\cite{ChangEtAl2024}, rather than a theorem supplied by that source.
+
+\begin{conjecture}[GCW: generic central-window exactness]
+\label{conj:GCW}
+For every odd integer $q\geq3$ and every integer $N\geq q$, there exists
+a nonempty Zariski-open dense subset
+$U^{\GCW}_{N,q}\subset\Lambda^q\CC^N$ such that, for every
+$C\in U^{\GCW}_{N,q}$ and every integer $0\leq p\leq N$,
+\begin{equation}
+  H_C^p=0\qquad\text{if}\qquad |2p-N|>q.
+  \label{eq:GCW}
+\end{equation}
+\end{conjecture}
+
+The window is \emph{closed}:
+$ (N-q)/2\leq p\leq(N+q)/2$.  If $N$ is odd, its two endpoints are in
+the unique zero-index residue.  Top-wedge pairing gives
+\begin{equation}
+  r_p(C)=r_{N-p-q}(C),\qquad h_C^p=h_C^{N-p},
+  \qquad r_p(C)=\operatorname{rank}(d_C|_{\Lambda^pV_N}),
+  \label{eq:duality}
+\end{equation}
+where map ranks outside their domain are zero.  Under GCW, the only
+possible cohomology in that residue is therefore the equal pair
+\[
+  h_C^{(N-q)/2}=h_C^{(N+q)/2}=\varepsilon_{N,q}.
+\]
+Here $\varepsilon_{N,q}$ denotes the common value on a generic open set
+where the ranks are constant.  Neither the zero index nor GCW determines
+this value.
+
+\section{Exact logical relations}
+
+Write $\RC_{N,q}$ and $\GCW_{N,q}$ for the corresponding fixed-parameter
+specializations of Conjectures~\ref{conj:RC} and~\ref{conj:GCW}.
+
+\begin{proposition}[Equivalence after quantifying over all dimensions]
+\label{prop:equivalence}
+For every admissible pair, $\GCW_{N,q}\Rightarrow\RC_{N,q}$.
+For even $N$, the reverse implication also holds.  For every fixed odd
+$q\geq3$,
+\begin{equation}
+\begin{aligned}
+ &\bigl[\RC_{N,q}\text{ holds for every }N\geq q\bigr]\\
+ &\quad\Longleftrightarrow
+   \bigl[\GCW_{N,q}\text{ holds for every even }N\geq q\bigr]\\
+ &\quad\Longleftrightarrow
+   \bigl[\GCW_{N,q}\text{ holds for every }N\geq q\bigr].
+\end{aligned}
+\label{eq:universal-equivalence}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+In a nonzero-index residue, the window contains exactly one degree;
+Euler--Poincar\'e and Lemma~\ref{lem:index} then give RC from GCW.
+For even $N$ all residues have nonzero index, so RC conversely controls
+the whole complex and yields GCW.
+
+For odd $N>q$, choose an even-dimensional GCW witness
+$B\in\Lambda^q\CC^{N-1}$ and regard $C=B$ as a form on
+$\CC^{N-1}\oplus\CC e$.  Then
+\[
+  H_C^p\simeq H_B^p\oplus e\wedge H_B^{p-1}.
+\]
+The first summand has support in
+$[(N-q)/2,(N+q-2)/2]$; the second shifts this interval by one.
+Their union lies in the required closed $N$-window.
+The conditions $h_C^p=0$ outside this window are finitely many Zariski-open
+conditions: $h_C^p=\binom Np-r_{p-q}(C)-r_p(C)$ is upper semicontinuous.
+Their intersection contains this witness and is therefore nonempty and
+dense.  For $N=q$, the GCW window is $[0,N]$, and a nonzero volume form
+also proves RC.  This proves all implications.
+\end{proof}
+
+At an isolated odd dimension, GCW explicitly constrains a residue omitted
+from RC.  Nevertheless, Eq.~\eqref{eq:universal-equivalence} shows that
+the all-$N$ formulations are the same conjectural target.  It does not
+prove that target, nor does it fix $\varepsilon_{N,q}$.
+
+\section{The cubic refinement}
+
+\begin{conjecture}[E3: closed generic profile for a trivector]
+\label{conj:E3}
+For every integer $N\geq3$, there exists a nonempty Zariski-open dense
+subset $U^{\rm cub}_N\subset\Lambda^3\CC^N$ such that every
+$C\in U^{\rm cub}_N$ has cohomology supported in $|2p-N|\leq3$.
+For odd $N$, its equal endpoint multiplicities are
+\begin{equation}
+  h_C^{(N-3)/2}=h_C^{(N+3)/2}=\varepsilon_{N,3},\qquad
+  \varepsilon_{N,3}=
+  \begin{cases}
+    0,&N\equiv3\pmod4,\\
+    3,&N=9,\\
+    1,&N\equiv1\pmod4,\ N\neq9.
+  \end{cases}
+  \label{eq:endpoints}
+\end{equation}
+Equivalently, writing $P_{N,3}(t)=\sum_{p=0}^Nh_C^pt^p$ on this open
+set, the even and odd profiles are
+\begin{align}
+  P_{2m,3}(t)&=3^{m-1}t^{m-1}(1+t)^2,
+  &&m\geq2,\label{eq:cubic-even}\\
+  P_{2m+1,3}(t)&=3^m(t^m+t^{m+1})
+     +\varepsilon_{2m+1,3}(t^{m-1}+t^{m+2}),
+  &&m\geq1.\label{eq:cubic-odd}
+\end{align}
+\end{conjecture}
+
+The middle coefficients follow from the exact residue indices once GCW
+is assumed.  The endpoint selector is additional conjectural content;
+RC or GCW alone does not choose between the possible zero-index
+multiplicities.  In particular, the small examples
+\[
+  P_{5,3}(t)=t+9t^2+9t^3+t^4,\qquad
+  P_{9,3}(t)=3t^3+81t^4+81t^5+3t^6
+\]
+are consistent with the closed window.  Nonzero cohomology at its endpoints
+is not a counterexample to GCW.
+
+The centered charge is
+\begin{equation}
+  \mathcal R=\frac{p-N/2}{q}.
+  \label{eq:charge}
+\end{equation}
+For $q=3$, the even-dimensional central degrees give
+$\mathcal R=0,\pm1/3$, the odd-dimensional middle degrees give
+$\mathcal R=\pm1/6$, and the odd endpoints give $\mathcal R=\pm1/2$.
+The corresponding nonzero-index multiplicities reproduce the macroscopic
+terms in Eq.~(5.7) of Ref.~\cite{FuEtAl2016}.  That source's endpoint
+alternative ``1 or 3'' does not establish the all-$N$ selector in E3.
+
+\section{Equivalent algebraic targets}
+
+Let $b_p=\binom Np$, with the zero convention above, and define for
+integers $0\leq p<(N-q)/2$
+\begin{equation}
+  t_p(N,q)=\sum_{j\geq0}(-1)^j b_{p-jq}.
+  \label{eq:target-rank}
+\end{equation}
+For a fixed pair $(N,q)$, GCW is equivalent to $r_p(C)=t_p(N,q)$
+generically for every such lower degree.  RC requires the corresponding
+lower-degree equalities only when $\chi_{p\bmod q}(N,q)\neq0$.
+Both assertions use
+\[
+  h_C^p=b_p-r_{p-q}(C)-r_p(C),\qquad
+  r_p(C)\leq b_p-r_{p-q}(C),
+\]
+together with duality and induction from the bottom of each residue
+complex.  In particular, ``maximal rank'' is constrained by $d_C^2=0$;
+it does not mean independent full rank for each rectangular matrix.
+
+It suffices to exhibit a nonzero $t_p\times t_p$ minor polynomial for
+each required degree.  Different degrees may use different forms as
+witnesses: a finite product of nonzero polynomials remains nonzero, giving
+one common nonempty open set.  This observation does not produce the
+witnesses for all $(N,q,p)$.
+
+For the principal quotient, put
+$A_C(t)=\operatorname{Hilb}(E_N/(C),t)$ and
+$P_C(t)=\sum_p h_C^pt^p$.  The exact identity
+\begin{equation}
+  (1+t^q)A_C(t)=(1+t)^N+t^qP_C(t)
+  \label{eq:hilbert-identity}
+\end{equation}
+relates these statements to generic odd principal ideals in the exterior
+algebra.  At odd $N$, GCW alone leaves endpoint multiplicities free, so
+it need not specify the complete minimal quotient Hilbert series.
+
+\section{Status and source boundaries}
+
+The primary-source review completed on 27 September 2026 found no proof
+or refutation covering the full quantifiers of RC, GCW, or E3.  This is a
+dated, bounded literature assessment, not a claim that every unpublished
+or unindexed result has been excluded.
+
+Lundqvist--Nicklasson prove the cubic profile for $3\leq N\leq17$
+(Propositions 4.4, 4.5, and 5.1), including the special $N=9$ case
+\cite{LundqvistNicklasson2018}.  They also establish restricted ranges
+for larger odd degrees.  These finite ranges are not all-$N$ theorems,
+and are not intended here as an exhaustive list of every known fixed case.
+
+The even-dimensional cubic formula agrees with the corresponding part of
+Moreno--Soc\'ias--Snellman Conjecture 6.2
+\cite{MorenoSociasSnellman2000}.  The exact odd-dimensional endpoint
+selector in E3 further specializes its unspecified coefficients; it
+corresponds to the cubic case of Lundqvist--Nicklasson Question 6.1 with
+their proved $N=9$ exception included.  The older odd-degree
+Conjecture 6.1 was refuted, but that is a different statement.  The
+$(N,q)=(21,11)$ obstruction lies at the allowed endpoint
+$p=5=(N-q)/2$ and does not refute RC or GCW.
+
+Marchesi--Mir\'o-Roig describe the related generic exterior
+principal-ideal Hilbert-function problem as open and formulate
+Question 6.3 \cite{MarchesiMiroRoig2025}.  The 2026 SYK analysis of
+Chryssanthacopoulos--Vegh retains its general block-rank formula as
+Conjecture A.1 and reports finite diagonalization checks
+\cite{ChryssanthacopoulosVegh2026}.  Such computations, and fixed-instance
+minor witnesses, do not establish a universal statement.
+
+When taking a large-$N$ limit, $q$ is fixed.  Under RC the supported
+nonzero-index degree obeys $|p_a-N/2|<q/2$, hence $p_a/N\to1/2$.
+The finite-$N$ one-degree assertion is stronger than this limiting
+location; no converse is claimed.
+
+\begingroup
+\raggedright
+\begin{thebibliography}{9}
+\bibitem{ChangEtAl2024}
+C.-M. Chang, Y. Chen, B. S. Sia, and Z. Yang,
+\emph{Fortuity in SYK Models}, JHEP \textbf{08} (2025) 003,
+\href{https://arxiv.org/abs/2412.06902v3}{arXiv:2412.06902v3}.
+
+\bibitem{FuEtAl2016}
+W. Fu, D. Gaiotto, J. Maldacena, and S. Sachdev,
+\emph{Supersymmetric SYK models}, Phys. Rev. D \textbf{95}, 026009 (2017),
+\href{https://arxiv.org/abs/1610.08917v3}{arXiv:1610.08917v3}.
+
+\bibitem{LundqvistNicklasson2018}
+S. Lundqvist and L. Nicklasson,
+\emph{On generic principal ideals in the exterior algebra},
+J. Pure Appl. Algebra \textbf{223} (2019), 2615--2634,
+\href{https://arxiv.org/abs/1803.03563v1}{arXiv:1803.03563v1}.
+
+\bibitem{MorenoSociasSnellman2000}
+G. Moreno--Soc\'ias and J. Snellman,
+\emph{Some conjectures about the Hilbert series of generic ideals in the
+exterior algebra}, Homology Homotopy Appl. \textbf{4} (2002), 409--426,
+\href{https://arxiv.org/abs/math/0007089v3}{arXiv:math/0007089v3}.
+
+\bibitem{MarchesiMiroRoig2025}
+S. Marchesi and R. M. Mir\'o-Roig,
+\emph{Characterization of linear spaces of matrices of constant rank from
+syzygy bundles},
+\href{https://arxiv.org/abs/2501.15635v2}{arXiv:2501.15635v2}.
+
+\bibitem{ChryssanthacopoulosVegh2026}
+J. Chryssanthacopoulos and D. Vegh,
+\emph{Fortuity and fragility in supersymmetric SYK},
+\href{https://arxiv.org/abs/2608.12160v1}{arXiv:2608.12160v1}.
+\end{thebibliography}
+\endgroup
+
+\end{document}
