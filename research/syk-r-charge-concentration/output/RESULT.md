@@ -250,3 +250,23 @@ For two disjoint $q$-volume forms $\eta=A+B$ paired by $\omega$, the [symbolic c
 \]
 
 Two independent proofs give this rank and a rigorous generic rank lower bound by openness. The special homological Lefschetz property does not thereby transfer to generic cohomology, whose dimension changes. Pure holomorphic plus antiholomorphic choices retain positive endpoint cohomology for every odd $q\ge5$, even after the stated shifts. These are obstructions to a strong endpoint witness in an allowed zero-index degree. The unrestricted mixed slice remains unresolved for $q\ge5$; no new RC range or generic counterexample follows.
+
+## 18. The reachability condition in the conormal route
+
+For $\alpha\in\Lambda^q\mathbb C^{3q}$, put $L=\operatorname{Ann}^q\alpha$, $R=\operatorname{Ann}^{q-1}\alpha$, $T=\operatorname{Ann}^{q+1}\alpha$, and $Q=L^2+RT$, with products denoting literal exterior-product spans. The unrestricted assertion $\dim Q\ge\dim L$ is false when cubic forms are included. Two exact cubic examples give $(\dim L,\dim Q)=(22,21)$ and $(30,28)$. The first has a common nonzero quadratic annihilator for every $B\in L$. The second contains a lower-injective $B$, certified by a minor $2^{28}$, but every $B\in L$ has middle rank at most 76, below the accepted global rank 80. Thus lower regularity alone does not rescue the assertion; neither example is reachable from the joint globally maximal-rank, lower-regular open.
+
+The [complete synthesis](../msg/conormal-inequality-progress.md), SHA-256 `3ba9d99c6cf50bdf363d0ce700edf0507e43ce63b9c366bdb56c89e5573ec2cd`, passed [fresh whole-source review](../msg/conormal-synthesis-review.md), incorporating separate analytic reviews of both cubic failures, the reachable control, and the higher-degree pencil. An actually reachable cubic control has $\dim L=\dim Q=46$. Its previously accepted reachability ranks were reused without replay; the new product dimensions have a separate characteristic-zero derivation.
+
+Two uniform positive tests are also established. For $\alpha=v\omega^{(q-1)/2}$ with nondegenerate $\omega$ on a $(3q-1)$-space,
+
+\[
+\dim Q=2\dim L-(3q-1)>\dim L.
+\]
+
+For the four-term pencil $\alpha=x(a+d)+y(b+d)$, where $a,b,d$ are disjoint $(q-1)$-volume forms, every odd $q\ge5$ satisfies
+
+\[
+\dim Q-\dim L\ge\binom{2q}{q}-(8q^2-3q+4)>0.
+\]
+
+The first test is itself unreachable from lower-regular $B$. The second shows that the natural higher-degree extension of the cubic failure does not retain that failure. A reviewed hyperplane block-rank bound supplies another conditional reachability filter, requiring a separate global rank comparison. The conormal inequality on all relevant reachable strata remains unproved. These diagnostics refine the premises of result 14; they neither refute generic RC nor add a concentration case.

@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Seventeen result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, exact Veronese formulations, uniform graph coverage with a cancellation barrier, geometric restrictions on possible obstructions, and exact limits of symmetric construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Eighteen result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, exact Veronese formulations, uniform graph coverage with a cancellation barrier, geometric restrictions on possible obstructions, and exact limits of symmetric construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -84,3 +84,11 @@ The complete invariant-family obstruction and symplectic cone calculation passed
 The symplectic cone has an exact residual quadratic matrix, gauge invariance, and boundary quotient. Its two-volume rank is $2\binom{2q+1}{q}-4q-3$, proved by independent primitive-block and homological Lefschetz arguments. This rank gives a generic lower bound, while the exact cone sequence exposes the missing first-gap and homological pairing requirements. The special pure-type obstructions occur at allowed zero-index endpoints and do not refute RC.
 
 The preceding uniform-refinement batch was committed as `b8995ec`. This batch preserves the reviewed construction limits and updates the current source map. Ongoing work now tests the remaining single Schur-row layer, reachable conormal strata, and shared-color determinant noncancellation. The finite concentration ranges are unchanged.
+
+## 2026-10-06: conormal reachability test
+
+The [complete conormal synthesis](../msg/conormal-inequality-progress.md) passed [fresh whole-source review](../msg/conormal-synthesis-review.md), becoming result 18. Cubic counterexamples refute the unrestricted inequality and its repair by lower regularity alone, while both lie outside the combined globally maximal-rank, lower-regular reachable locus. The actual reachable cubic control satisfies equality. Independent analytic decompositions establish the new product dimensions without repeating the earlier reachability certificates.
+
+The same batch contains the exact positive symplectic-factor product, the positive higher-degree four-term pencil, and a conditional hyperplane exclusion. Each retains its own scope and evidence in the [artifact inventory](../msg/conormal-artifact-inventory.md). The conormal inequality on all relevant reachable strata remains open. A separate higher Schur-complement investigation is now testing restrictions on products between joint character spaces; it is not part of this accepted batch.
+
+The preceding construction-boundary batch was committed as `af48672`. No concentration range changes in this conormal batch.
