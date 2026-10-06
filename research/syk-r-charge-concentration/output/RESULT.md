@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration result is **$q=9$ in dimensions 28 and 29**, giving every $9\le N\le29$ together with the imported short range. Its complete proof and independent certificate replay are recorded in result 6 below. The next uncovered nonic dimension is 30.
+The new concentration results are **$q=7$ in dimension 24** and **$q=9$ in dimensions 28 and 29**. Together with the imported range, these give every $7\le N\le25$ for septics and every $9\le N\le29$ for nonics. Complete proofs and independent certificate replay are recorded in results 6 and 10 below. The next uncovered dimensions are respectively 26 and 30.
 
 ## 1. Linear universal cycle
 
@@ -112,3 +112,24 @@ The [complete theorem and physical application](../work/regular-kernel-cone.md),
 For every odd $q\ge5$, the sum of three disjoint volume $q$-forms is semistable under $\mathrm{SL}_{3q}$ and has a nonzero degree-$(q-1)$ annihilator. Thus lower noninjectivity does not imply instability. Nevertheless, a generic degree-$q$ kernel avoids the whole projective orbit of that form: the incidence image has codimension at least $3\binom{2q}{q}-6q^2-6>0$.
 
 The [complete proof](../work/semistable-lower-kernel.md), SHA-256 `7a4dc1abe9a2a272249e5f5d80601956862a4a9195a710337739ebe2bb8c06e8`, passed [whole-source independent review](../msg/semistable-lower-kernel-review.md). It rules out a proposed blanket instability filter while excluding this particular counterfamily generically. Other lower-noninjective strata, and the complete-kernel regularity premise, remain uncontrolled.
+
+## 10. Symmetric certificate and septic concentration through dimension twenty-five
+
+Generic GCW and the exact fixed RC statement hold for $q=7$ and every $7\le N\le25$. Dimension 24 is new relative to the imported range. The [complete assembly](../msg/septic-strong23-concentration.md), SHA-256 `17bc569555601893f9beed1cd4dde27ac1448bb888ce385421c75e9fa9c741b7`, passed a [fresh full review](../msg/septic-symmetric-review.md). That review resolves the pending status in the frozen assembly's introductory paragraph.
+
+At $N=q+2p$ with even $p$, the actual top-wedge matrix on $\Lambda^pV$ is symmetric. Exhausted coefficient colors force transpositions in a determinant monomial, while a tail with distinct edge colors can use doubled edges and odd cycles. Reversing an odd cycle gives an equal contribution, so the complete coefficient is $\pm2^c$ for $c$ odd cycles. The [full proof](../msg/symmetric-critical-proof.md) passed [independent mathematical review](../msg/symmetric-critical-proof-review.md).
+
+| $(N,q,p)$ | Matrix dimension | Certified principal minor size | Exact monomial coefficient | Generic endpoint cohomology |
+| --- | ---: | ---: | ---: | ---: |
+| $(17,5,6)$ | 12376 | 12359 | $+2$ | $h^6=h^{11}=0$ |
+| $(23,7,8)$ | 490314 | 490291 | $+2$ | $h^8=h^{15}=0$ |
+
+The [independent verifier and report](../msg/symmetric-critical-review.md) checked every prefix exhaustion, every residual edge color, the disjoint tail components, the exact omissions, and the exterior signs without reading the generator. The septic certificate exhausts 2371 colors and finishes with 389 doubled edges and a 61-cycle; the 23 omitted vertices are exactly the final isolated set. Generic incoming rank is 23, witnessed separately by a sum of two disjoint volume forms. Intersecting these opens proves that the entire middle kernel is the incoming boundary image. The quintic entry is an alternative certificate for an already accepted result.
+
+Intersecting the new septic endpoint open with the imported GCW23 open gives strong support $9\le p\le14$, with polynomial
+
+\[
+P_{23,7}(t)=571781(t^9+t^{14})+1041348(t^{10}+t^{13})+1309574(t^{11}+t^{12}).
+\]
+
+One spectator gives support $[9,15]$ at dimension 24, and two give $[9,16]$ at dimension 25. Full coefficient-space openness and the fixed index lemma give generic GCW and RC. Dimension 25 was already accepted independently. The next requirement is degree-nine vanishing at dimension 26, which this certificate and spectator argument do not establish. No uniform exhaustion or tail-cover theorem proving all RC is claimed.

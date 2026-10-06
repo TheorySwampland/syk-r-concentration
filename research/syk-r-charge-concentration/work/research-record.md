@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Nine result entries have been accepted into `output/`, including a new concentration range at $q=9$, two exact Veronese formulations, and conditional geometric criteria. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Ten result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, two exact Veronese formulations, and conditional geometric criteria. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -35,6 +35,16 @@ The stronger one-vertex-omission search did not succeed in its bounded trials. T
 
 ### Active continuation
 
-* A symmetric critical-matrix version is being tested first at the known quintic $(N,p)=(17,6)$, then at the septic $(N,p)=(23,8)$. A sufficiently large symmetric minor at the latter would supply a strong witness and address the currently missing septic dimension 24. Distinct-color odd-cycle tails need their own determinant argument; the skew Pfaffian proof cannot simply be reused.
+* The symmetric critical-matrix construction passed both the quintic $(N,p)=(17,6)$ benchmark and the septic $(N,p)=(23,8)$ target. Its independent determinant argument, exhaustive replay, and full assembly review now prove the previously missing septic dimension 24; see the next entry.
 * The reviewed Veronese formulation identifies an exact Schur-width target. Low coefficient degrees are controlled by the existing matching-complex theorem; the needed higher-degree exclusion remains open.
 * The regular-kernel cone criterion and its semistable counterfamily analysis retain a separate nonconstructive route. They do not establish generic kernel regularity.
+
+## 2026-10-06: septic gap filled
+
+The new symmetric determinant certificate attains rank $490291=\binom{23}{8}-23$ and has exact monomial coefficient $+2$. The independent replay establishes the complete shared-coefficient determinant argument, including residual color uniqueness and every exterior sign. The [whole-package review](../msg/septic-symmetric-review.md) accepts the new proof, algorithm, certificate, incoming rank, imported GCW23 hypothesis, and full concentration assembly. It was coordinated with the independent verifier to avoid redundant exhaustive replay.
+
+The resulting strong septic witness has support $[9,14]$ on 23 variables. Spectators give GCW and RC at 24 and 25; only 24 is newly covered. The canonical septic range is now every $7\le N\le25$. The next uncovered dimension is 26. A separate higher critical search targets the alternating degree-nine matrix on 25 variables, where skew parity requires at least 301 omitted vertices; a bound of at most 307 is being checked as sufficient for the next cone step.
+
+The fifth batch, `e3deab7`, recorded the reviewed saturation theorem and conditional geometric criteria. This sixth batch records the complete symmetric certificate and new septic range. Frozen source files retain their historical pending-review language; the bound passing reviews and canonical result determine current acceptance.
+
+Uniform work continues separately on Schur-width exclusion, lower-regularity of the generic kernel, and a combinatorial construction valid for every odd $q$. Finite certificate success is not being used to infer the full conjecture.
