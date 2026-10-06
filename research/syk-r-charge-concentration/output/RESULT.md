@@ -670,3 +670,26 @@ The [complete source](../msg/septic-thirteen-fifteen-auxiliary-extension.md), SH
 The three complete source spaces have dimensions 1365, 3458, and 6475. Their maximal relative degrees are four, five, and six, below seven, so there is no incoming model boundary. Lower propagation, the exact one-operator model, and exterior duality establish the displayed integer support on $2m+20$ variables. Applying the accepted old pairs on dimensions 17, 19, and 23 proves full-space generic GCW and fixed RC at dimensions 32, 34, and 38, with supports $[13,19]$, $[14,20]$, and $[16,22]$ respectively. Dimension 34 overlaps result 41.
 
 The same source preserves the sole thirteen-variable trial, whose length-three weight-zero determinant vanished modulo 65521 while its other 55 blocks passed. That observation supplies no concentration claim at dimension 36 and was not replayed in this successful-certificate review. The accepted fifteen-variable theorem does not depend on it. No output-depth or unrestricted iteration theorem is asserted.
+
+## 44. Hamiltonian clustering does not control its lowest eigenvalue
+
+For an actual odd form $C$, put $Q=C\wedge-$ and $H=QQ^\dagger+Q^\dagger Q$. Its degree-$p$ kernel is the actual cohomology, including the incoming quotient. With independent circular complex Gaussian coefficients of variance $v$, its exact mean is
+
+\[
+\mathbb EH_p=\mu_p I,
+\qquad\mu_p=v\left[\binom pq+\binom{N-p}q\right].
+\]
+
+For fixed odd $q\ge3$ and $p/N\to\alpha\in(0,1)$, the normalized mean-square spectral deviation is $O_q(N^{-1})$, but
+
+\[
+\Pr\!\left(\frac{\|H_p-\mu_pI\|}{\mu_p}\ge\frac{c_q(\alpha)}4\right)\longrightarrow1,
+\qquad
+c_q(\alpha)=\frac{2^{1-q}\min(\alpha,1-\alpha)^q}{\alpha^q+(1-\alpha)^q}>0.
+\]
+
+The [complete Hamiltonian source](../msg/hamiltonian-gap-route.md), SHA-256 `849bd7834fed5a5dc1e9ec5a401cf560689ee0504674e36ba6c3afe05dd2d112`, and its [moment dependency](../msg/hamiltonian-moment-contributor.md) passed [fresh whole-source review](../msg/hamiltonian-gap-route-review.md). A harmonic state of an independent coefficient core has an energy deficit of order $N^q$ under the remaining actual coefficients. Its conditional variance gives failure probability $O(N^{-1})$. The exact sample trace is $\mu_p\|C\|^2/(v\binom Nq)$; centering at that trace or fixing the coefficient norm preserves the obstruction.
+
+The same reviewed source proves that no nonzero odd form with $N>q$ has a Hamiltonian scalar in every charge sector. The actual normal-ordered top Gram coefficient would have to be scalar, but its rank is at most $N<\binom N{q-1}$. A separate dense-sign construction supplies a rigorous quantitative low-filling gap while preserving the shared coefficients, although its guaranteed range is weaker than the elementary disjoint-volume range.
+
+These statements exclude vanishing relative error around a scalar mean as a proof method. They do not show zero-energy states outside the window, exclude a suitable constant relative lower gap, or change the accepted RC range. Divided finite formulas are restricted to positive mean.
