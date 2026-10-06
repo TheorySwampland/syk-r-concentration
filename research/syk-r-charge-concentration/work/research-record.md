@@ -162,3 +162,11 @@ The uniform-model batch was committed as `4405b83`. This batch adds the isolated
 The complete septic sixteen-variable extension passed fresh whole-source review, becoming result 36. It reuses the accepted product certificate without replay. Generic good hyperplane quotients give a principal-image reconstruction condition that supplies a quintic perturbation with nonzero relative-cokernel action. This removes the one remaining longest-string kernel; the other strings have separate analytic witnesses. The resulting actual form has support $[16,23]$ on dimension 39, proving full-space generic GCW/RC there.
 
 The preceding nonic dimension-41 batch was committed as `40e3a80`. Septic coverage is now $7\le N\le27$ plus $29,31,33,35,37,39$. No even gap or universal conclusion is inferred.
+
+## 2026-10-06: derivative model and bounded route archive
+
+The complete corrected derivative-family source passed fresh review, becoming result 37. Its all-direction coordinate normal form and transfer expansion are exact. The full derivative frame fails GCW for odd $q\ge5$, while the proposed strong partial frames cannot admit the particular absorption used in that obstruction. Their required ranks remain open. The accepted two-operator model extends to arbitrary positive even operator degrees.
+
+The side-route archive now also records the reviewed four-form-power reductions, including the indispensable quadratic correction in the two-variable extension, and the reviewed conditional septic third-boundary criterion. The latter proves the generic recurrence $h_{10}(28,7)\le\max\{0,h_{10}(27,7)-7\}$, but requires an actual middle minor omitting at most 2932 vertices to close the gap. The one bounded candidate omitted 28,319 vertices and missed that threshold. Its source, output, resource record, and component-checked three-color prefix are retained without an exhaustive replay or an accepted rank claim.
+
+The preceding septic dimension-39 batch was committed as `4eba6c4`. This archive changes no concentration range. A separate new cubic-septic product on eighteen variables has passed its author's one modular trial and is awaiting independent reconstruction and whole-assembly review; it is not yet an accepted premise.

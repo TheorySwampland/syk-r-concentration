@@ -568,3 +568,18 @@ The [complete assembly](../msg/septic-sixteen-auxiliary-extension.md), SHA-256 `
 The product from result 35 and cubic exactness leave exactly one kernel direction when the quintic coefficient is zero. An actual quintic removes it: the accepted strong septic theorem on fifteen variables supplies generic good line quotients, and principal-image reconstruction proves that the residual six-form has a quintic product outside the old image. This is a nonzero action from the kernel to the cokernel, so a first-order maximal minor is nonzero. The length-two map has a separate witness using the accepted strong fifteen-variable seed and its quadratic depth. The three injectivity opens then intersect.
 
 The same already reviewed product certificate is reused without replay. All new repairs and the physical assembly are analytic. This result adds only dimension 39; the first septic gap remains 28, and strongness of the output is not claimed.
+
+## 37. An exact derivative family and its full-frame obstruction
+
+For an odd $q$-form $D$ and auxiliary generators $x_i$, put $A=\sum_i x_i\iota_i$, where the contractions kill the auxiliary space. The actual form $F=(1+A)D$ has the exact coordinate normal form
+
+\[
+e^{-A}F=D+\sum_{r=2}^{\min(k,q)}(-1)^{r-1}(r-1)
+\sum_{i_1<\cdots<i_r}x_{i_1}\cdots x_{i_r}\iota_{i_r}\cdots\iota_{i_1}D.
+\]
+
+The [complete corrected source](../msg/derivative-auxiliary-family.md), SHA-256 `7e5e6e82b0c7fbd4cbd6b4302ed19d26a8fdb8ecb1d47f57b6d4f0e13ac193ce`, passed [fresh whole-source review](../msg/derivative-auxiliary-family-review.md). It retains the higher transfer correction beginning in auxiliary degree four; the displayed coefficients are correlated derivatives of one form.
+
+For a complete contraction frame on an old $n$-space, Euler's identity absorbs the old form into the auxiliary terms. Every purely old $(n-q+2)$-form then gives a nonboundary class, proving $h_F^{n-q+2}\ge\binom n{q-2}$. This is outside the GCW window on $2n$ variables for every odd $q\ge5$. For the strong partial frames proposed at $(q,N)=(9,32)$ and $(7,28)$, the specified complete absorption is impossible: it would force a lower-degree annihilator of the old strong form. Neither partial family has a proved sufficient rank or a proved off-window obstruction.
+
+The same source extends result 34 to commuting operators of any positive even degrees $d_1,d_2$, with secondary degree $d_1+d_2-q$. For two first derivatives this is degree $q-2$, recovering the archived double-contraction action. No new concentration dimension or generic counterexample follows.
