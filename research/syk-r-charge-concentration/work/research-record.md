@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Eighteen result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, exact Veronese formulations, uniform graph coverage with a cancellation barrier, geometric restrictions on possible obstructions, and exact limits of symmetric construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Twenty result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, exact Veronese formulations, uniform graph coverage with a cancellation barrier, geometric restrictions on possible obstructions, and exact limits of symmetric construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -92,3 +92,13 @@ The [complete conormal synthesis](../msg/conormal-inequality-progress.md) passed
 The same batch contains the exact positive symplectic-factor product, the positive higher-degree four-term pencil, and a conditional hyperplane exclusion. Each retains its own scope and evidence in the [artifact inventory](../msg/conormal-artifact-inventory.md). The conormal inequality on all relevant reachable strata remains open. A separate higher Schur-complement investigation is now testing restrictions on products between joint character spaces; it is not part of this accepted batch.
 
 The preceding construction-boundary batch was committed as `af48672`. No concentration range changes in this conormal batch.
+
+## 2026-10-06: two structural targets made explicit
+
+The fresh [character-line review](../msg/conormal-character-line-review.md) accepts a new consequence of global middle-rank maximality: actual exterior products between distinct joint primary spaces have support only along their affine character line after division by $B$. The proof retains the cubic Schur-complement term and works with nilpotent primary parts. It provides an additional structural constraint, without yet bounding the reachable conormal incidence.
+
+The [uniform determinant review](../msg/uniform-determinant-progress-review.md) accepts a canonical polynomial $\Delta_q$ after exact removal of incoming Plücker factors, an exact three-color coefficient, and a repeated-color weight criterion. Existence of the polynomial and nonvanishing remain separate statements. Local odd-crown cancellations and the independently reviewed full two-form pencil obstruction delimit possible constructions. These are results 19 and 20.
+
+A separate [trilinear review](../msg/trilinear-kernel-review.md) verifies uniform large square-zero subspaces with lower-regular members, and failure of the direct higher-degree $E_8$-style Jacobi identity. The subspaces are proper parts of non-maximal full annihilators; they refute weakened premises, not the actual generic kernel target. Their sources are retained in the side-route index with the literature applicability boundaries.
+
+The conormal diagnostics were committed as `08b3ed4`. This next batch records the complete reviewed structural arguments. It changes no concentration range and repeats no accepted exhaustive certificate.

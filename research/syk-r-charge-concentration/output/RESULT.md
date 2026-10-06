@@ -270,3 +270,30 @@ For the four-term pencil $\alpha=x(a+d)+y(b+d)$, where $a,b,d$ are disjoint $(q-
 \]
 
 The first test is itself unreachable from lower-regular $B$. The second shows that the natural higher-degree extension of the cubic failure does not retain that failure. A reviewed hyperplane block-rank bound supplies another conditional reachability filter, requiring a separate global rank comparison. The conormal inequality on all relevant reachable strata remains unproved. These diagnostics refine the premises of result 14; they neither refute generic RC nor add a concentration case.
+
+## 19. A restriction on products between character spaces
+
+At $N=3q$, let $B$ have globally maximal degree-$q$ multiplication rank, $K=\operatorname{Ann}^qB$, and $U=\Lambda^qV/K$. The accepted commuting operators $S_\kappa$ on the symplectic quotient $U$ have joint primary spaces $U_i$ with characters $\lambda_i\in K^*$, normalized by $\lambda_i(B)=1$. The next Schur-complement coefficient proves
+
+\[
+\operatorname{top}(\delta\,S_\kappa\delta\,S_\rho\delta)=0.
+\]
+
+Polarization implies that the top exterior product of three distinct primary spaces vanishes whenever their characters are not collinear. More precisely, for $u\in U_i$, $v\in U_j$, $i\ne j$, and arbitrary lifts, the actual product satisfies $\widetilde u\widetilde v=B\widetilde z$, where $z$ has primary support only on the affine line through $\lambda_i,\lambda_j$. This conclusion is independent of the lifts and permits nilpotent primary parts.
+
+The [complete derivation](../msg/conormal-character-line.md), SHA-256 `2c4e5e9c6843a4d545dff9c1a42f934b2c2514ef5e8807b9343ed9b75493b338`, passed [fresh full review](../msg/conormal-character-line-review.md). A scalar-plus-nilpotent argument replaces any assumption of diagonalizability. Single-character and collinear-character cases remain possible; this theorem alone gives no kernel-dimension, conormal, or concentration bound.
+
+## 20. A polynomial for the symmetric critical rank
+
+For odd $q\ge3$, put $N=3q+2$, $p=q+1$, $M=\binom Np$, and let $A_C$ be the actual symmetric top-wedge matrix on $\Lambda^pV$. Write $T_C(v)=Cv$, $P(C)=\bigwedge^NT_C$, and let $J(A_C)$ be the signed complementary-minor matrix of size $M-N$. There is a unique polynomial, possibly zero, satisfying
+
+\[
+J(A_C)=\Delta_q(C)P(C)P(C)^{\mathsf T},\qquad
+\deg\Delta_q=M-3N.
+\]
+
+Its existence does not assume maximal outgoing rank: the incoming rank-drop locus has codimension greater than one, so primitive Plücker coordinates remove every possible denominator. Nonvanishing of $\Delta_q$ is exactly generic $H_C^{q+1}=0$. Its relative character is the odd power $(\det g)^{2\binom{N-1}{q-1}-3q}$.
+
+The [complete synthesis](../msg/uniform-determinant-progress.md), SHA-256 `b9338d6c22451df7ba50e4ad26da050bd958b89a2ef7488d2b8a012bc433c138`, passed [fresh full review](../msg/uniform-determinant-progress-review.md). It identifies the determinant after three disjoint color exhaustions as an exact coefficient of $\Delta_q$, equivalently a first-order wedge map on three-volume cohomology. It also proves a sufficient shared-color weight criterion: a spanning doubled-edge/odd-cycle cover selected by strict vertex-potential inequalities has coefficient $\pm2^c$, even with repeated colors.
+
+No uniform feasible weighting or nonzero coefficient is constructed. Reviewed odd-crown cancellations constrain that search, while one- and two-pairing constructions have separate kernel obstructions. The [full two-form pencil argument](../msg/uniform-twoform-pencil-obstruction.md) and its [independent review](../msg/uniform-twoform-pencil-review.md) prove $h_C^{q+1}\ge2^q$ for their entire mixed-power family, including degenerate pencils. Those are allowed endpoint classes in a restricted family, not a generic RC counterexample. The polynomial's uniform nonvanishing remains open.
