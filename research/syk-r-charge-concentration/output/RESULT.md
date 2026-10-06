@@ -831,3 +831,39 @@ Under the separate hypothesis of generic GCW in core dimension $2p$, every presc
 Padding a core harmonic state by occupied spectators retains the actual shared coefficients: incoming and outgoing active spectator-support groups are disjoint. For $p=N/2-d$ with fixed $d>q/2$, the expectation bound is $2qd/N+O_{q,d}(N^{-2})$. At fixed bulk filling below one half it instead approaches a positive function.
 
 Thus a positive constant relative lower gap simultaneously over the entire outside region has Gaussian probability tending to zero. This strengthens result 44 to the bottom eigenvalue itself. It does not exclude a positive absolute eigenvalue, a smaller degree-dependent relative gap, or exceptional deterministic coefficients. It proves neither cohomology nonvanishing outside the window nor a new RC case.
+
+## 51. Family separation and exact mixed incidence for auxiliary induction
+
+For the actual weighted block $A=\mathbb C[t]/(t^r)\otimes\Lambda X_s$, $q=2h+3$, $1\le r\le h+1$, suppose its cohomology is contained in $[\ell,\ell+q-1]$, with $s=2k$ and $\ell=k-h+r-2$. If
+
+\[
+s\ge2(h+r-1),
+\]
+
+the common kernel of all vector actions is confined to the top two degrees. The cohomology is therefore generated as a $\Lambda X$-module in the bottom two degrees, and
+
+\[
+\bigcap_{E\in\Lambda^{q-2}X}
+\ker(E:H^\ell\to H^{\ell+q-2})=0.
+\]
+
+The [complete weighted-socle proof](../msg/two-variable-weighted-socle.md), SHA-256 `02c31612ae1332bfa9d5b1f8d47eeb8e1fd27bf956eb6992575e5fbb687302de`, passed [fresh whole-source review](../msg/two-variable-weighted-socle-review.md). An exact polynomial change of variables identifies the universal vector perturbation with a Koszul complex. Its transferred differential has only linear and quadratic terms in the allowed band. This retains incoming cohomology and requires no contraction over the truncated polynomial ring. The threshold is sufficient for every required length when $s\ge4h$; at $r=1$ it is $s\ge2h$.
+
+Family separation does not supply a single injective coefficient. The [complete common-kernel analysis](../msg/two-variable-common-kernel-progress.md), SHA-256 `a7a94314d08960a19d7ab8ea8302f8718f2b565167f6180614658251209ac345`, passed its own [fresh whole-source review](../msg/two-variable-common-kernel-review.md). It gives exact literal cycle-product formulas for the common kernels and the evaluation ranks. It also proves that every cubic odd-action-only step fails at $s\equiv2\pmod4$, $s\ge6$, for every good old tuple. Vector injection would force a hyperplane restriction with an impossible odd-dimensional alternating critical quotient, including its incoming image.
+
+At $s=6$, every longest weighted block $q=2r+1$ has the same obstruction for coefficients with an exterior linear factor. Nevertheless, for every $r\ge2$ an explicit mixed coefficient
+
+\[
+\delta=t^{r-1}(a_1a_2a_3+b_1b_2b_3),\qquad
+E=t^{r-2}a_2a_3b_2+t^{r-1}(a_1+b_1)
+\]
+
+injects the old bottom into its actual target quotient, retaining the target's incoming line. It advances that individual block to eight auxiliaries; its shorter truncations are not asserted to be good.
+
+The [complete mixed-incidence source](../msg/two-variable-mixed-incidence.md), SHA-256 `c52bd6ee3026e4f985e531522c631df5216f3d6d18c0eb6935f5b249055de780`, also passed [fresh whole-source review](../msg/two-variable-mixed-incidence-review.md). For a fixed bottom class $a$, let $\rho$ and $\epsilon$ be the ranks of its actual even- and odd-coefficient evaluation maps. Inside the two primary coefficient kernels, let $\eta$ be the codimension where the intrinsic alternating secondary action is solvable by an odd coefficient. Then the exact bad-triple fiber codimension is
+
+\[
+2\rho+\epsilon+\eta.
+\]
+
+Thus a sufficient condition is that each joint projective class stratum have dimension strictly below this number. A corresponding varying-base criterion and an actual-cohomology tangent-product bound are proved. These retain the constrained secondary operation rather than treating it as an independent map. The required general stratum inequalities remain unproved, so this package supplies neither unrestricted induction nor a new RC dimension.
