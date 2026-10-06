@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Thirty-six result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, an exact one-operator model, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Fifty-two result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, exact operator models, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -268,3 +268,9 @@ Result 51 distinguishes family separation from one injective choice and leaves t
 The two [physical invariant product maps](../msg/strong-quintic25-sl2-product.md) passed [fresh complete review](../msg/strong-quintic25-sl2-product-review.md). The independent implementation was written and run from the frozen recipe before the author generator or output was read. Every one of the 8418 source coefficients and 1,613,360 product entries agrees. Nonzero source pivots define rational invariant charts, and the two nonzero product minors prove ranks twenty and ten in characteristic zero. Result 52 records the resulting singlet cohomology vanishing for every nonzero member of the invariant quintic family.
 
 The full character count, cost analysis, frozen recipe, actual generator, certificate, raw matrices, run record, and independent reconstruction/comparison artifacts are retained. The author run took 1.38 seconds with about 21.2 MB peak resident memory; the independent run took 4.27 seconds with about 350 MB. The unused failure branch differs from the frozen stopping rule, but both prescribed ranks actually ran and passed; executed evidence is preserved without a redundant rerun. No full degree-five or degree-ten rank, strong25, or RC38 is inferred. The preceding weighted-incidence batch was committed as `4972ee8`.
+
+## 2026-10-06: reviewed degree-change limitations
+
+The complete cubicization source passed fresh independent review, separately from its contributor verification. The complete inhomogeneous-transfer and degree-raising-channel sources passed their combined fresh review; the latter binds corrected nondegeneracy hypotheses. Root read all complete sources and reviews. Their exact consequences and remaining possibilities are recorded in the [side-route index](side-route-index.md), without creating a new concentration entry.
+
+The arguments preserve actual boundaries, grading shifts, and the distinction between all-form and generic-form claims. They exclude the specified degree-retaining cubic reductions and restricted cofinal joins, but leave unrestricted mixed constructions open. No numerical rank or old certificate was replayed. The preceding invariant-product batch was committed as `32e3d2c`. A separate fixed-coefficient degree-five plan has been read in full and authorized for one execution; its prospective files and any developing artifacts are excluded from this archival batch.
