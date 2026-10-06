@@ -6,6 +6,8 @@ The [new accepted result](output/RESULT.md) extends septic concentration to ever
 
 The [rational strong nonic seed](msg/casimir-strong-nonic-seed.md) at $N=21$ has passed [independent proof review and determinant replay](msg/nonic-casimir-review.md). It completes the strong alphabet used by an [exact one-quadratic cohomology model](msg/nonic-seed-bridge.md) and the new analytic extensions. Reviewed uniform constructions now use [eight](msg/odd-q-eight-auxiliary-extension.md), [ten](msg/odd-q-ten-auxiliary-extension.md), [twelve, fourteen, and sixteen](msg/odd-q-larger-auxiliary-extension.md), or [eighteen](msg/odd-q-eighteen-auxiliary-extension.md) auxiliary variables, under their stated strong-seed and quadratic-depth hypotheses.
 
+The next finite gaps have a [reviewed common seed criterion](msg/common-degree-ten-seed-bridge.md): strong quintic25, septic27, and nonic29 would respectively give quintic38, septic40, and nonic32. Their actual degree-ten quotient pairings remain unproved. A separate [exact auxiliary induction criterion](msg/two-variable-auxiliary-induction-criterion.md) targets unbounded dimension, with its mixed-action existence step also unresolved.
+
 ## Orientation
 
 * [Input guide](input/README.md): provenance and the accepted boundary of the imported research.

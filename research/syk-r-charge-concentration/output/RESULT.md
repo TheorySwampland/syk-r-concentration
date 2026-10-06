@@ -745,3 +745,32 @@ F=D_{25}+E_{13}+L_{25}P_{13},
 \]
 
 Thus strong25 alone would imply generic GCW and fixed RC at $(5,38)$. No cubic isomorphism on the new strong25 cohomology is required in this role-exchanged construction. The strong25 premise remains unproved; neither the classification nor the conditional implication adds an accepted concentration dimension or obstructs unrestricted quintics.
+
+## 48. A common degree-ten seed criterion
+
+The three missing strong seeds at $(q,N)=(5,25),(7,27),(9,29)$ have an exact common incoming-aware Schur formulation. Write $q=2a+1$, $\dim W=2a+20$, let $L$ be symplectic on $W$, and set $C=zL^a+P$. With $T=(L^a:\Lambda^{10}W\to\Lambda^{10+2a}W)^{-1}$,
+
+\[
+S_P(v,w)=\int_W T(Pv)L^aT(Pw),\qquad
+J_P=L^a\Lambda^{9-2a}W+P\Lambda^{8-2a}W,
+\]
+
+\[
+H_C^{10}\cong\operatorname{rad}\overline S_P,
+\qquad\overline S_P\text{ on }\Lambda^9W/J_P
+=H_P^9\bigl(\Lambda W/(L^a)\bigr).
+\]
+
+The [complete transgression source](../msg/common-degree-ten-transgression.md), SHA-256 `bbd5aa88f39964491e5db901fa65fa935082513358cefe0cccb9e85b739e310d`, passed [fresh whole-source review](../msg/common-degree-ten-transgression-review.md). The same actual $P$ occurs twice in the quadratic pairing; the entire incoming image is retained. The primitive source orders are $9,7$ for quintics, additionally $5$ for septics, and additionally $3$ for nonics. The exact shear $P\mapsto P+L^a\ell$ changes neither the operator nor its boundary subspace. No rank-preserving comparison between the three different ambient spaces is proved.
+
+If the highest primitive component of $P$ vanishes, an odd common factor gives actual degree-ten cohomology of dimension at least $117415$, $23409$, and $1511$, respectively, after subtracting every incoming boundary. A special symplectic-horizontal four-form-power family has the stronger bounds $117415$, $343179$, and $657771$. These are failures of stated strong-seed families at an allowed GCW endpoint, not generic RC counterexamples.
+
+The [complete seed bridge](../msg/common-degree-ten-seed-bridge.md), SHA-256 `1d9a9843a5e2a7f7c9bfd4c2a339ff0e0bc62e1824c45c612de3f6133315fb00`, passed its own [fresh whole-source review](../msg/common-degree-ten-seed-bridge-review.md). At all three rows, accepted full-space GCW supplies every other lower vanishing. Hence any actual witness with $H_C^{10}=0$ would give strong support $[11,q+9]$ by full-space openness and duality. The already accepted lower seeds then supply the same-quadratic depth by four-spectator inheritance, giving the conditional consequences:
+
+| Missing strong seed | Inherited depth | Consequence |
+| --- | ---: | --- |
+| Quintic25 | 1 | GCW/RC38, support $[17,21]$ |
+| Septic27 | 2 | GCW/RC40, support $[17,23]$ |
+| Nonic29 | 3 | GCW/RC32, support $[12,20]$ |
+
+The relevant full critical quotient dimensions are $3215631$, $8433360$, and $20029981$, with generic incoming ranks $53129$, $2925$, and $29$. These are distinct from the smaller Schur quotients above. The bridge also proves that every septic $\tau+xyB$ with old dimension 25 has $h^{10}\ge2$: its two singleton auxiliary summands retain the unavoidable odd alternating degree-nine cohomology of $\tau$. A successful cross-order construction must therefore include a degree-one auxiliary term in that split. None of the three endpoint-exact witnesses is supplied, and the accepted concentration range is unchanged.
