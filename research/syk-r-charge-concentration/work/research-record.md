@@ -286,3 +286,9 @@ The sole author run took 5.25 seconds and 69402624 bytes maximum resident memory
 Root read the complete quotient/FI and generic-initial sources with their fresh whole-source reviews, and the complete positivity/noncommutative-rank package with both companions and its fresh package review. The separate Gaussian review was also read. All pass at their frozen hashes. The side-route index records their exact conclusions, the distinction between exceptional and generic quotients, proper later secant families, genuine scalar boundaries, and the remaining coefficient-dependent possibilities.
 
 No new concentration range, numerical rank, or prior certificate replay is involved. These are archived method limitations and exact reformulations. The preceding fixed-quintic degree-five batch was committed as `786ff01`. The active degree-ten feasibility work and developing mixed-incidence correction are excluded from this batch.
+
+## 2026-10-06: explicit primary port and nonzero secondary codimension
+
+The complete longest weighted-block even-port, quintic secondary-stratum, and G2 secondary-bound sources passed separate fresh whole-source reviews. Root read all three final sources and reports. Result 51 now includes the explicit nonzero Schur scalar for the actual even power, exact quintic secondary codimension four, and G2 lower bound five that closes the dense-class incidence deficit. The G2 review binds the corrected pair-sum table and checks the projective semicontinuity argument.
+
+The individual extensions do not enlarge the accepted concentration range, and no all-class or cofinal statement is inferred. No numerical rank or old certificate was replayed. The preceding tower/positivity archive was committed as `968eb20`. The nearby-stratum table, harmonic companion, and parameter-dimension obstruction remain separate until their complete review is finished.
