@@ -774,3 +774,27 @@ The [complete seed bridge](../msg/common-degree-ten-seed-bridge.md), SHA-256 `1d
 | Nonic29 | 3 | GCW/RC32, support $[12,20]$ |
 
 The relevant full critical quotient dimensions are $3215631$, $8433360$, and $20029981$, with generic incoming ranks $53129$, $2925$, and $29$. These are distinct from the smaller Schur quotients above. The bridge also proves that every septic $\tau+xyB$ with old dimension 25 has $h^{10}\ge2$: its two singleton auxiliary summands retain the unavoidable odd alternating degree-nine cohomology of $\tau$. A successful cross-order construction must therefore include a degree-one auxiliary term in that split. None of the three endpoint-exact witnesses is supplied, and the accepted concentration range is unchanged.
+
+## 49. Two exact routes to the missing strong quintic seed
+
+Starting from the accepted strong21 pair, form $F=D+x_1x_2x_3L$ on 24 variables. For a further extension $C=F+wA$, with every term of the quartic $A$ containing at least one $x_i$, strong25 is equivalent to nonsingularity of one actual symmetric pairing of size $621875$ on
+
+\[
+R\oplus(H_D^9\otimes\langle x_1,x_2,x_3\rangle),
+\qquad R=\ker(L:H_D^{10}\to H_D^{12}),\quad\dim R=106250.
+\]
+
+The [complete extension source](../msg/strong-quintic25-progress.md), SHA-256 `9bfc2ba4f68d1dd78e7dd606ba1aa64f44957502baf3b23ae09d3c4bb3c094da`, and both companions passed [fresh whole-package review](../msg/strong-quintic25-review.md). Three actual cubics supply its lower diagonal block, three actual quadratics its cross block, and one actual vector its $R$ block. Positive auxiliary degree kills every transferred correction, making this an exact criterion on cohomology, with incoming boundaries retained.
+
+The [four-quadratic companion](../msg/strong-quintic25-four-quadratic-reduction.md), SHA-256 `8f8c2efd5936544c14350a640284fd9284335060e60d472439712ade41ed0456`, proves that zero quadratic cross blocks always fail. For a nonzero vector $v$, the quotient quintic $B=D\bmod v$ has $\dim H_B^9=124375$. Four actual quotient quadratics must jointly inject that odd-dimensional space. When the first quadratic $\ell$ is symplectic, its kernel is exactly the radical of an alternating form on
+
+\[
+\Lambda^6(V/\mathbb Cv)\big/\bigl(B\Lambda^1+\ell\Lambda^4\bigr),
+\qquad\dim=33895.
+\]
+
+An unproved corank bound of at most 41 would let three further quadratics remove that common kernel on the accepted generic strong21 open. Even then the remaining full symmetric pairing would need a nonsingularity proof.
+
+The separate [spin-two repair](../msg/strong-quintic25-spin-two-repair.md), SHA-256 `5ba7a8f55e8e572aaf2d64f1363b0dcf9465ea973461f2f9fa785606203cad36`, gives an explicit physical coefficient direction. On $V_6\oplus4V_1$, every invariant quintic has a protected spin-25 module of dimension 51 in actual $H^{10}$. A rational Casimir projection of the five zero-weight vectors produces a spin-two quintic whose restriction to that module is a nonzero multiple of $3J_z^2-650$, hence nonsingular. If an invariant baseline has exactly that defect and every lower vanishing, the perturbation is strong for generic parameter. A fixed quotient-sized minor has nonzero leading term of order 51, while the incoming image is allowed to move.
+
+Neither a nonsingular instance of the first pairing nor the required invariant baseline is supplied. These reviewed reductions add no strong25 seed or RC dimension; result 47 gives the downstream consequence should either missing premise be established.
