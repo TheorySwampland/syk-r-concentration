@@ -730,3 +730,18 @@ is injective. This retains the actual secondary action and every incoming bounda
 The reviewed [weighted residue-index analysis](../msg/even-auxiliary-residue-index.md) shows that ordinary block concentration is compatible with every index, abstract square-zero rank budget, and Frobenius parity restriction for every even auxiliary size. Additional centered quadratic-power isomorphisms face genuine parity obstructions, including an infinite class at each fixed odd order. They cannot hold simultaneously in all blocks for any even size from four through eighteen at odd $q\ge7$. The [complete inheritance analysis](../msg/two-variable-quadratic-depth-obstruction.md) separately shows that the natural highest-power cone creates nonzero classes killed by the proposed enlarged quadratic; an explicit cubic example excludes every correction with the same old restriction.
 
 The unrestricted mixed bottom-action condition remains open. These results rule out strong-seed recycling and the specified quadratic-depth strategy, while preserving a precise possible auxiliary induction. They change no accepted concentration range.
+
+## 47. Quintic dimension thirty-eight reduces to a new strong seed
+
+Among the six accepted strong full-depth quintic seed dimensions $5,9,13,15,17,21$, five odd-auxiliary splits at physical dimension 38 fail throughout the complete one-quadratic family. The [complete classification](../msg/quintic38-odd-auxiliary-parity.md), SHA-256 `34c40e71c9aec0a9fc2dd8f79fc01c179eeca1405c67fa17def27291b556a11b`, passed [fresh whole-source review](../msg/quintic38-odd-auxiliary-parity-review.md).
+
+For old dimension $n=2m+3$ and auxiliary dimension $s=2d+3=38-n$, every necessary old string occurs with positive multiplicity. The exact model shows that GCW is equivalent to strongness of the actual auxiliary quintic $\rho$ and an isomorphism $\Psi:H_\rho^d\to H_\rho^{d+3}$ for the same actual cubic $\Psi$. Four splits have an odd-dimensional alternating critical quotient after dividing out the incoming image. The old15/aux23 split instead fails its required singleton strongness, again by odd alternating quotient parity. Only old13/aux25 survives these necessary tests. Its cubic pairing would act on the actual $2{,}250{,}000$-dimensional bottom cohomology; parity permits but does not prove its nonsingularity.
+
+A weaker new premise suffices after exchanging the blocks: existence of any strong quintic on 25 variables. Four-spectator inheritance from the accepted strong21 pair supplies a nonempty full-space open with the required bottom quadratic injection, and this open intersects the assumed strong25 open. The separately accepted thirteen-variable strong quintic and cubic-isomorphism pair then give
+
+\[
+F=D_{25}+E_{13}+L_{25}P_{13},
+\qquad\operatorname{supp}H_F\subseteq[17,21].
+\]
+
+Thus strong25 alone would imply generic GCW and fixed RC at $(5,38)$. No cubic isomorphism on the new strong25 cohomology is required in this role-exchanged construction. The strong25 premise remains unproved; neither the classification nor the conditional implication adds an accepted concentration dimension or obstructs unrestricted quintics.
