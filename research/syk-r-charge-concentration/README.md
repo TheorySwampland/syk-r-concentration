@@ -4,6 +4,8 @@ This research unit seeks a proof or a strict refutation of the full `conj:RC` in
 
 The [new accepted result](output/RESULT.md) extends septic concentration to every $7\le N\le27$ and nonic concentration to every $9\le N\le31$. The new cases are septic dimensions 24, 26, and 27 and nonic dimensions 28 through 31, each with a complete proof, a compact symbolic certificate, and independent review and replay. The first remaining dimensions are 28 for septics and 32 for nonics.
 
+An additional [rational strong nonic seed](msg/casimir-strong-nonic-seed.md) at $N=21$ has passed [independent proof review and determinant replay](msg/nonic-casimir-review.md). It strengthens the seed data within the known RC range.
+
 ## Orientation
 
 * [Input guide](input/README.md): provenance and the accepted boundary of the imported research.

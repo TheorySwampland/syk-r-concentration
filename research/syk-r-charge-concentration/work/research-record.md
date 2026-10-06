@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Twenty-three result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, exact Veronese formulations, uniform graph coverage with a cancellation barrier, geometric restrictions on possible obstructions, and exact limits of symmetric construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Twenty-five result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, exact Veronese formulations, uniform graph coverage with a cancellation barrier, geometric restrictions on possible obstructions, and exact limits of symmetric construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -110,3 +110,11 @@ The exact first-row extraction passed [fresh whole-source review](../msg/row-bou
 Two separately reviewed global statements are results 22 and 23. The formal even-dimensional RC profile admits an actual exterior square-zero boundary ideal, its annihilator quotient, and a compatible self-dual linear differential. The image remains nonprincipal, so the decisive creation-operator identity is absent. A separate Jacobian-socle calculation identifies its exact surplus over principal cohomology and proves that this surplus is generically off-window when $N>3q$. Both sharpen the remaining problem without resolving it. The [global synthesis](../msg/global-structure-progress.md) retains the literature audit and exact continuation statements.
 
 The preceding structural batch was committed as `5cacde2`. This batch records the reviewed row and global arguments. A separate rational $\mathrm{SL}_2$-invariant candidate for the missing strong nonic seed at $N=21$ has passed its initial modular test and is undergoing a fresh independent proof audit and replay. It is not yet an accepted result here.
+
+## 2026-10-06: strong nonic seed accepted
+
+The explicit rational corrected Casimir four-form on $\operatorname{Sym}^{20}\mathbb Q^2$ passed [fresh complete proof review and independent replay](../msg/nonic-casimir-review.md). Its cube gives determinant $6611$ modulo $65521$ on the $1636$-dimensional weight-zero block. Exact rational invariance, the absence of denominator poles, and characteristic-zero representation theory prove that the full $54264$-dimensional pairing is nondegenerate. This is the missing strong nonic seed at $N=21$, with cohomology support $[7,14]$, and is result 24. The independent verifier checked every nonzero retained entry against literal nonic multiplication and used a separate elimination implementation. Earlier accepted certificates were not replayed.
+
+Result 25 retains three independently reviewed limits of possible generalizations: binary polynomials in two-forms have a uniform positive corank bound, every invariant septic on $\operatorname{Sym}^{14}$ has a fixed cubic annihilator, and the uncorrected Casimir four-form has exact Pell-family singularities. These do not limit unrestricted generic coefficients. The complete sources, reviews, and new determinant artifacts are retained together.
+
+The preceding row/global batch was committed as `2e73329`. This seed batch does not change the full RC range. A separate bridge audit is deriving the completed nonic alphabet's depth consequence and testing an exact one-quadratic reduction for further auxiliary extensions; those claims are not yet accepted here.

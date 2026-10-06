@@ -4,6 +4,8 @@ The full fixed `conj:RC` remains unresolved. This file records results establish
 
 The new concentration results are **$q=7$ in dimensions 24, 26, and 27** and **$q=9$ in dimensions 28 through 31**. Together with the imported range, these give every $7\le N\le27$ for septics and every $9\le N\le31$ for nonics. Complete proofs and independent certificate replay are recorded in results 6 and 10–12 below. The next uncovered dimensions are respectively 28 and 32.
 
+A separate new strong nonic seed at $N=21$ has an explicit rational construction and an independently verified determinant; see result 24. This strengthens the available seed data inside the established concentration range.
+
 ## 1. Linear universal cycle
 
 Let $V=\mathbb C^N$, let $q\ge1$ be odd, and let $0\le p<N-q$. If a complex-linear map $T:\Lambda^qV\to\Lambda^pV$ satisfies $C\wedge T(C)=0$ for every $C$, then
@@ -331,3 +333,33 @@ For a nonzero odd form $C$, write $I=\operatorname{Ann}(C)$, $J=(\iota_fC:f\in V
 Consequently $Q=H$ holds exactly when $C$ has a linear factor. If it has no linear factor, then $\dim(Q/H)^{N-q}=1$. Such forms constitute a nonempty full coefficient open for $N\ge2q$. At $N>3q$, this surplus lies strictly outside the GCW window, so central support of the whole Jacobian socle is false generically and cannot replace the desired statement about $H$.
 
 The [complete algebraic report](../msg/bgg-global-structure.md), SHA-256 `82c67804604e76d2de27ade5ec5123c35282b50bbd524cd18e50746a6a7e2021`, passed [independent full review of its direct claims](../msg/bgg-global-structure-review.md). It also gives a generic cubic example where a second derivative acts nontrivially on cohomology. Neither observation refutes RC. Generic lower-degree vanishing of $Q$ remains a sufficient but unproved stronger target.
+
+## 24. A rational strong nonic seed
+
+On $V=\operatorname{Sym}^{20}\mathbb Q^2$, let $g(v_i,v_j)=\delta_{i+j,20}(-1)^i/\binom{20}{i}$ and $\Omega_a(u,v)=g(au,v)$ for the standard $\mathfrak{sl}_2$ generators. Write $\Pi_0$ for the exact invariant projection on weight-zero covariant four-forms and set
+
+\[
+\Theta=\Omega_h^2+4\Omega_e\Omega_f+
+\Pi_0(\epsilon_0\epsilon_1\epsilon_{19}\epsilon_{20}),
+\qquad F=\Theta^3.
+\]
+
+The pairing $B_F(x,y)=F(x\wedge y)$ on $\Lambda^6V$ is nondegenerate. Volume duality therefore gives an actual rational nonic form $C$ with $C:\Lambda^6V\to\Lambda^{15}V$ invertible. Its cohomology is supported in $[7,14]$, and this strongness holds on a nonempty open of the full nonic coefficient space.
+
+The [complete rational proof](../msg/casimir-strong-nonic-seed.md), SHA-256 `9b409e559dbc8570267934c74a8bf89217c0797d25cf09e47d381b94ef0be2ba`, passed [fresh full review and independent replay](../msg/nonic-casimir-review.md). The invariant projection is proved in characteristic zero. Every constituent of $\Lambda^6\operatorname{Sym}^{20}$ has even highest weight, so any radical must meet weight zero. The $1636$-dimensional restricted matrix has determinant $6611$ modulo the prime $65521$, which has no denominator poles. This proves nondegeneracy of the full $54264$-dimensional pairing.
+
+The independent verifier reconstructs the rational four-form and its invariance, uses a different exterior-cube algorithm and independent modular elimination, and checks all $132939$ nonzero upper-triangle entries against literal nonic multiplication. It repeats no earlier accepted certificate. Only the corrected form is the witness; the uncorrected Casimir cube's exploratory defect is not a premise. This is a new strong seed inside the existing RC range, not a new concentration dimension or a uniform invariant-power theorem.
+
+## 25. Uniform limits of seed families
+
+Let $\dim V=2m+1$, $p=2k\le m+1$, and $F=P(\omega_0,\omega_1)\in\Lambda^{2p}V^*$, where $P$ is any homogeneous polynomial of degree $p$ in two actual two-forms. Its middle pairing satisfies
+
+\[
+\operatorname{corank}B_F\ge\binom mk\binom m{k-1}.
+\]
+
+The [complete proof](../msg/uniform-seed-progress.md) passed [independent mathematical review](../msg/uniform-seed-binary-review.md). The polynomial radical of a generic skew pencil spans a common isotropic $(m+1)$-space. Its exterior filtration gives the bound by a telescoping binomial identity, and closedness of matrix rank extends it to every pencil and polynomial. A separate argument proves corank at least $\binom{N-s}{p-s}$ for a sum of at most $s\le p$ pure powers of two-forms. Neither family can supply the required strong seed.
+
+Symmetry also imposes restrictions beyond a particular formula. On $V=\operatorname{Sym}^{14}\mathbb C^2$, every invariant septic annihilates the same invariant cubic, giving at least fifteen degree-four kernel vectors. The [scope lemma](../msg/septic-sl2-invariant-obstruction.md), SHA-256 `95269a81b849e119e15a675d144faa99e5a72dbb2edc1c85c016347ccad0b6a3`, passed [independent review](../msg/septic-sl2-invariant-review.md), including separate integer weight counts. This excludes every invariant covariant eight-form in that representation. The cubic obstruction is absent in the representation used by result 24. These are exact restrictions on specified families; they neither refute generic RC nor exclude unrestricted strong seeds.
+
+The uncorrected Casimir four-form has a separately derived [exact spectrum](../msg/casimir-spectrum-obstruction.md), SHA-256 `f9f33938bd9f4785e4ce23763993188cc86eaeb6ceaf10c47b0cbb2f2e1f920d`, accepted by [fresh full review](../msg/casimir-spectrum-review.md). Its degree-two middle pairing fails at the Pell dimensions $N=169,5741,195025,\ldots$; at $N=169$ the kernel has dimension $239$. The same calculation proves that its $k$th exterior power is nonzero exactly when $N\ge4k+3$, and determines its highest-spin eigenvalue. Nonzero powers and one nonzero channel do not imply a nondegenerate full pairing. These exact failures explain why the corrected seed does not justify uniform success of the uncorrected family.
