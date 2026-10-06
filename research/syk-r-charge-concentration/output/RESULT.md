@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration results are **$q=7$ in dimensions 24, 26, 27, 29, 31, 33, 35, 37, 39, 41** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41, 43**. Together with the imported range, these give every $7\le N\le27$, plus $29,31,33,35,37,39,41$, for septics and every $9\le N\le31$, plus $33,35,37,39,41,43$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the new analytic extensions are results 27, 30–32, 35–36, 38, and 40. The next uncovered dimensions are respectively 28 and 32.
+The new concentration results are **$q=7$ in dimensions 24, 26 through 31, 33, 34, 35, 37, 39, 41** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41, 43**. Together with the imported range, these give every $7\le N\le31$, plus $33,34,35,37,39,41$, for septics and every $9\le N\le31$, plus $33,35,37,39,41,43$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the later extensions are results 27, 30–32, 35–36, 38, and 40–41. The next uncovered dimension is 32 for both orders.
 
 A separate new strong nonic seed at $N=21$ has an explicit rational construction and an independently verified determinant; see result 24. This strengthens the available seed data inside the established concentration range.
 
@@ -623,3 +623,18 @@ The same review accepts the [complete depth and length-two consequence](../msg/s
 This discharges the remaining length-two premise of the [complete dimension-41 criterion](../msg/septic-eighteen-auxiliary-criterion.md), SHA-256 `a524099ccca39b6655d0287886514fbb237ee1d4993785cbda48adfb787bcad6`, with its [whole-source review](../msg/septic-eighteen-auxiliary-criterion-review.md). The product premise is already result 38. The [source-bound completion](../msg/septic41-completion-addendum.md) verifies that both conditions are now established, proving full-space generic GCW and fixed RC at $(7,41)$ with support $[17,24]$.
 
 At the longest string's top offset, the outgoing kernel is exactly the incoming scalar line. A boundary-shadow lemma supplies every lower injection; the proof retains that line as a boundary rather than claiming an impossible outgoing injection. The strong seed is new information within the existing low-dimensional range; dimension 41 is the new RC case. No even-dimensional extension follows from this result alone.
+
+## 41. Septic concentration at dimensions twenty-eight, thirty, and thirty-four
+
+One actual cubic-quintic-septic tuple on eleven auxiliary variables extends every strong depth-two septic pair on $2m+5$ variables to
+
+\[
+F=D+\sigma_7+L\rho_5+L^2\Psi_3,
+\qquad \operatorname{supp}H_F\subseteq[m+5,m+11].
+\]
+
+The [complete source](../msg/septic-eleven-auxiliary-extension.md), SHA-256 `d4849dec68eb0da259cf75e15890049b0af096d255dd03af46feb2ef4f9658ab`, passed [independent reconstruction and whole-source review](../msg/septic-eleven-auxiliary-extension-review.md). Its 957 shared actual coefficients give invertible top-degree pairings for all three primitive lengths: dimensions 55, 176, and 386, with determinants 51876, 46127, and 62038 modulo 65521. The reviewer reconstructed every one of the 182,997 entries before reading the generator and independently obtained Pfaffian 20936 for the alternating middle block.
+
+All required offsets are below seven, so these are injections with no incoming boundary. Right-wedging propagates them to the lower degrees. The exact one-operator model and exterior duality prove the displayed support on $2m+16$ variables. The accepted full-depth pairs on dimensions 17, 19, and 23 therefore prove full-space generic GCW and fixed RC at dimensions 28, 30, and 34, with respective supports $[11,17]$, $[12,18]$, and $[14,20]$.
+
+This closes the former first septic gap at dimension 28. It does not assert strongness or inherited quadratic depth of the even-dimensional outputs, and supplies no unrestricted iteration.
