@@ -17,13 +17,15 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Six result entries have been accepted into `output/`, including a new concentration range at $q=9$. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Nine result entries have been accepted into `output/`, including a new concentration range at $q=9$, two exact Veronese formulations, and conditional geometric criteria. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
 The first natural batch, `cbe278b`, records the research orientation, source map, and reviewed linear-cycle theorem. Evolving concurrent work was kept outside that commit.
 
 The second batch, `288b27a`, records the reviewed polynomial-cycle theorem. The third, `c46949a`, records the reviewed Veronese bridge, construction limitations, and quintic/septic Pfaffian certificates.
+
+The fourth batch, `377b23a`, records the new nonic concentration theorem and all independent certificate and assembly evidence.
 
 ## 2026-10-06: new nonic range
 

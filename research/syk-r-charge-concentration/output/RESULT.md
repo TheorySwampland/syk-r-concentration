@@ -94,3 +94,21 @@ The new finite input is a 21,600-color certificate for a principal Pfaffian mino
 The resulting generic endpoint bound is $h_B^9\le2$. On the intersection with the accepted principal-image rank-$q$ open, every nonzero endpoint class has coefficient-action rank at least nine. Projective incidence then gives one actual eight-form $\eta$ acting injectively on the entire endpoint. The form $B+z\eta$ on 28 variables has cohomology supported in degrees $10,\ldots,18$. One free spectator gives support in degrees $10,\ldots,19$ on 29 variables. These are precisely the two closed GCW windows; openness in the full coefficient spaces and the exact indices give RC with its prescribed multiplicities.
 
 The endpoint at $(27,9)$ remains either zero or two; the certificate does not distinguish them. Generic degree-nine vanishing persists for all $N\ge28$, but the next moving-window requirement, degree ten at $N=30$, is not settled. Full universal RC remains open.
+
+## 7. Saturation in the first incoming layer
+
+For $q\le p<2q$ strictly below the GCW window, the image of the universal incoming map is saturated over the coefficient polynomial ring. The proof strengthens the existing injection incidence estimate to codimension at least two for its rank-drop locus, then uses coprime maximal minors and Cramer's rule. Thus universal cohomology is torsion-free throughout this layer: generic vanishing is equivalent to vanishing in every coefficient degree, and to the corresponding stable Schur-width exclusion.
+
+The [full argument](../work/veronese-saturation.md), SHA-256 `09ac6735487290e3df06a3e5949d953a73fe4a0be1b52c63d1d782b23f1ea8b5`, passed [fresh independent review](../msg/veronese-saturation-review.md). A single finite sufficient-and-necessary coefficient degree is $\binom Np-\binom N{p-q}-1$. Its vanishing is not proved. Together with the boundary-free degrees, the formulation covers every lower GCW degree when $N\le5q$; it does not assert GCW throughout that range.
+
+## 8. A conditional cone criterion from nonsingular multiplication
+
+For a nonsingular bilinear map $\mu:K\otimes A\to E$ and fixed $0\ne c\in K$, a generic $a\in A$ induces an injection $K/\mathbb Cc\to E/\mu(c,A)$. No bound on $\dim K$ relative to $\dim A$ is needed. The proof uses finiteness of the induced Segre projection and bounds the parameter locus where the quotient coefficient action has small rank.
+
+The [complete theorem and physical application](../work/regular-kernel-cone.md), SHA-256 `68acd07a73abf6a180175d5997b4143f23ca8102d5a52479db17028d68cbdd55`, passed [fresh full review](../msg/regular-kernel-review.md). Applied to $K=\operatorname{Ann}^q(B)$ on $3q$ variables, it gives GCW at $3q+1$ if every nonzero member of $K$ is injective on $\Lambda^{q-1}V$. This complete-kernel regularity is an open condition, but its generic existence for all higher odd $q$ remains unproved. The result supplies a sufficient mechanism, not an unconditional extension.
+
+## 9. A semistable excluded family
+
+For every odd $q\ge5$, the sum of three disjoint volume $q$-forms is semistable under $\mathrm{SL}_{3q}$ and has a nonzero degree-$(q-1)$ annihilator. Thus lower noninjectivity does not imply instability. Nevertheless, a generic degree-$q$ kernel avoids the whole projective orbit of that form: the incidence image has codimension at least $3\binom{2q}{q}-6q^2-6>0$.
+
+The [complete proof](../work/semistable-lower-kernel.md), SHA-256 `7a4dc1abe9a2a272249e5f5d80601956862a4a9195a710337739ebe2bb8c06e8`, passed [whole-source independent review](../msg/semistable-lower-kernel-review.md). It rules out a proposed blanket instability filter while excluding this particular counterfamily generically. Other lower-noninjective strata, and the complete-kernel regularity premise, remain uncontrolled.
