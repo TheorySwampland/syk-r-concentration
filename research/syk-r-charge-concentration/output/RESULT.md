@@ -33,3 +33,52 @@ The proof first shows a general support statement: if a coefficient-degree-$d$ u
 At the first uncovered degree-$q$ layer, $N=3q+1$, all coefficient degrees $d\le q+1$ are covered. Since this dimension is even, degree $q$ lies in a required nonzero-index residue strictly below the central window. Any generic defect there must therefore have a nonboundary polynomial representative with a homogeneous component of coefficient degree at least $q+2$.
 
 The theorem supplies no upper bound on the coefficient degree needed by a generic kernel. It does not extend the accepted RC dimension range.
+
+## 3. Veronese reformulation and general polynomial bound
+
+The universal coefficient complex has an exact description by stable Veronese Koszul homology. Dualizing a coefficient-degree-$d$, exterior-degree-$p$ term and twisting by $\det V$ gives
+
+\[
+\operatorname{Sym}^d(\Lambda^qV)\otimes\Lambda^{N-p}V.
+\]
+
+Evaluation on a purely odd vector space identifies the actual differential with the stable transpose of the ordinary Veronese Koszul differential. Thus universal cohomology is obtained from $\mathcal K_{d,N-p}^{(q)}$ by retaining Schur partitions $\mu$ with $\mu_1\le N$ and evaluating $\mathbf S_{\mu'}V$. Transposition must precede finite-dimensional truncation. The [complete derivation](../work/veronese-bridge.md), SHA-256 `4163ed0c0591260bd93ad0057318ea1dd0b35c13fb5a24c6724efeb13d266a9c`, passed a [fresh full review](../msg/veronese-review.md).
+
+The matching-complex correspondence and vanishing theorem in [Raicu, Theorems 2.1–2.2](https://ems.press/content/serial-article-files/32122?nt=1), then give the stronger general statement
+
+\[
+\mathcal H_{d,p}=0\qquad\text{whenever }0\le d\le N-p-q.
+\]
+
+In particular, a homogeneous universal cycle in this range is a polynomial boundary of coefficient degree one less, in every physical degree $p$. The reviewer checked the source and index translation explicitly. This supplies a literature-based extension of results 1–2; their elementary proofs remain independent, and no literature novelty is claimed for this vanishing range.
+
+Generic cohomology is the rank of the coefficient module, so in general a nonzero universal class can be torsion and need not yield a generic defect. At $p=q$ and $N>q$, however, the boundary line $S\mathcal C$ is saturated, and the universal cohomology module is torsion-free. Consequently $\mathrm{RC}_{3q+1,q}$ is exactly equivalent to the absence of width-$\le3q+1$ partitions in every $\mathcal K_{d,2q+1}^{(q)}$. It is also equivalent to that exclusion at the single finite degree $d=\binom{3q+1}{q}-2$, by a minor-based bound on polynomial kernel generators.
+
+The width exclusion above the established degree range is unproved. This reformulation does not establish the first boundary for all $q$, or full RC.
+
+## 4. Construction limitation
+
+Every acyclic matching on the complete inclusion graph of $\Lambda^pV\to\Lambda^{p+q}V$ has at most $\binom{N-q}{p}$ matched edges, sharply. Thus it cannot supply the generic degree-one rank required by GCW, or by RC in a nonzero-index residue. This limits raw full-support matching, not the actual matrix rank; sparse support, elimination, and signed sums of determinant terms remain available.
+
+For the commuting-pair family
+
+\[
+C=\sum_{i=1}^r x_i f_i(y_1z_1,\ldots,y_mz_m),\qquad q=2k+1,
+\]
+
+with each $f_i$ homogeneous of degree $k$ in the pair variables, protected cohomology gives $h_C^{m+a}\ge2^m\binom ra$. It also retains $(x_1\cdots x_r)\Lambda^sW$ for $s<q-1$. The family therefore cannot satisfy GCW when $N=r+2m>3q$. The full argument identifies a nonzero-index offending degree in each parity, so every member also fails the fixed RC profile in that range.
+
+Both complete sources, [matching obstruction](../msg/matching-probe.md) and [commuting-pair obstruction](../msg/novel-bridge.md), passed a [fresh full independent review](../msg/construction-review.md), with the degree-one GCW versus isolated RC distinction clarified. These are limitations of methods and special families, not counterexamples to generic RC.
+
+## 5. Critical Pfaffian certificate
+
+At $N=3q$, the alternating form $A_C(x,y)=[Cxy]_{\mathrm{top}}$ on $\Lambda^qV$ has radical $\operatorname{Ann}^q(C)$, so $h_C^q=\operatorname{corank}A_C-1$. Exhausting successive coefficient colors and repairing a tail whose edge colors are distinct yields a unique Pfaffian monomial. The [complete argument](../msg/critical-pfaffian.md), SHA-256 `75f9dfea2622d003bfaa5dacb8892737e9d5aaa22420779fcef0677cadd282d0`, and both compact certificates passed [fresh independent review and replay](../msg/pfaffian-review.md).
+
+| $(N,q)$ | Certified principal minor size | Unique coefficient | Generic $h_C^q$ |
+| --- | ---: | ---: | ---: |
+| $(15,5)$ | 3002 | $-1$ | 0 |
+| $(21,7)$ | 116278 | $+1$ | 1 |
+
+Skew parity and the universal kernel give the matching upper bound on rank in both cases, so these endpoint multiplicities are exact. The quintic case supplies an alternative to an imported accepted endpoint result; the septic certificate establishes the stated exact endpoint. The reviewed scalar and vector covariant formulas express the same canonical rank problem but do not prove their nonvanishing uniformly.
+
+These two finite certificates alone add no RC dimension. The degree-$q$ endpoint at $N=3q$ has zero index, so a large endpoint there would not itself be a generic RC counterexample.

@@ -1,0 +1,68 @@
+[
+  {
+    "available_edge_incident_to_omitted_vertex": 0,
+    "certificate": "critical-pfaffian-color-certificate.json",
+    "color_count": 95,
+    "exterior_entry_sign_product": -1,
+    "matching_count": 1501,
+    "minor_size": 3002,
+    "omitted_color_exponent": {
+      "2408": 126
+    },
+    "omitted_vertex": [
+      2408
+    ],
+    "pfaffian_permutation_sign": 1,
+    "prefix_color_count": 60,
+    "q": 5,
+    "sha256": "d64b3e77702f4efdce87c0deeefd7867b9ee3afec5bf45a7bb59b86dcb6da80a",
+    "tail": {
+      "color_count": 196,
+      "component_size": [
+        1,
+        70
+      ],
+      "edge_count": 196,
+      "matching_size_upper_bound": 35,
+      "maximum_color_multiplicity": 1,
+      "vertex_count": 71
+    },
+    "tail_matching_count": 35,
+    "unique_monomial_coefficient": -1,
+    "vertex_count": 3003
+  },
+  {
+    "available_edge_incident_to_omitted_vertex": 0,
+    "certificate": "critical-pfaffian-septic-certificate.json",
+    "color_count": 1065,
+    "exterior_entry_sign_product": 1,
+    "matching_count": 58139,
+    "minor_size": 116278,
+    "omitted_color_exponent": {
+      "151694": 0,
+      "738369": 1716
+    },
+    "omitted_vertex": [
+      151694,
+      738369
+    ],
+    "pfaffian_permutation_sign": 1,
+    "prefix_color_count": 826,
+    "q": 7,
+    "sha256": "035830626e23580a00312a1b47ca6fec956a7f630afb8ae7d9c40dcce8aeab85",
+    "tail": {
+      "color_count": 3074,
+      "component_size": [
+        1,
+        479
+      ],
+      "edge_count": 3074,
+      "matching_size_upper_bound": 239,
+      "maximum_color_multiplicity": 1,
+      "vertex_count": 480
+    },
+    "tail_matching_count": 239,
+    "unique_monomial_coefficient": 1,
+    "vertex_count": 116280
+  }
+]
