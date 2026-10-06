@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration results are **$q=7$ in dimensions 24, 26 through 35, 37, 38, 39, 41** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41, 43**. Together with the imported range, these give every $7\le N\le35$, plus $37,38,39,41$, for septics and every $9\le N\le31$, plus $33,35,37,39,41,43$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the later extensions are results 27, 30–32, 35–36, 38, 40–41, and 43. The next uncovered dimensions are 36 for septics and 32 for nonics.
+The new concentration results are **$q=7$ in dimensions 24, 26 through 39, and 41** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41, 43**. Together with the imported range, these give every $7\le N\le39$, plus $41$, for septics and every $9\le N\le31$, plus $33,35,37,39,41,43$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the later extensions are results 27, 30–32, 35–36, 38, 40–41, 43, and 45. The next uncovered dimensions are 40 for septics and 32 for nonics.
 
 A separate new strong nonic seed at $N=21$ has an explicit rational construction and an independently verified determinant; see result 24. This strengthens the available seed data inside the established concentration range.
 
@@ -695,3 +695,20 @@ The [complete Hamiltonian source](../msg/hamiltonian-gap-route.md), SHA-256 `849
 The same reviewed source proves that no nonzero odd form with $N>q$ has a Hamiltonian scalar in every charge sector. The actual normal-ordered top Gram coefficient would have to be scalar, but its rank is at most $N<\binom N{q-1}$. A separate dense-sign construction supplies a rigorous quantitative low-filling gap while preserving the shared coefficients, although its guaranteed range is weaker than the elementary disjoint-volume range.
 
 These statements exclude vanishing relative error around a scalar mean as a proof method. They do not show zero-energy states outside the window, exclude a suitable constant relative lower gap, or change the accepted RC range. Divided finite formulas are restricted to positive mean.
+
+## 45. A second-order repair proves septic concentration at dimension thirty-six
+
+The thirteen-variable torus defect in result 43 can be repaired by changing only two cubic coefficients. For the same retained integer triple, set
+
+\[
+\Psi(\varepsilon)=\Psi_0+\varepsilon(e_0e_1e_2+e_{10}e_{11}e_{12}),
+\qquad \sigma=\sigma_0,\quad\rho=\rho_0.
+\]
+
+For all but finitely many rational $\varepsilon$, the three complete auxiliary maps are invertible. The [complete positive proof](../msg/septic-thirteen-schur-repair.md), SHA-256 `c2f8d7c57d4f41ff178c4b51d1e68d9f5faf9206b41bb58345729d382dd80e84`, passed [independent arithmetic reconstruction and whole-source review](../msg/septic-thirteen-schur-repair-review.md).
+
+The prior [exact diagnostic and torus review](../msg/septic-thirteen-torus-obstruction-review.md) establishes rank ninety and nullity two in the 92-dimensional zero block. Its fixed monomial kernel also proves that first-order restriction to the full two-dimensional radical vanishes. The new review independently reconstructs the previously unreviewed 55 nonzero blocks and all 65,072 entries, establishing that this is the entire radical. It imports the accepted zero-block rank without replay.
+
+The two new cubic monomials have weights $-15$ and $15$. Their second-order kernel pairing uses only the already present $8\times8$ opposite-weight block. Independent exact rational solves give a nonzero alternating $2\times2$ Schur form. Thus the full length-three determinant has a nonzero coefficient of $\varepsilon^4$. The shorter maps are unchanged because the cubic term is truncated there. No full perturbed matrix or numerical parameter choice is needed.
+
+The same actual pencil therefore extends every strong depth-two septic pair on $2m+5$ variables to support $[m+6,m+12]$ on $2m+18$ variables. The accepted dimension-23 pair gives full-space generic GCW and fixed RC at $(7,36)$, with support $[15,21]$. The old dimension-17 and dimension-19 pairs also give dimensions 30 and 32, overlapping earlier results. The original torus obstruction remains valid; the repaired pencil leaves that coefficient family.

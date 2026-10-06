@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "bindings": {
+    "septic-thirteen-schur-repair.md": "c2f8d7c57d4f41ff178c4b51d1e68d9f5faf9206b41bb58345729d382dd80e84",
+    "septic-auxiliary13-torus.json": "20077b2f6eb38770a5ff540fe50a1ff0171fba026c8f7c1a44b847c238beb0f6",
+    "septic-thirteen-zero-block-diagnostic.json": "af8b27385f5d12fdeb8fde661ab4c971692a31d36ba86ba7bb4e9c1b3908224e",
+    "septic-thirteen-torus-obstruction-review.md": "39ea34048e9187d15463d1a5f1dc9e644e23f96c783bb3d61bb275d9c2a4875e",
+    "septic-thirteen-opposite-weight-schur-diagnostic.py": "7d7151b1128ca344e64b1ef280dfec90dcd76faad01eb59d512f04899248bf10",
+    "septic-thirteen-opposite-weight-schur-diagnostic.json": "cd474c4af615eb36f9727f7e77b84dcca93857baac3cb376e768514bf8b60250"
+  },
+  "coefficients_compared": 185,
+  "new_blocks_compared": 55,
+  "new_entries_compared": 65072,
+  "all_ordered_bases_array_hashes_and_determinants_match": true,
+  "exact_weight15_matrix_matches": true,
+  "all_8_kernel_pairing_rows_match": true,
+  "all_4_rhs_and_exact_solutions_match": true,
+  "all_4_exact_schur_scalars_match": true,
+  "accepted_92_block_replayed": false,
+  "new_perturbed_coefficient_trial": false,
+  "independent_output_sha256": "46082cb71689ac24a04e03f8471cbd6d150bff73cb0e398c6404950198d4b191",
+  "comparison_source_sha256": "623fbbfaa27fbf33976d5ee9a9462b59b8fa000c094cb2bf6340b0e102478dee"
+}
