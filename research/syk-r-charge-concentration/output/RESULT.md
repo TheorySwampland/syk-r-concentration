@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration results are **$q=7$ in dimensions 24, 26, and 27** and **$q=9$ in dimensions 28 and 29**. Together with the imported range, these give every $7\le N\le27$ for septics and every $9\le N\le29$ for nonics. Complete proofs and independent certificate replay are recorded in results 6, 10, and 11 below. The next uncovered dimensions are respectively 28 and 30.
+The new concentration results are **$q=7$ in dimensions 24, 26, and 27** and **$q=9$ in dimensions 28 through 31**. Together with the imported range, these give every $7\le N\le27$ for septics and every $9\le N\le31$ for nonics. Complete proofs and independent certificate replay are recorded in results 6 and 10–12 below. The next uncovered dimensions are respectively 28 and 32.
 
 ## 1. Linear universal cycle
 
@@ -149,3 +149,19 @@ r_9(25,7)=2042674,\qquad h^9(25,7)=h^{16}(25,7)=1.
 This positive endpoint pair is allowed by its zero-index residue. The [reviewed higher-boundary criterion](../msg/septic-second-boundary-criterion-review.md) verifies every hypothesis of the imported rank-seven coefficient-action theorem: the preceding GCW24/25 lower gaps, a nonempty open of good line quotients, and a uniform degree-one quotient gap obtained by avoiding two-plane ideals. A generic actual six-form coefficient kills the one-dimensional endpoint in a one-variable cone. The resulting support is $[10,16]$ at dimension 26; a spectator gives $[10,17]$ at dimension 27. Full-space openness and Euler indices give the stated fixed RC conclusions.
 
 The next septic gap is dimension 28, where degree ten must vanish. This result does not control that degree or settle universal RC. The same reviewed criterion also supplies a conditional nonic threshold of at most 38 omitted vertices at $(N,p)=(29,10)$; no nonic minor is inferred from the septic certificate.
+
+## 12. Nonic concentration through dimension thirty-one
+
+Generic GCW and the exact fixed RC statement hold for $q=9$ and every $9\le N\le31$. Dimensions 30 and 31 are new. The [complete assembly](../msg/nonic-second-boundary.md), SHA-256 `3e511bd835c0ff2f6b89f02737495eaec61aab50e5b86439d263274ecd41972f`, passed a [fresh full independent review](../msg/nonic-second-boundary-review.md), resolving its frozen pending-review status.
+
+The new symmetric determinant certificate concerns the actual degree-ten multiplication matrix on 29 variables, of size 20,030,010. Its 31,238-color exhaustion prefix and distinct-color tail retain a principal minor of size 20,029,980. The tail contains 2940 doubled edges and two odd cycles, of lengths 135 and 11. Their complete monomial coefficient is exactly $-4$. The [independent verifier and report](../msg/nonic-symmetric-review.md) checked every exhaustion, the entire residual graph, all exterior signs, and the exact 30 omitted vertices without reading the generator. No dense matrix or numerical rank estimate was used.
+
+The incoming degree-one map has generic rank 29, so the certificate proves
+
+\[
+h^{10}(29,9)=h^{19}(29,9)\le1.
+\]
+
+The value remains either zero or one; symmetry imposes no skew-parity equality. On a common open with the accepted GCW28/29 and the required quotient gaps, the imported rank-nine coefficient theorem supplies an actual eight-form acting injectively on this endpoint. A one-variable cone gives support $[11,19]$ at dimension 30, and a spectator gives $[11,20]$ at dimension 31. Full coefficient-space openness and the fixed Euler indices prove the two RC instances.
+
+The next nonic gap is dimension 32, requiring degree-eleven vanishing. This finite certificate does not prove that vanishing, a strong dimension-29 witness, or universal RC.

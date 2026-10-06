@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Eleven result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, two exact Veronese formulations, and conditional geometric criteria. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Twelve result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, two exact Veronese formulations, and conditional geometric criteria. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -60,3 +60,11 @@ The degree-nine septic certificate on 25 variables passed independent exhaustive
 The symmetric first-boundary batch was committed as `bbb3c2b`; the archival batch as `663e3d4`. This next batch retains the complete higher Pfaffian certificate, fresh verifier, extension criterion, and whole proof review. Independent reviewers read the new complete arguments and reused accepted inputs without repeating prior exhaustive runs.
 
 The nonic symmetric search has separately found a candidate with 30 omitted vertices at $(N,q,p)=(29,9,10)$, sufficient for dimensions 30 and 31 if its replay and assembly pass. Uniform work has narrowed the first Veronese obstruction to one first-row length, established an uncolored graph cover with an explicit cancellation barrier, and derived a large-rank-jump necessary condition for irregular generic-kernel members. Those new sources remain under their own reviews.
+
+## 2026-10-06: nonic range through thirty-one
+
+The nonic degree-ten symmetric certificate passed [independent exhaustive replay](../msg/nonic-symmetric-review.md) and [complete assembly review](../msg/nonic-second-boundary-review.md). Its exact determinant monomial coefficient is $-4$, and the certified rank $20{,}029{,}980$ gives $h^{10}(29,9)=h^{19}(29,9)\le1$ after subtracting incoming rank 29. The accepted rank-nine coefficient theorem, actual cone, and spectator establish GCW and RC at dimensions 30 and 31. The canonical range is now every $9\le N\le31$, with dimension 32 next.
+
+The generator used one bounded successful trial and a compact colex position table. The independent verifier used a different immutable coordinate-mask representation and inspected all prefix stages and all residual edges. Their agreement is a symbolic shared-coefficient proof, not a numerical rank approximation. Earlier accepted replays were not repeated.
+
+The preceding septic second-boundary batch was committed as `d0484e6`. This batch retains the separate nonic generator, certificate, exhaustive review, and full concentration proof, while preserving the exact endpoint uncertainty in dimension 29.

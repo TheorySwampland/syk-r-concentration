@@ -1,0 +1,20 @@
+{
+  "source": "nonic-symmetric.cpp",
+  "source_sha256": "44843e4c3a3395686b82c7ccde0930fa4cedf18235900d31664b4bcdf3d6a546",
+  "certificate": "nonic-symmetric-q9-certificate.json",
+  "certificate_sha256": "603374399317b304b17d09c4f13a9dc30fa42031e3889295207465a8d4e6656a",
+  "trial_count": 1,
+  "q": 9,
+  "p": 10,
+  "n": 29,
+  "seed": 0,
+  "cutoff": 100000,
+  "prefix_budget_seconds": 120,
+  "mode": "disjoint_mindegree_randomtie_leaf_bucket",
+  "omitted_count": 30,
+  "stopping_target": 38,
+  "elapsed_seconds": 16.0949,
+  "maximum_resident_set_size_bytes": 1315340288,
+  "peak_memory_footprint_bytes": 1315587392,
+  "compact_index_benchmark": "All mathematical certificate fields matched the accepted quintic q5,p6,seed1,cutoff5000 certificate under mode disjoint_mindegree_randomtie."
+}

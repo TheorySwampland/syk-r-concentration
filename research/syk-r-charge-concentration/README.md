@@ -2,7 +2,7 @@
 
 This research unit seeks a proof or a strict refutation of the full `conj:RC` in the [fixed statement](input/conjectures.baseline.tex), for every odd $q\ge3$ and every $N\ge q$. The [entry](ENTRY.md) governs the exploration. The universal conjecture remains unresolved.
 
-The [new accepted result](output/RESULT.md) extends septic concentration to every $7\le N\le27$ and nonic concentration to every $9\le N\le29$. The new cases are septic dimensions 24, 26, and 27 and nonic dimensions 28 and 29, each with a complete proof, a compact symbolic certificate, and independent review and replay. The first remaining dimensions are 28 for septics and 30 for nonics.
+The [new accepted result](output/RESULT.md) extends septic concentration to every $7\le N\le27$ and nonic concentration to every $9\le N\le31$. The new cases are septic dimensions 24, 26, and 27 and nonic dimensions 28 through 31, each with a complete proof, a compact symbolic certificate, and independent review and replay. The first remaining dimensions are 28 for septics and 32 for nonics.
 
 ## Orientation
 
