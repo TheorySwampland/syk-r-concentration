@@ -712,3 +712,21 @@ The prior [exact diagnostic and torus review](../msg/septic-thirteen-torus-obstr
 The two new cubic monomials have weights $-15$ and $15$. Their second-order kernel pairing uses only the already present $8\times8$ opposite-weight block. Independent exact rational solves give a nonzero alternating $2\times2$ Schur form. Thus the full length-three determinant has a nonzero coefficient of $\varepsilon^4$. The shorter maps are unchanged because the cubic term is truncated there. No full perturbed matrix or numerical parameter choice is needed.
 
 The same actual pencil therefore extends every strong depth-two septic pair on $2m+5$ variables to support $[m+6,m+12]$ on $2m+18$ variables. The accepted dimension-23 pair gives full-space generic GCW and fixed RC at $(7,36)$, with support $[15,21]$. The old dimension-17 and dimension-19 pairs also give dimensions 30 and 32, overlapping earlier results. The original torus obstruction remains valid; the repaired pencil leaves that coefficient family.
+
+## 46. Exact auxiliary induction and the obstruction to recycling a strong seed
+
+No complete one-quadratic extension of a strong full-depth odd-order seed by a positive even number of auxiliary variables is strong. This includes every pure auxiliary and linear auxiliary coefficient. The [complete obstruction](../msg/one-quadratic-even-auxiliary-strong-obstruction.md), SHA-256 `3a0cb356d19a808c7af0ed4b273177f3c4e0cbfdfbc21b650007e2d0b347df2e`, passed [fresh whole-source review of the four-source induction package](../msg/even-auxiliary-induction-review.md).
+
+Indeed, result 33 makes the physical support the union of two consecutive shifts of a smaller support. With $s=2k\ge2$, strongness would force the smaller cohomology into $[k,k+q-3]$, only $q-2$ degrees. Its even ambient dimension is $q-3+2k\ge q-1$, where a positive binomial recurrence proves that all $q$ residue indices are nonzero. Every actual smaller form must therefore have cohomology in all $q$ residues, a contradiction. Closedness extends this failure to every old $D,L$ in the same polynomial family whenever a strong full-depth old pair exists. Ordinary GCW is not excluded.
+
+A direct induction in auxiliary dimension has a different exact condition. The [complete weighted two-variable criterion](../msg/two-variable-auxiliary-induction-criterion.md), SHA-256 `325d2cc1ba7b05693953a62ddb1780dd5ccc13bfd3af3b78bb1936d98cb5ccdb`, also passed that review. Suppose $U=H(R_r\otimes\Lambda X,\delta)$ is supported in $[\ell,\ell+q-1]$. For actual coefficients of degrees $q-1,q-1,q-2$, set $\delta'=\delta+xB+yC+xyE$. If $(i,\pi,H)$ is a graded contraction of the old complex, the new support is contained in $[\ell+1,\ell+q]$ exactly when the bottom map
+
+\[
+u\longmapsto\bigl(\pi Biu,\ \pi Ciu,\ \pi(E+BHC-CHB)iu\bigr)
+\]
+
+is injective. This retains the actual secondary action and every incoming boundary. It generalizes the archived two-spectator criterion to all weighted primitive blocks. Separate actual witnesses for each length can be combined by intersecting nonempty opens in the common coefficient space; their existence is not proved.
+
+The reviewed [weighted residue-index analysis](../msg/even-auxiliary-residue-index.md) shows that ordinary block concentration is compatible with every index, abstract square-zero rank budget, and Frobenius parity restriction for every even auxiliary size. Additional centered quadratic-power isomorphisms face genuine parity obstructions, including an infinite class at each fixed odd order. They cannot hold simultaneously in all blocks for any even size from four through eighteen at odd $q\ge7$. The [complete inheritance analysis](../msg/two-variable-quadratic-depth-obstruction.md) separately shows that the natural highest-power cone creates nonzero classes killed by the proposed enlarged quadratic; an explicit cubic example excludes every correction with the same old restriction.
+
+The unrestricted mixed bottom-action condition remains open. These results rule out strong-seed recycling and the specified quadratic-depth strategy, while preserving a precise possible auxiliary induction. They change no accepted concentration range.
