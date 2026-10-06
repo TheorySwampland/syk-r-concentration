@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Ten result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, two exact Veronese formulations, and conditional geometric criteria. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Eleven result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, two exact Veronese formulations, and conditional geometric criteria. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -52,3 +52,11 @@ Uniform work continues separately on Schur-width exclusion, lower-regularity of 
 ## 2026-10-06: side-route archive
 
 The [side route index](side-route-index.md) preserves the earlier parity and incidence diagnostics, relative-product tests, cubic kernel and three-volume examples, elementary quadratic work, Veronese handoff, and color-exhaustion limitations. It distinguishes reviewed results from conditional or superseded arguments and links their original computational artifacts. This is an archival batch, with no new mathematical acceptance or repeated verification. The source map also corrects the provenance of the rediscovered relative-product criterion to the existing upstream derivation.
+
+## 2026-10-06: septic range through twenty-seven
+
+The degree-nine septic certificate on 25 variables passed independent exhaustive replay and [full assembly review](../msg/septic-second-boundary-review.md). It omits 301 vertices and proves exactly $h^9=h^{16}=1$, after subtracting the full incoming rank 300 and applying alternating parity. The accepted rank-seven coefficient-action theorem removes this endpoint under an actual cone. A spectator gives the next odd dimension, so GCW and RC now hold for every $7\le N\le27$. Dimensions 26 and 27 are new; dimension 28 is the next gap.
+
+The symmetric first-boundary batch was committed as `bbb3c2b`; the archival batch as `663e3d4`. This next batch retains the complete higher Pfaffian certificate, fresh verifier, extension criterion, and whole proof review. Independent reviewers read the new complete arguments and reused accepted inputs without repeating prior exhaustive runs.
+
+The nonic symmetric search has separately found a candidate with 30 omitted vertices at $(N,q,p)=(29,9,10)$, sufficient for dimensions 30 and 31 if its replay and assembly pass. Uniform work has narrowed the first Veronese obstruction to one first-row length, established an uncolored graph cover with an explicit cancellation barrier, and derived a large-rank-jump necessary condition for irregular generic-kernel members. Those new sources remain under their own reviews.

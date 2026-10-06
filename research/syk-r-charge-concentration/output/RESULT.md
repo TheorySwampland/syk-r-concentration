@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration results are **$q=7$ in dimension 24** and **$q=9$ in dimensions 28 and 29**. Together with the imported range, these give every $7\le N\le25$ for septics and every $9\le N\le29$ for nonics. Complete proofs and independent certificate replay are recorded in results 6 and 10 below. The next uncovered dimensions are respectively 26 and 30.
+The new concentration results are **$q=7$ in dimensions 24, 26, and 27** and **$q=9$ in dimensions 28 and 29**. Together with the imported range, these give every $7\le N\le27$ for septics and every $9\le N\le29$ for nonics. Complete proofs and independent certificate replay are recorded in results 6, 10, and 11 below. The next uncovered dimensions are respectively 28 and 30.
 
 ## 1. Linear universal cycle
 
@@ -133,3 +133,19 @@ P_{23,7}(t)=571781(t^9+t^{14})+1041348(t^{10}+t^{13})+1309574(t^{11}+t^{12}).
 \]
 
 One spectator gives support $[9,15]$ at dimension 24, and two give $[9,16]$ at dimension 25. Full coefficient-space openness and the fixed index lemma give generic GCW and RC. Dimension 25 was already accepted independently. The next requirement is degree-nine vanishing at dimension 26, which this certificate and spectator argument do not establish. No uniform exhaustion or tail-cover theorem proving all RC is claimed.
+
+## 11. Higher Pfaffian and septic concentration through dimension twenty-seven
+
+Generic GCW and the exact fixed RC statement hold for $q=7$ and every $7\le N\le27$. The new dimensions are 26 and 27. The [complete assembly](../msg/septic-second-boundary-concentration.md), SHA-256 `e9e3a2cef37942e71ac8c3cf16ef387e6d5334749b2c7c86938d1251564b4026`, passed a [fresh full review](../msg/septic-second-boundary-review.md), resolving the frozen source's pending-acceptance language.
+
+The new certificate treats the alternating degree-nine matrix on 25 variables, whose vertices are nine-subsets and coefficient colors are seven-subsets. A 4809-color exhaustion prefix and a distinct-color ordinary matching tail retain 2,042,674 of its 2,042,975 vertices. The prescribed Pfaffian monomial occurs exactly once, with coefficient $\pm1$. The [independent replay](../msg/higher-critical-q7-review.md) checked all 116,906,790 complement partitions, the complete residual graph, all 968 tail pairs, and the exact 301 omissions. Odd-cycle determinant tails are not used for this alternating matrix.
+
+The incoming degree-two map has generic rank 300, witnessed directly by a sum of three disjoint seven-volume forms. On the common open, incoming boundaries and alternating parity force
+
+\[
+r_9(25,7)=2042674,\qquad h^9(25,7)=h^{16}(25,7)=1.
+\]
+
+This positive endpoint pair is allowed by its zero-index residue. The [reviewed higher-boundary criterion](../msg/septic-second-boundary-criterion-review.md) verifies every hypothesis of the imported rank-seven coefficient-action theorem: the preceding GCW24/25 lower gaps, a nonempty open of good line quotients, and a uniform degree-one quotient gap obtained by avoiding two-plane ideals. A generic actual six-form coefficient kills the one-dimensional endpoint in a one-variable cone. The resulting support is $[10,16]$ at dimension 26; a spectator gives $[10,17]$ at dimension 27. Full-space openness and Euler indices give the stated fixed RC conclusions.
+
+The next septic gap is dimension 28, where degree ten must vanish. This result does not control that degree or settle universal RC. The same reviewed criterion also supplies a conditional nonic threshold of at most 38 omitted vertices at $(N,p)=(29,10)$; no nonic minor is inferred from the septic certificate.
