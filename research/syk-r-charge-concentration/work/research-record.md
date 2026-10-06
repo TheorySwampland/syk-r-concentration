@@ -176,3 +176,9 @@ The preceding septic dimension-39 batch was committed as `4eba6c4`. This archive
 The cubic-septic product on eighteen variables passed independent integer reconstruction and exact modular replay, including all 55,080 coordinates of its incoming-kernel identity. The principal determinant is $13064$ modulo $65521$, and the kernel is exactly the eighteen-dimensional $\Psi X$. A separate complete assembly review accepts every auxiliary string, the lower product-kernel argument, and the nine-form choice uniform over all linear residual directions. This proves GCW/RC at $(9,43)$ with support $[17,26]$, becoming result 38.
 
 The preceding derivative and route archive was committed as `85c6b54`. Nonic coverage is now $9\le N\le31$ plus $33,35,37,39,41,43$. No prior certificate was replayed; the first even gap remains 32. A newly successful strong-septic dimension-17 torus trial and its possible even-gap applications remain under separate review.
+
+## 2026-10-06: exact block closure and bounded construction
+
+The complete primitive-block closure criterion and its two-block constructions passed fresh review. A second review accepts the corrected bounded lower-degree construction and the compact eight-auxiliary single-cubic witness. These form result 39. They retain the actual common coefficient space, all incoming boundaries, the conditional strong-seed premise, and the restricted scope of the common-factor and shared-line obstructions. The review corrected the length-one exception: its coefficient is a boundary and gives no common-factor obstruction.
+
+The nonic dimension-43 batch was committed as `00e096b`. This analytic batch changes no accepted concentration range and performs no rank computation or historical replay. The newer ten-auxiliary uniform construction and strong-septic applications remain separate ongoing work.

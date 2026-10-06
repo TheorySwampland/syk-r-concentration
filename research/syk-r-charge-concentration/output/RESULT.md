@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration results are **$q=7$ in dimensions 24, 26, 27, 29, 31, 33, 35, 37, 39** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41**. Together with the imported range, these give every $7\le N\le27$, plus $29,31,33,35,37,39$, for septics and every $9\le N\le31$, plus $33,35,37,39,41$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the new analytic extensions are results 27, 30–32, and 35–36. The next uncovered dimensions are respectively 28 and 32.
+The new concentration results are **$q=7$ in dimensions 24, 26, 27, 29, 31, 33, 35, 37, 39** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41, 43**. Together with the imported range, these give every $7\le N\le27$, plus $29,31,33,35,37,39$, for septics and every $9\le N\le31$, plus $33,35,37,39,41,43$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the new analytic extensions are results 27, 30–32, 35–36, and 38. The next uncovered dimensions are respectively 28 and 32.
 
 A separate new strong nonic seed at $N=21$ has an explicit rational construction and an independently verified determinant; see result 24. This strengthens the available seed data inside the established concentration range.
 
@@ -598,3 +598,18 @@ The [complete assembly](../msg/nonic-auxiliary-eighteen-progress.md), SHA-256 `1
 The [new actual cubic-septic product](../msg/cubic-septic-product-eighteen.md), SHA-256 `767760e88a0684fbe704f2f253df7eae798d23e2dc71a7b70f750ee02cd88785`, has rank $3042$ on the $3060$-dimensional quartic space, with kernel exactly $\Psi X$. Its [independent reconstruction and whole proof review](../msg/cubic-septic-product-eighteen-review.md) reproduce the incoming 18-minor $270$ and complementary principal 3042-minor $13064$ modulo $65521$, and verify the entire incoming-kernel identity over the integers. The generator was unread until that reconstruction succeeded.
 
 The quartic kernel determines the cubic product kernel. A projective incidence bound then supplies one nine-form removing every residual linear direction simultaneously; a second open condition removes the remaining scalar direction. The shorter strings have separate analytic witnesses. Their four nonempty opens intersect in the full actual tuple space, and the exact model and duality give the stated support. Only the new small product minor was replayed. Neither dimension 42 nor strongness of the odd output follows.
+
+## 39. Exact block closure and bounded lower-degree construction
+
+Under the strong full-depth premise of result 33, put $q=2h+3$, $e=\lceil s/2\rceil-h-1$, and $R_r=\mathbb C[t]/(t^r)$ with $|t|=2$. Ambient GCW is equivalent to
+
+\[
+H^a\left(R_r\otimes\Lambda X,\sum_{j<r}t^j\eta_{q-2j}\right)=0
+\quad(a<e+r-1,\ 1\le r\le h+1).
+\]
+
+The [complete closure source](../msg/one-quadratic-block-closure.md), SHA-256 `94dd658abacb344757b5e60fed7117e0562cfb506b1c6fb3f8220c94c38c54ec`, passed [fresh whole-source review](../msg/one-quadratic-block-closure-review.md). Each condition is open in the same actual coefficient space, so separately proved witnesses may be combined. Incoming boundaries remain part of the condition. A strong seed with a bottom $(q-3)$-form injection closes the first two blocks; a bounded symplectic construction gives another such witness. A common auxiliary line cannot repeat that repair for longer blocks, and a direct common odd factor of degree $q-2$ obstructs GCW once the total dimension reaches $3q-3$.
+
+For even $s=2k$, set $v=q-2r+2$ and $a=k-h+r-3$. The [bounded construction](../msg/bounded-primitive-block-injection.md), final SHA-256 `34a1901f58435e17dec06c052c5ab2f9ac1d789686c83ae33232bf1c68831226`, proves injection through degree $a$ for the actual differential $C_v(\lambda+t)^{r-1}$ when $0\le a<v$ and $k\le v+2$. The latter restriction is unnecessary when $a\le1$ or $r=1$; negative $a$ imposes no condition. Nonzero leading minors of a binomial Hankel matrix justify the elimination, using only scalar inverses and actual symplectic products. The [complete corrected review](../msg/bounded-primitive-block-injection-review.md) also accepts the [single-cubic companion](../msg/eight-auxiliary-single-cubic-corollary.md): one fixed cubic on eight variables gives $F=D+(L+\lambda)^h\Psi$ for every odd order, with support $[m+3,m+q+3]$.
+
+These prove uniform bounded constructions and precise limits, with strong-seed existence still assumed. For $q\ge5$ the longest common-factor block has a nonboundary cubic and fails beyond eight auxiliaries; the length-one case is explicitly excepted because its coefficient is a boundary. No new concentration range or unrestricted closure theorem follows from this result.
