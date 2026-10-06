@@ -2,7 +2,7 @@
 
 This research unit seeks a proof or a strict refutation of the full `conj:RC` in the [fixed statement](input/conjectures.baseline.tex), for every odd $q\ge3$ and every $N\ge q$. The [entry](ENTRY.md) governs the exploration. The universal conjecture remains unresolved.
 
-The [new accepted result](output/RESULT.md) extends septic concentration to every $7\le N\le27$, plus $29,31,33,35,37,39$, and nonic concentration to every $9\le N\le31$, plus $33,35,37,39,41,43$. The finite certificates have independent replay; each new analytic extension has a complete proof and independent review. The first remaining dimensions are 28 for septics and 32 for nonics.
+The [new accepted result](output/RESULT.md) extends septic concentration to every $7\le N\le27$, plus $29,31,33,35,37,39,41$, and nonic concentration to every $9\le N\le31$, plus $33,35,37,39,41,43$. The finite certificates have independent replay; each new analytic extension has a complete proof and independent review. The first remaining dimensions are 28 for septics and 32 for nonics.
 
 The [rational strong nonic seed](msg/casimir-strong-nonic-seed.md) at $N=21$ has passed [independent proof review and determinant replay](msg/nonic-casimir-review.md). It completes the strong alphabet used by an [exact one-quadratic cohomology model](msg/nonic-seed-bridge.md) and the new analytic extensions. A [uniform eight-variable theorem](msg/odd-q-eight-auxiliary-extension.md) applies whenever the stated old quadratic-power injections are available.
 

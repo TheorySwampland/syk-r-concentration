@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "coefficients_compared": 734,
+  "blocks_compared": 31,
+  "ordered_row_and_column_bases_match": true,
+  "entries_compared": 591268,
+  "all_array_hashes_match": true,
+  "all_nonzero_determinants_match": true,
+  "source_bindings": {
+    "septic-strong17-torus.md": "05555622cbe3fb1a327da2eedf630874b1cc26ce070d99581be91e6d23ae9d52",
+    "septic-strong17-torus.py": "2760b927ef783083214734e15676030442a6d3abe8a81ac2ade771ae9519f171",
+    "septic-strong17-torus.json": "60536081129fb0da634d38a5e7fe9b191910c6e42de1e996e984e5cdd1ebedae"
+  },
+  "independent_output_sha256": "1c1c6fa4bf4cda0703c63b99bdd4cd7be3d464a9ab7937b539f7d9793da9d2f1",
+  "comparison_source_sha256": "c64f263249a385fe48c116d1f81001c9cd0a51550f8f840420b627e839f3af2e"
+}
