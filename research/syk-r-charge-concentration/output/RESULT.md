@@ -917,3 +917,38 @@ The reviewer froze a separate implementation before receiving the author's selec
 Oddness supplies the kernel line $\mathbb QC$, which is exactly the actual incoming image. A nonzero four-form has at least 21 independent vector products, so it cannot annihilate $C$ when the degree-five annihilator is one-dimensional. Wedge extension gives all lower injections. The certificate therefore establishes full cohomology vanishing through degree five, beyond the earlier singlet result.
 
 It supplies the actual degree-ten incoming rank 53129. The outgoing rank target 3215631 remains unproved; no degree-six-through-ten rank, strong25 seed, or new RC dimension follows from this package.
+
+## 54. Restriction and repair of the mixed bottom kernel
+
+Let $A=\mathbf k[t]/(t^r)\otimes\Lambda X$, $\dim X=s$, and let $D\in A^q$ have odd degree $q\ge3$. If $H_D^{<\ell}=0$, then for every $k$-plane $L\subset X$ and $j\le\ell+q-3$, wedge multiplication gives
+
+\[
+\det L\otimes H_{D\bmod L}^{j-k}
+\cong\bigcap_{v\in L}\ker(v:H_D^j\to H_D^{j+1}),
+\qquad H_{D\bmod L}^{<\ell-k}=0.
+\]
+
+The wedge inclusion in the next degree is also injective. The [complete restriction and repair source](../msg/multi-vector-restriction-and-cubic-twelve-repair.md), SHA-256 `b5c0c8568a19aeba047ca8da6c5906d1d4d4f86a84db2e438c4a04fe8c399214`, passed [fresh whole-source review](../msg/two-variable-kernel-fiber-and-restriction-review.md). The review binds the corrected field scope: the restriction theorem holds over every characteristic-zero field; geometric incidence is stated over an algebraically closed field, and the cubic application over $\mathbb C$. The iterated cone retains both incoming sources and its next-degree injection, so no extra restriction on $k$ is needed.
+
+Consequently every nonzero class in that degree range has vector-annihilator dimension at most $j$. For a bottom class, the full actual odd-coefficient evaluation satisfies
+
+\[
+\epsilon(a)=\operatorname{rank}(A^{q-2}\to H_D^{\ell+q-2},\ E\mapsto Ea)
+\ge\max\{0,s-\ell-q+3\}.
+\]
+
+Choose $q-3$ successive vectors with nonzero product and apply the vector bound to the resulting class. This uses pure exterior coefficients and does not assume injectivity of $t$. If two fixed actual primaries have common bottom kernel $K$ with
+
+\[
+\dim K\le s-\ell-q+3>0,
+\]
+
+a nonempty open of odd coefficients makes $E+\kappa$ injective on $K$, for the actual fixed secondary map $\kappa$. Each projective class gives an empty affine coefficient fiber or one of codimension at least the displayed bound. This provides a sufficient repair criterion after fixing the primary pair.
+
+At the good cubic twelve-variable block, the bound is seven. A strong cubic on eleven variables plus a spectator admits primaries $zv,zw$ whose common kernel is the degree-three cohomology on a nine-variable quotient. The published generic cubic-nine value is three, including subtraction of its incoming line. Full-space open intersection therefore gives a nonempty open of old tuples and primary pairs with common kernel at most three, and the repair criterion applies. A third independent vector $u$ can instead give an explicit repair: the common kernel becomes degree-two cohomology on an eight-variable quotient, which vanishes on an accepted open; the two secondary products vanish literally by $z^2=0$. The resulting support $[6,8]$ in fourteen variables was already accepted.
+
+The separate [primary-open source](../msg/two-variable-primary-open-incidence.md), SHA-256 `cfb3932349eaabe2e8bab549ccf2970bbd00f0fe48d5ead10095c0b02ae2df63`, passed its own [whole review](../msg/two-variable-primary-open-incidence-review.md). Restricting the primaries to be independent modulo their global action kernel removes every class whose corresponding kernel quotient has dimension below two. On the strong-eleven spectator, generic class evaluation is injective, and this restriction reduces the remaining class-locus bound from 242 to 89. Only the derivative subspace is established as a secondary gauge; the entire global primary kernel is not silently removed from that operation.
+
+Finally, the [componentwise fiber correction](../msg/two-variable-kernel-fiber-correction.md), SHA-256 `a191a8144643894ed14ab5849348e2248b19dd203a2b2e5df2b57c0fa945d6db`, passed the same complete joint review as the restriction theorem. A bad-image component with generic kernel dimension $h$ has a unique dominating incidence component, whose dimension is larger by $h-1$. This correction is valid after choosing a class stratum dense in that full component, not separately on arbitrary class strata. Actual cubic examples have generic bad-component kernel dimension one, so no blanket large-kernel premise follows from module cyclicity.
+
+These results replace the impossible unpruned universal test of result 51 with precise restricted and small-primary-kernel criteria. Uniform existence of the required primary pairs remains unproved. No new concentration dimension or generic counterexample follows from this batch.

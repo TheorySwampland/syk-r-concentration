@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Fifty-three result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, exact operator models, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Fifty-four result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, exact operator models, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -298,3 +298,9 @@ The individual extensions do not enlarge the accepted concentration range, and n
 The complete parameter-dimension source and fresh independent review establish that the unpruned criterion in result 51 cannot be a uniform proof: cubic twelve-variable bottom dimension 243 exceeds its absolute coefficient ceiling 144, and the dense relative-product correction is zero. Root read both complete files and updated the canonical scope. An actual successful extension on the same base illustrates why this is a limitation of the sufficient test. Coefficient-open pruning and accounting for full projective kernel fibers remain active refinements.
 
 Root also read the complete harmonic Lefschetz source and its fresh whole-source review. Its exact boundary-loss identity and lowering classification are archived in the side-route index, with the equivalent-to-vanishing limitation of the harmonic bound explicit. No new numerical calculation, concentration range, or generic counterexample follows. The preceding positive-example batch was committed as `3584f88`. The new primary-open application and the degree-ten proposal remain developing work outside this batch.
+
+## 2026-10-06: reviewed restriction and mixed repair
+
+The complete primary-open source passed its separate fresh review. The complete componentwise kernel-fiber correction and multivector restriction/repair source passed their joint fresh whole-source review; the latter binds the corrected algebraically closed field scope for incidence. Root read every final proof and report. Result 54 records the exact weighted restriction identity, quantitative odd-evaluation bound, fixed-secondary repair criterion, and the actual cubic twelve-variable application. No new concentration range is claimed. The preceding batch was committed as `09529b7`.
+
+Owner then requested completion of the current batch, saving and committing the completed results, confirmation that all subagents have stopped, and a goal pause. New research branches were stopped. The degree-ten author and independent verifier are finishing implementation-only handoffs; no physical degree-ten calculation was authorized or started. Unreviewed leads are preserved separately and are not premises of result 54.
