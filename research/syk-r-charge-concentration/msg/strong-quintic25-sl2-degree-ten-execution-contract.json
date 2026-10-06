@@ -1,0 +1,117 @@
+{
+  "status": "UNEXECUTED READY; current implementation batch complete and stopped",
+  "physical_generator_invoked": false,
+  "physical_degree_ten_data_constructed": false,
+  "owner_direction": "Archive current implementation preparation and stop; no physical run authorized.",
+  "source_sha256": {
+    "strong-quintic25-sl2-degree-ten-backend.hpp": "c12a5f64f41e1330bbd3e4973edfec25e4f46e3c13b12eae2665a756f9311cea",
+    "strong-quintic25-sl2-degree-ten-shake.hpp": "ecf1dfde5153ce982251a82f98e734ccc29bad162c6ffea7acc2a2b443338210",
+    "strong-quintic25-sl2-degree-ten-projector.hpp": "59e4d3eeb71953bb1d16fd9c736b4cd04705307fd113b3aad06452571f5d1936",
+    "strong-quintic25-sl2-degree-ten.cpp": "21199d5a909ff05e7bc41d453d903b1043f84814737d9431a02899b2afa5e8ac",
+    "strong-quintic25-sl2-degree-ten.py": "047a9159c06e6809d5ded787b4ea4d5f7ce827e94c284db687761ab7cf126166",
+    "strong-quintic25-sl2-degree-ten-execution-contract.md": "8417c37854f67be433880d4f0dc4ec5a4b9ebbec0c41e5d29dc58baa1b7f5e22",
+    "strong-quintic25-sl2-degree-ten-backend-synthetic.cpp": "0fe40e809a7d8cf93c18a30c9bbcecf72b7d2ce10adca9acfca80e9d300ca394",
+    "strong-quintic25-sl2-degree-ten-backend-synthetic-result.json": "0960262e350fa4e4f7dc77eca1728fccf4fe5617d5fe1e5b6037074155c1e892",
+    "strong-quintic25-sl2-degree-ten-shake-synthetic.cpp": "1f67371ddacb64232bd42853b97e6b6dd2a3a89b0202f83c691c4f3fe0b61e5d",
+    "strong-quintic25-sl2-degree-ten-shake-synthetic.json": "d3283a97a9f7f4176dad1e5913327432b078e1c04e0b73ce99b784c991b8e34f",
+    "strong-quintic25-sl2-degree-ten-projector-synthetic.cpp": "0ea1047d8304419010260a09d78a0624c915ed218d3fdb74fbfc306392a1e145",
+    "strong-quintic25-sl2-degree-ten-projector-synthetic.json": "721afe81f750a67b6ca72958eccec5e0059ef1437c88f3230cf2eee60fe33494"
+  },
+  "input_sha256": {
+    "strong-quintic25-sl2-character-count.json": "9a0e871369e1db43b130afd39e5c0e1b27277e736161801a08fbb26aa7327c99",
+    "strong-quintic25-sl2-product-plan.json": "990c33848cfd967e7e587c9f13a8f85ed77329dc4d456d7ab80e55cb63831b72",
+    "strong-quintic25-sl2-degree-five.md": "499a75b19cd469ad008893736a541db12c85bf33c38ccb12505bb59d90df7522",
+    "strong-quintic25-sl2-degree-five-review.md": "37f2b2c4c6e71e0d7bbc1d0fdb45555f882d224add1794b8d91c65638d41119d",
+    "strong-quintic25-sl2-degree-five-certificate.json": "1128ed7b7d6ea8f45a8bbc06c90209bf534580b98e75bce55c9c946ec4cc361c",
+    "strong-quintic25-sl2-degree-five-input.txt": "df908dbbdb6ca3d39f197d3b50985c032332632ac4b411d4fee0e675e317ce59",
+    "../input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25.md": "cb046634bcffec9632f2c784f90f41d6ed3b6dffdf61febfe2e49b5df3bddeb3",
+    "../input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25-fresh-review.md": "57a3088463706aece78556bcb6f8649045aaf34b110ded784874b40618f376c8"
+  },
+  "frozen_plan_sha256": {
+    "mdhash": "7ab3352b1a68a8a3e245fd773308e42b33ffa43cb9ea8eee3c46d1dd503b6ea3",
+    "jsonhash": "cbd0947c8e752f4792ac84b2354a8ec1e994dcd303cff0a4d3669631bdfc4549"
+  },
+  "build": {
+    "compiler": "/usr/bin/clang++",
+    "flags": [
+      "-O3",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-pthread"
+    ],
+    "binary_relative_from_msg": "../work/strong-quintic25-sl2-degree-ten-build/generator",
+    "build_record_relative_from_msg": "../work/strong-quintic25-sl2-degree-ten-build/build-record.json",
+    "binary_sha256": "0ea338116115cb86b48c4e65083e7cc53a58592ce396dc45df35bf626452da25",
+    "compiler_version": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+    "build_record_sha256": "77f01b934a49f88cc864031de8d0aabb26b0da33ebcfde0ff1cc7edf3e656246"
+  },
+  "validation": {
+    "strong-quintic25-sl2-degree-ten-backend-synthetic-result.json": {
+      "sha256": "0960262e350fa4e4f7dc77eca1728fccf4fe5617d5fe1e5b6037074155c1e892",
+      "status": "passed"
+    },
+    "strong-quintic25-sl2-degree-ten-shake-synthetic.json": {
+      "sha256": "d3283a97a9f7f4176dad1e5913327432b078e1c04e0b73ce99b784c991b8e34f",
+      "status": "passed_synthetic_only"
+    },
+    "strong-quintic25-sl2-degree-ten-projector-synthetic.json": {
+      "sha256": "721afe81f750a67b6ca72958eccec5e0059ef1437c88f3230cf2eee60fe33494",
+      "status": "passed_synthetic_only"
+    }
+  },
+  "execution_recipe": {
+    "prime": 65521,
+    "coefficient_tuple": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "candidate_recipe": "Exactly the unchanged dense SHAKE256 seed/encoding and n_j candidates in the frozen plans",
+    "processing_order": "75,73,72,...,0",
+    "projector_batch": 16,
+    "backend": "aarch64-neon-vfmaq-f64-4x8",
+    "workers": 4,
+    "memory_variant": "Full uint32 H/F plus full binary64 H/F; scalar int64 Gram conversion",
+    "stop": "First failed check or zero determinant; no retry, next-block candidates, alternative coefficient/seed/prime/degree, resume or automatic fallback"
+  },
+  "memory_bytes": {
+    "basis_masks": 6679364,
+    "mask_index": 134217728,
+    "operator_rows": 3268759,
+    "operator_row_size": 52,
+    "operators": 169975468,
+    "basis_total_payload": 310878640,
+    "batch16_chain_max": 106869824,
+    "two_accumulators_max": 9078016,
+    "archive_column_max": 283688,
+    "SHAKE_digest_max": 141844,
+    "backend_packing": 2097152,
+    "full_phase_peak_payload": 3285909608,
+    "projection_phase_peak_payload": 836782804,
+    "complete_binary_archive_bytes": 10306269172,
+    "excluded": "Small coefficient vectors, fixed stack objects, thread stacks, allocator overhead, stream/runtime buffers. Actual capacity/RSS records remain pending physical execution."
+  },
+  "operation_bound": {
+    "projector_including_EH_sparse_updates": 696680392850,
+    "sparse_F_updates": 296826218260,
+    "logical_Gram_MACs": 4579760435623,
+    "zero_padding_Gram_MACs": 11800757241,
+    "implemented_Gram_lane_MACs": 4591561192864,
+    "max_exact_binary64_dot": 304458954508800
+  },
+  "retained_witness": "All H residues, Gram upper triangles, masks, pivot transpositions/values, input/backend/source hashes. Rational lift P_j applied to canonical H proves the witness after full EH and physical Gram checks; seed compliance is separate.",
+  "pending": "No physical run. Root review/archival, any later explicit run authorization, then independent full physical certificate and whole-source review.",
+  "approval_status": {
+    "archival": "Ready; not implementation approval",
+    "source_and_contract_approval": "Pending root complete review",
+    "physical_execution_authorization": "Not granted; physical generator never invoked"
+  },
+  "build_artifact_policy": "Preserve build-record.json in Git. Root may move the disposable executable to system temp; this agent does not move it. Rebuild only with explicit --build-only, then refresh/freeze build-record and binary contract hashes and obtain root source/contract approval before any later physical execution. No automatic execution-mode rebuild."
+}

@@ -1,0 +1,67 @@
+{
+  "status": "passed_synthetic_only",
+  "scope": "Generic modular projector evaluated only on artificial direct sums of Sym^(2 ell), ell=0..6. No exterior tuple, physical seed/vector/operator/projector/Gram matrix/rank was constructed or run.",
+  "date": "2026-10-06",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "source_sha256": {
+    "strong-quintic25-sl2-degree-ten-projector.hpp": "59e4d3eeb71953bb1d16fd9c736b4cd04705307fd113b3aad06452571f5d1936",
+    "strong-quintic25-sl2-degree-ten-projector-synthetic.cpp": "0ea1047d8304419010260a09d78a0624c915ed218d3fdb74fbfc306392a1e145"
+  },
+  "build": [
+    {
+      "status": "passed_synthetic_only",
+      "abstract_direct_sums": 6,
+      "max_abstract_spin": 6,
+      "batch_min": 1,
+      "batch_max": 16,
+      "projection_calls": 1920,
+      "invalid_input_checks": 16,
+      "gather_maximum_sum": 15724800,
+      "small_row_bytes": 52,
+      "physical_data_constructed": false,
+      "flags": "-std=c++17 -O2 -Wall -Wextra -Wpedantic -Werror",
+      "compiled_without_warning": true,
+      "stderr_empty": true,
+      "sanitizer_diagnostics": null
+    },
+    {
+      "status": "passed_synthetic_only",
+      "abstract_direct_sums": 6,
+      "max_abstract_spin": 6,
+      "batch_min": 1,
+      "batch_max": 16,
+      "projection_calls": 1920,
+      "invalid_input_checks": 16,
+      "gather_maximum_sum": 15724800,
+      "small_row_bytes": 52,
+      "physical_data_constructed": false,
+      "flags": "-std=c++17 -O1 -g -Wall -Wextra -Wpedantic -Werror -fsanitize=address,undefined -fno-omit-frame-pointer",
+      "compiled_without_warning": true,
+      "stderr_empty": true,
+      "sanitizer_diagnostics": false
+    }
+  ],
+  "oracle": "For each abstract module label ell and target weight j, preserve its input coordinate if ell=j and set it to zero if ell>j. This oracle does not evaluate the projector recurrence.",
+  "module_action": "E v_t=(ell-t) v_(t+1); F v_(t+1)=(ell+t+1) v_t. Row order varies across weights.",
+  "coefficient_recurrence": "a_0=1; a_k=-a_(k-1)/(k*(2*j+k+1)) modulo65521; reject any nonunit denominator.",
+  "checks": [
+    "Independent highest-component oracle for all j=0..6 and batch=1..16",
+    "Idempotence",
+    "Annihilation of independently constructed F images",
+    "Full internal E H=0 check",
+    "Sparse and scalar update count equality",
+    "Workspace lower bound includes all upward vectors and two accumulators",
+    "Empty spaces, repeated summands, absent spin-j summands, and zero top spaces",
+    "Canonical residues 0, 1, 65520 and artificial pseudorandom values",
+    "Gather exact upper sum 10*24*65520=15724800 and empty gather row",
+    "Reject 16 malformed/nonunit/failed-EH cases"
+  ],
+  "counter_definition": {
+    "updates": "Actual sparse multiply-accumulates in upward chain, downward recurrence, and final E H check.",
+    "scalar_updates": "One per residue entry of a_k*u_k and each downward scalar combination, including k=0.",
+    "peak_workspace_bytes": "Actual owned heap payload from vector capacities: full upward chain, chain vector metadata, coefficient array, two accumulator arrays. Excludes allocator overhead, stack objects, and supplied operator/weight storage. Final E H check reuses spare accumulator."
+  },
+  "assumption": "Caller supplies actual sl2 operators. Shape, row bound, coefficient bound, input canonicality and E H=0 are checked; commutation relations and rational-lift provenance require the separate generator/source audit.",
+  "reproduction": "Compile strong-quintic25-sl2-degree-ten-projector-synthetic.cpp with either flags entry and run the resulting executable with no arguments."
+}

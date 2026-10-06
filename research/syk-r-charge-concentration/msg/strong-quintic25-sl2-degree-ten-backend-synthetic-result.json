@@ -1,0 +1,168 @@
+{
+  "status": "passed",
+  "scope": "synthetic implementation validation only; no physical degree-ten data generation or rank",
+  "created_utc": "2026-10-06T06:24:52.276741+00:00",
+  "compiler_path": "/usr/bin/clang++",
+  "source_sha256": {
+    "strong-quintic25-sl2-degree-ten-backend.hpp": "c12a5f64f41e1330bbd3e4973edfec25e4f46e3c13b12eae2665a756f9311cea",
+    "strong-quintic25-sl2-degree-ten-backend-synthetic.cpp": "0fe40e809a7d8cf93c18a30c9bbcecf72b7d2ce10adca9acfca80e9d300ca394"
+  },
+  "variant": {
+    "native": {
+      "compile_command": [
+        "/usr/bin/clang++",
+        "-O3",
+        "-std=c++20",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-pthread",
+        "-DP10_BACKEND_BUILD_FLAGS=\"-O3 -std=c++20 -fno-fast-math -ffp-contract=off -Wall -Wextra -Wpedantic -pthread\"",
+        "research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-ten-backend-synthetic.cpp",
+        "-o",
+        "/tmp/strong-quintic25-p10-backend-final-native"
+      ],
+      "compile_exit_code": 0,
+      "compile_stdout": "",
+      "compile_stderr": "",
+      "run_command": [
+        "/tmp/strong-quintic25-p10-backend-final-native"
+      ],
+      "run_exit_code": 0,
+      "run_stderr": "",
+      "result": {
+        "status": "passed",
+        "scope": "synthetic arrays only; no physical degree-ten data or rank",
+        "backend": "aarch64-neon-vfmaq-f64-4x8",
+        "architecture": "aarch64",
+        "compiler": "clang 21.0.0 (clang-2100.1.1.101)",
+        "build_flags": "-O3 -std=c++20 -fno-fast-math -ffp-contract=off -Wall -Wextra -Wpedantic -pthread",
+        "checked_case_count": 24,
+        "checked_entry_count": 532163,
+        "contract_rejection_count": 19,
+        "max_dot_exact_integer": 304458954508800,
+        "packing_scratch_bytes": 2097152,
+        "worker_count": 4,
+        "output_uint64_little_endian_fnv1a64": "1f3b185c5af3377b"
+      }
+    },
+    "portable": {
+      "compile_command": [
+        "/usr/bin/clang++",
+        "-O3",
+        "-std=c++20",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-pthread",
+        "-DP10_BACKEND_FORCE_PORTABLE",
+        "-DP10_BACKEND_BUILD_FLAGS=\"-O3 -std=c++20 -fno-fast-math -ffp-contract=off -Wall -Wextra -Wpedantic -pthread -DP10_BACKEND_FORCE_PORTABLE\"",
+        "research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-ten-backend-synthetic.cpp",
+        "-o",
+        "/tmp/strong-quintic25-p10-backend-final-portable"
+      ],
+      "compile_exit_code": 0,
+      "compile_stdout": "",
+      "compile_stderr": "",
+      "run_command": [
+        "/tmp/strong-quintic25-p10-backend-final-portable"
+      ],
+      "run_exit_code": 0,
+      "run_stderr": "",
+      "result": {
+        "status": "passed",
+        "scope": "synthetic arrays only; no physical degree-ten data or rank",
+        "backend": "portable-std-fma-binary64-4x8",
+        "architecture": "aarch64",
+        "compiler": "clang 21.0.0 (clang-2100.1.1.101)",
+        "build_flags": "-O3 -std=c++20 -fno-fast-math -ffp-contract=off -Wall -Wextra -Wpedantic -pthread -DP10_BACKEND_FORCE_PORTABLE",
+        "checked_case_count": 24,
+        "checked_entry_count": 532163,
+        "contract_rejection_count": 19,
+        "max_dot_exact_integer": 304458954508800,
+        "packing_scratch_bytes": 2097152,
+        "worker_count": 4,
+        "output_uint64_little_endian_fnv1a64": "1f3b185c5af3377b"
+      }
+    },
+    "sanitizer": {
+      "compile_command": [
+        "/usr/bin/clang++",
+        "-O1",
+        "-g",
+        "-std=c++20",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-Wall",
+        "-Wextra",
+        "-Wpedantic",
+        "-pthread",
+        "-fsanitize=address,undefined",
+        "-DP10_BACKEND_BUILD_FLAGS=\"-O1 -g -std=c++20 -fno-fast-math -ffp-contract=off -Wall -Wextra -Wpedantic -pthread -fsanitize=address,undefined\"",
+        "research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-ten-backend-synthetic.cpp",
+        "-o",
+        "/tmp/strong-quintic25-p10-backend-final-sanitizer"
+      ],
+      "compile_exit_code": 0,
+      "compile_stdout": "",
+      "compile_stderr": "",
+      "run_command": [
+        "/tmp/strong-quintic25-p10-backend-final-sanitizer"
+      ],
+      "run_exit_code": 0,
+      "run_stderr": "",
+      "result": {
+        "status": "passed",
+        "scope": "synthetic arrays only; no physical degree-ten data or rank",
+        "backend": "aarch64-neon-vfmaq-f64-4x8",
+        "architecture": "aarch64",
+        "compiler": "clang 21.0.0 (clang-2100.1.1.101)",
+        "build_flags": "-O1 -g -std=c++20 -fno-fast-math -ffp-contract=off -Wall -Wextra -Wpedantic -pthread -fsanitize=address,undefined",
+        "checked_case_count": 24,
+        "checked_entry_count": 532163,
+        "contract_rejection_count": 19,
+        "max_dot_exact_integer": 304458954508800,
+        "packing_scratch_bytes": 2097152,
+        "worker_count": 4,
+        "output_uint64_little_endian_fnv1a64": "1f3b185c5af3377b"
+      }
+    }
+  },
+  "assembly_audit": {
+    "command": [
+      "/usr/bin/clang++",
+      "-O3",
+      "-std=c++20",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-pthread",
+      "-S",
+      "research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-ten-backend-synthetic.cpp",
+      "-o",
+      "/tmp/strong-quintic25-p10-backend-final.s"
+    ],
+    "sha256": "70ce4aea2b498b119484f8909665a2f6860c277271d3d580ec1681913a6b4ac3",
+    "fmla_2d_instruction_occurrences": 32,
+    "fmls_instruction_occurrences": 0,
+    "kernel_observation": "Both emitted full/tail microkernel loops use sixteen fmla.2d instructions per contracted row, with no floating subtraction or accumulator spills inside the inspected loops. No packaged GEMM is called."
+  },
+  "fast_math_rejection": {
+    "command": [
+      "/usr/bin/clang++",
+      "-std=c++20",
+      "-ffast-math",
+      "-fsyntax-only",
+      "research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-ten-backend-synthetic.cpp"
+    ],
+    "exit_code": 1,
+    "expected_rejection": true,
+    "diagnostic_contains": "The exact binary64 backend forbids fast-math."
+  }
+}

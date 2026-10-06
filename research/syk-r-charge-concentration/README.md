@@ -2,6 +2,8 @@
 
 This research unit seeks a proof or a strict refutation of the full `conj:RC` in the [fixed statement](input/conjectures.baseline.tex), for every odd $q\ge3$ and every $N\ge q$. The [entry](ENTRY.md) governs the exploration. The universal conjecture remains unresolved.
 
+Work is paused at Owner's request after the 2026-10-06 batch. The [pause checkpoint](work/pause-checkpoint-20261006.md) records accepted coverage, the unexecuted degree-ten implementation, deferred leads, and the requirements for resumption.
+
 The [new accepted result](output/RESULT.md) extends septic concentration to every $7\le N\le39$, plus $41$, and nonic concentration to every $9\le N\le31$, plus $33,35,37,39,41,43$. The finite certificates have independent replay; each new analytic extension has a complete proof and independent review. The first remaining dimensions are 40 for septics and 32 for nonics.
 
 The [rational strong nonic seed](msg/casimir-strong-nonic-seed.md) at $N=21$ has passed [independent proof review and determinant replay](msg/nonic-casimir-review.md). It completes the strong alphabet used by an [exact one-quadratic cohomology model](msg/nonic-seed-bridge.md) and the new analytic extensions. Reviewed uniform constructions now use [eight](msg/odd-q-eight-auxiliary-extension.md), [ten](msg/odd-q-ten-auxiliary-extension.md), [twelve, fourteen, and sixteen](msg/odd-q-larger-auxiliary-extension.md), or [eighteen](msg/odd-q-eighteen-auxiliary-extension.md) auxiliary variables, under their stated strong-seed and quadratic-depth hypotheses.

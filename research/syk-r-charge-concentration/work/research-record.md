@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Fifty-four result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, exact operator models, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Fifty-four result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, exact operator models, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open. Work is paused at Owner's request after the current batch; the [pause checkpoint](pause-checkpoint-20261006.md) is the resumption entry. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -304,3 +304,9 @@ Root also read the complete harmonic Lefschetz source and its fresh whole-source
 The complete primary-open source passed its separate fresh review. The complete componentwise kernel-fiber correction and multivector restriction/repair source passed their joint fresh whole-source review; the latter binds the corrected algebraically closed field scope for incidence. Root read every final proof and report. Result 54 records the exact weighted restriction identity, quantitative odd-evaluation bound, fixed-secondary repair criterion, and the actual cubic twelve-variable application. No new concentration range is claimed. The preceding batch was committed as `09529b7`.
 
 Owner then requested completion of the current batch, saving and committing the completed results, confirmation that all subagents have stopped, and a goal pause. New research branches were stopped. The degree-ten author and independent verifier are finishing implementation-only handoffs; no physical degree-ten calculation was authorized or started. Unreviewed leads are preserved separately and are not premises of result 54.
+
+## 2026-10-06: completed batch and requested pause
+
+The accepted restriction/repair batch was committed as `ec4b6df`. Both degree-ten implementations are now frozen with their full plans, execution contract, build provenance, and synthetic checks. Root read both complete readiness handoffs and checked all 33 source/input/build hash bindings. Compilation and synthetic validation passed; neither physical degree-ten calculation was run. Root's full implementation approval remains pending. The build-only author executable was moved to system temporary storage, with its exact hash and location retained in the archive record.
+
+The [pause checkpoint](pause-checkpoint-20261006.md) records the unchanged accepted coverage, remaining finite gaps, exact unexecuted computational scope, and three unreviewed analytic handoffs. README and the route map now identify the pause. The final whole-tree check found no running subagent: all route leads finished, active descendants finished or were interrupted, and six stale unstarted records were explicitly interrupted despite retaining their old status labels. No matching research computation was running. Work stops at this boundary until Owner resumes the goal; the full conjecture remains unresolved.

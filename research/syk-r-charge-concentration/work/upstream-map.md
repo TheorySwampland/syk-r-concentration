@@ -2,6 +2,8 @@
 
 Date: 2026-10-06. Strategic synthesis of accepted input and this unit's reviewed progress, with no new proof claimed. The [canonical result](../output/RESULT.md) gives the current acceptance boundary; the [detailed mechanism map](../msg/upstream-map.md) preserves imported source links, formulas, and route exclusions.
 
+Work is paused at Owner's request. The [pause checkpoint](pause-checkpoint-20261006.md) identifies the saved implementation and deferred leads; descriptions of an active or live target below denote mathematical possibilities, not ongoing work.
+
 * The full goal is generic RC for every odd $q\ge3$ and every $N\ge q$. Generic means the full coefficient space. Special failures and zero-index endpoint obstructions are insufficient for refutation.
 * Accepted coverage is all cubics; quintics $5\le N\le37$ and $39,41,43,45,47,49,51$; septics $7\le N\le39$ and $41$; nonics $9\le N\le31$ and $33,35,37,39,41,43$; and all odd $q$ in $q\le N\le3q$. This unit newly supplies septic dimensions 24, 26 through 39, and 41 and nonic dimensions 28 through 31 and 33, 35, 37, 39, 41, 43. The old q9 top3 candidates and q5 N38 messages remain unaccepted; the new nonic proofs have separate complete evidence.
 * The uniform density theorem already handles every $p<q$. The first new universal obstruction is incoming boundary cohomology at $p=q,N=3q+1$. Existing quadratic descent starts from an uncontrolled allowed endpoint at $N=3q$; it does not prove the first step.
