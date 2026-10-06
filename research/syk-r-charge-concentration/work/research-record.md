@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Thirty-one result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, an exact one-operator model, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Thirty-two result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, an exact one-operator model, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -136,3 +136,9 @@ The uniform eight-variable theorem and its complete septic premise assembly also
 Result 28 records the reviewed exact support reduction to a smaller symplectic coefficient family. Its odd auxiliary case demands strongness rather than ordinary GCW. At nine auxiliary variables, two independent alternating blocks force at least $2{,}874{,}609$ off-window classes in the complete dimension-34 family. Determinantal closure extends this bound to every old pair and every permitted tuple. This family failure is not a counterexample to generic RC.
 
 The preceding exact-model batch was committed as `bf59b1c`; the stable invariant-family archive as `c99ae99`. The accepted coverage is now septics $7\le N\le27$ plus $29,31$, and nonics $9\le N\le31$ plus $33,35,37,39$. The first even gaps remain 28 and 32. Active work tests further septic extensions, a uniform support theorem, and controlled couplings of more than one old even operator; none is assumed by the results in this batch.
+
+## 2026-10-06: further septic extension
+
+The [complete septic ten-, twelve-, and fourteen-variable construction](../msg/septic-larger-auxiliary-extension.md) passed [fresh whole-source review](../msg/septic-larger-auxiliary-extension-review.md), becoming result 32. It proves new GCW and RC dimensions 33, 35, and 37 with respective support $[13,20]$, $[14,21]$, and $[15,22]$. Every length-three witness survives the required restriction, and independent shorter-string constructions supply the remaining injections. No numerical matrix or old certificate was replayed.
+
+The preceding analytic batch was committed as `a5001da`. The septic covered set is now $7\le N\le27$ together with $29,31,33,35,37$; dimension 28 remains the first gap. Nonic coverage and the unresolved universal objective are unchanged by this batch.

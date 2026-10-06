@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration results are **$q=7$ in dimensions 24, 26, 27, 29, and 31** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39**. Together with the imported range, these give every $7\le N\le27$, plus $29,31$, for septics and every $9\le N\le31$, plus $33,35,37,39$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the new analytic extensions are results 27, 30, and 31. The next uncovered dimensions are respectively 28 and 32.
+The new concentration results are **$q=7$ in dimensions 24, 26, 27, 29, 31, 33, 35, 37** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39**. Together with the imported range, these give every $7\le N\le27$, plus $29,31,33,35,37$, for septics and every $9\le N\le31$, plus $33,35,37,39$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the new analytic extensions are results 27 and 30–32. The next uncovered dimensions are respectively 28 and 32.
 
 A separate new strong nonic seed at $N=21$ has an explicit rational construction and an independently verified determinant; see result 24. This strengthens the available seed data inside the established concentration range.
 
@@ -482,3 +482,17 @@ This is GCW on dimension $2m+q+6$. An arbitrary $L^{h+1}\tau_1$ is harmless. The
 The [complete uniform theorem and application](../msg/odd-q-eight-auxiliary-extension.md), SHA-256 `917c3e5f4ca868c3142fbbc2ad2adccd1c0c549422bdaaf37d6e2b21a87684f4`, passed [fresh whole-source review](../msg/odd-q-eight-auxiliary-extension-review.md). Its five possible low string types are controlled by one actual tuple with $\Psi:\Lambda^2X\to\Lambda^5X$ injective, $\rho\notin\Psi\Lambda^2X$, $\rho:X\to\Lambda^6X$ injective, and $\sigma\ne0$. The exact model includes the pure auxiliary term when $h=2$.
 
 For septics, the independently strong dimension-23 open from result 10 intersects the inherited depth-two open from the accepted dimension-19 seed. Thus one actual pair has $L^2:H_D^9\hookrightarrow H_D^{13}$ and $L:H_D^{10}\hookrightarrow H_D^{12}$. The accepted six-variable theorem and the new eight-variable theorem give respectively support $[11,18]$ at dimension 29 and $[12,19]$ at dimension 31. Both prove new full-space generic GCW and RC. Dimensions 28 and 30 remain unresolved.
+
+## 32. Septic concentration in three further odd dimensions
+
+For a strong depth-two septic pair $(D,L)$ on dimension 23, there exist actual auxiliary tuples for $F=D+\sigma_7+L\rho_5+L^2\Psi_3$ giving
+
+| Auxiliary dimension | Total dimension | Cohomology support |
+| --- | --- | --- |
+| 10 | 33 | $[13,20]$ |
+| 12 | 35 | $[14,21]$ |
+| 14 | 37 | $[15,22]$ |
+
+The [complete proof](../msg/septic-larger-auxiliary-extension.md), SHA-256 `fa8207fb2507bb7454248130e443086ab2e60c1e2750bf3e26e60eddfdb51f1b`, passed [fresh whole-source review](../msg/septic-larger-auxiliary-extension-review.md). It checks every maximal map of the three possible string lengths and all lower offsets. The longest-string witnesses work with the nonic nine-form coefficient set to zero. The shorter strings have separate witnesses, including the simultaneous five-form conditions obtained from the symplectic map $\omega^2:\Lambda^5X\to\Lambda^9X$.
+
+Finite intersection of the three injectivity opens gives one actual tuple at each dimension. The exact model, absence of incoming maps in the relevant model degrees, and exterior duality give the displayed windows. These prove full-space generic GCW and fixed RC at $(7,33),(7,35),(7,37)$ without new numerical rank computations. The odd outputs are not asserted strong, and the intervening even dimensions remain open.
