@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Thirty-five result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, an exact one-operator model, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Thirty-six result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, an exact one-operator model, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -156,3 +156,9 @@ The larger septic extension was committed as `6b0197f`. This uniform-model batch
 The actual cubic-septic product on sixteen variables passed independent integer reconstruction and modular Pfaffian replay. Its cubic pairing has the exact maximal rank $558$ of $560$, certified by determinant $52258$ modulo $65521$. A separate complete assembly review accepts every auxiliary string map, both nine-form repairs, the common coefficient open, and the actual cohomology conclusion. This proves GCW/RC at $(9,41)$ with support $[16,25]$, becoming result 35. Only the new small minor was replayed; no old certificate or full auxiliary matrix was used.
 
 The uniform-model batch was committed as `4405b83`. This batch adds the isolated nonic dimension 41. The neighboring even dimensions and the full conjecture remain unresolved.
+
+## 2026-10-06: septic dimension thirty-nine
+
+The complete septic sixteen-variable extension passed fresh whole-source review, becoming result 36. It reuses the accepted product certificate without replay. Generic good hyperplane quotients give a principal-image reconstruction condition that supplies a quintic perturbation with nonzero relative-cokernel action. This removes the one remaining longest-string kernel; the other strings have separate analytic witnesses. The resulting actual form has support $[16,23]$ on dimension 39, proving full-space generic GCW/RC there.
+
+The preceding nonic dimension-41 batch was committed as `40e3a80`. Septic coverage is now $7\le N\le27$ plus $29,31,33,35,37,39$. No even gap or universal conclusion is inferred.

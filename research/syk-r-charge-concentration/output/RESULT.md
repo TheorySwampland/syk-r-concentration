@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration results are **$q=7$ in dimensions 24, 26, 27, 29, 31, 33, 35, 37** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41**. Together with the imported range, these give every $7\le N\le27$, plus $29,31,33,35,37$, for septics and every $9\le N\le31$, plus $33,35,37,39,41$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the new analytic extensions are results 27, 30–32, and 35. The next uncovered dimensions are respectively 28 and 32.
+The new concentration results are **$q=7$ in dimensions 24, 26, 27, 29, 31, 33, 35, 37, 39** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41**. Together with the imported range, these give every $7\le N\le27$, plus $29,31,33,35,37,39$, for septics and every $9\le N\le31$, plus $33,35,37,39,41$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the new analytic extensions are results 27, 30–32, and 35–36. The next uncovered dimensions are respectively 28 and 32.
 
 A separate new strong nonic seed at $N=21$ has an explicit rational construction and an independently verified determinant; see result 24. This strengthens the available seed data inside the established concentration range.
 
@@ -553,3 +553,18 @@ This proves full-space generic GCW and fixed RC at $(9,41)$. The [complete assem
 The new finite premise is an actual cubic-septic product whose alternating pairing on $\Lambda^3\mathbb C^{16}$ has rank $558$ out of $560$. A cubic radical vector forces corank at least two, so this rank is exact and maximal. The [integer construction](../msg/cubic-septic-product-sixteen.md), SHA-256 `78779b9a61d4c732d5f9814d0af4f81ab53c552328a6fd7a59412a167bc6bb53`, passed [independent reconstruction and whole proof review](../msg/cubic-septic-product-sixteen-review.md). The verifier formed every actual product coefficient without reading or running the generator, then obtained Pfaffian $58540$ and determinant $52258$ modulo $65521$ for the specified principal $558$-minor.
 
 That corank-two condition implies injection of the product on quadratic inputs. The actual nine-form coefficient removes both the remaining longest-string kernel direction and its new scalar input. A separate quintic-nine-form product gives the length-three injection; the other two lengths use analytic exterior injections. Their four opens intersect in one actual tuple, and the exact model and duality give the stated window. No full auxiliary or physical nonic matrix was constructed. This adds only dimension 41; dimension 40 and strongness of the output are not proved.
+
+## 36. Septic concentration at dimension thirty-nine
+
+The strong depth-two septic pair on dimension 23 admits actual coefficients on a sixteen-space for which
+
+\[
+F=D+\sigma_7+L\rho_5+L^2\Psi_3,
+\qquad \operatorname{supp}H_F\subseteq[16,23].
+\]
+
+The [complete assembly](../msg/septic-sixteen-auxiliary-extension.md), SHA-256 `ca1bbe51ca81d774ea70cb90ef31e9e3e02f7be71071c1fc3938ae079018946d`, passed [fresh whole-source review](../msg/septic-sixteen-auxiliary-extension-review.md), proving full-space generic GCW and fixed RC at $(7,39)$.
+
+The product from result 35 and cubic exactness leave exactly one kernel direction when the quintic coefficient is zero. An actual quintic removes it: the accepted strong septic theorem on fifteen variables supplies generic good line quotients, and principal-image reconstruction proves that the residual six-form has a quintic product outside the old image. This is a nonzero action from the kernel to the cokernel, so a first-order maximal minor is nonzero. The length-two map has a separate witness using the accepted strong fifteen-variable seed and its quadratic depth. The three injectivity opens then intersect.
+
+The same already reviewed product certificate is reused without replay. All new repairs and the physical assembly are analytic. This result adds only dimension 39; the first septic gap remains 28, and strongness of the output is not claimed.
