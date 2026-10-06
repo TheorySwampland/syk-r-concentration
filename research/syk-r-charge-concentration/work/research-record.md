@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Twenty result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, exact Veronese formulations, uniform graph coverage with a cancellation barrier, geometric restrictions on possible obstructions, and exact limits of symmetric construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Twenty-three result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, exact Veronese formulations, uniform graph coverage with a cancellation barrier, geometric restrictions on possible obstructions, and exact limits of symmetric construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -102,3 +102,11 @@ The [uniform determinant review](../msg/uniform-determinant-progress-review.md) 
 A separate [trilinear review](../msg/trilinear-kernel-review.md) verifies uniform large square-zero subspaces with lower-regular members, and failure of the direct higher-degree $E_8$-style Jacobi identity. The subspaces are proper parts of non-maximal full annihilators; they refute weakened premises, not the actual generic kernel target. Their sources are retained in the side-route index with the literature applicability boundaries.
 
 The conormal diagnostics were committed as `08b3ed4`. This next batch records the complete reviewed structural arguments. It changes no concentration range and repeats no accepted exhaustive certificate.
+
+## 2026-10-06: row presentation and global consistency
+
+The exact first-row extraction passed [fresh whole-source review](../msg/row-boundary-review.md). It supplies explicit trace relations, a four-term presentation, and a genuine differential graded module structure. The adapted filling is a normalized coboundary; its weighted Laplacian has precisely the unknown homology as kernel. The proof therefore does not turn a bounded chain presentation into an unsupported vanishing claim. This is result 21.
+
+Two separately reviewed global statements are results 22 and 23. The formal even-dimensional RC profile admits an actual exterior square-zero boundary ideal, its annihilator quotient, and a compatible self-dual linear differential. The image remains nonprincipal, so the decisive creation-operator identity is absent. A separate Jacobian-socle calculation identifies its exact surplus over principal cohomology and proves that this surplus is generically off-window when $N>3q$. Both sharpen the remaining problem without resolving it. The [global synthesis](../msg/global-structure-progress.md) retains the literature audit and exact continuation statements.
+
+The preceding structural batch was committed as `5cacde2`. This batch records the reviewed row and global arguments. A separate rational $\mathrm{SL}_2$-invariant candidate for the missing strong nonic seed at $N=21$ has passed its initial modular test and is undergoing a fresh independent proof audit and replay. It is not yet an accepted result here.

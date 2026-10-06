@@ -297,3 +297,37 @@ Its existence does not assume maximal outgoing rank: the incoming rank-drop locu
 The [complete synthesis](../msg/uniform-determinant-progress.md), SHA-256 `b9338d6c22451df7ba50e4ad26da050bd958b89a2ef7488d2b8a012bc433c138`, passed [fresh full review](../msg/uniform-determinant-progress-review.md). It identifies the determinant after three disjoint color exhaustions as an exact coefficient of $\Delta_q$, equivalently a first-order wedge map on three-volume cohomology. It also proves a sufficient shared-color weight criterion: a spanning doubled-edge/odd-cycle cover selected by strict vertex-potential inequalities has coefficient $\pm2^c$, even with repeated colors.
 
 No uniform feasible weighting or nonzero coefficient is constructed. Reviewed odd-crown cancellations constrain that search, while one- and two-pairing constructions have separate kernel obstructions. The [full two-form pencil argument](../msg/uniform-twoform-pencil-obstruction.md) and its [independent review](../msg/uniform-twoform-pencil-review.md) prove $h_C^{q+1}\ge2^q$ for their entire mixed-power family, including degenerate pencils. Those are allowed endpoint classes in a restricted family, not a generic RC counterexample. The polynomial's uniform nonvanishing remains open.
+
+## 21. An exact chain presentation of the first-row obstruction
+
+Fix $r=3q+1$, $d\ge1$, $n=qd+2q+1$, and split the matching labels into $R\sqcup T$ with $|R|=r$. The exact functor
+
+\[
+Q_r(H)=H^{\mathfrak S_R}\Big/\sum_{t\in T}H^{\mathfrak S_{R\cup\{t\}}}
+\]
+
+retains precisely the irreducible constituents with first row $r$, replacing each by its tail representation. Applied to matching chains, it gives explicit orbit tuples and trace relations for the remaining obstruction in result 15. Straightening gives spanning tuples with total special-label counts $0,q,2q,3q$ in four consecutive chain degrees. This is a presentation of the physical residue chain, with the desired homology in its second term from the bottom.
+
+The [complete source](../msg/row-boundary-progress.md), SHA-256 `a658a4199bbfe39cc0c6dcb3b6b3ddaf376f8e73cd36bd1c4f606b72cfec4f65`, and both supporting reports passed [fresh whole-source review](../msg/row-boundary-review.md). The construction has an actual differential graded module structure and bounded chain generators. An explicit excess-one comparison has nonzero bounded-width homology in every coefficient degree, so the bound on chain generators does not imply the needed homology vanishing.
+
+The adapted pure-block filling descends as a normalized matching coboundary. Its anticommutator is a positively weighted Laplacian whose kernel is exactly the unresolved homology; its invertibility is not proved. No coefficient-degree vanishing beyond $d\le q+2$, and no new RC case, follows from this presentation.
+
+## 22. Simultaneous exterior realization of the formal profile
+
+For every odd $q\ge3$ and even $N\ge q$, the formal RC profile is realized by an ordinary exterior monomial ideal $L$ with $L^2=0$ and its actual annihilator quotient $\operatorname{Ann}(L)/L$. This quotient has the prescribed dimensions, the actual exterior-module action, and the perfect pairing induced by top wedge. On the same exterior vector space there is a degree-$q$ square-zero linear map with image $L$, kernel $\operatorname{Ann}(L)$, and the adjoint sign of principal multiplication.
+
+The [complete realization](../msg/square-zero-lex-hilbert-realization.md), SHA-256 `34692107694b1ca1c9adad9adbbc25cfa6d2be869b81273f055b809181bb1ce7`, passed [fresh full review](../msg/square-zero-lex-hilbert-realization-review.md). Its [quotient prerequisite](../msg/quantum-exterior-hilbert-realization.md) and [separate review](../msg/quantum-exterior-hilbert-realization-review.md) transfer the Hilbert function of a quantum principal right ideal to an ordinary monomial ideal. Lexification and complementary rank symmetry then give square-zero multiplication and the annihilator quotient.
+
+For $N\ge q+3$, this monomial ideal has one degree-$q$ generator and exactly $q$ additional degree-$(q+1)$ generators. It is nonprincipal. The constructed differential therefore cannot anticommute with every linear wedge operator, an identity that would force multiplication by its value on $1$. The theorem establishes compatibility of the formal profile with all the stated structures, while leaving ordinary principality unresolved. It proves no RC case and does not rule out restrictions specific to principal ideals.
+
+## 23. The exact surplus of the Jacobian socle
+
+For a nonzero odd form $C$, write $I=\operatorname{Ann}(C)$, $J=(\iota_fC:f\in V^*)$, $H=I/(C)$, and $Q=0:_{E/(C)}J$. Contraction makes $JH=0$, so $H\subseteq Q$. Frobenius duality gives a perfect pairing
+
+\[
+(Q/H)^p\ \times\ ((C)/(JI))^{N-p}\longrightarrow\mathbb C.
+\]
+
+Consequently $Q=H$ holds exactly when $C$ has a linear factor. If it has no linear factor, then $\dim(Q/H)^{N-q}=1$. Such forms constitute a nonempty full coefficient open for $N\ge2q$. At $N>3q$, this surplus lies strictly outside the GCW window, so central support of the whole Jacobian socle is false generically and cannot replace the desired statement about $H$.
+
+The [complete algebraic report](../msg/bgg-global-structure.md), SHA-256 `82c67804604e76d2de27ade5ec5123c35282b50bbd524cd18e50746a6a7e2021`, passed [independent full review of its direct claims](../msg/bgg-global-structure-review.md). It also gives a generic cubic example where a second derivative acts nontrivially on cohomology. Neither observation refutes RC. Generic lower-degree vanishing of $Q$ remains a sufficient but unproved stronger target.
