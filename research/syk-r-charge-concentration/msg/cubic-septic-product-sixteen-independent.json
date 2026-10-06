@@ -1,0 +1,48 @@
+{
+  "alternating_checked": true,
+  "coefficient_array_equality": true,
+  "determinant_mod_prime": 52258,
+  "elapsed_seconds": 3.722,
+  "generator_imported_or_executed": false,
+  "independent_literal_sign_checks": 80080,
+  "integer_cubic_kernel_checked": true,
+  "matrix_dimension": 560,
+  "matrix_integer_sha256": "154c4d165ce8385c2feef7de03c25fc26bf2d464b63f060301656cf617dad74b",
+  "method": "independent integer wedge reconstruction and modular Pfaffian elimination",
+  "nonzero_psi": 477,
+  "nonzero_sigma": 9830,
+  "omitted_basis": [
+    [
+      12,
+      14,
+      15
+    ],
+    [
+      13,
+      14,
+      15
+    ]
+  ],
+  "pfaffian_mod_prime": 58540,
+  "pfaffian_pivots": 279,
+  "prime": 65521,
+  "prime_trial_division_checked": true,
+  "principal_minor_indices": [
+    0,
+    557
+  ],
+  "principal_minor_size": 558,
+  "product_coefficient_sha256": "a8e0a4c840a762ec86c41980518b116860df823f157565713b9a61774cca7eff",
+  "product_partition_summands": 960960,
+  "product_support": 7927,
+  "rational_rank": 558,
+  "rational_rank_lower_bound": 558,
+  "source_sha256": {
+    "cubic-septic-product-sixteen.json": "07d1b4d93a1ff9d0f6e0972d5ce86e4cfaa4fd3600941926aa08ee7223304bb3",
+    "cubic-septic-product-sixteen.md": "78779b9a61d4c732d5f9814d0af4f81ab53c552328a6fd7a59412a167bc6bb53",
+    "cubic-septic-product-sixteen.py": "9c4ccea6197e23850714083c388c57f59a6fef2ec4c1588119df931739d2161b"
+  },
+  "status": "PASS",
+  "universal_alternating_rank_upper_bound": 558,
+  "verifier_sha256": "cb026823d711a7928443bd5f6fa50c96f217a3bd9bcc865d751c6945af714939"
+}

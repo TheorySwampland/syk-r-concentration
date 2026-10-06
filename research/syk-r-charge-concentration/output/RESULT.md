@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration results are **$q=7$ in dimensions 24, 26, 27, 29, 31, 33, 35, 37** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39**. Together with the imported range, these give every $7\le N\le27$, plus $29,31,33,35,37$, for septics and every $9\le N\le31$, plus $33,35,37,39$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the new analytic extensions are results 27 and 30–32. The next uncovered dimensions are respectively 28 and 32.
+The new concentration results are **$q=7$ in dimensions 24, 26, 27, 29, 31, 33, 35, 37** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41**. Together with the imported range, these give every $7\le N\le27$, plus $29,31,33,35,37$, for septics and every $9\le N\le31$, plus $33,35,37,39,41$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the new analytic extensions are results 27, 30–32, and 35. The next uncovered dimensions are respectively 28 and 32.
 
 A separate new strong nonic seed at $N=21$ has an explicit rational construction and an independently verified determinant; see result 24. This strengthens the available seed data inside the established concentration range.
 
@@ -538,3 +538,18 @@ T^{a-1-i}U^{b-1-j}\kappa T^iU^j.
 The order matters. Actual exterior multiplication can have a nonzero class: $D=abc$, $L=ab$, $K=ac$ act trivially on old cohomology, but $D+xL+yK$ has Hilbert polynomial $t+9t^2+9t^3+t^4$, compared with $3t+9t^2+9t^3+3t^4$ for the primary model. A volume-form construction gives intrinsic rank-two nonformality for every odd $q\ge3$.
 
 High powers of two actual quadratics permit secondary actions in the degrees relevant to the nonic dimension-32 and septic dimension-28 gaps. No useful nonzero component, sufficient rank, or actual simultaneous choice for either application has yet been established. This theorem changes no accepted RC range.
+
+## 35. Nonic concentration at dimension forty-one
+
+On a sixteen-dimensional auxiliary space, there are actual coefficients such that the strong depth-three nonic pair of result 26 extends to
+
+\[
+F=D+\tau_9+L\sigma_7+L^2\rho_5+L^3\Psi_3,
+\qquad \operatorname{supp}H_F\subseteq[16,25].
+\]
+
+This proves full-space generic GCW and fixed RC at $(9,41)$. The [complete assembly](../msg/nonic-auxiliary-sixteen-progress.md), SHA-256 `eb84d30838df1223a8ec1e510d28169315fc2e2f6fc697309c3f49a7ef5cd12e`, passed [fresh whole-source review](../msg/nonic-auxiliary-sixteen-review.md).
+
+The new finite premise is an actual cubic-septic product whose alternating pairing on $\Lambda^3\mathbb C^{16}$ has rank $558$ out of $560$. A cubic radical vector forces corank at least two, so this rank is exact and maximal. The [integer construction](../msg/cubic-septic-product-sixteen.md), SHA-256 `78779b9a61d4c732d5f9814d0af4f81ab53c552328a6fd7a59412a167bc6bb53`, passed [independent reconstruction and whole proof review](../msg/cubic-septic-product-sixteen-review.md). The verifier formed every actual product coefficient without reading or running the generator, then obtained Pfaffian $58540$ and determinant $52258$ modulo $65521$ for the specified principal $558$-minor.
+
+That corank-two condition implies injection of the product on quadratic inputs. The actual nine-form coefficient removes both the remaining longest-string kernel direction and its new scalar input. A separate quintic-nine-form product gives the length-three injection; the other two lengths use analytic exterior injections. Their four opens intersect in one actual tuple, and the exact model and duality give the stated window. No full auxiliary or physical nonic matrix was constructed. This adds only dimension 41; dimension 40 and strongness of the output are not proved.

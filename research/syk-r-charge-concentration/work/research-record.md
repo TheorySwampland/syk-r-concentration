@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Thirty-four result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, an exact one-operator model, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Thirty-five result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, an exact one-operator model, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -150,3 +150,9 @@ Two complete uniform theorems passed separate fresh reviews. Result 33 proves st
 Result 34 gives an exact model for two commuting quadratics through one intrinsic secondary extension class and an explicit free Koszul construction. The actual cubic counterexample and its uniform odd-volume extension prove that the class cannot be dropped. The polynomial-coupling and mixed-power formulas preserve the physical grading and actual operators. Their degree compatibility with the even gaps is established; the needed actual ranks are not. No earlier certificate or numerical rank was replayed in either review.
 
 The larger septic extension was committed as `6b0197f`. This uniform-model batch changes no concentration range. A new small product certificate and complete nonic dimension-41 assembly are being reviewed separately.
+
+## 2026-10-06: nonic dimension forty-one
+
+The actual cubic-septic product on sixteen variables passed independent integer reconstruction and modular Pfaffian replay. Its cubic pairing has the exact maximal rank $558$ of $560$, certified by determinant $52258$ modulo $65521$. A separate complete assembly review accepts every auxiliary string map, both nine-form repairs, the common coefficient open, and the actual cohomology conclusion. This proves GCW/RC at $(9,41)$ with support $[16,25]$, becoming result 35. Only the new small minor was replayed; no old certificate or full auxiliary matrix was used.
+
+The uniform-model batch was committed as `4405b83`. This batch adds the isolated nonic dimension 41. The neighboring even dimensions and the full conjecture remain unresolved.
