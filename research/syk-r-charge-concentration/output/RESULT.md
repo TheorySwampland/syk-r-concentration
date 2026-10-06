@@ -798,3 +798,36 @@ An unproved corank bound of at most 41 would let three further quadratics remove
 The separate [spin-two repair](../msg/strong-quintic25-spin-two-repair.md), SHA-256 `5ba7a8f55e8e572aaf2d64f1363b0dcf9465ea973461f2f9fa785606203cad36`, gives an explicit physical coefficient direction. On $V_6\oplus4V_1$, every invariant quintic has a protected spin-25 module of dimension 51 in actual $H^{10}$. A rational Casimir projection of the five zero-weight vectors produces a spin-two quintic whose restriction to that module is a nonzero multiple of $3J_z^2-650$, hence nonsingular. If an invariant baseline has exactly that defect and every lower vanishing, the perturbation is strong for generic parameter. A fixed quotient-sized minor has nonzero leading term of order 51, while the incoming image is allowed to move.
 
 Neither a nonsingular instance of the first pairing nor the required invariant baseline is supplied. These reviewed reductions add no strong25 seed or RC dimension; result 47 gives the downstream consequence should either missing premise be established.
+
+## 50. The relative Hamiltonian edge vanishes at an outside charge
+
+For every fixed odd $q\ge3$ and $N\ge2q+1$, there is a deterministic charge $p_N$ with $2p_N-N<-q$ such that the actual Gaussian Hamiltonian satisfies
+
+\[
+\mathbb E\frac{\lambda_{\min}(H_{N,p_N})}{\mu_{N,p_N}}
+\le\frac{2q(q+1)}{N+q+1},
+\]
+
+\[
+\Pr\!\left(\frac{\lambda_{\min}(H_{N,p_N})}{\mu_{N,p_N}}\ge\varepsilon\right)
+\le\min\left\{1,\exp\!\left(1-\frac{\varepsilon(N+q+1)}{4q(q+1)}\right)\right\}.
+\]
+
+Here $\mu_{N,p}=v[\binom pq+\binom{N-p}q]$ for independent circular complex Gaussian coefficients of variance $v>0$. The [complete edge source](../msg/hamiltonian-edge-gap-route.md), SHA-256 `601f7184e4d12625f393aee0dc77254f13e76ab886a32d84c9576d1db5109206`, passed [fresh whole-source review](../msg/hamiltonian-edge-gap-route-review.md).
+
+Take a core of dimension $M=N-q-1$, let $p_N$ be its least generic cohomology degree, and choose a measurable harmonic unit vector with every spectator empty. Nonzero residue indices ensure some core cohomology, and duality gives $p_N\le M/2$. The core Hamiltonian kills the trial state; only coefficients meeting the spectators contribute. Their exact conditional mean is $v[\binom{N-p_N}q-\binom{M-p_N}q]$. Its positive Gaussian coefficient Gram matrix gives the displayed exponential bound, and an $O_{q,a}(\log N/N)$ relative upper edge with probability at least $1-N^{-a}$. No concentration hypothesis locates or supplies this deterministic outside sequence.
+
+Under the separate hypothesis of generic GCW in core dimension $2p$, every prescribed $p\ge q$ with $N-2p>q$ also satisfies
+
+\[
+\mathbb E\frac{\lambda_{\min}(H_{N,p})}{\mu_{N,p}}
+\le d_{N,p}:=
+\frac{\binom{N-p}q-\binom pq}{\binom{N-p}q+\binom pq},
+\qquad
+\Pr\!\left(\frac{\lambda_{\min}}{\mu}\ge\varepsilon\right)
+\le\min\{1,e^{1-\varepsilon/(2d_{N,p})}\}.
+\]
+
+Padding a core harmonic state by occupied spectators retains the actual shared coefficients: incoming and outgoing active spectator-support groups are disjoint. For $p=N/2-d$ with fixed $d>q/2$, the expectation bound is $2qd/N+O_{q,d}(N^{-2})$. At fixed bulk filling below one half it instead approaches a positive function.
+
+Thus a positive constant relative lower gap simultaneously over the entire outside region has Gaussian probability tending to zero. This strengthens result 44 to the bottom eigenvalue itself. It does not exclude a positive absolute eigenvalue, a smaller degree-dependent relative gap, or exceptional deterministic coefficients. It proves neither cohomology nonvanishing outside the window nor a new RC case.
