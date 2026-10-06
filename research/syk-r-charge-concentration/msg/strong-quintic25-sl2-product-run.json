@@ -1,0 +1,48 @@
+{
+  "status": "completed",
+  "plan_sha256": "990c33848cfd967e7e587c9f13a8f85ed77329dc4d456d7ab80e55cb63831b72",
+  "generator_sha256": "26183f7a22c2b1ed2beda0b0237ae4d68da4c6e83f1fa7ac3aab57a2072663c0",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "compile_command": [
+    "clang++",
+    "-O3",
+    "-std=c++20",
+    "-Wall",
+    "-Wextra",
+    "-pedantic",
+    "research/syk-r-charge-concentration/msg/strong-quintic25-sl2-product.cpp",
+    "-o",
+    "/tmp/strong-quintic25-sl2-product"
+  ],
+  "command": [
+    "/usr/bin/time",
+    "-l",
+    "/tmp/strong-quintic25-sl2-product",
+    "research/syk-r-charge-concentration/msg/strong-quintic25-sl2-product",
+    "26183f7a22c2b1ed2beda0b0237ae4d68da4c6e83f1fa7ac3aab57a2072663c0"
+  ],
+  "returncode": 0,
+  "observed_outer_elapsed_seconds": 1.3924579170998186,
+  "stdout": "both_product_maps_injective\nsource degree 4: raising rank 358, kernel 4, pivot determinant 40633, invariance 1\nsource degree 5: raising rank 1389, kernel 5, pivot determinant 39434, invariance 1\nproduct degree 9: rank 20, determinant 33099\nproduct degree 10: rank 10, determinant 6387\ninternal elapsed seconds 0.630315\n",
+  "time_stderr": "        1.38 real         0.60 user         0.01 sys\n            21184512  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                1446  page reclaims\n                   1  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   2  voluntary context switches\n                 529  involuntary context switches\n          8276592856  instructions retired\n          1974918567  cycles elapsed\n            20742480  peak memory footprint\n",
+  "memory_scope": "The /usr/bin/time -l maximum resident set size is the observed generator process RSS in bytes on macOS; it excludes the separate independent reconstruction. This is not the estimated product-slot count.",
+  "artifacts": {
+    "strong-quintic25-sl2-product.cpp": {
+      "bytes": 18546,
+      "sha256": "26183f7a22c2b1ed2beda0b0237ae4d68da4c6e83f1fa7ac3aab57a2072663c0"
+    },
+    "strong-quintic25-sl2-product-certificate.json": {
+      "bytes": 71268,
+      "sha256": "9ef5f8f0220365960e264abd7cf58ba6c46133a2c021ed412bfcfd777e5bb4f9"
+    },
+    "strong-quintic25-sl2-product-degree-nine.bin": {
+      "bytes": 1808280,
+      "sha256": "81d87f31b01a9229becdbe2f735a9dbbc8f77e4cdf0159cce8f3273b8672f1e2"
+    },
+    "strong-quintic25-sl2-product-degree-ten.bin": {
+      "bytes": 1418440,
+      "sha256": "8a48b48996c1cefbf6a8aa48000d5fe3ef3712b86f3fa1677f3ab33f4ad256ea"
+    }
+  },
+  "rank_scope": "Exactly the authorized source chart/invariance gates and two deterministic product ranks, at prime65521. No coefficient search, other prime, or higher physical rank."
+}

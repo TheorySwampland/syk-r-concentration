@@ -867,3 +867,25 @@ The [complete mixed-incidence source](../msg/two-variable-mixed-incidence.md), S
 \]
 
 Thus a sufficient condition is that each joint projective class stratum have dimension strictly below this number. A corresponding varying-base criterion and an actual-cohomology tangent-product bound are proved. These retain the constrained secondary operation rather than treating it as an independent map. The required general stratum inequalities remain unproved, so this package supplies neither unrestricted induction nor a new RC dimension.
+
+## 52. Actual invariant products in the quintic25 family
+
+Let $V=\operatorname{Sym}^{24}\mathbb C^2$ and $A_p=(\Lambda^pV)^{SL_2}$. The actual exterior product maps
+
+\[
+A_5\otimes A_4\longrightarrow\Lambda^9V,
+\qquad\Lambda^2A_5\longrightarrow\Lambda^{10}V
+\]
+
+are injective, with ranks 20 and 10. Here $\dim A_4=4$ and $\dim A_5=5$. The [complete physical-product source](../msg/strong-quintic25-sl2-product.md), SHA-256 `53f9337062aa88274441779908a21c59f734fd26733c463a1ab8ea118abd3fcf`, passed [independent reconstruction and whole-source review](../msg/strong-quintic25-sl2-product-review.md).
+
+Before reading the author generator or output, the reviewer independently reconstructed both source raising charts, all 8418 normalized invariant coefficients, and all 1,613,360 entries of the two physical product maps. The source pivot determinants are 40633 and 39434 modulo 65521. They define actual rational kernel charts over $\mathbb Z_{(65521)}$. The product minors have nonzero determinants 33099 and 6387 in the same field, proving the characteristic-zero injections. Every coefficient, entry, selected row, and determinant agrees between the implementations.
+
+Consequently every nonzero invariant quintic $C\in A_5$ has no invariant quartic annihilator, and its invariant quintic annihilator is exactly $\mathbb CC$. The latter is the actual incoming degree-five boundary line, so
+
+\[
+(H_C^4)^{SL_2}=(H_C^5)^{SL_2}=0
+\qquad(C\ne0).
+\]
+
+The target degree ten in this computation belongs to the differential from degree five; it does not certify the critical outgoing degree-ten map. Nontrivial irreducible cohomology, full lower exactness, and strong25 remain unproved. The full character count and prospective larger construction costs are retained separately as preparation. Both authorized product calculations ran successfully; the review discloses an unused failure branch that would have stopped earlier than the frozen plan, without changing or rerunning the executed evidence.

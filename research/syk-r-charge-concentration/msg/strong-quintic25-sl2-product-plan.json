@@ -1,0 +1,100 @@
+{
+  "plan_version": 1,
+  "status_at_freeze": "prospective_only; physical generation and rank computation require subsequent explicit authorization",
+  "purpose": "Two deterministic low-degree invariant-product rank tests for the Sym^24(C^2) quintic family",
+  "scope": {
+    "representation": "V = Sym^24(C^2), dimension 25",
+    "coefficient_space": "A5 = (Lambda^5 V)^SL2, dimension 5",
+    "quartic_space": "A4 = (Lambda^4 V)^SL2, dimension 4",
+    "prime": 65521,
+    "physical_rank_tests": [
+      {"map": "A5 tensor A4 -> Lambda^9 V", "required_rank": 20},
+      {"map": "Lambda^2 A5 -> Lambda^10 V", "required_rank": 10}
+    ],
+    "forbidden_automatic_followup": [
+      "No random coefficients or candidate sweep",
+      "No second prime or automatic retry",
+      "No other physical differential degree or larger rank calculation",
+      "No earlier certificate replay",
+      "No modification of the frozen spin-two repair source or its review package"
+    ]
+  },
+  "physical_basis": {
+    "single_basis": "e_i = x^(24-i) y^i for i = 0,...,24",
+    "spin_weight": "12-i",
+    "raising": "E e_i = i e_(i-1), with E e_0 = 0",
+    "lowering": "F e_i = (24-i) e_(i+1), with F e_24 = 0",
+    "exterior_basis": "Increasing index tuples, ordered lexicographically",
+    "weight_zero_condition": "sum(indices) = 12p in exterior degree p",
+    "weight_one_condition": "sum(indices) = 12p-1 in exterior degree p",
+    "raising_on_wedge": "Apply the degree-zero derivation to each factor, discard repeated-index terms, sort the replacement tuple increasingly with its exterior sign, and collect exact integer coefficients."
+  },
+  "source_chart": [
+    {
+      "degree": 4,
+      "source_weight_zero_dimension": 362,
+      "target_weight_one_dimension": 358,
+      "required_raising_rank": 358,
+      "kernel_dimension": 4,
+      "dense_kernel_slots_upper": 1448
+    },
+    {
+      "degree": 5,
+      "source_weight_zero_dimension": 1394,
+      "target_weight_one_dimension": 1389,
+      "required_raising_rank": 1389,
+      "kernel_dimension": 5,
+      "dense_kernel_slots_upper": 6970
+    }
+  ],
+  "deterministic_chart_rule": {
+    "field": "F_65521",
+    "algorithm": "Scan columns left to right. For each next pivot, choose the first available row with nonzero entry, interchange it into the next pivot position, normalize it, and eliminate its column from the other rows in row order.",
+    "pivot_choice": "The resulting earliest independent pivot columns in the original ordered raising matrix",
+    "stop_on_bad_chart": "If either raising matrix fails its prescribed full row rank, stop. Do not select another prime or retry.",
+    "kernel_order": "Free columns in increasing order",
+    "kernel_normalization": "For each free column f, set its free coordinate to 1 and all other free coordinates to 0; pivot coordinates are -P^(-1) R[:,f], where P is the original raising matrix restricted to the selected pivot columns.",
+    "rational_lift": "The raising matrix is integer. A pivot determinant nonzero modulo 65521 defines P^(-1) over Z_(65521). Its normalized kernel chart is therefore an actual rational chart whose reduction is the computed one. Characteristic-zero raising kernels at weight zero are exactly the invariant subspaces and have the stated dimensions. Explicit large rational coefficients need not be expanded.",
+    "required_invariance_check": "Check raising and lowering annihilate all reduced kernel columns and retain the exact chart specification. A failed check stops the calculation.",
+    "basis_names": "C_0,...,C_4 for quintics and B_0,...,B_3 for quartics, in free-column order"
+  },
+  "product_rule": {
+    "wedge_sign": "For disjoint increasing tuples I and J, use (-1)^(number of pairs (i,j) in I x J with i>j), sort I union J increasingly, and collect coefficients modulo 65521. Intersecting supports contribute zero.",
+    "degree_nine_columns": "C_a wedge B_b, ordered lexicographically by (a,b), 0<=a<5 and 0<=b<4; exactly 20 columns",
+    "degree_nine_rows": "All increasing 9-tuples in lexicographic order with index sum 108; exactly 45207 rows",
+    "degree_ten_columns": "C_a wedge C_b, ordered lexicographically by (a,b), 0<=a<b<5; exactly 10 columns",
+    "degree_ten_rows": "All increasing 10-tuples in lexicographic order with index sum 120; exactly 70922 rows",
+    "target_chart": "Use raw physical weight-zero coordinates. Do not construct target highest-weight bases."
+  },
+  "cost_bound": {
+    "two_dense_source_raising_matrix_slots": 2065862,
+    "two_dense_source_raising_matrix_bytes_uint32": 8263448,
+    "degree_nine_raw_output_slots": 904140,
+    "degree_ten_raw_output_slots": 709220,
+    "total_raw_output_slots": 1613360,
+    "total_raw_output_bytes_uint32": 6453440,
+    "quintic_support_bound": 1394,
+    "quartic_support_bound": 362,
+    "naive_monomial_pair_checks_upper": 29524920,
+    "meaning": "Output storage and pre-filter monomial-pair counts only. These exclude basis-chart elimination workspace, coefficient heights, index storage, and product-rank workspace. No runtime or observed memory claim."
+  },
+  "rank_and_evidence": {
+    "rank_arithmetic": "Exact arithmetic modulo the single fixed prime 65521",
+    "execution_boundary": "If both source charts pass, compute and record the two prescribed product ranks. A deficiency in the first product does not authorize anything beyond the second already-prescribed product. Stop after these two ranks.",
+    "product_pivot_rule": "Scan raw target rows in the specified order and retain the earliest linearly independent rows of each product matrix.",
+    "success_witness": "If full column rank is attained, retain the selected 20 or 10 target row indices and the nonzero determinant of that square minor, together with source chart pivots and coefficient-basis definitions.",
+    "provenance": "Record this frozen plan's SHA-256, generator SHA-256, exact prime, all ordering conventions, chart pivot lists, product pivot row lists, modular determinant values, and final ranks.",
+    "fresh_check": "An independent reconstruction must rebuild the physical basis charts and wedge products from this recipe. It is separate from the spin-two repair review."
+  },
+  "conclusion_boundary": {
+    "full_rank_success": "The two rational product maps are injective, hence every nonzero invariant quintic C has no invariant quartic annihilator and has invariant degree-five annihilator exactly span(C). This proves only the singlet parts of H_C^4 and H_C^5 vanish, retaining the incoming line in degree five.",
+    "not_a_success_claim": [
+      "No full degree-four injectivity",
+      "No full degree-five exactness",
+      "No degree-ten maximal-rank result",
+      "No strong25 or new RC result"
+    ],
+    "failed_modular_rank": "Record the rank, finish only the other already-prescribed product rank if it has not yet been computed, and stop. A deficiency does not prove characteristic-zero rank deficiency or an obstruction to the invariant quintic family. Do not try another prime or enlarge the task.",
+    "even_true_product_kernel": "A characteristic-zero kernel of the 20-column tensor product map may contain no decomposable C tensor alpha; a kernel of the 10-column exterior-square map may contain no decomposable C wedge D. Such a kernel would defeat this sufficient all-family certificate without proving a fixed-C annihilator or failure of strong25."
+  }
+}

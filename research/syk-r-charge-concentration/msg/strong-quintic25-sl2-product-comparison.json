@@ -1,0 +1,42 @@
+{
+  "verdict": "PASS: all source coefficients and all product entries agree",
+  "comparison_source_sha256": "625be089a341119192ce257723b1849880c5d08049835af411e3d0eada4a2592",
+  "input_sha256": {
+    "strong-quintic25-sl2-product-plan.json": "990c33848cfd967e7e587c9f13a8f85ed77329dc4d456d7ab80e55cb63831b72",
+    "strong-quintic25-sl2-product.cpp": "26183f7a22c2b1ed2beda0b0237ae4d68da4c6e83f1fa7ac3aab57a2072663c0",
+    "strong-quintic25-sl2-product-certificate.json": "9ef5f8f0220365960e264abd7cf58ba6c46133a2c021ed412bfcfd777e5bb4f9",
+    "strong-quintic25-sl2-product-degree-nine.bin": "81d87f31b01a9229becdbe2f735a9dbbc8f77e4cdf0159cce8f3273b8672f1e2",
+    "strong-quintic25-sl2-product-degree-ten.bin": "8a48b48996c1cefbf6a8aa48000d5fe3ef3712b86f3fa1677f3ab33f4ad256ea",
+    "strong-quintic25-sl2-product-independent.py": "d7f87daf110b3f690222a6808430d08c8766e4f5f755fe8093caa0071567c84c",
+    "strong-quintic25-sl2-product-independent.json": "71cf22a3e060db018a6df98c0c2e494a5f5e2bf12f8b85c8b614fb8cfda9b3ff",
+    "strong-quintic25-sl2-product-independent.npz": "9918685793809112736a58d739176e7cdd820a28a760a897ae860f22eaf1f558"
+  },
+  "invariant_basis_coefficients_compared": 8418,
+  "product_entries_compared": 1613360,
+  "details": [
+    {
+      "source_degree": 4,
+      "basis_slots_matched": 1448,
+      "source_rows_and_all_pivots_and_determinants_matched": true
+    },
+    {
+      "source_degree": 5,
+      "basis_slots_matched": 6970,
+      "source_rows_and_all_pivots_and_determinants_matched": true
+    },
+    {
+      "product_degree": 9,
+      "every_entry_matched": 904140,
+      "all_selected_rows_minor_entries_and_determinant_matched": true,
+      "reported_monomial_pair_checks_matched": 9054474
+    },
+    {
+      "product_degree": 10,
+      "every_entry_matched": 709220,
+      "all_selected_rows_minor_entries_and_determinant_matched": true,
+      "reported_monomial_pair_checks_matched": 18205835
+    }
+  ],
+  "no_arithmetic_recomputation": "Only already-retained arrays, pivots, minors, and counts were compared; no rank rerun.",
+  "inactive_generator_branch_caveat": "Generator skips the second map after a first-map deficiency, contrary to the plan. Both maps actually succeeded and were executed, so the observed certificate does not use that branch."
+}
