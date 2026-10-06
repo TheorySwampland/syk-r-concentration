@@ -2,6 +2,8 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
+The new concentration result is **$q=9$ in dimensions 28 and 29**, giving every $9\le N\le29$ together with the imported short range. Its complete proof and independent certificate replay are recorded in result 6 below. The next uncovered nonic dimension is 30.
+
 ## 1. Linear universal cycle
 
 Let $V=\mathbb C^N$, let $q\ge1$ be odd, and let $0\le p<N-q$. If a complex-linear map $T:\Lambda^qV\to\Lambda^pV$ satisfies $C\wedge T(C)=0$ for every $C$, then
@@ -82,3 +84,13 @@ At $N=3q$, the alternating form $A_C(x,y)=[Cxy]_{\mathrm{top}}$ on $\Lambda^qV$ 
 Skew parity and the universal kernel give the matching upper bound on rank in both cases, so these endpoint multiplicities are exact. The quintic case supplies an alternative to an imported accepted endpoint result; the septic certificate establishes the stated exact endpoint. The reviewed scalar and vector covariant formulas express the same canonical rank problem but do not prove their nonvanishing uniformly.
 
 These two finite certificates alone add no RC dimension. The degree-$q$ endpoint at $N=3q$ has zero index, so a large endpoint there would not itself be a generic RC counterexample.
+
+## 6. Nonic concentration through dimension twenty-nine
+
+GCW and the exact fixed RC statement hold generically for $q=9$ and every $9\le N\le29$. Dimensions 28 and 29 are new relative to the imported accepted range. The [complete assembly](../msg/q9-first-boundary.md), SHA-256 `bbb2abf18562d78c6b2fd96fc28c35a7dadaa50dcd56cff9e058634e4d017052`, passed a [fresh full independent review](../msg/q9-first-boundary-review.md).
+
+The new finite input is a 21,600-color certificate for a principal Pfaffian minor of size 4,686,822 in the actual nine-form multiplication matrix on 27 variables. Every selected color is the same shared physical coupling wherever it occurs. Exhaustion forces exactly one matching with the certified coefficient monomial, whose coefficient is $\pm1$. The [independent verifier and report](../msg/critical-pfaffian-q9-review.md) checked all 525,096,000 candidate complement partitions, the 2,343,411 selected edges, and the exact three omitted vertices. It used no matrix-rank estimate and did not read the generator source.
+
+The resulting generic endpoint bound is $h_B^9\le2$. On the intersection with the accepted principal-image rank-$q$ open, every nonzero endpoint class has coefficient-action rank at least nine. Projective incidence then gives one actual eight-form $\eta$ acting injectively on the entire endpoint. The form $B+z\eta$ on 28 variables has cohomology supported in degrees $10,\ldots,18$. One free spectator gives support in degrees $10,\ldots,19$ on 29 variables. These are precisely the two closed GCW windows; openness in the full coefficient spaces and the exact indices give RC with its prescribed multiplicities.
+
+The endpoint at $(27,9)$ remains either zero or two; the certificate does not distinguish them. Generic degree-nine vanishing persists for all $N\ge28$, but the next moving-window requirement, degree ten at $N=30$, is not settled. Full universal RC remains open.

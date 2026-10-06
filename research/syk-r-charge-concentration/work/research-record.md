@@ -17,8 +17,22 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Two structural lemmas have been accepted into `output/`. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Six result entries have been accepted into `output/`, including a new concentration range at $q=9$. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
 The first natural batch, `cbe278b`, records the research orientation, source map, and reviewed linear-cycle theorem. Evolving concurrent work was kept outside that commit.
+
+The second batch, `288b27a`, records the reviewed polynomial-cycle theorem. The third, `c46949a`, records the reviewed Veronese bridge, construction limitations, and quintic/septic Pfaffian certificates.
+
+## 2026-10-06: new nonic range
+
+The independently replayed nonic certificate leaves three of the 4,686,825 critical basis vertices unmatched and proves $h^9(27,9)\le2$. The [full assembly review](../msg/q9-first-boundary-review.md) accepts the use of the imported rank-$q$ theorem, common generic open, coefficient incidence, actual cone, duality, spectator, and the frozen RC quantifiers. This proves GCW and RC at $N=28,29$, extending the nonic range to $9\le N\le29$.
+
+The stronger one-vertex-omission search did not succeed in its bounded trials. That does not prove a positive endpoint at $N=27$: zero and two remain possible. The first uncovered nonic dimension is now 30, requiring degree-ten vanishing.
+
+### Active continuation
+
+* A symmetric critical-matrix version is being tested first at the known quintic $(N,p)=(17,6)$, then at the septic $(N,p)=(23,8)$. A sufficiently large symmetric minor at the latter would supply a strong witness and address the currently missing septic dimension 24. Distinct-color odd-cycle tails need their own determinant argument; the skew Pfaffian proof cannot simply be reused.
+* The reviewed Veronese formulation identifies an exact Schur-width target. Low coefficient degrees are controlled by the existing matching-complex theorem; the needed higher-degree exclusion remains open.
+* The regular-kernel cone criterion and its semistable counterfamily analysis retain a separate nonconstructive route. They do not establish generic kernel regularity.

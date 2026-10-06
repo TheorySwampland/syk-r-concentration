@@ -2,6 +2,8 @@
 
 This research unit seeks a proof or a strict refutation of the full `conj:RC` in the [fixed statement](input/conjectures.baseline.tex), for every odd $q\ge3$ and every $N\ge q$. The [entry](ENTRY.md) governs the exploration. The universal conjecture remains unresolved.
 
+The [new accepted result](output/RESULT.md) extends $q=9$ concentration to every $9\le N\le29$. The new dimensions 28 and 29 have a complete proof, a compact symbolic certificate, and independent review and replay. The first remaining nonic dimension is 30.
+
 ## Orientation
 
 * [Input guide](input/README.md): provenance and the accepted boundary of the imported research.
@@ -10,7 +12,7 @@ This research unit seeks a proof or a strict refutation of the full `conj:RC` in
 * [Research record](work/research-record.md): current work, review status, and next action.
 * `msg/`: detailed exchanges and independent review reports.
 * `work/`: evolving derivations. A file's existence does not mean its result has passed review.
-* `output/`: accepted results from this exploration, when available.
+* [Accepted result](output/RESULT.md): reviewed conclusions from this exploration and their precise limits.
 
 ## Accepted input
 
