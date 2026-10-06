@@ -1,0 +1,360 @@
+{
+  "kind": "combinatorial_multiplicity_count_only",
+  "matrix_or_rank_trial_performed": false,
+  "script_sha256": "c3cfcd7f81383ded17ef0498c1cc1dddb81271b740c1cd7ad6bd4609b62e858d",
+  "records": [
+    {
+      "auxiliary_dimension": 13,
+      "torus_weights": [
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "zero_weight_coefficient_support_counts": {
+        "7": 94,
+        "5": 73,
+        "3": 18
+      },
+      "total_coefficient_support_count": 185,
+      "blocks": [
+        {
+          "string_length": 1,
+          "weighted_source_degree": 3,
+          "source_components": [
+            {
+              "t_power": 0,
+              "exterior_degree": 3,
+              "total_dimension": 286,
+              "zero_weight_dimension": 18
+            }
+          ],
+          "full_matrix_dimension": 286,
+          "symmetry": "alternating",
+          "nonnegative_weight_block_sizes": [
+            18,
+            18,
+            17,
+            17,
+            15,
+            14,
+            12,
+            10,
+            8,
+            7,
+            5,
+            4,
+            3,
+            2,
+            1,
+            1
+          ],
+          "largest_block_dimension": 18,
+          "zero_weight_parity_obstruction": false,
+          "nonnegative_block_entries": 2060,
+          "dense_scalar_elimination_upper_scale": 31418
+        },
+        {
+          "string_length": 2,
+          "weighted_source_degree": 4,
+          "source_components": [
+            {
+              "t_power": 0,
+              "exterior_degree": 4,
+              "total_dimension": 715,
+              "zero_weight_dimension": 43
+            },
+            {
+              "t_power": 1,
+              "exterior_degree": 2,
+              "total_dimension": 78,
+              "zero_weight_dimension": 6
+            }
+          ],
+          "full_matrix_dimension": 793,
+          "symmetry": "symmetric",
+          "nonnegative_weight_block_sizes": [
+            49,
+            47,
+            46,
+            43,
+            40,
+            36,
+            33,
+            28,
+            24,
+            20,
+            16,
+            12,
+            9,
+            6,
+            5,
+            3,
+            2,
+            1,
+            1
+          ],
+          "largest_block_dimension": 49,
+          "zero_weight_parity_obstruction": false,
+          "nonnegative_block_entries": 14877,
+          "dense_scalar_elimination_upper_scale": 595615
+        },
+        {
+          "string_length": 3,
+          "weighted_source_degree": 5,
+          "source_components": [
+            {
+              "t_power": 0,
+              "exterior_degree": 5,
+              "total_dimension": 1287,
+              "zero_weight_dimension": 73
+            },
+            {
+              "t_power": 1,
+              "exterior_degree": 3,
+              "total_dimension": 286,
+              "zero_weight_dimension": 18
+            },
+            {
+              "t_power": 2,
+              "exterior_degree": 1,
+              "total_dimension": 13,
+              "zero_weight_dimension": 1
+            }
+          ],
+          "full_matrix_dimension": 1586,
+          "symmetry": "alternating",
+          "nonnegative_weight_block_sizes": [
+            92,
+            90,
+            88,
+            84,
+            79,
+            72,
+            65,
+            55,
+            48,
+            40,
+            33,
+            26,
+            21,
+            15,
+            11,
+            8,
+            5,
+            3,
+            2,
+            1,
+            1
+          ],
+          "largest_block_dimension": 92,
+          "zero_weight_parity_obstruction": false,
+          "nonnegative_block_entries": 56599,
+          "dense_scalar_elimination_upper_scale": 4331897
+        }
+      ],
+      "total_nonnegative_matrix_entries": 73536,
+      "raw_uint16_entry_bytes": 147072,
+      "decimal_json_entry_bytes_upper_bound": 441216,
+      "largest_single_block_dimension": 92,
+      "any_zero_weight_parity_obstruction": false
+    },
+    {
+      "auxiliary_dimension": 15,
+      "torus_weights": [
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "zero_weight_coefficient_support_counts": {
+        "7": 289,
+        "5": 141,
+        "3": 25
+      },
+      "total_coefficient_support_count": 455,
+      "blocks": [
+        {
+          "string_length": 1,
+          "weighted_source_degree": 4,
+          "source_components": [
+            {
+              "t_power": 0,
+              "exterior_degree": 4,
+              "total_dimension": 1365,
+              "zero_weight_dimension": 69
+            }
+          ],
+          "full_matrix_dimension": 1365,
+          "symmetry": "symmetric",
+          "nonnegative_weight_block_sizes": [
+            69,
+            67,
+            67,
+            63,
+            61,
+            56,
+            53,
+            47,
+            43,
+            37,
+            33,
+            27,
+            23,
+            18,
+            15,
+            11,
+            9,
+            6,
+            5,
+            3,
+            2,
+            1,
+            1
+          ],
+          "largest_block_dimension": 69,
+          "zero_weight_parity_obstruction": false,
+          "nonnegative_block_entries": 35975,
+          "dense_scalar_elimination_upper_scale": 2044971
+        },
+        {
+          "string_length": 2,
+          "weighted_source_degree": 5,
+          "source_components": [
+            {
+              "t_power": 0,
+              "exterior_degree": 5,
+              "total_dimension": 3003,
+              "zero_weight_dimension": 141
+            },
+            {
+              "t_power": 1,
+              "exterior_degree": 3,
+              "total_dimension": 455,
+              "zero_weight_dimension": 25
+            }
+          ],
+          "full_matrix_dimension": 3458,
+          "symmetry": "alternating",
+          "nonnegative_weight_block_sizes": [
+            166,
+            165,
+            161,
+            157,
+            149,
+            141,
+            130,
+            119,
+            106,
+            95,
+            82,
+            71,
+            60,
+            50,
+            40,
+            33,
+            25,
+            19,
+            14,
+            10,
+            7,
+            5,
+            3,
+            2,
+            1,
+            1
+          ],
+          "largest_block_dimension": 166,
+          "zero_weight_parity_obstruction": false,
+          "nonnegative_block_entries": 220680,
+          "dense_scalar_elimination_upper_scale": 30528264
+        },
+        {
+          "string_length": 3,
+          "weighted_source_degree": 6,
+          "source_components": [
+            {
+              "t_power": 0,
+              "exterior_degree": 6,
+              "total_dimension": 5005,
+              "zero_weight_dimension": 227
+            },
+            {
+              "t_power": 1,
+              "exterior_degree": 4,
+              "total_dimension": 1365,
+              "zero_weight_dimension": 69
+            },
+            {
+              "t_power": 2,
+              "exterior_degree": 2,
+              "total_dimension": 105,
+              "zero_weight_dimension": 7
+            }
+          ],
+          "full_matrix_dimension": 6475,
+          "symmetry": "symmetric",
+          "nonnegative_weight_block_sizes": [
+            303,
+            301,
+            294,
+            286,
+            271,
+            257,
+            239,
+            220,
+            198,
+            179,
+            156,
+            136,
+            115,
+            97,
+            79,
+            65,
+            51,
+            40,
+            31,
+            23,
+            16,
+            12,
+            8,
+            5,
+            3,
+            2,
+            1,
+            1
+          ],
+          "largest_block_dimension": 303,
+          "zero_weight_parity_obstruction": false,
+          "nonnegative_block_entries": 749025,
+          "dense_scalar_elimination_upper_scale": 188327813
+        }
+      ],
+      "total_nonnegative_matrix_entries": 1005680,
+      "raw_uint16_entry_bytes": 2011360,
+      "decimal_json_entry_bytes_upper_bound": 6034080,
+      "largest_single_block_dimension": 303,
+      "any_zero_weight_parity_obstruction": false
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "status": "PASS",
+  "bindings": {
+    "septic-thirteen-fifteen-auxiliary-extension.md": "5a8cf02b66b378af6c4a365ac52fe7dadfb42f4e4b1bf10ae858d2f51fc70358",
+    "septic-odd-auxiliary-torus.py": "933309b3a9cb0dc8c69f365896868b143df76dc323b1e65d6a692bb7db9f2017",
+    "septic-auxiliary15-torus.json": "f48ae6192fc38ff4902f4132ca34564b2fb5e7f48226c13754d9124c43edc530",
+    "septic-auxiliary13-torus.json": "20077b2f6eb38770a5ff540fe50a1ff0171fba026c8f7c1a44b847c238beb0f6"
+  },
+  "coefficients_compared": 455,
+  "blocks_compared": 77,
+  "entries_compared": 1005680,
+  "all_ordered_bases_and_array_hashes_match": true,
+  "all_77_determinants_match": true,
+  "X13_recorded_zero_blocks": [
+    [
+      3,
+      0,
+      92
+    ]
+  ],
+  "X13_replayed": false,
+  "subset_counts_only": [
+    {
+      "auxiliary_dimension": 13,
+      "coefficient_counts": {
+        "7": 94,
+        "5": 73,
+        "3": 18
+      },
+      "length_counts": [
+        {
+          "length": 1,
+          "source_degree": 3,
+          "source_dimension": 286,
+          "retained_dimensions": [
+            18,
+            18,
+            17,
+            17,
+            15,
+            14,
+            12,
+            10,
+            8,
+            7,
+            5,
+            4,
+            3,
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "length": 2,
+          "source_degree": 4,
+          "source_dimension": 793,
+          "retained_dimensions": [
+            49,
+            47,
+            46,
+            43,
+            40,
+            36,
+            33,
+            28,
+            24,
+            20,
+            16,
+            12,
+            9,
+            6,
+            5,
+            3,
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "length": 3,
+          "source_degree": 5,
+          "source_dimension": 1586,
+          "retained_dimensions": [
+            92,
+            90,
+            88,
+            84,
+            79,
+            72,
+            65,
+            55,
+            48,
+            40,
+            33,
+            26,
+            21,
+            15,
+            11,
+            8,
+            5,
+            3,
+            2,
+            1,
+            1
+          ]
+        }
+      ],
+      "retained_block_count": 56,
+      "largest_block": 92,
+      "retained_entry_count": 73536,
+      "sum_of_cubes": 4958930
+    },
+    {
+      "auxiliary_dimension": 15,
+      "coefficient_counts": {
+        "7": 289,
+        "5": 141,
+        "3": 25
+      },
+      "length_counts": [
+        {
+          "length": 1,
+          "source_degree": 4,
+          "source_dimension": 1365,
+          "retained_dimensions": [
+            69,
+            67,
+            67,
+            63,
+            61,
+            56,
+            53,
+            47,
+            43,
+            37,
+            33,
+            27,
+            23,
+            18,
+            15,
+            11,
+            9,
+            6,
+            5,
+            3,
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "length": 2,
+          "source_degree": 5,
+          "source_dimension": 3458,
+          "retained_dimensions": [
+            166,
+            165,
+            161,
+            157,
+            149,
+            141,
+            130,
+            119,
+            106,
+            95,
+            82,
+            71,
+            60,
+            50,
+            40,
+            33,
+            25,
+            19,
+            14,
+            10,
+            7,
+            5,
+            3,
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "length": 3,
+          "source_degree": 6,
+          "source_dimension": 6475,
+          "retained_dimensions": [
+            303,
+            301,
+            294,
+            286,
+            271,
+            257,
+            239,
+            220,
+            198,
+            179,
+            156,
+            136,
+            115,
+            97,
+            79,
+            65,
+            51,
+            40,
+            31,
+            23,
+            16,
+            12,
+            8,
+            5,
+            3,
+            2,
+            1,
+            1
+          ]
+        }
+      ],
+      "retained_block_count": 77,
+      "largest_block": 303,
+      "retained_entry_count": 1005680,
+      "sum_of_cubes": 220901048
+    }
+  ],
+  "independent_output_sha256": "a0f1f2a59693e7136e7418f4a492268cd1bae8332e6e1f643be64feb129dd16f",
+  "comparison_source_sha256": "abdea8cdf1e9972cf3cd63de645402bb9426bb34e38c382820b5d33b13f1fea3"
+}

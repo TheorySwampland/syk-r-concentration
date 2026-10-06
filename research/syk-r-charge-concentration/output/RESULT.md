@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration results are **$q=7$ in dimensions 24, 26 through 31, 33, 34, 35, 37, 39, 41** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41, 43**. Together with the imported range, these give every $7\le N\le31$, plus $33,34,35,37,39,41$, for septics and every $9\le N\le31$, plus $33,35,37,39,41,43$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the later extensions are results 27, 30–32, 35–36, 38, and 40–41. The next uncovered dimension is 32 for both orders.
+The new concentration results are **$q=7$ in dimensions 24, 26 through 35, 37, 38, 39, 41** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41, 43**. Together with the imported range, these give every $7\le N\le35$, plus $37,38,39,41$, for septics and every $9\le N\le31$, plus $33,35,37,39,41,43$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the later extensions are results 27, 30–32, 35–36, 38, 40–41, and 43. The next uncovered dimensions are 36 for septics and 32 for nonics.
 
 A separate new strong nonic seed at $N=21$ has an explicit rational construction and an independently verified determinant; see result 24. This strengthens the available seed data inside the established concentration range.
 
@@ -655,3 +655,18 @@ The [complete twelve-, fourteen-, and sixteen-variable source](../msg/odd-q-larg
 The [complete eighteen-variable source](../msg/odd-q-eighteen-auxiliary-extension.md), SHA-256 `e929d20d876289e83fa4640d2621cad2b082b1e3b173aa65057944a0cc1d0566`, passed a separate [fresh whole-source review](../msg/odd-q-eighteen-auxiliary-extension-review.md). Its new degree-eleven length-four block has exactly one scalar kernel at a quintic-nine-form baseline. An actual eleven-form outside the old image gives a nonzero first-order maximal minor and removes it. The septic endpoint retains its incoming scalar boundary and uses the accepted lower-shadow lemma; it does not require outgoing injection in relative degree seven.
 
 For each auxiliary dimension, finitely many nonempty coefficient opens suffice: beyond the last tested order, multiplication by a power of the quadratic variable gives an exact inclusion of targets with the same sources. This proves the simultaneous choice without an infinite intersection. The result uses the accepted finite certificates as premises without replay and introduces no new rank computation. It proves conditional generic GCW and fixed RC wherever the old pair exists; it does not supply missing strong seeds, preserve strongness of the output, or establish an iteration.
+
+## 43. Septic concentration at dimensions thirty-two and thirty-eight
+
+One actual cubic-quintic-septic tuple on fifteen auxiliary variables extends every strong depth-two septic pair on $2m+5$ variables to
+
+\[
+F=D+\sigma_7+L\rho_5+L^2\Psi_3,
+\qquad\operatorname{supp}H_F\subseteq[m+7,m+13].
+\]
+
+The [complete source](../msg/septic-thirteen-fifteen-auxiliary-extension.md), SHA-256 `5a8cf02b66b378af6c4a365ac52fe7dadfb42f4e4b1bf10ae858d2f51fc70358`, passed [independent reconstruction and whole-source review](../msg/septic-fifteen-auxiliary-review.md). The reviewer reconstructed all 455 shared actual coefficients and every one of the 1,005,680 entries across all 77 opposite-weight blocks before reading the author generator. All independently calculated determinants are nonzero modulo 65521. The largest block has size 303; no dense pairing of dimension 6475 was required.
+
+The three complete source spaces have dimensions 1365, 3458, and 6475. Their maximal relative degrees are four, five, and six, below seven, so there is no incoming model boundary. Lower propagation, the exact one-operator model, and exterior duality establish the displayed integer support on $2m+20$ variables. Applying the accepted old pairs on dimensions 17, 19, and 23 proves full-space generic GCW and fixed RC at dimensions 32, 34, and 38, with supports $[13,19]$, $[14,20]$, and $[16,22]$ respectively. Dimension 34 overlaps result 41.
+
+The same source preserves the sole thirteen-variable trial, whose length-three weight-zero determinant vanished modulo 65521 while its other 55 blocks passed. That observation supplies no concentration claim at dimension 36 and was not replayed in this successful-certificate review. The accepted fifteen-variable theorem does not depend on it. No output-depth or unrestricted iteration theorem is asserted.
