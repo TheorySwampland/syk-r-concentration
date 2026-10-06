@@ -1,0 +1,97 @@
+{
+  "purpose": "Exact new coefficient formula checks only; no rank or determinant computation",
+  "projector_checks": [
+    {
+      "n": 6,
+      "coefficient_count": 5,
+      "all_equal": true
+    },
+    {
+      "n": 12,
+      "coefficient_count": 43,
+      "all_equal": true
+    }
+  ],
+  "laughlin_comparison": [
+    {
+      "n": 6,
+      "power": 1,
+      "index": [
+        0,
+        3,
+        6
+      ],
+      "casimir_dual_coefficient": "4/15",
+      "laughlin_coefficient": 1,
+      "ratio": "4/15"
+    },
+    {
+      "n": 6,
+      "power": 1,
+      "index": [
+        1,
+        2,
+        6
+      ],
+      "casimir_dual_coefficient": "-4/5",
+      "laughlin_coefficient": -3,
+      "ratio": "4/15"
+    },
+    {
+      "n": 12,
+      "power": 2,
+      "index": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "casimir_dual_coefficient": "92/1617165",
+      "laughlin_coefficient": 1,
+      "ratio": "92/1617165"
+    },
+    {
+      "n": 12,
+      "power": 2,
+      "index": [
+        0,
+        3,
+        7,
+        8,
+        12
+      ],
+      "casimir_dual_coefficient": "-4/179685",
+      "laughlin_coefficient": -3,
+      "ratio": "4/539055"
+    },
+    {
+      "n": 12,
+      "power": 2,
+      "index": [
+        0,
+        4,
+        5,
+        9,
+        12
+      ],
+      "casimir_dual_coefficient": "-4/179685",
+      "laughlin_coefficient": -3,
+      "ratio": "4/539055"
+    },
+    {
+      "n": 12,
+      "power": 2,
+      "index": [
+        1,
+        2,
+        6,
+        9,
+        12
+      ],
+      "casimir_dual_coefficient": "-152/539055",
+      "laughlin_coefficient": -3,
+      "ratio": "152/1617165"
+    }
+  ]
+}
