@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Twelve result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, two exact Veronese formulations, and conditional geometric criteria. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Fifteen result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, exact Veronese formulations, uniform graph coverage with a cancellation barrier, and geometric restrictions on possible obstructions. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -68,3 +68,11 @@ The nonic degree-ten symmetric certificate passed [independent exhaustive replay
 The generator used one bounded successful trial and a compact colex position table. The independent verifier used a different immutable coordinate-mask representation and inspected all prefix stages and all residual edges. Their agreement is a symbolic shared-coefficient proof, not a numerical rank approximation. Earlier accepted replays were not repeated.
 
 The preceding septic second-boundary batch was committed as `d0484e6`. This batch retains the separate nonic generator, certificate, exhaustive review, and full concentration proof, while preserving the exact endpoint uncertainty in dimension 29.
+
+## 2026-10-06: uniform route refinement
+
+Three complete uniform arguments passed separate full reviews and are recorded as accepted results 13–15. Symmetric chains solve the uncolored covering problem after two or three disjoint colors, but an explicit same-monomial six-cycle cancellation prevents a determinant conclusion. Kernel incidence excludes every lower-irregular member whose own middle nullity is at most $\tfrac12\binom{2q}{q}+1$; a relative exterior-shadow bound restricts the remaining jumps. The Veronese argument confines the first-boundary obstruction to exactly first-row length $3q+1$ in every coefficient degree; a primary-source theorem moves the unresolved range to $d\ge q+3$.
+
+These statements preserve the outstanding tasks rather than claiming generic exactness: prove a uniform noncancellation certificate, prove the augmented conormal dimension inequality on the remaining reachable strata, or exclude the final Schur row layer. The conormal inequality is under further investigation. A symplectic cone reduction is also being examined, with its lower-degree prerequisites and special-family obstructions kept explicit.
+
+The nonic extension batch was committed as `021ff97`. This next batch records the three reviewed uniform refinements and their full evidence. No previously accepted exhaustive certificate was rerun.

@@ -165,3 +165,48 @@ h^{10}(29,9)=h^{19}(29,9)\le1.
 The value remains either zero or one; symmetry imposes no skew-parity equality. On a common open with the accepted GCW28/29 and the required quotient gaps, the imported rank-nine coefficient theorem supplies an actual eight-form acting injectively on this endpoint. A one-variable cone gives support $[11,19]$ at dimension 30, and a spectator gives $[11,20]$ at dimension 31. Full coefficient-space openness and the fixed Euler indices prove the two RC instances.
 
 The next nonic gap is dimension 32, requiring degree-eleven vanishing. This finite certificate does not prove that vanishing, a strong dimension-29 witness, or universal RC.
+
+## 13. Uniform graph coverage and an actual cancellation barrier
+
+For every odd $q\ge3$, put $p=q+1$ and $N=3q+2$. In the critical support graph, exhaust two disjoint coefficient colors $A,B$. Exactly $N$ vertices are isolated: $A\cup\{v\}$ for $v\notin A$ and $B\cup\{a\}$ for $a\in A$. Every other vertex belongs to a spanning disjoint union of doubled edges and odd cycles. The same conclusion holds after exhausting a third disjoint color. Thus the prefix and uncolored cover together reach exactly $\binom Np-N$ vertices, the desired endpoint-rank target.
+
+The proof uses a symmetric-chain decomposition of a product of truncated Boolean lattices. Sending a rank-$p$ set up its chain to rank $N-p$, then taking its complement, gives a bijection to disjoint neighbors. The [complete construction](../msg/symmetric-uniform-progress.md), with its [sector proof](../msg/symmetric-sector-structure.md) and [sign analysis](../msg/symmetric-chain-sign.md), passed a [fresh whole-source review](../msg/symmetric-uniform-review.md).
+
+This cover does not certify a nonzero determinant. For every odd $q$, an actual induced six-cycle in this residual graph has three repeated opposite-edge colors. Its four determinant terms have one common monomial and coefficients $-1,-1,+1,+1$, summing to zero. The uncolored coverage problem is therefore solved for this prefix, but a uniform shared-coefficient noncancellation argument remains missing. Neither a rank lower bound nor a new RC range follows from this graph theorem.
+
+## 14. A uniform restriction on irregular kernel members
+
+Fix odd $q\ge3$, let $V=\mathbb C^{3q}$, and let $K=\operatorname{Ann}^q(B)$ have generic dimension $k$. There is a nonempty full coefficient open on which every nonzero $\alpha\in K$ that fails injection on $\Lambda^{q-1}V$ has its own endpoint nullity $s=\dim\operatorname{Ann}^q(\alpha)$ satisfying
+
+\[
+s\ge\max\left\{\frac12\binom{2q}{q}+2,\ k+q+1,\ 2q+1\right\},
+\qquad s\equiv\binom{3q}{q}\pmod2.
+\]
+
+More generally, if $K^2=0$, $B$ is injective in degree $1\le t<q$, and $0\ne\eta\in\operatorname{Ann}^t(\alpha)$, then
+
+\[
+\dim\operatorname{Ann}^q(\alpha)-k
+\ge\dim\bigl((B\eta)\Lambda^{q-t}V\bigr)
+\ge\binom{2q-t}{q-t}.
+\]
+
+The [complete derivation](../msg/kernel-geometry-progress.md), SHA-256 `4af171de2d49057762cec41a2da8928fb816aa596f9673d75f2c8841b5e38fbd`, passed [fresh whole-source review](../msg/kernel-geometry-review.md), with a subsequent typography-only change checked without repeating the audit. The generic cutoff combines the imported lower-injection codimension bound with incidence over each actual nullity stratum. Its fibers have dimension $s$, not $k$; no general-position assumption or addition of unrelated codimensions is used.
+
+Large remaining nullities are not excluded. With $L=\operatorname{Ann}^q(\alpha)$, $R=\operatorname{Ann}^{q-1}(\alpha)$, and $T=\operatorname{Ann}^{q+1}(\alpha)$, the additional inequality $\dim(L^2+RT)\ge\dim L$ on relevant strata would suffice for generic avoidance, but is unproved. Complete kernel regularity and the conditional cone premise in result 8 remain open.
+
+## 15. The exact first-row obstruction layer
+
+For odd $q\ge3$, every $s\ge2q$, and every coefficient degree $d\ge0$, each Schur constituent $\mathbf S_\mu$ of the stable Veronese homology $\mathcal K_{d,s}^{(q)}$ satisfies $\mu_1\ge s+q$. Apply the accepted injection theorem at physical degree $q-1$ and dimension $s+q-1$, where the universal kernel is a submodule of a free module, then use the reviewed bridge. This excludes all smaller first rows in every coefficient degree simultaneously.
+
+At the first boundary, $s=2q+1$ and physical dimension $N=3q+1$, the only retained possible partitions are
+
+\[
+\mu=(3q+1,\nu),\qquad |\nu|=q(d-1).
+\]
+
+Their determinant twist cancels: the corresponding dual obstruction summand is $\mathbf S_{\nu'}\mathbb C^{3q+1}$. Saturation means a nonzero such universal summand would be a genuine generic defect. No such summand is exhibited or excluded uniformly here.
+
+The [full refinement](../msg/veronese-width-progress.md) and [primary-source audit](../msg/veronese-width-literature.md) passed [fresh complete review](../msg/veronese-width-review.md). The audit additionally transfers [Bruns–Conca–Römer, Corollary 3.7](https://arxiv.org/pdf/0902.2431), which gives full stable vanishing through $d=q+2$ in this strand. Hence the unresolved general coefficient range begins at $d=q+3$, improving the earlier cutoff by one. No literature novelty is claimed for that vanishing theorem.
+
+Excluding the remaining single first-row layer would settle generic degree-$q$ vanishing at the first boundary and, by spectators, in every larger dimension. It would not by itself control all higher physical degrees required by universal RC. The inspected top-homology, fixed-degree stability, and ordinary graph-Laplacian results do not supply this missing exclusion.
