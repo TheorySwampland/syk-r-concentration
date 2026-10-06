@@ -641,7 +641,7 @@ This closes the former first septic gap at dimension 28. It does not assert stro
 
 ## 42. Fixed auxiliary tuples at every higher odd order
 
-Let $q=2h+3$ and let $(D,L)$ be an actual strong full-depth pair on $2m+q-2$ variables. For $s=2k=10$, there is one fixed tuple of actual auxiliary forms $A_3,A_5,A_7,A_9$ that works for every odd $q\ge3$. For each $s=12,14,16$, one fixed tuple $A_3,A_5,\ldots,A_{s-1}$ works for every odd $q\ge7$. In each case,
+Let $q=2h+3$ and let $(D,L)$ be an actual strong full-depth pair on $2m+q-2$ variables. For $s=2k=10$, there is one fixed tuple of actual auxiliary forms $A_3,A_5,A_7,A_9$ that works for every odd $q\ge3$. For each $s=12,14,16,18$, one fixed tuple $A_3,A_5,\ldots,A_{s-1}$ works for every odd $q\ge7$. In each case,
 
 \[
 F=D+\sum_{j=0}^{\min(h,k-2)}L^{h-j}A_{2j+3},
@@ -651,5 +651,7 @@ F=D+\sum_{j=0}^{\min(h,k-2)}L^{h-j}A_{2j+3},
 Each tuple depends only on its auxiliary dimension, independently of the old pair and interaction order. The [complete ten-variable source](../msg/odd-q-ten-auxiliary-extension.md), SHA-256 `e6026bb1743e04633386b20d73f388057c33e3002614bdce55bfda016f21b1cc`, passed [fresh whole-source review](../msg/odd-q-ten-auxiliary-extension-review.md). An explicit cubic-quintic product is invertible on linear inputs, supplying the new analytic ingredient; its proof includes the cubic boundary case.
 
 The [complete twelve-, fourteen-, and sixteen-variable source](../msg/odd-q-larger-auxiliary-extension.md), SHA-256 `0a8e625aaaed60cabcbbfc5c5cbd38985ddf11a762820674af4afe476dd35673`, passed [fresh whole-source review](../msg/odd-q-larger-auxiliary-extension-review.md). Accepted nonic auxiliary maps lift exactly when their tested sources already contain every permitted power of the quadratic variable. The bounded primitive construction covers the remaining lengths, and the separately accepted septic maps handle order seven. All newly appearing scalar inputs are retained.
+
+The [complete eighteen-variable source](../msg/odd-q-eighteen-auxiliary-extension.md), SHA-256 `e929d20d876289e83fa4640d2621cad2b082b1e3b173aa65057944a0cc1d0566`, passed a separate [fresh whole-source review](../msg/odd-q-eighteen-auxiliary-extension-review.md). Its new degree-eleven length-four block has exactly one scalar kernel at a quintic-nine-form baseline. An actual eleven-form outside the old image gives a nonzero first-order maximal minor and removes it. The septic endpoint retains its incoming scalar boundary and uses the accepted lower-shadow lemma; it does not require outgoing injection in relative degree seven.
 
 For each auxiliary dimension, finitely many nonempty coefficient opens suffice: beyond the last tested order, multiplication by a power of the quadratic variable gives an exact inclusion of targets with the same sources. This proves the simultaneous choice without an infinite intersection. The result uses the accepted finite certificates as premises without replay and introduces no new rank computation. It proves conditional generic GCW and fixed RC wherever the old pair exists; it does not supply missing strong seeds, preserve strongness of the output, or establish an iteration.
