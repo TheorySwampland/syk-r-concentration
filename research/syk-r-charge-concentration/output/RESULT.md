@@ -93,7 +93,7 @@ The new finite input is a 21,600-color certificate for a principal Pfaffian mino
 
 The resulting generic endpoint bound is $h_B^9\le2$. On the intersection with the accepted principal-image rank-$q$ open, every nonzero endpoint class has coefficient-action rank at least nine. Projective incidence then gives one actual eight-form $\eta$ acting injectively on the entire endpoint. The form $B+z\eta$ on 28 variables has cohomology supported in degrees $10,\ldots,18$. One free spectator gives support in degrees $10,\ldots,19$ on 29 variables. These are precisely the two closed GCW windows; openness in the full coefficient spaces and the exact indices give RC with its prescribed multiplicities.
 
-The endpoint at $(27,9)$ remains either zero or two; the certificate does not distinguish them. Generic degree-nine vanishing persists for all $N\ge28$, but the next moving-window requirement, degree ten at $N=30$, is not settled. Full universal RC remains open.
+The endpoint at $(27,9)$ remains either zero or two; the certificate does not distinguish them. Generic degree-nine vanishing persists for all $N\ge28$. This certificate alone does not settle the next moving-window requirement, degree ten at $N=30$; result 12 supplies that subsequent step. Full universal RC remains open.
 
 ## 7. Saturation in the first incoming layer
 
@@ -132,7 +132,7 @@ Intersecting the new septic endpoint open with the imported GCW23 open gives str
 P_{23,7}(t)=571781(t^9+t^{14})+1041348(t^{10}+t^{13})+1309574(t^{11}+t^{12}).
 \]
 
-One spectator gives support $[9,15]$ at dimension 24, and two give $[9,16]$ at dimension 25. Full coefficient-space openness and the fixed index lemma give generic GCW and RC. Dimension 25 was already accepted independently. The next requirement is degree-nine vanishing at dimension 26, which this certificate and spectator argument do not establish. No uniform exhaustion or tail-cover theorem proving all RC is claimed.
+One spectator gives support $[9,15]$ at dimension 24, and two give $[9,16]$ at dimension 25. Full coefficient-space openness and the fixed index lemma give generic GCW and RC. Dimension 25 was already accepted independently. This certificate and spectator argument do not establish degree-nine vanishing at dimension 26; result 11 supplies that subsequent step. No uniform exhaustion or tail-cover theorem proving all RC is claimed.
 
 ## 11. Higher Pfaffian and septic concentration through dimension twenty-seven
 
@@ -210,3 +210,43 @@ Their determinant twist cancels: the corresponding dual obstruction summand is $
 The [full refinement](../msg/veronese-width-progress.md) and [primary-source audit](../msg/veronese-width-literature.md) passed [fresh complete review](../msg/veronese-width-review.md). The audit additionally transfers [Bruns–Conca–Römer, Corollary 3.7](https://arxiv.org/pdf/0902.2431), which gives full stable vanishing through $d=q+2$ in this strand. Hence the unresolved general coefficient range begins at $d=q+3$, improving the earlier cutoff by one. No literature novelty is claimed for that vanishing theorem.
 
 Excluding the remaining single first-row layer would settle generic degree-$q$ vanishing at the first boundary and, by spectators, in every larger dimension. It would not by itself control all higher physical degrees required by universal RC. The inspected top-homology, fixed-degree stability, and ordinary graph-Laplacian results do not supply this missing exclusion.
+
+## 16. An obstruction to invariant construction families
+
+Let $V=A\otimes U$, with $\dim A=q$ and $\dim U=3$. The complete $\mathrm{SL}(A)$-invariant coefficient family in $\Lambda^qV$ is $\det A\otimes\operatorname{Sym}^qU$. Its common annihilator in exterior degree $p$ is exactly the sum of exterior Cauchy components indexed by partitions of first row three. It first appears in degree three as $\operatorname{Sym}^3A\otimes\det U$. Thus for every odd $q\ge5$, every form in this family has off-window cohomology in a nonzero-index residue. At $q=3$, the separate endpoint block calculation excludes the small-endpoint construction target without asserting an RC failure.
+
+The [complete representation argument](../msg/symmetry-reduction-progress.md), SHA-256 `95d16db4f87e52e83097576520aa9f6d8db43ed84cb5b58951d59f517888fff7`, and its [special-linear](../msg/sl-invariant-family-obstruction.md) and [symplectic](../msg/sp-two-copy-obstruction.md) companions passed [fresh whole-source review](../msg/symmetry-reduction-review.md). Two analogous symplectic families are also excluded for odd $q\ge5$: the three-spectator invariant family has a cubic annihilator, while the two-copy family has an orthogonal irreducible with odd multiplicity, forcing an endpoint kernel larger than the sufficient target. Only the first of those two arguments asserts off-window failure.
+
+The review corrected an overly strong screening condition. A successful family must have no common cycles below degree $q$, but at degree $q$ a nonzero common contribution may fit the allowed endpoint bound after quotienting by the boundary line. Vanishing of the common kernel through degree $q$ is a stronger screen, and passing it does not control kernels that vary with the coefficient. These exclusions concern specified special families, not generic RC.
+
+## 17. Exact symplectic cone reduction
+
+Write $q=2k+1$, $\dim W=3q+1$, and fix a symplectic two-form $\omega$ on $W$. For $C=\eta+z\omega^k$ on $W\oplus\mathbb Cz$, put
+
+\[
+R_\eta(v)=\eta\,(\omega^k\wedge-)^{-1}(\eta v),\qquad v\in\Lambda^qW.
+\]
+
+The inverse exists from degree $q+1$ to degree $2q$. There is an exact identification
+
+\[
+H_C^{q+1}\simeq\ker R_\eta/(\omega^kW+\mathbb C\eta),
+\]
+
+and both the residual operator and its boundary space are unchanged by $\eta\mapsto\eta+\omega^k\ell$. The boundary space has dimension $3q+2$ when $\eta\notin\omega^kW$, and dimension $3q+1$ in the exceptional case. On the lower-injective open, the cone sequence gives
+
+\[
+h_C^{q+1}=h_\eta^q+\operatorname{nullity}\bigl(\omega^k:H_\eta^{q+1}\longrightarrow H_\eta^{2q}\bigr).
+\]
+
+Thus strong success in this slice requires both the old first-gap exactness and a nondegenerate symmetric pairing on actual cohomology. The [complete reduction](../msg/symplectic-cone-progress.md), SHA-256 `66e03c10073a1c12482176b2d6d828aea112037b370993baedca57b75c448678`, passed [fresh full review](../msg/symplectic-cone-review.md), including separate audits of the cone sequence and primitive-block rank proof.
+
+For two disjoint $q$-volume forms $\eta=A+B$ paired by $\omega$, the [symbolic calculation](../work/symplectic-two-volume-rank.md) proves exactly
+
+\[
+\operatorname{rank}R_{A+B}=2\binom{2q+1}{q}-4q-3,
+\qquad
+\ker R_{A+B}=\ker(\eta\wedge-)\oplus\omega^kW.
+\]
+
+Two independent proofs give this rank and a rigorous generic rank lower bound by openness. The special homological Lefschetz property does not thereby transfer to generic cohomology, whose dimension changes. Pure holomorphic plus antiholomorphic choices retain positive endpoint cohomology for every odd $q\ge5$, even after the stated shifts. These are obstructions to a strong endpoint witness in an allowed zero-index degree. The unrestricted mixed slice remains unresolved for $q\ge5$; no new RC range or generic counterexample follows.

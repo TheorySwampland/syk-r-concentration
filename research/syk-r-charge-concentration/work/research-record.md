@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Fifteen result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, exact Veronese formulations, uniform graph coverage with a cancellation barrier, and geometric restrictions on possible obstructions. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Seventeen result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, exact Veronese formulations, uniform graph coverage with a cancellation barrier, geometric restrictions on possible obstructions, and exact limits of symmetric construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -76,3 +76,11 @@ Three complete uniform arguments passed separate full reviews and are recorded a
 These statements preserve the outstanding tasks rather than claiming generic exactness: prove a uniform noncancellation certificate, prove the augmented conormal dimension inequality on the remaining reachable strata, or exclude the final Schur row layer. The conormal inequality is under further investigation. A symplectic cone reduction is also being examined, with its lower-degree prerequisites and special-family obstructions kept explicit.
 
 The nonic extension batch was committed as `021ff97`. This next batch records the three reviewed uniform refinements and their full evidence. No previously accepted exhaustive certificate was rerun.
+
+## 2026-10-06: construction boundary clarified
+
+The complete invariant-family obstruction and symplectic cone calculation passed separate fresh full reviews, becoming results 16 and 17. The special-linear invariant family has an exact common-kernel description and cannot supply the proposed critical witness. The two symplectic invariant constructions fail by a cubic annihilator or a forced odd-multiplicity block. The review corrected a screening claim at degree $q$: a common cycle need not vanish if it fits the allowed endpoint after subtracting the boundary.
+
+The symplectic cone has an exact residual quadratic matrix, gauge invariance, and boundary quotient. Its two-volume rank is $2\binom{2q+1}{q}-4q-3$, proved by independent primitive-block and homological Lefschetz arguments. This rank gives a generic lower bound, while the exact cone sequence exposes the missing first-gap and homological pairing requirements. The special pure-type obstructions occur at allowed zero-index endpoints and do not refute RC.
+
+The preceding uniform-refinement batch was committed as `b8995ec`. This batch preserves the reviewed construction limits and updates the current source map. Ongoing work now tests the remaining single Schur-row layer, reachable conormal strata, and shared-color determinant noncancellation. The finite concentration ranges are unchanged.
