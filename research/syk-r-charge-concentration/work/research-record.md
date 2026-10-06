@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Thirty-two result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, an exact one-operator model, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Thirty-four result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, an exact one-operator model, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -142,3 +142,11 @@ The preceding exact-model batch was committed as `bf59b1c`; the stable invariant
 The [complete septic ten-, twelve-, and fourteen-variable construction](../msg/septic-larger-auxiliary-extension.md) passed [fresh whole-source review](../msg/septic-larger-auxiliary-extension-review.md), becoming result 32. It proves new GCW and RC dimensions 33, 35, and 37 with respective support $[13,20]$, $[14,21]$, and $[15,22]$. Every length-three witness survives the required restriction, and independent shorter-string constructions supply the remaining injections. No numerical matrix or old certificate was replayed.
 
 The preceding analytic batch was committed as `a5001da`. The septic covered set is now $7\le N\le27$ together with $29,31,33,35,37$; dimension 28 remains the first gap. Nonic coverage and the unresolved universal objective are unchanged by this batch.
+
+## 2026-10-06: uniform support and two-operator model
+
+Two complete uniform theorems passed separate fresh reviews. Result 33 proves strict positivity of every paired string multiplicity and the exact smaller symplectic support model for arbitrary strong full-depth odd-order seeds. Its finite parity test gives full-family obstructions, including the new nonic dimension-36 lower bound of $781{,}380$ in degrees thirteen and twenty-three. These are conditional family bounds, with strong-seed existence retained explicitly.
+
+Result 34 gives an exact model for two commuting quadratics through one intrinsic secondary extension class and an explicit free Koszul construction. The actual cubic counterexample and its uniform odd-volume extension prove that the class cannot be dropped. The polynomial-coupling and mixed-power formulas preserve the physical grading and actual operators. Their degree compatibility with the even gaps is established; the needed actual ranks are not. No earlier certificate or numerical rank was replayed in either review.
+
+The larger septic extension was committed as `6b0197f`. This uniform-model batch changes no concentration range. A new small product certificate and complete nonic dimension-41 assembly are being reviewed separately.

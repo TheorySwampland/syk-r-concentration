@@ -496,3 +496,45 @@ For a strong depth-two septic pair $(D,L)$ on dimension 23, there exist actual a
 The [complete proof](../msg/septic-larger-auxiliary-extension.md), SHA-256 `fa8207fb2507bb7454248130e443086ab2e60c1e2750bf3e26e60eddfdb51f1b`, passed [fresh whole-source review](../msg/septic-larger-auxiliary-extension-review.md). It checks every maximal map of the three possible string lengths and all lower offsets. The longest-string witnesses work with the nonic nine-form coefficient set to zero. The shorter strings have separate witnesses, including the simultaneous five-form conditions obtained from the symplectic map $\omega^2:\Lambda^5X\to\Lambda^9X$.
 
 Finite intersection of the three injectivity opens gives one actual tuple at each dimension. The exact model, absence of incoming maps in the relevant model degrees, and exterior duality give the displayed windows. These prove full-space generic GCW and fixed RC at $(7,33),(7,35),(7,37)$ without new numerical rank computations. The odd outputs are not asserted strong, and the intervening even dimensions remain open.
+
+## 33. A uniform symplectic model and parity obstruction
+
+Let $q=2h+3$, and suppose $D$ is strong on dimension $2m+q-2$ with full depth $h$ for one quadratic $L$. Every paired string type with starts $m+j,m+j+1$ and length $h+1-j$, $0\le j\le h$, has strictly positive multiplicity. For arbitrary permitted auxiliary coefficients on an $s$-space, put
+
+\[
+F=D+\sum_{k=0}^{h+1}L^k\eta_{q-2k},\qquad
+C'=\sum_{k=0}^{h}\omega^k\eta_{q-2k},
+\]
+
+where $\omega$ is symplectic on a separate $(q-3)$-space. Then
+
+\[
+\operatorname{supp}H_F=(m+\operatorname{supp}H_{C'})\cup(m+1+\operatorname{supp}H_{C'}).
+\]
+
+The [complete uniform theorem](../msg/odd-q-quadratic-model-reduction.md), SHA-256 `28eb6b1a38edaa731a6d394b750092c52808e871c9893530442a2eb29a1852ef`, passed [fresh whole-source review](../msg/odd-q-quadratic-model-reduction-review.md). Alternating residue indices and an explicit positive Pascal recurrence prove that no paired type is missing. The exact one-operator theorem then permits their multiplicities to be replaced by the positive primitive multiplicities of the smaller symplectic exterior algebra.
+
+Ambient GCW is equivalent to ordinary GCW for $C'$ when $s$ is even, and to its strong interior support when $s$ is odd. The first two odd auxiliary counts, one and three, admit witnesses; five auxiliaries always fail within this complete family. More generally, an explicit finite parity criterion on the truncated polynomial/exterior string algebra gives quantitative off-window cohomology bounds for $s=2r+1$, $r\le q$. These bounds extend to every old $D,L$ by determinantal closure whenever a strong full-depth pair exists. In the nonic dimension-36 family they give $h^{13}=h^{23}\ge781{,}380$, even with a pure auxiliary nine-form. These are family obstructions; existence of all required strong seeds or all smaller witnesses remains unproved.
+
+## 34. An exact two-operator model with its secondary class
+
+Let $(M,d)$ be finite and physically graded, with $d$ of positive odd degree $q$, and let $t,u$ be commuting degree-two operators commuting with $d$. Write $H=H(M,d)$ and $T,U$ for their induced actions. Choose cycle representatives $i$ and homotopies $dA=ti-iT$, $dB=ui-iU$. The class of
+
+\[
+\kappa=[tB-uA+AU-BT]
+\]
+
+in the quotient of $\operatorname{Hom}^{4-q}(H,H)$ by $[T,b]-[U,a]$, with $a,b$ of degree $2-q$, is intrinsic. It vanishes exactly when $M$ is quasi-isomorphic to its cohomology through module maps preserving both operators and the physical degree.
+
+The [complete theorem](../msg/two-operator-model-progress.md), SHA-256 `6f0b45c937f5792eb91ee9f09476db438c5f2cfbf61396b7f13dd31490498d4e`, and its [exterior counterexample](../msg/two-operator-cubic-counterexample.md) passed [fresh review of both whole sources](../msg/two-operator-model-review.md). Four free copies of $H$ over $\mathbb C[t,u]$, with the usual Koszul maps and one correction $-\kappa$ from the second relation level to the first generator level, give an explicit exact model. Tensoring this model with any positively filtered polynomial auxiliary coupling preserves its quasi-isomorphism to the actual complex. The theorem retains the extra class when it is nonzero; it does not assume primary formality.
+
+For the pair of powers $t^a,u^b$, the compatible secondary coefficient is
+
+\[
+\kappa_{a,b}=\sum_{i=0}^{a-1}\sum_{j=0}^{b-1}
+T^{a-1-i}U^{b-1-j}\kappa T^iU^j.
+\]
+
+The order matters. Actual exterior multiplication can have a nonzero class: $D=abc$, $L=ab$, $K=ac$ act trivially on old cohomology, but $D+xL+yK$ has Hilbert polynomial $t+9t^2+9t^3+t^4$, compared with $3t+9t^2+9t^3+3t^4$ for the primary model. A volume-form construction gives intrinsic rank-two nonformality for every odd $q\ge3$.
+
+High powers of two actual quadratics permit secondary actions in the degrees relevant to the nonic dimension-32 and septic dimension-28 gaps. No useful nonzero component, sufficient rank, or actual simultaneous choice for either application has yet been established. This theorem changes no accepted RC range.
