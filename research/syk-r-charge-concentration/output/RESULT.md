@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration results are **$q=7$ in dimensions 24, 26, and 27** and **$q=9$ in dimensions 28 through 31**. Together with the imported range, these give every $7\le N\le27$ for septics and every $9\le N\le31$ for nonics. Complete proofs and independent certificate replay are recorded in results 6 and 10–12 below. The next uncovered dimensions are respectively 28 and 32.
+The new concentration results are **$q=7$ in dimensions 24, 26, and 27** and **$q=9$ in dimensions 28 through 31 and dimension 33**. Together with the imported range, these give every $7\le N\le27$ for septics and every $9\le N\le31$, plus $N=33$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the new analytic extension is result 27. The next uncovered dimensions are respectively 28 and 32.
 
 A separate new strong nonic seed at $N=21$ has an explicit rational construction and an independently verified determinant; see result 24. This strengthens the available seed data inside the established concentration range.
 
@@ -363,3 +363,40 @@ The [complete proof](../msg/uniform-seed-progress.md) passed [independent mathem
 Symmetry also imposes restrictions beyond a particular formula. On $V=\operatorname{Sym}^{14}\mathbb C^2$, every invariant septic annihilates the same invariant cubic, giving at least fifteen degree-four kernel vectors. The [scope lemma](../msg/septic-sl2-invariant-obstruction.md), SHA-256 `95269a81b849e119e15a675d144faa99e5a72dbb2edc1c85c016347ccad0b6a3`, passed [independent review](../msg/septic-sl2-invariant-review.md), including separate integer weight counts. This excludes every invariant covariant eight-form in that representation. The cubic obstruction is absent in the representation used by result 24. These are exact restrictions on specified families; they neither refute generic RC nor exclude unrestricted strong seeds.
 
 The uncorrected Casimir four-form has a separately derived [exact spectrum](../msg/casimir-spectrum-obstruction.md), SHA-256 `f9f33938bd9f4785e4ce23763993188cc86eaeb6ceaf10c47b0cbb2f2e1f920d`, accepted by [fresh full review](../msg/casimir-spectrum-review.md). Its degree-two middle pairing fails at the Pell dimensions $N=169,5741,195025,\ldots$; at $N=169$ the kernel has dimension $239$. The same calculation proves that its $k$th exterior power is nonzero exactly when $N\ge4k+3$, and determines its highest-spin eigenvalue. Nonzero powers and one nonzero channel do not imply a nondegenerate full pairing. These exact failures explain why the corrected seed does not justify uniform success of the uncorrected family.
+
+## 26. An exact model for one commuting even operator
+
+Let $(M,d)$ be a finite graded complex with differential of positive odd degree $q$, and let $t$ be a commuting operator of positive even degree $2e$. For actual auxiliary forms $\eta_k\in\Lambda^{q-2ek}X$ of positive degree, the cohomology of the total differential $d+\Gamma_M\sum_k t^k\mu_{\eta_k}$ is isomorphic, in physical degree and as a $\mathbb C[t]$-module, to
+
+\[
+H\!\left(H(M,d)\otimes\Lambda X,
+\Gamma_H\sum_k t^k\mu_{\eta_k}\right).
+\]
+
+The [complete foundation](../msg/nonic-seed-bridge.md), SHA-256 `fd207ae3738bd8689e733fb288843db4ec14a0b5f6f3b70066a72fab21a41a81`, passed [fresh whole-source review](../msg/nonic-seed-bridge-review.md). Each homogeneous cohomology string $\mathbb C[t]/(t^r)x$ has an explicit two-generator free resolution with $dv=t^ru$. Cycle representatives give a quasi-isomorphism to the original complex. A finite filtration by auxiliary degree preserves the comparison after coupling. This proves the exact model without assuming that a chosen contraction commutes with $t$ or discarding unknown mixed terms. It applies to one even operator and all its powers; the proof does not extend to several independent operators.
+
+Result 24 completes the nonic strong alphabet $9,13,17,21,25$. The accepted depth theorem now gives a nonempty full strong open at dimension 25 with one rank-24 quadratic $L$ satisfying
+
+\[
+L^3:H_D^9\hookrightarrow H_D^{15},\qquad
+L^2:H_D^{10}\hookrightarrow H_D^{14},\qquad
+L:H_D^{11}\hookrightarrow H_D^{13}.
+\]
+
+The complete premise assembly is included in the reviewed foundation. Its graded strings have centers 12 or 13 and lengths at most four. The exact model also proves a sharp method limitation: for every strong $D$ on 25 variables, every $L$, and every seven-variable auxiliary tuple, the actual family $D+L^4\tau_1+L^3\Psi_3+L^2\rho_5+L\sigma_7$ has $h^{11}=h^{21}\ge1{,}529{,}361$. In particular the linear auxiliary term does not repair GCW32 in this family. This is a restricted-family obstruction, not a generic counterexample.
+
+## 27. Nonic concentration at dimension thirty-three
+
+Choose the strong depth-three pair $(D,L)$ from result 26 and an eight-dimensional auxiliary space $X$. There exist actual forms $\Psi\in\Lambda^3X$, $\rho\in\Lambda^5X$, and $\sigma\in\Lambda^7X$ such that
+
+\[
+F=D+L^3\Psi+L^2\rho+L\sigma
+\qquad\text{has}\qquad
+\operatorname{supp}H_F\subseteq[12,21].
+\]
+
+This proves GCW and fixed RC at $(q,N)=(9,33)$ on a nonempty open of the full coefficient space. The [complete analytic proof](../msg/nonic-eight-auxiliary-extension.md), SHA-256 `ec334ea3983aeac3fa33988aa77ce0b96ff2a422a3b4c5f521a4cdb9c696a8fa`, passed [fresh review of the whole proof and foundation](../msg/nonic-eight-auxiliary-extension-review.md). No new numerical rank certificate is needed.
+
+The exact model reduces every required lower degree to eight graded string types. A strong cubic on seven variables plus a spectator makes $\Psi:\Lambda^2X\to\Lambda^5X$ injective. Choose $\rho$ outside its image with $\rho:X\to\Lambda^6X$ injective, and choose $\sigma\ne0$. All these actual coefficient conditions are simultaneously attainable. The only mixed low-degree map has first component $(\alpha,c)\mapsto\Psi\alpha+c\rho$, which is injective. This removes cohomology through degree eleven, and exterior duality removes degrees from twenty-two onward.
+
+The result adds an isolated dimension; it proves neither 32 nor 34. A spectator only preserves the fixed lower-degree vanishing. For the depth-three old pair, a construction using only positive powers of $L$ leaves at least $781{,}380$ degree-twelve classes for any larger auxiliary space. A pure auxiliary nine-form acts on these singleton strings and is outside that obstruction, so it remains available for further extension.

@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Twenty-five result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, exact Veronese formulations, uniform graph coverage with a cancellation barrier, geometric restrictions on possible obstructions, and exact limits of symmetric construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Twenty-seven result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, an exact one-operator model, exact Veronese formulations, uniform graph coverage with a cancellation barrier, geometric restrictions on possible obstructions, and exact limits of symmetric construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -118,3 +118,11 @@ The explicit rational corrected Casimir four-form on $\operatorname{Sym}^{20}\ma
 Result 25 retains three independently reviewed limits of possible generalizations: binary polynomials in two-forms have a uniform positive corank bound, every invariant septic on $\operatorname{Sym}^{14}$ has a fixed cubic annihilator, and the uncorrected Casimir four-form has exact Pell-family singularities. These do not limit unrestricted generic coefficients. The complete sources, reviews, and new determinant artifacts are retained together.
 
 The preceding row/global batch was committed as `2e73329`. This seed batch does not change the full RC range. A separate bridge audit is deriving the completed nonic alphabet's depth consequence and testing an exact one-quadratic reduction for further auxiliary extensions; those claims are not yet accepted here.
+
+## 2026-10-06: exact one-operator model and dimension thirty-three
+
+The complete [seed bridge](../msg/nonic-seed-bridge.md) passed a [fresh whole-source review](../msg/nonic-seed-bridge-review.md). Its explicit free resolution proves an exact cohomology model for any finite graded complex with one commuting even operator and arbitrary permitted auxiliary coefficients in its powers. This is uniform in the odd differential degree. It removes mixed higher-operation ambiguity only for that one-operator family. The completed nonic alphabet gives a strong dimension-25 pair of depth three, and the exact model proves the entire seven-auxiliary family fails GCW32 even with its linear term. These are result 26.
+
+The [eight-auxiliary extension](../msg/nonic-eight-auxiliary-extension.md) then passed a separate [full proof and foundation review](../msg/nonic-eight-auxiliary-extension-review.md). Its actual coefficient conditions are analytically attainable, and all eight string types have vanishing below degree twelve. Duality gives support $[12,21]$ on dimension 33. This adds the isolated case RC$(9,33)$, without claiming either neighboring even dimension, and is result 27. No new multiplication-rank calculation or old certificate replay was needed.
+
+The strong-seed batch was committed as `8ccd60e`. This next batch records the exact model, its independent reviews, and the first new analytic extension. Further extensions with a pure auxiliary nine-form are under separate reviews; they are not premises of the dimension-33 theorem.
