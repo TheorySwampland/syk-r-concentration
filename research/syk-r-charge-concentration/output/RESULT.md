@@ -638,3 +638,18 @@ The [complete source](../msg/septic-eleven-auxiliary-extension.md), SHA-256 `d48
 All required offsets are below seven, so these are injections with no incoming boundary. Right-wedging propagates them to the lower degrees. The exact one-operator model and exterior duality prove the displayed support on $2m+16$ variables. The accepted full-depth pairs on dimensions 17, 19, and 23 therefore prove full-space generic GCW and fixed RC at dimensions 28, 30, and 34, with respective supports $[11,17]$, $[12,18]$, and $[14,20]$.
 
 This closes the former first septic gap at dimension 28. It does not assert strongness or inherited quadratic depth of the even-dimensional outputs, and supplies no unrestricted iteration.
+
+## 42. Fixed auxiliary tuples at every higher odd order
+
+Let $q=2h+3$ and let $(D,L)$ be an actual strong full-depth pair on $2m+q-2$ variables. For $s=2k=10$, there is one fixed tuple of actual auxiliary forms $A_3,A_5,A_7,A_9$ that works for every odd $q\ge3$. For each $s=12,14,16$, one fixed tuple $A_3,A_5,\ldots,A_{s-1}$ works for every odd $q\ge7$. In each case,
+
+\[
+F=D+\sum_{j=0}^{\min(h,k-2)}L^{h-j}A_{2j+3},
+\qquad\operatorname{supp}H_F\subseteq[m+k-1,m+q+k-1].
+\]
+
+Each tuple depends only on its auxiliary dimension, independently of the old pair and interaction order. The [complete ten-variable source](../msg/odd-q-ten-auxiliary-extension.md), SHA-256 `e6026bb1743e04633386b20d73f388057c33e3002614bdce55bfda016f21b1cc`, passed [fresh whole-source review](../msg/odd-q-ten-auxiliary-extension-review.md). An explicit cubic-quintic product is invertible on linear inputs, supplying the new analytic ingredient; its proof includes the cubic boundary case.
+
+The [complete twelve-, fourteen-, and sixteen-variable source](../msg/odd-q-larger-auxiliary-extension.md), SHA-256 `0a8e625aaaed60cabcbbfc5c5cbd38985ddf11a762820674af4afe476dd35673`, passed [fresh whole-source review](../msg/odd-q-larger-auxiliary-extension-review.md). Accepted nonic auxiliary maps lift exactly when their tested sources already contain every permitted power of the quadratic variable. The bounded primitive construction covers the remaining lengths, and the separately accepted septic maps handle order seven. All newly appearing scalar inputs are retained.
+
+For each auxiliary dimension, finitely many nonempty coefficient opens suffice: beyond the last tested order, multiplication by a power of the quadratic variable gives an exact inclusion of targets with the same sources. This proves the simultaneous choice without an infinite intersection. The result uses the accepted finite certificates as premises without replay and introduces no new rank computation. It proves conditional generic GCW and fixed RC wherever the old pair exists; it does not supply missing strong seeds, preserve strongness of the output, or establish an iteration.
