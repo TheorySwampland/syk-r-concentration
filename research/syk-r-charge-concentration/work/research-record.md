@@ -48,3 +48,7 @@ The resulting strong septic witness has support $[9,14]$ on 23 variables. Specta
 The fifth batch, `e3deab7`, recorded the reviewed saturation theorem and conditional geometric criteria. This sixth batch records the complete symmetric certificate and new septic range. Frozen source files retain their historical pending-review language; the bound passing reviews and canonical result determine current acceptance.
 
 Uniform work continues separately on Schur-width exclusion, lower-regularity of the generic kernel, and a combinatorial construction valid for every odd $q$. Finite certificate success is not being used to infer the full conjecture.
+
+## 2026-10-06: side-route archive
+
+The [side route index](side-route-index.md) preserves the earlier parity and incidence diagnostics, relative-product tests, cubic kernel and three-volume examples, elementary quadratic work, Veronese handoff, and color-exhaustion limitations. It distinguishes reviewed results from conditional or superseded arguments and links their original computational artifacts. This is an archival batch, with no new mathematical acceptance or repeated verification. The source map also corrects the provenance of the rediscovered relative-product criterion to the existing upstream derivation.

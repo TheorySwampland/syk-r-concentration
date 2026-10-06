@@ -62,7 +62,7 @@ which is equivalent to $d=M_{d(1)}$. Any new rank-growth argument must retain th
 
 ## Recommended universal opening
 
-The highest-information opening is a **rank-stratified incidence theorem for actual coefficient action on the endpoint**, extending the successful mechanism of RESULTS46 through the boundary quotient. It would avoid requiring a small endpoint dimension and could address every critical degree $p$.
+An opening is a **rank-stratified incidence theorem for actual coefficient action on the endpoint**, extending the successful mechanism of RESULTS46 through the boundary quotient. It would avoid requiring a small endpoint dimension and could address every critical degree $p$. A subsequent archive search located the exact first-endpoint criterion already derived in [fixed endpoint coefficient ranks](../input/upstream/work/fixed-endpoint-coefficient-rank-strata.md), with [its review](../input/upstream/work/fixed-endpoint-coefficient-rank-strata-generator-gap-review.md). The derivation below is therefore a restatement of that existing reduction, not a new opening by itself; new progress requires its unresolved relative product bound or a replacement.
 
 For a generic critical $B$ on $n=q+2p$ variables with its earlier lower gap, put
 \[
@@ -96,7 +96,7 @@ Thus the **specific unproved inequality to test** is
 \[
 \boxed{\dim Z_u\ge\dim H_B^q-r\qquad(\operatorname{rank}\mu_u=r).}
 \]
-If valid on the actual generic $B$-open, it bounds each affine rank-$r$ locus by $r$, giving the desired projective bound and first-boundary exactness uniformly. It suffices to establish the inequality on a dense smooth open of each rank-stratum component. The task is to establish a product-density bound inside this principal quotient, or find a principal example showing this sufficient condition is too strong. An arbitrary level or self-dual module is not a valid test object. The tangent criterion and boundary descent were independently checked in this mapping task; the proposed product bound is not an accepted consequence of the ordinary exterior density theorem.
+If valid on the actual generic $B$-open, it bounds each affine rank-$r$ locus by $r$, giving the desired projective bound and first-boundary exactness uniformly. It suffices to establish the inequality on a dense smooth open of each rank-stratum component. The task is to establish a product-density bound inside this principal quotient, or find a principal example showing this sufficient condition is too strong. An arbitrary level or self-dual module is not a valid test object. The archived source already proves that ordinary ambient density followed by full boundary subtraction cannot supply this inequality, and gives a nongeneric three-volume quintic failure. The product bound under the generic maximal-rank hypotheses remains unproved.
 
 ## Exact alternative diagnostic
 

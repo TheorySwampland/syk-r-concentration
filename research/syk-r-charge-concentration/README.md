@@ -10,6 +10,7 @@ The [new accepted result](output/RESULT.md) extends septic concentration to ever
 * [Universal route checkpoint](work/upstream-map.md): a concise map of accepted mechanisms, missing hypotheses, and excluded routes.
 * [Detailed strategic map](msg/upstream-map.md): source-linked comparison of constructive fusion and boundary-aware incidence.
 * [Research record](work/research-record.md): current work, review status, and next action.
+* [Side route index](work/side-route-index.md): preserved special cases, failed implications, and superseded approaches, with their review boundaries.
 * `msg/`: detailed exchanges and independent review reports.
 * `work/`: evolving derivations. A file's existence does not mean its result has passed review.
 * [Accepted result](output/RESULT.md): reviewed conclusions from this exploration and their precise limits.

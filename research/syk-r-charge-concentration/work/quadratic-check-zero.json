@@ -1,0 +1,26 @@
+{
+  "q": 3,
+  "coefficient_degree": 2,
+  "N_minus_p": 5,
+  "prime": 1000003,
+  "rank_method": "sparse modular Gaussian elimination",
+  "type": [
+    {
+      "b": 0,
+      "c": 0,
+      "z": 11,
+      "reduced_N": 11,
+      "minimum_p": 6,
+      "source_dimension": 165,
+      "middle_dimension": 4620,
+      "target_nonzero_row_count": 15400,
+      "rank_in": 164,
+      "rank_out": 4456,
+      "homology_dimension_mod_prime": 0,
+      "integer_d_squared_zero": true,
+      "maximum_pivot_support_in": 2486,
+      "maximum_pivot_support_out": 14,
+      "seconds": 2.199
+    }
+  ]
+}
