@@ -170,3 +170,9 @@ The complete corrected derivative-family source passed fresh review, becoming re
 The side-route archive now also records the reviewed four-form-power reductions, including the indispensable quadratic correction in the two-variable extension, and the reviewed conditional septic third-boundary criterion. The latter proves the generic recurrence $h_{10}(28,7)\le\max\{0,h_{10}(27,7)-7\}$, but requires an actual middle minor omitting at most 2932 vertices to close the gap. The one bounded candidate omitted 28,319 vertices and missed that threshold. Its source, output, resource record, and component-checked three-color prefix are retained without an exhaustive replay or an accepted rank claim.
 
 The preceding septic dimension-39 batch was committed as `4eba6c4`. This archive changes no concentration range. A separate new cubic-septic product on eighteen variables has passed its author's one modular trial and is awaiting independent reconstruction and whole-assembly review; it is not yet an accepted premise.
+
+## 2026-10-06: nonic dimension forty-three
+
+The cubic-septic product on eighteen variables passed independent integer reconstruction and exact modular replay, including all 55,080 coordinates of its incoming-kernel identity. The principal determinant is $13064$ modulo $65521$, and the kernel is exactly the eighteen-dimensional $\Psi X$. A separate complete assembly review accepts every auxiliary string, the lower product-kernel argument, and the nine-form choice uniform over all linear residual directions. This proves GCW/RC at $(9,43)$ with support $[17,26]$, becoming result 38.
+
+The preceding derivative and route archive was committed as `85c6b54`. Nonic coverage is now $9\le N\le31$ plus $33,35,37,39,41,43$. No prior certificate was replayed; the first even gap remains 32. A newly successful strong-septic dimension-17 torus trial and its possible even-gap applications remain under separate review.

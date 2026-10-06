@@ -583,3 +583,18 @@ The [complete corrected source](../msg/derivative-auxiliary-family.md), SHA-256 
 For a complete contraction frame on an old $n$-space, Euler's identity absorbs the old form into the auxiliary terms. Every purely old $(n-q+2)$-form then gives a nonboundary class, proving $h_F^{n-q+2}\ge\binom n{q-2}$. This is outside the GCW window on $2n$ variables for every odd $q\ge5$. For the strong partial frames proposed at $(q,N)=(9,32)$ and $(7,28)$, the specified complete absorption is impossible: it would force a lower-degree annihilator of the old strong form. Neither partial family has a proved sufficient rank or a proved off-window obstruction.
 
 The same source extends result 34 to commuting operators of any positive even degrees $d_1,d_2$, with secondary degree $d_1+d_2-q$. For two first derivatives this is degree $q-2$, recovering the archived double-contraction action. No new concentration dimension or generic counterexample follows.
+
+## 38. Nonic concentration at dimension forty-three
+
+There are actual auxiliary coefficients on an eighteen-space for which the strong depth-three nonic pair on dimension 25 extends to
+
+\[
+F=D+\tau_9+L\sigma_7+L^2\rho_5+L^3\Psi_3,
+\qquad \operatorname{supp}H_F\subseteq[17,26].
+\]
+
+The [complete assembly](../msg/nonic-auxiliary-eighteen-progress.md), SHA-256 `16792d6644cf48667887849ee57f9dc68ee4d04ca39659a40df6a1af1a996598`, passed [fresh whole-source review](../msg/nonic-auxiliary-eighteen-review.md). It proves full-space generic GCW and fixed RC at $(9,43)$.
+
+The [new actual cubic-septic product](../msg/cubic-septic-product-eighteen.md), SHA-256 `767760e88a0684fbe704f2f253df7eae798d23e2dc71a7b70f750ee02cd88785`, has rank $3042$ on the $3060$-dimensional quartic space, with kernel exactly $\Psi X$. Its [independent reconstruction and whole proof review](../msg/cubic-septic-product-eighteen-review.md) reproduce the incoming 18-minor $270$ and complementary principal 3042-minor $13064$ modulo $65521$, and verify the entire incoming-kernel identity over the integers. The generator was unread until that reconstruction succeeded.
+
+The quartic kernel determines the cubic product kernel. A projective incidence bound then supplies one nine-form removing every residual linear direction simultaneously; a second open condition removes the remaining scalar direction. The shorter strings have separate analytic witnesses. Their four nonempty opens intersect in the full actual tuple space, and the exact model and duality give the stated support. Only the new small product minor was replayed. Neither dimension 42 nor strongness of the odd output follows.
