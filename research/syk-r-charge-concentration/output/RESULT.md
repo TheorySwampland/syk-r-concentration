@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration results are **$q=7$ in dimensions 24, 26, and 27** and **$q=9$ in dimensions 28 through 31 and dimension 33**. Together with the imported range, these give every $7\le N\le27$ for septics and every $9\le N\le31$, plus $N=33$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the new analytic extension is result 27. The next uncovered dimensions are respectively 28 and 32.
+The new concentration results are **$q=7$ in dimensions 24, 26, 27, 29, and 31** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39**. Together with the imported range, these give every $7\le N\le27$, plus $29,31$, for septics and every $9\le N\le31$, plus $33,35,37,39$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the new analytic extensions are results 27, 30, and 31. The next uncovered dimensions are respectively 28 and 32.
 
 A separate new strong nonic seed at $N=21$ has an explicit rational construction and an independently verified determinant; see result 24. This strengthens the available seed data inside the established concentration range.
 
@@ -400,3 +400,85 @@ This proves GCW and fixed RC at $(q,N)=(9,33)$ on a nonempty open of the full co
 The exact model reduces every required lower degree to eight graded string types. A strong cubic on seven variables plus a spectator makes $\Psi:\Lambda^2X\to\Lambda^5X$ injective. Choose $\rho$ outside its image with $\rho:X\to\Lambda^6X$ injective, and choose $\sigma\ne0$. All these actual coefficient conditions are simultaneously attainable. The only mixed low-degree map has first component $(\alpha,c)\mapsto\Psi\alpha+c\rho$, which is injective. This removes cohomology through degree eleven, and exterior duality removes degrees from twenty-two onward.
 
 The result adds an isolated dimension; it proves neither 32 nor 34. A spectator only preserves the fixed lower-degree vanishing. For the depth-three old pair, a construction using only positive powers of $L$ leaves at least $781{,}380$ degree-twelve classes for any larger auxiliary space. A pure auxiliary nine-form acts on these singleton strings and is outside that obstruction, so it remains available for further extension.
+
+## 28. Exact support reduction and an even-dimension obstruction
+
+For a strong depth-three nonic pair $(D,L)$ on dimension 25, let $X$ have dimension $s$ and allow every term in the common-quadratic family
+
+\[
+F=D+L^4\tau_1+L^3\Psi_3+L^2\rho_5+L\sigma_7+\eta_9.
+\]
+
+On a symplectic six-space $(W,\omega)$ define the smaller actual form $C'=\omega^3\Psi_3+\omega^2\rho_5+\omega\sigma_7+\eta_9$. Then
+
+\[
+\operatorname{supp}H_F=(9+\operatorname{supp}H_{C'})\cup(10+\operatorname{supp}H_{C'}).
+\]
+
+The [complete reduction](../msg/nonic-quadratic-model-reduction.md), SHA-256 `62ae9ee8012487bccd129b5189dafe72d1db393ebcf39c3eb2160d785dfc6b07`, passed [fresh whole-source review](../msg/nonic-quadratic-model-reduction-review.md). Every old string type and every corresponding symplectic primitive type has positive multiplicity. Replacing these multiplicities preserves support and the actual common coefficients. Ambient GCW is therefore equivalent to ordinary GCW for this smaller form when $s$ is even, and to its strong interior support when $s$ is odd. This is an equivalence within the stated coefficient family.
+
+For $s=9$, independent odd alternating blocks on length-four and length-two strings imply
+
+\[
+h_F^{12}=h_F^{22}\ge2{,}874{,}609.
+\]
+
+The good old pairs form a nonempty full open, and this cohomology lower bound is a closed determinantal condition. It therefore holds for every old $D,L$ and every auxiliary tuple in the displayed dimension-34 family, including its pure auxiliary nine-form and linear term. This excludes that family as a GCW34 witness, without implying a generic counterexample. It adds no concentration dimension.
+
+## 29. A cubic factor with an invertible product map
+
+For every even $N\ge12$ there exist actual forms $\Psi\in\Lambda^3X$ and $\sigma\in\Lambda^{N-7}X$, with $\dim X=N$, such that
+
+\[
+\Psi\sigma=\omega^{N/2-2},\qquad
+(\Psi\sigma):\Lambda^2X\xrightarrow{\sim}\Lambda^{N-2}X
+\]
+
+for a nondegenerate symplectic bivector $\omega$. The corresponding actual pair determinant is a nonzero polynomial. In source degree one, the analogous statement holds for every even $N\ge8$, with $\sigma$ of degree $N-5$ and product $\omega^{N/2-1}$.
+
+The [complete proof](../msg/cubic-septic-product-fourteen.md), SHA-256 `4c8cab61306e605496fedc2f7bb66f544a803036b9ddb39c5bc77531919d2119`, passed [fresh full review](../msg/cubic-septic-product-fourteen-review.md). Explicit concise primitive cubics give a rational local section of nondegenerate annihilating two-forms over a full cubic open. Its intersection with the accepted cubic concentration open makes the symplectic power an actual boundary. Lefschetz then supplies the product isomorphism. At $N=14$ this gives the cubic-septic product needed below. An odd cubic factor precludes injection in source degree at least three, so that extension is not claimed.
+
+## 30. Nonic concentration in three further odd dimensions
+
+The strong depth-three pair of result 26 admits actual auxiliary coefficients for
+
+\[
+F=D+\tau_9+L\sigma_7+L^2\rho_5+L^3\Psi_3
+\]
+
+with the following support bounds. Each complete proof has a separate fresh whole-source review.
+
+| Auxiliary dimension | Total dimension | Cohomology support | Proof and review |
+| --- | --- | --- | --- |
+| 10 | 35 | $[13,22]$ | [Proof](../msg/nonic-auxiliary-ten.md); [review](../msg/nonic-auxiliary-ten-review.md) |
+| 12 | 37 | $[14,23]$ | [Proof](../msg/nonic-auxiliary-twelve.md); [review](../msg/nonic-auxiliary-twelve-review.md) |
+| 14 | 39 | $[15,24]$ | [Proof](../msg/nonic-auxiliary-fourteen.md); [review](../msg/nonic-auxiliary-fourteen-review.md) |
+
+The bound proof hashes are respectively `85d59d30ed8c861dc109d84ccc421e4f2fa4d1c94bfbb34195b4c9c420133fd9`, `01a60cfe5c254e27b66028edb3a353e825dbd5db00573ae7ca91dba05bb0a6ef`, and `c9d5e87d1d17d791f63a976f98045163b917abe4f4da2b1d27ce65d3d4d48c09`.
+
+The exact model reduces the required vanishings to one maximal map for each string length. Each injectivity condition has an analytic witness; their nonempty opens intersect in the same full auxiliary coefficient space. Cubic boundary exactness and an invertible cubic-septic product control the longest strings. The fourteen-variable case uses result 29. Right-wedging propagates maximal-offset injectivity to every smaller required offset, and actual exterior duality gives the upper vanishing. No numerical rank certificate is needed; the optional ten-variable computation is supporting evidence only.
+
+These actual witnesses prove GCW and fixed RC on nonempty full coefficient opens at $(9,35),(9,37),(9,39)$. They do not prove the intervening even dimensions or strongness of these odd-dimensional outputs.
+
+## 31. A uniform eight-variable extension and new septic cases
+
+Let $q=2h+3\ge7$, and let $D$ be strong on dimension $2m+q-2$, with support $[m,m+q-2]$. Suppose the same quadratic $L$ gives injections
+
+\[
+L^h:H_D^m\hookrightarrow H_D^{m+2h},\quad
+L^{h-1}:H_D^{m+1}\hookrightarrow H_D^{m+2h-1},\quad
+L^{h-2}:H_D^{m+2}\hookrightarrow H_D^{m+2h-2}.
+\]
+
+Then actual auxiliary forms on an eight-space give
+
+\[
+F=D+L^h\Psi_3+L^{h-1}\rho_5+L^{h-2}\sigma_7,
+\qquad \operatorname{supp}H_F\subseteq[m+3,m+q+3].
+\]
+
+This is GCW on dimension $2m+q+6$. An arbitrary $L^{h+1}\tau_1$ is harmless. The quintic truncation requires only bottom $L$-injectivity and omits $\sigma$; the cubic truncation is the tensor sum $D+\Psi$.
+
+The [complete uniform theorem and application](../msg/odd-q-eight-auxiliary-extension.md), SHA-256 `917c3e5f4ca868c3142fbbc2ad2adccd1c0c549422bdaaf37d6e2b21a87684f4`, passed [fresh whole-source review](../msg/odd-q-eight-auxiliary-extension-review.md). Its five possible low string types are controlled by one actual tuple with $\Psi:\Lambda^2X\to\Lambda^5X$ injective, $\rho\notin\Psi\Lambda^2X$, $\rho:X\to\Lambda^6X$ injective, and $\sigma\ne0$. The exact model includes the pure auxiliary term when $h=2$.
+
+For septics, the independently strong dimension-23 open from result 10 intersects the inherited depth-two open from the accepted dimension-19 seed. Thus one actual pair has $L^2:H_D^9\hookrightarrow H_D^{13}$ and $L:H_D^{10}\hookrightarrow H_D^{12}$. The accepted six-variable theorem and the new eight-variable theorem give respectively support $[11,18]$ at dimension 29 and $[12,19]$ at dimension 31. Both prove new full-space generic GCW and RC. Dimensions 28 and 30 remain unresolved.

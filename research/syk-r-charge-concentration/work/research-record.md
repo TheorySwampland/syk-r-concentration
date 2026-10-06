@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Twenty-seven result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, an exact one-operator model, exact Veronese formulations, uniform graph coverage with a cancellation barrier, geometric restrictions on possible obstructions, and exact limits of symmetric construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Thirty-one result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, an exact one-operator model, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -126,3 +126,13 @@ The complete [seed bridge](../msg/nonic-seed-bridge.md) passed a [fresh whole-so
 The [eight-auxiliary extension](../msg/nonic-eight-auxiliary-extension.md) then passed a separate [full proof and foundation review](../msg/nonic-eight-auxiliary-extension-review.md). Its actual coefficient conditions are analytically attainable, and all eight string types have vanishing below degree twelve. Duality gives support $[12,21]$ on dimension 33. This adds the isolated case RC$(9,33)$, without claiming either neighboring even dimension, and is result 27. No new multiplication-rank calculation or old certificate replay was needed.
 
 The strong-seed batch was committed as `8ccd60e`. This next batch records the exact model, its independent reviews, and the first new analytic extension. Further extensions with a pure auxiliary nine-form are under separate reviews; they are not premises of the dimension-33 theorem.
+
+## 2026-10-06: analytic extension and exact family boundary
+
+The nonic constructions at dimensions 35, 37, and 39 each passed a complete independent review. Their maximal string maps have analytic injectivity witnesses in a common coefficient space, whose nonempty opens intersect. A new independently reviewed uniform cubic product theorem supplies the last dimension-39 ingredient. No new large rank computation is used. These are accepted results 29 and 30, with the auxiliary scripts retained only as optional supporting evidence.
+
+The uniform eight-variable theorem and its complete septic premise assembly also passed fresh review. It requires only three specified powers of one quadratic, rather than an unproved broad Lefschetz property. The accepted strong septic open at 23 inherits depth two from 19; six and eight auxiliary variables therefore give new RC dimensions 29 and 31. Result 31 records the theorem, its cubic and quintic truncations, and the two septic applications.
+
+Result 28 records the reviewed exact support reduction to a smaller symplectic coefficient family. Its odd auxiliary case demands strongness rather than ordinary GCW. At nine auxiliary variables, two independent alternating blocks force at least $2{,}874{,}609$ off-window classes in the complete dimension-34 family. Determinantal closure extends this bound to every old pair and every permitted tuple. This family failure is not a counterexample to generic RC.
+
+The preceding exact-model batch was committed as `bf59b1c`; the stable invariant-family archive as `c99ae99`. The accepted coverage is now septics $7\le N\le27$ plus $29,31$, and nonics $9\le N\le31$ plus $33,35,37,39$. The first even gaps remain 28 and 32. Active work tests further septic extensions, a uniform support theorem, and controlled couplings of more than one old even operator; none is assumed by the results in this batch.
