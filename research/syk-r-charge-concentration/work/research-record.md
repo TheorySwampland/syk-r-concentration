@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Fifty-two result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, exact operator models, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Fifty-three result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, exact operator models, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open, and work is active. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -274,3 +274,9 @@ The full character count, cost analysis, frozen recipe, actual generator, certif
 The complete cubicization source passed fresh independent review, separately from its contributor verification. The complete inhomogeneous-transfer and degree-raising-channel sources passed their combined fresh review; the latter binds corrected nondegeneracy hypotheses. Root read all complete sources and reviews. Their exact consequences and remaining possibilities are recorded in the [side-route index](side-route-index.md), without creating a new concentration entry.
 
 The arguments preserve actual boundaries, grading shifts, and the distinction between all-form and generic-form claims. They exclude the specified degree-retaining cubic reductions and restricted cofinal joins, but leave unrestricted mixed constructions open. No numerical rank or old certificate was replayed. The preceding invariant-product batch was committed as `32e3d2c`. A separate fixed-coefficient degree-five plan has been read in full and authorized for one execution; its prospective files and any developing artifacts are excluded from this archival batch.
+
+## 2026-10-06: full low-degree exactness of a fixed invariant quintic
+
+The fixed all-ones invariant quintic passed every prescribed degree-five spin block. Root read the complete source and fresh whole-source review. The independent implementation was frozen before receiving minimal physical row choices; all 49 new rational-chart reductions and every retained minor entry agree. The accepted stored singlet product supplies rank four without replay. Their characteristic-zero weighted rank is 53129, with exactly the actual incoming kernel line. Lower wedge extension gives full cohomology vanishing in degrees zero through five. Result 53 records this fixed-form theorem.
+
+The sole author run took 5.25 seconds and 69402624 bytes maximum resident memory; the independent chart and minor reconstruction took 13.79 seconds and 352206848 bytes. Complete plans, executed sources, fixed input, certificates, run record, row adapter, independent archive, comparison, and final review are retained. The review's scope is every retained proof minor, not the discarded full images or a repetition of accepted computations. No new concentration range is inferred. The preceding degree-change batch was committed as `540a7d0`. A prospective degree-ten feasibility plan is excluded from this completed batch.

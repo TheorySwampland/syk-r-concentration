@@ -1,0 +1,110 @@
+{
+  "execution_status": "completed",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "accepted_product_commit_reported_by_parent": "32e3d2c",
+  "verified_frozen_input_sha256": {
+    "strong-quintic25-sl2-degree-five-plan.md": "8988c242e5d7b60407511b8a252ba998fb956c4a906e5466e0e7b6567bc03dbc",
+    "strong-quintic25-sl2-degree-five-plan.json": "9f1fde7752afb95c28f762610cb61ac385e3745cebf4ef6ca654e59c504307b2",
+    "strong-quintic25-sl2-product-plan.json": "990c33848cfd967e7e587c9f13a8f85ed77329dc4d456d7ab80e55cb63831b72",
+    "strong-quintic25-sl2-product-review.md": "5f553fa9bafbb226e94cd546fe5a3f41d537acadfc49d06d8ff4175f1a0c6d8c",
+    "strong-quintic25-sl2-product-certificate.json": "9ef5f8f0220365960e264abd7cf58ba6c46133a2c021ed412bfcfd777e5bb4f9",
+    "strong-quintic25-sl2-product-degree-ten.bin": "8a48b48996c1cefbf6a8aa48000d5fe3ef3712b86f3fa1677f3ab33f4ad256ea",
+    "strong-quintic25-sl2-character-count.json": "9a0e871369e1db43b130afd39e5c0e1b27277e736161801a08fbb26aa7327c99"
+  },
+  "generator_sha256": "0eeb0485eadc117d357ad16d889c598e4cc3512cb0207a9d0810d8d80daa6417",
+  "runner_sha256": "662a161911aeee5886a7415973eb92d033ee3060d22356fe688f6d0f6e1dec8e",
+  "executable_sha256": "d0ec1a55c99fadc44ae77548795399765a094c262a55fcd7d2d671ac55e894d1",
+  "compile_command": [
+    "clang++",
+    "-O3",
+    "-std=c++20",
+    "-Wall",
+    "-Wextra",
+    "-pedantic",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-five.cpp",
+    "-o",
+    "/private/tmp/strong-quintic25-sl2-degree-five"
+  ],
+  "command": [
+    "/usr/bin/time",
+    "-l",
+    "/private/tmp/strong-quintic25-sl2-degree-five",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-five-input.txt",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-five-certificate.json",
+    "0eeb0485eadc117d357ad16d889c598e4cc3512cb0207a9d0810d8d80daa6417",
+    "662a161911aeee5886a7415973eb92d033ee3060d22356fe688f6d0f6e1dec8e",
+    "df908dbbdb6ca3d39f197d3b50985c032332632ac4b411d4fee0e675e317ce59"
+  ],
+  "returncode": 0,
+  "observed_outer_elapsed_seconds": 5.26231808308512,
+  "stdout": "imported singlet rank 4 determinant 30596\nspin 1 chart 1383/1383 image 6/6 determinant 60379 elapsed 0.398573\nspin 2 chart 1367/1367 image 16/16 determinant 48634 elapsed 0.788931\nspin 3 chart 1350/1350 image 17/17 determinant 36361 elapsed 1.14396\nspin 4 chart 1324/1324 image 26/26 determinant 34344 elapsed 1.51097\nspin 5 chart 1297/1297 image 27/27 determinant 45354 elapsed 1.86174\nspin 6 chart 1261/1261 image 36/36 determinant 10697 elapsed 2.21526\nspin 7 chart 1225/1225 image 36/36 determinant 2828 elapsed 2.52792\nspin 8 chart 1181/1181 image 44/44 determinant 19093 elapsed 2.82811\nspin 9 chart 1138/1138 image 43/43 determinant 32235 elapsed 3.09639\nspin 10 chart 1087/1087 image 51/51 determinant 49218 elapsed 3.33209\nspin 11 chart 1038/1038 image 49/49 determinant 16663 elapsed 3.53665\nspin 12 chart 983/983 image 55/55 determinant 28590 elapsed 3.71374\nspin 13 chart 931/931 image 52/52 determinant 15103 elapsed 3.8654\nspin 14 chart 874/874 image 57/57 determinant 39457 elapsed 3.98646\nspin 15 chart 820/820 image 54/54 determinant 49517 elapsed 4.09326\nspin 16 chart 763/763 image 57/57 determinant 46276 elapsed 4.17454\nspin 17 chart 710/710 image 53/53 determinant 61371 elapsed 4.24512\nspin 18 chart 654/654 image 56/56 determinant 38850 elapsed 4.29929\nspin 19 chart 603/603 image 51/51 determinant 64956 elapsed 4.34504\nspin 20 chart 550/550 image 53/53 determinant 57414 elapsed 4.38303\nspin 21 chart 502/502 image 48/48 determinant 4099 elapsed 4.4131\nspin 22 chart 453/453 image 49/49 determinant 42009 elapsed 4.43669\nspin 23 chart 409/409 image 44/44 determinant 56951 elapsed 4.45482\nspin 24 chart 365/365 image 44/44 determinant 24938 elapsed 4.4689\nspin 25 chart 326/326 image 39/39 determinant 25668 elapsed 4.48126\nspin 26 chart 287/287 image 39/39 determinant 33212 elapsed 4.49079\nspin 27 chart 253/253 image 34/34 determinant 15878 elapsed 4.50075\nspin 28 chart 220/220 image 33/33 determinant 24040 elapsed 4.50649\nspin 29 chart 192/192 image 28/28 determinant 3142 elapsed 4.51154\nspin 30 chart 164/164 image 28/28 determinant 18627 elapsed 4.5158\nspin 31 chart 141/141 image 23/23 determinant 46407 elapsed 4.51941\nspin 32 chart 119/119 image 22/22 determinant 57878 elapsed 4.5222\nspin 33 chart 101/101 image 18/18 determinant 31498 elapsed 4.52442\nspin 34 chart 84/84 image 17/17 determinant 5156 elapsed 4.52637\nspin 35 chart 70/70 image 14/14 determinant 42654 elapsed 4.52793\nspin 36 chart 57/57 image 13/13 determinant 46326 elapsed 4.52927\nspin 37 chart 47/47 image 10/10 determinant 38746 elapsed 4.5304\nspin 38 chart 37/37 image 10/10 determinant 17007 elapsed 4.53133\nspin 39 chart 30/30 image 7/7 determinant 32892 elapsed 4.53206\nspin 40 chart 23/23 image 7/7 determinant 11737 elapsed 4.53268\nspin 41 chart 18/18 image 5/5 determinant 11177 elapsed 4.53318\nspin 42 chart 13/13 image 5/5 determinant 19871 elapsed 4.53361\nspin 43 chart 10/10 image 3/3 determinant 20054 elapsed 4.53395\nspin 44 chart 7/7 image 3/3 determinant 2434 elapsed 4.53424\nspin 45 chart 5/5 image 2/2 determinant 8166 elapsed 4.53448\nspin 46 chart 3/3 image 2/2 determinant 33525 elapsed 4.53469\nspin 47 chart 2/2 image 1/1 determinant 41695 elapsed 4.53486\nspin 48 chart 1/1 image 1/1 determinant 45328 elapsed 4.53502\nspin 50 chart 0/0 image 1/1 determinant 13110 elapsed 4.53513\nall_degree_five_targets_passed; certified weighted rank sum 53129; internal seconds 4.53514\n",
+  "time_stderr": "        5.25 real         4.53 user         0.06 sys\n            69402624  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                4838  page reclaims\n                  21  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   5  voluntary context switches\n                 222  involuntary context switches\n         77122533359  instructions retired\n         15357315806  cycles elapsed\n            66584984  peak memory footprint\n",
+  "coefficient_nonzero_terms": 1392,
+  "postrun_arithmetic_and_binding_check": {
+    "generator_binding": true,
+    "runner_binding": true,
+    "input_binding": true,
+    "fixed_prime_and_tuple": true,
+    "ascending_block_prefix": true,
+    "coefficient_matches_import": true,
+    "pair_count_bound": true,
+    "source_elimination_update_bound": true,
+    "raw_image_rank_update_bound": true,
+    "peak_raw_image_slot_bound": true
+  },
+  "planned_count_bounds": {
+    "active_spin_blocks": 50,
+    "new_spin_blocks_if_singlet_imported": 49,
+    "max_source_multiplicity": 57,
+    "max_source_multiplicity_spins": [
+      14,
+      16
+    ],
+    "sum_source_multiplicity": 1394,
+    "sum_required_multiplicity_rank": 1393,
+    "required_physical_rank": 53129,
+    "all_source_chart_slots": 1000462,
+    "new_source_chart_slots": 993492,
+    "all_dense_raising_matrix_slots": 26587811,
+    "new_dense_raising_matrix_slots": 24651545,
+    "all_dense_pivot_factor_slots": 25645037,
+    "new_dense_pivot_factor_slots": 23715716,
+    "all_raw_image_slots_with_all_five_singlet_columns": 60115695,
+    "all_raw_image_slots_with_four_selected_singlet_columns": 60044773,
+    "new_non_singlet_raw_image_slots": 59761085,
+    "all_retained_square_minor_slots": 57679,
+    "new_retained_square_minor_slots": 57663,
+    "peak_dense_raising_matrix_slots": 1936266,
+    "peak_source_chart_slots": 58038,
+    "peak_raw_image_slots": 3174545,
+    "peak_raw_image_spin": 12,
+    "peak_raw_image_bytes_uint32": 12698180,
+    "all_literal_wedge_pair_checks_upper": 1394644028,
+    "new_literal_wedge_pair_checks_upper": 1384927848,
+    "all_naive_raising_row_update_slots_upper": 29953491925,
+    "new_naive_raising_row_update_slots_upper": 27264018451,
+    "all_naive_raw_image_rank_update_slots_upper": 2651163535,
+    "new_naive_raw_image_rank_update_slots_upper": 2650028783,
+    "meaning": "Exact arithmetic on the existing character counts. Upper bounds for literal dense/sparse procedures, not runtime or observed memory measurements. No physical matrix was built."
+  },
+  "measurement_scope": "Observed generator process time and maximum resident set size from /usr/bin/time -l; macOS reports that RSS in bytes. These observations are separate from count-based array and arithmetic bounds. No independent reconstruction is included.",
+  "artifacts": {
+    "strong-quintic25-sl2-degree-five.cpp": {
+      "bytes": 23921,
+      "sha256": "0eeb0485eadc117d357ad16d889c598e4cc3512cb0207a9d0810d8d80daa6417"
+    },
+    "strong-quintic25-sl2-degree-five.py": {
+      "bytes": 9544,
+      "sha256": "662a161911aeee5886a7415973eb92d033ee3060d22356fe688f6d0f6e1dec8e"
+    },
+    "strong-quintic25-sl2-degree-five-input.txt": {
+      "bytes": 20524,
+      "sha256": "df908dbbdb6ca3d39f197d3b50985c032332632ac4b411d4fee0e675e317ce59"
+    },
+    "strong-quintic25-sl2-degree-five-certificate.json": {
+      "bytes": 5135957,
+      "sha256": "1128ed7b7d6ea8f45a8bbc06c90209bf534580b98e75bce55c9c946ec4cc361c"
+    }
+  },
+  "scope": "One fixed all-ones invariant quintic at65521; stored singlet reuse and 49 ascending nonsinglet degree-five RREF blocks only. Stop on first failure, no retries, coefficient/prime/degree change, or projector."
+}

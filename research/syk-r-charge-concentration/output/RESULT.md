@@ -889,3 +889,21 @@ Consequently every nonzero invariant quintic $C\in A_5$ has no invariant quartic
 \]
 
 The target degree ten in this computation belongs to the differential from degree five; it does not certify the critical outgoing degree-ten map. Nontrivial irreducible cohomology, full lower exactness, and strong25 remain unproved. The full character count and prospective larger construction costs are retained separately as preparation. Both authorized product calculations ran successfully; the review discloses an unused failure branch that would have stopped earlier than the frozen plan, without changing or rerunning the executed evidence.
+
+## 53. Full degree-five exactness for one invariant quintic
+
+For the normalized rational invariant basis of result 52, fix $C=C_0+C_1+C_2+C_3+C_4$ on $V=\operatorname{Sym}^{24}\mathbb Q^2$. Then
+
+\[
+\operatorname{rank}(C\wedge-:\Lambda^5V\to\Lambda^{10}V)=53129,
+\qquad\operatorname{Ann}^5(C)=\mathbb QC,
+\qquad H_C^p=0\quad(0\le p\le5).
+\]
+
+The [complete fixed-coefficient source](../msg/strong-quintic25-sl2-degree-five.md), SHA-256 `499a75b19cd469ad008893736a541db12c85bf33c38ccb12505bb59d90df7522`, passed [independent reconstruction and whole-source review](../msg/strong-quintic25-sl2-degree-five-review.md). The final review supersedes the source's pre-review status wording. One fixed prime, 65521, and one coefficient tuple were used. All 49 nonsinglet highest-weight source charts and their full-column physical minors pass; the singlet rank four follows from the accepted stored product witness. Their weighted rank sum is 53129, exactly one below $\binom{25}{5}$.
+
+The reviewer froze a separate implementation before receiving the author's selected physical rows. It independently reconstructed all 993492 new chart entries, all 57679 retained physical square-minor entries, and the fixed coefficient. Every entry and determinant agrees. Rational source charts have unit pivot determinants in $\mathbb Z_{(65521)}$, so the physical minors prove characteristic-zero ranks. The proof uses semisimplicity only in characteristic zero. The review reconstructs every retained proof minor, without replaying the author's discarded full images or the old product computation.
+
+Oddness supplies the kernel line $\mathbb QC$, which is exactly the actual incoming image. A nonzero four-form has at least 21 independent vector products, so it cannot annihilate $C$ when the degree-five annihilator is one-dimensional. Wedge extension gives all lower injections. The certificate therefore establishes full cohomology vanishing through degree five, beyond the earlier singlet result.
+
+It supplies the actual degree-ten incoming rank 53129. The outgoing rank target 3215631 remains unproved; no degree-six-through-ten rank, strong25 seed, or new RC dimension follows from this package.
