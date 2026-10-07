@@ -1574,3 +1574,144 @@ If $\mathcal B_p^{\rm jet}$ is the image of this full map, the proved faithfulne
 The [complete proof](../msg/laughlin-higher-degree-first-jet-quotient.md), SHA-256 `f51bbeea89c179ef3f08c6daaa0fb61458117df2da8dec4e8727e769aae5df63`, passed a [complete independent review](../msg/laughlin-higher-degree-first-jet-review.md), including every coupled degree-$(q+1)$ equation, both surviving shuffle occupancies, the cardinal incoming formula, and the triple-row normalization. Root read the entire source and review. No matrix trial or certificate replay was used.
 
 Equality of the actual cycle-jet image with the incoming jet image remains unproved. Thus this theorem identifies higher cycles faithfully and retains their true boundary quotient; it does not prove their vanishing, add a full generic RC parameter, or remove the known invariant-cubic failure at $N=19$. The full fixed RC objective remains unresolved.
+
+## 72. Simple cross-pole bound for the next Laughlin boundary
+
+Let $q\ge3$ be odd, let $m\ge9$ be odd and nontriangular, and fix $C=\Delta_q^m$. For every actual degree-$(q+1)$ cycle $\alpha$ in a polynomial cutoff containing $C$, put $U=(u_1,\ldots,u_{q-1})$ and use the first jet from result 71. Then
+
+\[
+\boxed{\prod_{i=1}^{q-1}(t-u_i)^{m-1}\mid j_t\alpha(U).}
+\]
+
+Consequently $F_\alpha(U,t)=j_t\alpha(U)/C(U,t)$ has at most simple poles along $t=u_i$. The proof uses no separate-degree bound. It does not establish divisibility of the numerator by $\Delta_{q-1}(U)^m$.
+
+The complete paired shuffle retains both the balanced assignments and the assignments omitting one pair from $C$. Colliding two pair centers first proves actual total triple order at least five. An adjacent recurrence then removes two consecutive orders from the first jet, including each possible odd order. Its interior elimination coefficient is
+
+\[
+\frac{2\bigl((m+1)(k-4)(k-1)+8(m-5)\bigr)}{k+1}>0.
+\]
+
+At the first mixed row $k=m-3$, the balanced forcing must also be included. The resulting coefficient is $m(m-3)(m-5)(m-7)/12\ne0$. In both steps, two gauged odd matching equations close to an even matching equation on the full rational field, forcing the relevant germ to vanish. This proves the exponent $m-1$ without setting the mixed forcing to zero. Higher total triple order does not follow in general, because a factor $\Delta_3^3$ can be invisible to the first normal jet.
+
+The [base triple-germ proof](../msg/laughlin-next-boundary-triple-germ-contributor.md), SHA-256 `7f93170c2b69ff75875993e27177013ee3875a55860a0f141dd4a852b0a5bb9c`, and [complete recurrence and mixed endpoint](../msg/laughlin-next-boundary-simple-pole-contributor.md), SHA-256 `f2247e4fa3b3c31265369e79a18f8019aadb5ed7095f6bd31ce6def52fb544e1`, passed a [fresh whole-source review](../msg/laughlin-next-boundary-simple-pole-review.md). Root read both complete derivations and the review. The restrictions at $m=5,7$ are restrictions of this proof, not asserted failures of the bound.
+
+A separate [physical-lift theorem](../msg/laughlin-next-boundary-image.md), SHA-256 `4c37796c59c11ed50eccaf27f1b8433667f1dad6f1866fd9637e03de4b3aba45`, passed its own [complete independent review](../msg/laughlin-next-boundary-image-review.md). For odd $m\ge5$, set $k=q-1$, $d=mk$, $T=(m+1)k-2$, and $Q=\prod_i(t-u_i)$. Every jet
+
+\[
+\Delta_k(U)^mQ^{m-1}G(U,t),\qquad
+G\text{ symmetric in }U,\quad \deg_{u_i}G\le1,\quad\deg_tG\le T,
+\]
+
+lifts to an actual source in $\Lambda^{q+1}\operatorname{Sym}^d\mathbb C^2$. Its residual space is $\operatorname{Sym}^k\mathbb C^2\otimes\operatorname{Sym}^T\mathbb C^2$. The incoming jets form the injective copy $G_v=Qv'-mQ'v$ of $\operatorname{Sym}^d\mathbb C^2$; the quotient has dimension $(m+1)k^2-2$. Thus even this stronger proposed divisibility and physical jet integrability do not imply the incoming-image condition. The lifted sources are not asserted to be cycles. Neither result proves next-boundary exactness or adds generic RC coverage.
+
+## 73. Highest-source channel in the three-quasihole family
+
+At $N=3q+1$, let $V=\operatorname{Sym}^{3q}\mathbb C^2$, with odd $q\ge3$. Let $L_q\cong\operatorname{Sym}^3\mathbb C^2$ be the specified discriminant-covariant component of the three-quasihole family, and let $M_q\cong\operatorname{Sym}^{A}\mathbb C^2$, $A=q(2q+1)$, be the unique highest irreducible component of $\Lambda^qV$. Then
+
+\[
+\boxed{\dim\ker(C\wedge-|_{M_q})\le3\quad\text{for every }0\ne C\in L_q.}
+\]
+
+This includes singular binary cubics. For the specified smooth cubic orbit at $q=3,5$, the restricted map is injective on the entire $22$- and $56$-dimensional component, respectively.
+
+The proof relates an actual exterior coefficient condition to positive-coupling Dunkl operators. Writing $C_P=\Delta_q^3P$ and $w_0=v_0\wedge\cdots\wedge v_{q-1}$, it proves
+
+\[
+C_P\wedge w_0=0\quad\Longleftrightarrow\quad e_q(T_{\kappa=2})P=0.
+\]
+
+The surviving Slater coefficients are exactly Schur coefficients indexed by $(q^q)+\nu$. Their torus pairing is orthogonality to the ideal $e_qR$. A shared orthogonal Jack basis identifies the same orthogonal complement in the nondegenerate Dunkl Fischer pairing. The accepted full-ring ideal descent, with raising parameter three and coupling two, then shows that at least one actual channel is active. It also excludes a nonzero member of the full three-quasihole family annihilating all of $M_q$.
+
+For a smooth cubic and $a\ge4$, the complete kernel table for an equivariant map out of $\operatorname{Sym}^3\otimes\operatorname{Sym}^a$ depends only on its active transvectant orders $S\subset\{0,1,2,3\}$:
+
+| Active order | Fixed-cubic kernel dimension |
+| --- | --- |
+| None | $a+1$ |
+| Order zero, or at least two orders | $0$ |
+| Only order one | $1$ if $3\mid a$, otherwise $0$ |
+| Only order two | $2$ if $a\equiv1\pmod3$, otherwise $1$ |
+| Only order three | $3$ |
+
+For an arbitrary nonzero cubic, any active order gives a differential equation of order at most three at an ordinary point, proving the uniform bound. At $q=3$, a nonzero coefficient activates the Cartan channel. At $q=5$ that channel is absent, but a separate nonzero coefficient activates order one, and $3\nmid55$ gives injection.
+
+The [complete channel source](../msg/three-quasihole-middle-channel.md), SHA-256 `5b7d8609c93778fe56f8cb9c8a7406b92de26631e7e0536231d106b6010b62f3`, and [smooth-cubic criterion](../msg/smooth-cubic-channel-injectivity.md), SHA-256 `9885bc2f318439c50427cb82bd7bbee7fcc733a3a37211f6e80e81fb2415d8e7`, passed a [fresh complete review](../msg/three-quasihole-middle-channel-review.md). The two finite coefficients had already been independently evaluated by two methods and were not replayed in that review. Root read both proofs and the review. The actual incoming line $\mathbb CC\subset L_q$ is disjoint from $M_q$. The other source components remain uncontrolled; this is neither full middle exactness nor a new generic RC case.
+
+## 74. Even Laughlin square and the complete order-six power map
+
+Let $r\ge2$ be even, put $W=\operatorname{Sym}^{3r-3}\mathbb C^2$, and let $A=\Delta_r^3\in\Lambda^rW$. If $R_{t,s}$ denotes the symmetric sum over ordered partitions into $t$ blocks of size $s$, with each summand the product of the squared block Vandermondes, then
+
+\[
+\boxed{A^2=c_r\Delta_{2r}R_{4,r/2},\qquad c_r\ne0.}
+\]
+
+An elementary cluster lemma proves the identity: the symmetric polynomials in $ts$ variables, separately bounded by degree $2(s-1)$ and vanishing whenever $t+1$ variables coincide, form the line spanned by $R_{t,s}$. Restriction to $t$ equal variables is injective by a degree count, and its forced quadratic divisor reduces the assertion to $s-1$. The actual shuffle $A^2$ has order at least twelve at five coincident variables; division by the full Vandermonde removes ten orders. The accepted nonzero-square theorem supplies the nonzero scalar.
+
+Write $r=2a+2$, so $\dim W=6a+4$. The critical square map is
+
+\[
+A^2\wedge-:\Lambda^aW\longrightarrow\Lambda^{5a+4}W.
+\]
+
+It is an isomorphism on the unique highest irreducible source component, for every $a\ge0$. The rectangular Schur coefficient of $R_{4,a+1}$ is a strictly positive unitary-torus integral: after centering, all four squared block Vandermondes become a positive product of absolute squares. This gives a nonzero pairing of the two extreme source wedges. The same coefficient proves that the hole-dual form $*A^2$ is not divisible by $\Delta_{2a}^3$ when $a\ge2$.
+
+At $r=6$, the full critical map is an isomorphism:
+
+\[
+\boxed{(\Delta_6^3)^2\wedge-:
+\Lambda^2\operatorname{Sym}^{15}\mathbb C^2
+\xrightarrow{\sim}
+\Lambda^{14}\operatorname{Sym}^{15}\mathbb C^2.}
+\]
+
+The source is a multiplicity-free sum of eight irreducibles of weights $28,24,\ldots,0$. Two fivefold target clusters and four free coordinates give a necessary linear functional of the actual shuffle, reduced to an eight-variable hafnian. Its double-residue coefficient satisfies
+
+\[
+\mathcal L((v-u)^e)=\frac1{24}e(e-2)(e-4)(e-6)(e-11)(e-13)(e-15)(e-17).
+\]
+
+It detects four irreducibles; explicit descendants in the other four have nonzero values $3027024$, $1330560$, $476280$, and $120960$. Since the actual kernel is $SL_2$-stable, these eight detections prove that it is zero. Lower source degrees and duality give every square map maximal rank. The accepted first-power theorem and the vanishing target for powers at least three then prove maximal rank for every power of this order-six form.
+
+The [uniform square proof](../msg/even-laughlin-square-critical.md), SHA-256 `198b8bb399ae2bb25500f480166cf1492e1865644242cd3338615885337a9be1`, and [complete order-six proof](../msg/even-laughlin-square-r6-confluence.md), SHA-256 `eb8db7dfe6f77b07aee7150820da7bc59cfca10467b79ad19c14e3fe454e2a37`, passed a [fresh whole-package review](../msg/even-laughlin-square-review.md). The [exact coefficient checker](../work/square-r6-confluence/check_coefficient.py) was run by its author and independently by a contributor; the reviewer inspected its full coverage without another execution. Root read both proofs, the checker, and the review. For even $r\ge8$, the other critical square blocks remain unresolved. No odd-form jet-image equality or new generic RC parameter follows.
+
+## 75. Common physical residue at the next Laughlin boundary
+
+Let $q\ge3$ be odd, let $m\ge9$ be odd and nontriangular, put $d=m(q-1)$ and $C=\Delta_q^m\in\Lambda^q\operatorname{Sym}^d\mathbb C^2$, and let $\alpha$ be an actual degree-$(q+1)$ cycle. Suppose additionally that $\alpha$ has total order at least $m$ at every generic triple collision. Then there is one unique polynomial $v\in\mathbb C[t]_{\le d}$ such that
+
+\[
+\boxed{\operatorname*{Res}_{t=u_i}
+\frac{j_t\alpha(U)}{C(U,t)}=-m\,v(u_i)
+\quad\text{for every }i.}
+\]
+
+The triple-order hypothesis holds automatically at $m=9$. Thus this is an unconditional theorem for that exponent and every odd $q\ge3$. Subtracting the actual boundary $C\wedge v$ removes every distinguished-point pole from the normalized cycle jet.
+
+The proof uses $q-2$ ordinary pairs and a five-point cluster in the literal target. At angular degree $2m$, the triple-order hypothesis and slot count force exactly two cluster points into $C$ and three into the source. Exterior multiplication by the nondegenerate angular two-form $(b-a)^m$ is injective on three-forms, including spectators. The leading and first transverse ordinary-pair coefficients therefore give the odd matching common-kernel equations on the normalized angular source. An even matching argument first removes its extra poles at ordinary-coordinate/cluster-center collisions. The accepted odd theorem then applies in its original diagonal-localized domain and makes this source independent of the ordinary variables.
+
+Taking its first normal jet gives a single polynomial residue function $\lambda(s)$. Inversion in the physical rectangle gives $\lambda_{\iota\alpha}(s)=(-1)^{q(q-1)/2}s^d\lambda_\alpha(s^{-1})$, so $\deg\lambda\le d$ and $v=-\lambda/m$ is physical. At $m=9$, result 72 makes every angular component of degree below nine have zero first jet. Such an alternating component would be divisible by $\Delta_3^3$, of degree nine, and must vanish. This proves the required full triple order in that case. For $m\ge11$, lower angular terms divisible by $\Delta_3^3$ can remain invisible, so the additional hypothesis is retained.
+
+The [complete source](../msg/laughlin-next-boundary-residue-contributor.md), SHA-256 `3c43a675890f61576304299c77401ee0fc28ea71d2810a8a77a155b0fa4bc01d`, passed a [fresh whole-source review](../msg/laughlin-next-boundary-residue-review.md), including all 23 equations, complete occupancies, exact operator domains, inversion signs and the unconditional exponent-nine implication. Root read the full source and review. The remaining normalized jet may be nonzero and may still have ordinary-coordinate poles. Neither next-boundary exactness nor new generic RC coverage follows.
+
+## 76. Even Laughlin injection through its own degree
+
+Let $r\ge2$ be even and $m\ge5$ odd and nontriangular. Put $W_0=\mathbb C[z]_{\le m(r-1)}$ and $A=\Delta_r^m\in\Lambda^rW_0$. For every finite-dimensional vector space $V$ containing $W_0$,
+
+\[
+\boxed{A\wedge-:\Lambda^kV\hookrightarrow\Lambda^{k+r}V
+\quad\text{for every }0\le k\le r.}
+\]
+
+This gains one source degree over the earlier even-form theorem and permits arbitrary spectator directions. The range includes $m=5,7$; it makes no degree-$r$ claim for excluded triangular exponents, including $m=3$.
+
+For $\beta$ of degree $r$ in a polynomial cutoff, pairing the $2r$ target coordinates gives exactly
+
+\[
+[\epsilon_1\cdots\epsilon_r](A\wedge\beta)(x_1+\epsilon_1,x_1-\epsilon_1,\ldots)
+=2^r(-1)^{r(r-1)/2}\Delta_r(x)^{2m}
+I_r(2m)\!\left(\frac{\beta(x)}{\Delta_r(x)^m}\right).
+\]
+
+Every nonbalanced assignment doubles a pair in $A$ and vanishes at the requested coefficient. Even rational-field injection forces $\beta=0$. Extending a nonzero source monomial propagates injection downward; splitting off the spectator exterior degree proves the arbitrary-enlargement statement.
+
+The [complete source](../msg/even-laughlin-nontriangular-injection.md), SHA-256 `ba9b46985a2f895662569ed1ce8facfe8b1e5bc337933bbb340c031eaf617151`, passed a [fresh independent review](../msg/even-laughlin-nontriangular-injection-review.md). The review corrected one range omission in a separate odd-cycle application: the imported cross-factor cutoff is used only for $m\ge9$. The theorem above and its proof were unchanged. Root read the whole proof, corrected application and review.
+
+For the odd-form problem, the top-orbital contraction of $\Delta_q^m$ is this even form with $r=q-1$, so it injects through degree $q-1$ on the entire original space. The actual two-orbital cycle equation also contains other source components; they cannot be dropped to infer an isolated even-form kernel equation. The required adjacent-coefficient syzygy or jet-image theorem remains unproved. No new odd-form exactness or generic RC parameter is asserted.
