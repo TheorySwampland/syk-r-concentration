@@ -1442,3 +1442,84 @@ For the exterior application, set $p=q-1$. The actual zero-shuffle kernel is sta
 The transformed kernel is symmetric rational with only diagonal poles and is stable under $F_{p,m}$, since $D-(m-1)(p-1)=m$. The rational theorem therefore kills the actual kernel. Only the forward implication from a zero shuffle to its confluence is used; no injectivity of restriction and no pairing on a fractional-power module are assumed.
 
 The [complete proof](../msg/generalized-laughlin-rational-pole-induction.md), SHA-256 `a4a7b86b2c0eface25705ca10ecd3053d4590309dc5be096af9b32a6506c42e5`, passed one [complete independent review](../msg/generalized-laughlin-rational-pole-review.md) without correction. The reviewer checked the full rational argument, its polynomial dependencies, and the literal exterior map. No matrix experiment or archived certificate replay was needed. Exactness in later physical degrees, with their incoming images, and the full fixed RC objective remain unresolved.
+
+## 68. Exact rational matching resonance
+
+Keep $\mathscr R_n$ and $\mathcal I_{n,m}$ from result 67, with $n\ge1$ and $m\ne0$, but allow an independent raising parameter $a$ in $F_{n,a}=\sum_i(ax_i-x_i^2\partial_i)$. A nonzero $F_{n,a}$-stable subspace killed by $\mathcal I_{n,m}$ exists if and only if
+
+\[
+\boxed{(n\text{ odd and }a=0)\quad\text{or}\quad
+\bigl(\exists r\in2\mathbb Z\setminus\{0\}:\ r(r-1)=2m,
+\ a\in\{0,r,\ldots,(n-1)r\}\bigr).}
+\]
+
+This is an exact existence locus, without finite-dimensionality or degree assumptions. Necessity follows from the same diagonal induction and integral gauge as result 67. For sufficiency on the resonant progression, write $a=rj$, $\ell=n-1-j$, and take the orthogonal of $J=(e_{\ell+1},\ldots,e_n)$ in the regular symmetric-polynomial Dunkl pairing. It contains $1$ and is killed by the top Dunkl product. The transpose of $F_{n,-r\ell}$ preserves $J$, because its first descending elementary coefficient vanishes at $\ell+1$. Multiplication by $\Delta_n^r$ gives the required rational stable space. For odd $n,a=0$, constants suffice without resonance.
+
+Möbius covariance gives $\mathcal I_{n,m}F_{n,0}=(F_{n,0}-2e_1)\mathcal I_{n,m}$, so the entire rational kernel is stable. Consequently $\mathcal I_{n,m}$ itself is injective on $\mathscr R_n$ exactly when $n$ is even and no even integral resonance exists. At a resonance, $\Delta_n^r$ is an explicit nonzero kernel vector.
+
+For a physical degree-$k$ source normalized as $\alpha=\Delta_k^mR$, the raising parameter is $a=m(q-k)$. At even $k$ and odd $q,m$, its ratio $a/r$ is a half-integer at resonance, so the scalar criterion always excludes a nonzero stable kernel. The actual first-map shuffle supplies that criterion at $k=q-1$. It cannot supply it for all later cycles: nonzero literal incoming vectors $C\wedge v$ already contradict that interpretation at $k=q+1$. A later-degree application must retain those boundaries in a different operator or quotient.
+
+The [complete source](../msg/rational-matching-resonance.md), SHA-256 `285d40e47ab7d24e6a419383622b2b4f385dde7445992fed401b55b7f678c456`, passed a [complete independent review](../msg/rational-matching-resonance-review.md), including every exceptional parameter, the scalar injectivity equivalence, and the physical boundary example. This adds no generic RC parameter.
+
+## 69. Cubic Laughlin exactness at the first incoming degree
+
+For every odd integer $m\ge5$, put $V_m=\operatorname{Sym}^{2m}\mathbb C^2$ and let $C_m\in\Lambda^3V_m$ have alternant $\Delta_3^m$. Then
+
+\[
+\boxed{\ker(C_m\wedge-:\Lambda^3V_m\longrightarrow\Lambda^6V_m)
+=\mathbb C C_m,\qquad H_{C_m}^3=0.}
+\]
+
+The proof uses a new full-ring rational statement. For any $g\ne0$, set $w_{ij}=g/(x_i-x_j)^2$ and
+
+\[
+\begin{aligned}
+I&=\partial_1\partial_2\partial_3+w_{12}\partial_3+w_{13}\partial_2+w_{23}\partial_1,\\
+K_1&=w_{12}\partial_3\partial_1^2+w_{13}\partial_2\partial_1^2
++\frac{2w_{12}}{x_1-x_2}\partial_3\partial_1
++\frac{2w_{13}}{x_1-x_3}\partial_2\partial_1
++3w_{12}w_{13}\partial_1.
+\end{aligned}
+\]
+
+Their common kernel in $\mathbb C[x_1,x_2,x_3,\Delta_3^{-1}]^{S_3}$ is exactly the constants. Translation invariance and grading reduce the proof to homogeneous vectors killed by $\sum_i\partial_i$. At a negative even pair valuation $r$, the leading equation makes the leading coefficient constant. Three further coefficients give $3g=(r-1)(r-2)$ and the incompatible relation $(r-4)(r+1)b=0$ with $b\ne0$. Regular homogeneous vectors are constant by divisibility at all three diagonals. Local nilpotence of translation then excludes a remaining degree-one preimage of a constant, proving the full rational statement without a rectangle hypothesis.
+
+For the actual exterior map, write $\alpha=\Delta_3^mR$ and set $g=2m$. The paired coefficient of the six-variable shuffle gives $IR=0$. Its transverse coefficient of degrees $(3,1,1)$ gives $J_1R=0$, with the exact composition identity $6J_1=(\partial_1^2-3(w_{12}+w_{13}))\circ I+2K_1$. Every unbalanced assignment has a complete pair in the $C_m$ block and is divisible by a pair separation to power $m>3$, so it cannot contaminate either coefficient. Thus $K_1R=0$ and $R$ is constant. The surviving line is exactly the actual incoming image.
+
+The [complete proof](../msg/laughlin-cubic-first-boundary-exactness.md), SHA-256 `5cebabdb4b0d465523aebec70875e3619cdcf00c106e547d4cdace9756ebcf36`, passed a [complete independent review](../msg/laughlin-cubic-first-boundary-review.md), covering the exact shuffle normalization, operator composition, every Laurent coefficient and remainder, and full rational translation descent. No new matrix experiment was used.
+
+Together with result 67 this proves $H_{C_m}^k=0$ for $0\le k\le3$, uniformly in odd $m\ge5$. At $m=5,N=11$, duality recovers the already known invariant window witness. Higher degrees remain uncontrolled here: the accepted invariant-cubic obstruction already forces $H_{C_9}^{7},H_{C_9}^{12}\ne0$ at $N=19$, outside its window. Thus the explicit family is not a uniform GCW construction. Full generic cubic RC was already known, and no generic RC coverage is added.
+
+## 70. Uniform Laughlin exactness at the first incoming degree
+
+For every odd $q\ge3$ and every odd integer $m\ge7$ that is not of the form $c(c+1)/2$ with integer $c\ge1$, let $V=\operatorname{Sym}^{m(q-1)}\mathbb C^2$ and let $C_m\in\Lambda^qV$ have alternant $\Delta_q^m$. Then
+
+\[
+\boxed{\ker(C_m\wedge-:\Lambda^qV\longrightarrow\Lambda^{2q}V)
+=\mathbb C C_m,\qquad H_{C_m}^q=0.}
+\]
+
+Together with result 67, this gives $H_{C_m}^k=0$ for every $0\le k\le q$. The right side of the kernel equality is the complete incoming image from degree zero. The exclusion of triangular $m$ and of $m=5$ describes the proof's range, not a failure claim; result 69 separately covers all odd $m\ge5$ when $q=3$.
+
+The proof establishes a rational operator theorem in every odd number of variables. Let $I_S(g)$ be the normal-ordered matching operator with pair coefficient $g/(x_i-x_j)^2$, let $w_{ij}=g/(x_i-x_j)^2$, and define
+
+\[
+\begin{aligned}
+K_i={}&\sum_{j\ne i}w_{ij}\left(\partial_i^2+
+\frac{2}{x_i-x_j}\partial_i\right)I_{[n]\setminus\{i,j\}}(g)\\
+&+3\sum_{j<k,\ j,k\ne i}w_{ij}w_{ik}\partial_i
+I_{[n]\setminus\{i,j,k\}}(g)\\
+&+3\sum_{j<k<l,\ j,k,l\ne i}w_{ij}w_{ik}w_{il}
+I_{[n]\setminus\{i,j,k,l\}}(g).
+\end{aligned}
+\]
+
+For $g\notin\{0,10\}\cup\{c(c+1):c\ge1\text{ an integer}\}$, the common kernel of $I_{[n]}(g)$ and all $K_i$ in $\mathscr R_n$ is exactly the constants. There is no degree bound, rectangle, finite-dimensionality, or raising-stability premise.
+
+At a pair diagonal, nonresonance makes the leading coefficient satisfy the same common-kernel equations in $n-2$ variables. Expanding the pair center at infinity retains only the allowed remaining poles. Induction, followed by translation invariance, makes that leading coefficient constant. For a negative even valuation $r$, the next matching and transverse coefficients force $3g=(r-1)(r-2)$ and $(r^2-1)(r^2-16)=0$, leaving only $r=-4,g=10$, which is excluded. Regular homogeneous vectors are constant by all-pair divisibility. Locally nilpotent translation then proves the assertion for the entire rational ring.
+
+In the actual $2q$-variable exterior shuffle, coefficients linear in every pair separation and cubic in one separation give the two operator families, with their exact nonzero shuffle factor. Since $m\ge5$, unbalanced assignments contain a pair separation to power at least five and do not contribute. The composition identity $6J_i=(\partial_i^2-3\sum_{j\ne i}w_{ij})\circ I_{[q]}+2K_i$ gives the common-kernel equations at $g=2m$. Thus the normalized source is constant and the actual kernel is precisely the incoming line.
+
+The [complete proof](../msg/laughlin-uniform-first-boundary-exactness.md), SHA-256 `de3e1d1c3e469e8f11082cc9b3551f4881d5736cec7b3cb4a2ae71c059507cd2`, passed a [complete independent review](../msg/laughlin-uniform-first-boundary-review.md) without correction. The whole review and its independent component check cover the operator identity, all pole coefficients, parameter exclusions, full rational-ring induction, and literal exterior shuffle. No matrix experiment was used.
+
+This is a uniform explicit-family theorem at physical degree $q$. It does not control all lower-window degrees as $N$ grows, add a full generic RC parameter, or remove the known failure of the invariant cubic family at $N=19$. The original all-order, all-dimension RC objective remains unresolved.
