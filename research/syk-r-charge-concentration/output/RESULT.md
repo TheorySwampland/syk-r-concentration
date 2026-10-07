@@ -1261,3 +1261,38 @@ Since $N=2p+k$, every such form with $k\ge6$ fails fixed quintic RC. At even $k$
 In particular it excludes every directed or complete graph coefficient $\sum_i C_i+\sum_{i\ne j}\lambda_{ij}L_iS_j$ built from these blocks, even when the inputs have all the accepted strongness and cubic-isomorphism properties. It allows arbitrary cubic multipliers on the whole space, not just opposite-block ports. It does not classify $k\le5$, exclude growing block sizes, refute generic RC on the full coefficient space, or extend accepted RC coverage.
 
 The [complete proof](../msg/mixed-block-network.md), SHA-256 `6d692732c1739c3672d68aa5bee0546d5aa2cef634324edf37ab8b7528406bc7`, passed one [complete independent review](../msg/block-network-whole-review.md) without mathematical correction. No numerical rank calculation, coefficient scan, or old certificate replay is used.
+
+## 63. Generic principal image and critical wall restriction
+
+For every odd $q\ge5$ and every $N\ge3q$, put $V=\mathbb C^N$. There is a nonempty Zariski-open set of $C\in\Lambda^qV$ on which, simultaneously for every nonzero $\eta\in\Lambda^{q-1}V$,
+
+\[
+\dim\bigl(V\wedge C\wedge\eta\bigr)\ge
+\begin{cases}
+N-6,&q=5,\\
+N-q,&q\ge7.
+\end{cases}
+\]
+
+Here the left side is the rank of $v\mapsto v\wedge C\wedge\eta$. The open is chosen before $\eta$ and separately for each $(N,q)$. In particular, every such $C\eta$ is nonzero and has at most six independent linear factors for $q=5$, or at most $q$ for $q\ge7$.
+
+The proof combines the accepted dimension bound for actual exterior multiplication rank strata with incidence against the closed cone of forms having at least $a$ independent linear factors. At $N=3q$, take $a=7$ for $q=5$, or $a=q+1$ for $q\ge7$. The excluded coefficient locus has codimension at least 43 in the first case, and at least
+
+\[
+\frac1{q+1}\binom{2q}{q}-(q+1)(2q-1)+1>0
+\]
+
+in the second. The rank-stratum saving grows faster than both terms of the factor-cone dimension as $N$ increases, proving the stated unbounded extension.
+
+Now specialize to $N=3q$ and also require globally maximal middle rank. Put $K=\operatorname{Ann}^q(C)$ and $k=\dim K$. For $\alpha\in K$, write $L=\operatorname{Ann}^q(\alpha)$, $j=\dim L-k$, and call $\alpha$ lower-irregular if $\operatorname{Ann}^{q-1}(\alpha)\ne0$. The actual commuting operators on $U=\Lambda^qV/K$ satisfy $CT_\alpha[x]=\alpha x$. Let $m_0$ be half the dimension of the generalized zero eigenspace of $T_\alpha$. The following bounds hold:
+
+| Order | Every lower-irregular $\alpha$: $j\ge$ | Additionally $\dim L^2\le j+1$: $m_0\ge$ | Additionally semisimple zero: $j\ge$ |
+| --- | ---: | ---: | ---: |
+| $q=5$ | $10$ | $9$ | $18$ |
+| Odd $q\ge7$ | $2q$ | $2q$ | $4q$ |
+
+For $0\ne\eta\in\operatorname{Ann}^{q-1}(\alpha)$, the image of $V\eta$ in $U$ lies in $\ker T_\alpha$ and has precisely the dimension of $VC\eta$. If $C\eta^2=0$, it is isotropic in the whole symplectic generalized zero eigenspace, giving the multiplicity bound without semisimplicity. Otherwise $\Lambda^2V\,\eta^2\subseteq L^2$ and the elementary exterior rank bound give $j\ge\binom{q+2}{2}-1$, which is sufficient for the same conclusion.
+
+The extra small-product hypothesis holds at a general point of every leaf wall after shrinking to one common coefficient open. Away from other walls, $m_0$ is exactly that wall's normalized Pfaffian multiplicity. At wall intersections it is the sum of zero-character multiplicities. The small-product hypothesis is not asserted at every special lower-irregular point, and generic semisimplicity is not assumed.
+
+The [complete proof](../msg/kernel-leaf-lower-irregular-wall.md), SHA-256 `7e8a109de5f8f7fd6c9001fd566225ab9a4d7558356fdc46a494c9d0fb63fc88`, passed one [complete independent review](../msg/kernel-leaf-lower-irregular-wall-review.md). Large or nilpotent lower-irregular walls remain possible. These restrictions give neither an upper bound on $k$ nor new RC coverage, and the full conjecture remains unresolved.
