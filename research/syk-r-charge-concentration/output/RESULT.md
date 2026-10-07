@@ -1363,3 +1363,44 @@ The exact localization identity also fixes the limitation of a minimum-gap argum
 Each localization is a cycle of no greater width, but need not be harmonic. The second family above, applied at $d=k$, bounds the least local cycle eigenvalue by $c_s-(s-q+1)<c_s$ whenever the permitted width is at least $s+1$. A fixed-link minimum-gap comparison therefore cannot exclude all sufficiently large $d$. More structured local data, growing links, and estimates using harmonicity remain available.
 
 The [complete proof](../msg/matching-channel-compatibility.md), SHA-256 `eed0bb694fb908dafece037504a317239471a26e15f2bdd67e4b4448f5099022`, passed a [complete independent review](../msg/matching-channel-compatibility-review.md) without correction. These are constraints on actual chains and on proposed proof methods. They supply no all-degree harmonic width exclusion, no new RC parameter, and no resolution of the full conjecture.
+
+## 66. Universal lower-gap bootstrap and all-dimensional equivalence
+
+Fix odd $q\ge3$, $p\ge0$, and $N\ge2p+q+1$. Assume that, for every $0\le j\le p-q$, generic cohomology in dimension $2j+q+1$ vanishes in all physical degrees through $j$. No hypothesis is needed when $p<q$. Then the actual universal incoming quotient and cohomology
+
+\[
+Q_p=(S\otimes\Lambda^p\mathbb C^N)/\operatorname{im}D_{p-q},
+\qquad \mathcal H^p=\ker D_p/\operatorname{im}D_{p-q}
+\]
+
+are reflexive over the full polynomial coefficient ring $S$. Consequently
+
+\[
+\boxed{h^p_{\rm gen}(N,q)=0
+\quad\Longleftrightarrow\quad
+\mathcal H^p_d=0\text{ for every }d\ge0.}
+\]
+
+The assumptions concern earlier physical degrees only, and do not assume the target generic vanishing. The accepted conormal-shadow theorem makes the outgoing rank-drop ideals in the earlier residue strand have grade at least $i+2$, where $i$ is their reverse homological index. The Buchsbaum–Eisenbud criterion gives a free resolution of $Q_p$. At each prime, unit maximal minors shorten that resolution enough to prove $S_2$ and torsion-freeness. Taking the kernel of the outgoing map then proves reflexivity of $\mathcal H^p$.
+
+For each fixed odd $q$, this proves that **all-dimensional RC is equivalent to vanishing of every universal cohomology module strictly below the central window**, or equivalently to all the corresponding stable Veronese Schur-width exclusions in every coefficient degree. Higher-layer saturation is no longer a separate unproved premise for that global equivalence. The assertion is only about the lower universal window; the converse uses ordinary specialized exterior duality to recover physical GCW.
+
+In particular, accepted cubic GCW now gives the unconditional polynomial result
+
+\[
+\boxed{q=3,\quad N\ge2p+4
+\quad\Longrightarrow\quad
+\mathcal H^p_d=0\quad\text{for every }d\ge0,}
+\]
+
+in all physical layers. The current even-dimensional coverage also supplies the following consequences, with coefficient degree unrestricted:
+
+| Order | Universal vanishing | Reflexivity and generic/universal equivalence |
+| --- | --- | --- |
+| $q=5$ | $p\le17$, $N\ge2p+6$ | $p\le22$, $N\ge2p+6$ |
+| $q=7$ | $p\le15$, $N\ge2p+8$ | $p\le22$, $N\ge2p+8$ |
+| $q=9$ | $p\le10$, $N\ge2p+10$ | $p\le19$, $N\ge2p+10$ |
+
+All displayed physical degrees are nonnegative. In particular the first potentially failing critical degree at any fixed order has torsion-free universal cohomology, because its earlier critical degrees already satisfy the hypotheses.
+
+The [complete proof](../msg/universal-lower-gap-bootstrap.md), SHA-256 `a57cdc735fccb94c0d7f2d158e0edf30367fb71b03be9e36dd28858f031c51bc`, passed one [complete independent review](../msg/universal-lower-gap-bootstrap-review.md) without correction. This strengthens polynomial exactness and the global reformulation, but adds no generic RC parameter pair. It neither proves the remaining all-degree width exclusions nor resolves the full conjecture.
