@@ -1523,3 +1523,54 @@ In the actual $2q$-variable exterior shuffle, coefficients linear in every pair 
 The [complete proof](../msg/laughlin-uniform-first-boundary-exactness.md), SHA-256 `de3e1d1c3e469e8f11082cc9b3551f4881d5736cec7b3cb4a2ae71c059507cd2`, passed a [complete independent review](../msg/laughlin-uniform-first-boundary-review.md) without correction. The whole review and its independent component check cover the operator identity, all pole coefficients, parameter exclusions, full rational-ring induction, and literal exterior shuffle. No matrix experiment was used.
 
 This is a uniform explicit-family theorem at physical degree $q$. It does not control all lower-window degrees as $N$ grows, add a full generic RC parameter, or remove the known failure of the invariant cubic family at $N=19$. The original all-order, all-dimension RC objective remains unresolved.
+
+## 71. Faithful diagonal jet for higher Laughlin cycles
+
+Let $q\ge3$ be odd, let $m\ge5$ be odd and nontriangular, and fix $C=\Delta_q^m$. Embed its original polynomial orbitals into $V_D=\mathbb C[z]_{\le D}$, where $D\ge m(q-1)$, and put $N=D+1$. For every $q<p\le N$, define the polynomial-valued first jet
+
+\[
+j_t=\iota_{\mathrm{ev}'_t}\iota_{\mathrm{ev}_t}:
+\Lambda^pV_D\longrightarrow
+\mathcal J_p:=\Lambda^{p-2}V_D\otimes\mathbb C[t]_{\le2D-2}.
+\]
+
+Then
+
+\[
+\boxed{\ker(C\wedge-:\Lambda^pV_D\to\Lambda^{p+q}V_D)
+\cap\ker j=0.}
+\]
+
+In the alternating-polynomial realization, $\ker j$ consists exactly of the forms divisible by $\Delta_p^3$. Hence the actual wedge map is injective on this clustering subspace and has the quantitative lower bound
+
+\[
+\operatorname{rank}(C\wedge-|_{\Lambda^pV_D})
+\ge\binom{N-2p+2}{p},
+\qquad q<p\le\left\lfloor\frac{N+2}{3}\right\rfloor.
+\]
+
+The subspace is zero beyond the displayed upper limit, so first-jet injectivity there is automatic on the entire source. In particular, the theorem does not give the missing full rank near $p=N/2$. The strict inequality $p>q$ is essential, since $C$ itself has zero first jet.
+
+The matching input extends result 68 to the full rational field: for every characteristic-zero constant field $K$ and $g\notin\{c(c+1):c\ge0\text{ an integer}\}$, the even-variable operator $I_{2a}(g)$ is injective on $K(z_1,\ldots,z_{2a})$, without symmetry or pole restrictions. At a generic pair diagonal its leading coefficient is $(g-r(r-1))I_{2a-2}h$. Induction over arbitrary constant-field extensions, starting with $I_0=1$, proves injectivity.
+
+For the exterior statement, a nonzero cycle with zero first jet would have an exact odd pair valuation $r\ge3$. Specialize the actual target to $q-1$ ordinary pairs, one triple, and the remaining free variables. The coefficient linear in each ordinary separation forces every pair to split. Only one $C$ slot remains, and putting it outside the triple would leave triple order at least $3r$ in the source. The surviving degree-$r$ triple coefficient is the nonzero polynomial $(c-b)^r-(c-a)^r+(b-a)^r$ times $I_{q-1}(2m)$ applied to the nonzero normalized source jet, with its exact shuffle factor. The rational-field theorem gives a contradiction. Slot counting removes any need to assume $r<m$, and no polynomial cutoff enters the proof.
+
+All incoming terms are explicit. Put $c_t=\iota_{\mathrm{ev}_t}C$ and $c_t'=\iota_{\mathrm{ev}'_t}C$. Since $j_tC=0$, every $\beta\in\Lambda^{p-q}V_D$ satisfies
+
+\[
+j_t(C\wedge\beta)
+=C\wedge j_t\beta+c_t\wedge\iota_{\mathrm{ev}'_t}\beta
+-c_t'\wedge\iota_{\mathrm{ev}_t}\beta.
+\]
+
+If $\mathcal B_p^{\rm jet}$ is the image of this full map, the proved faithfulness gives an injection $H_C^p\hookrightarrow\mathcal J_p/\mathcal B_p^{\rm jet}$. At $p=q+1$, writing $f(U,t)=C(U,t)$, an actual cycle is a boundary precisely when its normalized first jet is
+
+\[
+\frac{j_t\alpha(U)}{f(U,t)}
+=\left(\partial_t-m\sum_{u_i\in U}\frac1{t-u_i}\right)v(t)
+\quad\text{for one }v\in\mathbb C[t]_{\le D}.
+\]
+
+The [complete proof](../msg/laughlin-higher-degree-first-jet-quotient.md), SHA-256 `f51bbeea89c179ef3f08c6daaa0fb61458117df2da8dec4e8727e769aae5df63`, passed a [complete independent review](../msg/laughlin-higher-degree-first-jet-review.md), including every coupled degree-$(q+1)$ equation, both surviving shuffle occupancies, the cardinal incoming formula, and the triple-row normalization. Root read the entire source and review. No matrix trial or certificate replay was used.
+
+Equality of the actual cycle-jet image with the incoming jet image remains unproved. Thus this theorem identifies higher cycles faithfully and retains their true boundary quotient; it does not prove their vanishing, add a full generic RC parameter, or remove the known invariant-cubic failure at $N=19$. The full fixed RC objective remains unresolved.
