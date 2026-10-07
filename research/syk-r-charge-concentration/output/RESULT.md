@@ -1404,3 +1404,41 @@ in all physical layers. The current even-dimensional coverage also supplies the 
 All displayed physical degrees are nonnegative. In particular the first potentially failing critical degree at any fixed order has torsion-free universal cohomology, because its earlier critical degrees already satisfy the hypotheses.
 
 The [complete proof](../msg/universal-lower-gap-bootstrap.md), SHA-256 `a57cdc735fccb94c0d7f2d158e0edf30367fb71b03be9e36dd28858f031c51bc`, passed one [complete independent review](../msg/universal-lower-gap-bootstrap-review.md) without correction. This strengthens polynomial exactness and the global reformulation, but adds no generic RC parameter pair. It neither proves the remaining all-degree width exclusions nor resolves the full conjecture.
+
+
+## 67. Rational pole induction and generalized Laughlin injection
+
+For every odd $q\ge3$ and odd integer $m\ge3$, put $N=m(q-1)+1$ and $V=\operatorname{Sym}^{m(q-1)}\mathbb C^2$. The explicit exterior vector $C\in\Lambda^qV$ whose alternating polynomial is $\Delta_q^m$ satisfies
+
+\[
+\boxed{C\wedge-:\Lambda^{q-1}V\longrightarrow\Lambda^{2q-1}V
+\quad\text{is injective}.}
+\]
+
+Multiplication is consequently injective in every source degree $0\le k\le q-1$. These degrees have no incoming boundary, so $H_C^k=0$ there. The case $m=3$ recovers the accepted adjacent isomorphism at $N=3q-2$; larger odd exponents give an explicit family in arbitrarily large dimensions at fixed order. The controlled physical degree remains $q-1$, so this statement does not provide a cofinal GCW construction or new generic RC parameter coverage.
+
+The proof establishes a separate uniform rational theorem. For $n\ge0$, let $\mathscr R_n=\mathbb C[x_1,\ldots,x_n,\Delta_n^{-1}]^{S_n}$, and define
+
+\[
+\mathcal I_{n,m}=
+\sum_{M}(2m)^{|M|}
+\prod_{\{i,j\}\in M}(x_i-x_j)^{-2}
+\prod_{i\text{ unmatched in }M}\partial_i,
+\qquad
+F_{n,m}=\sum_i(mx_i-x_i^2\partial_i),
+\]
+
+where $M$ runs over disjoint matchings and derivatives act on the input. Set $\mathcal I_{0,m}=1$. For every nonzero complex $m$, an $F_{n,m}$-stable subspace of $\mathscr R_n$ annihilated by $\mathcal I_{n,m}$ is zero. No finite-dimensionality or degree bound is imposed.
+
+At a generic pair diagonal, a nonzero symmetric rational vector has an even valuation $r$. Unless $r(r-1)=2m$, its leading coefficient would produce a counterexample in $n-2$ variables: commuting the independent pair-center operator through the binomial expansion isolates the full raising orbit in the remaining variables, and Laurent expansion at infinity retains only diagonal poles. In the resonant case, the even integral root is unique. Dividing the whole subspace by $\Delta_n^r$ removes all poles and gives an ordinary symmetric polynomial module. The exact matching identity identifies its differential with the top Dunkl product at the regular integer parameter $r$. The accepted full-ring ideal-descent theorem applies because its coefficients are $r((r-1)/2-(n-1-j))\ne0$.
+
+For the exterior application, set $p=q-1$. The actual zero-shuffle kernel is stable under $F_{p,D}$ with $D=(m-1)p+1$. Pair its $2p$ coordinates and leave one free coordinate. The highest free-coordinate coefficient of its confluence is, up to a nonzero sign,
+
+\[
+\Delta_p^{2m-4}\mathcal I_{p,m}
+\bigl(\Delta_p^{-(m-1)}P\bigr).
+\]
+
+The transformed kernel is symmetric rational with only diagonal poles and is stable under $F_{p,m}$, since $D-(m-1)(p-1)=m$. The rational theorem therefore kills the actual kernel. Only the forward implication from a zero shuffle to its confluence is used; no injectivity of restriction and no pairing on a fractional-power module are assumed.
+
+The [complete proof](../msg/generalized-laughlin-rational-pole-induction.md), SHA-256 `a4a7b86b2c0eface25705ca10ecd3053d4590309dc5be096af9b32a6506c42e5`, passed one [complete independent review](../msg/generalized-laughlin-rational-pole-review.md) without correction. The reviewer checked the full rational argument, its polynomial dependencies, and the literal exterior map. No matrix experiment or archived certificate replay was needed. Exactness in later physical degrees, with their incoming images, and the full fixed RC objective remain unresolved.
