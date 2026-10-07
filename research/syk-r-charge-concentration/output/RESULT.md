@@ -952,3 +952,32 @@ The separate [primary-open source](../msg/two-variable-primary-open-incidence.md
 Finally, the [componentwise fiber correction](../msg/two-variable-kernel-fiber-correction.md), SHA-256 `a191a8144643894ed14ab5849348e2248b19dd203a2b2e5df2b57c0fa945d6db`, passed the same complete joint review as the restriction theorem. A bad-image component with generic kernel dimension $h$ has a unique dominating incidence component, whose dimension is larger by $h-1$. This correction is valid after choosing a class stratum dense in that full component, not separately on arbitrary class strata. Actual cubic examples have generic bad-component kernel dimension one, so no blanket large-kernel premise follows from module cyclicity.
 
 These results replace the impossible unpruned universal test of result 51 with precise restricted and small-primary-kernel criteria. Uniform existence of the required primary pairs remains unproved. No new concentration dimension or generic counterexample follows from this batch.
+
+## 55. Removal of low residual-degree class strata
+
+In the weighted lower-gap setting of result 54, let $L=\operatorname{Ann}_X(a)$ for a nonzero bottom class, put $k=\dim L$, and set $m=\ell-k$. Exact restriction writes $a=\operatorname{vol}(L)b$, where the reduced class has zero vector annihilator. Its complete actual odd-action rank is the rank of $A_L^{q-2}b$ in quotient cohomology, including the incoming target image.
+
+The complete [low odd-rank source](../msg/low-odd-rank-handoff.md), SHA-256 `ed4dc426e5ea6f6b6116f21b59ac791d2d7dfce96fbe25882cda596da4e0ca32`, passes [fresh whole-source review](../msg/low-odd-rank-handoff-review.md), supplemented by the [joint review](../msg/mixed-stratum-whole-review.md). This supersedes its historical unreviewed status. Class-incidence dimensions are projective throughout.
+
+For $m=0$, the reduced scalar forces $D_L=0$. With $d=s-\ell$, put
+
+\[
+e(d)=\sum_{j<r}\binom d{q-2-2j},\qquad
+f(d)=\sum_{j<r}\binom d{q-2j}.
+\]
+
+The odd evaluation rank is exactly $e(d)$, and the moving-old projective class incidence has dimension $\dim A^q+\ell d-f(d)$. Hence $e(d)+f(d)>\ell d$ removes this stratum on a dense old-and-extension coefficient open, retaining any actual secondary term. The subtraction by the old coefficient-space dimension gives a general fixed-old bound, not a bound for every special old tuple. For the standard parameters $q=2h+3$, $1\le r\le h+1$, $s=2K$, and $\ell=K-h+r-2\ge0$, the strict inequality holds for every $q\ge5$; the cubic estimate has equality only at $s=6,8$.
+
+Residual degree $m=1$ is impossible because a nonzero reduced vector annihilates itself. For $m=2$ and $r\ge2$, consider the branch $b=\omega+ct$ with $c\ne0$. Normalize $c=1$ and put $n=s-k$. Raw degeneration to multiplication by $t$, followed by subtraction of at most the one actual incoming line, gives
+
+\[
+\epsilon(a)\ge\sum_{j=0}^{r-2}\binom n{q-2-2j}-1
+\ge\binom n3-1
+>kn+\binom n2.
+\]
+
+Here the standard parameters imply $n\ge k+6$. The right side bounds the full projective class-stratum dimension after normalization. Thus for every fixed good old tuple and every fixed actual primary pair, a dense open of odd coefficients removes this entire branch while retaining its actual secondary operation. This fixed-old conclusion is stronger in scope than the moving-old maximal-annihilator count above.
+
+The separately complete [nearby quintic table](../msg/two-variable-secondary-nearby-stratum.md), SHA-256 `421eab2f3b68530c61fbf524b193b80acbff207307f4ea6f5b50ca6f73c0fa2b`, also passes [fresh whole-source review](../msg/nearby-secondary-table-whole-review.md). On $\mathbb C[t]/(t^2)\otimes\Lambda(V_3\oplus W_3)$ with differential $t(\operatorname{vol}V+\operatorname{vol}W)$, all seven projective bottom strata are accounted for. The secondary codimensions are $4,6,4,0$ for nonzero $t$ coefficient and cross ranks $0,1,2,3$, and zero for all three nonzero cross ranks with zero $t$ coefficient. Every row already satisfies $2\rho+\epsilon\ge18>10=\dim H^2$, so the secondary codimensions are genuine additional information but are not needed for the sufficient incidence test at this base.
+
+At this acceptance stage, the pure-two-form residual branch and residual degrees at least three remain outside the proved exclusions. These bounded results do not establish all-class mixed repair, a uniform primary-kernel bound, or a new RC dimension.

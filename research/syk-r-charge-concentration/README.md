@@ -2,7 +2,7 @@
 
 This research unit seeks a proof or a strict refutation of the full `conj:RC` in the [fixed statement](input/conjectures.baseline.tex), for every odd $q\ge3$ and every $N\ge q$. The [entry](ENTRY.md) governs the exploration. The universal conjecture remains unresolved.
 
-Work is paused at Owner's request after the 2026-10-06 batch. The [pause checkpoint](work/pause-checkpoint-20261006.md) records accepted coverage, the unexecuted degree-ten implementation, deferred leads, and the requirements for resumption.
+Owner resumed work on 2026-10-07. The [prior pause checkpoint](work/pause-checkpoint-20261006.md) preserves the accepted coverage and unexecuted degree-ten implementation at the restart; the [research record](work/research-record.md) tracks subsequent work.
 
 The [new accepted result](output/RESULT.md) extends septic concentration to every $7\le N\le39$, plus $41$, and nonic concentration to every $9\le N\le31$, plus $33,35,37,39,41,43$. The finite certificates have independent replay; each new analytic extension has a complete proof and independent review. The first remaining dimensions are 40 for septics and 32 for nonics.
 

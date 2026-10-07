@@ -17,7 +17,7 @@ The source map identifies two central mechanisms: actual physical fusion with re
 
 ### Status
 
-Fifty-four result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, exact operator models, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open. Work is paused at Owner's request after the current batch; the [pause checkpoint](pause-checkpoint-20261006.md) is the resumption entry. Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
+Fifty-five result entries have been accepted into `output/`, including new concentration cases at $q=7,9$, a rational strong nonic seed, exact operator models, uniform auxiliary and product theorems, exact Veronese formulations, geometric restrictions on possible obstructions, and exact limits of construction families. The full conjecture remains open. Owner resumed work on 2026-10-07 from the [pause checkpoint](pause-checkpoint-20261006.md). Each substantive result must retain its complete derivation and receive independent review before it supports a completion claim.
 
 ### Commit
 
@@ -310,3 +310,15 @@ Owner then requested completion of the current batch, saving and committing the 
 The accepted restriction/repair batch was committed as `ec4b6df`. Both degree-ten implementations are now frozen with their full plans, execution contract, build provenance, and synthetic checks. Root read both complete readiness handoffs and checked all 33 source/input/build hash bindings. Compilation and synthetic validation passed; neither physical degree-ten calculation was run. Root's full implementation approval remains pending. The build-only author executable was moved to system temporary storage, with its exact hash and location retained in the archive record.
 
 The [pause checkpoint](pause-checkpoint-20261006.md) records the unchanged accepted coverage, remaining finite gaps, exact unexecuted computational scope, and three unreviewed analytic handoffs. README and the route map now identify the pause. The final whole-tree check found no running subagent: all route leads finished, active descendants finished or were interrupted, and six stale unstarted records were explicitly interrupted despite retaining their old status labels. No matching research computation was running. Work stops at this boundary until Owner resumes the goal; the full conjecture remains unresolved.
+
+## 2026-10-07: resumed universal investigation
+
+Owner resumed the existing goal. Root verified the clean worktree at `cef56cd`, reread the complete entry and fixed conjecture, and inspected the accepted result and pause checkpoint. The previous turn made concrete progress through the completed mathematical and archival commits; it was not a no-progress turn. The objective and accepted scope are unchanged.
+
+Fresh source-only review now covers the complete unexecuted degree-ten implementation and execution contract, while its independent physical verifier remains isolated from author code. Separate fresh whole-source review covers the two saved low-rank and nearby-secondary handoffs. Analytic contributors pursue the actual primary-pair deformation, remaining residual class strata, and a complementary uniform mechanism. No physical degree-ten run or old certificate replay has been started by the resumption.
+
+## 2026-10-07: accepted low residual stratum and nearby classification
+
+Both saved sources passed fresh whole-source review, with a separate uninvolved whole-table review and a joint review. Root read both complete final sources and all three reports. Result 55 accepts maximal-annihilator exclusion on the stated moving-old open, impossibility of residual degree one, and fixed-old repair of residual degree two with nonzero $t$ coefficient. Projective dimensions and special-versus-general old tuples are explicit. The full seven-row nearby quintic table is also accepted, with all actual incoming and secondary quotients retained.
+
+These results change no concentration range. The new pure-two-form argument and cubic primary-pair deformation remain separate developing sources. The degree-ten source audit found no arithmetic or mathematical recipe defect, but requires four narrow implementation corrections before any physical run: checked final-summary close, structural certificate completeness validation, SIGTERM child cleanup, and a 5,472-byte allocation-counter correction. Revision and focused nonphysical checks are authorized; physical execution remains pending.
