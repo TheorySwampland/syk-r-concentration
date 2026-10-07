@@ -334,6 +334,18 @@ Consequently $Q=H$ holds exactly when $C$ has a linear factor. If it has no line
 
 The [complete algebraic report](../msg/bgg-global-structure.md), SHA-256 `82c67804604e76d2de27ade5ec5123c35282b50bbd524cd18e50746a6a7e2021`, passed [independent full review of its direct claims](../msg/bgg-global-structure-review.md). It also gives a generic cubic example where a second derivative acts nontrivially on cohomology. Neither observation refutes RC. Generic lower-degree vanishing of $Q$ remains a sufficient but unproved stronger target.
 
+The [restart derivation](../msg/jacobian-lower-restart.md), [disjoint-volume calculation](../msg/jacobian-disjoint-volume-and-bootstrap.md), and [ordinary-socle distinction](../msg/jacobian-ordinary-socle-note.md) passed a [complete independent root review](../msg/jacobian-restart-root-review.md), binding their full source hashes. With $D(I)=I+(\iota_fa:a\in I)$, the exact identities are $JI=CD(I)$ and $((Q/H)^p)^*\simeq(E/D(I))^{N-p-q}$. For a sum of $r\ge2$ disjoint $q$-volumes and $s$ spectators,
+
+\[
+\operatorname{Hilb}(E/D(I),t)
+=(1+t)^s\sum_{j=0}^{r-2}\binom rj
+\left(\sum_{a=1}^{q-2}\binom qa t^a\right)^j.
+\]
+
+Its surplus starts in degree $2r+q-4$, while $H$ and $Q$ start in degree $r$. A constant-rank quotient argument therefore proves generic $Q_C^p=0$ for $p<\lfloor N/q\rfloor$. This slope does not reach the moving lower edge and adds no RC range. The ordinary module $\operatorname{Soc}(E/J)$ is a different object: an explicit cubic on eight variables gives generic Hilbert series $1+8t+20t^2$ for $E/J$, hence twenty ordinary socle classes in degree two, below $5/2$; the actual lower-$Q$ target nevertheless holds there.
+
+Finally, two disjoint $q$-volumes on $N=2q$ variables have $D(I)=E_{>0}$ and all preceding maps exact before degree two, yet $h_C^2=q^2$. For every odd $q\ge5$ this is below the window. Thus positive-degree contraction generation plus preceding maximal ranks does not force the next exactness. The example refutes that proposed pointwise bootstrap, not generic RC; a further genuinely generic input is still required.
+
 ## 24. A rational strong nonic seed
 
 On $V=\operatorname{Sym}^{20}\mathbb Q^2$, let $g(v_i,v_j)=\delta_{i+j,20}(-1)^i/\binom{20}{i}$ and $\Omega_a(u,v)=g(au,v)$ for the standard $\mathfrak{sl}_2$ generators. Write $\Pi_0$ for the exact invariant projection on weight-zero covariant four-forms and set
