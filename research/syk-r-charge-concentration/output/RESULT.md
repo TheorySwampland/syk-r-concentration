@@ -1092,3 +1092,40 @@ The [complete proof](../msg/balanced-linear-ideal-family.md), SHA-256 `5bf613123
 At odd $N$, this family has nonzero cohomology at both closed-window endpoints. These lie in the zero-index residue and are permitted by RC; the family does not reproduce the full-space strong profile at $N\equiv3\pmod4$. At $N=3$, the family consists of the zero form, whose entire cohomology lies in the allowed window.
 
 For general odd $q\ge5$, the analogous family with $r=\lceil(N-q)/2\rceil$ remains unresolved. The source's exact quotient-flag criterion and finite transfer retain incoming boundaries and all higher $U$-degree corrections, but supply no higher-order injectivity theorem. Restricting to the first Koszul differential can already create off-window classes, so its cohomology cannot replace that of the full family. Neither the cubic proof nor ideal preservation alone yields an interaction-order extension.
+
+## 59. Higher-order constraint in the balanced ideal
+
+Fix odd $q\ge3$, $N\ge q$, $r=\lceil(N-q)/2\rceil$, and $V=U\oplus W$ with $\dim U=r$ and $\dim W=w$. For the full family $\mathcal L_{U,q}=(U)\cap\Lambda^qV$, saturation $b(C)=r$ forces canonical injections and their dual quotient projections
+
+\[
+\det U\otimes\Lambda^a(V/U)\hookrightarrow H_C^{r+a},
+\qquad
+H_C^{w-a}\twoheadrightarrow\Lambda^{w-a}(V/U),
+\qquad 0\le a\le q-2.
+\]
+
+Every quotient form in the displayed complementary degree therefore has an actual cycle lift. Iterating the exact quotient cones proves the injections: their incoming source lies strictly below the old bottom. At $a=q-1$ that source reaches the old bottom, so this protection stops. For a fixed nonzero $\nu\in\det U$, the actual relation ideal $K_C=\{\alpha\in\Lambda W:\nu\alpha\in C\Lambda V\}$ consequently vanishes in degrees at most $q-2$. It contains the degree-$(q-1)$ coefficients $B_i$ of $C_1=\sum u_iB_i$, and GCW requires it to fill every degree at least $q$ in even dimension, or at least $q+1$ in odd dimension. No assertion that the $B_i$ generate the ideal is used.
+
+When $r>0$, two descendant spaces pair to zero. Perfect actual cohomology duality gives
+
+\[
+\begin{array}{ll}
+N=2r+q-1:&h_C^{r+a}\ge\binom wa+\binom w{q-1-a},\quad 1\le a\le q-2,\\[4pt]
+N=2r+q:&h_C^{r+a}\ge\binom wa+\binom w{q-a},\quad 2\le a\le q-2.
+\end{array}
+\]
+
+The exact nonzero-index multiplicities satisfy all these bounds for every admissible $q,r$. A nonnegative two-step walk recurrence and a symbolic Pascal comparison prove this uniformly, including varying $q$; the odd comparison avoids the zero-index endpoints. Thus these central dimension and pairing constraints yield no RC contradiction.
+
+There is also a genuine generic statement about the marked zero quotient. For each fixed odd $q\ge5$ and all sufficiently large $N$, $U$ is an isolated reduced point of the scheme of $r$-planes generating an ideal containing $C$, for generic $C\in\mathcal L_{U,q}$. Put $d=q-1$. The sufficient condition $\binom{w-d}{d}>2dw^2$ allows an explicit support construction for which the actual tangent map $W\otimes U^*\to\Lambda^qW$, $(\ell_i)\mapsto\sum\ell_iB_i$, has independent columns. Its nonempty rank open permits arbitrary higher $U$-degree components. This concerns the marked point only; it neither excludes other quotient components nor supplies concentration.
+
+The [complete constraint source](../msg/balanced-higher-order-obstruction.md), SHA-256 `7a2dda73ce8d4e21c50ce3b4d68fe964bde63c95c067e8b9ffebd6a29440467f`, and the separate [universal linear-syzygy source](../msg/balanced-universal-linear-syzygy.md), SHA-256 `bb55e00fb06f3011403b0adf31f6847c60e0a8e2b9d91da89eed658757aa9338`, passed one [fresh complete review](../msg/balanced-constraint-whole-review.md), SHA-256 `df9f5fa20d661a14e5d1d10bbe2c481be94b12cc6af059c52b8d1acd77f70db6`. The latter source proves, for the universal coefficient $\mathcal C$ over its polynomial ring $S$ and every $p<r$,
+
+\[
+\ker(\mathcal C:S_0\otimes\Lambda^pV\to S_1\otimes\Lambda^{p+q}V)=0,
+\qquad
+\ker(\mathcal C:S_1\otimes\Lambda^pV\to S_2\otimes\Lambda^{p+q}V)
+=\mathcal C\Lambda^{p-q}V.
+\]
+
+The restricted coefficient family requires an additional exceptional-coefficient argument and connectedness of its restricted disjointness graph; the full-space theorem alone does not imply it. The exact common annihilator is $(\operatorname{vol}_U)+\bigoplus_{p>N-q}\Lambda^pV$. These statements include actual incoming boundaries but control only coefficient degrees zero and one. Higher-degree polynomial cycles, generic survival of the volume, and generic higher-order saturation remain unresolved. No new RC parameter or full-space generic counterexample follows.
