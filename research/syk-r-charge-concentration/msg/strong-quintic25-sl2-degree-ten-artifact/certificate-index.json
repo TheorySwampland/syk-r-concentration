@@ -1,0 +1,1310 @@
+{
+  "status": "generator_success",
+  "subprocess_returncode": 0,
+  "created_utc": "2026-10-07T08:22:51+00:00",
+  "complete_generator_success": true,
+  "structural_validation": {
+    "status": "passed",
+    "scope": "metadata, exact file coverage and byte lengths only; no physical arithmetic replay",
+    "mode": "complete-success",
+    "completed_blocks": 75,
+    "completed_candidates": 69529,
+    "certified_physical_rank_lower_bound": 3215631,
+    "generator_file_count": 301,
+    "binary_archive_bytes": 10306269172
+  },
+  "review_status": "Physical certificate has not been independently reviewed by this runner",
+  "contract_sha256": "f601c90a74ee250cec3c3e5c0291d69cdfcce30487610f65c502f2c72acb4279",
+  "source_sha256": {
+    "strong-quintic25-sl2-degree-ten-backend.hpp": "c12a5f64f41e1330bbd3e4973edfec25e4f46e3c13b12eae2665a756f9311cea",
+    "strong-quintic25-sl2-degree-ten-shake.hpp": "ecf1dfde5153ce982251a82f98e734ccc29bad162c6ffea7acc2a2b443338210",
+    "strong-quintic25-sl2-degree-ten-projector.hpp": "59e4d3eeb71953bb1d16fd9c736b4cd04705307fd113b3aad06452571f5d1936",
+    "strong-quintic25-sl2-degree-ten.cpp": "1384e4bdee01297de903dbe3d2b7e6e98b4e7beca93414f2e152dadc44189558",
+    "strong-quintic25-sl2-degree-ten.py": "144b85aa5bd7d97a7ab4d0f47813289acfa28695b0698a3298d11ec907f054f2",
+    "strong-quintic25-sl2-degree-ten-execution-contract.md": "71bb5fc378f9ac6b01472ccbb33723bbf91a46c2ee8e396348c9de0a43e089cf",
+    "strong-quintic25-sl2-degree-ten-backend-synthetic.cpp": "0fe40e809a7d8cf93c18a30c9bbcecf72b7d2ce10adca9acfca80e9d300ca394",
+    "strong-quintic25-sl2-degree-ten-backend-synthetic-result.json": "0960262e350fa4e4f7dc77eca1728fccf4fe5617d5fe1e5b6037074155c1e892",
+    "strong-quintic25-sl2-degree-ten-shake-synthetic.cpp": "1f67371ddacb64232bd42853b97e6b6dd2a3a89b0202f83c691c4f3fe0b61e5d",
+    "strong-quintic25-sl2-degree-ten-shake-synthetic.json": "d3283a97a9f7f4176dad1e5913327432b078e1c04e0b73ce99b784c991b8e34f",
+    "strong-quintic25-sl2-degree-ten-projector-synthetic.cpp": "0ea1047d8304419010260a09d78a0624c915ed218d3fdb74fbfc306392a1e145",
+    "strong-quintic25-sl2-degree-ten-projector-synthetic.json": "721afe81f750a67b6ca72958eccec5e0059ef1437c88f3230cf2eee60fe33494",
+    "strong-quintic25-sl2-degree-ten-revision-history.json": "f4e7fb28c28f5064fe00c93318608a55a3d816c61a202b31bf7a87e2b357f721",
+    "strong-quintic25-sl2-degree-ten-revision-synthetic.cpp": "0890330d612359ab99278778d5cc9fc97a0a3ea5e0bbd6b3403f3c6cb0081bd9",
+    "strong-quintic25-sl2-degree-ten-revision-synthetic.json": "602bd47367e4f0c5db0250beb72e0c474e3e62694dbeb2f85582fbcd88bac60e",
+    "strong-quintic25-sl2-degree-ten-runner-revision-synthetic.py": "3902af694af06eb15d513ce344ae99b723be363c2a20b09c11d1c246c572cf57",
+    "strong-quintic25-sl2-degree-ten-runner-revision-synthetic.json": "c049577c8d7c0be00cd5a104626f1ba4e0040c70d681ad93136f7568302a2d7d",
+    "strong-quintic25-sl2-degree-ten-source-review.md": "ffa1837f882bf6d2bac79e5ab89b982aafe9888bc780196290cffa4fade39f99"
+  },
+  "input_sha256": {
+    "strong-quintic25-sl2-character-count.json": "9a0e871369e1db43b130afd39e5c0e1b27277e736161801a08fbb26aa7327c99",
+    "strong-quintic25-sl2-product-plan.json": "990c33848cfd967e7e587c9f13a8f85ed77329dc4d456d7ab80e55cb63831b72",
+    "strong-quintic25-sl2-degree-five.md": "499a75b19cd469ad008893736a541db12c85bf33c38ccb12505bb59d90df7522",
+    "strong-quintic25-sl2-degree-five-review.md": "37f2b2c4c6e71e0d7bbc1d0fdb45555f882d224add1794b8d91c65638d41119d",
+    "strong-quintic25-sl2-degree-five-certificate.json": "1128ed7b7d6ea8f45a8bbc06c90209bf534580b98e75bce55c9c946ec4cc361c",
+    "strong-quintic25-sl2-degree-five-input.txt": "df908dbbdb6ca3d39f197d3b50985c032332632ac4b411d4fee0e675e317ce59",
+    "../input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25.md": "cb046634bcffec9632f2c784f90f41d6ed3b6dffdf61febfe2e49b5df3bddeb3",
+    "../input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25-fresh-review.md": "57a3088463706aece78556bcb6f8649045aaf34b110ded784874b40618f376c8"
+  },
+  "frozen_plan_sha256": {
+    "mdhash": "7ab3352b1a68a8a3e245fd773308e42b33ffa43cb9ea8eee3c46d1dd503b6ea3",
+    "jsonhash": "cbd0947c8e752f4792ac84b2354a8ec1e994dcd303cff0a4d3669631bdfc4549"
+  },
+  "binary_sha256": "7111720739fb63c81607939489d9f931c49d6eb47809e16c32e2b9a3f93173af",
+  "build_record_sha256": "dfc7d5fe7612e47dd7a7e081782c2c0d4ed244486d96cafa8bf454f35f853bcd",
+  "candidate_recipe": {
+    "kind": "fixed deterministic dense integer vectors; exactly n_j candidates per block; no search or retry",
+    "seed_ascii": "syk-r-charge-concentration/strong-quintic25/p10-dense-v1/all-ones",
+    "digest_input": "ASCII seed || one NUL byte || uint32 little-endian j || uint32 little-endian a, 0<=a<n_j",
+    "digest": "SHAKE256 output length 2*w_j bytes",
+    "coordinate": "row t gets little-endian uint16(digest[2t:2t+2]) modulo65521, represented as an integer in0..65520",
+    "row_order": "increasing ten-tuples, lexicographic, index sum120-j",
+    "rational_lift": "Apply the stated rational extremal projector to the specified integer coordinate vector. No rational coefficient expansion is required."
+  },
+  "projector": {
+    "max_spin": 75,
+    "formula": "P_j = sum_{k=0}^{75-j} (-1)^k F^k E^k/[k!(2j+2)_k]",
+    "max_denominator_factor": 150,
+    "implementation_recurrence": "u_k=E^k v, s_K=a_K u_K, s_k=a_k u_k+F s_(k+1)",
+    "exact_checks": [
+      "E H_j=0 modulo65521",
+      "M_j symmetric modulo65521",
+      "B_j symmetric modulo65521",
+      "Incoming dimensions are imported from the accepted same-C p5 certificate; C^2=0 proves boundary inclusion exactly. No incoming-column regeneration or boundary rank replay is required."
+    ],
+    "E_F_row_accumulation_bound": 15724800,
+    "E_F_arithmetic": "Each output has at most ten predecessors with coefficient<=24, so accumulate in uint32 then reduce once per row. Projector scalar multiplication uses uint64 or separate reduction."
+  },
+  "physical_pairing": {
+    "Weyl": "W e_i = (-1)^i e_(24-i)",
+    "raw_matrix": "M_j(I,J)=top25(C wedge e_I wedge W e_J)",
+    "Weyl_on_degree_ten_weight_j": "W e_J = (-1)^(j+1) e_rho(J), rho reverses indices i->24-i and restores increasing order",
+    "Gram": "B_j=H_j^T M_j H_j",
+    "success": "det B_j != 0 modulo65521 for every active j; no assumed candidate independence",
+    "boundary": "Known incoming multiplicity b_j=m5j-delta(j,0) lies in the rational radical. det B_j on n_j=m10j-b_j vectors supplies the opposite lower bound."
+  },
+  "coefficient_import_check": {
+    "coefficient_count": 1394,
+    "canonical_uint32_little_endian_sha256": "67be1d993c76d6ef37e167a06f7c303f52edb2f448d1b6fc3272401ce11b39af",
+    "free_coordinates": [
+      1333,
+      1369,
+      1376,
+      1391,
+      1393
+    ],
+    "free_coordinate_values": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "artifact_sha256": {
+    "generator-certificate.json": {
+      "bytes": 2043,
+      "sha256": "a54f52e66360afeba1ca44fc4ba04c5ed8499b2504327d9af521526971cbbb4e"
+    },
+    "spin-000-Gram-upper.u32le": {
+      "bytes": 11704,
+      "sha256": "8b9580d2439886185c4ecb0aede49001867f355fba2b2f8a1d04758207a35252"
+    },
+    "spin-000-H.u32le": {
+      "bytes": 21560288,
+      "sha256": "2b40752cc33c5df06dadc20f6bf5f9551d3e46798b1c1cd022d4084ac5223063"
+    },
+    "spin-000-mask.u32le": {
+      "bytes": 283688,
+      "sha256": "428d390aa3be29d2dc7d15a52acadbcb3b6dfbd99412e298853c7934f52b6446"
+    },
+    "spin-000.json": {
+      "bytes": 1430,
+      "sha256": "332ad389d1fa186c43491e4cff1fae1207f5408a1661b631710c53e14cfef72d"
+    },
+    "spin-001-Gram-upper.u32le": {
+      "bytes": 204160,
+      "sha256": "57c023eb4b66c9453a3533fe6ad1f9b80621a73aabf9d682b16c1f8bdfa8493a"
+    },
+    "spin-001-H.u32le": {
+      "bytes": 90394392,
+      "sha256": "63d89c58f40f54879b6930e6d7449fb24a57917f82b547eee6f90164727a4a2e"
+    },
+    "spin-001-mask.u32le": {
+      "bytes": 283368,
+      "sha256": "7708b4ff32237869b9b28c1964c4cea4a8cd8d6273d88d309e09b3fb3fa0b40b"
+    },
+    "spin-001.json": {
+      "bytes": 3800,
+      "sha256": "c093aad81ab978f536ca1f86c2dbf0d90bc0da868cde06d354dbedc31cd6ad75"
+    },
+    "spin-002-Gram-upper.u32le": {
+      "bytes": 422280,
+      "sha256": "f6da6672ae1b084dcc8b959031cfd9a1ec75bc15bbe3b20ccd48b9b91cc36b19"
+    },
+    "spin-002-H.u32le": {
+      "bytes": 129469212,
+      "sha256": "ab7cf612b06438be64805fcdf590a4e8453c56ee5d3cea607ba96b978b5173c6"
+    },
+    "spin-002-mask.u32le": {
+      "bytes": 282068,
+      "sha256": "5929ff145c6a47ed32dfb69a56a3eebfc8c306226888ddde0eb12884c087670d"
+    },
+    "spin-002.json": {
+      "bytes": 5191,
+      "sha256": "bcfeb91269445dfef0aca1ced71977e663dc303b8bb5b054f78445df75240881"
+    },
+    "spin-003-Gram-upper.u32le": {
+      "bytes": 989824,
+      "sha256": "a02575d8831dccd206995ac315e09eb189ead44eb944b3d2fe3dfdd70e9aa994"
+    },
+    "spin-003-H.u32le": {
+      "bytes": 196958104,
+      "sha256": "38120d72a5b60e20c182c5f4cb6b234c87ab5adab844e899c4a8002a0e9b3f9a"
+    },
+    "spin-003-mask.u32le": {
+      "bytes": 280168,
+      "sha256": "a43e1fad1b0a379168388f0e622a558ea41551f00bb2ee1fdf90c40aa22d4dd6"
+    },
+    "spin-003.json": {
+      "bytes": 7593,
+      "sha256": "31daf8d5b4754011628668e6940041e9ddfb1efed6d3cbbee9a9ac767eba5756"
+    },
+    "spin-004-Gram-upper.u32le": {
+      "bytes": 1392780,
+      "sha256": "bde0834d8617b5fc26bfb902e11cfdbe79c613de38d0a70b376a74fb040eca5f"
+    },
+    "spin-004-H.u32le": {
+      "bytes": 231258192,
+      "sha256": "5fd25169933ce46737c61dc2af5e039c03ab7ffd266d6f535ec7f73098ad6565"
+    },
+    "spin-004-mask.u32le": {
+      "bytes": 277288,
+      "sha256": "fc256c87aa60bdc7fbe0f67075ac43d8bb953430dbf386c22465557fb076d019"
+    },
+    "spin-004.json": {
+      "bytes": 8869,
+      "sha256": "a2f7232215d68755f7363e1f524eedb5c2df2336a19c6067d56180e942ee40b4"
+    },
+    "spin-005-Gram-upper.u32le": {
+      "bytes": 2249320,
+      "sha256": "dcd97f6f9a2bdea625b6ff2972a3ba61c42d8b44611fb5ade254e17800744e07"
+    },
+    "spin-005-H.u32le": {
+      "bytes": 290278880,
+      "sha256": "0c4237691d8c4aa5e6041495fabb06d5badb4b3358ca79c64d417f364e905789"
+    },
+    "spin-005-mask.u32le": {
+      "bytes": 273848,
+      "sha256": "ad761fe7a4a408160d23e03ce2b8d23c476ac7066d5d48d25ae9f89476747bb0"
+    },
+    "spin-005.json": {
+      "bytes": 11159,
+      "sha256": "3b664aaa0a849b4088dc0a2af3fa6d4c56b7621eb3b7f99c735717b356233cd5"
+    },
+    "spin-006-Gram-upper.u32le": {
+      "bytes": 2796612,
+      "sha256": "57461acf7eaf2719de51f6e6b9a2609a7dc4a30b623eed7cb220db7070226b50"
+    },
+    "spin-006-H.u32le": {
+      "bytes": 318549000,
+      "sha256": "7d2e57853ba582d66aeb7c5faeaf3b13a7f9745a169f78374b9efab9c9f97ea2"
+    },
+    "spin-006-mask.u32le": {
+      "bytes": 269500,
+      "sha256": "8cd45ad2cbb46350a132e85a7f646e731263955ba2b9e1658a1cc8f87a9934f9"
+    },
+    "spin-006.json": {
+      "bytes": 12473,
+      "sha256": "bc683fd4c05988c7f3798a4df8b89644928ec02db6304cc65871c58a5d214b4c"
+    },
+    "spin-007-Gram-upper.u32le": {
+      "bytes": 3861420,
+      "sha256": "67b9a71d8e1b2d4fa376a0b88ca24123d07777a81c8054c84540498c5a243e8c"
+    },
+    "spin-007-H.u32le": {
+      "bytes": 367568292,
+      "sha256": "47e0452e4811e6352687344d9177390a30ac864df9522a81407455924d83a0a4"
+    },
+    "spin-007-mask.u32le": {
+      "bytes": 264628,
+      "sha256": "b6df54bd20f93a139a09e5bfc9997d217e885a8f0c48c780ef86f9463c778784"
+    },
+    "spin-007.json": {
+      "bytes": 14715,
+      "sha256": "7c4108abbae59a953bc4d80cb427e4381c8768571f990908aa8e91ffba5306c6"
+    },
+    "spin-008-Gram-upper.u32le": {
+      "bytes": 4425312,
+      "sha256": "0aff3bbb7fbbcbe469b3b4a24d7b51de0892764e1a0b0e6580943a1b6f5e2fa0"
+    },
+    "spin-008-H.u32le": {
+      "bytes": 385025936,
+      "sha256": "098b7f7e768a3de51c845ec956639a4bb34498de201537d623904c5bc42135cc"
+    },
+    "spin-008-mask.u32le": {
+      "bytes": 258928,
+      "sha256": "2c2614bbee618f16811b40abe6d97fccf8579b7ef74edd6e4212c0f48c666db5"
+    },
+    "spin-008.json": {
+      "bytes": 15776,
+      "sha256": "65eb4d9f4a7eee83417ead5a5e573a81923d6b4b080e4f7ae53bbba9852edbec"
+    },
+    "spin-009-Gram-upper.u32le": {
+      "bytes": 5628012,
+      "sha256": "36419d76df6ed7a4421770209df98cae0005dbdc346f535c95ba8ba0b2d97c36"
+    },
+    "spin-009-H.u32le": {
+      "bytes": 423952308,
+      "sha256": "c0572038b2cddfbe38eb360bf9d9add3aa40537d51e5640bc94edca822569b3f"
+    },
+    "spin-009-mask.u32le": {
+      "bytes": 252804,
+      "sha256": "7831bff6eee341b1bba6afccc1e77896633e929bd99d6f4df8297b15bd3fb799"
+    },
+    "spin-009.json": {
+      "bytes": 17865,
+      "sha256": "f7e65df339d47ffade4903f3c226feddad64043a7fc114c58cc1609eb3284fdf"
+    },
+    "spin-010-Gram-upper.u32le": {
+      "bytes": 6142512,
+      "sha256": "14ece24bdd79e5e45b505a140aac31fb466ec33d17d3fe04698cfabc41717955"
+    },
+    "spin-010-H.u32le": {
+      "bytes": 430858848,
+      "sha256": "6664a6d7fb44e345f994888943a0c19b59b82c3c52af744751f2c15e47642ac7"
+    },
+    "spin-010-mask.u32le": {
+      "bytes": 245924,
+      "sha256": "b26c9ef1384004de1594e5f6b4466b79a07d4e6614d7ef799dcf0ad04900fcaf"
+    },
+    "spin-010.json": {
+      "bytes": 18658,
+      "sha256": "2cca0d73e07c71dfc19a407d9bfec2597e363549c16c140f8339fb18e3aaafca"
+    },
+    "spin-011-Gram-upper.u32le": {
+      "bytes": 7300020,
+      "sha256": "f076155de6fec9d6fd2138961d85adbf4171ac51563e69cac3e31476641daeb1"
+    },
+    "spin-011-H.u32le": {
+      "bytes": 455939920,
+      "sha256": "583229c002359c70916c2b37af94c602a0d62ad48fc0e4597ca5d23534a05477"
+    },
+    "spin-011-mask.u32le": {
+      "bytes": 238712,
+      "sha256": "bd4dd2de028b51589f42d96d8b7c4214086dca7388af04311dddff1a449e6836"
+    },
+    "spin-011.json": {
+      "bytes": 20365,
+      "sha256": "ae437842756fb0009c3cb24434ed3bcde280c4c0cee014e9f3501adb6a74b9bc"
+    },
+    "spin-012-Gram-upper.u32le": {
+      "bytes": 7734244,
+      "sha256": "89ca61ce8ab8aa7f3cecc961bc80acd77e8fb9846b20898ab80e834172f57fca"
+    },
+    "spin-012-H.u32le": {
+      "bytes": 453902216,
+      "sha256": "92b2561e2a9c1302db0dd70f2420a8e622089f8a9e86cf74efa6f53d7d3cf882"
+    },
+    "spin-012-mask.u32le": {
+      "bytes": 230876,
+      "sha256": "b25c2f416335d44a0f6a21519735d56a814dc9cd1779bf65dfb8ad9ad0d1a887"
+    },
+    "spin-012.json": {
+      "bytes": 20967,
+      "sha256": "99dd429229275614870b87fd22c851a59f98cfa1723f2fb017688853a44bef07"
+    },
+    "spin-013-Gram-upper.u32le": {
+      "bytes": 8782240,
+      "sha256": "13c1bc343afa3a42bb6800901d932af7b3ba6a5dd698ec2980a221219b64b042"
+    },
+    "spin-013-H.u32le": {
+      "bytes": 466749240,
+      "sha256": "f2b981a9284801a7f88824561df81993aaa87c3c90d30824450fa2d5ba1dd099"
+    },
+    "spin-013-mask.u32le": {
+      "bytes": 222792,
+      "sha256": "67f294def2b3b5b5d2f9b98f141731b7ffa05626f05b298065b3a0a3872467b6"
+    },
+    "spin-013.json": {
+      "bytes": 22382,
+      "sha256": "7df7eab8f7eb3d8d6535b1a8356d579c4a7fb820385a16e7319c27522a95cfd0"
+    },
+    "spin-014-Gram-upper.u32le": {
+      "bytes": 8976084,
+      "sha256": "452372825bbbef648896b2c58eb607e99e132a9a348ed615693cb2c7d03b2448"
+    },
+    "spin-014-H.u32le": {
+      "bytes": 453684072,
+      "sha256": "46f39b3626352e86548c740168c7171cb933741f52f27631b6457bfa34859be2"
+    },
+    "spin-014-mask.u32le": {
+      "bytes": 214204,
+      "sha256": "2f052b5964b67c3f53fa42558537efd7dfe3c7f46e7c3c83e368cced4074885c"
+    },
+    "spin-014.json": {
+      "bytes": 22615,
+      "sha256": "42d8f1c04d86ea8d2b010834506fa13b25a58b44467465795e352ca6ef5859f2"
+    },
+    "spin-015-Gram-upper.u32le": {
+      "bytes": 9887904,
+      "sha256": "0186796947b51d39810460d850278af5a2e50945be84b5704edca8e4bf0d0165"
+    },
+    "spin-015-H.u32le": {
+      "bytes": 456835392,
+      "sha256": "1230348de5e8d48dd11b8c6d573bd8c3bb7e96f530511b1eeeed3b6395ceb773"
+    },
+    "spin-015-mask.u32le": {
+      "bytes": 205504,
+      "sha256": "a33c48c85956e04ecbcf911f10763885d4ffd5d98a92a49e173a7d6d8bc77fe5"
+    },
+    "spin-015.json": {
+      "bytes": 23772,
+      "sha256": "73246fa5ab738cbc0875905d96f10532d160852c9cedb2dd4a6b1ed4567570c9"
+    },
+    "spin-016-Gram-upper.u32le": {
+      "bytes": 9861240,
+      "sha256": "b45de79e32f6cd60dc3ed6cd977a214f270734bf540e25e9fef28413e287032b"
+    },
+    "spin-016-H.u32le": {
+      "bytes": 435999120,
+      "sha256": "405735e3a78e09d25e75716e04177647793aa567dc01088a4f9ecc2826592936"
+    },
+    "spin-016-mask.u32le": {
+      "bytes": 196396,
+      "sha256": "153e1e15c88687fe2dce87148db3ad35fff331ff6741c309c49702e9c2e478ac"
+    },
+    "spin-016.json": {
+      "bytes": 23704,
+      "sha256": "ad56a832ec57f899afd032d834bd7b18e4e26fce0211b9f2d7df3597035a2477"
+    },
+    "spin-017-Gram-upper.u32le": {
+      "bytes": 10483620,
+      "sha256": "498f2c3b679c4268569bf93a78e37d8f237040ebbb81d45889e809cf845940bf"
+    },
+    "spin-017-H.u32le": {
+      "bytes": 428702232,
+      "sha256": "8162349256c1a27d5183b8cdc4e8c4ba92cee790d165105cf0155b3206ece377"
+    },
+    "spin-017-mask.u32le": {
+      "bytes": 187288,
+      "sha256": "8e392b50ed5f67fccab8af2ebca19d786170a81a3704ad77030656edf9b8cdba"
+    },
+    "spin-017.json": {
+      "bytes": 24510,
+      "sha256": "05d1cfc75ac900448d55cf12fdce3afe60b1705f8a4427c72ac6a6d3d7e548d9"
+    },
+    "spin-018-Gram-upper.u32le": {
+      "bytes": 10264980,
+      "sha256": "791e9eb7eb2f83cb0831fc82ede30f055ce3a3b7e6077a253428fbf1bf8412d8"
+    },
+    "spin-018-H.u32le": {
+      "bytes": 402988800,
+      "sha256": "da8cf426fa8ced305b899e99c26827dffda4254aff6860d4f4a011dc4fac1b1f"
+    },
+    "spin-018-mask.u32le": {
+      "bytes": 177920,
+      "sha256": "cf37503858300bc027f4e9abce19308d04f8f95739631283929935aa76809e65"
+    },
+    "spin-018.json": {
+      "bytes": 24196,
+      "sha256": "0678412eade8419b9e2afc024c94d4263ad88368849db71eaaa23f43f67cf4e5"
+    },
+    "spin-019-Gram-upper.u32le": {
+      "bytes": 10630660,
+      "sha256": "9e27826feeed97f1e931c39511501e28adc6c20158252f373de8fabfa833cf5c"
+    },
+    "spin-019-H.u32le": {
+      "bytes": 388705980,
+      "sha256": "7a39a5ae8404c7942a0d1b1c10c28c5ca55c743bd14c7c521911edde8a8d24d5"
+    },
+    "spin-019-mask.u32le": {
+      "bytes": 168636,
+      "sha256": "27868fc054ec9ba32433118edcfbf13c884ff01c777bb07f455a7bb946f70122"
+    },
+    "spin-019.json": {
+      "bytes": 24640,
+      "sha256": "3a705d1465c4d6de73106a815f9d7af22e982478dc2e0428a677691db9c6ea95"
+    },
+    "spin-020-Gram-upper.u32le": {
+      "bytes": 10156524,
+      "sha256": "ed4d2e8669df58ebaad2fe273c4a9e4be2d3e94b89cf2a86c7efdd1a8a005e25"
+    },
+    "spin-020-H.u32le": {
+      "bytes": 358704636,
+      "sha256": "58a03b9f0f415f3fcca903da41e4a6be8ea2e53953414b6be3f9992f3ea5d52f"
+    },
+    "spin-020-mask.u32le": {
+      "bytes": 159212,
+      "sha256": "1e74319e04308c8b90925920187ff38dc0929f97201221d5d8ab83b5c777a533"
+    },
+    "spin-020.json": {
+      "bytes": 24115,
+      "sha256": "90d712c2722a1cd52df2deb8cdce1fc39224d40704dafa59db54d533cb94c55b"
+    },
+    "spin-021-Gram-upper.u32le": {
+      "bytes": 10319424,
+      "sha256": "4017aad4e62ed07a0af02bd8c674fb9619617d02d1d3455d948125fe3a97ff3e"
+    },
+    "spin-021-H.u32le": {
+      "bytes": 340622748,
+      "sha256": "879fc919c08cba4cdfc9c08e1a945eab64039e7ab7f132469c8a69057f78925f"
+    },
+    "spin-021-mask.u32le": {
+      "bytes": 149988,
+      "sha256": "5d72c678689a97fbf4d5b4c09d6f8deb9de64b6b69777f96922e17d3b94c7340"
+    },
+    "spin-021.json": {
+      "bytes": 24308,
+      "sha256": "e7967bdef11b3742ec19e716af685c44b02866a8f9731a44f7bf4120d0b7928a"
+    },
+    "spin-022-Gram-upper.u32le": {
+      "bytes": 9658012,
+      "sha256": "21566b60a21314392780385f5da6d8fa230a9f08603890783c9166949ca9159c"
+    },
+    "spin-022-H.u32le": {
+      "bytes": 309144264,
+      "sha256": "5dd224e82b5c5ff4e12db0439a7461446e0075801945741250552e09d4df9d13"
+    },
+    "spin-022-mask.u32le": {
+      "bytes": 140712,
+      "sha256": "209579eb3500d0ed4678600d5394aab4c4c2f6b7ba6e21979fda0f490d4507ad"
+    },
+    "spin-022.json": {
+      "bytes": 23495,
+      "sha256": "f998b363fbd7c27a6e318463e5f51e92a203be3d55369f4a12c19ebc0fa58f01"
+    },
+    "spin-023-Gram-upper.u32le": {
+      "bytes": 9570312,
+      "sha256": "69023bb757e131abbf65f4e9422f3c8c47bacee2445dfab325566c698f7aea30"
+    },
+    "spin-023-H.u32le": {
+      "bytes": 288089136,
+      "sha256": "cb745ad4045e64913b19de8cf4857ad61682b24a5376871b37613adaf303e0f2"
+    },
+    "spin-023-mask.u32le": {
+      "bytes": 131728,
+      "sha256": "65a2e59aa49fb5332c7f1cccfe1ff7fdea4e23c1fa4cf67b4fedd7d683e4339a"
+    },
+    "spin-023.json": {
+      "bytes": 23338,
+      "sha256": "27bc432a2e867f3105c3283c35bc383a5cf5a2e23c574dea29ae2e4d59f10b3c"
+    },
+    "spin-024-Gram-upper.u32le": {
+      "bytes": 8832604,
+      "sha256": "bcc9102c9642be1c7930d99f1704195f4aeac2288543a49c49bda1e6e818733b"
+    },
+    "spin-024-H.u32le": {
+      "bytes": 258011204,
+      "sha256": "c8c82055f4c8a7c90394391e298e08ea60302a6210b1d7c4b695c54088b830a7"
+    },
+    "spin-024-mask.u32le": {
+      "bytes": 122804,
+      "sha256": "380d79f6dad7c69154418bd8355e63a7c1ef0f61ea59f1f5603d8bafcab81aa2"
+    },
+    "spin-024.json": {
+      "bytes": 22441,
+      "sha256": "afcc0ef8724f7e73cc5a22e0d85d6d0d53696b5e1a5c7dc49b5c1ce2fcb79c1c"
+    },
+    "spin-025-Gram-upper.u32le": {
+      "bytes": 8582224,
+      "sha256": "350f27c9418ca8807839c8581d0d57afd88c95836ad5a1e112130105ca9cbe48"
+    },
+    "spin-025-H.u32le": {
+      "bytes": 236557904,
+      "sha256": "140a8fd35775da3c992ce2a2c27a7ef1b4d2da5ee59197929d0c5ed013a3c019"
+    },
+    "spin-025-mask.u32le": {
+      "bytes": 114224,
+      "sha256": "dea76734cead4625b6debbb89f4161b156333318bca8217c99b0835845058ace"
+    },
+    "spin-025.json": {
+      "bytes": 22105,
+      "sha256": "3b0dceae9250c8538cfda9837f602e155322aea9684785750bf6ccfccfdf4a7a"
+    },
+    "spin-026-Gram-upper.u32le": {
+      "bytes": 7742112,
+      "sha256": "284f4abfe9ff621f8c624d90e09f3cef873c7865cf42838ee3cf0108223f5357"
+    },
+    "spin-026-H.u32le": {
+      "bytes": 208077128,
+      "sha256": "dc33df22952ef07a1bce59587d10e74980d0f2af5fc142c07996640c30f8c393"
+    },
+    "spin-026-mask.u32le": {
+      "bytes": 105784,
+      "sha256": "9d3dc0dfba69269175d780ae2fb2329b6aa0aff9aa8947d25631ecc8278aa5cb"
+    },
+    "spin-026.json": {
+      "bytes": 20972,
+      "sha256": "aa5b44ffb382780e66cc369e04103ecd99f850b1d7bc58d120ca47ddc3b418be"
+    },
+    "spin-027-Gram-upper.u32le": {
+      "bytes": 7415100,
+      "sha256": "96f48023333265ba2e203b54d2ed478a0a8a4d0e9c1394b25e35cc76b3193b67"
+    },
+    "spin-027-H.u32le": {
+      "bytes": 188188000,
+      "sha256": "cba5fad6519c0663c9b15ffbbda4a701b051d495a0f5206a930c12f75a2631d5"
+    },
+    "spin-027-mask.u32le": {
+      "bytes": 97760,
+      "sha256": "dac0f04bd33fa4a3aaad14d8d0f6f76a2a4309d6c1941e54bb53830ea0db17d3"
+    },
+    "spin-027.json": {
+      "bytes": 20468,
+      "sha256": "9d9fa451b1bf7681d0cfb7982cac0b8912fbf123e2492b60aea9e612e028a637"
+    },
+    "spin-028-Gram-upper.u32le": {
+      "bytes": 6570312,
+      "sha256": "a22c2b4799ffc2b644ea1e406cbc93ffa8075f033299a9783ae6ded7b3368cae"
+    },
+    "spin-028-H.u32le": {
+      "bytes": 162942288,
+      "sha256": "a482a09949934836399aa1f51afbead5dd023709c0a085b44f95b6102a96a473"
+    },
+    "spin-028-mask.u32le": {
+      "bytes": 89924,
+      "sha256": "13a86a639b5acf75e788d2c7fd578eceb88cde16958b4dabb4f37f153f650ba5"
+    },
+    "spin-028.json": {
+      "bytes": 19312,
+      "sha256": "1bd9a56e13b494026a0d9292419ade52c60c3a5172bbc3721c2b5894374cc566"
+    },
+    "spin-029-Gram-upper.u32le": {
+      "bytes": 6156540,
+      "sha256": "289d6ffb7daa8cb867ba5d2b98b1c58cc9fcafefd2f7816be6f00af2d69ea38d"
+    },
+    "spin-029-H.u32le": {
+      "bytes": 144782176,
+      "sha256": "91fdc6f147719e0e81cbcbe02fce101e3786026b1ed5d9d26361181eab0e86cc"
+    },
+    "spin-029-mask.u32le": {
+      "bytes": 82544,
+      "sha256": "d5b7b5a49ca8879a7f34739efdb169ce8f06176fff19ba2f787ec9bb387f1f72"
+    },
+    "spin-029.json": {
+      "bytes": 18692,
+      "sha256": "8a229b7a7e0bf2df507532f2f81860f59faf6a7aa8e76a5d22f4b1bf339f5a20"
+    },
+    "spin-030-Gram-upper.u32le": {
+      "bytes": 5382480,
+      "sha256": "5fe101f02a770e31902635ab1038b4a0ea3a091156cf9c57bf602c2f8f265242"
+    },
+    "spin-030-H.u32le": {
+      "bytes": 123682240,
+      "sha256": "0139ea20c2627338859f4bfcd7515d5a80dcd4b3c56543401072f0971cf01708"
+    },
+    "spin-030-mask.u32le": {
+      "bytes": 75416,
+      "sha256": "0446300cd6e2868b658887517b84c089b2bd898010d391300014717b5b0be027"
+    },
+    "spin-030.json": {
+      "bytes": 17408,
+      "sha256": "238fcf8f6569918a1b6b78232bdac8af2f239f091790bd2caa58e43ac68295a3"
+    },
+    "spin-031-Gram-upper.u32le": {
+      "bytes": 4958100,
+      "sha256": "32cdf6f7a8d7b284baae37f28fb931717ef130e6065ac8134ee1bf60bcb54137"
+    },
+    "spin-031-H.u32le": {
+      "bytes": 108203056,
+      "sha256": "5ee3fb57c497f28f7c15346d6e2d0503a38d2f9965bbba0d0fff872343df6f55"
+    },
+    "spin-031-mask.u32le": {
+      "bytes": 68744,
+      "sha256": "87e552c681134c4f35e3c6b30bdd969923694b737dfb962837899e57b66804b8"
+    },
+    "spin-031.json": {
+      "bytes": 16702,
+      "sha256": "ec25a0eed0b35d79474d2c1bd8ee46209568dbc1ce921873f675f60c648dd683"
+    },
+    "spin-032-Gram-upper.u32le": {
+      "bytes": 4236960,
+      "sha256": "bfa141d2fb66c108e0b6bf9c29c0c814047a4582e3abcf11c76647b2caddd9ff"
+    },
+    "spin-032-H.u32le": {
+      "bytes": 90727980,
+      "sha256": "ed97b81fef61d485b7e7d252b3e961acc9b4bc0d421b6e79cc3ee6dcc6f13347"
+    },
+    "spin-032-mask.u32le": {
+      "bytes": 62356,
+      "sha256": "a164cf20cfedd37f46318373063355560fc8fe0d0195f5cfdb78df114fcceac4"
+    },
+    "spin-032.json": {
+      "bytes": 15409,
+      "sha256": "0af57534131df96bccfd952b6e32e484eaefc955dcfb31c2602190c80d967bfa"
+    },
+    "spin-033-Gram-upper.u32le": {
+      "bytes": 3861420,
+      "sha256": "41644f25cb59e582488c512412d76dfe528c0cfdb9aa304ed6671ef492a93c62"
+    },
+    "spin-033-H.u32le": {
+      "bytes": 78406272,
+      "sha256": "5ec6de96c041507f0e2da23b8305412ff1cb27e061ddfc7c30bff60af5e54507"
+    },
+    "spin-033-mask.u32le": {
+      "bytes": 56448,
+      "sha256": "52c68863968075d9b9e18180784758bf8f04a7f63f41f0fb3c39f2e61dc262f4"
+    },
+    "spin-033.json": {
+      "bytes": 14702,
+      "sha256": "607cc5546f2007aa45a1bb8e7a73a1b1e260478791d4256c127070e66f7d28f0"
+    },
+    "spin-034-Gram-upper.u32le": {
+      "bytes": 3233424,
+      "sha256": "f85573bc4c837b042897a771bdadd6845fd2b279e85f4f238a9a1f54ba158b20"
+    },
+    "spin-034-H.u32le": {
+      "bytes": 64592220,
+      "sha256": "74c86cb53f1adb50263909047ca44920a9786209f1918c206e3cc5887842bdd4"
+    },
+    "spin-034-mask.u32le": {
+      "bytes": 50820,
+      "sha256": "cf9b38f69267f67de5e1cb1ec007ece90fdfa1c3ce3761d7978cc335efaac8a7"
+    },
+    "spin-034.json": {
+      "bytes": 13446,
+      "sha256": "bced0a3e5d9497232af6c815ed4d5a0a2be3814220f1527e71294352da3d0eee"
+    },
+    "spin-035-Gram-upper.u32le": {
+      "bytes": 2887204,
+      "sha256": "a68c45f542a01bb5cdbcd28b4a4890eb84a8e51cf2e2af2b085bbb3bd5337506"
+    },
+    "spin-035-H.u32le": {
+      "bytes": 54847268,
+      "sha256": "da7d835e5273e1f558474997f5664c20492f01219199d64b35c9f08d98a4f980"
+    },
+    "spin-035-mask.u32le": {
+      "bytes": 45668,
+      "sha256": "725e3ea41d0b6d921e347a3734dd94ee41e58052ff3562d2f3fd117d9f7e3600"
+    },
+    "spin-035.json": {
+      "bytes": 12696,
+      "sha256": "69527cad2d3ddb6083375f9459569bfb44fbacf161b5b8f3f8788e9e5192f2cb"
+    },
+    "spin-036-Gram-upper.u32le": {
+      "bytes": 2387112,
+      "sha256": "545f01fb9f0d2cc739d0100cd45df019ce5bb9897bd8eccebdfc0f5a57a64090"
+    },
+    "spin-036-H.u32le": {
+      "bytes": 44562336,
+      "sha256": "91f0f5212fef75ac9d19ac9a50ba4d60151a77d6fa243e6f186777a6c6963a23"
+    },
+    "spin-036-mask.u32le": {
+      "bytes": 40808,
+      "sha256": "f94c3d557476274e094f3e35e27afc07ab09c4a101f9c9067cc0e80efb240e39"
+    },
+    "spin-036.json": {
+      "bytes": 11481,
+      "sha256": "3dbf6ab38a331c4e47bf7683ff10c14d65417deea4735ea3bea3114b5b9e97dc"
+    },
+    "spin-037-Gram-upper.u32le": {
+      "bytes": 2095104,
+      "sha256": "824cf1bbac35f53c6604e447816748d7d1c3a995e5842f8934e479a45e4c842a"
+    },
+    "spin-037-H.u32le": {
+      "bytes": 37224924,
+      "sha256": "a93ebb3abf48e002111db1e456e2ea06fae30636438c903f8ad4a64987468024"
+    },
+    "spin-037-mask.u32le": {
+      "bytes": 36388,
+      "sha256": "e6bc74c482bb95911282533c15181cc46964cc3a62cc2da7209f5fabd1bc78ed"
+    },
+    "spin-037.json": {
+      "bytes": 10750,
+      "sha256": "9c64d56a9c17c4e8b25a16f4dfb343c0542e22ac1e7132ad454197e3be8cf803"
+    },
+    "spin-038-Gram-upper.u32le": {
+      "bytes": 1687284,
+      "sha256": "8e7f8e1e933648613374411421154eaa61240214dabaa8e4ca99c747dfa75f34"
+    },
+    "spin-038-H.u32le": {
+      "bytes": 29611008,
+      "sha256": "f5e74aa0e6cfedc2858b42a937518b4e1dced0334ddd616570a411a7f4d6abbe"
+    },
+    "spin-038-mask.u32le": {
+      "bytes": 32256,
+      "sha256": "1364476201eaee589cdfd154875f7ff20a0c2376e5e93674665c4a66402c6b1e"
+    },
+    "spin-038.json": {
+      "bytes": 9673,
+      "sha256": "3b356b367c2d90c1cf6228887e84ffcd0c2e6a2b53cba0c75304b792cfa7d878"
+    },
+    "spin-039-Gram-upper.u32le": {
+      "bytes": 1470612,
+      "sha256": "72883fab7a0db45c70908fb7ac1f488c3bdc5c7c1b7e21803d8e4e59bb81cb02"
+    },
+    "spin-039-H.u32le": {
+      "bytes": 24462208,
+      "sha256": "c2eb8be2c7ed06162dadf0f3f50b9e21d8863b68dd0861131adc9e067a360d21"
+    },
+    "spin-039-mask.u32le": {
+      "bytes": 28544,
+      "sha256": "6caefb8c3117abb5aee7af7b45be93e29cf372ad5b42412c69a02683f19974c0"
+    },
+    "spin-039.json": {
+      "bytes": 9078,
+      "sha256": "ed6685afe5484eb15f923713194f8c529360ee6f6df26539c585cb2cb8fea65c"
+    },
+    "spin-040-Gram-upper.u32le": {
+      "bytes": 1159764,
+      "sha256": "6bd4d88e3c4162671093cbdd8c60b1566407a83574289dd14d1bd184e2c64136"
+    },
+    "spin-040-H.u32le": {
+      "bytes": 19091968,
+      "sha256": "de6b64f9bccf17e45c36f49d046448ea52fb6d05c22b65e9c5d98d072ef8544e"
+    },
+    "spin-040-mask.u32le": {
+      "bytes": 25088,
+      "sha256": "55d7ddfa19472d560a5e9638a43b06fc1857f8f3ee3ba3b8ebf7cdd585f946ff"
+    },
+    "spin-040.json": {
+      "bytes": 8131,
+      "sha256": "a29c400307322352d10e237f32e62234bd71771a16861086307b9fa55acc2c75"
+    },
+    "spin-041-Gram-upper.u32le": {
+      "bytes": 987012,
+      "sha256": "3258a2594bb8188220d2687b8e60f8000658b92ae32afddb8f407a1f0a208fcc"
+    },
+    "spin-041-H.u32le": {
+      "bytes": 15455232,
+      "sha256": "06183aacd6bdfb567f93e57747e4d566debbaf3bff389a0c9304aa5e51876cb7"
+    },
+    "spin-041-mask.u32le": {
+      "bytes": 22016,
+      "sha256": "03cd8d186b89c1261f49e0dedbf7042c02825cc557c9243df741fc88e2073367"
+    },
+    "spin-041.json": {
+      "bytes": 7569,
+      "sha256": "6d0b82f6147d12ab52b9ccb04bc91db128bb166b50ab2fa48b3ba5ed93df19ad"
+    },
+    "spin-042-Gram-upper.u32le": {
+      "bytes": 767560,
+      "sha256": "98362693e9a78092cc7b7b36417f6a604232c1705758270d4f77ad5025360f27"
+    },
+    "spin-042-H.u32le": {
+      "bytes": 11877372,
+      "sha256": "8af8dec301ba1ac57c8ff71c3db14e38430186435be317c3ce1fa2b8862f76bd"
+    },
+    "spin-042-mask.u32le": {
+      "bytes": 19188,
+      "sha256": "8a8cef942fc02607e41912717d83d1b7f1f368b9c19ea765593d7b705cedb2ea"
+    },
+    "spin-042.json": {
+      "bytes": 6739,
+      "sha256": "fcc4bb3f9798b5a0ed6a297291f0495b830e4c178ff8650d1e11b81072400ecc"
+    },
+    "spin-043-Gram-upper.u32le": {
+      "bytes": 644112,
+      "sha256": "c18bfaeb190f2ecfb23b8dafe973a98b2e3ccee3b56fe776dcae66e946277d01"
+    },
+    "spin-043-H.u32le": {
+      "bytes": 9464364,
+      "sha256": "ed158e16e21175e9d0776bdfc7e4324a61272e1911e19944e8fa3255a9a1466a"
+    },
+    "spin-043-mask.u32le": {
+      "bytes": 16692,
+      "sha256": "e3937806e7efa911165da9c3845198f0a6cb1557804c438047e0abe70beab935"
+    },
+    "spin-043.json": {
+      "bytes": 6225,
+      "sha256": "aeb317551ba28c82fee0ea6da2d85c7cb7808b5c557c25f2c8545c65fa915629"
+    },
+    "spin-044-Gram-upper.u32le": {
+      "bytes": 485112,
+      "sha256": "01e9bedea94398f422945fda351f9c9f384c995c2a6e7e3feb21a6df9272de2c"
+    },
+    "spin-044-H.u32le": {
+      "bytes": 7090704,
+      "sha256": "d8be04341de0fd375743e8f35dd60f3d3178addec1a539cd49b3ebb867d5fc3c"
+    },
+    "spin-044-mask.u32le": {
+      "bytes": 14412,
+      "sha256": "2891310a79deba24498d58a80860191a39cf83cca0ea6c51888f69475cb9f5a6"
+    },
+    "spin-044.json": {
+      "bytes": 5479,
+      "sha256": "8c4bada8d2722dbde3f01bf06ab0793f7c045a1c4c749a5c48024552c8a370ac"
+    },
+    "spin-045-Gram-upper.u32le": {
+      "bytes": 405900,
+      "sha256": "fcceb2211107947cc96237364839214d6a30f4f45cf4118e37a762259c59d6b2"
+    },
+    "spin-045-H.u32le": {
+      "bytes": 5594400,
+      "sha256": "09cfb8923926becd64e77e1f45a5deb3999999a8dca1ad916bae295ef2fffad5"
+    },
+    "spin-045-mask.u32le": {
+      "bytes": 12432,
+      "sha256": "75390176ead449d1a5a285ef61e6d351f19a6970952324679a1e51b42a28c9f8"
+    },
+    "spin-045.json": {
+      "bytes": 5071,
+      "sha256": "a1b8a0c0f214277bbdb060606abddad4b6e1b18de9bd703b96234c5e029fe2bd"
+    },
+    "spin-046-Gram-upper.u32le": {
+      "bytes": 297220,
+      "sha256": "80052956c9a98cf79948546cad158355d2301dba0b32542bbaddb4b6ab336c3f"
+    },
+    "spin-046-H.u32le": {
+      "bytes": 4090240,
+      "sha256": "2369beb3029b78f491a1098ed961bb715b91dee41dbb6b18ee3265d9ccd00798"
+    },
+    "spin-046-mask.u32le": {
+      "bytes": 10624,
+      "sha256": "993478a0cc565d457f5a339bc5829807aa0506638b6be66b14320c998dcfb446"
+    },
+    "spin-046.json": {
+      "bytes": 4425,
+      "sha256": "cbf007d54d0d02e58d53c2efb5acebd86edd095b9d81fb81457f1049f45cb2b1"
+    },
+    "spin-047-Gram-upper.u32le": {
+      "bytes": 242904,
+      "sha256": "cfe3de74debdd505be1ffeb9aab19f531d5badca96e5cedf2b4103a224b23367"
+    },
+    "spin-047-H.u32le": {
+      "bytes": 3158448,
+      "sha256": "2a2e6ded360fe0b750b56c9a2b05fabfe892115f7db681f7e5acb6269347fb11"
+    },
+    "spin-047-mask.u32le": {
+      "bytes": 9076,
+      "sha256": "7832c9c7fc381c05e1bf0cf2bb19c88fff03ae319615d35f4c8d77a4849cf5a3"
+    },
+    "spin-047.json": {
+      "bytes": 4073,
+      "sha256": "00486e74123e6c5cc51fda93014910ddf7d3999db22b6c387445b852340971a3"
+    },
+    "spin-048-Gram-upper.u32le": {
+      "bytes": 175824,
+      "sha256": "27a15904e924ff7a3e7de8425a8b7714f1bebbdb7bddbdbbc4f4bc981308aea3"
+    },
+    "spin-048-H.u32le": {
+      "bytes": 2273280,
+      "sha256": "c97ced84dc5efaea1ac17745a44f1ba62ccb39d6557acc21f1ef0401f3110f7e"
+    },
+    "spin-048-mask.u32le": {
+      "bytes": 7680,
+      "sha256": "fb7d6254a38dca0342afc77b0e960234ed677f16a31e5f9ee0f25ef328eb2c29"
+    },
+    "spin-048.json": {
+      "bytes": 3553,
+      "sha256": "86f0b0e37d36d0a0aa97d68fdc69df8f2c1e17a6befdf6483106c473bb638552"
+    },
+    "spin-049-Gram-upper.u32le": {
+      "bytes": 140980,
+      "sha256": "ba08eefc546a1fc987d560b023c43cf6af9b9d606183c6a7bb1c141684585713"
+    },
+    "spin-049-H.u32le": {
+      "bytes": 1720380,
+      "sha256": "c6b7485425f9bb4b7812c571747121f5e44062ef079e15ddf1ee8cd06ba5cece"
+    },
+    "spin-049-mask.u32le": {
+      "bytes": 6492,
+      "sha256": "86aaddac547c98c24d06446d60b5f1204a8118ee73adacfef0736b8663af44aa"
+    },
+    "spin-049.json": {
+      "bytes": 3249,
+      "sha256": "32469babfc29becf359367f293612c6fb9b1c4251f79520296d678fe8cdfd5a6"
+    },
+    "spin-050-Gram-upper.u32le": {
+      "bytes": 97240,
+      "sha256": "274cb891964580d9918176f44069cb84a7f60ac0756cb91da4221357e49cb519"
+    },
+    "spin-050-H.u32le": {
+      "bytes": 1195040,
+      "sha256": "161e842d6b12c11a76a4c41c26e6a8c6d4165d31a2ff1e0fac466017184ceb44"
+    },
+    "spin-050-mask.u32le": {
+      "bytes": 5432,
+      "sha256": "d876ab0309255b18c75752c006475f3ef170e345c9aa9403fbaeb6cc602c09c0"
+    },
+    "spin-050.json": {
+      "bytes": 2808,
+      "sha256": "d9e8e97cfe98b708ada0d05bd1f54a937c3a898ace9f317e9de81c86aff6c78e"
+    },
+    "spin-051-Gram-upper.u32le": {
+      "bytes": 78804,
+      "sha256": "c493514f220f671a548cc2c308a855732acfed28e0cf3683482f7f00165af60a"
+    },
+    "spin-051-H.u32le": {
+      "bytes": 900504,
+      "sha256": "d7129d494a1fe68085a19de5a87809128467ac0a5723950df40a9bba1f295bf8"
+    },
+    "spin-051-mask.u32le": {
+      "bytes": 4548,
+      "sha256": "fa6447101c2cbb729e66aaa0ad8ca219e2da1c4ba90727aab29561352df09e61"
+    },
+    "spin-051.json": {
+      "bytes": 2595,
+      "sha256": "6afa8136cb258f5eb5d88838b193969a989497850ad7fabfd151e5cccb5304e0"
+    },
+    "spin-052-Gram-upper.u32le": {
+      "bytes": 52812,
+      "sha256": "5eabab00c71d7640f039b7d18f9b29ad26b3e3ddbb0e4d4d78b54b71de50da7d"
+    },
+    "spin-052-H.u32le": {
+      "bytes": 608472,
+      "sha256": "815e1b370e299d1b79958127c905252515301e3d126bd73386d10aa1dc8db592"
+    },
+    "spin-052-mask.u32le": {
+      "bytes": 3756,
+      "sha256": "76ec719f1e692ca0d3482f9c1ab53d2d7ee9f3a1c130e0524ea608cefcc04c13"
+    },
+    "spin-052.json": {
+      "bytes": 2239,
+      "sha256": "45eebaeb551049f6c6d4a097849b748ffe19e8899e507b48467b49e7293c2afd"
+    },
+    "spin-053-Gram-upper.u32le": {
+      "bytes": 41184,
+      "sha256": "6366ddbf3a51c694679cb1687d1b668e6c4fd368d92d10c2f829beb8a9e0f963"
+    },
+    "spin-053-H.u32le": {
+      "bytes": 444444,
+      "sha256": "7e8bc9c852ada081d4e3c9e13ba361919a9f105fddc17fb1fa8adbfba4b5f139"
+    },
+    "spin-053-mask.u32le": {
+      "bytes": 3108,
+      "sha256": "1b218c00c16da749db2c5ea520de667ec86bc71596864c77814d144b7f946645"
+    },
+    "spin-053.json": {
+      "bytes": 2051,
+      "sha256": "90ca687f118445805646143915af983d8c239a65fff88e371a9930451c233a67"
+    },
+    "spin-054-Gram-upper.u32le": {
+      "bytes": 27144,
+      "sha256": "9cdcaddeed87eaac6acde2968c618a04350f00c0506fc3e8872ce3fb5e939033"
+    },
+    "spin-054-H.u32le": {
+      "bytes": 294176,
+      "sha256": "da9759b28e09db53105d93f45ff7ad7f80c6ad8bf122530932d56907928a111b"
+    },
+    "spin-054-mask.u32le": {
+      "bytes": 2536,
+      "sha256": "4b27ce8182d4a51c00ba6c27cde66a5294fd01e8295a2ce78e58e9fdaaedc1cc"
+    },
+    "spin-054.json": {
+      "bytes": 1786,
+      "sha256": "92393bb3a9b93142213dc6ae3ffda03485208164615c50e66b7f7e038a38a236"
+    },
+    "spin-055-Gram-upper.u32le": {
+      "bytes": 21012,
+      "sha256": "f8e619f5e4e94bdfa391b94a4918ff2f0d1c9aa60a146c72faf5141b7ec20316"
+    },
+    "spin-055-H.u32le": {
+      "bytes": 211344,
+      "sha256": "cf54fe4097de2625e86f873589a8a9625723646cdef2d19b5132fd8f009a7b44"
+    },
+    "spin-055-mask.u32le": {
+      "bytes": 2072,
+      "sha256": "f94a29180624432f1db50b31b8fb2c6d27095319a1ad4bc8eeb04473c5c7314f"
+    },
+    "spin-055.json": {
+      "bytes": 1648,
+      "sha256": "da33d119bb9ee80187a240d3f15d058d280a344212a3c5406adfbd89cc5ec402"
+    },
+    "spin-056-Gram-upper.u32le": {
+      "bytes": 12960,
+      "sha256": "117b695319164267e5d89eaa209f619724e35a819d38e10c679f58ac34cdbdf2"
+    },
+    "spin-056-H.u32le": {
+      "bytes": 133120,
+      "sha256": "ba607bd0b544915a1fb871c068bc521d1685ca82e46625cf8e1c68b68cc2455e"
+    },
+    "spin-056-mask.u32le": {
+      "bytes": 1664,
+      "sha256": "130e37bd77f2a4881dbe58cde2061ffbd46e429c386c24ce7ce130e2ab45b5da"
+    },
+    "spin-056.json": {
+      "bytes": 1448,
+      "sha256": "40e5dc3e779be09745eb14585586167144a21d097013e18aa2f1f77cfcef1d54"
+    },
+    "spin-057-Gram-upper.u32le": {
+      "bytes": 10224,
+      "sha256": "dbf96ce6b434ed673580b563b3a72e9383af0948c31644e0f0ecd5c558c3caa3"
+    },
+    "spin-057-H.u32le": {
+      "bytes": 95424,
+      "sha256": "d2ae132ff5923f6ee60980ce60316eaa924bb3ef4992caa44b226cf006f47a53"
+    },
+    "spin-057-mask.u32le": {
+      "bytes": 1344,
+      "sha256": "78cd8ad8229bf6aa990dedf66bd4a520a92d56f4218c2997d143b1a36921d12a"
+    },
+    "spin-057.json": {
+      "bytes": 1364,
+      "sha256": "513cc8f1c1c3c21d0373184d8f70acde1599612b42c9fedd6bb061c557985b6e"
+    },
+    "spin-058-Gram-upper.u32le": {
+      "bytes": 5940,
+      "sha256": "5c912221ad339f3f737ad4c445d608a3a9c09aa37a586e9a7ebfe29c3c090ad2"
+    },
+    "spin-058-H.u32le": {
+      "bytes": 57240,
+      "sha256": "862e62f8b4d9104e16f3f165c640509bdccbe5aac6f6651f682138e3702c12c2"
+    },
+    "spin-058-mask.u32le": {
+      "bytes": 1060,
+      "sha256": "a9f165b184588f1cb108fe680ed65662773037a1ab1fcc60ac00be56c575e725"
+    },
+    "spin-058.json": {
+      "bytes": 1207,
+      "sha256": "2a3bdaa1cfd691174fed5dc209ee0fd960ab05f3c4197acf58ccf21f3b5bcb9b"
+    },
+    "spin-059-Gram-upper.u32le": {
+      "bytes": 4512,
+      "sha256": "a379a169299273ba3907dd2676588f067668c29009b5f514d8305cbdd2cef91f"
+    },
+    "spin-059-H.u32le": {
+      "bytes": 39668,
+      "sha256": "e36a732797d906ad7a10f2caa50df2fee6bf66e1beb65e6d9963ea101b07e329"
+    },
+    "spin-059-mask.u32le": {
+      "bytes": 844,
+      "sha256": "fdf648dda859df1c2dec874690c8d9cf2ce7a2c0d9e5cae97ee6a996d17dd671"
+    },
+    "spin-059.json": {
+      "bytes": 1147,
+      "sha256": "f839626d6887e6a035667a66fdc55ff208a95843c15bf9e1f0e079acce353793"
+    },
+    "spin-060-Gram-upper.u32le": {
+      "bytes": 2664,
+      "sha256": "1f7668cc338ff9c466a10f7f5f9f2b071e98a32916a5a659e702fcd73431226b"
+    },
+    "spin-060-H.u32le": {
+      "bytes": 23616,
+      "sha256": "b32e4896f3096a2fe1b0110be29492949062740e64d9efeab8556daed4e13e5a"
+    },
+    "spin-060-mask.u32le": {
+      "bytes": 656,
+      "sha256": "2024ab1e424b50312c86991c616ac31d453e75541518b4c017f27da5ac509671"
+    },
+    "spin-060.json": {
+      "bytes": 1050,
+      "sha256": "c1877bf78d9f3a26b5978ea5205a8e0656602a002e4fd587c83e35ff5b412364"
+    },
+    "spin-061-Gram-upper.u32le": {
+      "bytes": 1984,
+      "sha256": "7f5ae01aa700e8bd9ee687857979d648130aabe707910f62f0cc89dc615b6d61"
+    },
+    "spin-061-H.u32le": {
+      "bytes": 15872,
+      "sha256": "fbc803d779eb10838766e428d24951ca49d079042870d59cf4f380cf2ffa0d47"
+    },
+    "spin-061-mask.u32le": {
+      "bytes": 512,
+      "sha256": "409fb3ebff2ff1ab5d57a428706f40d0527bd9dcf6cc5d18bc8b5e2e689d0e33"
+    },
+    "spin-061.json": {
+      "bytes": 1007,
+      "sha256": "e1dda6240cd0c20fb1d343d31699ceaed96336beebe328a680edf16279172e86"
+    },
+    "spin-062-Gram-upper.u32le": {
+      "bytes": 1012,
+      "sha256": "f5773b0155ddf18511f8a1595f9ad6092bcdf588da42a2143034b5fcc8bfe0f4"
+    },
+    "spin-062-H.u32le": {
+      "bytes": 8536,
+      "sha256": "e3958bda9bde7075db7f9ee6401c94738eb70af896b7b5d65a98643b86cfe089"
+    },
+    "spin-062-mask.u32le": {
+      "bytes": 388,
+      "sha256": "33e5e1c96df3916a86217cebd0442fb647f514d3789a9945f9e366376f7cb796"
+    },
+    "spin-062.json": {
+      "bytes": 923,
+      "sha256": "e97545d5638e5de66cd970fcf58600a3490c113776fd8002b984ebb7781d7064"
+    },
+    "spin-063-Gram-upper.u32le": {
+      "bytes": 840,
+      "sha256": "68ce87e561879f291a7e47f4d74931d4bd35cb8ebd7ead6286ba7ad9a9d6cbc2"
+    },
+    "spin-063-H.u32le": {
+      "bytes": 6000,
+      "sha256": "66eaa2e07243250173cd7e47feb7c3c4e4869210e3847a3e8d723b6f9d565454"
+    },
+    "spin-063-mask.u32le": {
+      "bytes": 300,
+      "sha256": "53c07191689adca921e19cce6deaa004a171300c1866cacbf3e31aca1fdb6c46"
+    },
+    "spin-063.json": {
+      "bytes": 907,
+      "sha256": "2f3cca5a7432f64e7f08f9894c3a864d48a9b658f20520f141d4a790fe097c32"
+    },
+    "spin-064-Gram-upper.u32le": {
+      "bytes": 364,
+      "sha256": "4cfec0aee1886a4b94e5c08c74616096d409b914974b8432d8b6da0177f8d40d"
+    },
+    "spin-064-H.u32le": {
+      "bytes": 2860,
+      "sha256": "20c6a25bdc3e45546ae04d38057e9fb7094a33162aaa4eaa80c5390ff8f07716"
+    },
+    "spin-064-mask.u32le": {
+      "bytes": 220,
+      "sha256": "726d151e23ecff0ff7d8692a2c7db0a417eaa34b49938ce0425007753d8d1e97"
+    },
+    "spin-064.json": {
+      "bytes": 840,
+      "sha256": "dd235ec4994ea806961df282a30f2eba72a8968da87e3e16f18d5e58151cc686"
+    },
+    "spin-065-Gram-upper.u32le": {
+      "bytes": 312,
+      "sha256": "fb490ab99b003ef29ccbf896a56699b830f0436fe2412d056bcdc40ede4d69c3"
+    },
+    "spin-065-H.u32le": {
+      "bytes": 2016,
+      "sha256": "175f272eb2148cbc0eee9ecc3af6ca9bc742d4a764363e067cf8dacbdc435ea5"
+    },
+    "spin-065-mask.u32le": {
+      "bytes": 168,
+      "sha256": "c541f08576dfd04acee1ffa8b7b97299bbcffa3ae9c7fdf54c9aa2d68740e347"
+    },
+    "spin-065.json": {
+      "bytes": 829,
+      "sha256": "d4c33c90680670b71e10a66d1103b0bf3eee4d41768aeffe9c0d90d8a9e378b9"
+    },
+    "spin-066-Gram-upper.u32le": {
+      "bytes": 144,
+      "sha256": "89effbc9de61862ec83f857e4e58fc7cd8920b2f61d608a5f226461b3e136d78"
+    },
+    "spin-066-H.u32le": {
+      "bytes": 960,
+      "sha256": "41ba5506eddddd9b00f8f97687031fe032e8512f5e4c3d3e09ffff9c7f2b3410"
+    },
+    "spin-066-mask.u32le": {
+      "bytes": 120,
+      "sha256": "15c9161fdf9d141f8cda87791d68f5054689610073dc4059b009bc6e23a47001"
+    },
+    "spin-066.json": {
+      "bytes": 791,
+      "sha256": "00039053ea12ab0256c29f55d14008c940d4f5d92bda20b66c1205fb47184a7e"
+    },
+    "spin-067-Gram-upper.u32le": {
+      "bytes": 112,
+      "sha256": "a6205ed6d3fbdb1abe386a0ba84f51203a16b661a0e4197ed1a112d38436de27"
+    },
+    "spin-067-H.u32le": {
+      "bytes": 616,
+      "sha256": "1d55cdd3ce14be0c601a0758cad688a42c7b53819d9b1a4fbc83b6e257baf193"
+    },
+    "spin-067-mask.u32le": {
+      "bytes": 88,
+      "sha256": "7232421a8af1261a5952031bbb83daaaaca99c25150d22a75ef243c403473d38"
+    },
+    "spin-067.json": {
+      "bytes": 781,
+      "sha256": "43370e0e2f466ae87819e478c9b309b6c79245bcf36ebe00749c4ac182e63fad"
+    },
+    "spin-068-Gram-upper.u32le": {
+      "bytes": 40,
+      "sha256": "f782c2577d0dee5a17dc446e59daeedfb00e7fdfd8638ffb1c48cfc1eb90d7c7"
+    },
+    "spin-068-H.u32le": {
+      "bytes": 240,
+      "sha256": "f3b4d39e425b7b8705f3c402ad467a1442b813b2474e0ca800423608aa93f75b"
+    },
+    "spin-068-mask.u32le": {
+      "bytes": 60,
+      "sha256": "18ab494dbee9a216c09d6e9ee0fc8afe7afa03619d65676c3c52664005de1562"
+    },
+    "spin-068.json": {
+      "bytes": 756,
+      "sha256": "dc007f0580f7a45b938e3e734cf77552d881dc8235be0e73dbc44acb2915a5bc"
+    },
+    "spin-069-Gram-upper.u32le": {
+      "bytes": 40,
+      "sha256": "d18165ec983b816e84df403056864df7a77632c61131a903df98d1d5062a2888"
+    },
+    "spin-069-H.u32le": {
+      "bytes": 176,
+      "sha256": "60cf82af3e21d22580ae8f67cbb16e7c50d4662993ff263cb9d3eeae0c2e21b6"
+    },
+    "spin-069-mask.u32le": {
+      "bytes": 44,
+      "sha256": "222a8b0d893da4518510aef5b354ba3c7cacc8acecbc30d455fdbf031e4167bd"
+    },
+    "spin-069.json": {
+      "bytes": 753,
+      "sha256": "a2c3c47520309b10acc39481a1beeaaf291e1b114529f585b3ed9b83b64e86f8"
+    },
+    "spin-070-Gram-upper.u32le": {
+      "bytes": 12,
+      "sha256": "701fdfe01051874e014309248950d32bb475e5176697663e40ebd3c89e296b10"
+    },
+    "spin-070-H.u32le": {
+      "bytes": 56,
+      "sha256": "0222124d312262dceb2c5efb4942a50baa625e470bb77f4df73a2c5250c47a0c"
+    },
+    "spin-070-mask.u32le": {
+      "bytes": 28,
+      "sha256": "2d2ddf20860cd3f77e2ec3e979c3cc36f21ba52a993da1bae0acc7e2d6391ad1"
+    },
+    "spin-070.json": {
+      "bytes": 731,
+      "sha256": "d633731b1726cd2289a19b5a3ca43e34e57eeff93b5237fcbbcd12132f02f1e4"
+    },
+    "spin-071-Gram-upper.u32le": {
+      "bytes": 12,
+      "sha256": "843428758f9c35b38967cf8de619e13feba812d36db46dc127225395e5983bbc"
+    },
+    "spin-071-H.u32le": {
+      "bytes": 40,
+      "sha256": "83dfb75a5df55b88f405894c5e8828a7be06b19809e44fdccedd0a82d9d5096a"
+    },
+    "spin-071-mask.u32le": {
+      "bytes": 20,
+      "sha256": "525ddb6be9c3d09751930a204d899cddd1b83f99e16e187bbd87118516d51fdc"
+    },
+    "spin-071.json": {
+      "bytes": 730,
+      "sha256": "59715290d4d1a3c7d2643b084ac539241ad12ca7b609e9eaa405cf49a8fbfd5c"
+    },
+    "spin-072-Gram-upper.u32le": {
+      "bytes": 4,
+      "sha256": "276b488e14d4cdafdff1ba8fd1a2e816d027343144914c438297fbfaf5a87aee"
+    },
+    "spin-072-H.u32le": {
+      "bytes": 12,
+      "sha256": "dc4cfaf70da454f5eea9036e1c529ba91435a0dcdf05778dad50c8ff103ce7df"
+    },
+    "spin-072-mask.u32le": {
+      "bytes": 12,
+      "sha256": "34acf7fc17a8c9a867650c1526a80aa2c0214e4980b2001fea38db5dffba6e8a"
+    },
+    "spin-072.json": {
+      "bytes": 717,
+      "sha256": "1b54de51fa6c4bb05ff0fed922866e88127b3a8de5bb31bcd6bd4a1c5a762b75"
+    },
+    "spin-073-Gram-upper.u32le": {
+      "bytes": 4,
+      "sha256": "552f396ceba5af041794f324f48c56b6431012cfd2aa200148b754575571cbdf"
+    },
+    "spin-073-H.u32le": {
+      "bytes": 8,
+      "sha256": "9c20489034d63900657d1068d015523ea86544ecfea5894ec54a510638dc7c32"
+    },
+    "spin-073-mask.u32le": {
+      "bytes": 8,
+      "sha256": "f7083932b5d337e274e6e492ce0b326552e6148ee27141b1fa884b45d422269c"
+    },
+    "spin-073.json": {
+      "bytes": 716,
+      "sha256": "eb01096f09e51883bb27a4abc42f8f61325126bd032d907edbb82510e32c649c"
+    },
+    "spin-075-Gram-upper.u32le": {
+      "bytes": 4,
+      "sha256": "127b93d5fac1f934103950dc70e39b5ed80e74d9de5ccf4ef73fd2a4623d6762"
+    },
+    "spin-075-H.u32le": {
+      "bytes": 4,
+      "sha256": "5dee9309c6cf0b61c4b2399efd9d36a4fff6f6f360064a6febbaefd610a54207"
+    },
+    "spin-075-mask.u32le": {
+      "bytes": 4,
+      "sha256": "bddc2e22f5a03066dedb6af55f4d7695528d719cea2a8605fccbaf5e07c725a9"
+    },
+    "spin-075.json": {
+      "bytes": 713,
+      "sha256": "439759c7182f9545e1ea5b8e186cd878a04896ea456e733619fd676a4fb5f6b8"
+    }
+  },
+  "index_scope": "All generator artifact files; this index excludes its own bytes and is hashed in the external run record"
+}

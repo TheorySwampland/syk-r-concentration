@@ -1,0 +1,21 @@
+{
+  "adapter_sha256": "786f7a7c36595b7f16d4d55ba47577e90b4e17e62456edad2350b138e9b4197d",
+  "authorization": "Root expressly authorized metadata repair following prelaunch failure with zero physical verifier invocations.",
+  "change": "Extract archived[name]['sha256'] instead of copying its enclosing object; validate digest type/format, all archive byte counts and frozen shapes/order.",
+  "frozen_reconstruction_changed": false,
+  "manifest": "strong-quintic25-sl2-degree-ten-audit-H-manifest-v2.json",
+  "manifest_sha256": "fbfab6ea9368c8e8e4b84229052b0c9236f795dea2ccf6b31b46a731f0f82d98",
+  "metadata_H_bytes": 10064676252,
+  "metadata_blocks_validated": 75,
+  "original_failure_preserved": {
+    "strong-quintic25-sl2-degree-ten-audit-H-manifest.json": "7fdd9845e2208eef5da8744107962b2f369ffc0ea115165f2cdae0abf0982247",
+    "strong-quintic25-sl2-degree-ten-audit-artifact/independent-result.json": "1a972fae0379ddc7764ea58c8343cb5c3941923f2901062ec99c7f7728d07565",
+    "strong-quintic25-sl2-degree-ten-audit-execution.log": "b488f26552524def689e76eb52b2b863766633192847a35e1c79a7a127d41a63",
+    "strong-quintic25-sl2-degree-ten-audit-manifest-adapter.py": "a126e92ecefe140d799852934a19ac8b4a5d49e297d5e0d835ab9f54ba561f94",
+    "strong-quintic25-sl2-degree-ten-audit-stop.json": "38e69c19e237c8a322041c7fb0353dbc97ec1638aefab2ce5f859f34fe023bc2"
+  },
+  "physical_verifier_invocations_before_revision": 0,
+  "plan_json_sha256": "cbd0947c8e752f4792ac84b2354a8ec1e994dcd303cff0a4d3669631bdfc4549",
+  "source_index_sha256": "9ca492657a41426de3fdff84b1e18d5f1a96ee0ef03356853821c38124ebc7df",
+  "status": "PASS: all 75 metadata records validated; physical audit not yet invoked"
+}

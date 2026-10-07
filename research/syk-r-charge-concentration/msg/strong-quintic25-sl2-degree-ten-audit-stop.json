@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-07",
+  "reviewer": "Lacia, /root/degree_ten_physical_review",
+  "status": "STOPPED before first physical block; metadata adapter schema error",
+  "exit_code": 1,
+  "physical_verifier_launch_count": 0,
+  "independent_block_count": 0,
+  "failure": "Frozen wrapper compared actual H digest string against a manifest object at first block spin 75.",
+  "cause": "The new metadata-only adapter copied index artifact_sha256[name] directly. That value is an object containing bytes and sha256; the frozen wrapper requires the nested sha256 string.",
+  "responsibility": "Reviewer-authored metadata adapter error; no defect established in the frozen verifier or retained author archive.",
+  "first_H_file": "strong-quintic25-sl2-degree-ten-artifact/spin-075-H.u32le",
+  "actual_first_H_sha256": "5dee9309c6cf0b61c4b2399efd9d36a4fff6f6f360064a6febbaefd610a54207",
+  "actual_first_H_digest_matches_nested_archive_digest": true,
+  "manifest_sha256": "7fdd9845e2208eef5da8744107962b2f369ffc0ea115165f2cdae0abf0982247",
+  "preserved": [
+    "strong-quintic25-sl2-degree-ten-audit-manifest-adapter.py",
+    "strong-quintic25-sl2-degree-ten-audit-H-manifest.json",
+    "strong-quintic25-sl2-degree-ten-audit-execution.log",
+    "strong-quintic25-sl2-degree-ten-audit-artifact/independent-result.json"
+  ],
+  "repair_or_retry_performed": false,
+  "author_Gram_or_determinant_read": false,
+  "scope_conclusion": "No new mathematical rank or strong25 conclusion. All author artifacts remain unmodified."
+}

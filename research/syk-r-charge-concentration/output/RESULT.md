@@ -2,7 +2,7 @@
 
 The full fixed `conj:RC` remains unresolved. This file records results established in this research unit; imported coverage remains separately documented in the [input guide](../input/README.md).
 
-The new concentration results are **$q=7$ in dimensions 24, 26 through 39, and 41** and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41, 43**. Together with the imported range, these give every $7\le N\le39$, plus $41$, for septics and every $9\le N\le31$, plus $33,35,37,39,41,43$, for nonics. Complete certificate proofs and replay are recorded in results 6 and 10–12; the later extensions are results 27, 30–32, 35–36, 38, 40–41, 43, and 45. The next uncovered dimensions are 40 for septics and 32 for nonics.
+The new concentration results are **$q=5$ in dimensions 38, 40, 53, and 55**, **$q=7$ in dimensions 24, 26 through 39, and 41**, and **$q=9$ in dimensions 28 through 31 and 33, 35, 37, 39, 41, 43**. Together with the imported range, these give every $5\le N\le41$, plus $43,45,47,49,51,53,55$, for quintics; every $7\le N\le39$, plus $41$, for septics; and every $9\le N\le31$, plus $33,35,37,39,41,43$, for nonics. Complete certificate proofs and independent reconstruction are recorded in results 6, 10–12, and 57; the other extensions are results 27, 30–32, 35–36, 38, 40–41, 43, and 45. The next uncovered dimensions are 42 for quintics, 40 for septics, and 32 for nonics.
 
 A separate new strong nonic seed at $N=21$ has an explicit rational construction and an independently verified determinant; see result 24. This strengthens the available seed data inside the established concentration range.
 
@@ -756,11 +756,11 @@ F=D_{25}+E_{13}+L_{25}P_{13},
 \qquad\operatorname{supp}H_F\subseteq[17,21].
 \]
 
-Thus strong25 alone would imply generic GCW and fixed RC at $(5,38)$. No cubic isomorphism on the new strong25 cohomology is required in this role-exchanged construction. The strong25 premise remains unproved; neither the classification nor the conditional implication adds an accepted concentration dimension or obstructs unrestricted quintics.
+Thus strong25 alone implies generic GCW and fixed RC at $(5,38)$. No cubic isomorphism on the new strong25 cohomology is required in this role-exchanged construction. Result 57 now supplies that premise and accepts the dimension-38 consequence. The classification itself does not obstruct unrestricted quintics.
 
 ## 48. A common degree-ten seed criterion
 
-The three missing strong seeds at $(q,N)=(5,25),(7,27),(9,29)$ have an exact common incoming-aware Schur formulation. Write $q=2a+1$, $\dim W=2a+20$, let $L$ be symplectic on $W$, and set $C=zL^a+P$. With $T=(L^a:\Lambda^{10}W\to\Lambda^{10+2a}W)^{-1}$,
+The three strong-seed targets at $(q,N)=(5,25),(7,27),(9,29)$ have an exact common incoming-aware Schur formulation. Write $q=2a+1$, $\dim W=2a+20$, let $L$ be symplectic on $W$, and set $C=zL^a+P$. With $T=(L^a:\Lambda^{10}W\to\Lambda^{10+2a}W)^{-1}$,
 
 \[
 S_P(v,w)=\int_W T(Pv)L^aT(Pw),\qquad
@@ -779,13 +779,13 @@ If the highest primitive component of $P$ vanishes, an odd common factor gives a
 
 The [complete seed bridge](../msg/common-degree-ten-seed-bridge.md), SHA-256 `1d9a9843a5e2a7f7c9bfd4c2a339ff0e0bc62e1824c45c612de3f6133315fb00`, passed its own [fresh whole-source review](../msg/common-degree-ten-seed-bridge-review.md). At all three rows, accepted full-space GCW supplies every other lower vanishing. Hence any actual witness with $H_C^{10}=0$ would give strong support $[11,q+9]$ by full-space openness and duality. The already accepted lower seeds then supply the same-quadratic depth by four-spectator inheritance, giving the conditional consequences:
 
-| Missing strong seed | Inherited depth | Consequence |
+| Strong seed | Inherited depth | Consequence |
 | --- | ---: | --- |
 | Quintic25 | 1 | GCW/RC38, support $[17,21]$ |
 | Septic27 | 2 | GCW/RC40, support $[17,23]$ |
 | Nonic29 | 3 | GCW/RC32, support $[12,20]$ |
 
-The relevant full critical quotient dimensions are $3215631$, $8433360$, and $20029981$, with generic incoming ranks $53129$, $2925$, and $29$. These are distinct from the smaller Schur quotients above. The bridge also proves that every septic $\tau+xyB$ with old dimension 25 has $h^{10}\ge2$: its two singleton auxiliary summands retain the unavoidable odd alternating degree-nine cohomology of $\tau$. A successful cross-order construction must therefore include a degree-one auxiliary term in that split. None of the three endpoint-exact witnesses is supplied, and the accepted concentration range is unchanged.
+The relevant full critical quotient dimensions are $3215631$, $8433360$, and $20029981$, with generic incoming ranks $53129$, $2925$, and $29$. These are distinct from the smaller Schur quotients above. The bridge also proves that every septic $\tau+xyB$ with old dimension 25 has $h^{10}\ge2$: its two singleton auxiliary summands retain the unavoidable odd alternating degree-nine cohomology of $\tau$. A successful cross-order construction must therefore include a degree-one auxiliary term in that split. This package alone supplies no endpoint-exact witness. Result 57 subsequently supplies the quintic witness in a different invariant family and proves its downstream consequence; the septic and nonic endpoints remain unproved.
 
 ## 49. Two exact routes to the missing strong quintic seed
 
@@ -809,7 +809,7 @@ An unproved corank bound of at most 41 would let three further quadratics remove
 
 The separate [spin-two repair](../msg/strong-quintic25-spin-two-repair.md), SHA-256 `5ba7a8f55e8e572aaf2d64f1363b0dcf9465ea973461f2f9fa785606203cad36`, gives an explicit physical coefficient direction. On $V_6\oplus4V_1$, every invariant quintic has a protected spin-25 module of dimension 51 in actual $H^{10}$. A rational Casimir projection of the five zero-weight vectors produces a spin-two quintic whose restriction to that module is a nonzero multiple of $3J_z^2-650$, hence nonsingular. If an invariant baseline has exactly that defect and every lower vanishing, the perturbation is strong for generic parameter. A fixed quotient-sized minor has nonzero leading term of order 51, while the incoming image is allowed to move.
 
-Neither a nonsingular instance of the first pairing nor the required invariant baseline is supplied. These reviewed reductions add no strong25 seed or RC dimension; result 47 gives the downstream consequence should either missing premise be established.
+Neither a nonsingular instance of the first pairing nor the required invariant baseline is supplied. These reviewed reductions remain unresolved within their stated families. Result 57 proves strong25 using a different invariant family's degree-ten witness and full-space openness, and realizes the downstream consequence of result 47.
 
 ## 50. The relative Hamiltonian edge vanishes at an outside charge
 
@@ -910,7 +910,7 @@ Consequently every nonzero invariant quintic $C\in A_5$ has no invariant quartic
 \qquad(C\ne0).
 \]
 
-The target degree ten in this computation belongs to the differential from degree five; it does not certify the critical outgoing degree-ten map. Nontrivial irreducible cohomology, full lower exactness, and strong25 remain unproved. The full character count and prospective larger construction costs are retained separately as preparation. Both authorized product calculations ran successfully; the review discloses an unused failure branch that would have stopped earlier than the frozen plan, without changing or rerunning the executed evidence.
+The target degree ten in this computation belongs to the differential from degree five; it does not certify the critical outgoing degree-ten map. This product calculation alone does not settle nontrivial irreducible cohomology, full lower exactness, or strong25. Results 53 and 57 subsequently supply full degree-five and degree-ten exactness, and result 57 obtains generic strong25 by full-space openness. The full character count and prospective larger construction costs are retained separately as preparation. Both authorized product calculations ran successfully; the review discloses an unused failure branch that would have stopped earlier than the frozen plan, without changing or rerunning the executed evidence.
 
 ## 53. Full degree-five exactness for one invariant quintic
 
@@ -928,7 +928,7 @@ The reviewer froze a separate implementation before receiving the author's selec
 
 Oddness supplies the kernel line $\mathbb QC$, which is exactly the actual incoming image. A nonzero four-form has at least 21 independent vector products, so it cannot annihilate $C$ when the degree-five annihilator is one-dimensional. Wedge extension gives all lower injections. The certificate therefore establishes full cohomology vanishing through degree five, beyond the earlier singlet result.
 
-It supplies the actual degree-ten incoming rank 53129. The outgoing rank target 3215631 remains unproved; no degree-six-through-ten rank, strong25 seed, or new RC dimension follows from this package.
+It supplies the actual degree-ten incoming rank 53129. This package alone supplies no degree-six-through-ten rank or new RC dimension. Result 57 subsequently proves the outgoing rank target 3215631 for this same coefficient and obtains an existential strong25 seed; the fixed coefficient's degree-six-through-nine vanishing remains unproved.
 
 ## 54. Restriction and repair of the mixed bottom kernel
 
@@ -1029,3 +1029,34 @@ The same source derives the exact restricted cubic pencil $\mu_u\mu_Q^{-1}\mu_A-
 The separate [weighted separation source](../msg/weighted-small-corank-primary-contributor.md), SHA-256 `713375b9ea19dd16829fcbf1cec9b5c4db9dbb9dfd1d6041048ecca4c5256251`, passed [fresh whole-source review](../msg/weighted-small-corank-primary-whole-source-review.md). The abstract coefficient family in its incidence statement is a linear subspace. For an existing strong block with nonzero bottom, transferring the actual multiplication by $t$ through the polynomial Koszul deformation confines the full $(V,t)$-socle to the top two degrees $\ell+q-3,\ell+q-2$. Parity removes the penultimate degree when $\ell$ is even. A separate literal-product argument and monomial degeneration prove separation at $\ell\le3$.
 
 Together with the quantitative restriction bound, the full actual weighted coefficient family therefore separates every nonzero bottom class whenever $\ell\le3$, $\ell$ is even, or $\ell\ge2r-2$. This covers every strong block with $r\le3$. The remaining range of this argument is odd $5\le\ell\le2r-3$ with $r\ge4$. Separation can remove a supplied one-dimensional primary kernel; it does not select one injective coefficient on the entire bottom or produce the small endpoint. The weighted existence premises remain unresolved.
+
+## 57. A strong quintic25 seed and its concentration consequence
+
+There is a nonempty open of actual quintics on 25 variables with cohomology supported in $[11,14]$. One can simultaneously choose an actual rank-24 quadratic $L$ with $L:H^{11}\hookrightarrow H^{13}$ and $L^2=0$ on cohomology. The accepted thirteen- and fifteen-variable transfer theorems then give new generic GCW and the fixed RC at dimensions **38, 40, 53, and 55**.
+
+The [complete proof](../msg/strong-quintic25-sl2-degree-ten.md), SHA-256 `bce84ae438d706388ab78e7349f2851c53b0a26297e65609ad1279e28306672b`, passes [independent physical reconstruction and whole-source review](../msg/strong-quintic25-sl2-degree-ten-review.md), SHA-256 `53455fbb39b9256ebdb243e5c45bda1da54224529471a60fe9ade2e5c870ddc0`. The final review discharges the source's frozen pending wording. It proves, for the exact rational invariant $C=\sum_{a=0}^4C_a$ of result 53 on $V=\operatorname{Sym}^{24}\mathbb Q^2$,
+
+\[
+\operatorname{rank}d_C^{10}=3,215,631,
+\qquad \ker d_C^{10}=C\Lambda^5V,
+\qquad H_C^{10}=H_C^{15}=0.
+\]
+
+All 75 complete highest-weight Gram restrictions have nonzero determinants modulo 65521. The independent verifier checks every retained highest-vector entry and every entry of its raising residual, then reconstructs the literal complement pairing and every full Gram entry. The $p$-integral highest-weight projector lifts each retained bank to actual rational highest vectors with the same reduction; no characteristic-$p$ semisimplicity assumption is used. Nonsingularity gives at least $n_j$ independent highest-weight images of spin $j$, hence weighted rank $\sum_j(2j+1)n_j=3,215,631$. The actual incoming image has accepted dimension 53,129, so $C^2=0$ gives the matching upper bound $\binom{25}{10}-53,129=3,215,631$.
+
+The independent implementation was frozen before access to the author implementation and did not read author Gram entries or determinants until its reconstruction finished. It checked 2,516,169,063 highest-vector entries and 2,396,255,483 raising residual entries, reconstructed 117,387,251 full Gram entries, and compared every one of the 234,913,560 retained upper-triangle bytes. All 75 determinants and 69,529 pivot row/value pairs agree. Integer accumulation and positive binary64 FMA obey proved exact bounds; floating-point agreement is not the exactness argument. The [complete result](../msg/strong-quintic25-sl2-degree-ten-audit-artifact-v2/independent-result.json) and [comparison](../msg/strong-quintic25-sl2-degree-ten-audit-comparison.json) retain the evidence. A metadata adapter failure before any physical verifier launch was preserved and separately corrected; the physical reconstruction ran once without a coefficient, candidate, or prime change.
+
+The degree-ten exactness open intersects the already accepted full-space GCW25 open, giving strong support $[11,14]$. Four-spectator inheritance from the accepted strong21 pair supplies a nonempty weighted-vanishing open for one fixed rank-24 quadratic. Its intersection with strong25 gives the asserted same-coefficient injection; support width three implies $L^2=0$. The coefficient on this intersection may differ from the invariant $C$. No new degree-six-through-nine vanishing or quadratic-depth claim for that fixed invariant coefficient is asserted.
+
+The actual thirteen- and fifteen-variable blocks have the already accepted cubic isomorphism and compatible quadratic injection. Their exact transfer retains both quadratic corrections, preserves bottom injection and the square-zero quadratic action, and therefore allows two consecutive blocks even when the intermediate output is not strong. Specializing the accepted transfer theorem to bottom degree 11 gives:
+
+| Auxiliary block | New dimension | Proven support |
+| --- | ---: | --- |
+| Thirteen variables | 38 | $[17,21]$ |
+| Fifteen variables | 40 | $[18,22]$ |
+| Thirteen and fifteen variables | 53 | $[24,29]$ |
+| Two fifteen-variable blocks | 55 | $[25,30]$ |
+
+Each support is exactly the integer closed quintic window. Actual witnesses and full-space openness give generic GCW, hence the fixed nonzero-index RC profile and Euler multiplicities. Other immediate constructions recover already accepted dimensions 39, 41, 43, and 51. Three or more blocks of this same construction have a nonzero bottom below the required window; the result does not authorize unbounded iteration.
+
+The [retention record](../msg/strong-quintic25-sl2-degree-ten-retention.md) identifies all versioned sources, Gram triangles, masks, pivots, logs, and provenance. The original 10,064,676,252-byte highest-vector banks remain unchanged locally at their hash-bound paths and are excluded from Git. A checkout alone lacks those replay inputs; future physical reconstruction needs the preserved banks or a new regeneration from the frozen recipe. No further physical computation is pending for this accepted witness. The first uncovered quintic dimension is now 42; the universal conjecture remains unresolved.

@@ -1,0 +1,94 @@
+{
+  "status": "generator_success",
+  "started_utc": "2026-10-07T08:10:39+00:00",
+  "command": [
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-quintic25-sl2-degree-ten-build/generator",
+    "--physical-execution-authorized",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-five-input.txt",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-ten-artifact"
+  ],
+  "contract_sha256": "f601c90a74ee250cec3c3e5c0291d69cdfcce30487610f65c502f2c72acb4279",
+  "reviewed_contract_sha256_argument": "f601c90a74ee250cec3c3e5c0291d69cdfcce30487610f65c502f2c72acb4279",
+  "binary_sha256": "7111720739fb63c81607939489d9f931c49d6eb47809e16c32e2b9a3f93173af",
+  "build_record_sha256": "dfc7d5fe7612e47dd7a7e081782c2c0d4ed244486d96cafa8bf454f35f853bcd",
+  "source_sha256": {
+    "strong-quintic25-sl2-degree-ten-backend.hpp": "c12a5f64f41e1330bbd3e4973edfec25e4f46e3c13b12eae2665a756f9311cea",
+    "strong-quintic25-sl2-degree-ten-shake.hpp": "ecf1dfde5153ce982251a82f98e734ccc29bad162c6ffea7acc2a2b443338210",
+    "strong-quintic25-sl2-degree-ten-projector.hpp": "59e4d3eeb71953bb1d16fd9c736b4cd04705307fd113b3aad06452571f5d1936",
+    "strong-quintic25-sl2-degree-ten.cpp": "1384e4bdee01297de903dbe3d2b7e6e98b4e7beca93414f2e152dadc44189558",
+    "strong-quintic25-sl2-degree-ten.py": "144b85aa5bd7d97a7ab4d0f47813289acfa28695b0698a3298d11ec907f054f2",
+    "strong-quintic25-sl2-degree-ten-execution-contract.md": "71bb5fc378f9ac6b01472ccbb33723bbf91a46c2ee8e396348c9de0a43e089cf",
+    "strong-quintic25-sl2-degree-ten-backend-synthetic.cpp": "0fe40e809a7d8cf93c18a30c9bbcecf72b7d2ce10adca9acfca80e9d300ca394",
+    "strong-quintic25-sl2-degree-ten-backend-synthetic-result.json": "0960262e350fa4e4f7dc77eca1728fccf4fe5617d5fe1e5b6037074155c1e892",
+    "strong-quintic25-sl2-degree-ten-shake-synthetic.cpp": "1f67371ddacb64232bd42853b97e6b6dd2a3a89b0202f83c691c4f3fe0b61e5d",
+    "strong-quintic25-sl2-degree-ten-shake-synthetic.json": "d3283a97a9f7f4176dad1e5913327432b078e1c04e0b73ce99b784c991b8e34f",
+    "strong-quintic25-sl2-degree-ten-projector-synthetic.cpp": "0ea1047d8304419010260a09d78a0624c915ed218d3fdb74fbfc306392a1e145",
+    "strong-quintic25-sl2-degree-ten-projector-synthetic.json": "721afe81f750a67b6ca72958eccec5e0059ef1437c88f3230cf2eee60fe33494",
+    "strong-quintic25-sl2-degree-ten-revision-history.json": "f4e7fb28c28f5064fe00c93318608a55a3d816c61a202b31bf7a87e2b357f721",
+    "strong-quintic25-sl2-degree-ten-revision-synthetic.cpp": "0890330d612359ab99278778d5cc9fc97a0a3ea5e0bbd6b3403f3c6cb0081bd9",
+    "strong-quintic25-sl2-degree-ten-revision-synthetic.json": "602bd47367e4f0c5db0250beb72e0c474e3e62694dbeb2f85582fbcd88bac60e",
+    "strong-quintic25-sl2-degree-ten-runner-revision-synthetic.py": "3902af694af06eb15d513ce344ae99b723be363c2a20b09c11d1c246c572cf57",
+    "strong-quintic25-sl2-degree-ten-runner-revision-synthetic.json": "c049577c8d7c0be00cd5a104626f1ba4e0040c70d681ad93136f7568302a2d7d",
+    "strong-quintic25-sl2-degree-ten-source-review.md": "ffa1837f882bf6d2bac79e5ab89b982aafe9888bc780196290cffa4fade39f99"
+  },
+  "input_sha256": {
+    "strong-quintic25-sl2-character-count.json": "9a0e871369e1db43b130afd39e5c0e1b27277e736161801a08fbb26aa7327c99",
+    "strong-quintic25-sl2-product-plan.json": "990c33848cfd967e7e587c9f13a8f85ed77329dc4d456d7ab80e55cb63831b72",
+    "strong-quintic25-sl2-degree-five.md": "499a75b19cd469ad008893736a541db12c85bf33c38ccb12505bb59d90df7522",
+    "strong-quintic25-sl2-degree-five-review.md": "37f2b2c4c6e71e0d7bbc1d0fdb45555f882d224add1794b8d91c65638d41119d",
+    "strong-quintic25-sl2-degree-five-certificate.json": "1128ed7b7d6ea8f45a8bbc06c90209bf534580b98e75bce55c9c946ec4cc361c",
+    "strong-quintic25-sl2-degree-five-input.txt": "df908dbbdb6ca3d39f197d3b50985c032332632ac4b411d4fee0e675e317ce59",
+    "../input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25.md": "cb046634bcffec9632f2c784f90f41d6ed3b6dffdf61febfe2e49b5df3bddeb3",
+    "../input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25-fresh-review.md": "57a3088463706aece78556bcb6f8649045aaf34b110ded784874b40618f376c8"
+  },
+  "frozen_plan_sha256": {
+    "mdhash": "7ab3352b1a68a8a3e245fd773308e42b33ffa43cb9ea8eee3c46d1dd503b6ea3",
+    "jsonhash": "cbd0947c8e752f4792ac84b2354a8ec1e994dcd303cff0a4d3669631bdfc4549"
+  },
+  "coefficient_import_check": {
+    "coefficient_count": 1394,
+    "canonical_uint32_little_endian_sha256": "67be1d993c76d6ef37e167a06f7c303f52edb2f448d1b6fc3272401ce11b39af",
+    "free_coordinates": [
+      1333,
+      1369,
+      1376,
+      1391,
+      1393
+    ],
+    "free_coordinate_values": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "artifact_directory": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-ten-artifact",
+  "run_log": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-ten-run.log",
+  "physical_execution_started": true,
+  "subprocess_returncode": 0,
+  "host": {
+    "system": "Darwin",
+    "machine": "arm64"
+  },
+  "pid": 22940,
+  "structural_validation": {
+    "status": "passed",
+    "scope": "metadata, exact file coverage and byte lengths only; no physical arithmetic replay",
+    "mode": "complete-success",
+    "completed_blocks": 75,
+    "completed_candidates": 69529,
+    "certified_physical_rank_lower_bound": 3215631,
+    "generator_file_count": 301,
+    "binary_archive_bytes": 10306269172
+  },
+  "certificate_index": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-ten-artifact/certificate-index.json",
+    "sha256": "9ca492657a41426de3fdff84b1e18d5f1a96ee0ef03356853821c38124ebc7df",
+    "artifact_file_count": 301
+  },
+  "run_log_sha256": "aaf9b0d55a5a21ad5aba6f40e4fa5aacc6fc83c279612ae145925acd6573c411",
+  "finished_utc": "2026-10-07T08:22:51+00:00",
+  "elapsed_seconds": 731.567,
+  "failed_artifacts_preserved": false
+}
