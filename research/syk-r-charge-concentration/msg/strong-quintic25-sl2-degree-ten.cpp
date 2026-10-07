@@ -163,6 +163,12 @@ std::vector<Term> read_coefficient(const fs::path& input) {
     require(nonzero.size() == 1392, "Accepted modular support differs");
     return nonzero;
 }
+u64 basis_vector_metadata_bytes(const std::vector<std::vector<u32>>& mask,
+                                const std::vector<p10_projector::Operator>& up,
+                                const std::vector<p10_projector::Operator>& down) {
+    return mask.capacity() * sizeof(std::vector<u32>)
+         + (up.capacity() + down.capacity()) * sizeof(p10_projector::Operator);
+}
 struct Basis {
     std::vector<std::vector<u32>> mask{76};
     std::vector<u32> index;
@@ -198,6 +204,7 @@ struct Basis {
             storage_bytes += mask[j].capacity() * sizeof(u32);
         }
         storage_bytes += index.capacity() * sizeof(u32) + weight.capacity() * sizeof(std::size_t);
+        storage_bytes += basis_vector_metadata_bytes(mask, up, down);
         progress.emit("construct-exact-raising-lowering-gather-cache");
         for (unsigned t = 0; t < 75; ++t) {
             up[t].resize(WEIGHT[t + 1]);
@@ -578,6 +585,7 @@ void write_final(const fs::path& directory, const std::vector<BlockResult>& resu
         out << escaped(spin_name(results[i].spin) + ".json");
     }
     out << "]\n}\n";
+    out.close();
 }
 int main(int argc, char** argv) {
     if (argc != 4 || std::string(argv[1]) != "--physical-execution-authorized") {

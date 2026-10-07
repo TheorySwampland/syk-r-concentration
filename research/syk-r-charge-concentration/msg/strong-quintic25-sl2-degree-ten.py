@@ -10,9 +10,11 @@ from __future__ import annotations
 
 import argparse
 import codecs
+from contextlib import contextmanager
 import datetime as dt
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import platform
@@ -80,6 +82,36 @@ HEARTBEAT_SECONDS = 20.0
 
 class RunnerError(RuntimeError):
     pass
+
+
+class TerminationRequested(Exception):
+    def __init__(self, signum: int) -> None:
+        self.signum = signum
+        super().__init__(f"Runner received signal {signum}")
+
+
+class DeferredTermination:
+    """Defer SIGTERM until the newly launched child has an owned handle."""
+
+    def __init__(self) -> None:
+        self.signum: int | None = None
+
+    def request(self, signum: int, _frame: Any) -> None:
+        self.signum = signum
+
+    def check(self) -> None:
+        if self.signum is not None:
+            raise TerminationRequested(self.signum)
+
+
+@contextmanager
+def deferred_sigterm():
+    request = DeferredTermination()
+    previous = signal.signal(signal.SIGTERM, request.request)
+    try:
+        yield request
+    finally:
+        signal.signal(signal.SIGTERM, previous)
 
 
 def utc_now() -> str:
@@ -318,7 +350,9 @@ class LiveLog:
             self.last_heartbeat = now
 
 
-def stream_process(process: subprocess.Popen[bytes], live: LiveLog) -> int:
+def stream_process(
+    process: subprocess.Popen[bytes], live: LiveLog, termination: DeferredTermination,
+) -> int:
     # Reads are nonblocking byte reads; a partial line cannot suppress heartbeat.
     selector = selectors.DefaultSelector()
     decoders: dict[int, Any] = {}
@@ -329,6 +363,7 @@ def stream_process(process: subprocess.Popen[bytes], live: LiveLog) -> int:
             selector.register(pipe, selectors.EVENT_READ)
             decoders[pipe.fileno()] = codecs.getincrementaldecoder("utf-8")("replace")
         while selector.get_map() or process.poll() is None:
+            termination.check()
             events = selector.select(timeout=1.0)
             for key, _ in events:
                 pipe = key.fileobj
@@ -349,6 +384,7 @@ def stream_process(process: subprocess.Popen[bytes], live: LiveLog) -> int:
                     sys.stdout.write(decoder.decode(chunk))
                     sys.stdout.flush()
             live.heartbeat()
+        termination.check()
         return process.wait()
     finally:
         selector.close()
@@ -372,6 +408,191 @@ def terminate_process(process: subprocess.Popen[bytes]) -> None:
         except ProcessLookupError:
             pass
         process.wait()
+
+
+def _same_value(actual: Any, expected: Any) -> bool:
+    if type(actual) is not type(expected):
+        return False
+    if isinstance(expected, list):
+        return len(actual) == len(expected) and all(
+            _same_value(a, b) for a, b in zip(actual, expected)
+        )
+    return actual == expected
+
+
+def _expect(record: dict[str, Any], field: str, expected: Any, context: str) -> None:
+    if field not in record or not _same_value(record[field], expected):
+        raise RunnerError(f"{context}: unexpected {field}")
+
+
+def _integer(
+    record: dict[str, Any], field: str, context: str, minimum: int = 0,
+    maximum: int | None = None,
+) -> int:
+    value = record.get(field)
+    if type(value) is not int or value < minimum or (maximum is not None and value > maximum):
+        raise RunnerError(f"{context}: invalid integer {field}")
+    return value
+
+
+def _nonnegative_time(record: dict[str, Any], field: str, context: str) -> float:
+    value = record.get(field)
+    if type(value) not in (int, float) or not math.isfinite(value) or value < 0:
+        raise RunnerError(f"{context}: invalid time {field}")
+    return float(value)
+
+
+def validate_archive_structure(
+    directory: Path, plan: dict[str, Any], contract: dict[str, Any], *, success: bool,
+) -> dict[str, Any]:
+    """Validate completed-file structure only; never read a physical binary entry.
+
+    The caller has already hash-verified the fixed plan and contract. The same
+    gate also recognizes the completed descending prefix ending at a zero
+    determinant. A runtime-error archive may contain partial files and is
+    preserved without being labelled structurally complete.
+    """
+    if directory.is_symlink() or not directory.is_dir():
+        raise RunnerError("Completed generator archive is not an ordinary directory")
+    planned = sorted(plan["block"], key=lambda item: item["spin"], reverse=True)
+    if [item["spin"] for item in planned] != [75, *range(73, -1, -1)]:
+        raise RunnerError("The bound plan does not describe the fixed 75-spin order")
+    prime = plan["prime"]
+    _expect(plan, "prime", 65521, "bound plan")
+    _expect(plan, "coefficient_tuple", [1] * 5, "bound plan")
+    candidate_total = sum(item["required_quotient_rank"] for item in planned)
+    rank_target = sum((2 * item["spin"] + 1) * item["required_quotient_rank"] for item in planned)
+    _expect(plan["cost"], "candidate_vectors", candidate_total, "bound plan cost")
+    _expect(plan["cost"], "physical_rank_target", rank_target, "bound plan cost")
+    summary = load_object(directory / "generator-certificate.json")
+    context = "generator summary"
+    for field, expected in {
+        "status": "all-required-determinants-nonzero" if success else "zero-determinant-stop",
+        "error": "" if success else "No later block was generated",
+        "prime": prime,
+        "coefficient_tuple": plan["coefficient_tuple"],
+        "candidate_seed": plan["candidate_recipe"]["seed_ascii"],
+        "processing_order": "descending75,73,...,0",
+        "backend": contract["execution_recipe"]["backend"],
+        "backend_workers": contract["execution_recipe"]["workers"],
+        "projector_batch": contract["execution_recipe"]["projector_batch"],
+        "SmallRow_bytes": 52,
+        "required_physical_rank": rank_target,
+    }.items():
+        _expect(summary, field, expected, context)
+    completed = _integer(summary, "completed_blocks", context, 1, 75)
+    if success and completed != 75:
+        raise RunnerError("Successful generator summary omits a required block")
+    blocks = planned[:completed]
+    names = [f"spin-{item['spin']:03d}" for item in blocks]
+    _expect(summary, "block_record", [name + ".json" for name in names], context)
+    _expect(summary, "last_spin", blocks[-1]["spin"], context)
+    _expect(summary, "last_phase", "spin-determinant-nonzero" if success else "spin-determinant-zero-stop", context)
+    _integer(summary, "basis_index_operator_allocated_bytes", context,
+             contract["memory_bytes"]["basis_total_payload"])
+    _integer(summary, "operator_nonzero_entries", context)
+    _nonnegative_time(summary, "elapsed_seconds", context)
+    summary_rss = _integer(summary, "peak_rss_bytes", context)
+    expected_files = {"generator-certificate.json"}
+    expected_sizes: dict[str, int] = {}
+    weights = {item["spin"]: item["raw_weight_dimension"] for item in planned}
+    weights[74] = 1
+    totals = {
+        "projector_and_EH_sparse_updates": 0,
+        "projector_scalar_updates": 0,
+        "sparse_image_updates": 0,
+        "full_gram_multiply_accumulates": 0,
+    }
+    weighted_rank = 0
+    completed_candidates = 0
+    for position, (item, name) in enumerate(zip(blocks, names)):
+        j = item["spin"]
+        w = item["raw_weight_dimension"]
+        n = item["required_quotient_rank"]
+        record = load_object(directory / (name + ".json"))
+        expected_files.add(name + ".json")
+        for field, expected in {
+            "spin": j, "raw_weight_dimension": w,
+            "source_multiplicity": item["multiplicity"],
+            "incoming_multiplicity": item["incoming_multiplicity"],
+            "required_quotient_rank": n, "candidate_count": n,
+            "highest_weight_all_entries_checked": True,
+            "physical_kernel_symmetry_checked": True, "Gram_symmetry_checked": True,
+        }.items():
+            _expect(record, field, expected, name)
+        zero_last = not success and position == completed - 1
+        determinant = _integer(record, "determinant_mod_65521", name,
+                               0 if zero_last else 1, 0 if zero_last else prime - 1)
+        if zero_last:
+            pivot_count = _integer(record, "first_zero_pivot_column", name, 0, n - 1)
+            _expect(record, "rank_certified", None, name)
+        else:
+            pivot_count = n
+            _expect(record, "first_zero_pivot_column", -1, name)
+            _expect(record, "rank_certified", n, name)
+            weighted_rank += (2 * j + 1) * n
+        pivot_rows, pivot_values = record.get("pivot_rows"), record.get("pivot_values")
+        if (not isinstance(pivot_rows, list) or not isinstance(pivot_values, list)
+                or len(pivot_rows) != pivot_count or len(pivot_values) != pivot_count):
+            raise RunnerError(f"{name}: incomplete pivot metadata")
+        pivot_product = 1
+        for k, (row, value) in enumerate(zip(pivot_rows, pivot_values)):
+            if type(row) is not int or not k <= row < n or type(value) is not int or not 1 <= value < prime:
+                raise RunnerError(f"{name}: noncanonical pivot metadata")
+            pivot_product = pivot_product * value * (-1 if row != k else 1) % prime
+        if not zero_last and pivot_product != determinant:
+            raise RunnerError(f"{name}: determinant disagrees with retained pivot metadata")
+        nnz = _integer(record, "kernel_nnz", name, 0, min(273 * w, w * w))
+        max_row = _integer(record, "kernel_max_row_nnz", name, 0, min(273, w))
+        if nnz > w * max_row or max_row > nnz:
+            raise RunnerError(f"{name}: inconsistent sparse-kernel counts")
+        _expect(record, "kernel_support_pair_checks", w * plan["degree_five_import"]["observed_modular_support"], name)
+        _integer(record, "kernel_allocated_bytes", name, 8 * min(273 * w, w * w) + 4 * (w + 1))
+        updates = _integer(record, "projector_and_EH_sparse_updates", name, 0,
+                           n * (item["projector_updates_per_candidate_upper"] + 10 * w))
+        scalar = n * sum(weights[t] for t in range(j, 76))
+        _expect(record, "projector_scalar_updates", scalar, name)
+        _integer(record, "peak_projector_workspace_bytes", name)
+        _expect(record, "sparse_image_updates", nnz * n, name)
+        _expect(record, "full_gram_multiply_accumulates", w * n * n, name)
+        _nonnegative_time(record, "elapsed_seconds", name)
+        _integer(record, "process_peak_rss_bytes", name, 0, summary_rss)
+        totals["projector_and_EH_sparse_updates"] += updates
+        totals["projector_scalar_updates"] += scalar
+        totals["sparse_image_updates"] += nnz * n
+        totals["full_gram_multiply_accumulates"] += w * n * n
+        completed_candidates += n
+        for suffix, size in {
+            "-mask.u32le": 4 * w,
+            "-H.u32le": 4 * w * n,
+            "-Gram-upper.u32le": 4 * n * (n + 1) // 2,
+        }.items():
+            expected_sizes[name + suffix] = size
+            expected_files.add(name + suffix)
+    _expect(summary, "certified_physical_rank_lower_bound", weighted_rank, context)
+    for field, total in totals.items():
+        _expect(summary, field, total, context)
+    entries = list(directory.iterdir())
+    if any(path.is_symlink() or not path.is_file() for path in entries):
+        raise RunnerError("Completed archive contains a symlink or non-file entry")
+    if {path.name for path in entries} != expected_files:
+        raise RunnerError("Completed archive file coverage differs from its prescribed block prefix")
+    for name, size in expected_sizes.items():
+        if (directory / name).stat().st_size != size:
+            raise RunnerError(f"Completed archive file has an incorrect byte length: {name}")
+    binary_bytes = sum(expected_sizes.values())
+    if success:
+        if completed_candidates != candidate_total or weighted_rank != rank_target:
+            raise RunnerError("Successful completed-block totals differ from the bound plan")
+        if binary_bytes != contract["memory_bytes"]["complete_binary_archive_bytes"]:
+            raise RunnerError("Successful binary archive total differs from the bound contract")
+    return {
+        "status": "passed", "scope": "metadata, exact file coverage and byte lengths only; no physical arithmetic replay",
+        "mode": "complete-success" if success else "zero-determinant-prefix",
+        "completed_blocks": completed, "completed_candidates": completed_candidates,
+        "certified_physical_rank_lower_bound": weighted_rank,
+        "generator_file_count": len(expected_files), "binary_archive_bytes": binary_bytes,
+    }
 
 
 def archive_index(
@@ -400,6 +621,7 @@ def archive_index(
     index = {
         "status": record["status"], "subprocess_returncode": record["subprocess_returncode"],
         "created_utc": utc_now(), "complete_generator_success": record["status"] == "generator_success",
+        "structural_validation": record.get("structural_validation"),
         "review_status": "Physical certificate has not been independently reviewed by this runner",
         "contract_sha256": record["contract_sha256"],
         "source_sha256": contract["source_sha256"], "input_sha256": contract["input_sha256"],
@@ -434,25 +656,45 @@ def execute_fixed_recipe(reviewed_hash: str) -> int:
         "physical_execution_started": False, "subprocess_returncode": None,
         "host": {"system": platform.system(), "machine": platform.machine()},
     }
+    # A deferred handler closes the Popen race: a pending SIGTERM is checked
+    # before launch and again only after an owned child handle exists. It
+    # never asynchronously raises between child creation and handle assignment.
+    with deferred_sigterm() as termination:
+        return execute_claimed_recipe(record, command, contract, plan, started, termination)
+
+
+def execute_claimed_recipe(
+    record: dict[str, Any], command: list[str], contract: dict[str, Any],
+    plan: dict[str, Any], started: float, termination: DeferredTermination,
+) -> int:
     write_exclusive_json(RUN_RECORD, record)
     process: subprocess.Popen[bytes] | None = None
     log = None
     result = 2
     try:
+        termination.check()
         log = RUN_LOG.open("xb", buffering=0)
         live = LiveLog(log, started)
+        termination.check()
         process = subprocess.Popen(
             command, cwd=MSG, stdin=subprocess.DEVNULL,
             stdout=subprocess.PIPE, stderr=subprocess.PIPE, bufsize=0, start_new_session=True,
         )
         record.update(status="running", physical_execution_started=True, pid=process.pid)
         replace_json(RUN_RECORD, record)
-        code = stream_process(process, live)
+        termination.check()
+        code = stream_process(process, live, termination)
         record["subprocess_returncode"] = code
+        termination.check()
         if code == 0:
+            record["status"] = "generator_returned_zero_pending_validation"
+            record["structural_validation"] = validate_archive_structure(ARTIFACT, plan, contract, success=True)
+            termination.check()
             record["status"] = "generator_success"
             result = 0
         elif code == 10:
+            record["structural_validation"] = validate_archive_structure(ARTIFACT, plan, contract, success=False)
+            termination.check()
             record["status"] = "zero_gram_determinant"
             result = 10
         else:
@@ -462,9 +704,14 @@ def execute_fixed_recipe(reviewed_hash: str) -> int:
         if process is not None:
             terminate_process(process)
             record["subprocess_returncode"] = process.returncode
-        record["status"] = "interrupted" if isinstance(error, KeyboardInterrupt) else "runner_error"
+        interrupted = isinstance(error, (KeyboardInterrupt, TerminationRequested))
+        record["status"] = "interrupted" if interrupted else "runner_error"
         record["runner_error"] = f"{type(error).__name__}: {error}"
-        result = 130 if isinstance(error, KeyboardInterrupt) else 2
+        if isinstance(error, TerminationRequested):
+            record["termination_signal"] = error.signum
+            result = 128 + error.signum
+        else:
+            result = 130 if isinstance(error, KeyboardInterrupt) else 2
     finally:
         if process is not None:
             if process.poll() is None:
@@ -483,6 +730,12 @@ def execute_fixed_recipe(reviewed_hash: str) -> int:
             finally:
                 log.close()
             record["run_log_sha256"] = sha256_file(RUN_LOG)
+        if termination.signum is not None:
+            if record["status"] != "interrupted":
+                record["status_before_termination"] = record["status"]
+            record["status"] = "interrupted"
+            record["termination_signal"] = termination.signum
+            result = 128 + termination.signum
         record["finished_utc"] = utc_now()
         record["elapsed_seconds"] = round(time.monotonic() - started, 3)
         record["failed_artifacts_preserved"] = result != 0

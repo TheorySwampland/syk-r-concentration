@@ -1,0 +1,91 @@
+{
+  "status": "pass",
+  "physical_entrypoint_called": false,
+  "Basis_constructed": false,
+  "physical_data_constructed": false,
+  "metadata_cases": 6,
+  "reserved_metadata_bytes": 360,
+  "grown_metadata_bytes": 552,
+  "frozen_requested_outer_metadata_bytes": 5472,
+  "normal_summary_checked": true,
+  "existing_summary_refused": true,
+  "destructor_only_control_swallowed_failure": true,
+  "checked_close_propagated_ios_failure": true,
+  "close_injection_count": 2,
+  "production_injection_count": 1,
+  "real_fclose_result": -1,
+  "real_fclose_errno": 9,
+  "real_fclose_errno_name": "EBADF",
+  "uncaught_exceptions_at_close": 0,
+  "production_bytes_before_close": 758,
+  "failed_close_artifact_preserved": true,
+  "synthetic_summaries_parsed_as_json": 2,
+  "scope": "Focused C++ revision checks only; physical entrypoint renamed and never called; only write_final and basis_vector_metadata_bytes directly invoked from production.",
+  "close_failure_mechanism": "Harness-only Darwin inserted dylib __DATA,__interpose entry for fclose, selected by exact canonical temporary path; close(fd) succeeds, then genuine fclose immediately returns EOF/EBADF. References to fclose in the interposing dylib retain the original binding.",
+  "initial_harness_attempts": [
+    {
+      "compile": "pass",
+      "run": "rejected inactive hook",
+      "detail": "Same-named executable fclose symbol did not intercept libc++ calls; hit-count assertion failed."
+    },
+    {
+      "compile": "pass",
+      "run": "rejected inactive hook",
+      "detail": "Executable __DATA,__interpose record did not intercept libc++ calls; hit-count assertion failed."
+    },
+    {
+      "compile": "pass",
+      "run": "signal SIGSEGV",
+      "detail": "Inserted-dylib resolver using dlsym(RTLD_NEXT) exited with SIGSEGV. The successful final test instead uses the original direct fclose binding within the interposing dylib; no production source changed between these harness attempts."
+    }
+  ],
+  "source_sha256": "0890330d612359ab99278778d5cc9fc97a0a3ea5e0bbd6b3403f3c6cb0081bd9",
+  "production_sha256": "1384e4bdee01297de903dbe3d2b7e6e98b4e7beca93414f2e152dadc44189558",
+  "binary_sha256": "d4f08de6cf72c82b817cf12f743837b5a61f9789a68ca548db0327b9e2f4f30f",
+  "interposer_sha256": "6ad5a08aba0e73d0f5a76363c47f5a741fdfcae881833cd7fe1d7858b49bcb84",
+  "compiler_version": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "compile_commands": [
+    [
+      "/usr/bin/clang++",
+      "-O3",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-pthread",
+      "-dynamiclib",
+      "-DP10_SYNTHETIC_CLOSE_INTERPOSER",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-ten-revision-synthetic.cpp",
+      "-o",
+      "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/p10-revision-synthetic-cu84az91/close-interposer.dylib"
+    ],
+    [
+      "/usr/bin/clang++",
+      "-O3",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-pthread",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-ten-revision-synthetic.cpp",
+      "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/p10-revision-synthetic-cu84az91/close-interposer.dylib",
+      "-o",
+      "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/p10-revision-synthetic-cu84az91/revision-synthetic"
+    ]
+  ],
+  "run_command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/p10-revision-synthetic-cu84az91/revision-synthetic",
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/p10-revision-synthetic-cu84az91"
+  ],
+  "run_environment_override": {
+    "DYLD_INSERT_LIBRARIES": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/p10-revision-synthetic-cu84az91/close-interposer.dylib"
+  },
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "recorded_utc": "2026-10-07T07:57:10.140963+00:00"
+}

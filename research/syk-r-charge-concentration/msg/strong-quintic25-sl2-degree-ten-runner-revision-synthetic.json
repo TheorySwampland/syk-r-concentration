@@ -1,0 +1,388 @@
+{
+  "status": "passed",
+  "scope": "Focused synthetic archive-validation and cooperative SIGTERM cleanup tests only",
+  "completed_utc": "2026-10-07T08:04:44+00:00",
+  "runner_sha256": "144b85aa5bd7d97a7ab4d0f47813289acfa28695b0698a3298d11ec907f054f2",
+  "synthetic_source_sha256": "3902af694af06eb15d513ce344ae99b723be363c2a20b09c11d1c246c572cf57",
+  "initial_source_review_sha256": "ffa1837f882bf6d2bac79e5ab89b982aafe9888bc780196290cffa4fade39f99",
+  "python_version": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]",
+  "elapsed_seconds": 3.468,
+  "structural_case_count": 53,
+  "signal_case_count": 2,
+  "all_cases_passed": true,
+  "structural_cases": [
+    {
+      "case": "complete_75_block_success_301_files",
+      "passed": true,
+      "validation": {
+        "status": "passed",
+        "scope": "metadata, exact file coverage and byte lengths only; no physical arithmetic replay",
+        "mode": "complete-success",
+        "completed_blocks": 75,
+        "completed_candidates": 188,
+        "certified_physical_rank_lower_bound": 14180,
+        "generator_file_count": 301,
+        "binary_archive_bytes": 6172
+      }
+    },
+    {
+      "case": "missing_summary",
+      "passed": true,
+      "rejected_as": "FileNotFoundError",
+      "message": "[Errno 2] No such file or directory: '<temporary>/missing_summary/generator-certificate.json'"
+    },
+    {
+      "case": "truncated_summary",
+      "passed": true,
+      "rejected_as": "JSONDecodeError",
+      "message": "Expecting value: line 1 column 11 (char 10)"
+    },
+    {
+      "case": "nonobject_summary",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "Expected a JSON object: <temporary>/nonobject_summary/generator-certificate.json"
+    },
+    {
+      "case": "missing_block",
+      "passed": true,
+      "rejected_as": "FileNotFoundError",
+      "message": "[Errno 2] No such file or directory: '<temporary>/missing_block/spin-075.json'"
+    },
+    {
+      "case": "missing_binary",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "Completed archive file coverage differs from its prescribed block prefix"
+    },
+    {
+      "case": "extra_binary",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "Completed archive file coverage differs from its prescribed block prefix"
+    },
+    {
+      "case": "truncated_binary",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "Completed archive file has an incorrect byte length: spin-075-H.u32le"
+    },
+    {
+      "case": "oversized_binary",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "Completed archive file has an incorrect byte length: spin-075-mask.u32le"
+    },
+    {
+      "case": "unexpected_directory",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "Completed archive contains a symlink or non-file entry"
+    },
+    {
+      "case": "symlink_entry",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "Completed archive contains a symlink or non-file entry"
+    },
+    {
+      "case": "wrong_summary_status",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "generator summary: unexpected status"
+    },
+    {
+      "case": "incomplete_success",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "Successful generator summary omits a required block"
+    },
+    {
+      "case": "wrong_summary_order",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "generator summary: unexpected processing_order"
+    },
+    {
+      "case": "wrong_summary_file_list",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "generator summary: unexpected block_record"
+    },
+    {
+      "case": "wrong_summary_last_spin",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "generator summary: unexpected last_spin"
+    },
+    {
+      "case": "wrong_summary_rank",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "generator summary: unexpected certified_physical_rank_lower_bound"
+    },
+    {
+      "case": "wrong_summary_work_total",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "generator summary: unexpected full_gram_multiply_accumulates"
+    },
+    {
+      "case": "wrong_summary_scalar_total",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "generator summary: unexpected projector_scalar_updates"
+    },
+    {
+      "case": "wrong_summary_worker",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "generator summary: unexpected backend_workers"
+    },
+    {
+      "case": "wrong_summary_basis_counter",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "generator summary: invalid integer basis_index_operator_allocated_bytes"
+    },
+    {
+      "case": "nonfinite_summary_time",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "generator summary: invalid time elapsed_seconds"
+    },
+    {
+      "case": "false_highest_check",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: unexpected highest_weight_all_entries_checked"
+    },
+    {
+      "case": "false_kernel_symmetry",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: unexpected physical_kernel_symmetry_checked"
+    },
+    {
+      "case": "false_gram_symmetry",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: unexpected Gram_symmetry_checked"
+    },
+    {
+      "case": "integer_as_boolean",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: unexpected Gram_symmetry_checked"
+    },
+    {
+      "case": "wrong_block_dimension",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: unexpected raw_weight_dimension"
+    },
+    {
+      "case": "wrong_candidate_count",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: unexpected candidate_count"
+    },
+    {
+      "case": "wrong_rank_field",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: unexpected rank_certified"
+    },
+    {
+      "case": "zero_success_determinant",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: invalid integer determinant_mod_65521"
+    },
+    {
+      "case": "noncanonical_determinant",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: invalid integer determinant_mod_65521"
+    },
+    {
+      "case": "wrong_pivot_product",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: determinant disagrees with retained pivot metadata"
+    },
+    {
+      "case": "missing_pivot",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: incomplete pivot metadata"
+    },
+    {
+      "case": "out_of_range_pivot",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: noncanonical pivot metadata"
+    },
+    {
+      "case": "noncanonical_pivot_value",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: noncanonical pivot metadata"
+    },
+    {
+      "case": "wrong_success_zero_column",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: unexpected first_zero_pivot_column"
+    },
+    {
+      "case": "inconsistent_sparse_count",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: inconsistent sparse-kernel counts"
+    },
+    {
+      "case": "wrong_support_count",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: unexpected kernel_support_pair_checks"
+    },
+    {
+      "case": "insufficient_kernel_allocation",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: invalid integer kernel_allocated_bytes"
+    },
+    {
+      "case": "excess_projector_updates",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: invalid integer projector_and_EH_sparse_updates"
+    },
+    {
+      "case": "wrong_scalar_updates",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: unexpected projector_scalar_updates"
+    },
+    {
+      "case": "wrong_image_updates",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: unexpected sparse_image_updates"
+    },
+    {
+      "case": "wrong_gram_updates",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: unexpected full_gram_multiply_accumulates"
+    },
+    {
+      "case": "negative_elapsed",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: invalid time elapsed_seconds"
+    },
+    {
+      "case": "block_rss_exceeds_summary",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-075: invalid integer process_peak_rss_bytes"
+    },
+    {
+      "case": "wrong_plan_order",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "The bound plan does not describe the fixed 75-spin order"
+    },
+    {
+      "case": "wrong_plan_candidate_total",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "bound plan cost: unexpected candidate_vectors"
+    },
+    {
+      "case": "wrong_plan_rank_total",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "bound plan cost: unexpected physical_rank_target"
+    },
+    {
+      "case": "wrong_contract_archive_bytes",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "Successful binary archive total differs from the bound contract"
+    },
+    {
+      "case": "zero_determinant_prefix",
+      "passed": true,
+      "validation": {
+        "status": "passed",
+        "scope": "metadata, exact file coverage and byte lengths only; no physical arithmetic replay",
+        "mode": "zero-determinant-prefix",
+        "completed_blocks": 3,
+        "completed_candidates": 8,
+        "certified_physical_rank_lower_bound": 894,
+        "generator_file_count": 13,
+        "binary_archive_bytes": 268
+      }
+    },
+    {
+      "case": "zero_prefix_claims_rank",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-072: unexpected rank_certified"
+    },
+    {
+      "case": "zero_prefix_wrong_pivots",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "spin-072: incomplete pivot metadata"
+    },
+    {
+      "case": "zero_prefix_extra_later_block",
+      "passed": true,
+      "rejected_as": "RunnerError",
+      "message": "Completed archive file coverage differs from its prescribed block prefix"
+    }
+  ],
+  "signal_cases": [
+    {
+      "case": "signal_while_streaming",
+      "passed": true,
+      "wrapper_exit": 143,
+      "record_status": "interrupted",
+      "termination_signal": 15,
+      "direct_child_reaped": true,
+      "cooperative_group_gone": true,
+      "child_did_not_forward_signal": true,
+      "log_and_partial_artifact_preserved": true,
+      "index_complete_generator_success": false,
+      "race_signal_deferred_before_popen_return": false,
+      "outer_cleanup_needed": false
+    },
+    {
+      "case": "signal_during_popen_return",
+      "passed": true,
+      "wrapper_exit": 143,
+      "record_status": "interrupted",
+      "termination_signal": 15,
+      "direct_child_reaped": true,
+      "cooperative_group_gone": true,
+      "child_did_not_forward_signal": true,
+      "log_and_partial_artifact_preserved": true,
+      "index_complete_generator_success": false,
+      "race_signal_deferred_before_popen_return": true,
+      "outer_cleanup_needed": false
+    }
+  ],
+  "prohibited_work_performed": {
+    "physical_generator_or_build": false,
+    "physical_coefficient_or_tuple_read": false,
+    "actual_candidate_or_bank_generation": false,
+    "physical_rank_computation": false,
+    "independent_physical_verifier_read_or_execution": false
+  },
+  "limitation": "SIGTERM is sent to the group while its leader is running; direct-child termination and reaping are tested. Forced group SIGKILL occurs only if that leader exceeds the runner timeout. No guarantee for detached or SIGTERM-ignoring descendants, and no late-finalization signal test, is claimed.",
+  "fixture_notice": "All 75-spin dimensions, counters and placeholder binary contents are tiny artificial data. No physical certificate is validated by this report."
+}

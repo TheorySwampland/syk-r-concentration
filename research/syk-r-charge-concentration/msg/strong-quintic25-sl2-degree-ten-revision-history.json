@@ -1,0 +1,89 @@
+{
+  "status": "original unexecuted preparation preserved before authorized implementation-only correction",
+  "created_utc": "2026-10-07T07:47:51.399111+00:00",
+  "original_git_commit": "cef56cd156577145856dcaaeaa86d887218689bf",
+  "review": {
+    "path": "msg/strong-quintic25-sl2-degree-ten-source-review.md",
+    "sha256": "ffa1837f882bf6d2bac79e5ab89b982aafe9888bc780196290cffa4fade39f99"
+  },
+  "original_sha256": {
+    "msg/strong-quintic25-sl2-degree-ten.cpp": "21199d5a909ff05e7bc41d453d903b1043f84814737d9431a02899b2afa5e8ac",
+    "msg/strong-quintic25-sl2-degree-ten.py": "047a9159c06e6809d5ded787b4ea4d5f7ce827e94c284db687761ab7cf126166",
+    "msg/strong-quintic25-sl2-degree-ten-execution-contract.md": "8417c37854f67be433880d4f0dc4ec5a4b9ebbec0c41e5d29dc58baa1b7f5e22",
+    "msg/strong-quintic25-sl2-degree-ten-execution-contract.json": "c1fc806d51e62f22a89f0fdea3f8f15f412e106d9eb8a56d0532daf97ee2d309",
+    "work/strong-quintic25-sl2-degree-ten-build/build-record.json": "77f01b934a49f88cc864031de8d0aabb26b0da33ebcfde0ff1cc7edf3e656246",
+    "work/strong-quintic25-sl2-degree-ten-build/archive-record.json": "7337a800afcffc3effd53bf1c98ab53482dd3cc967e0bd2bb032ad7b7126987c"
+  },
+  "original_build_record": {
+    "status": "built_without_generator_invocation",
+    "created_utc": "2026-10-06T06:34:45+00:00",
+    "compiler": "/usr/bin/clang++",
+    "compiler_version": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+    "flags": [
+      "-O3",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-pthread"
+    ],
+    "command": [
+      "/usr/bin/clang++",
+      "-O3",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-pthread",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-quintic25-sl2-degree-ten.cpp",
+      "-o",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-quintic25-sl2-degree-ten-build/generator"
+    ],
+    "build_platform": {
+      "system": "Darwin",
+      "machine": "arm64"
+    },
+    "source_sha256": {
+      "strong-quintic25-sl2-degree-ten-backend.hpp": "c12a5f64f41e1330bbd3e4973edfec25e4f46e3c13b12eae2665a756f9311cea",
+      "strong-quintic25-sl2-degree-ten-shake.hpp": "ecf1dfde5153ce982251a82f98e734ccc29bad162c6ffea7acc2a2b443338210",
+      "strong-quintic25-sl2-degree-ten-projector.hpp": "59e4d3eeb71953bb1d16fd9c736b4cd04705307fd113b3aad06452571f5d1936",
+      "strong-quintic25-sl2-degree-ten.cpp": "21199d5a909ff05e7bc41d453d903b1043f84814737d9431a02899b2afa5e8ac",
+      "strong-quintic25-sl2-degree-ten.py": "047a9159c06e6809d5ded787b4ea4d5f7ce827e94c284db687761ab7cf126166"
+    },
+    "input_sha256": {
+      "strong-quintic25-sl2-character-count.json": "9a0e871369e1db43b130afd39e5c0e1b27277e736161801a08fbb26aa7327c99",
+      "strong-quintic25-sl2-product-plan.json": "990c33848cfd967e7e587c9f13a8f85ed77329dc4d456d7ab80e55cb63831b72",
+      "strong-quintic25-sl2-degree-five.md": "499a75b19cd469ad008893736a541db12c85bf33c38ccb12505bb59d90df7522",
+      "strong-quintic25-sl2-degree-five-review.md": "37f2b2c4c6e71e0d7bbc1d0fdb45555f882d224add1794b8d91c65638d41119d",
+      "strong-quintic25-sl2-degree-five-certificate.json": "1128ed7b7d6ea8f45a8bbc06c90209bf534580b98e75bce55c9c946ec4cc361c",
+      "strong-quintic25-sl2-degree-five-input.txt": "df908dbbdb6ca3d39f197d3b50985c032332632ac4b411d4fee0e675e317ce59",
+      "../input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25.md": "cb046634bcffec9632f2c784f90f41d6ed3b6dffdf61febfe2e49b5df3bddeb3",
+      "../input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25-fresh-review.md": "57a3088463706aece78556bcb6f8649045aaf34b110ded784874b40618f376c8"
+    },
+    "frozen_plan_sha256": {
+      "mdhash": "7ab3352b1a68a8a3e245fd773308e42b33ffa43cb9ea8eee3c46d1dd503b6ea3",
+      "jsonhash": "cbd0947c8e752f4792ac84b2354a8ec1e994dcd303cff0a4d3669631bdfc4549"
+    },
+    "binary_relative_from_msg": "../work/strong-quintic25-sl2-degree-ten-build/generator",
+    "build_record_relative_from_msg": "../work/strong-quintic25-sl2-degree-ten-build/build-record.json",
+    "binary_sha256": "0ea338116115cb86b48c4e65083e7cc53a58592ce396dc45df35bf626452da25",
+    "generator_invoked": false
+  },
+  "original_archive_record": {
+    "status": "unexecuted build-only executable moved to temporary storage at Owner-requested pause",
+    "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-quintic25-sl2-degree-ten-build/generator",
+    "temporary_path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/syk-r-charge-concentration-pause-20261006-zhk784hq/strong-quintic25-degree-ten-generator",
+    "sha256": "0ea338116115cb86b48c4e65083e7cc53a58592ce396dc45df35bf626452da25",
+    "bytes": 123960,
+    "physical_generator_invoked": false,
+    "restore_or_rebuild": "Restore this exact binary to the original path, or rebuild and refresh reviewed contract bindings before any separately authorized physical run. Temporary storage is not guaranteed to persist."
+  },
+  "physical_generator_invoked": false,
+  "scope": "This record preserves the original source/contract/build identity. The fixed mathematical plan is unchanged. It is not a new execution record."
+}

@@ -1,21 +1,27 @@
 {
-  "status": "UNEXECUTED READY; current implementation batch complete and stopped",
+  "status": "UNEXECUTED READY, REVISION1; four implementation corrections and build complete",
   "physical_generator_invoked": false,
   "physical_degree_ten_data_constructed": false,
-  "owner_direction": "Archive current implementation preparation and stop; no physical run authorized.",
+  "owner_direction": "Implementation-only revision authorized and completed; no physical run authorized.",
   "source_sha256": {
     "strong-quintic25-sl2-degree-ten-backend.hpp": "c12a5f64f41e1330bbd3e4973edfec25e4f46e3c13b12eae2665a756f9311cea",
     "strong-quintic25-sl2-degree-ten-shake.hpp": "ecf1dfde5153ce982251a82f98e734ccc29bad162c6ffea7acc2a2b443338210",
     "strong-quintic25-sl2-degree-ten-projector.hpp": "59e4d3eeb71953bb1d16fd9c736b4cd04705307fd113b3aad06452571f5d1936",
-    "strong-quintic25-sl2-degree-ten.cpp": "21199d5a909ff05e7bc41d453d903b1043f84814737d9431a02899b2afa5e8ac",
-    "strong-quintic25-sl2-degree-ten.py": "047a9159c06e6809d5ded787b4ea4d5f7ce827e94c284db687761ab7cf126166",
-    "strong-quintic25-sl2-degree-ten-execution-contract.md": "8417c37854f67be433880d4f0dc4ec5a4b9ebbec0c41e5d29dc58baa1b7f5e22",
+    "strong-quintic25-sl2-degree-ten.cpp": "1384e4bdee01297de903dbe3d2b7e6e98b4e7beca93414f2e152dadc44189558",
+    "strong-quintic25-sl2-degree-ten.py": "144b85aa5bd7d97a7ab4d0f47813289acfa28695b0698a3298d11ec907f054f2",
+    "strong-quintic25-sl2-degree-ten-execution-contract.md": "71bb5fc378f9ac6b01472ccbb33723bbf91a46c2ee8e396348c9de0a43e089cf",
     "strong-quintic25-sl2-degree-ten-backend-synthetic.cpp": "0fe40e809a7d8cf93c18a30c9bbcecf72b7d2ce10adca9acfca80e9d300ca394",
     "strong-quintic25-sl2-degree-ten-backend-synthetic-result.json": "0960262e350fa4e4f7dc77eca1728fccf4fe5617d5fe1e5b6037074155c1e892",
     "strong-quintic25-sl2-degree-ten-shake-synthetic.cpp": "1f67371ddacb64232bd42853b97e6b6dd2a3a89b0202f83c691c4f3fe0b61e5d",
     "strong-quintic25-sl2-degree-ten-shake-synthetic.json": "d3283a97a9f7f4176dad1e5913327432b078e1c04e0b73ce99b784c991b8e34f",
     "strong-quintic25-sl2-degree-ten-projector-synthetic.cpp": "0ea1047d8304419010260a09d78a0624c915ed218d3fdb74fbfc306392a1e145",
-    "strong-quintic25-sl2-degree-ten-projector-synthetic.json": "721afe81f750a67b6ca72958eccec5e0059ef1437c88f3230cf2eee60fe33494"
+    "strong-quintic25-sl2-degree-ten-projector-synthetic.json": "721afe81f750a67b6ca72958eccec5e0059ef1437c88f3230cf2eee60fe33494",
+    "strong-quintic25-sl2-degree-ten-revision-history.json": "f4e7fb28c28f5064fe00c93318608a55a3d816c61a202b31bf7a87e2b357f721",
+    "strong-quintic25-sl2-degree-ten-revision-synthetic.cpp": "0890330d612359ab99278778d5cc9fc97a0a3ea5e0bbd6b3403f3c6cb0081bd9",
+    "strong-quintic25-sl2-degree-ten-revision-synthetic.json": "602bd47367e4f0c5db0250beb72e0c474e3e62694dbeb2f85582fbcd88bac60e",
+    "strong-quintic25-sl2-degree-ten-runner-revision-synthetic.py": "3902af694af06eb15d513ce344ae99b723be363c2a20b09c11d1c246c572cf57",
+    "strong-quintic25-sl2-degree-ten-runner-revision-synthetic.json": "c049577c8d7c0be00cd5a104626f1ba4e0040c70d681ad93136f7568302a2d7d",
+    "strong-quintic25-sl2-degree-ten-source-review.md": "ffa1837f882bf6d2bac79e5ab89b982aafe9888bc780196290cffa4fade39f99"
   },
   "input_sha256": {
     "strong-quintic25-sl2-character-count.json": "9a0e871369e1db43b130afd39e5c0e1b27277e736161801a08fbb26aa7327c99",
@@ -46,9 +52,9 @@
     ],
     "binary_relative_from_msg": "../work/strong-quintic25-sl2-degree-ten-build/generator",
     "build_record_relative_from_msg": "../work/strong-quintic25-sl2-degree-ten-build/build-record.json",
-    "binary_sha256": "0ea338116115cb86b48c4e65083e7cc53a58592ce396dc45df35bf626452da25",
+    "binary_sha256": "7111720739fb63c81607939489d9f931c49d6eb47809e16c32e2b9a3f93173af",
     "compiler_version": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
-    "build_record_sha256": "77f01b934a49f88cc864031de8d0aabb26b0da33ebcfde0ff1cc7edf3e656246"
+    "build_record_sha256": "dfc7d5fe7612e47dd7a7e081782c2c0d4ed244486d96cafa8bf454f35f853bcd"
   },
   "validation": {
     "strong-quintic25-sl2-degree-ten-backend-synthetic-result.json": {
@@ -62,6 +68,14 @@
     "strong-quintic25-sl2-degree-ten-projector-synthetic.json": {
       "sha256": "721afe81f750a67b6ca72958eccec5e0059ef1437c88f3230cf2eee60fe33494",
       "status": "passed_synthetic_only"
+    },
+    "strong-quintic25-sl2-degree-ten-revision-synthetic.json": {
+      "sha256": "602bd47367e4f0c5db0250beb72e0c474e3e62694dbeb2f85582fbcd88bac60e",
+      "status": "pass"
+    },
+    "strong-quintic25-sl2-degree-ten-runner-revision-synthetic.json": {
+      "sha256": "c049577c8d7c0be00cd5a104626f1ba4e0040c70d681ad93136f7568302a2d7d",
+      "status": "passed"
     }
   },
   "execution_recipe": {
@@ -96,7 +110,8 @@
     "full_phase_peak_payload": 3285909608,
     "projection_phase_peak_payload": 836782804,
     "complete_binary_archive_bytes": 10306269172,
-    "excluded": "Small coefficient vectors, fixed stack objects, thread stacks, allocator overhead, stream/runtime buffers. Actual capacity/RSS records remain pending physical execution."
+    "excluded": "Small coefficient vectors, fixed stack objects, thread stacks, allocator overhead, stream/runtime buffers. Actual capacity/RSS records remain pending physical execution.",
+    "outer_vector_metadata_payload_included": 5472
   },
   "operation_bound": {
     "projector_including_EH_sparse_updates": 696680392850,
@@ -107,11 +122,21 @@
     "max_exact_binary64_dot": 304458954508800
   },
   "retained_witness": "All H residues, Gram upper triangles, masks, pivot transpositions/values, input/backend/source hashes. Rational lift P_j applied to canonical H proves the witness after full EH and physical Gram checks; seed compliance is separate.",
-  "pending": "No physical run. Root review/archival, any later explicit run authorization, then independent full physical certificate and whole-source review.",
+  "pending": "No physical run. Bounded final changed-routine and refreshed-contract review, then any separate explicit run authorization and independent full physical certificate review.",
   "approval_status": {
-    "archival": "Ready; not implementation approval",
-    "source_and_contract_approval": "Pending root complete review",
+    "archival": "Revision ready; archival is not physical authorization",
+    "source_and_contract_approval": "Pending bounded final changed-routine and refreshed-contract review",
     "physical_execution_authorization": "Not granted; physical generator never invoked"
   },
-  "build_artifact_policy": "Preserve build-record.json in Git. Root may move the disposable executable to system temp; this agent does not move it. Rebuild only with explicit --build-only, then refresh/freeze build-record and binary contract hashes and obtain root source/contract approval before any later physical execution. No automatic execution-mode rebuild."
+  "build_artifact_policy": "Preserve build-record.json in Git. Root may move the disposable executable to system temp; this agent does not move it. Rebuild only with explicit --build-only, then refresh/freeze build-record and binary contract hashes and obtain root source/contract approval before any later physical execution. No automatic execution-mode rebuild.",
+  "revision": 1,
+  "revision_history": "strong-quintic25-sl2-degree-ten-revision-history.json",
+  "runner_validation": {
+    "success": "All 75 blocks; fixed metadata and check flags, pivot/determinant consistency, exact 301-file coverage and binary byte lengths before generator_success.",
+    "zero_determinant": "Validate the completed descending prefix ending in a zero determinant, without claiming its zero-pivot index is a rank.",
+    "physical_arithmetic_replayed": false,
+    "preflight": "Rejection before namespace claim is reported to the caller; no canonical run receipt or consumed run namespace is promised.",
+    "SIGTERM": "Defer during Popen until the child handle is owned; terminate and reap the actual thread-only C++ child. No general descendant supervisor is promised.",
+    "I_O": "Final generator summary close is checked; retained failure data remain subject to successful I/O."
+  }
 }
