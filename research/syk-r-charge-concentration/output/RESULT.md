@@ -1129,3 +1129,47 @@ The [complete constraint source](../msg/balanced-higher-order-obstruction.md), S
 \]
 
 The restricted coefficient family requires an additional exceptional-coefficient argument and connectedness of its restricted disjointness graph; the full-space theorem alone does not imply it. The exact common annihilator is $(\operatorname{vol}_U)+\bigoplus_{p>N-q}\Lambda^pV$. These statements include actual incoming boundaries but control only coefficient degrees zero and one. Higher-degree polynomial cycles, generic survival of the volume, and generic higher-order saturation remain unresolved. No new RC parameter or full-space generic counterexample follows.
+
+## 60. Actual cubic repair and failure of same-property fusion
+
+Under their stated physical input hypotheses, two cubic choices repair the previously isolated endpoint sectors of the mixed quintic candidate. The repair survives quotienting by the primary image, but neither gives a complete strong fusion theorem. Moreover, dimension parity excludes any three-auxiliary operation preserving either of the two proposed input properties, independently of its coefficient formula.
+
+For a strong quintic on $n=2m+3$ variables, write its cohomology as $(A,B,B^*,A^*)$ in degrees $m$ through $m+3$. For every nonzero vector $v$, the actual quotient $D=C\bmod v$ has support $[m-1,m+3]$. Put $D_j=H_D^{m-1+j}$ for $j=0,1,2$. If $L$ is an actual quadratic, $\ell=L\bmod v$, and $K=\ker(L:B\to A^*)$, the cone gives
+
+\[
+\ker(v|_K)=v\ker(\ell:D_1\to D_1^*).
+\]
+
+The stronger property
+
+\[
+L:A\hookrightarrow B^*,\qquad B^*=LA\oplus vK
+\]
+
+is equivalent to the two actual quotient isomorphisms $\ell:D_1\to D_1^*$ and $\ell^2:D_0\to D_0^*$. These maps retain all incoming boundaries. A volume quintic $C=v\omega^2/2$ on $\mathbb Cv\oplus W$, with $\dim W=4$ and symplectic $\omega$, supplies an actual example with $L=\omega$ and $K=P^2W$.
+
+Take two strong inputs, actual bottom-injective quadratics $L_i$, and an actual mixed quadratic $\Omega$. The three auxiliary-linear quartics are $\Omega L_2,L_1L_2,\Omega L_1$. The former protected sectors are $U=K_1\otimes A_2$ and $V=A_1\otimes K_2$. When both inputs satisfy the complement property, the cubics $E_{23}=v_1L_2$ and $E_{12}=L_1v_2$ inject these sectors into the distinct subspaces $v_1K_1\otimes L_2A_2$ and $L_1A_1\otimes v_2K_2$. Their sum is disjoint from the primary image, whose middle-bidegree part is $L_1A_1\otimes L_2A_2$. Thus their combined map into the actual primary cokernel is injective, including on two copies of the volume example.
+
+A different repair uses actual cubic isomorphisms $S_i:A_i\to A_i^*$. Assume additionally that the actual compatibility map $\Gamma=\Omega L_1L_2:A_1\otimes A_2\to A_1^*\otimes A_2^*$ is invertible. The primary cokernel then splits as
+
+\[
+\operatorname{coker}T\simeq
+(K_1\otimes A_2^*)\oplus
+\frac{B_1^*\otimes B_2^*}{L_1A_1\otimes L_2A_2}\oplus
+(A_1^*\otimes K_2).
+\]
+
+The pure cubics $E_{23}=S_2$ and $E_{12}=S_1$ identify $U\oplus V$ with its two outer summands. Changing any higher-auxiliary lift changes the residual only by $\operatorname{im}T$; the exact transfer has no incoming degree at this endpoint. Hence the stated repair cannot be undone by such a lift. The accepted thirteen- and fifteen-variable inputs supply the individual cubic-isomorphism and quadratic-injection premises, but do not supply $\Gamma$ for this candidate. Other primary-kernel sectors and auxiliary-degree-zero source classes remain uncontrolled.
+
+The two input properties cannot each be preserved indefinitely. At quotient dimension $N=n-1$, the index profile $(d_0,d_1,d_2,d_1,d_0)$ obeys
+
+\[
+(d_0,d_1,d_2)_{N+2}=(d_0+d_1,d_0+2d_1+d_2,2d_1+2d_2),
+\qquad (d_0,d_1,d_2)_4=(1,4,6).
+\]
+
+Its parity, the quartic cone isomorphism, and exterior duality imply that strongness with even the weaker injectivity of $v|_K$ requires $n\equiv3,5\pmod{12}$. Two such dimensions plus three give residues $9,11,1$, none permitted. In particular every strong quintic in dimension 21 or 25 fails this one-vector condition for every $L,v$; the relevant quotient middle dimensions are 124375 and 1628125, both odd.
+
+Similarly, the strong profile recurrence $(a,b)_{n+2}=(2a+b,a+3b)$, starting at $(5,10)$, implies that a cubic bottom-to-top isomorphism can occur only at $n\equiv1,3\pmod{12}$. Two such inputs plus three give $5,7,9$, again all excluded. These necessary congruences make no existence claim at the remaining dimensions. They allow a possible exchange of the two different properties along $5\to13\to29\to61$, but neither direction of an exchange theorem is proved.
+
+The [vector repair source](../msg/mixed-fusion-vector-repair.md), SHA-256 `35eed033c49c8bfb2cd86108cee09b48049e447cc0777c0a3628c6454ca29362`, and the [pure-cubic repair source](../msg/mixed-cubic-repair-mechanism.md), SHA-256 `3c638aad5abf576b13441e2088d1151c23cf8f8a3190f91f004adc23a2f40320`, passed one [fresh independent complete review](../msg/mixed-repair-whole-review.md). The quotient cone and constant-rank structure reuse accepted results; the new scope is the explicit repair in the primary cokernel, its quotient-Lefschetz characterization, and the uniform exclusion of same-property closure. All obstructed endpoints lie in allowed zero-index residues. No new RC parameter, full-space generic refutation, or unbounded fusion construction follows.
