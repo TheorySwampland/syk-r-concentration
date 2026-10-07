@@ -1,0 +1,294 @@
+{
+  "status": "PASS",
+  "source_sha256": "6e00775fd27a2b41027a93469c45828f5c2f8cd16eae3b4d163bc9e1ca1b4d47",
+  "author_record_sha256": "e7cfe34371c00cd31bfd67f6b8eece5dc46b4709ff3bff721dfa29d3cac93978",
+  "implementation": "Sorted tuples, concatenation inversion signs, fraction-free Bareiss determinant",
+  "prescribed_minor_check": {
+    "cubic_degree_two": {
+      "size": 28,
+      "determinant": 579892950000,
+      "matrix_sha256": "67e5af1c1e8028d3f96566da532eb110b284e4444e3a619053c7128916490024",
+      "rows": [
+        [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          4,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          5,
+          7
+        ],
+        [
+          0,
+          2,
+          4,
+          6,
+          7
+        ]
+      ],
+      "columns_are_all_lexicographic_tuples": true
+    },
+    "quintic_degree_one": {
+      "size": 8,
+      "determinant": 303450,
+      "matrix_sha256": "922b3135154f4f4b01e9e36d58eddc128631a70b1e209a20890bf578aad1c1b7",
+      "rows": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          7
+        ]
+      ],
+      "columns_are_all_lexicographic_tuples": true
+    }
+  },
+  "primitive_contraction_is_zero": true,
+  "A_times_omega_squared_is_zero": true,
+  "C_times_cycle_is_zero": true,
+  "cycle_is_nonzero": true,
+  "paired_family_membership": {
+    "A_B_4_1": true,
+    "D_B_4_2": true,
+    "C_B_5_2": true
+  },
+  "independent_coefficients_match_author_record": true
+}
