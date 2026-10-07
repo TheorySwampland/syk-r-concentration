@@ -1173,3 +1173,67 @@ Its parity, the quartic cone isomorphism, and exterior duality imply that strong
 Similarly, the strong profile recurrence $(a,b)_{n+2}=(2a+b,a+3b)$, starting at $(5,10)$, implies that a cubic bottom-to-top isomorphism can occur only at $n\equiv1,3\pmod{12}$. Two such inputs plus three give $5,7,9$, again all excluded. These necessary congruences make no existence claim at the remaining dimensions. They allow a possible exchange of the two different properties along $5\to13\to29\to61$, but neither direction of an exchange theorem is proved.
 
 The [vector repair source](../msg/mixed-fusion-vector-repair.md), SHA-256 `35eed033c49c8bfb2cd86108cee09b48049e447cc0777c0a3628c6454ca29362`, and the [pure-cubic repair source](../msg/mixed-cubic-repair-mechanism.md), SHA-256 `3c638aad5abf576b13441e2088d1151c23cf8f8a3190f91f004adc23a2f40320`, passed one [fresh independent complete review](../msg/mixed-repair-whole-review.md). The quotient cone and constant-rank structure reuse accepted results; the new scope is the explicit repair in the primary cokernel, its quotient-Lefschetz characterization, and the uniform exclusion of same-property closure. All obstructed endpoints lie in allowed zero-index residues. No new RC parameter, full-space generic refutation, or unbounded fusion construction follows.
+
+## 61. Weak fusion and the retained endpoint obstruction
+
+Keeping the allowed zero-index endpoints on both inputs does not provide a weaker recursive substitute for strong fusion. Let $C_0$ be any actual odd $q$-form with bottom cohomology $E=H_{C_0}^M\ne0$, and let $X$ have dimension $0\le s<q$. For every form $F=C_0+\Delta$ whose perturbation has positive auxiliary degree, literal top-auxiliary multiplication gives an injection
+
+\[
+E\otimes\det X\hookrightarrow H_F^{M+s}.
+\]
+
+After contracting the old complex onto its actual cohomology, all perturbation terms vanish on this sector, and the entire incoming source lies below $M$. The perturbed inclusion on the sector is the original one. Thus the assertion includes every old boundary, every positive auxiliary coefficient, and every higher transfer term; it is stronger than a support-only bottom inequality.
+
+In particular, take two odd-dimensional GCW inputs on $n_i=2m_i+q$ variables, both with nonzero endpoint dimension $\varepsilon_i=h_{C_i}^{m_i}$. For every such fusion with $s<q$,
+
+\[
+h_F^{m_1+m_2+s}\ge\varepsilon_1\varepsilon_2,
+\qquad
+N=2(m_1+m_2)+2q+s,
+\qquad
+|2(m_1+m_2+s)-N|=2q-s>q.
+\]
+
+This degree has nonzero residue index: at even $N$ all indices are nonzero, and at odd $N$ its distance from the zero-index endpoint is $(q-s)/2\in\{1,\ldots,(q-1)/2\}$. Every member of this specified family therefore fails fixed RC, not just strongness. This is a restriction on a proper construction family, not a full-space generic counterexample. For one weak input and one strong input, the standard $s=q-2$ protected class instead lies exactly at the allowed endpoint, so that case remains open.
+
+There is nevertheless a positive actual weak fusion. Use the four-level notation $(B_i,J_i,D_i,T_i)$ for two strong quintics, bottom-injective quadratics $L_i$, and $K_i=\ker(L_i:J_i\to T_i)$. For the mixed candidate with primaries $\Omega L_2,L_1L_2,\Omega L_1$, GCW follows if the actual map $\Gamma=\Omega L_1L_2:B_1\otimes B_2\to T_1\otimes T_2$ is invertible and
+
+\[
+\Omega L_2:K_1\otimes B_2\hookrightarrow D_1\otimes T_2,
+\qquad
+\Omega L_1:B_1\otimes K_2\hookrightarrow T_1\otimes D_2
+\]
+
+are injective. The primary maps then eliminate both degrees below the allowed window; higher auxiliary terms cannot cancel their lowest nonzero images. This proves GCW for arbitrary cubic coefficients $E_{12},E_{13},E_{23}$ and top quadratic $Q$. It requires neither invertibility of the full square maps $P,R$ nor endpoint vanishing.
+
+These hypotheses hold analytically on the actual volume-five inputs. In matched symplectic bases $a,b,c,d$ of $W_i$, set
+
+\[
+\omega_i=a_ib_i+c_id_i,\quad C_i=v_i\omega_i^2/2,\quad L_i=\omega_i,
+\qquad
+\Omega=a_1b_2-b_1a_2+c_1d_2-d_1c_2+\lambda v_1v_2,
+\quad\lambda\ne0.
+\]
+
+Here $\Gamma$ has rank 25 and both restricted maps have rank 25, whereas the full $50\times50$ maps $P,R$ each have rank 40. In fact every full-rank mixed tensor has that latter rank, and polynomial closedness bounds both ranks by 40 for every mixed tensor. Thus the earlier stronger sufficient conditions are impossible at this seed, while the actual thirteen-variable weak family succeeds. With all $E_{ij}=0$, the known literal cycles give $h_F^4=h_F^9\ge50$. Fusing two such copies with three auxiliaries consequently forces $h^{11}=h^{18}\ge2500$ at dimension 29, outside its required window $[12,17]$.
+
+The extra primary kernel caused by the singular $P,R$ can also be repaired. For the same coefficients, the degree-four source with auxiliary degree one has exactly
+
+\[
+\mathcal K_1=x_1(K_1\otimes B_2)\oplus x_3(B_1\otimes K_2)
+\oplus x_2\bigl(v_1\operatorname{Sym}^2W\oplus v_2\operatorname{Sym}^2W\bigr),
+\qquad\dim\mathcal K_1=70.
+\]
+
+Choose the actual cubics
+
+\[
+E_{23}=v_1\omega_2,\quad E_{12}=\omega_1v_2,\quad
+E_{13}=\omega_1a_2+(b_1c_1)b_2+a_1\omega_2+b_1(b_2c_2).
+\]
+
+Their secondary map injects the whole $\mathcal K_1$ into the actual 125-dimensional primary cokernel. The new two ten-dimensional images lie in its distinct outer quotients; an explicit six-column calculation proves injectivity after the genuine four-dimensional primary image is removed. Their cross actions lie in images already removed by the first fifty repairs. Thus no endpoint cycle can lead in auxiliary degree one. In contrast, keeping $E_{13}$ invariant under the diagonal symplectic group leaves at least ten literal endpoint classes even with unrestricted $E_{12},E_{23},Q$.
+
+After this repair, a 55-dimensional associated graded source of auxiliary degree zero remains. Its actual tertiary pairing includes $Q$ and the cubic-dependent homotopies. Its nondegeneracy, an output cubic isomorphism, and a recursively preserved exchange are unproved. No arbitrary symmetric matrix or untested determinant replaces that operation.
+
+The [weak-window proof](../msg/weak-window-induction.md), SHA-256 `88612cf62bc43a9660c813e3efaaab24b3ac6bdb8380d5c85a34259f7a394147`, and the [actual compatibility proof](../msg/mixed-compatibility-exchange.md), SHA-256 `fe5680114e4162f9254dcaf561801d0c0a33f8a872e4d73bf4adf4b59a8fc082`, passed one [complete independent review](../msg/weak-mixed-fusion-whole-review.md). The exact cone and the earlier fifty-dimensional literal sector are reused at their accepted scope. No numerical rank trial, old certificate replay, new RC parameter, or universal proof follows from this batch.
