@@ -1237,3 +1237,27 @@ Their secondary map injects the whole $\mathcal K_1$ into the actual 125-dimensi
 After this repair, a 55-dimensional associated graded source of auxiliary degree zero remains. Its actual tertiary pairing includes $Q$ and the cubic-dependent homotopies. Its nondegeneracy, an output cubic isomorphism, and a recursively preserved exchange are unproved. No arbitrary symmetric matrix or untested determinant replaces that operation.
 
 The [weak-window proof](../msg/weak-window-induction.md), SHA-256 `88612cf62bc43a9660c813e3efaaab24b3ac6bdb8380d5c85a34259f7a394147`, and the [actual compatibility proof](../msg/mixed-compatibility-exchange.md), SHA-256 `fe5680114e4162f9254dcaf561801d0c0a33f8a872e4d73bf4adf4b59a8fc082`, passed one [complete independent review](../msg/weak-mixed-fusion-whole-review.md). The exact cone and the earlier fifty-dimensional literal sector are reused at their accepted scope. No numerical rank trial, old certificate replay, new RC parameter, or universal proof follows from this batch.
+
+## 62. Actual obstruction to a quadratic-coupled block network
+
+Arbitrarily many accepted thirteen- and fifteen-variable quintic blocks cannot give concentration when every mixed coefficient remains in the ideal of their chosen local quadratics. This is an actual cohomology obstruction, independent of the graph of couplings or any first-page transfer approximation.
+
+Let $V=\bigoplus_{i=1}^kV_i$, with $n_i=\dim V_i\in\{13,15\}$, and choose arbitrary $C_i\in\Lambda^5V_i$ and $L_i\in\Lambda^2V_i$. Put $I=(L_1,\ldots,L_k)$, $r_i=(n_i-1)/2$, and $p=\sum_i r_i$. For every actual quintic $F=\sum_iC_i+R$ with $R\in I\cap\Lambda^5V$,
+
+\[
+h_F^{p+t}\ge [z^t]\prod_{i=1}^k(\delta_i+\epsilon_i z),\qquad 0\le t\le k,
+\qquad
+(\delta_i,\epsilon_i)=
+\begin{cases}
+(339,340),&n_i=13,\\
+(886,900),&n_i=15.
+\end{cases}
+\]
+
+For maximal-rank $L_i$, split $V_i=W_i\oplus\mathbf Cv_i$ with $L_i$ symplectic on $W_i$. The middle primitive space $P_i=\ker(L_i:\Lambda^{r_i}W_i\to\Lambda^{r_i+2}W_i)$ and $v_iP_i$ inject into $A_i=\Lambda V_i/(L_i)$. Intersecting them with the actual $C_i$-kernel and subtracting the full possible incoming boundary space in $A_i$ gives the two stated lower bounds. Their representatives are killed literally by both $C_i$ and $L_i$. Products of those representatives are therefore $F$-cycles, while their images remain independent under the actual quotient chain map to $(\bigotimes_i A_i,\sum_i\overline C_i)$. This detects their nonboundary classes without dropping any higher operation. Closedness of the lower cohomology-dimension bound extends the result to every singular $L_i$.
+
+Since $N=2p+k$, every such form with $k\ge6$ fails fixed quintic RC. At even $k$, degree $p$ is outside the window in a nonzero-index residue. For odd $k$, it has nonzero index unless $k\equiv5\pmod{10}$. In that remaining case $k\ge15$, and the protected degree $p+1$ is still below the window and has nonzero index. Thus the conclusion includes the odd-dimensional exception omitted by fixed RC.
+
+In particular it excludes every directed or complete graph coefficient $\sum_i C_i+\sum_{i\ne j}\lambda_{ij}L_iS_j$ built from these blocks, even when the inputs have all the accepted strongness and cubic-isomorphism properties. It allows arbitrary cubic multipliers on the whole space, not just opposite-block ports. It does not classify $k\le5$, exclude growing block sizes, refute generic RC on the full coefficient space, or extend accepted RC coverage.
+
+The [complete proof](../msg/mixed-block-network.md), SHA-256 `6d692732c1739c3672d68aa5bee0546d5aa2cef634324edf37ab8b7528406bc7`, passed one [complete independent review](../msg/block-network-whole-review.md) without mathematical correction. No numerical rank calculation, coefficient scan, or old certificate replay is used.
