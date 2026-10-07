@@ -980,4 +980,30 @@ Here the standard parameters imply $n\ge k+6$. The right side bounds the full pr
 
 The separately complete [nearby quintic table](../msg/two-variable-secondary-nearby-stratum.md), SHA-256 `421eab2f3b68530c61fbf524b193b80acbff207307f4ea6f5b50ca6f73c0fa2b`, also passes [fresh whole-source review](../msg/nearby-secondary-table-whole-review.md). On $\mathbb C[t]/(t^2)\otimes\Lambda(V_3\oplus W_3)$ with differential $t(\operatorname{vol}V+\operatorname{vol}W)$, all seven projective bottom strata are accounted for. The secondary codimensions are $4,6,4,0$ for nonzero $t$ coefficient and cross ranks $0,1,2,3$, and zero for all three nonzero cross ranks with zero $t$ coefficient. Every row already satisfies $2\rho+\epsilon\ge18>10=\dim H^2$, so the secondary codimensions are genuine additional information but are not needed for the sufficient incidence test at this base.
 
-At this acceptance stage, the pure-two-form residual branch and residual degrees at least three remain outside the proved exclusions. These bounded results do not establish all-class mixed repair, a uniform primary-kernel bound, or a new RC dimension.
+The complementary [pure-two-form source](../msg/pure-two-form-stratum-repair.md), SHA-256 `ac5c4b56ee08217dd4efc90bde7efa410d1883c0f57308f31a993b3493c78efe`, passed [fresh whole-source review](../msg/pure-two-form-stratum-repair-review.md). Write $b=\omega$, $n=s-k$, and $\delta=q-2r+2\ge3$, so $n=k+\delta+3$. Zero vector annihilator forces $\operatorname{rank}\omega\ge4$. Degeneration to a rank-four form gives the raw rank polynomial $(1+z)^{n-4}(1+4z+z^2)$ in each $t$ layer. The actual odd target loses at most the one incoming line $\mathbb C D_L$.
+
+For $\delta\ge5$, the resulting odd rank exceeds the projective class parameter bound $kn+\binom n2-1$, so every fixed good old tuple and fixed actual primary pair admit a nonempty open of odd coefficients removing this branch. For $\delta=3$, the additional literal cycle equation $D_L\omega=0$ has codimension $R_\omega(q)$ in the moving old coefficient space. The symbolic inequality
+
+\[
+R_\omega(q)+R_\omega(q-2)>kn+\binom n2
+\]
+
+then makes the full bad incidence nondominant. This last conclusion concerns a general old tuple, not every special fixed tuple. Together, the reviewed arguments remove every residual degree $m\le2$ in the standard higher-odd blocks, conditional on a nonempty old-good open. Residual degrees at least three remain outside this acceptance stage. No all-class mixed repair, uniform primary-kernel bound, or new RC dimension follows.
+
+## 56. An actual primary pair from a small endpoint
+
+There is a nonempty open of good cubic twelve-variable tuples and pairs of actual quadratic coefficients whose joint action from $H^5$ to $H^7$ is injective. The [complete deformation source](../msg/two-primary-deformation-and-weighted-endpoint.md), SHA-256 `cac228b2151a7917e09b006db9994439e4e374c75fdb1a02676c1cfacaeed406`, passed [fresh whole-source review](../msg/two-primary-deformation-and-weighted-endpoint-review.md).
+
+The published cubic-thirteen endpoint is $h^5=1$, with incoming rank $78$ and outgoing rank $1208$. Intersect its full coefficient open with the pullback of the accepted strong-eleven open. Write the resulting form as $\Gamma=D+zA+xB$. The incoming-aware cone makes $\delta=D+zA$ good on twelve variables and identifies $H_\Gamma^5$ with the one-dimensional kernel of the actual primary $B$. Under the endpoint identifications, the actual quadratic $zv$ acts as vector multiplication by $v$ on $H_D^5$. Result 54 shows that these vector actions have zero common kernel, so one $zv$ moves the kernel line of $B$. The two actual primaries are jointly injective. Every individual primary is alternating on a $243$-dimensional space, so the first one's corank one is minimal.
+
+For this pair, every allowed odd coefficient, including zero, gives support $[6,8]$ after the two-variable extension: the joint primary kernel is already zero. Dimension fourteen was already accepted. The argument establishes an open in the full coefficient space and does not assert success for every good old tuple.
+
+More generally, let $\mathcal B=R_r\otimes\Lambda V$ have $\dim V=s-1$ and top degree $2\ell+q-2$, and assume a nonempty strong support open $[\ell,\ell+q-2]$. If the full two-variable coefficient space has a nonempty open with
+
+\[
+h_\Gamma^\ell\le e=\ell-2r+3=s-\ell-q+2>0,
+\]
+
+then a good even block admits two jointly injective actual primaries, the second of the form $zE$. The cone identifies the first kernel with $H_\Gamma^\ell$; the coefficient-evaluation bound and projective incidence select one $E$ injective on that kernel. The small endpoint and strong-base existence are separate premises, neither supplied by RC. If $\ell-1$ is odd, the required central differential rank of the strong odd base must also be even; this necessary parity can forbid the premise.
+
+The same source derives the exact restricted cubic pencil $\mu_u\mu_Q^{-1}\mu_A-\mu_w:H_F^4\to H_F^5$, with dimensions $81$ and $162$, retaining all incoming boundaries. Its injectivity is not proved. No new concentration range or uniform induction is inferred from this result.
