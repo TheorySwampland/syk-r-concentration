@@ -1296,3 +1296,35 @@ For $0\ne\eta\in\operatorname{Ann}^{q-1}(\alpha)$, the image of $V\eta$ in $U$ l
 The extra small-product hypothesis holds at a general point of every leaf wall after shrinking to one common coefficient open. Away from other walls, $m_0$ is exactly that wall's normalized Pfaffian multiplicity. At wall intersections it is the sum of zero-character multiplicities. The small-product hypothesis is not asserted at every special lower-irregular point, and generic semisimplicity is not assumed.
 
 The [complete proof](../msg/kernel-leaf-lower-irregular-wall.md), SHA-256 `7e8a109de5f8f7fd6c9001fd566225ab9a4d7558356fdc46a494c9d0fb63fc88`, passed one [complete independent review](../msg/kernel-leaf-lower-irregular-wall-review.md). Large or nilpotent lower-irregular walls remain possible. These restrictions give neither an upper bound on $k$ nor new RC coverage, and the full conjecture remains unresolved.
+
+## 64. Universal coefficient vanishing below the central window
+
+For every odd $q\ge5$, every $p\ge q$, and every $N\ge2p+q+1$, the universal exterior cohomology satisfies
+
+\[
+\boxed{\mathcal H_{d,p}=0\qquad(0\le d\le6p-7).}
+\]
+
+Here $\mathcal H_{d,p}$ is the coefficient-degree-$d$ homology of multiplication by the universal $q$-form over its polynomial coefficient ring, with the full incoming image included. Thus every homogeneous polynomial cycle in this interval is a polynomial boundary. The result covers every strict lower-window position with $p\ge q$, including $p\ge2q$; its sufficient vanishing argument does not require saturation of the incoming image.
+
+At the first boundary $N=3q+1$, $p=q$, this gives $d\le6q-7$, extending the previously established general interval $d\le q+2$. More generally, put $s=N-p\ge2q+1$ and, for any odd $q\ge3$, define
+
+\[
+M=\binom{s-2}{q-2},\qquad
+a=\frac{M+1}{(q-2)(s-1)},\qquad b=qa-1>0.
+\]
+
+For $d\ge1$, a sharper sufficient condition is
+
+\[
+\binom{s}{q}>asp+bd
+\quad\Longrightarrow\quad \mathcal H_{d,p}=0.
+\]
+
+The proof uses the actual matching-complex Laplacian in the accepted Veronese bridge. On a cycle, every local $q$-subset vector has mean zero. The local disjointness operator $K$ and single-vertex-exchange operator $J$ satisfy $K\le aJ+bI$, proved on their complete explicit spectral decomposition. The exact occupied-support transposition operator, including exchanges between occupied blocks, then gives $J_{\mathrm{glob}}\le s(w-s)I$ on all Specht components of width at most $w$, by Pieri's rule. Consequently the harmonic gap is at least $\binom{s}{q}-as(w-s)-bd$. Taking $w=N=s+p$ yields the criterion. Explicit polynomial inequalities show it remains strictly positive at $d=6p-7$ throughout the stated lower region, including the separate $q=p=5$ boundary.
+
+The companion operator theorem shows that the matching Laplacian itself lies outside the entire represented group algebra $\rho(\mathbb C[\mathfrak S_{qd+s}])$ whenever $q\ge3$, $d\ge2$, and $s\ge2$. A coefficient-one commutator with an equivariant occupied-block exchange operator proves this. It excludes an exact group-algebra formula while leaving the auxiliary operator inequalities used above available. It does not locate a nonscalar multiplicity space at the particular target width.
+
+The [coefficient proof](../msg/matching-laplacian-coefficient-vanishing.md), SHA-256 `f80c887dfcba96e0f3460c19c69e25a1452a4a280b392ae179a0951c115d48e3`, and [operator proof](../msg/matching-laplacian-noncentrality.md), SHA-256 `1c440e54880f870518cbf177a0d8de3cf021c3f25c3e1748ad2e1d459567c6c2`, passed one [complete independent review](../msg/matching-laplacian-whole-review.md) without correction. No rank trial, parameter enumeration, plethysm scan, or certificate replay was needed.
+
+A possible generic obstruction in this region must now yield a nonboundary polynomial class of coefficient degree at least $6p-6$. The positive intercept $b$ is optimal among the local affine majorants considered, so this spectral certificate still loses its positive lower bound as $d$ grows with fixed $q,s,p$. Neither all coefficient degrees nor the bridge's much larger finite Cramer degree is covered. No new RC parameter pair or proof of full RC follows.
