@@ -1328,3 +1328,38 @@ The companion operator theorem shows that the matching Laplacian itself lies out
 The [coefficient proof](../msg/matching-laplacian-coefficient-vanishing.md), SHA-256 `f80c887dfcba96e0f3460c19c69e25a1452a4a280b392ae179a0951c115d48e3`, and [operator proof](../msg/matching-laplacian-noncentrality.md), SHA-256 `1c440e54880f870518cbf177a0d8de3cf021c3f25c3e1748ad2e1d459567c6c2`, passed one [complete independent review](../msg/matching-laplacian-whole-review.md) without correction. No rank trial, parameter enumeration, plethysm scan, or certificate replay was needed.
 
 A possible generic obstruction in this region must now yield a nonboundary polynomial class of coefficient degree at least $6p-6$. The positive intercept $b$ is optimal among the local affine majorants considered, so this spectral certificate still loses its positive lower bound as $d$ grows with fixed $q,s,p$. Neither all coefficient degrees nor the bridge's much larger finite Cramer degree is covered. No new RC parameter pair or proof of full RC follows.
+
+## 65. Actual matching-channel compatibility
+
+Let $q\ge5$ be odd, $s\ge2q+1$, and consider the oriented $d$-block chains of $\mathsf M_q(qd+s)$. For every $(d-1)$-block face $\tau$, let $x_\tau$ be the corresponding local vector on the $q$-subsets of its $s+q$ remaining vertices. Denote the local Johnson channel projections by $P_j$.
+
+For every $d\ge2$, the following implication holds without a width hypothesis:
+
+\[
+x_\tau\in\operatorname{im}P_2\oplus\operatorname{im}P_q
+\quad\text{for every }\tau
+\quad\Longrightarrow\quad
+P_2x_\tau=0\quad\text{for every }\tau.
+\]
+
+Thus the two equality channels of the local affine estimate in result 64 cannot coexist with a positive channel-$2$ component in an actual global cycle. The proof localizes to two occupied blocks, realizes the two slice operators in a three-color Gelfand–Tsetlin multiplicity space, and uses their tridiagonal relation and a quadratic annihilator. The exceptional quintic cases are included explicitly. The restriction $d\ge2$ is necessary for this argument; a one-block channel-$2$ vector is a cycle.
+
+Pure channel $q$ is realizable in every degree: a rectangular polytabloid and Pieri extension give width-$s$ cycles with Laplacian eigenvalue $c_s+d$, where $c_s=\binom sq$. A second actual family, of width $s+1$, has only channels $q-1,q$ and satisfies
+
+\[
+J_{\rm glob}=s-q+1-(q-1)d,
+\qquad K_{\rm glob}=s-q+1,
+\qquad \Delta=c_s-(s-q+1)>0.
+\]
+
+Its positive even-channel mass grows linearly with $d$. Consequently no constants $a>0$ and $B$, depending only on $q,s$, can give $K_{\rm glob}\le aJ_{\rm glob}+BI$ on all cycles of width at most $s+q$ for all $d$. Both constructed families are boundaries, so neither is a homological obstruction.
+
+The exact localization identity also fixes the limitation of a minimum-gap argument on links. For $1\le k\le d$ and a global harmonic vector, the average Rayleigh quotient of its $k$-block localizations is
+
+\[
+\left(1-\frac{k}{d}\right)c_s.
+\]
+
+Each localization is a cycle of no greater width, but need not be harmonic. The second family above, applied at $d=k$, bounds the least local cycle eigenvalue by $c_s-(s-q+1)<c_s$ whenever the permitted width is at least $s+1$. A fixed-link minimum-gap comparison therefore cannot exclude all sufficiently large $d$. More structured local data, growing links, and estimates using harmonicity remain available.
+
+The [complete proof](../msg/matching-channel-compatibility.md), SHA-256 `eed0bb694fb908dafece037504a317239471a26e15f2bdd67e4b4448f5099022`, passed a [complete independent review](../msg/matching-channel-compatibility-review.md) without correction. These are constraints on actual chains and on proposed proof methods. They supply no all-degree harmonic width exclusion, no new RC parameter, and no resolution of the full conjecture.
