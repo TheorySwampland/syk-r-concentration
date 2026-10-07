@@ -1714,4 +1714,51 @@ Every nonbalanced assignment doubles a pair in $A$ and vanishes at the requested
 
 The [complete source](../msg/even-laughlin-nontriangular-injection.md), SHA-256 `ba9b46985a2f895662569ed1ce8facfe8b1e5bc337933bbb340c031eaf617151`, passed a [fresh independent review](../msg/even-laughlin-nontriangular-injection-review.md). The review corrected one range omission in a separate odd-cycle application: the imported cross-factor cutoff is used only for $m\ge9$. The theorem above and its proof were unchanged. Root read the whole proof, corrected application and review.
 
-For the odd-form problem, the top-orbital contraction of $\Delta_q^m$ is this even form with $r=q-1$, so it injects through degree $q-1$ on the entire original space. The actual two-orbital cycle equation also contains other source components; they cannot be dropped to infer an isolated even-form kernel equation. The required adjacent-coefficient syzygy or jet-image theorem remains unproved. No new odd-form exactness or generic RC parameter is asserted.
+For the odd-form problem, the top-orbital contraction of $\Delta_q^m$ is this even form with $r=q-1$, so it injects through degree $q-1$ on the entire original space. The actual two-orbital cycle equation also contains other source components; they cannot be dropped to infer an isolated even-form kernel equation. The required adjacent-coefficient syzygy statement remains open for $q\ge5$; result 77 supplies a separate cubic bridge. No odd-form exactness or generic RC parameter follows from this injection alone.
+
+## 77. Cubic Laughlin exactness at the next incoming degree
+
+For every odd nontriangular $m\ge13$, put $V=\operatorname{Sym}^{2m}\mathbb C^2$ and $C=\Delta_3^m\in\Lambda^3V$. Then
+
+\[
+\boxed{\ker(C\wedge-:\Lambda^4V\longrightarrow\Lambda^7V)
+=C\wedge V,\qquad H_C^4=0.}
+\]
+
+Together with results 67 and 69, this gives $H_C^k=0$ for every $0\le k\le4$ in the stated range. The right side is the full actual incoming image.
+
+The new algebraic input concerns any three-dimensional space $L\subset\Lambda^2W$ whose every nonzero member has skew rank at least fourteen:
+
+\[
+\ker\bigl(L\otimes\Lambda^2W\xrightarrow{\wedge}\Lambda^4W\bigr)
+=\Lambda^2L.
+\]
+
+Here the right side consists of the Koszul relations $A\otimes B-B\otimes A$. A linear syzygy with three vector coefficients would place a nonzero member of $L$ in a rank-at-most-six subspace. For a quadratic syzygy, contraction by a covector and projection modulo its three contractions lower rank by at most six, so the linear argument forces pointwise contraction containment. An incidence count supplies six independent contractions at a generic pair of covectors; comparing their sum makes the containment coefficients constant. This puts every quadratic coefficient in $L$. The same linear argument excludes a symmetric quadratic relation, leaving exactly the Koszul kernel. Arbitrary spectator directions are permitted.
+
+For odd $m\ge13$, the three coefficient bivectors
+
+\[
+A_j(u,v)=(v-u)^m[z^j](1-zu)^m(1-zv)^m,\qquad j=0,1,2,
+\]
+
+have minimum nonzero net rank exactly $m+1\ge14$. Their three adjacent anti-diagonals give triangular minors for every linear combination. Nonvanishing of the last anti-diagonal reduces to the impossible divisibility $2m-1\mid15$. This algebraic statement includes triangular $m$; nontriangularity enters the exterior theorem through its accepted jet inputs.
+
+For an actual cycle, set $A(t)=\iota_{\mathrm{ev}_t}C$, $\delta(t)=j_t\alpha$, $\psi=\delta'$, and $\chi=\iota_{\mathrm{ev}_t''}\iota_{\mathrm{ev}_t'}\alpha$. A direct fractional-linear substitution identifies the net $A,A',A''$ with the coefficient net at every finite $t$. Result 72 makes the triple contraction of $\alpha$ vanish, and the full contracted cycle equation is
+
+\[
+A\wedge\chi-A'\wedge\psi+A''\wedge\delta=0.
+\]
+
+Its complete Koszul relation gives the same scalar $\mu$ in
+
+\[
+\delta=\lambda A+\mu A',\qquad
+\delta'=\nu A+\mu A''.
+\]
+
+Differentiation forces $\lambda=-\mu'$, so $\delta=Av'-A'v$ with $v=-\mu$. A finite pole of $v$ would give an uncancelled higher pole in $Av'$, since $A(t)$ never vanishes. Thus $v$ is polynomial. If $\deg v>2m$, its leading term would exceed the physical jet bound $4m-2$, so $v\in V$. This is exactly the first jet of $C\wedge v$. Result 71 then kills the remaining cycle with zero jet, proving the full image equality.
+
+The [complete proof](../msg/even-laughlin-three-coefficient-r2.md), SHA-256 `73d5829fcc526c13357e696a9e7062439274d8a119d0bc52f83b05c9758382e3`, passed a [fresh whole-source review](../msg/laughlin-cubic-next-boundary-review.md) without correction. The reviewer checked the full rank lemma, incidence, exact coefficient rank, spectator scope, contraction signs, shared scalar and physical cutoff, with an independent rank-component audit. Root read the complete frozen proof and review. No matrix experiment or certificate replay was used.
+
+The rank formula holds at $m=9,11$, but it does not reach the sufficient threshold of this argument; no failure at those exponents is asserted. The corresponding higher-order syzygy theorem, later physical degrees, and full RC remain unresolved. Generic cubic RC was already known, so this explicit-family exactness adds no generic RC dimension.
