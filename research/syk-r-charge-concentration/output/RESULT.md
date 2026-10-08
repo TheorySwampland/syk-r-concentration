@@ -1965,3 +1965,27 @@ Taking $d=5$ proves that for even $p\ge6$, the full contraction at $m=3$ has cor
 The [complete obstruction](../msg/laughlin-square-contraction-obstruction.md), SHA-256 `0e3e252a3127b2123dae3b601570e1ba5d146bc33c650c32e5ed9b81b0cfcc32`, passed a fresh [whole-source review](../msg/laughlin-square-contraction-obstruction-review.md), SHA-256 `9a12d69d73c1f49bd67ee06340577234a65b69ae529340fe20dc4e63ebddea81`. Root read both complete files. The review checked the full contraction identity, all restrictions, exact radical dimension, accepted order-six premise, top-dual translation, and every limitation. No rank experiment or certificate replay was used.
 
 This excludes the proposed literal-square hyperplane construction in the stated range. It leaves higher-codimension restrictions outside the inequality open, as well as unrestricted inverse forms and the uniform interior strong-seed problem. These special-family kernels do not refute generic RC or alter its accepted coverage.
+
+## 84. Refined stable length bound and exact BCR range
+
+For odd $q\ge3$, $d\ge0$, and $s\ge2q$, every stable constituent of $\mathcal K^{(q)}_{d,s}$ satisfies
+
+\[
+\boxed{\ell(\mu)\le d+q-s.}
+\]
+
+This improves result 82 by one throughout the stated range. Its larger-excess hypothesis matters; result 82 remains valid on its original range $s\ge q+1$.
+
+The precise primary input is [Bruns–Conca–Römer, Corollary 3.7, p. 9](https://arxiv.org/pdf/0902.2431v2): $\mathcal K^{(q)}_{d,s}=0$ for $s\ge d+q$, and, in characteristic zero, also for $d\ge q$ and $s\ge d+q-1$. The latter homological-degree restriction cannot be omitted: the quadratic relations of the Veronese algebra give nonzero $\mathcal K^{(q)}_{1,q}$. The older width narratives abbreviate this restriction, whereas their original cutoff proof and review include it. Their accepted first-boundary range $d\le q+2$ and result 82 are unchanged.
+
+In the actual two-row sequence of result 82, put $r=d-w$. For $w\ge d+q-s+1$, the row $\mathcal K_{r,s}$ vanishes ordinarily. The row $\mathcal K_{r+1,s-1}$ vanishes by the improved clause when $r+1\ge q$; otherwise $s-1\ge2q-1\ge r+1+q$ gives ordinary vanishing. The extremal weight $d+1$ and degree zero follow directly from wedge surjectivity. The long exact sequence kills each indicated coordinate weight, and highest weights give the displayed stable bound, including every multiplicity.
+
+At the first boundary $N=3q+1$, $p=q$, the remaining possible obstruction shapes now satisfy
+
+\[
+\mu=(3q+1,\nu),\quad |\nu|=q(d-1),\quad
+\ell(\mu)\le d-q-1,\quad \ell(\nu)\le d-q-2,
+\quad q<\nu_1\le3q+1.
+\]
+
+The [complete refinement](../msg/veronese-bcr-range-refinement.md), SHA-256 `71fff27b091b57a502900ba3e1d2b5e11aa5dc377c60e3b77124b9c1762d46ac`, passed a fresh independent [whole-source review](../msg/veronese-bcr-range-refinement-review.md), SHA-256 `9dbabb8cc57f8b58e66dfb758c92dd4f0b5224d5859cc03debd2b28a38b439d9`. Root read the full source and review and directly inspected the primary corollary and proof. The earlier frozen sources remain intact; this result supplies the explicit scope clarification. No computation, rank scan, or certificate replay was used. The retained shapes remain unresolved, and generic RC coverage is unchanged.
