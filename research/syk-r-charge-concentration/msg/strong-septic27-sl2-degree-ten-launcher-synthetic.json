@@ -1,0 +1,94 @@
+{
+  "status": "passed_mock_only",
+  "launcher_sha256": "c31c8f77427d990fd8a9dd2a0408f4802a7a792520b2bfd4a38d8ce36e503115",
+  "test_sha256": "8b0eebcd3e0b007ca56c257e3e8f50c4bcd2861e455f312e49071aa1705f14a2",
+  "real_processes_started": 0,
+  "physical_data_read": false,
+  "case": [
+    {
+      "case": "success",
+      "status": "passed",
+      "mock_launch_count": 1
+    },
+    {
+      "case": "zero_stop",
+      "status": "passed",
+      "mock_launch_count": 1
+    },
+    {
+      "case": "bad_review",
+      "status": "passed",
+      "mock_launch_count": 0
+    },
+    {
+      "case": "bad_binding",
+      "status": "passed",
+      "mock_launch_count": 0
+    },
+    {
+      "case": "low_disk",
+      "status": "passed",
+      "mock_launch_count": 0
+    },
+    {
+      "case": "existing_output",
+      "status": "passed",
+      "mock_launch_count": 0
+    },
+    {
+      "case": "existing_log",
+      "status": "passed",
+      "mock_launch_count": 0
+    },
+    {
+      "case": "existing_start",
+      "status": "passed",
+      "mock_launch_count": 0
+    },
+    {
+      "case": "spawn_error",
+      "status": "passed",
+      "mock_launch_count": 1
+    },
+    {
+      "case": "stream_error",
+      "status": "passed",
+      "mock_launch_count": 1
+    },
+    {
+      "case": "interrupt",
+      "status": "passed",
+      "mock_launch_count": 1
+    },
+    {
+      "case": "log_error",
+      "status": "passed",
+      "mock_launch_count": 1
+    },
+    {
+      "case": "console_error",
+      "status": "passed",
+      "mock_launch_count": 1
+    },
+    {
+      "case": "terminate_timeout",
+      "status": "passed",
+      "mock_launch_count": 1
+    },
+    {
+      "case": "cleanup_error",
+      "status": "passed",
+      "mock_launch_count": 1
+    },
+    {
+      "case": "post_binding",
+      "status": "passed",
+      "mock_launch_count": 1
+    },
+    {
+      "case": "artifact_hash",
+      "status": "passed",
+      "mock_launch_count": 1
+    }
+  ]
+}
