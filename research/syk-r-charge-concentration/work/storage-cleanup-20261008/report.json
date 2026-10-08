@@ -1,7 +1,7 @@
 {
   "schema": "generated-artifact-cleanup-report-v1",
-  "status": "LOCAL_CLEANUP_VERIFIED",
-  "updated_utc": "2026-10-08T04:04:28.857642+00:00",
+  "status": "CLEANUP_COMPLETE",
+  "updated_utc": "2026-10-08T04:07:19.364810+00:00",
   "authorization": "Owner explicitly requested deletion of generated q5/q7 outputs and related Git history",
   "file_cleanup": "file-cleanup-report.json",
   "deletion_manifest": "deletion-manifest.json",
@@ -32,5 +32,10 @@
   "measured_post_cleanup_git_kib": 47760,
   "measurement_note": "Measured after binary deletion, history filtering and object pruning, before the small final bookkeeping commit.",
   "remote_update_method": "Publish the rewritten main using an explicit force-with-lease against observed_pre_rewrite_remote_main; live remote equality is checked after the final bookkeeping commit.",
-  "scope_note": "Generated arrays and native outputs were deleted; fixed coefficient inputs and lightweight source/review/result/provenance records remain. Git history retains all 92 pre-report commits with an old/new identity map."
+  "scope_note": "Generated arrays and native outputs were deleted; fixed coefficient inputs and lightweight source/review/result/provenance records remain. Git history retains all 92 pre-report commits with an old/new identity map.",
+  "additional_temporary_build_cleanup": "additional-build-cleanup.json",
+  "deleted_file_count_total": 808,
+  "remote_history_rewrite_verified": true,
+  "remote_main_verified_at_cleanup": "fcdea0beea0156b2d86b500b6fbad3ad614a8dd1",
+  "remote_verification_note": "The rewritten main was verified at this commit after the lease-protected push. The final small cleanup-record commit extends that already-clean history."
 }
