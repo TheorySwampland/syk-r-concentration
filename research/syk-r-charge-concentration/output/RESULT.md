@@ -1762,3 +1762,58 @@ Differentiation forces $\lambda=-\mu'$, so $\delta=Av'-A'v$ with $v=-\mu$. A fin
 The [complete proof](../msg/even-laughlin-three-coefficient-r2.md), SHA-256 `73d5829fcc526c13357e696a9e7062439274d8a119d0bc52f83b05c9758382e3`, passed a [fresh whole-source review](../msg/laughlin-cubic-next-boundary-review.md) without correction. The reviewer checked the full rank lemma, incidence, exact coefficient rank, spectator scope, contraction signs, shared scalar and physical cutoff, with an independent rank-component audit. Root read the complete frozen proof and review. No matrix experiment or certificate replay was used.
 
 The rank formula holds at $m=9,11$, but it does not reach the sufficient threshold of this argument; no failure at those exponents is asserted. The corresponding higher-order syzygy theorem, later physical degrees, and full RC remain unresolved. Generic cubic RC was already known, so this explicit-family exactness adds no generic RC dimension.
+
+## 78. Collective exterior strength and bounded Koszul exactness
+
+Fix an even exterior degree $r\ge2$, a tuple size $s\ge1$, and a coefficient cutoff $K\ge0$. The exterior strength of an $r$-form is the minimum number of products of two positive-degree exterior forms summing to it. For an ordered tuple $A=(A_1,\ldots,A_s)$, set
+
+\[
+\operatorname{cstr}(A)=\min_{0\ne c\in\mathbb C^s}
+\operatorname{str}\!\left(\sum_i c_iA_i\right),\qquad\operatorname{str}(0)=0.
+\]
+
+Zero resulting combinations are allowed, so dependent tuples have collective strength zero. There is a finite threshold $S(r,s,K)$, independent of the ambient dimension, such that collective strength above this threshold implies exactness at the middle of
+
+\[
+\boxed{\Lambda^2\mathbb C^s\otimes\Lambda^{p-r}V
+\xrightarrow{d_2}\mathbb C^s\otimes\Lambda^pV
+\xrightarrow{d_1}\Lambda^{p+r}V,\qquad 0\le p\le K,}
+\]
+
+where $d_1(e_i\otimes\beta)=A_i\wedge\beta$ and $d_2((e_i\wedge e_j)\otimes\gamma)=e_i\otimes A_j\gamma-e_j\otimes A_i\gamma$. The assertion persists after any finite-dimensional spectator enlargement. In particular, $s=3,K=r$ gives the complete own-degree Koszul relation, including its shared scalar coefficients.
+
+The proof constructs a target tuple on $sr(K+1)$ variables. Each generator is a sum of $K+1$ disjoint $r$-dimensional volumes, and the generators have disjoint supports. Blockwise $\mathfrak{sl}_2$ decomposition makes the first annihilator degree of each generator exactly $K+1$. Tensor Künneth then proves the required Koszul vanishing, with all internal degrees and spectators retained. A common linear specialization to this tuple gives exactness of the original tuple by scaling the quotient kernel and applying semicontinuity to the whole complex.
+
+The common specialization follows from a tuple deduction of Bik–Danelon–Draisma–Eggermont, [Corollary 2.5.4 and Lemma 3.2.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC9054888/). For the direct-sum functor $(\Lambda^r)^s$, every exceptional lower-functor image has a nonzero coefficient combination of uniformly bounded exterior strength. Degree-zero parameters and a single common map for the entire tuple are included in the deduction. Thus a sufficiently large collective strength excludes all exceptional images. No effective numerical threshold is extracted.
+
+The [complete bridge](../msg/exterior-strength-koszul-bridge.md), SHA-256 `c27b35dec4820a7b6b8be0532baaab66cbc1fdd1aa3347f75b3da8f2853bc449`, and [tuple-universality deduction](../msg/exterior-collective-strength-universality.md), SHA-256 `dce41952575353f1c3a88c7b0939571cbaf96625c37474551ab012870cc0080b`, passed a [fresh whole-package review](../msg/exterior-strength-koszul-review.md) without correction. Root read both complete sources, the primary statements, and the review. No matrix experiment or certificate replay was used. This theorem alone supplies neither a Laughlin strength estimate nor a new RC parameter.
+
+## 79. Actual even coefficient net and the limit of partial criteria
+
+For even $r\ge2$ and odd $m\ge3$, put $W=\mathbb C[u]_{\le m(r-1)+2}$ and
+
+\[
+A_j(U)=\Delta_r(U)^m[z^j]\prod_{a=1}^r(1-zu_a)^m,
+\qquad j=0,1,2,\qquad L=\operatorname{span}\{A_0,A_1,A_2\}.
+\]
+
+On every finite-dimensional enlargement of $W$, each nonzero member of $L$ wedges injectively through source degree $r-1$, and through degree $r$ if $m$ is nontriangular. When $r\ge4$, there are no nonzero linear-coefficient relations among the three generators. For every even $r\ge2$ and every odd $m\ge3$,
+
+\[
+\boxed{\operatorname{Sym}^2L\hookrightarrow\Lambda^{2r}W.}
+\]
+
+The translation derivation satisfies $EA_0=0$, $EA_1=-mrA_0$, and $EA_2=-(mr-1)A_1$. Consequently every nonzero net member degenerates projectively to $A_0$, transferring the accepted injection bounds by rank semicontinuity. A linear relation would place an independent net member in the exterior ideal of at most three vectors, contradicting that injection. For quadratic products, total degree separates all but $A_0A_2$ and $A_1^2$. Contraction at the top orbital kills the latter but sends the former to a nonzero scalar multiple of $A_0\Delta_{r-1}^m$. Translation then proves nonvanishing of every remaining product. No nontriangular hypothesis enters this quadratic assertion.
+
+Thus a relation $A_0\chi-A_1\psi+A_2\delta=0$ whose coefficients already belong to $L$ has exactly the Koszul form
+
+\[
+(\chi,\psi,\delta)
+=a(A_1,A_0,0)+b(A_2,0,-A_0)+c(0,A_2,A_1).
+\]
+
+The [complete actual-net proof](../msg/even-laughlin-net-quadratic-independence.md), SHA-256 `e650d4667a248380a7f4a55ada8bf7db2dd865baa4de359c99b353e97cdc54d3`, passed a [fresh whole-source review](../msg/even-laughlin-net-whole-review.md) without correction. Root read the full proof and review. The assertion does not establish membership in $L$ for arbitrary degree-$r$ relation coefficients.
+
+That distinction is necessary in general. For every even $r\ge4$, three-generator examples have arbitrarily long prescribed collective injection and no linear coefficient syzygies, yet possess a non-Koszul own-degree relation. A quartic refinement also has all six scalar quadratic products independent. In that refinement, take disjoint two-planes with volumes $\omega_a$, distinct nodes $t_a$, $B=\sum_a\omega_a$, $\Omega_i=\sum_a t_a^i\omega_a$, and $A_i=B\Omega_i$ for $i=0,1,2$. Symplectic Lefschetz and quadratic interpolation prove the three positive properties. The relation $(\Omega_1\theta,-B\theta,0)$, with $\theta$ occupying one vector in each of two different blocks, has a coefficient outside the generator span and is not Koszul. Increasing the number of blocks makes the injection cutoff arbitrarily large. Every nonzero net member has strength one.
+
+The [complete obstruction](../msg/even-form-veronese-syzygy-obstruction.md), SHA-256 `cbd82a8fb60194865af98b789570371da17e02ee9202c1017ef60c32a6b23013`, passed a [fresh whole-source review](../msg/even-form-veronese-syzygy-obstruction-review.md), including arbitrary spectators and the quartic refinement. Root read both complete files. These examples disprove the sufficiency of the three partial properties, not exactness of the actual Laughlin net or generic RC. No parameter range is added by result 79.
