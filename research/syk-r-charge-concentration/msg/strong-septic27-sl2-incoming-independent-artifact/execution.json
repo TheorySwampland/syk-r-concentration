@@ -1,0 +1,27 @@
+{
+  "source_sha256": "3f20b7e5383cb846a99f86d59b100d59f77277327b6fa4fafe7cc45a59a36183",
+  "command": [
+    "uv",
+    "run",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-septic27-sl2-incoming-independent.py",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-septic27-sl2-incoming-independent-artifact"
+  ],
+  "started_utc": "2026-10-08T01:05:11.600131+00:00",
+  "elapsed_seconds": 3.616635625017807,
+  "returncode": 0,
+  "peak_child_rss_bytes": 121159680,
+  "artifact": {
+    "report.json": {
+      "bytes": 28417,
+      "sha256": "6941036c1636ab36c559b30577876e976a47e313163a301de5306d5d670278c7"
+    },
+    "stderr.log": {
+      "bytes": 28,
+      "sha256": "bff5980778fcafac6e7ec291bfb8429980bb9514a378fa53eb2ebc4fd0e4a08a"
+    },
+    "stdout.log": {
+      "bytes": 2496,
+      "sha256": "f76a5c86927662986fc54fcc273fcf5e7a97cae436f6573090fc7b4e673c2950"
+    }
+  }
+}
