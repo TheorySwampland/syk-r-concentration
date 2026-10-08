@@ -1,16 +1,28 @@
-# The complete retained highest-vector banks stay in this research unit.
-# Their paths, dimensions and SHA-256 digests are committed in the archive index.
-/msg/strong-quintic25-sl2-degree-ten-artifact/spin-*-H.u32le
+# Generated arrays removed by the 2026-10-08 cleanup; keep future runs out of Git.
+# Historical indices, fixed inputs, source recipes and verification records remain.
+/msg/strong-quintic25-sl2-degree-ten-artifact/spin-*.u32le
+/msg/strong-quintic25-sl2-degree-ten-audit-artifact-v2/spin-*.bin
+/msg/strong-septic27-sl2-degree-ten-artifact/spin-*.u32le
+/msg/strong-quintic25-sl2-product-degree-nine.bin
+/msg/strong-quintic25-sl2-product-degree-ten.bin
+/msg/strong-quintic25-sl2-product-independent.npz
+/msg/strong-quintic25-sl2-degree-five-independent.npz
+/msg/strong-septic27-sl2-candidate-artifact/spin-*-highest-rowmajor.u32le
+/msg/strong-septic27-sl2-candidate-artifact/spin-*-image-Gram.u32le
+/msg/strong-septic27-sl2-candidate-artifact/spin-*-source-mask.u32le
 
-# Rebuildable native executable; source, build identity and hash are committed.
+# Preserve the fixed binary coefficient input as well as its text representation.
+!/msg/strong-septic27-sl2-candidate-artifact/coefficient.u32le
+!/msg/strong-septic27-sl2-candidate-artifact/coefficient.txt
+
+# Rebuildable native artifacts; source, historical build identity and logs remain.
 /work/strong-quintic25-sl2-degree-ten-build/generator
 /work/strong-septic27-sl2-candidate-build/generator
 /work/strong-septic27-sl2-degree-ten-build/generator
-/msg/strong-septic27-sl2-degree-ten-artifact/spin-*-H.u32le
-
-# Rebuildable independent binaries and debug bundles are preserved locally.
 /work/strong-septic27-sl2-degree-ten-independent-build-retained/independent-verifier
+/work/strong-septic27-sl2-degree-ten-independent-build-retained/independent-verifier.s
 /work/strong-septic27-sl2-degree-ten-independent-arithmetic-test*/native
+/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test*/native.s
 /work/strong-septic27-sl2-degree-ten-independent-arithmetic-test*/scalar
 /work/strong-septic27-sl2-degree-ten-independent-arithmetic-test*/sanitizer
 /work/strong-septic27-sl2-degree-ten-independent-arithmetic-test*/sanitizer.dSYM/

@@ -1,0 +1,14 @@
+{
+  "schema": "generated-artifact-cleanup-report-v1",
+  "status": "FILES_DELETED_HISTORY_PENDING",
+  "updated_utc": "2026-10-08T04:00:26.255054+00:00",
+  "authorization": "Owner explicitly requested deletion of generated q5/q7 outputs and related Git history",
+  "file_cleanup": "file-cleanup-report.json",
+  "deletion_manifest": "deletion-manifest.json",
+  "history_path_selection": "history-path.txt",
+  "fixed_input_and_frozen_source_preserved": true,
+  "q5_acceptance": "unchanged; historical complete independent verification retained in source/review/metadata",
+  "q7_status": "incomplete due resource limits; generated outputs deleted; no FULL_PASS or independent critical run",
+  "research_goal": "paused",
+  "resource_policy": "No physical computation, full-bank hashing, automatic gc, or repacking"
+}

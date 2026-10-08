@@ -1,6 +1,6 @@
 # Interrupted degree-ten evidence retention
 
-Date: 2026-10-08. Lacia, research lead. This is an interrupted author archive, not an accepted degree-ten certificate. Owner reported CPU temperature near 100°C during spin 11 and asked to pause if the marginal benefit was limited. Since the calculation could only supply a finite concentration extension, root stopped it during spin 10 and preserved the partial evidence. No machine temperature measurement is claimed by this record.
+Date: 2026-10-08. Lacia, research lead. The degree-ten calculation is incomplete because of resource and thermal limits. Owner reported CPU temperature near 100°C during spin 11 and asked to pause if the marginal benefit was limited; root stopped the calculation during spin 10. Owner subsequently authorized removal of all generated matrices, vector banks, and related binary artifacts, including their Git history. Only fixed inputs, source, reviews, and lightweight execution records remain. This is not an accepted degree-ten certificate, and no machine temperature measurement is claimed by this record.
 
 ## Stop record
 
@@ -10,16 +10,22 @@ This was an intentional operational interruption. No zero determinant or mathema
 
 All 15 frozen source, coefficient, premise, review, launcher, and executable bindings still matched when root preserved this archive. This small-file check did not rerun physical arithmetic.
 
-## Retained evidence
+## Historical artifact
 
-The [partial retention index](strong-septic27-sl2-degree-ten-artifact/partial-retention.json), SHA-256 `05be92c7a84fcb44cc880f9cbd6f9e338fc309b6bc4f464205c87479ad0f0793`, records every existing artifact path and size, the completed and unfinished spin lists, metadata/log hashes, and the exact preservation limits.
+The unchanged [partial retention index](strong-septic27-sl2-degree-ten-artifact/partial-retention.json), SHA-256 `05be92c7a84fcb44cc880f9cbd6f9e338fc309b6bc4f464205c87479ad0f0793`, records the paths and sizes present at interruption, completed and unfinished spin lists, metadata/log hashes, and the preservation limits at that time. It is a historical inventory, not a current file-availability manifest.
 
 * Completed determinant records: 74, covering spins 85 and 83 down through 11. Every retained record reports the required order and a nonzero determinant modulo 65521. These are author results without independent physical reconstruction.
-* Original highest-vector banks: 75, covering those spins and spin 10, totaling **44,589,478,952 bytes**. They remain unchanged in the [author artifact directory](strong-septic27-sl2-degree-ten-artifact/) and are excluded from Git by the existing exact ignore rule.
-* Complete Gram upper triangles: 75, totaling **1,123,757,712 bytes**, retained in Git. The spin-10 triangle is preserved but has no completed determinant record.
-* Raw tuple masks: 75, totaling **10,785,340 bytes**, retained in Git, together with all completed pivot records, the full log, interruption record, and bound start record.
+* Original highest-vector banks: 75, covering those spins and spin 10, formerly totaling **44,589,478,952 bytes**. All have been deleted.
+* Complete Gram upper triangles: 75, formerly totaling **1,123,757,712 bytes**. All have been deleted, including the spin-10 triangle that had no completed determinant record.
+* Raw tuple masks: 75, formerly totaling **10,785,340 bytes**. All have been deleted. The completed JSON and pivot records, full log, interruption record, and bound start record remain.
 
-No completed all-bank SHA-256 manifest exists: interruption occurred before the launcher's final hashing stage. Root deliberately did not scan the 44.6 GB bank during thermal shutdown. The index marks binary SHA-256 fields as absent rather than inventing hashes; Git preserves the committed Gram and mask bytes. A Git checkout alone does not include the original highest-vector banks. Their local files must be preserved, and content hashes would need to be established before a future reconstruction uses this interrupted archive.
+No completed all-bank SHA-256 manifest exists: interruption occurred before the launcher's final hashing stage. Root deliberately did not scan the 44.6 GB bank during thermal shutdown. The index marks those binary SHA-256 fields as absent rather than inventing hashes. The cleanup does not retroactively supply a completed hash manifest or certify those banks.
+
+## Current storage
+
+The [deletion manifest](../work/storage-cleanup-20261008/deletion-manifest.json) and [cleanup report](../work/storage-cleanup-20261008/report.json) record the removal of the generated banks, matrices, masks, native executables, assembly, and debug bundles, together with related Git history. The reviewed incoming calculation's generated arrays were also removed. Its accepted rank-2925 conclusion is unchanged; the fixed [coefficient text](strong-septic27-sl2-candidate-artifact/coefficient.txt) and [coefficient vector](strong-septic27-sl2-candidate-artifact/coefficient.u32le), defining recipe, source, and review remain.
+
+Frozen mathematical sources, reviews, build records, and manifests remain byte-identical. Their artifact paths and retention statements describe the historical execution; this record and the cleanup report supersede their claims about current storage. Build logs and test records remain, but native build artifacts are no longer available for execution. There is no usable highest-vector bank or matrix archive for resuming the partial degree-ten computation.
 
 ## Unfinished requirement
 
@@ -27,4 +33,4 @@ Determinants for spins 10 through 0 remain uncertified. There is no terminal `ge
 
 The target rank 8,433,360, $H_C^{10}=0$, strong septic27, and the conditional new septic dimensions 40, 42, 43, 45 remain unaccepted. The full RC conjecture remains unresolved.
 
-The [independent package](strong-septic27-sl2-degree-ten-independent-plan.md) and its preflight/build evidence remain preserved for possible future use. The existing author launcher refuses this nonempty artifact destination; it is not a resumable checkpoint implementation. Any future continuation must first address Owner's thermal constraint and use an explicit reviewed protocol that binds these partial artifacts. There is no automatic retry, continuation, or duplicate calculation during the pause.
+The [independent package](strong-septic27-sl2-degree-ten-independent-plan.md), its source, and its historical preflight/build evidence remain preserved. The author launcher has no resume mode, and deletion of the original banks removes the possibility of continuing from those stored arrays. Any future physical attempt would require explicit resumption authorization, a resource reassessment, regeneration under an appropriate reviewed execution plan, and newly bound builds. The existing partial records cannot supply a successful handoff. There is no automatic retry, continuation, or duplicate calculation during the pause.
