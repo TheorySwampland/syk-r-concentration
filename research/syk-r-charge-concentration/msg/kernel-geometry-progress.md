@@ -116,7 +116,7 @@ The root suggested combining (1) with the accepted exterior-product-density esti
 \Delta=\{[\alpha]\in\mathbb P(\Lambda^qV):\operatorname{Ann}^{q-1}(\alpha)\ne0\}.
 \]
 
-The fixed-quotient calculation in the upstream [uniform line-quotient filter](../input/upstream/work/first-boundary-uniform-line-quotient-filter.md), Section 1, gives at dimension 3q
+The fixed-quotient calculation in the upstream [uniform line-quotient filter](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/first-boundary-uniform-line-quotient-filter.md), Section 1, gives at dimension 3q
 
 \[
 \operatorname{codim}\Delta\ge

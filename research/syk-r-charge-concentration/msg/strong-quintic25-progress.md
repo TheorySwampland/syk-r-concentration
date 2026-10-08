@@ -31,7 +31,7 @@ When lower exactness holds, its incoming image has dimension
 
 and the required nonsingular quotient has dimension \(3215631\). In particular, full invertibility of the exterior pairing is not the target.
 
-The accepted [quadratic inheritance and 24/25-variable construction](../input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25.md), with its [complete fresh review](../input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25-fresh-review.md), supplies an actual strong quintic \(D\) on a 21-dimensional space \(V\) and an actual quadratic \(L\in\Lambda^2V\) such that
+The accepted [quadratic inheritance and 24/25-variable construction](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25.md), with its [complete fresh review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25-fresh-review.md), supplies an actual strong quintic \(D\) on a 21-dimensional space \(V\) and an actual quadratic \(L\in\Lambda^2V\) such that
 
 \[
 U_i=H_D^{9+i},\qquad
@@ -69,7 +69,7 @@ All these spaces are cohomology quotients with incoming boundaries retained. No 
 
 ## Archive comparison
 
-The bounded archive check found no accepted strong25 witness. The accepted [four-spectator fixed-cone and gauge criterion](../input/upstream/work/quintic-four-spectator-fixed-cone-and-gauge-primary.md) already reduces a different physical slice to a \(965625\)-dimensional first-order condition. The [quadratic-port primitive criterion](../input/upstream/work/strong-quintic-quadratic-port-primitive-secondary-criterion.md) and [two-auxiliary quotient reduction](../input/upstream/work/strong-quintic21-two-auxiliary-quotient-skew-reduction.md) also retain the true boundary quotient and secondary action. None supplies the determinant needed below.
+The bounded archive check found no accepted strong25 witness. The accepted [four-spectator fixed-cone and gauge criterion](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/quintic-four-spectator-fixed-cone-and-gauge-primary.md) already reduces a different physical slice to a \(965625\)-dimensional first-order condition. The [quadratic-port primitive criterion](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/strong-quintic-quadratic-port-primitive-secondary-criterion.md) and [two-auxiliary quotient reduction](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/strong-quintic21-two-auxiliary-quotient-skew-reduction.md) also retain the true boundary quotient and secondary action. None supplies the determinant needed below.
 
 The present slice takes (4) first and uses three independent cubic and three independent quadratic coefficients in one additional-variable extension. Positive \(X\)-degree makes its action exact on the explicit cohomology model, rather than a first-order approximation. It is a restricted slice of the full 25-variable coefficient space. Failure of a subfamily within it does not obstruct unrestricted strong25.
 

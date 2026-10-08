@@ -14,7 +14,7 @@ $$
 \tag{1}
 $$
 
-Here $n\ge p+2$, and all contractions and coefficients belong to the same actual exterior algebra. Separating (1) is only one part of a successful suspension: the input containing both new variables still needs a further coefficient. The [archived short-complex construction](../input/upstream/work/short-complex-symplectic-constructions.md) states that full criterion and already treats its first few occupancy blocks.
+Here $n\ge p+2$, and all contractions and coefficients belong to the same actual exterior algebra. Separating (1) is only one part of a successful suspension: the input containing both new variables still needs a further coefficient. The [archived short-complex construction](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/short-complex-symplectic-constructions.md) states that full criterion and already treats its first few occupancy blocks.
 
 Fix a singleton set $S$ in the input, with
 
@@ -49,7 +49,7 @@ This condition does not determine the rank of the shared-coefficient matrix.
 
 ## Exact power intersection
 
-The [archived two-power obstruction](../input/upstream/work/tensor-square-counterexample/two-darboux-powers-universal-intersection-obstruction.md) supplies a nonzero intersection in the $r=1$ sector for every nonzero choice of weights. The following sharpens its lower bound when the weights are distinct.
+The [archived two-power obstruction](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/tensor-square-counterexample/two-darboux-powers-universal-intersection-obstruction.md) supplies a nonzero intersection in the $r=1$ sector for every nonzero choice of weights. The following sharpens its lower bound when the weights are distinct.
 
 **Proposition.** Let $d\ge2$, $m=d+3$, and let $\lambda_1,\ldots,\lambda_m$ be distinct nonzero complex numbers. Put $M=\sum_i\lambda_i z_i$. Then
 
@@ -119,7 +119,7 @@ This is the line displayed, with a different normalization, in the archived obst
 
 ## Nonpower repair and its present boundary
 
-The nonzero intersection in (4) does not obstruct arbitrary $G$ in (2). Section 3 of the [archived short-complex source](../input/upstream/work/short-complex-symplectic-constructions.md), checked in Section 4 of its [independent review](../input/upstream/work/short-complex-symplectic-review.md), constructs the needed nonpower coefficient for every $m\ge5$ when $r=1$. Under complementary-pair coordinates its block matrix is
+The nonzero intersection in (4) does not obstruct arbitrary $G$ in (2). Section 3 of the [archived short-complex source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/short-complex-symplectic-constructions.md), checked in Section 4 of its [independent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/short-complex-symplectic-review.md), constructs the needed nonpower coefficient for every $m\ge5$ when $r=1$. Under complementary-pair coordinates its block matrix is
 
 $$
 [M_{\mathrm{inc}},D_c],\qquad

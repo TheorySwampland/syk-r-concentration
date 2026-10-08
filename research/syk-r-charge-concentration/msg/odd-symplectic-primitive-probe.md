@@ -1,6 +1,6 @@
 # Primitive Schur formula for an odd-dimensional strong seed
 
-This note extends the dimension-dependent calculation in the upstream [symplectic Schur source](../input/upstream/work/strongodd-symplectic-schur.md) and [its independent review](../input/upstream/work/strongodd-symplectic-schur-independent-review.md). Those sources treat the boundary \(m=3k\); the calculation below allows every \(m\ge3k\). No numerical certificate was replayed or enlarged, and no accepted source was changed.
+This note extends the dimension-dependent calculation in the upstream [symplectic Schur source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/strongodd-symplectic-schur.md) and [its independent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/strongodd-symplectic-schur-independent-review.md). Those sources treat the boundary \(m=3k\); the calculation below allows every \(m\ge3k\). No numerical certificate was replayed or enlarged, and no accepted source was changed.
 
 The conclusions concern this special symplectic ansatz. They neither prove universal strong-seed existence nor refute generic RC.
 

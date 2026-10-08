@@ -28,7 +28,7 @@ The following statements are proved below.
 
 The conditional hypothesis concerns cohomology, not the entire radical of the degree-ten exterior pairing. Its incoming space $C_0\wedge\Lambda^5E$ remains in that radical and has dimension $\binom{25}{5}-1=53129$ under the stated hypothesis.
 
-The representation-theoretic obstruction and repair do not require any previously constructed strong thirteen- or nine-dimensional form. The accepted [quintic strong21 assembly](../input/upstream/work/q5-so3-complete-baseline-and-strong21.md) is related motivation for separating an invariant baseline from a physical symmetry-breaking repair; it is not a premise of the theorem here. The earlier [invariant exterior ideal argument](../input/upstream/work/q5-so3-full-fusion-obstruction.md) is also related, but its standard-species hypothesis does not directly cover the representation used here.
+The representation-theoretic obstruction and repair do not require any previously constructed strong thirteen- or nine-dimensional form. The accepted [quintic strong21 assembly](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/q5-so3-complete-baseline-and-strong21.md) is related motivation for separating an invariant baseline from a physical symmetry-breaking repair; it is not a premise of the theorem here. The earlier [invariant exterior ideal argument](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/q5-so3-full-fusion-obstruction.md) is also related, but its standard-species hypothesis does not directly cover the representation used here.
 
 ## Representation
 

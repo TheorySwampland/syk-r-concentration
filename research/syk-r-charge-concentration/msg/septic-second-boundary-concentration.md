@@ -45,7 +45,7 @@ The [second-boundary criterion](septic-second-boundary-criterion.md), with its [
 9ad8d28088318610dde4d3c68e65ffe84f21cde766808f26ba08fce34d4a478b
 ```
 
-The underlying theorem is the accepted [top-domain rank-$q$ source](../input/upstream/work/higher-boundary-top-domain-rank-q-candidate.md), SHA-256 `3a19f79c34c02aa4d83f07d1a4d9872afb974917eb64e2d3c9adcbdd68ce07e5`, with its [source-bound review](../input/upstream/work/higher-boundary-top-domain-rank-q-compressed-review.md). Its dimension, quotient-line, and boundary-resolution hypotheses are verified below rather than omitted.
+The underlying theorem is the accepted [top-domain rank-$q$ source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-top-domain-rank-q-candidate.md), SHA-256 `3a19f79c34c02aa4d83f07d1a4d9872afb974917eb64e2d3c9adcbdd68ce07e5`, with its [source-bound review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-top-domain-rank-q-compressed-review.md). Its dimension, quotient-line, and boundary-resolution hypotheses are verified below rather than omitted.
 
 The preceding GCW24 and GCW25 inputs are both supplied by the already accepted [strong-23 assembly](septic-strong23-concentration.md), bound by the complete [septic symmetric review](septic-symmetric-review.md). The new argument therefore need not rely separately on the earlier imported construction of GCW25. Neither preceding input asserts the new exact endpoint multiplicity in dimension $25$.
 

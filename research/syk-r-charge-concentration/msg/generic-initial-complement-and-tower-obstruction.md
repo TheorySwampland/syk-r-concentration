@@ -149,7 +149,7 @@ $$
 \tag{8}
 $$
 
-This assertion needs only linear injection. For generic $C$, injection holds whenever $N\ge q+3$ by the accepted [uniform injection theorem](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md), applied at $p=1$.
+This assertion needs only linear injection. For generic $C$, injection holds whenever $N\ge q+3$ by the accepted [uniform injection theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md), applied at $p=1$.
 
 Equations (4) and (8) give a genuine stabilization statement. Put $n_0=q+3$ and $m_0=e_1\cdots e_q$. The $q$ degree-$(q+1)$ minimal generators of $J_{n_0}$ remain minimal in $J_N$: any proper divisor appearing later would already lie in $J_{n_0}$ by (4). Since the total number remains $q$, there are no others. In fact
 

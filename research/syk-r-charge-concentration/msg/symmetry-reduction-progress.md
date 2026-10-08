@@ -11,7 +11,7 @@ Neither proposed invariant family supplies the critical small-kernel witness.
 
 For $q\ge5$, these cycles occur below the permitted window at $N=3q$ and have no incoming boundary. The obstruction concerns specified proper coefficient families. It neither refutes generic RC in the full coefficient space nor changes the accepted finite range.
 
-The whole special-linear family was already excluded in the [upstream invariant-obstruction note, Section 3.2](../input/upstream/work/endpoint-invariant-representation-obstructions.md) by restriction to principal $\mathrm{SL}_2$. The present calculation gives a direct cubic mechanism, the corrected full decomposition, and the exact common kernel. It is not presented as the first exclusion of that family.
+The whole special-linear family was already excluded in the [upstream invariant-obstruction note, Section 3.2](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/endpoint-invariant-representation-obstructions.md) by restriction to principal $\mathrm{SL}_2$. The present calculation gives a direct cubic mechanism, the corrected full decomposition, and the exact common kernel. It is not presented as the first exclusion of that family.
 
 ## Full special-linear decomposition
 

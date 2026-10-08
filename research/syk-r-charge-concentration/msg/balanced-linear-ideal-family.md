@@ -160,7 +160,7 @@ It is a vector bundle over the Grassmannian. Surjectivity of (13) says that the 
 
 ## Structured cubic compatibility
 
-The accepted [cubic all-dimensional proof](../input/upstream/output/cubic-concentration-all-dimensions.tex) supplies five nonempty open loop or edge conditions
+The accepted [cubic all-dimensional proof](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex) supplies five nonempty open loop or edge conditions
 
 $$
 L_7,\quad L_{11},\quad L_{15},\quad E_{7,11},\quad E_{11,15}.
@@ -176,7 +176,7 @@ $$
 
 and the accepted four-pair closure lemma preserves compatible finite families, including their self-pairs. These cohomological and compatibility facts are imported exactly as accepted; none of their finite certificates is recomputed here.
 
-There is a genuine restriction issue at dimension fifteen: an arbitrary nonempty open in the full fifteen-variable coefficient space need not meet a prescribed double family. The actual source resolves this issue. The accepted [eleven/fifteen compatibility source](../input/upstream/work/mixed-11-15-compatibility.md), section 1, uses the fifteen-variable form given by the G2 double at fusion parameter one; its section 5 explicitly holds the physical forms fixed and varies only outer coupling coefficients. Its [final independent review](../input/upstream/work/mixed-11-15-certificate-final-independent-review.md) accepts that fixed-double compatibility statement. Thus $E_{11,15}$ is known to be nonempty in the actual double family, not just somewhere in the full fifteen-variable space.
+There is a genuine restriction issue at dimension fifteen: an arbitrary nonempty open in the full fifteen-variable coefficient space need not meet a prescribed double family. The actual source resolves this issue. The accepted [eleven/fifteen compatibility source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/mixed-11-15-compatibility.md), section 1, uses the fifteen-variable form given by the G2 double at fusion parameter one; its section 5 explicitly holds the physical forms fixed and varies only outer coupling coefficients. Its [final independent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/mixed-11-15-certificate-final-independent-review.md) accepts that fixed-double compatibility statement. Thus $E_{11,15}$ is known to be nonempty in the actual double family, not just somewhere in the full fifteen-variable space.
 
 Here is the simultaneous-open argument with that family retained. Let $S_n$ denote the full strong cubic locus and let
 

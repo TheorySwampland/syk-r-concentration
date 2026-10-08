@@ -13,8 +13,8 @@ The following complete local texts were read, and their current hashes were reco
 | Source or review | SHA-256 |
 | --- | --- |
 | [Main source](generic-initial-complement-and-tower-obstruction.md) | `e019dc18d90881217c199dffa9732b3651710b396d96d2191a5ec247b68cb496` |
-| [Uniform injection source](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md) | `69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079` |
-| [Complete injection review](../input/upstream/work/exterior-product-density-generator-gap-review.md) | `c469c0acd9b844cfc95ce716a1a350c0782898464bdab58e3973622a6a6b44be` |
+| [Uniform injection source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md) | `69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079` |
+| [Complete injection review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-generator-gap-review.md) | `c469c0acd9b844cfc95ce716a1a350c0782898464bdab58e3973622a6a6b44be` |
 
 The local theorem supplies generic linear injection at $N\ge q+3$ by taking $p=1$. Its reviewed short-range conclusion also supplies the generic cubic GCW comparison at dimension eight. Neither use requires a new finite certificate.
 

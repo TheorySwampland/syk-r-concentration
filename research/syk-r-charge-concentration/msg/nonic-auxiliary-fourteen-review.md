@@ -87,7 +87,7 @@ All rows are retained. In particular, the leading $\Lambda^{13}X$ and $\Lambda^{
 
 ## Accepted auxiliary input
 
-The [generic injection source](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md), SHA-256 `69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079`, and its [complete review](../input/upstream/work/exterior-product-density-generator-gap-review.md), SHA-256 `c469c0acd9b844cfc95ce716a1a350c0782898464bdab58e3973622a6a6b44be`, were read in full. The theorem applies when $p<q$ and $N\ge q+2p+1$, including equality. At $N=14$ the four uses are precisely
+The [generic injection source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md), SHA-256 `69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079`, and its [complete review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-generator-gap-review.md), SHA-256 `c469c0acd9b844cfc95ce716a1a350c0782898464bdab58e3973622a6a6b44be`, were read in full. The theorem applies when $p<q$ and $N\ge q+2p+1$, including equality. At $N=14$ the four uses are precisely
 
 $$
 (q,p)=(9,2),(7,3),(5,4),(11,1).
@@ -95,7 +95,7 @@ $$
 
 They provide nonempty full coefficient opens for the stated maps of $\tau$, $\sigma$, $\rho$, and $\xi$. The $(5,4)$ case lies at the theorem's equality boundary and is included; it is not inferred from an unproved critical square map.
 
-The accepted [cubic theorem](../input/upstream/output/cubic-concentration-all-dimensions.tex), with unchanged SHA-256 `b74a0f6589832ac94b31f1f9e7b2ce4aa185bd6ac56cbecff79657c819f1e47c`, gives zero degree-five cohomology at $N=14$. The actual incoming map has source degree two, so its exact consequence is
+The accepted [cubic theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex), with unchanged SHA-256 `b74a0f6589832ac94b31f1f9e7b2ce4aa185bd6ac56cbecff79657c819f1e47c`, gives zero degree-five cohomology at $N=14$. The actual incoming map has source degree two, so its exact consequence is
 
 $$
 \ker(\Psi:\Lambda^5X\to\Lambda^8X)=\Psi\Lambda^2X.

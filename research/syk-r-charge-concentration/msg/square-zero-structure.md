@@ -39,12 +39,12 @@ Let $D\in\Lambda^qU$ have increasing Slater coefficients equal to those of
 \Delta_q(z_1,\ldots,z_q)^3,
 \qquad \Delta_q=\prod_{i<j}(z_j-z_i),
 \]
-in the unscaled monomial basis $1,z,\ldots,z^{3q-3}$. The [adjacent theorem](../input/upstream/work/adjacent-laughlin-contravariant-ideal-descent.md), Section 8, proves
+in the unscaled monomial basis $1,z,\ldots,z^{3q-3}$. The [adjacent theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-contravariant-ideal-descent.md), Section 8, proves
 \[
 D:\Lambda^{q-1}U\xrightarrow{\sim}\Lambda^{2q-1}U
 \tag{3}
 \]
-for every odd $q\ge3$. The complete source-bound [Jack review](../input/upstream/work/adjacent-laughlin-contravariant-ideal-descent-jack-source-review.md) passes this exact exterior consequence, and the [standalone transcription review](../input/upstream/work/uniform-adjacent-laughlin-tex-constructive-review.md) preserves it. The current source hash was checked as `a8c9d83dbfe06a34e9494c739ab1a1e1f5ad25290c846dace24d8c6da1fae0ce`. This is an explicitly imported reviewed theorem, not an assumption about generic endpoint rank.
+for every odd $q\ge3$. The complete source-bound [Jack review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-contravariant-ideal-descent-jack-source-review.md) passes this exact exterior consequence, and the [standalone transcription review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/uniform-adjacent-laughlin-tex-constructive-review.md) preserves it. The current source hash was checked as `a8c9d83dbfe06a34e9494c739ab1a1e1f5ad25290c846dace24d8c6da1fae0ce`. This is an explicitly imported reviewed theorem, not an assumption about generic endpoint rank.
 
 For every polynomial $f$ of degree at most $q-1$, put
 \[
@@ -52,12 +52,12 @@ For every polynomial $f$ of degree at most $q-1$, put
           \in\Lambda^qU.
 \tag{4}
 \]
-The [resultant cycle source](../input/upstream/work/adjacent-laughlin-resultant-cycle-model.md), Section 2, proves directly that
+The [resultant cycle source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-resultant-cycle-model.md), Section 2, proves directly that
 \[
 D\alpha_f=0.
 \tag{5}
 \]
-Its [fresh review](../input/upstream/work/adjacent-laughlin-resultant-cycle-model-fresh-review.md), Section 2, passes that proof relative to (3). Cycle membership uses only polynomial division, evaluation and first-derivative functionals at the roots of $f$, and the third-order diagonal zero of $\Delta_q^3$. It does not need the external theorem used elsewhere in the source to identify the full cycle span. Lower-degree $f$ are included by polynomial continuation.
+Its [fresh review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-resultant-cycle-model-fresh-review.md), Section 2, passes that proof relative to (3). Cycle membership uses only polynomial division, evaluation and first-derivative functionals at the roots of $f$, and the third-order diagonal zero of $\Delta_q^3$. It does not need the external theorem used elsewhere in the source to identify the full cycle span. Lower-degree $f$ are included by polynomial continuation.
 
 ## Construction and square-zero identity
 
@@ -130,7 +130,7 @@ These are $\binom{q+m}{m}$ distinct monomials in independent coordinates, hence 
 \]
 There is no evaluation of the alternating polynomial at repeated nodes in this step: the injective multiplication by $\Delta_q$ is first removed, and the symmetric quotient $Q_g$ is then evaluated. This avoids the automatic vanishing of an alternant at collisions.
 
-The [reviewed common-factor span calculation](../input/upstream/work/tensor-square-counterexample/laughlin-polynomial-plane-intersections-and-square-zero-spans.md), Section 4, gives the exact dimension in (2), with its [algebraic review](../input/upstream/work/laughlin-polynomial-plane-square-zero-algebraic-review.md), Section 4. Homogeneously, the present degree-at-most-$m$ family is the family with the fixed degree-$m$ factor at infinity. That exact formula uses square-map surjectivity at parameters $(2,m,q)$; it is unnecessary for the obstruction proved above.
+The [reviewed common-factor span calculation](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/tensor-square-counterexample/laughlin-polynomial-plane-intersections-and-square-zero-spans.md), Section 4, gives the exact dimension in (2), with its [algebraic review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/laughlin-polynomial-plane-square-zero-algebraic-review.md), Section 4. Homogeneously, the present degree-at-most-$m$ family is the family with the fixed degree-$m$ factor at infinity. That exact formula uses square-map surjectivity at parameters $(2,m,q)$; it is unnecessary for the obstruction proved above.
 
 ## Why this is not a maximal-rank endpoint example
 
@@ -154,7 +154,7 @@ The lower-degree injection also implies
 \]
 the one- and two-spectator components would otherwise give lower-degree annihilators on $U$. Thus (14) is not an artifact of introducing new spectator cycles.
 
-By the accepted tangent identity in [Commuting kernel operators](../input/upstream/work/critical-endpoint-commuting-kernel-operators.md), a globally maximal-rank endpoint form has square-zero complete annihilator. Therefore the constructed $D$ is outside that maximal-rank locus. This note does not disprove any dimension bound requiring the complete annihilator or its globally maximal-rank variation, and it does not address the stronger commuting-operator or higher rank-equation identities available there.
+By the accepted tangent identity in [Commuting kernel operators](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-commuting-kernel-operators.md), a globally maximal-rank endpoint form has square-zero complete annihilator. Therefore the constructed $D$ is outside that maximal-rank locus. This note does not disprove any dimension bound requiring the complete annihilator or its globally maximal-rank variation, and it does not address the stronger commuting-operator or higher rank-equation identities available there.
 
 ## Independent cubic example
 

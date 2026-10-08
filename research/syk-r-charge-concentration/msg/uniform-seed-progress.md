@@ -23,11 +23,11 @@ The accepted input already gives the following positive range. These are depende
 
 | Source degree | Uniform seed coverage | Primary source |
 | --- | --- | --- |
-| $p=2$ | Every odd $q\ge3$. | [Inverse four-form construction](../input/upstream/work/inverse-fourform-seeds.md). |
-| $p=4$ | Every odd $q\ge5$. | Adjacent $q=5$ seed below; [separate $q=7$ closure](../input/upstream/work/q7-critical-quartic-seven-quotient-jet-closure.md); [quartic tail $q\ge9$](../input/upstream/work/critical-even-source-refined-incidence-and-quartic-tail.md). |
-| Every even $p\ge2$ | Adjacent case $q=p+1$, equivalently $N=3p+1$. | [Adjacent Laughlin construction](../input/upstream/work/adjacent-laughlin-contravariant-ideal-descent.md). |
+| $p=2$ | Every odd $q\ge3$. | [Inverse four-form construction](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/inverse-fourform-seeds.md). |
+| $p=4$ | Every odd $q\ge5$. | Adjacent $q=5$ seed below; [separate $q=7$ closure](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/q7-critical-quartic-seven-quotient-jet-closure.md); [quartic tail $q\ge9$](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-even-source-refined-incidence-and-quartic-tail.md). |
+| Every even $p\ge2$ | Adjacent case $q=p+1$, equivalently $N=3p+1$. | [Adjacent Laughlin construction](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-contravariant-ideal-descent.md). |
 
-Consequently the first remaining interior case is $p=6,q=9,N=21$. For each fixed $q=2s+1$, strong existence for the finite alphabet $p=2,4,\ldots,2s$ would supply the full premise of the accepted [depth and first-gap theorem](../input/upstream/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md). Its conclusion would be GCW at $3q+1$ and the degree-$q$ vanishing tail, rather than all-dimensional RC. The accepted [pointwise two-variable extension theorem](../input/upstream/work/critical-two-variable-pointwise-stability-tail.md) reaches only its stated tail and does not fill the missing interior interval.
+Consequently the first remaining interior case is $p=6,q=9,N=21$. For each fixed $q=2s+1$, strong existence for the finite alphabet $p=2,4,\ldots,2s$ would supply the full premise of the accepted [depth and first-gap theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md). Its conclusion would be GCW at $3q+1$ and the degree-$q$ vanishing tail, rather than all-dimensional RC. The accepted [pointwise two-variable extension theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-two-variable-pointwise-stability-tail.md) reaches only its stated tail and does not fill the missing interior interval.
 
 ## Binary quadratic obstruction
 
@@ -188,7 +188,7 @@ In particular, replacing a binary family by three independent pure powers still 
 
 The binary obstruction leaves open general homogeneous polynomials in three or more actual quadratic forms with mixed monomials, as well as unrestricted covariant $2p$-forms. No nondegeneracy claim is made for either class. In particular, absence of the common isotropic filtration or common radical volume is insufficient to prove invertibility.
 
-The direct two-variable extension route remains subject to the accepted [genuine mixed-coefficient Schur criterion](../input/upstream/work/critical-two-variable-genuine-mixed-repair.md). It retains the inverse-projected physical multiplication block and the moving radical of the chosen correction. The proofs above neither replace those operators by free matrices nor supply their required transversality.
+The direct two-variable extension route remains subject to the accepted [genuine mixed-coefficient Schur criterion](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-two-variable-genuine-mixed-repair.md). It retains the inverse-projected physical multiplication block and the moving radical of the chosen correction. The proofs above neither replace those operators by free matrices nor supply their required transversality.
 
 Both new results concern prescribed construction families. They do not bound the rank of a generic unrestricted critical matrix and are not counterexamples to RC. A uniform positive construction of the interior strong seeds, beginning with $p=6,q=9,N=21$, remains unproved here.
 

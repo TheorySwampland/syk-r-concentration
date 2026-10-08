@@ -104,7 +104,7 @@ $$
 
 Its projection is proper, so generic $\rho$ gives the asserted injectivity.
 
-Finally, the accepted [cubic theorem](../input/upstream/output/cubic-concentration-all-dimensions.tex) at dimension ten supplies a nonzero $\Psi$ with $H_\Psi^3=0$. Since the incoming degree is zero, this says exactly
+Finally, the accepted [cubic theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex) at dimension ten supplies a nonzero $\Psi$ with $H_\Psi^3=0$. Since the incoming degree is zero, this says exactly
 
 $$
 \ker(\Psi:\Lambda^3X\to\Lambda^6X)=\mathbb C\Psi.

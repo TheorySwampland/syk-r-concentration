@@ -22,7 +22,7 @@ The desired sufficient relative-product inequality is
 \[
 \dim P_\alpha\ge h-\rho(\alpha).
 \]
-The exact tangent interpretation and ordinary density obstruction were already present in the upstream [fixed-endpoint note](../input/upstream/work/fixed-endpoint-coefficient-rank-strata.md), with a [passing review](../input/upstream/work/fixed-endpoint-coefficient-rank-strata-generator-gap-review.md). The initial map independently rediscovered the criterion; it should not be represented as a new theorem. Subtracting the whole boundary dimension from ambient product density was already known to lose too much.
+The exact tangent interpretation and ordinary density obstruction were already present in the upstream [fixed-endpoint note](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/fixed-endpoint-coefficient-rank-strata.md), with a [passing review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/fixed-endpoint-coefficient-rank-strata-generator-gap-review.md). The initial map independently rediscovered the criterion; it should not be represented as a new theorem. Subtracting the whole boundary dimension from ambient product density was already known to lose too much.
 
 The generic maximal-rank relative-product inequality remains unproved, and no actual counterexample satisfying its generic hypothesis was found. The new work below instead gives a sufficient replacement mechanism and tests precisely which hypotheses it needs.
 

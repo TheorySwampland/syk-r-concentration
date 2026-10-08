@@ -15,7 +15,7 @@ Paths are relative to the research unit.
 | [Mixed incidence](two-variable-mixed-incidence.md) | c52bd6ee3026e4f985e531522c631df5216f3d6d18c0eb6935f5b249055de780 |
 | [Weighted two-variable criterion](two-variable-auxiliary-induction-criterion.md) | 325d2cc1ba7b05693953a62ddb1780dd5ccc13bfd3af3b78bb1936d98cb5ccdb |
 | [Complete criterion review](even-auxiliary-induction-review.md) | e050eacc172a2c8a82a42fb0b894ccc337fe26d4b1f283a8a2c2a63e113f61e1 |
-| [Archived fixed-endpoint criterion](../input/upstream/work/fixed-endpoint-coefficient-rank-strata.md) | 582d8fbb2887349d76c3bbf5815a2ad2a889d189d96a1d0c34e0d96cd447741a |
+| [Archived fixed-endpoint criterion](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/fixed-endpoint-coefficient-rank-strata.md) | 582d8fbb2887349d76c3bbf5815a2ad2a889d189d96a1d0c34e0d96cd447741a |
 | [Finite-projection comparison](constant-rank-quotient-test.md) | 6a317867d5e62e0f23d55002f0076cbc5594fc6714307eb54b13c457c632663f |
 | [Relative-product scope comparison](relative-product-progress.md) | a1f39081dd5ae9f8f15151d91595065b27eb1a258c478846d90b424ced3339ad |
 

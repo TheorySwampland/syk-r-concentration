@@ -17,7 +17,7 @@ W=\Lambda^qV,\qquad \dim V=3q,\qquad
 \omega(x,y,z)=[x\wedge y\wedge z]_{\mathrm{top}},\qquad q\ge3\text{ odd}.
 \]
 
-The [kernel geometry note](kernel-geometry-progress.md), [leaf regularity test](kernel-leaf-regularity-test.md), and [upstream commuting-operator argument](../input/upstream/work/critical-endpoint-commuting-kernel-operators.md) were read. In particular, pairwise wedge-zero generic kernels, linear kernel fibers, commuting symplectic-self-adjoint quotient operators, and their hyperplane rank-drop arrangement are existing inputs here. No literature analogy below upgrades maximal endpoint rank and the lower gap to complete leaf regularity; that implication already has an actual cubic counterexample.
+The [kernel geometry note](kernel-geometry-progress.md), [leaf regularity test](kernel-leaf-regularity-test.md), and [upstream commuting-operator argument](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-commuting-kernel-operators.md) were read. In particular, pairwise wedge-zero generic kernels, linear kernel fibers, commuting symplectic-self-adjoint quotient operators, and their hyperplane rank-drop arrangement are existing inputs here. No literature analogy below upgrades maximal endpoint rank and the lower gap to complete leaf regularity; that implication already has an actual cubic counterexample.
 
 ## Applicable maximal-rank theorem
 

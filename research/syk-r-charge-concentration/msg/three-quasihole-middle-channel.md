@@ -117,7 +117,7 @@ Both forms have nonzero Jack norms. For the torus form, use its positive Hermiti
 \sum_i z_iT_i=d+2\sum_{i<j}(1-s_{ij})
 \tag{11}
 \]
-is positive definite under an \(S_q\)-invariant Hermitian inner product. Thus no nonzero such polynomial is killed by all \(T_i\). Regularity gives nondegeneracy of \(B_2\), including its symmetric restriction, by the argument in §2 of the accepted [contravariant ideal-descent source](../input/upstream/work/adjacent-laughlin-contravariant-ideal-descent.md). Orthogonality then makes every Jack norm nonzero.
+is positive definite under an \(S_q\)-invariant Hermitian inner product. Thus no nonzero such polynomial is killed by all \(T_i\). Regularity gives nondegeneracy of \(B_2\), including its symmetric restriction, by the argument in §2 of the accepted [contravariant ideal-descent source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-contravariant-ideal-descent.md). Orthogonality then makes every Jack norm nonzero.
 
 Finally,
 \[

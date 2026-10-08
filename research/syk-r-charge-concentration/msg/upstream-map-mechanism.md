@@ -12,7 +12,7 @@ Write $E_a(V)=\Lambda^aV$, $H_B=\operatorname{Ann}(B)/(B)$, and $h_p(N)$ for gen
     \qquad
     \theta=\binom Np\left(\binom N{N-p-q}^{-1}+\binom Nq^{-1}\right)\le1.
     \]
-    A rank-$r$ cycle-form stratum then has affine dimension at most $\theta r$, so its projective cycle incidence cannot dominate the coefficient space. This cannot be reused at $p\ge q$ by silently deleting the incoming boundaries. [Source](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md).
+    A rank-$r$ cycle-form stratum then has affine dimension at most $\theta r$, so its projective cycle incidence cannot dominate the coefficient space. This cannot be reused at $p\ge q$ by silently deleting the incoming boundaries. [Source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md).
 * **Rigidity and first-boundary descent, RESULTS59,64,68.** For a fixed generic $B$ on $N\ge3q$ variables, every $\alpha\notin\mathbb CB$ has actual coefficient rank
     \[
     \rho_B(\alpha)=\dim\frac{\alpha E_{q-1}+BE_{q-1}}{BE_{q-1}}
@@ -22,8 +22,8 @@ Write $E_a(V)=\Lambda^aV$, $H_B=\operatorname{Ann}(B)/(B)$, and $h_p(N)$ for gen
     \[
     k_{3q+s}\le\max\left(1,k_{3q}-(q-1)\frac{s(s+1)}2-1\right).
     \]
-    Generic quotient planes suffice; no every-plane hypothesis is hidden. [Source](../input/upstream/work/grassmannian-partial-rigidity-quadratic-kernel-descent.md).
-* **Annihilator reconstruction and levelness, RESULTS60,73.** At $N=3q$, the generic annihilator ideal is generated in degrees $q,q+1$. Every nonzero $L\subset H_B^q$ generates an $E(V)$-submodule whose socle is entirely in degree $2q-1$. This excludes a common coefficient annihilator of a nonzero endpoint class. It supplies neither a top-dimension inequality for every $L$ nor one coefficient acting injectively on the whole endpoint. [Reconstruction](../input/upstream/work/principal-image-reconstruction-and-annihilator-tail.md), [level theorem](../input/upstream/work/critical-principal-bottom-submodules-are-level.md).
+    Generic quotient planes suffice; no every-plane hypothesis is hidden. [Source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/grassmannian-partial-rigidity-quadratic-kernel-descent.md).
+* **Annihilator reconstruction and levelness, RESULTS60,73.** At $N=3q$, the generic annihilator ideal is generated in degrees $q,q+1$. Every nonzero $L\subset H_B^q$ generates an $E(V)$-submodule whose socle is entirely in degree $2q-1$. This excludes a common coefficient annihilator of a nonzero endpoint class. It supplies neither a top-dimension inequality for every $L$ nor one coefficient acting injectively on the whole endpoint. [Reconstruction](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/principal-image-reconstruction-and-annihilator-tail.md), [level theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-principal-bottom-submodules-are-level.md).
 * **Higher-boundary descent, RESULTS61,63,65,66,71,74.** The full incoming boundary resolution is retained. With the stated earlier lower gaps and sufficient bad-quotient codimension, one obtains
     \[
     h_p(q+2p+s)\le\max\left(0,h_p(q+2p)-(q-1)\frac{s(s+1)}2\right).
@@ -32,7 +32,7 @@ Write $E_a(V)=\Lambda^aV$, $H_B=\operatorname{Ann}(B)/(B)$, and $h_p(N)$ for gen
     \[
     F_{2q}^{(q)}(\delta_0)\ge\left\lfloor\frac{p-1}{q}\right\rfloor+2,
     \]
-    where $\delta_0$ is the full lower-gap bad-locus codimension through degree $p-q-1$ at dimension $2p-q-1$, and $F$ shifts each upper entry in the canonical $q$-binomial expansion. Mere properness gives $F_{2q}^{(q)}(\delta_0)\ge\binom{3q}q$, enough only for $p\le q(\binom{3q}q-1)$. The stronger rank-$q$ extension also retains its finite degree bound $p\le q(q-2)$ and stronger cutoff. [Interface](../input/upstream/work/higher-partial-factor-first-critical-induction-interface.md), [cumulative theorem](../input/upstream/work/higher-boundary-conditional-quadratic-descent.md).
+    where $\delta_0$ is the full lower-gap bad-locus codimension through degree $p-q-1$ at dimension $2p-q-1$, and $F$ shifts each upper entry in the canonical $q$-binomial expansion. Mere properness gives $F_{2q}^{(q)}(\delta_0)\ge\binom{3q}q$, enough only for $p\le q(\binom{3q}q-1)$. The stronger rank-$q$ extension also retains its finite degree bound $p\le q(q-2)$ and stronger cutoff. [Interface](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-partial-factor-first-critical-induction-interface.md), [cumulative theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-conditional-quadratic-descent.md).
 
 RESULTS62 constrains annihilators of higher classes but permits them to exist. RESULTS67 and 72 concern selected physical-spin blocks, with the lower blocks and full fusion still absent; they do not provide an all-$q$ induction.
 
@@ -48,21 +48,21 @@ h_p(n+1)\le\max(0,h_p(n)-(q-1)),
 \]
 with stronger decrements in the stated special ranges. Thus a quadratic cumulative decrement is useful only after the unresolved first step; it cannot substitute for first-critical vanishing. At higher $p$, the bad-quotient codimension cutoff is a second independent limitation, even if endpoint multiplicities were bounded.
 
-There is a later accepted refinement at $p=q,N=3q$: for odd $q\ge5$, every nonzero endpoint class has $\rho_B\ge q+1$. Therefore the sufficient initial bound is now $h_q(3q)\le q+1$, improving the stronger target $\le q$ in RESULTS64. It remains unproved uniformly; it would settle the degree-$q$ tail, not all higher degrees. [Later source](../input/upstream/work/critical-endpoint-small-bad-line-locus-and-rank-q-plus-one.md).
+There is a later accepted refinement at $p=q,N=3q$: for odd $q\ge5$, every nonzero endpoint class has $\rho_B\ge q+1$. Therefore the sufficient initial bound is now $h_q(3q)\le q+1$, improving the stronger target $\le q$ in RESULTS64. It remains unproved uniformly; it would settle the degree-$q$ tail, not all higher degrees. [Later source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-small-bad-line-locus-and-rank-q-plus-one.md).
 
 ## Amplification limitation
 
-The accepted strong-bundle theorem assumes an actual strong form and obtains a self-dual bundle from its linear maps plus quadratic return. Its Segre pullback proves lower bounds on the corank of middle-port amplifications, including a strictly positive bound for the uniform strong family on $q+4$ variables. It therefore obstructs unrestricted matrix-amplification closure of those ports. It is not an existence mechanism for the needed next form. [Standalone proof](../input/upstream/output/strong-bundles-and-amplification.tex).
+The accepted strong-bundle theorem assumes an actual strong form and obtains a self-dual bundle from its linear maps plus quadratic return. Its Segre pullback proves lower bounds on the corank of middle-port amplifications, including a strictly positive bound for the uniform strong family on $q+4$ variables. It therefore obstructs unrestricted matrix-amplification closure of those ports. It is not an existence mechanism for the needed next form. [Standalone proof](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/strong-bundles-and-amplification.tex).
 
 Similarly, socle purity, scalar indices, and perfect pairing alone cannot force RC. RESULTS227 realizes both concentrated and deficient abstract self-dual complexes. The missing actual-principal condition is
 \[
 dM_v+M_vd=0\quad(v\in V),
 \]
-which is equivalent to $d=M_{d(1)}$. Any new rank-growth argument must retain these shared exterior coefficients. [Accepted report](../input/upstream/output/RESULTS.md).
+which is equivalent to $d=M_{d(1)}$. Any new rank-growth argument must retain these shared exterior coefficients. [Accepted report](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/RESULTS.md).
 
 ## Recommended universal opening
 
-An opening is a **rank-stratified incidence theorem for actual coefficient action on the endpoint**, extending the successful mechanism of RESULTS46 through the boundary quotient. It would avoid requiring a small endpoint dimension and could address every critical degree $p$. A subsequent archive search located the exact first-endpoint criterion already derived in [fixed endpoint coefficient ranks](../input/upstream/work/fixed-endpoint-coefficient-rank-strata.md), with [its review](../input/upstream/work/fixed-endpoint-coefficient-rank-strata-generator-gap-review.md). The derivation below is therefore a restatement of that existing reduction, not a new opening by itself; new progress requires its unresolved relative product bound or a replacement.
+An opening is a **rank-stratified incidence theorem for actual coefficient action on the endpoint**, extending the successful mechanism of RESULTS46 through the boundary quotient. It would avoid requiring a small endpoint dimension and could address every critical degree $p$. A subsequent archive search located the exact first-endpoint criterion already derived in [fixed endpoint coefficient ranks](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/fixed-endpoint-coefficient-rank-strata.md), with [its review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/fixed-endpoint-coefficient-rank-strata-generator-gap-review.md). The derivation below is therefore a restatement of that existing reduction, not a new opening by itself; new progress requires its unresolved relative product bound or a replacement.
 
 For a generic critical $B$ on $n=q+2p$ variables with its earlier lower gap, put
 \[
@@ -112,4 +112,4 @@ The current sufficient raw-corank target is $\operatorname{corank}Q_B\le q+2$. A
 \[
 xT_By=yT_Bx\qquad(x,y\in R_B).
 \]
-A bound on the dimension of this **actual principal** polar-zero radical would directly supply the initial estimate. Abstract polar-zero spaces are insufficient, and first-order vanishing is not a converse to maximality. [Slice](../input/upstream/work/endpoint-symplectic-slice-and-secant-obstruction.md), [polar criterion](../input/upstream/work/endpoint-symplectic-polar-radical-criterion.md).
+A bound on the dimension of this **actual principal** polar-zero radical would directly supply the initial estimate. Abstract polar-zero spaces are insufficient, and first-order vanishing is not a converse to maximality. [Slice](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/endpoint-symplectic-slice-and-secant-obstruction.md), [polar criterion](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/endpoint-symplectic-polar-radical-criterion.md).

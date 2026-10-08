@@ -23,11 +23,11 @@ All values are SHA-256. No frozen input, generator, certificate, or candidate wa
 | [Independent replay output](critical-pfaffian-q9-review.json) | `dd133e184afeea64f602b29108a3110cb4ddad7ee2efda9717f16b736d4e650d` |
 | [Independent certificate review](critical-pfaffian-q9-review.md) | `cf8891fef21be5b527771f49e967e89413f9f51d65bfc6b5f5480a3a5aa5e63f` |
 | [Independent assembly review](q9-first-boundary-assembly-review.md) | `436290f488177989d29749b6933cdadaa5c6bedf9cb9e7ca1a6ed34539f84952` |
-| [Rank-$q$ theorem](../input/upstream/work/principal-image-rank-q-refinement.md) | `280edfc859a159485b94388af5ecacfd4ff4bcca9bef12d09e60b97198fa3ddc` |
-| [Accepted rank-$q$ review](../input/upstream/work/principal-image-rank-q-algebraic-review.md) | `914dc5cc4df2c570c99d18806715087d6bbce844444b7b2629cee0044a8fcdd7` |
-| [Partial-factor and cone dependency](../input/upstream/work/partial-factor-rigidity-and-quantitative-kernel-descent.md) | `50fec6e16078c902543b96122e124e1c2f25d2a213188b6439fe7678d85ef7bb` |
-| [Uniform lower injection](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md) | `69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079` |
-| [Actual cone source](../input/upstream/work/first-boundary-cone-product-criterion.md) | `f0d56d22f667a864c91ff23ddce96ded13ce6dd822d10ded44151b394d48d435` |
+| [Rank-$q$ theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/principal-image-rank-q-refinement.md) | `280edfc859a159485b94388af5ecacfd4ff4bcca9bef12d09e60b97198fa3ddc` |
+| [Accepted rank-$q$ review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/principal-image-rank-q-algebraic-review.md) | `914dc5cc4df2c570c99d18806715087d6bbce844444b7b2629cee0044a8fcdd7` |
+| [Partial-factor and cone dependency](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/partial-factor-rigidity-and-quantitative-kernel-descent.md) | `50fec6e16078c902543b96122e124e1c2f25d2a213188b6439fe7678d85ef7bb` |
+| [Uniform lower injection](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md) | `69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079` |
+| [Actual cone source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/first-boundary-cone-product-criterion.md) | `f0d56d22f667a864c91ff23ddce96ded13ce6dd822d10ded44151b394d48d435` |
 | [Fixed conjecture](../input/conjectures.baseline.tex) | `774a6db44eb1d960a589e0648585a729a47371e027abebdc8806a9ba5cf36365` |
 
 The rank-$q$ result is accepted in upstream `RESULTS.md`, item 64; the density theorem is accepted in item 46. This reviewer read their complete source statements and derivations, the complete accepted rank-$q$ review, and the full actual-cone and partial-factor dependencies. Their established rank proof was not subjected to a redundant fresh proof audit; this review checks the new use and its exact quantifiers.

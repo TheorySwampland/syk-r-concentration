@@ -194,13 +194,13 @@ Under cohomology duality, this is the pairing $[\operatorname{vol}](\Psi\alpha\b
 
 ## Exchanging the old and auxiliary block
 
-The accepted [quadratic inheritance theorem](../input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25.md) has an explicit separate strong-existence premise. If strong25 exists, apply it to the already accepted strong21 pair. The four-spectator coefficient supplies a nonempty weighted-cone vanishing open for a fixed rank-24 quadratic $L_{25}=L_{21}+\omega_4$. Its intersection with the assumed strong25 open produces an actual pair satisfying
+The accepted [quadratic inheritance theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25.md) has an explicit separate strong-existence premise. If strong25 exists, apply it to the already accepted strong21 pair. The four-spectator coefficient supplies a nonempty weighted-cone vanishing open for a fixed rank-24 quadratic $L_{25}=L_{21}+\omega_4$. Its intersection with the assumed strong25 open produces an actual pair satisfying
 
 $$
 L_{25}:H_{D_{25}}^{11}\hookrightarrow H_{D_{25}}^{13}.
 $$
 
-The accepted thirteen-variable auxiliary pair $(E_{13},P_{13})$ has strong support $[5,8]$ and actual cubic isomorphism $P_{13}:H_{E_{13}}^5\to H_{E_{13}}^8$. The [actual quadratic-cubic gluing theorem](../input/upstream/work/quintic-actual-quadratic-cubic-block-gluing-and-conditional-range.md) then applies to
+The accepted thirteen-variable auxiliary pair $(E_{13},P_{13})$ has strong support $[5,8]$ and actual cubic isomorphism $P_{13}:H_{E_{13}}^5\to H_{E_{13}}^8$. The [actual quadratic-cubic gluing theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/quintic-actual-quadratic-cubic-block-gluing-and-conditional-range.md) then applies to
 
 $$
 G=D_{25}+E_{13}+L_{25}P_{13}.

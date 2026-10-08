@@ -71,7 +71,7 @@ Separate witnesses proving these opens nonempty suffice for a simultaneous tuple
 
 ## Generic map and product condition
 
-The accepted [generic injection theorem](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md) applies at equality $N=q+2p+1$ to the following four pairs on dimension fourteen:
+The accepted [generic injection theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md) applies at equality $N=q+2p+1$ to the following four pairs on dimension fourteen:
 
 $$
 \begin{array}{c|c|c}
@@ -85,7 +85,7 @@ $$
 
 Every source degree is less than its coefficient degree, as required by that theorem.
 
-The accepted [cubic concentration theorem](../input/upstream/output/cubic-concentration-all-dimensions.tex) at dimension fourteen gives
+The accepted [cubic concentration theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex) at dimension fourteen gives
 
 $$
 \ker(\Psi:\Lambda^5X\to\Lambda^8X)=\Psi\Lambda^2X.

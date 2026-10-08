@@ -25,7 +25,7 @@ The limitation is precise. Restrictions specific to principal ideals, their poss
 
 ## Provenance
 
-The imported [root-of-unity comparison](../input/upstream/work/root-unity-q-complex-primary.md) already constructs a degree-$q$ square-zero comparison differential with the required central support. Its source is the tensor fusion rule in Cibils–Solotar–Wisbauer, [Theorem 5.2](https://www.math.uni-duesseldorf.de/~wisbauer/fulltext.pdf), with primitive root of order $2q$; this theorem and its conventions were checked again in the primary paper. The comparison differential and its obstruction to ordinary exterior realization are not new results here.
+The imported [root-of-unity comparison](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/root-unity-q-complex-primary.md) already constructs a degree-$q$ square-zero comparison differential with the required central support. Its source is the tensor fusion rule in Cibils–Solotar–Wisbauer, [Theorem 5.2](https://www.math.uni-duesseldorf.de/~wisbauer/fulltext.pdf), with primitive root of order $2q$; this theorem and its conventions were checked again in the primary paper. The comparison differential and its obstruction to ordinary exterior realization are not new results here.
 
 The added step is to recognize that comparison differential as multiplication in a quantum exterior algebra, then transfer the Hilbert function of its principal right ideal to an ordinary exterior monomial ideal. The proof below includes the elementary tensor calculation, so the claimed support does not rely on an unexplained appeal to a fusion analogy.
 

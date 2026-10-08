@@ -65,7 +65,7 @@ where equality means equality of linear spans, since products of two degree-$(q-
 \[
 \dim(L L)\ge\binom{3q-2r}{2q-2r}.
 \]
-The [upstream small-product proposition](../input/upstream/work/critical-endpoint-reachable-jump-small-products.md) gives $\dim(L L)\le j+1$ at a general point of a reachable discriminant image component. If a lower annihilator with $a^2\ne0$ exists at such a general point, then
+The [upstream small-product proposition](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-reachable-jump-small-products.md) gives $\dim(L L)\le j+1$ at a general point of a reachable discriminant image component. If a lower annihilator with $a^2\ne0$ exists at such a general point, then
 \[
 j\ge\binom{3q-2r}{2q-2r}-1.
 \]

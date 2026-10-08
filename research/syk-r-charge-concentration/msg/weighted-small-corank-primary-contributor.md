@@ -270,6 +270,6 @@ The following sources were read for the stated scope. Their hashes were recorded
 | [Two-variable criterion](two-variable-auxiliary-induction-criterion.md) | `325d2cc1ba7b05693953a62ddb1780dd5ccc13bfd3af3b78bb1936d98cb5ccdb` | Incoming-aware cone and actual two-variable closure |
 | [Multivector restriction](multi-vector-restriction-and-cubic-twelve-repair.md) | `b5c0c8568a19aeba047ca8da6c5906d1d4d4f86a84db2e438c4a04fe8c399214` | Lower evaluation bound and incidence method |
 | [Weighted socle](two-variable-weighted-socle.md) | `02c31612ae1332bfa9d5b1f8d47eeb8e1fd27bf956eb6992575e5fbb687302de` | Universal polynomial method, adapted here to the narrower strong band |
-| [Adjacent primary dual radical](../input/upstream/work/adjacent-primary-dual-radical-reduction.md) | `509dedb2bd72adab26a480c656b726110927b30e92575db826028986f55a4d6f` | Prior actual Frobenius radical treatment; no imported rank conclusion |
+| [Adjacent primary dual radical](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-primary-dual-radical-reduction.md) | `509dedb2bd72adab26a480c656b726110927b30e92575db826028986f55a4d6f` | Prior actual Frobenius radical treatment; no imported rank conclusion |
 
 The new strong-socle and small-degree arguments have contributor checks only. They require fresh complete review before use as accepted results.

@@ -41,9 +41,9 @@ All digests are SHA-256. The verdict applies to these exact bytes.
 | [Independent replay output](symmetric-critical-review.json) | `1bb64d7140575f4cfaf7357e44cc7e070b171348370ac9de41d34def5b8e8d0c` |
 | [Independent certificate review](symmetric-critical-review.md) | `4638757571ad5c74704b75ab118b6bef7b7fd4785fec2c759b1c9a4e2f3d1873` |
 | [Independent proof review](symmetric-critical-proof-review.md) | `e0b676e0f25aef41d95ca02cab79365575adb5f5ff16e8350fcef7fa1f0c7082` |
-| [Accepted septic GCW23 source](../input/upstream/work/q7-critical-quartic-seven-quotient-jet-closure.md) | `b2689a2e6ffcdcfdf844ce66fe08eb26a92a369564880df443e19ec17e8742ae` |
-| [Accepted scaling review](../input/upstream/work/q7-critical-quartic-seven-quotient-jet-closure-scaling-fresh-review.md) | `693b45937b6308777bedccb9d2099309e55e1d203f05fd688847f7b530fdff03` |
-| [Accepted intersection review](../input/upstream/work/q7-critical-quartic-seven-quotient-jet-intersection-fresh-review.md) | `eb94e68d29f0cc1fe82dba66e8afcc9f4772c1c3f8452afb554cb933530c13d0` |
+| [Accepted septic GCW23 source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/q7-critical-quartic-seven-quotient-jet-closure.md) | `b2689a2e6ffcdcfdf844ce66fe08eb26a92a369564880df443e19ec17e8742ae` |
+| [Accepted scaling review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/q7-critical-quartic-seven-quotient-jet-closure-scaling-fresh-review.md) | `693b45937b6308777bedccb9d2099309e55e1d203f05fd688847f7b530fdff03` |
+| [Accepted intersection review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/q7-critical-quartic-seven-quotient-jet-intersection-fresh-review.md) | `eb94e68d29f0cc1fe82dba66e8afcc9f4772c1c3f8452afb554cb933530c13d0` |
 | [Fixed conjecture](../input/conjectures.baseline.tex) | `774a6db44eb1d960a589e0648585a729a47371e027abebdc8806a9ba5cf36365` |
 
 The accepted GCW23 source was read in full. Its precise full-space conclusion and review bindings agree with item 147 of upstream `RESULTS.md`. This imports only support in $[8,15]$ and does not assume vanishing of either endpoint. Its earlier analytic rank proof was not rerun. The independent replay source, driver, output, and report were read in full before accepting their coverage.

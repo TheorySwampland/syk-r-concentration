@@ -53,7 +53,7 @@ Set
 b=\binom Nt,\qquad a=\binom Nq,\qquad u=N-t-q.
 \]
 
-The product-density argument in the accepted [uniform proof through \(3q\)](../input/upstream/output/uniform-concentration-through-3q.tex) applies to the coefficient-injection problem \(C\wedge-:E_t\to E_{t+q}\). Its numerical parameter is
+The product-density argument in the accepted [uniform proof through \(3q\)](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/uniform-concentration-through-3q.tex) applies to the coefficient-injection problem \(C\wedge-:E_t\to E_{t+q}\). Its numerical parameter is
 
 \[
 \theta=b\left(\frac1{\binom Nu}+\frac1{\binom Nq}\right).

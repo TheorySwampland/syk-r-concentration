@@ -145,7 +145,7 @@ The centralizer of one Jordan block is $\mathbb C[J_m]\cong\mathbb C[t]/(t^m)$, 
 
 This is a boundary-algebra warning, not a realization theorem. No $M_m$ is asserted to arise as the actual boundary cohomology of the complete interval family. The transferred matrix differential also contains more information than an ordinary exterior module, so this example does not prove failure of a more structured compression scheme. The exact missing physical premise is a restriction on the modules and transferred operators that actually occur for literal band forms.
 
-The general insufficiency of module-only reasoning is already documented in the upstream [secondary module obstruction](../input/upstream/work/secondary-module-obstruction.md), which uses a related local-endomorphism argument and constructs indecomposable modules of unbounded degree spread. The two-degree family above is included to distinguish finite support width from finite indecomposable type; it is not presented as the first abstract module obstruction in this project.
+The general insufficiency of module-only reasoning is already documented in the upstream [secondary module obstruction](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/secondary-module-obstruction.md), which uses a related local-endomorphism argument and constructs indecomposable modules of unbounded degree spread. The two-degree family above is included to distinguish finite support width from finite indecomposable type; it is not presented as the first abstract module obstruction in this project.
 
 ## Frozen buffer limitation
 

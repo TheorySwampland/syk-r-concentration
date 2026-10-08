@@ -73,7 +73,7 @@ The right-wedge propagation is valid. Given a nonzero lower-offset kernel vector
 
 ## Accepted coefficient premise
 
-The unchanged [generic injection theorem](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md), SHA-256 `69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079`, and its [complete review](../input/upstream/work/exterior-product-density-generator-gap-review.md), SHA-256 `c469c0acd9b844cfc95ce716a1a350c0782898464bdab58e3973622a6a6b44be`, were read in full in the preceding audit and are reused at their checked hashes. The present applications are exactly
+The unchanged [generic injection theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md), SHA-256 `69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079`, and its [complete review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-generator-gap-review.md), SHA-256 `c469c0acd9b844cfc95ce716a1a350c0782898464bdab58e3973622a6a6b44be`, were read in full in the preceding audit and are reused at their checked hashes. The present applications are exactly
 
 $$
 (q,p)=(9,4),\quad(7,5),\quad(11,3),
@@ -82,7 +82,7 @@ $$
 
 all with $p<q$. Thus they supply nonempty full coefficient opens for the degree-four nine-form, degree-five septic, and degree-three eleven-form injections.
 
-The accepted [cubic theorem](../input/upstream/output/cubic-concentration-all-dimensions.tex), unchanged SHA-256 `b74a0f6589832ac94b31f1f9e7b2ce4aa185bd6ac56cbecff79657c819f1e47c`, has support $[8,10]$ in dimension eighteen. It gives injection in degrees one and two and precisely the source's kernel identities in degrees three, four, six, and seven. In particular, the incoming rank in degree six is $\binom{18}{3}-1=815$, so
+The accepted [cubic theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex), unchanged SHA-256 `b74a0f6589832ac94b31f1f9e7b2ce4aa185bd6ac56cbecff79657c819f1e47c`, has support $[8,10]$ in dimension eighteen. It gives injection in degrees one and two and precisely the source's kernel identities in degrees three, four, six, and seven. In particular, the incoming rank in degree six is $\binom{18}{3}-1=815$, so
 
 $$
 \operatorname{rank}\mu_\Psi|_{\Lambda^9}
@@ -96,9 +96,9 @@ The quintic premise at dimension eighteen can be bound to a specific already acc
 
 | Quintic premise | Current SHA-256 |
 | --- | --- |
-| [Strong seventeen-variable existence](../input/upstream/work/q5-restricted-C13-C17-existence.md) | `6473f7495ae9d9b681eb4bc723cb6cc75ae568eab284ed0a58e06f36edacfa4f` |
-| [Complete composition and final acceptance review](../input/upstream/work/q5-restricted-C13-C17-independent-review.md) | `f711cd40d4e5806ce0c8f7813268edf510733948de431ab5be04c275158306b4` |
-| [Root checkpoint binding the accepted theorem](../input/upstream/work/q5-C17-root-checkpoint-review.md) | `21e43a33f96e0527445c54b4e74e4762017e25b610171418376b8c8c909a27e0` |
+| [Strong seventeen-variable existence](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/q5-restricted-C13-C17-existence.md) | `6473f7495ae9d9b681eb4bc723cb6cc75ae568eab284ed0a58e06f36edacfa4f` |
+| [Complete composition and final acceptance review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/q5-restricted-C13-C17-independent-review.md) | `f711cd40d4e5806ce0c8f7813268edf510733948de431ab5be04c275158306b4` |
+| [Root checkpoint binding the accepted theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/q5-C17-root-checkpoint-review.md) | `21e43a33f96e0527445c54b4e74e4762017e25b610171418376b8c8c909a27e0` |
 
 The accepted strong form has support $[7,10]$. Adding one free spectator gives support $[7,11]$ on dimension eighteen, precisely its closed quintic window. Rank openness gives the full generic coefficient open. This directly supplies the needed quintic GCW specialization without a new quintic rank calculation. Its degree-four injection, degree-six kernel $\rho X$, and dual surjection $\rho:\Lambda^9X\twoheadrightarrow\Lambda^{14}X$ follow exactly as stated. The historical certificate hashes are not silently replaced by the current status-edited source hash; the complete review and checkpoint explicitly explain that distinction.
 

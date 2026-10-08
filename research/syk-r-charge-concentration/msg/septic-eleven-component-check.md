@@ -4,7 +4,7 @@ Date: 2026-10-06. Author: Lacia (`conormal_counterexample`). This is the request
 
 ## Old premise and string
 
-The accepted [depth inheritance theorem](../input/upstream/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md), Section 3, applies from a strong depth-two septic on dimension fifteen to an independently strong target on dimension seventeen. Here $d=1$, $h=2$, and
+The accepted [depth inheritance theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md), Section 3, applies from a strong depth-two septic on dimension fifteen to an independently strong target on dimension seventeen. Here $d=1$, $h=2$, and
 \[
 d+2h=5\le6=q-1.
 \]

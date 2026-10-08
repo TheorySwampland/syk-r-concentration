@@ -182,7 +182,7 @@ satisfies (2) at the desired parameter $a$. This proves the converse.
 
 At $j=n-1$, one can take the explicit one-dimensional space $K=\mathbb C\Delta_n^r$: its gauged raising parameter is zero. The construction (8)--(12) supplies the intermediate exceptional values as well.
 
-The only imported facts used in this realization are the regular integer Dunkl pairing and the exact transpose/product rule from [contravariant ideal descent](../input/upstream/work/adjacent-laughlin-contravariant-ideal-descent.md), Sections 2--5. The proof of (11) is elementary: setting $x_k=\cdots=x_n=0$ kills every summand, and the kernel of that specialization on $R_n$ is precisely $(e_k,\ldots,e_n)$.
+The only imported facts used in this realization are the regular integer Dunkl pairing and the exact transpose/product rule from [contravariant ideal descent](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-contravariant-ideal-descent.md), Sections 2--5. The proof of (11) is elementary: setting $x_k=\cdots=x_n=0$ kills every summand, and the kernel of that specialization on $R_n$ is precisely $(e_k,\ldots,e_n)$.
 
 ## Injectivity of the rational operator itself
 

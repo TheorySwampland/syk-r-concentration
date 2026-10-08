@@ -10,8 +10,8 @@ The reviewer did not contribute to the derivation. An initial analytic check of 
 
 The geometric input and its complete review were read with their actual quantifiers:
 
-* [Lower-gap bad-locus shadow codimension growth](../input/upstream/work/lower-gap-bad-locus-shadow-codimension-growth.md), SHA-256 `c243f84dd5e8979951effe92006a4ea5a318dcc56e2f11e325f1bc35f4424483`.
-* [Independent shadow review](../input/upstream/work/lower-gap-shadow-codimension-growth-independent-review.md), SHA-256 `f404a57a7173088c83a1dc2a4b63d7581f4d0bdae272d92efa41449a30d49374`.
+* [Lower-gap bad-locus shadow codimension growth](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/lower-gap-bad-locus-shadow-codimension-growth.md), SHA-256 `c243f84dd5e8979951effe92006a4ea5a318dcc56e2f11e325f1bc35f4424483`.
+* [Independent shadow review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/lower-gap-shadow-codimension-growth-independent-review.md), SHA-256 `f404a57a7173088c83a1dc2a4b63d7581f4d0bdae272d92efa41449a30d49374`.
 
 The [accepted Veronese bridge](../work/veronese-bridge.md), SHA-256 `4163ed0c0591260bd93ad0057318ea1dd0b35c13fb5a24c6724efeb13d266a9c`, and its [complete review](veronese-review.md), SHA-256 `e464d4785ad3ef6ac5f63a0428327d24aa198f6279077c7fa169995ebee85139`, supply the representation-theoretic translation. The fixed conjecture's all-dimensional equivalence was checked directly. The accepted finite-dimensional coverage was read from [RESULT](../output/RESULT.md). No certificate, rank experiment, parameter scan, or plethysm computation was replayed.
 

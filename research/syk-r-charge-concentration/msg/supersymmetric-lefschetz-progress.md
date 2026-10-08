@@ -308,7 +308,7 @@ $$
 
 to be an isomorphism. Its Frobenius bilinear form on $H_C^p$ has symmetry $(-1)^p$. Therefore an odd-dimensional odd-degree group below the center obstructs this property for every quadratic. This is the same paired-parity principle retained in the accepted [even-auxiliary review](even-auxiliary-induction-review.md).
 
-There are generic ordinary examples, including infinitely many dimensions. The accepted [all-dimensional cubic theorem](../input/upstream/output/cubic-concentration-all-dimensions.tex), with its [final accepted transcription](../input/upstream/work/cubic-all-dimensions-tex-final-status-addendum.md), gives
+There are generic ordinary examples, including infinitely many dimensions. The accepted [all-dimensional cubic theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex), with its [final accepted transcription](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/cubic-all-dimensions-tex-final-status-addendum.md), gives
 
 $$
 P_{H_C}(t)=3^{m-1}t^{m-1}(1+t)^2

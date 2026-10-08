@@ -12,9 +12,9 @@ These statements exclude specified constructions, not generic RC. In particular,
 
 The required [entry](../ENTRY.md), [input instruction](../input/README.md), fixed conjecture, and relevant entries in the [side-route index](../work/side-route-index.md) were read before the analysis. The decisive prior sources are:
 
-* [Cartan model](../input/upstream/work/algebraic-models.md): exact cubic Casimir identity and Cartan wedge cohomology.
-* [Invariant-model follow-up](../input/upstream/work/algebraic-models-followups.md), Sections 1 and 4: harmonic highest-weight band for every invariant odd form, and the complete higher Clifford positive-operator identity.
-* [Higher-primitive source audit](../input/upstream/work/higher-primitive-sources.md): primitive Clifford theorem, distinction from higher BRST cohomology, selected-isotypic freeness, and the additional quintic operator whose square need not vanish.
+* [Cartan model](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/algebraic-models.md): exact cubic Casimir identity and Cartan wedge cohomology.
+* [Invariant-model follow-up](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/algebraic-models-followups.md), Sections 1 and 4: harmonic highest-weight band for every invariant odd form, and the complete higher Clifford positive-operator identity.
+* [Higher-primitive source audit](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-primitive-sources.md): primitive Clifford theorem, distinction from higher BRST cohomology, selected-isotypic freeness, and the additional quintic operator whose square need not vanish.
 * [Hamiltonian route](hamiltonian-gap-route.md): the archive comparison and the exclusions on charge-scalar Hamiltonians and vanishing relative scalar approximation.
 * [Three-component Jacobi obstruction](graded-jacobi-check.md): the separate failure of the direct higher-degree analogue of the cubic exterior Lie grading.
 

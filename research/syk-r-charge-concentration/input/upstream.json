@@ -4,10 +4,22 @@
   "commit": "5a646ba5413b1417475c5390c95d6214da2c4bbd",
   "path": "research-runs/rc-universal-goal-20260929",
   "tree": "b056b074e771b7dff4891297d376ca220de6fa7d",
-  "file_count": 1720,
-  "bytes": 38314059,
   "renamed_paths": {
     "AGENTS.md": "AGENTS.source.md"
   },
-  "content": "All tracked files from the source unit; file contents unchanged. AGENTS.md is retained as source material under AGENTS.source.md."
+  "content": "Evidence is cited directly at the fixed upstream commit. The former complete local snapshot has been removed except for two unchanged Markdown inputs required by frozen executable hash bindings.",
+  "file_count_at_import": 1720,
+  "bytes_at_import": 38314059,
+  "local_retained_paths": [
+    "work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25-fresh-review.md",
+    "work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25.md"
+  ],
+  "local_retained_bytes": 26914,
+  "verification": {
+    "date": "2026-10-08",
+    "upstream_blob_count": 1720,
+    "all_local_git_blob_ids_matched": true,
+    "tree_response_truncated": false,
+    "record": "../work/evidence-cleanup-20261008/deletion-manifest.json"
+  }
 }

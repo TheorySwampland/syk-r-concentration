@@ -21,7 +21,7 @@ obtained by dualizing the first transvectant
 
 Its cokernel is $\mathcal O_{\mathbb P^b}(a)$ and its kernel has rank $b-1$. With the paper's binary duality conventions, the theorem identifies the complexes $\operatorname{Sym}^{b-1}(\varphi)$ and $\bigwedge^{b-1}(\varphi^\vee(-1))$, including their differentials. The general theorem assumes constant rank and a line-bundle cokernel; it does not establish those hypotheses for another matrix.
 
-The paper's actual power-pullback theorem, Theorem 1.4, already supplies the accepted [double-cluster restriction](../input/upstream/work/adjacent-laughlin-double-cluster-injectivity.md). That application does not identify the full Laughlin shuffle with the first-transvectant complex.
+The paper's actual power-pullback theorem, Theorem 1.4, already supplies the accepted [double-cluster restriction](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-double-cluster-injectivity.md). That application does not identify the full Laughlin shuffle with the first-transvectant complex.
 
 ## Universal Veronese comparison
 
@@ -41,7 +41,7 @@ There is also a separate detection issue. Evaluation on a binary space kills eve
 
 ## Exponent beyond three
 
-The actual exponent-three argument uses the square-zero identity in [the archived Sekiguchi source, §2](../input/upstream/work/adjacent-laughlin-sekiguchi-identity.md), followed by the [contravariant ideal descent](../input/upstream/work/adjacent-laughlin-contravariant-ideal-descent.md). Its local algebra is commutative:
+The actual exponent-three argument uses the square-zero identity in [the archived Sekiguchi source, §2](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-sekiguchi-identity.md), followed by the [contravariant ideal descent](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-contravariant-ideal-descent.md). Its local algebra is commutative:
 
 \[
 R=\mathbb C[x_1,\ldots,x_p,\epsilon_1,\ldots,\epsilon_p]/(\epsilon_1^2,\ldots,\epsilon_p^2).

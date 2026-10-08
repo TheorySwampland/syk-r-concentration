@@ -8,7 +8,7 @@ Date: 2026-10-07. Scope: the cubic positive construction only. This audit uses t
 
 Let $\ell(C)$ be the least dimension of a linear subspace whose exterior ideal contains $C$. The accepted [quotient bound](positive-coefficient-family.md) gives $b(C)\le\ell(C)$. Cubic cohomology has the duality $H_C^p\cong(H_C^{N-p})^*$ up to volume choice. Thus $b(C)\ge r$ is equivalent to support in $[r,N-r]$.
 
-The [accepted cubic proof](../input/upstream/output/cubic-concentration-all-dimensions.tex) supplies the strong loci $S_n$, the loop loci $L_n$, the edge loci $E_{n,l}$, and finite compatible fusion. A strong cubic in dimension $n=2m+1\equiv3\pmod4$ has $b(C)=m$. Compatibility is an open existence condition in the relevant strong parameter spaces.
+The [accepted cubic proof](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex) supplies the strong loci $S_n$, the loop loci $L_n$, the edge loci $E_{n,l}$, and finite compatible fusion. A strong cubic in dimension $n=2m+1\equiv3\pmod4$ has $b(C)=m$. Compatibility is an open existence condition in the relevant strong parameter spaces.
 
 ## Zero quotient in dimension seven and eleven
 
@@ -71,7 +71,7 @@ The following conditions are nonempty open subsets of $X$.
 * $A\in L_{11}$: the eleven loop is accepted, and the $A$ factor is unrestricted.
 * $(D,A)\in E_{7,11}$: the nonempty open $E_{7,11}$ meets the nonempty open $L_7\times S_{11}$ in the irreducible product; every such pair has a preimage in $X$.
 * $B(D,\omega)\in L_{15}$: apply the accepted self-fusion closure to a self-compatible $D$. Its nonzero fusion parameter can be absorbed into $\omega$.
-* $(A,B(D,\omega))\in E_{11,15}$: this restriction has an actual certificate. Section 1 of [actual eleven/fifteen compatibility](../input/upstream/work/mixed-11-15-compatibility.md) identifies the fifteen-dimensional input as the accepted $G_2$ double at fusion parameter one. Section 5 states explicitly that the physical exterior forms are fixed and the perturbation varies the outer coupling. The [final independent review](../input/upstream/work/mixed-11-15-certificate-final-independent-review.md) accepts compatibility for that fixed eleven-dimensional form and fixed canonical double.
+* $(A,B(D,\omega))\in E_{11,15}$: this restriction has an actual certificate. Section 1 of [actual eleven/fifteen compatibility](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/mixed-11-15-compatibility.md) identifies the fifteen-dimensional input as the accepted $G_2$ double at fusion parameter one. Section 5 states explicitly that the physical exterior forms are fixed and the perturbation varies the outer coupling. The [final independent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/mixed-11-15-certificate-final-independent-review.md) accepts compatibility for that fixed eleven-dimensional form and fixed canonical double.
 
 The finite intersection is nonempty. This gives coherent seeds of dimension $7,11,15$, with all three loops and the two edges $7/11$ and $11/15$, while retaining ideal dimensions $3,5,7$. No $7/15$ edge is required.
 

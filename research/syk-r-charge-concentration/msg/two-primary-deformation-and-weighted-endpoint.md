@@ -346,7 +346,7 @@ The unit entry, input guide, pause checkpoint, exact two-variable criterion, acc
 | --- | --- | --- |
 | [Multivector restriction and cubic repair](multi-vector-restriction-and-cubic-twelve-repair.md) | `b5c0c8568a19aeba047ca8da6c5906d1d4d4f86a84db2e438c4a04fe8c399214` | Restriction identity, coefficient-evaluation bound, accepted strong-eleven premise |
 | [Exact two-variable criterion](two-variable-auxiliary-induction-criterion.md) | `325d2cc1ba7b05693953a62ddb1780dd5ccc13bfd3af3b78bb1936d98cb5ccdb` | Actual coefficient stack, support equivalence, common coefficient open |
-| [Strong hyperplane audit](../input/upstream/work/strong-hyperplane-jordan-audit.md) | `ce559bbf8071972b54e7c737c8dbae1c192ec6d36e3c7e0a132fc01f3c8b7f73` | Cone support and endpoint isomorphism in (26) |
+| [Strong hyperplane audit](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/strong-hyperplane-jordan-audit.md) | `ce559bbf8071972b54e7c737c8dbae1c192ec6d36e3c7e0a132fc01f3c8b7f73` | Cone support and endpoint isomorphism in (26) |
 | [Deferred handoff](two-primary-resumption-handoff.md) | `cf1d927e7d15d13704f9097799e2224b5d8ee10c61c92f7ff9a8cd713aede694` | Question to investigate only; no premise |
 
 Contributor `/root/primary_deformation/weighted_pencil` independently checked the weighted cone identifications, incidence criterion, and parity gate while exploring possible improvements to the coefficient bound. That collaboration is not a fresh whole-source review. Any separate sharper weighted-socle proposal is outside this theorem and cannot replace (22) without its own proof and review. All new conclusions in this file remain unaccepted pending a fresh complete review.

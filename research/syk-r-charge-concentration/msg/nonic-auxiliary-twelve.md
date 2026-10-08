@@ -75,7 +75,7 @@ Separate nonemptiness proofs for these four opens imply a nonempty simultaneous 
 
 ## Available coefficient map
 
-The accepted [generic injection theorem](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md) states that a generic odd $q$-form acts injectively in degree $p<q$ when $N\ge q+2p+1$. At dimension twelve it supplies each of
+The accepted [generic injection theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md) states that a generic odd $q$-form acts injectively in degree $p<q$ when $N\ge q+2p+1$. At dimension twelve it supplies each of
 
 $$
 \tau:X\hookrightarrow\Lambda^{10}X,
@@ -87,7 +87,7 @@ $$
 
 The parameters are respectively $(q,p)=(9,1),(7,2),(5,3)$, all at equality in the dimension bound. These are separate existence statements, to be combined through open intersection when needed.
 
-The accepted [cubic GCW theorem](../input/upstream/output/cubic-concentration-all-dimensions.tex) gives a cubic $\Psi$ on $X$ whose cohomology lies in degrees $5,6,7$. In particular,
+The accepted [cubic GCW theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex) gives a cubic $\Psi$ on $X$ whose cohomology lies in degrees $5,6,7$. In particular,
 
 $$
 \ker(\Psi:\Lambda^4X\to\Lambda^7X)=\Psi X,

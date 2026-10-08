@@ -1,6 +1,6 @@
 # Type obstruction for a symplectic cone
 
-This note independently derives the residual kernel and a type obstruction for the special family below. The upstream [symplectic Schur note](../input/upstream/work/strongodd-symplectic-schur.md) and [its independent review](../input/upstream/work/strongodd-symplectic-schur-independent-review.md) were read for conventions and comparison. Their dimensions differ from the present setup; their numerical certificates were not replayed. No accepted file was changed.
+This note independently derives the residual kernel and a type obstruction for the special family below. The upstream [symplectic Schur note](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/strongodd-symplectic-schur.md) and [its independent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/strongodd-symplectic-schur-independent-review.md) were read for conventions and comparison. Their dimensions differ from the present setup; their numerical certificates were not replayed. No accepted file was changed.
 
 ## Setup
 

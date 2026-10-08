@@ -18,7 +18,7 @@ The question is whether some degree-$d$ element $G$, without a factorization req
 
 Both dimensions are $b=\binom{3d-1}{d-1}$. With independent coefficients $g_U$, its matrix has entry $g_{T\setminus S}$ when $S\subset T$, and zero otherwise; $S$ runs over all $k$-subsets and $T$ over the ballot top faces. Every top face contains $n$.
 
-The initial-algebra reduction and its limited implication for the parent problem remain those of [the supplied source](../input/upstream/work/gaudin-mixed-pencil.md). This handoff does not enlarge the accepted RC range.
+The initial-algebra reduction and its limited implication for the parent problem remain those of [the supplied source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/gaudin-mixed-pencil.md). This handoff does not enlarge the accepted RC range.
 
 ## Parity obstruction
 
@@ -119,7 +119,7 @@ Raicu–Sam–Weyman–Yang, *Powers of binary forms and derived Hermite recipro
 \operatorname{Sym}^{aj}(\operatorname{Sym}^{b_0}U),
 \]
 
-is injective for $j\le b_0$, and surjective for $j\ge b_0$. In particular, the square locus has no equations in degrees at most $b_0$. The theorem concerns the full linear series; it does not specify our ballot selection. The statement was checked in both versions. This same external input already appears in the [archived double-cluster proof](../input/upstream/work/adjacent-laughlin-double-cluster-injectivity.md); its application to the present selected-node question must still be justified separately.
+is injective for $j\le b_0$, and surjective for $j\ge b_0$. In particular, the square locus has no equations in degrees at most $b_0$. The theorem concerns the full linear series; it does not specify our ballot selection. The statement was checked in both versions. This same external input already appears in the [archived double-cluster proof](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-double-cluster-injectivity.md); its application to the present selected-node question must still be justified separately.
 
 The following full-family spanning consequence is a direct deduction. Every row $C$ omits $n$, so retain $m=3d-2$ nodes. In the space of binary degree-$2d-2$ forms $F$, the degree-$d$ polynomial functions
 

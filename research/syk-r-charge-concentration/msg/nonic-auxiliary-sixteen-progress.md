@@ -77,7 +77,7 @@ It suffices to prove that the four opens are separately nonempty; their finite i
 
 ## Accepted coefficient facts
 
-The accepted [generic injection theorem](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md) supplies
+The accepted [generic injection theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md) supplies
 
 $$
 \tau:\Lambda^3X\hookrightarrow\Lambda^{12}X,
@@ -117,7 +117,7 @@ $$
 \rho:\Lambda^9X\twoheadrightarrow\Lambda^{14}X.
 $$
 
-This quintic case is included in the accepted [coverage record](../input/upstream/output/RESULTS.md). It also follows directly from the accepted [alphabet and first-gap theorem](../input/upstream/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md): for $q=5$, the inverse-four-form seed at dimension nine and adjacent seed at dimension thirteen already constitute the entire required alphabet, as its Section 6 states, yielding GCW at $3q+1=16$. The last displayed surjection is dual to the degree-two injection.
+This quintic case is included in the accepted [coverage record](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/RESULTS.md). It also follows directly from the accepted [alphabet and first-gap theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md): for $q=5$, the inverse-four-form seed at dimension nine and adjacent seed at dimension thirteen already constitute the entire required alphabet, as its Section 6 states, yielding GCW at $3q+1=16$. The last displayed surjection is dual to the degree-two injection.
 
 ## Length one and length two
 

@@ -12,7 +12,7 @@ Work over $\mathbb C$. Let $q\ge3$ be odd, $\dim V=3q$, $E_i=\Lambda^iV$, and $W
 K=\operatorname{Ann}^q(B),\qquad U=W/K.
 \]
 
-The accepted [critical operator theorem](../input/upstream/work/critical-endpoint-commuting-kernel-operators.md) supplies the actual identities
+The accepted [critical operator theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-commuting-kernel-operators.md) supplies the actual identities
 
 \[
 K^2=0,\qquad BS_\beta[x]=\beta x,\qquad S_B=1
@@ -125,7 +125,7 @@ For any $y$ in the latter intersection, (8) still holds, so $Vy=0$ and $y=0$. Th
 
 ## Actual divisibility failure
 
-Use the already reviewed [nilpotent cubic](../input/upstream/work/critical-endpoint-actual-nilpotent-operator-counterexample.md) and its [lower-regularity verification](kernel-leaf-regularity-test.md):
+Use the already reviewed [nilpotent cubic](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-actual-nilpotent-operator-counterexample.md) and its [lower-regularity verification](kernel-leaf-regularity-test.md):
 
 \[
 \begin{aligned}

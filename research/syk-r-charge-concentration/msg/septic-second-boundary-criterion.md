@@ -17,7 +17,7 @@ The septic GCW25 input is imported and accepted, while GCW24 is the new [symmetr
 
 ## Cone theorem
 
-The accepted [top-domain rank-$q$ source](../input/upstream/work/higher-boundary-top-domain-rank-q-candidate.md), with its [source-bound review](../input/upstream/work/higher-boundary-top-domain-rank-q-compressed-review.md), uses
+The accepted [top-domain rank-$q$ source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-top-domain-rank-q-candidate.md), with its [source-bound review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-top-domain-rank-q-compressed-review.md), uses
 
 $$
 t=q-1,\qquad r=p-1,\qquad m=\lfloor r/q\rfloor.

@@ -19,8 +19,8 @@ The reviewed main source is [nonic-second-boundary.md](nonic-second-boundary.md)
 | [Second-boundary criterion](septic-second-boundary-criterion.md) | `9ad8d28088318610dde4d3c68e65ffe84f21cde766808f26ba08fce34d4a478b` |
 | [Complete criterion review](septic-second-boundary-criterion-review.md) | `8434cff32d4bf8fd610349c03b65af3840618e25b52925e095dca3b339d85f07` |
 | [Preceding nonic concentration review](q9-first-boundary-review.md) | `d877c2ea815adf128a5901a4e943448dac128af2bd91f7bf9b68138797358cd4` |
-| [Accepted higher-boundary rank-$q$ source](../input/upstream/work/higher-boundary-top-domain-rank-q-candidate.md) | `3a19f79c34c02aa4d83f07d1a4d9872afb974917eb64e2d3c9adcbdd68ce07e5` |
-| [Source-bound rank-$q$ review](../input/upstream/work/higher-boundary-top-domain-rank-q-compressed-review.md) | `a0b7cf2edcd315d43c6cb99b60080f4ac66529af5e14316e5d4d04162de7656e` |
+| [Accepted higher-boundary rank-$q$ source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-top-domain-rank-q-candidate.md) | `3a19f79c34c02aa4d83f07d1a4d9872afb974917eb64e2d3c9adcbdd68ce07e5` |
+| [Source-bound rank-$q$ review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-top-domain-rank-q-compressed-review.md) | `a0b7cf2edcd315d43c6cb99b60080f4ac66529af5e14316e5d4d04162de7656e` |
 
 The complete generator, independent replay implementation and driver, replay output and report, determinant proof, criterion, and accepted rank-$q$ source were read. The preceding nonic assembly and its review, the criterion review, and the rank-$q$ source-bound review were already read completely during this review sequence; their frozen bindings were checked again. The accepted old certificates were not replayed. The fixed baseline conjecture and its generic quantifier were checked directly.
 

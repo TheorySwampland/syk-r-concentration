@@ -11,11 +11,10 @@
 /msg/strong-septic27-sl2-candidate-artifact/spin-*-image-Gram.u32le
 /msg/strong-septic27-sl2-candidate-artifact/spin-*-source-mask.u32le
 
-# Preserve the fixed binary coefficient input as well as its text representation.
-!/msg/strong-septic27-sl2-candidate-artifact/coefficient.u32le
+# Retain the exact coefficient text; its binary encoding is regenerable.
 !/msg/strong-septic27-sl2-candidate-artifact/coefficient.txt
 
-# Rebuildable native artifacts; source, historical build identity and logs remain.
+# Rebuildable native artifacts; source and historical build identity remain.
 /work/strong-quintic25-sl2-degree-ten-build/generator
 /work/strong-septic27-sl2-candidate-build/generator
 /work/strong-septic27-sl2-degree-ten-build/generator
@@ -26,3 +25,47 @@
 /work/strong-septic27-sl2-degree-ten-independent-arithmetic-test*/scalar
 /work/strong-septic27-sl2-degree-ten-independent-arithmetic-test*/sanitizer
 /work/strong-septic27-sl2-degree-ten-independent-arithmetic-test*/sanitizer.dSYM/
+
+# Upstream evidence is cited at its fixed commit; retain only frozen runner inputs.
+/input/upstream/**
+!/input/upstream/work/
+!/input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25-fresh-review.md
+!/input/upstream/work/quintic-quadratic-lefschetz-inheritance-and-dimensions24-25.md
+
+# Generated JSON arrays and logs removed after their archival metadata was recorded.
+/msg/**/*.log
+/work/**/*.log
+/msg/*.jsonl
+/msg/conormal-small-probe.json
+/msg/critical-pfaffian-q9-certificate.json
+/msg/critical-pfaffian-septic-certificate.json
+/msg/cubic-septic-product-eighteen.json
+/msg/cubic-septic-product-sixteen.json
+/msg/higher-critical-q7-certificate.json
+/msg/local-band-diagnostic-q3-N10-p3.json
+/msg/local-band-diagnostic-q5-N16-p5.json
+/msg/nonic-auxiliary-ten.json
+/msg/nonic-symmetric-q9-certificate.json
+/msg/septic-auxiliary13-torus.json
+/msg/septic-auxiliary15-torus.json
+/msg/septic-eleven-auxiliary-extension-independent.json
+/msg/septic-eleven-auxiliary-extension.json
+/msg/septic-fifteen-auxiliary-review.json
+/msg/septic-strong17-review.json
+/msg/septic-strong17-torus.json
+/msg/septic-third-critical-certificate.json
+/msg/septic-thirteen-opposite-weight-schur-diagnostic.json
+/msg/septic-thirteen-schur-repair-review.json
+/msg/septic-thirteen-zero-block-diagnostic.json
+/msg/septic-thirteen-zero-block-independent.json
+/msg/strong-quintic25-sl2-character-count.json
+/msg/strong-quintic25-sl2-degree-five-certificate.json
+/msg/strong-quintic25-sl2-degree-five-independent.json
+/msg/strong-quintic25-sl2-degree-ten-audit-artifact-v2/independent-result.json
+/msg/strong-quintic25-sl2-product-certificate.json
+/msg/strong-quintic25-sl2-product-independent.json
+/msg/strong-septic27-sl2-candidate-artifact/coefficient.u32le
+/msg/symmetric-critical-q7-certificate.json
+/msg/strong-quintic25-sl2-degree-ten-artifact/spin-*.json
+/msg/strong-quintic25-sl2-degree-ten-audit-artifact*/spin-*.json
+/msg/strong-septic27-sl2-degree-ten-artifact/spin-*.json

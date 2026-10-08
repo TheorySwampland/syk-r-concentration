@@ -21,8 +21,8 @@ Every dependency main and complete review below had been read in full in this re
 | --- | --- |
 | [Uniform quadratic-model reduction](odd-q-quadratic-model-reduction.md) | 28eb6b1a38edaa731a6d394b750092c52808e871c9893530442a2eb29a1852ef |
 | [Complete model review](odd-q-quadratic-model-reduction-review.md) | 52778100885d8d80b34d4eb13d9c086377908e3d1355f190b2e57be1a6a7f7c0 |
-| [Actual generic injection theorem](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md) | 69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079 |
-| [Complete injection review](../input/upstream/work/exterior-product-density-compressed-independent-review.md) | 1910472578f594369c81da1a3ac3a58092cbe663acc215e50058ceee8b00a58b |
+| [Actual generic injection theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md) | 69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079 |
+| [Complete injection review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-compressed-independent-review.md) | 1910472578f594369c81da1a3ac3a58092cbe663acc215e50058ceee8b00a58b |
 
 The first pair supplies exact support equality and positivity of every required string type, conditional on an actual strong full-depth seed. The second pair supplies generic injection below the coefficient degree, with its stated dimension cutoff. Their accepted transitive premises are imported through the complete reviews. No later rank certificate, concentration assembly, or earlier block-closure supplement is needed as an additional premise.
 

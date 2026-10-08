@@ -26,7 +26,7 @@ $$
 
 The tensor $\omega$ has zero radical: if $x\ne0$, choose a nonzero coefficient on a $q$-set and split its $2q$-element complement into two $q$-sets. Pairing with the corresponding two monomials gives a nonzero value of $\omega$.
 
-Let $B$ lie in the globally maximal endpoint-rank open and write $K=K_B$, $k=\dim K$. The accepted [commuting-kernel source](../input/upstream/work/critical-endpoint-commuting-kernel-operators.md) proves the following facts for contractions of any fixed alternating three-form with zero radical, with literal exterior multiplication supplying the displayed interpretation here:
+Let $B$ lie in the globally maximal endpoint-rank open and write $K=K_B$, $k=\dim K$. The accepted [commuting-kernel source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-commuting-kernel-operators.md) proves the following facts for contractions of any fixed alternating three-form with zero radical, with literal exterior multiplication supplying the displayed interpretation here:
 
 * $K^2=0$ in $\Lambda^{2q}V$.
 * The quotient $U=W/K$ is symplectic under $A_B$.

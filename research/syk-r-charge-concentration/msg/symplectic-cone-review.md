@@ -11,7 +11,7 @@ All three new sources below were read completely, including the independent prim
 | [Complete main source](symplectic-cone-progress.md) | `66e03c10073a1c12482176b2d6d828aea112037b370993baedca57b75c448678` |
 | [Independent type derivation](symplectic-type-probe.md) | `3c62bab4f53e88d79314a5aa361b8d9586f9e8bba1a3a7ed63acc49d6dc4841f` |
 | [Independent primitive-block proof](../work/symplectic-two-volume-rank.md) | `b0745d98dd58d912a55ba51d4e4fce25419894d6baac8fcabf0cce445ab9a307` |
-| [Accepted cubic theorem](../input/upstream/output/cubic-concentration-all-dimensions.tex) | `b74a0f6589832ac94b31f1f9e7b2ce4aa185bd6ac56cbecff79657c819f1e47c` |
+| [Accepted cubic theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex) | `b74a0f6589832ac94b31f1f9e7b2ce4aa185bd6ac56cbecff79657c819f1e47c` |
 
 The strong-locus statement in the accepted cubic theorem was inspected for the final $q=3$ deduction. Its old finite certificates are accepted dependencies and were not replayed. The fixed baseline definitions of the closed window, zero-index endpoint, and genericity remain the scope standard.
 

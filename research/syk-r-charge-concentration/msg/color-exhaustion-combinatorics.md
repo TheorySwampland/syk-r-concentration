@@ -6,7 +6,7 @@ Date: 2026-10-06. Lacia read the unit entry, input guide, and fixed conjecture i
 
 Let $q\geq3$, $n=3q$, and let $G$ have the $q$-subsets of $[n]$ as vertices. Two vertices $A,B$ are adjacent when they are disjoint; the edge color is $[n]\setminus(A\cup B)$. Exhausting a color means deleting the endpoints of every currently surviving edge of that color. An exhausted color never acquires a new edge, because vertices are only deleted.
 
-For the Pfaffian application $q$ is odd. The graph assertions below also hold for even $q$. The sufficient unique-monomial certificate is established in the [upstream color-exhaustion note](../input/upstream/work/endpoint-pfaffian-greedy-color-certificate.md). Its proof also allows an arbitrary matching in a final induced graph with at most one edge of each color: the selected tail colors determine their edges uniquely.
+For the Pfaffian application $q$ is odd. The graph assertions below also hold for even $q$. The sufficient unique-monomial certificate is established in the [upstream color-exhaustion note](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/endpoint-pfaffian-greedy-color-certificate.md). Its proof also allows an arbitrary matching in a final induced graph with at most one edge of each color: the selected tail colors determine their edges uniquely.
 
 ## Coordinate-star prefix
 

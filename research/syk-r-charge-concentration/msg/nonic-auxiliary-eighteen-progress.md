@@ -91,7 +91,7 @@ We prove these four opens separately nonempty and then intersect them. The speci
 
 ## Accepted coefficient fact
 
-The accepted [uniform generic injection theorem](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md) supplies nonempty opens of forms satisfying
+The accepted [uniform generic injection theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md) supplies nonempty opens of forms satisfying
 
 $$
 \tau:\Lambda^4X\hookrightarrow\Lambda^{13}X,
@@ -137,7 +137,7 @@ $$
 \rho:\Lambda^9X\twoheadrightarrow\Lambda^{14}X.
 $$
 
-The last map is dual to the first. This quintic case lies inside the independently accepted full range $5\le N\le37$ in the frozen [coverage record](../input/upstream/output/RESULTS.md). No new quintic premise is introduced.
+The last map is dual to the first. This quintic case lies inside the independently accepted full range $5\le N\le37$ in the frozen [coverage record](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/RESULTS.md). No new quintic premise is introduced.
 
 ## Length one and length two
 

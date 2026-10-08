@@ -155,7 +155,7 @@ These are exactly the hardest length-four maps in the nonic ten-, twelve-, and f
 
 ## Available exterior injection
 
-The accepted [generic injection theorem](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md) supplies a nonempty coefficient open for
+The accepted [generic injection theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md) supplies a nonempty coefficient open for
 
 $$
 \eta\wedge-:\Lambda^pX\hookrightarrow\Lambda^{p+q}X
@@ -173,7 +173,7 @@ Every application below is at equality in that dimension bound:
 
 These are actual exterior coefficient opens. Each is used only at its stated fixed parameter.
 
-We also use the accepted [all-dimensional cubic theorem](../input/upstream/output/cubic-concentration-all-dimensions.tex). On dimensions $10,12,14$, respectively, it supplies the kernel identities
+We also use the accepted [all-dimensional cubic theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex). On dimensions $10,12,14$, respectively, it supplies the kernel identities
 
 $$
 \begin{aligned}

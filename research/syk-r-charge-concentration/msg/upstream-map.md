@@ -1,6 +1,6 @@
 # Upstream mechanism map
 
-Date: 2026-10-06. Prepared for the current exploration from the immutable input snapshot. This is a strategic synthesis, not a new proof or an independent re-audit of accepted mathematics. The root `ENTRY.md`, input README, complete conjecture statement, current RESULTS summary, and pause checkpoint were read. Selected proof sources were read to make the distinctions below precise. Historical status lines inside frozen proof sources can precede their acceptance; the authoritative acceptance map is [RESULTS](../input/upstream/output/RESULTS.md).
+Date: 2026-10-06. Prepared for the current exploration from the immutable input snapshot. This is a strategic synthesis, not a new proof or an independent re-audit of accepted mathematics. The root `ENTRY.md`, input README, complete conjecture statement, current RESULTS summary, and pause checkpoint were read. Selected proof sources were read to make the distinctions below precise. Historical status lines inside frozen proof sources can precede their acceptance; the authoritative acceptance map is [RESULTS](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/RESULTS.md).
 
 ## Exact objective and accepted boundary
 
@@ -49,7 +49,7 @@ with every loop, neighboring compatibility, and finite compatible-family closure
 
 This is the most direct existing route to the complete objective. It exactly explains the cubic success: two finite compatible cliques plus unequal tensor closure yield every strong congruence class, followed by the neighboring-dimensional argument. The higher-degree obstruction is the lack of a stable physical compatibility invariant. A finite quintic repair alone does not supply that invariant. For quintics the finite seed alphabet $9,13,17,21$ is now available, but the necessary loops, edges and closure law remain unproved.
 
-Primary sources: [critical-map and level theorem](../input/upstream/work/all-q-level-primary-critical.md), [unrestricted coupling](../input/upstream/work/all-q-unrestricted-primary-top-tensor.md), [automatic primary levelness](../input/upstream/work/all-q-primary-limit-level-koszul-proof.md), [finite alphabet](../input/upstream/work/all-q-finite-alphabet-conditional-reduction.md).
+Primary sources: [critical-map and level theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-q-level-primary-critical.md), [unrestricted coupling](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-q-unrestricted-primary-top-tensor.md), [automatic primary levelness](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-q-primary-limit-level-koszul-proof.md), [finite alphabet](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-q-finite-alphabet-conditional-reduction.md).
 
 ### Descent of cohomology through added variables
 
@@ -87,7 +87,7 @@ C=D+xyzL^{s-1}
 
 then gives GCW at $3q+1$, with no higher transfer terms. Strong existence at $q+4$ and $3q-2$ is uniform already, the latter by the accepted adjacent Laughlin theorem. The interior even-source critical seeds are the missing premise. They are exactly one variable below the product-density injection theorem, so short GCW cannot replace them.
 
-Source: [full depth and alphabet criterion](../input/upstream/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md). This mechanism would remove the first incoming-boundary layer uniformly. Its payoff is smaller than a full fusion closure theorem but considerably broader than settling the next isolated q5 or q7 dimension.
+Source: [full depth and alphabet criterion](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md). This mechanism would remove the first incoming-boundary layer uniformly. Its payoff is smaller than a full fusion closure theorem but considerably broader than settling the next isolated q5 or q7 dimension.
 
 ## What the uniform incidence theorem actually leaves
 
@@ -128,7 +128,7 @@ A sharper route must use relations that couple cycles and boundaries, rather tha
 
 and the boundary transformation is $\alpha\mapsto\alpha+C\beta$. A serious extension should study the joint incidence modulo this actual action and prove a new codimension bound there. This is a proposed research direction, not a bound established by the map above.
 
-Sources: [density theorem](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md), [boundary-corrected incidence](../input/upstream/work/square-zero-cycle-incidence.md), [rank-stratum refinement](../input/upstream/work/complementary-kernel-base-stratum-refinement.md).
+Sources: [density theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md), [boundary-corrected incidence](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/square-zero-cycle-incidence.md), [rank-stratum refinement](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/complementary-kernel-base-stratum-refinement.md).
 
 ## Route exclusion
 

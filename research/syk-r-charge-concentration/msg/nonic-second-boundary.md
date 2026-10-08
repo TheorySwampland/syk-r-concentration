@@ -27,8 +27,8 @@ All digests are SHA-256.
 | [Second-boundary criterion](septic-second-boundary-criterion.md) | `9ad8d28088318610dde4d3c68e65ffe84f21cde766808f26ba08fce34d4a478b` | Specialized nonic rank-nine cone implication |
 | [Criterion review](septic-second-boundary-criterion-review.md) | `8434cff32d4bf8fd610349c03b65af3840618e25b52925e095dca3b339d85f07` | Complete fresh review, including the nonic row |
 | [Preceding nonic concentration review](q9-first-boundary-review.md) | `d877c2ea815adf128a5901a4e943448dac128af2bd91f7bf9b68138797358cd4` | Accepted GCW at dimensions 28 and 29 |
-| [Accepted higher-boundary rank-$q$ theorem](../input/upstream/work/higher-boundary-top-domain-rank-q-candidate.md) | `3a19f79c34c02aa4d83f07d1a4d9872afb974917eb64e2d3c9adcbdd68ce07e5` | Actual coefficient rank with incoming boundaries |
-| [Source-bound rank-$q$ review](../input/upstream/work/higher-boundary-top-domain-rank-q-compressed-review.md) | `a0b7cf2edcd315d43c6cb99b60080f4ac66529af5e14316e5d4d04162de7656e` | Accepted proof audit of that theorem |
+| [Accepted higher-boundary rank-$q$ theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-top-domain-rank-q-candidate.md) | `3a19f79c34c02aa4d83f07d1a4d9872afb974917eb64e2d3c9adcbdd68ce07e5` | Actual coefficient rank with incoming boundaries |
+| [Source-bound rank-$q$ review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-top-domain-rank-q-compressed-review.md) | `a0b7cf2edcd315d43c6cb99b60080f4ac66529af5e14316e5d4d04162de7656e` | Accepted proof audit of that theorem |
 
 The rank-$q$ theorem is accepted in upstream item 71. Its complete source, the specialized criterion, the criterion's complete fresh review, and the preceding nonic review were read for this assembly. The old accepted certificates were not replayed again. The [bounded search record](nonic-symmetric.md) reports the new single trial and its resource use.
 

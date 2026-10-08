@@ -85,7 +85,7 @@ Require the degree-\(q\) Pfaffian polynomial to have distinct roots. Its discrim
 
 Generalized eigenspaces for distinct eigenvalues are orthogonal for \(\Omega_1\): a power of \(S-\lambda I\) annihilates one and is invertible on the other, and self-adjointness moves that power across the pairing. Therefore each generalized eigenspace is nondegenerate. On a two-dimensional alternating space, a self-adjoint operator is scalar: the equation \(S^{\mathsf T}J=JS\) forces its off-diagonal entries to vanish and its diagonal entries to agree. Thus there are no nontrivial Jordan blocks on these generalized eigenspaces. Choosing symplectic bases and passing to the dual basis of \(W\) proves (5).
 
-This argument is also present, for a different application and dimension, in the upstream [two-symplectic-power corollary](../input/upstream/work/tensor-square-counterexample/two-symplectic-powers-uniform-intersection-corollary.md). The common decomposition is the overlapping ingredient; the cycle and boundary calculation below is a different conclusion.
+This argument is also present, for a different application and dimension, in the upstream [two-symplectic-power corollary](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/tensor-square-counterexample/two-symplectic-powers-uniform-intersection-corollary.md). The common decomposition is the overlapping ingredient; the cycle and boundary calculation below is a different conclusion.
 
 ## Actual cycle subspace
 
@@ -203,7 +203,7 @@ Top exterior duality gives the equality at degree \(2q+1\) in (3). One could alt
 
 ## Scope
 
-The upstream [two-Darboux-power obstruction](../input/upstream/work/tensor-square-counterexample/two-darboux-powers-universal-intersection-obstruction.md) proves a positive intersection of two power images in another dimension. Its [extension to all nondegenerate pairs](../input/upstream/work/tensor-square-counterexample/two-symplectic-powers-uniform-intersection-corollary.md) supplies the same general pencil decomposition and polynomial-specialization mechanism. Neither source states the full-complex lower bound (3) for the mixed-power family (1); the present singleton sector, odd spectator map, and boundary exclusion are the additional steps.
+The upstream [two-Darboux-power obstruction](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/tensor-square-counterexample/two-darboux-powers-universal-intersection-obstruction.md) proves a positive intersection of two power images in another dimension. Its [extension to all nondegenerate pairs](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/tensor-square-counterexample/two-symplectic-powers-uniform-intersection-corollary.md) supplies the same general pencil decomposition and polynomial-specialization mechanism. Neither source states the full-complex lower bound (3) for the mixed-power family (1); the present singleton sector, odd spectator map, and boundary exclusion are the additional steps.
 
 This excludes the entire displayed family as a source of strong endpoint exactness. It does not imply an off-window cohomology class and adds no RC parameter case. A construction escaping this obstruction must use coefficient directions beyond polynomials in two fixed two-forms on the \(2q\)-dimensional factor, or a different dimension split.
 

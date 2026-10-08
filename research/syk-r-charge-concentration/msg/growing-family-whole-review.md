@@ -26,10 +26,10 @@ The following mathematical dependencies were read completely. The quotient and s
 | [Quotient source](quotient-monotonicity-and-fi-obstruction.md) | `d360a2f0d2cd602d4ad033906ebd2c5b5daeb253bac8cf5835823f9f32bc4dac` |
 | [Gaussian source](gaussian-pfaffian-factor-reduction.md) | `878cec7bf807e1abc9a9486aa05c34652f0456a797649bfb4578b4a396849043` |
 | [Positivity package review](uniform-positivity-and-rank-review.md) | `10ee7a1d89aba5c94afb720301d0aea1ec7d7a1642a8acc9a1d59efb7ac16a92` |
-| [Accepted cubic proof](../input/upstream/output/cubic-concentration-all-dimensions.tex) | `b74a0f6589832ac94b31f1f9e7b2ce4aa185bd6ac56cbecff79657c819f1e47c` |
-| [Eleven/fifteen compatibility source](../input/upstream/work/mixed-11-15-compatibility.md) | `be2aa164a646fad4b5d3412269193d4ad3c2ff9c3dafcb94cb1e9bfcbaeb3bc4` |
-| [Eleven/fifteen final review](../input/upstream/work/mixed-11-15-certificate-final-independent-review.md) | `fa0520edbb86f98696111cf62181ca42efc1549ec9e119a9aafc9471037eecdb` |
-| [Unequal fusion source](../input/upstream/work/unequal-tensor-clique-closure.md) | `b096a17a30c3e0ac1e70a7d8b2614b92576f0aed67977d9dc1af98469bfccc12` |
+| [Accepted cubic proof](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex) | `b74a0f6589832ac94b31f1f9e7b2ce4aa185bd6ac56cbecff79657c819f1e47c` |
+| [Eleven/fifteen compatibility source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/mixed-11-15-compatibility.md) | `be2aa164a646fad4b5d3412269193d4ad3c2ff9c3dafcb94cb1e9bfcbaeb3bc4` |
+| [Eleven/fifteen final review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/mixed-11-15-certificate-final-independent-review.md) | `fa0520edbb86f98696111cf62181ca42efc1549ec9e119a9aafc9471037eecdb` |
+| [Unequal fusion source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/unequal-tensor-clique-closure.md) | `b096a17a30c3e0ac1e70a7d8b2614b92576f0aed67977d9dc1af98469bfccc12` |
 | [Commuting-pair source](novel-bridge.md) | `3a8290871c16e52a5856489e27fcc8ba1603b11328c11915f9d2e2c5add04c43` |
 | [Degree-band source](degree-raising-join-and-channel-obstruction.md) | `07e4e0039c3196241b60a7fb5d3c10c4ec00d432f24276b8c9db5462f8f4d9cb` |
 

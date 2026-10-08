@@ -8,7 +8,7 @@ $$
 
 Write $D_r(q)$ for multiplication by $\delta$ from $(R_r\otimes\Lambda X)^q$ to degree $q+9$. All products below have the coefficient form on the left. For the eight source strings in the request, all injectivity requirements at total degree $p\le12$ are equivalent to four conditions. These four conditions hold on a nonempty Zariski open subset of the full space of tuples $(\tau,\sigma,\rho,\Psi)$.
 
-The only previously established input needed for this existence statement is cubic GCW in dimension ten, which supplies $\Psi$ with $\ker L_\Psi|_{\Lambda^3X}=\mathbf C\Psi$. This is within the accepted cubic theorem recorded in [the input guide](../input/README.md) and proved in [the upstream cubic manuscript](../input/upstream/output/cubic-concentration-all-dimensions.tex). No new finite rank computation is used here.
+The only previously established input needed for this existence statement is cubic GCW in dimension ten, which supplies $\Psi$ with $\ker L_\Psi|_{\Lambda^3X}=\mathbf C\Psi$. This is within the accepted cubic theorem recorded in [the input guide](../input/README.md) and proved in [the upstream cubic manuscript](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex). No new finite rank computation is used here.
 
 ## Reduction
 

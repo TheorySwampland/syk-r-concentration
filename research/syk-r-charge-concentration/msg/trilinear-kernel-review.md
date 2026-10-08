@@ -24,11 +24,11 @@ The Laughlin theorem, its direct polynomial-plane cycles, and the optional exact
 
 | Accepted input | SHA-256 |
 | --- | --- |
-| [Adjacent isomorphism source](../input/upstream/work/adjacent-laughlin-contravariant-ideal-descent.md) | `a8c9d83dbfe06a34e9494c739ab1a1e1f5ad25290c846dace24d8c6da1fae0ce` |
-| [Direct cycle source](../input/upstream/work/adjacent-laughlin-resultant-cycle-model.md) | `0d7de48c319cc7514805259028ca2238923c3c0bda896c54538303dad7428f76` |
-| [Common-factor span source](../input/upstream/work/tensor-square-counterexample/laughlin-polynomial-plane-intersections-and-square-zero-spans.md) | `f87e175c364edcbad44d47a84508b391e8821557c6741a744499980ff384924b` |
-| [Common-factor algebraic review](../input/upstream/work/laughlin-polynomial-plane-square-zero-algebraic-review.md) | `a3e427af02fa9ca23de43d6d6a1d7c7a88fe93f546c2beddf3ac8f5e44100962` |
-| [Commuting-kernel source](../input/upstream/work/critical-endpoint-commuting-kernel-operators.md) | `921437925cbbc27045952f5f00c9df1533324bc173b4c7bc2de920ccaf063e9b` |
+| [Adjacent isomorphism source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-contravariant-ideal-descent.md) | `a8c9d83dbfe06a34e9494c739ab1a1e1f5ad25290c846dace24d8c6da1fae0ce` |
+| [Direct cycle source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-resultant-cycle-model.md) | `0d7de48c319cc7514805259028ca2238923c3c0bda896c54538303dad7428f76` |
+| [Common-factor span source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/tensor-square-counterexample/laughlin-polynomial-plane-intersections-and-square-zero-spans.md) | `f87e175c364edcbad44d47a84508b391e8821557c6741a744499980ff384924b` |
+| [Common-factor algebraic review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/laughlin-polynomial-plane-square-zero-algebraic-review.md) | `a3e427af02fa9ca23de43d6d6a1d7c7a88fe93f546c2beddf3ac8f5e44100962` |
+| [Commuting-kernel source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-commuting-kernel-operators.md) | `921437925cbbc27045952f5f00c9df1533324bc173b4c7bc2de920ccaf063e9b` |
 | [Existing leaf test](kernel-leaf-regularity-test.md) | `d8dea3e6aa8a0d1a71488682efbf9b80b4e324cfa5ddf29b514c24f07cc5708b` |
 | [Existing incidence criterion](kernel-incidence.md) | `16143376ce6665c9be5f19c6934916dcb1fafa2202712e54cf9db1e0a627edbf` |
 

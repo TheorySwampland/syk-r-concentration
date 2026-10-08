@@ -11,7 +11,7 @@ C\in\Omega,\qquad C:E_{q-1}\longrightarrow E_{2q-1}\text{ injective},
 \qquad K=\operatorname{Ann}^q(C),\qquad U=W/K.
 \]
 
-The [commuting-operator theorem](../input/upstream/work/critical-endpoint-commuting-kernel-operators.md), with its [independent review](../input/upstream/work/critical-endpoint-commuting-kernel-independent-review.md), supplies
+The [commuting-operator theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-commuting-kernel-operators.md), with its [independent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-commuting-kernel-independent-review.md), supplies
 
 \[
 K^2=0,\qquad C T_\beta[x]=\beta x\quad(\beta\in K),
@@ -33,7 +33,7 @@ The square and multiplicity conclusions below require
 \dim L^2\le j+1. \tag{H}
 \]
 
-This is imported from [Small products at a general reachable critical rank jump](../input/upstream/work/critical-endpoint-reachable-jump-small-products.md), with its [independent review](../input/upstream/work/critical-endpoint-reachable-jump-small-products-independent-review.md). Its precise available scope is a general image point of an irreducible component of
+This is imported from [Small products at a general reachable critical rank jump](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-reachable-jump-small-products.md), with its [independent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-reachable-jump-small-products-independent-review.md). Its precise available scope is a general image point of an irreducible component of
 
 \[
 \mathcal I_{\rm bad}=\{(C',\alpha):C'\in\Omega,\ C'\alpha=0,\ \alpha\notin\Omega\}
@@ -64,7 +64,7 @@ D_a=a(3q-a)+\binom{3q-a}{2q-1-a}-1. \tag{2}
 
 Indeed its projectivization is the image of the projective bundle over \(\operatorname{Gr}(a,V)\) with fiber \(\mathbf P(\Lambda^a A\otimes\Lambda^{2q-1-a}(V/A))\) over \(A\). Properness makes this image closed; its total dimension is the displayed \(D_a\). For a nonzero form \(\theta\), membership in \(F_a\) is equivalent to \(\dim\operatorname{Ann}^1(\theta)\ge a\): in a basis of an annihilating \(a\)-space, the equation \(v\theta=0\) for each basis vector forces every nonzero monomial of \(\theta\) to contain all those vectors.
 
-For \(0\ne\eta\in E_{q-1}\), let \(r_\eta\) be the rank of \(\eta:W\to E_{2q-1}\). The accepted [density rank-stratum theorem](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md), with its [independent review](../input/upstream/work/exterior-product-density-betti-independent-review.md), bounds its projective exact-rank stratum by \(\lfloor\vartheta r_\eta\rfloor-1\), where
+For \(0\ne\eta\in E_{q-1}\), let \(r_\eta\) be the rank of \(\eta:W\to E_{2q-1}\). The accepted [density rank-stratum theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md), with its [independent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-betti-independent-review.md), bounds its projective exact-rank stratum by \(\lfloor\vartheta r_\eta\rfloor-1\), where
 
 \[
 \vartheta=\binom{3q}{q-1}\left[\binom{3q}{q}^{-1}+\binom{3q}{q+1}^{-1}\right]
@@ -177,4 +177,4 @@ These general wall points are available for one common generic \(C\). Indeed the
 
 In particular, under (H), a lower-irregular point with \(j<2d\) necessarily has a nonzero nilpotent part of \(T_\alpha\) on a zero-character primary block. The basic case is \(q+1\le j<2q+2\); the stronger generic cases are \(10\le j<18\) at \(q=5\) and \(2q\le j<4q\) at odd \(q\ge7\). Here zero is semisimple exactly when \(\ker T_\alpha\cap\operatorname{im}T_\alpha=0\), equivalently \(T_\alpha|_{U_0}=0\); no diagonalizability of the other operators or primary blocks is assumed.
 
-Semisimplicity cannot be supplied automatically: the accepted [actual nilpotent cubic example](../input/upstream/work/critical-endpoint-actual-nilpotent-operator-counterexample.md), with its [independent review](../input/upstream/work/critical-endpoint-nilpotent-and-generic-nonclosure-independent-review.md), has nonzero nilpotent kernel operators at a globally maximal-rank point; [the leaf-regularity test](kernel-leaf-regularity-test.md) also verifies lower injectivity for that same \(C\). This special example does not decide generic semisimplicity. The filters above leave large or nilpotent lower-irregular walls possible, and do not prove whole-leaf lower regularity, bound \(k\), or settle \(N=3q+1\).
+Semisimplicity cannot be supplied automatically: the accepted [actual nilpotent cubic example](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-actual-nilpotent-operator-counterexample.md), with its [independent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-nilpotent-and-generic-nonclosure-independent-review.md), has nonzero nilpotent kernel operators at a globally maximal-rank point; [the leaf-regularity test](kernel-leaf-regularity-test.md) also verifies lower injectivity for that same \(C\). This special example does not decide generic semisimplicity. The filters above leave large or nilpotent lower-irregular walls possible, and do not prove whole-leaf lower regularity, bound \(k\), or settle \(N=3q+1\).

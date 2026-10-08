@@ -8,7 +8,7 @@ The complete reviewed source is [Cubic Laughlin exactness at the first incoming 
 
 The reviewer did not contribute to this proof. Every section was checked independently, including the actual shuffle normalization, the operator identity, the full rational-ring argument, and the physical quotient by incoming boundaries. A separate focused audit by `/root/kernel_leaf_commutativity/higher_dimension_check`, also uninvolved in the derivation, independently expanded the transverse jet and the Laurent coefficients in source equations (13)--(19). That audit agreed with the complete check. No matrix experiment, parameter trial, certificate replay, or external theorem about rational kernels was used.
 
-The [accepted first-map source](generalized-laughlin-rational-pole-induction.md), its [complete independent review](generalized-laughlin-rational-pole-review.md), and the [invariant-cubic obstruction](../input/upstream/work/sl2-invariant-cubic-structural-obstruction.md) were read to check the final scope comparison. Their accepted results are imported only where identified below; their earlier computational evidence was not rerun.
+The [accepted first-map source](generalized-laughlin-rational-pole-induction.md), its [complete independent review](generalized-laughlin-rational-pole-review.md), and the [invariant-cubic obstruction](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/sl2-invariant-cubic-structural-obstruction.md) were read to check the final scope comparison. Their accepted results are imported only where identified below; their earlier computational evidence was not rerun.
 
 ## Actual exterior extraction
 

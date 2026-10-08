@@ -4,7 +4,7 @@ Date: 2026-10-06. Scope: active work on the actual first-endpoint relative produ
 
 ## Prior reduction located
 
-The exact tangent criterion proposed in the initial map was already in the upstream [fixed endpoint coefficient-rank note](../input/upstream/work/fixed-endpoint-coefficient-rank-strata.md), with its [source-bound review](../input/upstream/work/fixed-endpoint-coefficient-rank-strata-generator-gap-review.md). The earlier map has been corrected to identify this provenance.
+The exact tangent criterion proposed in the initial map was already in the upstream [fixed endpoint coefficient-rank note](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/fixed-endpoint-coefficient-rank-strata.md), with its [source-bound review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/fixed-endpoint-coefficient-rank-strata-generator-gap-review.md). The earlier map has been corrected to identify this provenance.
 
 For a principal form $C$, put $U=H_C^q$, $h=\dim U$, and
 \[

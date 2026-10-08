@@ -86,12 +86,12 @@ The unchanged direct premise bindings were checked as follows:
 
 | Source or review | SHA-256 |
 | --- | --- |
-| [Accepted seven-quotient theorem](../input/upstream/work/q7-critical-quartic-seven-quotient-jet-closure.md) | `b2689a2e6ffcdcfdf844ce66fe08eb26a92a369564880df443e19ec17e8742ae` |
-| [Its completed scaling review](../input/upstream/work/q7-critical-quartic-seven-quotient-jet-closure-scaling-fresh-review.md) | `693b45937b6308777bedccb9d2099309e55e1d203f05fd688847f7b530fdff03` |
+| [Accepted seven-quotient theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/q7-critical-quartic-seven-quotient-jet-closure.md) | `b2689a2e6ffcdcfdf844ce66fe08eb26a92a369564880df443e19ec17e8742ae` |
+| [Its completed scaling review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/q7-critical-quartic-seven-quotient-jet-closure-scaling-fresh-review.md) | `693b45937b6308777bedccb9d2099309e55e1d203f05fd688847f7b530fdff03` |
 | [Strong twenty-three-variable source](septic-strong23-concentration.md) | `17bc569555601893f9beed1cd4dde27ac1448bb888ce385421c75e9fa9c741b7` |
 | [Its complete acceptance review](septic-symmetric-review.md) | `7ef005610a2beb231105135e1626c1687146521e8e05578b3fb33143c9f61b82` |
-| [General depth theorem](../input/upstream/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md) | `97127100644cb989008a7670b53398f0b6bf5fead091ae1fc5f0bb4caf22dee8` |
-| [Its complete review](../input/upstream/work/all-odd-q-lefschetz-depth-and-conditional-first-gap-fresh-review.md) | `1a560246f2b4131d7098ea489aedc1035146831c33d098181bc93fea51e0cbc4` |
+| [General depth theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md) | `97127100644cb989008a7670b53398f0b6bf5fead091ae1fc5f0bb4caf22dee8` |
+| [Its complete review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-odd-q-lefschetz-depth-and-conditional-first-gap-fresh-review.md) | `1a560246f2b4131d7098ea489aedc1035146831c33d098181bc93fea51e0cbc4` |
 
 Their transitive rank certificates are imported through the complete accepted reviews, without a new replay claim. The general depth theorem and its complete review were already read in full during the preceding audits and are reused at their unchanged hashes.
 

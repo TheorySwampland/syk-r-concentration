@@ -87,7 +87,7 @@ Equivalently, the incidence \(\iota_\pi\Psi=0\) is smooth at (4) because its der
 
 ## Cubic exactness produces the factor
 
-The accepted [all-dimensional cubic theorem](../input/upstream/output/cubic-concentration-all-dimensions.tex), Theorem 1, supplies a nonempty open of cubics on every dimension \(N\) with
+The accepted [all-dimensional cubic theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex), Theorem 1, supplies a nonempty open of cubics on every dimension \(N\) with
 
 \[
 H_\Psi^d=0\qquad\text{if }|2d-N|>3,
@@ -188,6 +188,6 @@ This mechanism cannot extend injectivity to a source degree at least three: any 
 
 ## Upstream comparison and scope
 
-A targeted search for cubic-septic products, degree-two products on fourteen variables, and primitive-cubic incidence did not identify this factorization statement in the upstream archive. The nearby [fourteen-variable sextic witness](../input/upstream/work/even-sextic-fourth-injectivity-fourteen-witness.md) constructs a square-zero even sextic with a different fourth-degree isomorphism; it neither has the factors in (1) nor supplies the needed product theorem. The [complementary-kernel product identity](../input/upstream/work/uniform-quadratic-complement-kernel-product.md) concerns common linear annihilators, and [the split-product determinant source](../input/upstream/work/mixed-ample-products.md) concerns a commutative squarefree quotient. Those files were read to distinguish the nearby results. This is a bounded duplication check, not a claim of literature novelty.
+A targeted search for cubic-septic products, degree-two products on fourteen variables, and primitive-cubic incidence did not identify this factorization statement in the upstream archive. The nearby [fourteen-variable sextic witness](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/even-sextic-fourth-injectivity-fourteen-witness.md) constructs a square-zero even sextic with a different fourth-degree isomorphism; it neither has the factors in (1) nor supplies the needed product theorem. The [complementary-kernel product identity](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/uniform-quadratic-complement-kernel-product.md) concerns common linear annihilators, and [the split-product determinant source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/mixed-ample-products.md) concerns a commutative squarefree quotient. Those files were read to distinguish the nearby results. This is a bounded duplication check, not a claim of literature novelty.
 
 The only concentration input used for the factorization is the accepted all-dimensional cubic theorem. The separate septic open is used only when applying (8). The common-quadratic nonic construction still requires its own complete auxiliary-map and depth assembly; no unrestricted generic RC conclusion is inferred from (1) alone.

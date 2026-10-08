@@ -23,7 +23,7 @@ a&=e_{123}+e_{456}+e_{789},&b&=e_{147}+e_{258}+e_{369},\\
 c&=e_{159}+e_{267}+e_{348},&d&=e_{168}+e_{249}+e_{357},
 \end{aligned}
 \]
-and put $C=a+3b+11c+29d$, $S=\langle a,b,c,d\rangle$. The accepted [uniform action theorem](../input/upstream/work/vinberg-uniform-quadratic-action.md), with its [independent review](../input/upstream/work/vinberg-uniform-quadratic-action-independent-review.md), gives
+and put $C=a+3b+11c+29d$, $S=\langle a,b,c,d\rangle$. The accepted [uniform action theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/vinberg-uniform-quadratic-action.md), with its [independent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/vinberg-uniform-quadratic-action-independent-review.md), gives
 \[
 K_C=S,\qquad C:E_2\hookrightarrow E_5,
 \]
@@ -49,7 +49,7 @@ The equations are bilinear incidence equations and maximal minors, so $\mathcal 
 
 ## Actual counterexample to the stronger implication
 
-The [nilpotent endpoint example](../input/upstream/work/critical-endpoint-actual-nilpotent-operator-counterexample.md), with its [passing independent review](../input/upstream/work/critical-endpoint-nilpotent-and-generic-nonclosure-independent-review.md), gives
+The [nilpotent endpoint example](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-actual-nilpotent-operator-counterexample.md), with its [passing independent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-endpoint-nilpotent-and-generic-nonclosure-independent-review.md), gives
 \[
 C=e_{123}+e_{456}+e_{178}+e_{249}+e_{367}+e_{258}+e_{169}+e_{359},
 \]

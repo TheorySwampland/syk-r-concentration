@@ -207,7 +207,7 @@ $$
 
 Thus under this additional core premise, the theorem gives $\lambda_{\min}/\mu_N\to0$ at a degree $N/2-O(q)$ strictly outside the exact closed window. It does not prove the core premise; for interaction orders where generic GCW is unresolved, treating that localization as unconditional would be circular.
 
-For the cubic interaction, the archive's [accepted all-dimensional result](../input/upstream/output/RESULTS.md) explicitly supplies the closed window in every dimension, so it supplies the core premise. For higher interactions, any use of the same corollary must state the corresponding independently established core dimensions or retain the premise explicitly.
+For the cubic interaction, the archive's [accepted all-dimensional result](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/RESULTS.md) explicitly supplies the closed window in every dimension, so it supplies the core premise. For higher interactions, any use of the same corollary must state the corresponding independently established core dimensions or retain the premise explicitly.
 
 ## Conditional control at a prescribed charge
 

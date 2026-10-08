@@ -21,7 +21,7 @@ The following dependency hashes were checked against the files inspected:
 | [Complete square review](even-laughlin-square-review.md) | `e6bac97a756ed4198081bce17851f1d64e5cebf6fb0dc986a0efc7cbd263c079` | Acceptance bound to the two preceding source hashes and the first-power input. |
 | [First-power input](even-laughlin-first-lefschetz.md) | `b55e850eeac830a13ee0c06e92caac58d88edb1ccc3c738265c0b8edee716f4d` | Its stated first-power maximal-rank theorem at cubic exponent, as imported by the accepted square package. |
 | [Four-form-power analysis](fourform-power-uniform-progress.md) | `f131adf27d2111f8201da85fc923a6b801060d7271bf05a57ab08deda3b2fb94` | The spectator example illustrates the same distinction between ordinary multiplication and middle contraction. |
-| [Inverse-four-form seed theorem](../input/upstream/output/uniform-fourform-seeds.tex) | `aeed56f4b0b1479b58d9a2b537ca4b590a7e563efd67b4e7e19f5a786258cade` | Previously accepted odd-dimensional existence at source degree two. |
+| [Inverse-four-form seed theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/uniform-fourform-seeds.tex) | `aeed56f4b0b1479b58d9a2b537ca4b590a7e563efd67b4e7e19f5a786258cade` | Previously accepted odd-dimensional existence at source degree two. |
 
 The fixed conjecture was also read in full and has its recorded SHA-256 `774a6db44eb1d960a589e0648585a729a47371e027abebdc8806a9ba5cf36365`.
 

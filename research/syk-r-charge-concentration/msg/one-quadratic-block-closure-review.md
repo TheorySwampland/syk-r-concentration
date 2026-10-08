@@ -17,8 +17,8 @@ The [entire reviewed source](one-quadratic-block-closure.md) was first read afte
 | [Complete model review](odd-q-quadratic-model-reduction-review.md) | 52778100885d8d80b34d4eb13d9c086377908e3d1355f190b2e57be1a6a7f7c0 |
 | [One-operator foundation](nonic-seed-bridge.md) | fd207ae3738bd8689e733fb288843db4ec14a0b5f6f3b70066a72fab21a41a81 |
 | [Complete foundation review](nonic-seed-bridge-review.md) | 077a3493dfa66cfd12862235db7673b1015f5aa296c83285621d1df8f89c1800 |
-| [Generic injection source](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md) | 69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079 |
-| [Complete injection review](../input/upstream/work/exterior-product-density-compressed-independent-review.md) | 1910472578f594369c81da1a3ac3a58092cbe663acc215e50058ceee8b00a58b |
+| [Generic injection source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md) | 69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079 |
+| [Complete injection review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-compressed-independent-review.md) | 1910472578f594369c81da1a3ac3a58092cbe663acc215e50058ceee8b00a58b |
 
 The foundation pair had been fully read during an earlier assignment; its unchanged hashes were rechecked here. The accepted model's depth foundation and complete review had likewise been fully read previously. The fixed baseline's model, closed-window convention, and duality were previously read at SHA-256 774a6db44eb1d960a589e0648585a729a47371e027abebdc8806a9ba5cf36365. Transitive accepted premises are imported through their complete reviews. No later septic product-rank certificate or concentration assembly is needed by the new proof.
 

@@ -59,7 +59,7 @@ H_C^k\ne0\text{ for some }0\le k\le j\}
 \tag{4}
 \]
 
-be the full lower-gap bad locus. This affine locus is closed. When it is proper in dimension $n_0$, the accepted [conormal-shadow theorem](../input/upstream/work/lower-gap-bad-locus-shadow-codimension-growth.md), with its [complete independent review](../input/upstream/work/lower-gap-shadow-codimension-growth-independent-review.md), gives
+be the full lower-gap bad locus. This affine locus is closed. When it is proper in dimension $n_0$, the accepted [conormal-shadow theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/lower-gap-bad-locus-shadow-codimension-growth.md), with its [complete independent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/lower-gap-shadow-codimension-growth-independent-review.md), gives
 
 \[
 \operatorname{codim}\mathcal B_{n_0+s,j}

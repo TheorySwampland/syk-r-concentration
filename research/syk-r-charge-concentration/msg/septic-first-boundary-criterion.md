@@ -16,7 +16,7 @@ Consequently $h_8(23)\le7$ suffices for GCW, hence RC, at dimension 24. The weak
 
 ## Verification of every input
 
-Use the accepted [top-domain rank-$q$ source](../input/upstream/work/higher-boundary-top-domain-rank-q-candidate.md), recorded in RESULTS71, with its [passing source-bound review](../input/upstream/work/higher-boundary-top-domain-rank-q-compressed-review.md). Its variables specialize to
+Use the accepted [top-domain rank-$q$ source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-top-domain-rank-q-candidate.md), recorded in RESULTS71, with its [passing source-bound review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-top-domain-rank-q-compressed-review.md). Its variables specialize to
 \[
 t=q-1=6,\qquad r=p-1=7,\qquad m=\lfloor r/q\rfloor=1.
 \]

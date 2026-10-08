@@ -83,6 +83,6 @@ The following complete sources were read for this pass, alongside the previously
 * [Primary-open incidence](two-variable-primary-open-incidence.md) and its complete review, including the strong-cubic all-vector rank and spectator calculation.
 * [Primary deformation and weighted endpoint](two-primary-deformation-and-weighted-endpoint.md).
 * [Weighted small-corank contribution](weighted-small-corank-primary-contributor.md) and its [complete review](weighted-small-corank-primary-whole-source-review.md).
-* [Critical primary Lefschetz compression](../input/upstream/work/critical-primary-lefschetz-compression.md).
+* [Critical primary Lefschetz compression](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-primary-lefschetz-compression.md).
 * [Quadratic-depth obstruction](two-variable-quadratic-depth-obstruction.md).
-* [Finite quintic endpoint bound](../input/upstream/work/quintic26-six-dimensional-endpoint-bound.md), read only to compare its finite actual-perturbation mechanism, not imported as a uniform premise.
+* [Finite quintic endpoint bound](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/quintic26-six-dimensional-endpoint-bound.md), read only to compare its finite actual-perturbation mechanism, not imported as a uniform premise.

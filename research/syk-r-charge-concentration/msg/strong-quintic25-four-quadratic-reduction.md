@@ -61,7 +61,7 @@ For example,
 \dim H_B^9=\binom{20}{9}-\binom{20}{4}-\binom{20}{14}+\binom{20}{19}=124375.
 \]
 
-This holds for every nonzero \(v\) and every strong \(D\), rather than only for a generic hyperplane. It is also the cone calculation in the accepted [hyperplane Jordan audit](../input/upstream/work/strong-hyperplane-jordan-audit.md).
+This holds for every nonzero \(v\) and every strong \(D\), rather than only for a generic hyperplane. It is also the cone calculation in the accepted [hyperplane Jordan audit](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/strong-hyperplane-jordan-audit.md).
 
 Put \(E=H_B^9\). The cone provides a canonical surjection
 
@@ -181,7 +181,7 @@ For fixed nonzero \(v\), symplecticity of \(\bar L\) and bottom injectivity of \
 
 ## Generic small-corank target
 
-This paragraph requires a generic moving strong \(D\), in the nonempty coefficient open established in [uniform quotient avoidance](../input/upstream/work/quintic21-uniform-quotient-avoidance-rank-fourteen.md) and its [complete fresh review](../input/upstream/work/quintic21-uniform-quotient-avoidance-rank-fourteen-fresh-review.md). That source proves, simultaneously for every nonzero \(h\in H_D^j\), \(j=9,10,11\),
+This paragraph requires a generic moving strong \(D\), in the nonempty coefficient open established in [uniform quotient avoidance](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/quintic21-uniform-quotient-avoidance-rank-fourteen.md) and its [complete fresh review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/quintic21-uniform-quotient-avoidance-rank-fourteen-fresh-review.md). That source proves, simultaneously for every nonzero \(h\in H_D^j\), \(j=9,10,11\),
 
 \[
 \dim(Vh)\ge25-j.

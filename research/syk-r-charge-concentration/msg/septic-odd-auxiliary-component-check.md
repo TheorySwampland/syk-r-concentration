@@ -21,7 +21,7 @@ Depth gives string centers at least $m+2$; exterior duality sends a center $c$ t
 \tag{1}
 \]
 
-Strong depth-two pairs in dimensions nineteen and twenty-three are already supplied by the [accepted eight-variable assembly](odd-q-eight-auxiliary-extension.md) and its [complete review](odd-q-eight-auxiliary-extension-review.md). The older [depth inheritance theorem](../input/upstream/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md) is applied from nineteen to twenty-three with $d=2$, $h=2$, and $d+2h=6=q-1$, using independent strong-twenty-three existence. These inputs are imported through their accepted reviews, without replaying certificates. In particular, the requested applications at dimensions $32,36,38$ do not require the newer strong-seventeen seed.
+Strong depth-two pairs in dimensions nineteen and twenty-three are already supplied by the [accepted eight-variable assembly](odd-q-eight-auxiliary-extension.md) and its [complete review](odd-q-eight-auxiliary-extension-review.md). The older [depth inheritance theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md) is applied from nineteen to twenty-three with $d=2$, $h=2$, and $d+2h=6=q-1$, using independent strong-twenty-three existence. These inputs are imported through their accepted reviews, without replaying certificates. In particular, the requested applications at dimensions $32,36,38$ do not require the newer strong-seventeen seed.
 
 ## Actual model and maximal source
 

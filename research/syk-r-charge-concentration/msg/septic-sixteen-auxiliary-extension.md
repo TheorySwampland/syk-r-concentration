@@ -101,7 +101,7 @@ All target rows are present. The omitted products have $t$-power at least the st
 
 ## A strong-fifteen witness for the first two maps
 
-The accepted [critical septic source](../input/upstream/work/q7-critical-quartic-seven-quotient-jet-closure.md) proves strong existence on dimension fifteen. Its Section 8 applies the depth inheritance theorem along
+The accepted [critical septic source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/q7-critical-quartic-seven-quotient-jet-closure.md) proves strong existence on dimension fifteen. Its Section 8 applies the depth inheritance theorem along
 
 $$
 7\longrightarrow11\longrightarrow15\longrightarrow19.
@@ -180,7 +180,7 @@ $$
 \tag{10}
 $$
 
-This is an application of the accepted [principal image reconstruction theorem](../input/upstream/work/principal-image-reconstruction-and-annihilator-tail.md), with
+This is an application of the accepted [principal image reconstruction theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/principal-image-reconstruction-and-annihilator-tail.md), with
 
 $$
 (N,q,u,a,t)=(16,7,4,6,5).
@@ -225,7 +225,7 @@ Choose $(\Psi,\sigma)$ in the intersection of three nonempty opens in the full i
 * The cubic concentration open on sixteen variables.
 * The inverse image of $\mathcal U$ under projection to the septic factor.
 
-The second condition is supplied by the accepted [all-dimensional cubic theorem](../input/upstream/output/cubic-concentration-all-dimensions.tex). Its window is $[7,9]$, so in particular
+The second condition is supplied by the accepted [all-dimensional cubic theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex). Its window is $[7,9]$, so in particular
 
 $$
 \ker(\Psi:\Lambda^6X\to\Lambda^9X)=\Psi\Lambda^3X,

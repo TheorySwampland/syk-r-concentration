@@ -49,12 +49,12 @@ The current source/review bindings for these accepted premises were checked:
 
 | Artifact | SHA-256 |
 | --- | --- |
-| [Inverse-four-form source](../input/upstream/work/inverse-fourform-seeds.md) | `e5c8a0e91369df2fa09fb3197da62e43ceb82895bd13e9ac62d2680b6700307d` |
-| [Its completed review](../input/upstream/work/inverse-fourform-independent-review.md) | `67f7f3d3543037fd9e3570dc0b60e5d7febbe90c939c878914c381ab7044292f` |
-| [Quartic-tail source](../input/upstream/work/critical-even-source-refined-incidence-and-quartic-tail.md) | `1dec28f49dceb6c149521c36a38ba8f6a238143e7bb93329b896daf844a8dbdf` |
-| [Its completed review](../input/upstream/work/critical-even-source-refined-incidence-and-quartic-tail-fresh-review.md) | `e31a8a2244372cebe4dca77604accdf72106fd1f04f8be0d4a6b6f81a192f006` |
-| [Adjacent source](../input/upstream/work/adjacent-laughlin-contravariant-ideal-descent.md) | `a8c9d83dbfe06a34e9494c739ab1a1e1f5ad25290c846dace24d8c6da1fae0ce` |
-| [Complete adjacent review](../input/upstream/work/adjacent-laughlin-uniform-algebraic-review.md) | `64933d8d6cd93596003dd27b0a2c1ebcc785cb944364333241931cce4846f128` |
+| [Inverse-four-form source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/inverse-fourform-seeds.md) | `e5c8a0e91369df2fa09fb3197da62e43ceb82895bd13e9ac62d2680b6700307d` |
+| [Its completed review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/inverse-fourform-independent-review.md) | `67f7f3d3543037fd9e3570dc0b60e5d7febbe90c939c878914c381ab7044292f` |
+| [Quartic-tail source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-even-source-refined-incidence-and-quartic-tail.md) | `1dec28f49dceb6c149521c36a38ba8f6a238143e7bb93329b896daf844a8dbdf` |
+| [Its completed review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-even-source-refined-incidence-and-quartic-tail-fresh-review.md) | `e31a8a2244372cebe4dca77604accdf72106fd1f04f8be0d4a6b6f81a192f006` |
+| [Adjacent source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-contravariant-ideal-descent.md) | `a8c9d83dbfe06a34e9494c739ab1a1e1f5ad25290c846dace24d8c6da1fae0ce` |
+| [Complete adjacent review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-uniform-algebraic-review.md) | `64933d8d6cd93596003dd27b0a2c1ebcc785cb944364333241931cce4846f128` |
 | [Strong-21 source](casimir-strong-nonic-seed.md) | `9b409e559dbc8570267934c74a8bf89217c0797d25cf09e47d381b94ef0be2ba` |
 | [Independent strong-21 review](nonic-casimir-review.md) | `1b56dc19658ff36a7c4316994c6330d235caeb0bb01f839f2a799389d7563c50` |
 
@@ -66,8 +66,8 @@ The full depth source and its completed review were read:
 
 | Artifact | SHA-256 |
 | --- | --- |
-| [Depth theorem](../input/upstream/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md) | `97127100644cb989008a7670b53398f0b6bf5fead091ae1fc5f0bb4caf22dee8` |
-| [Depth review](../input/upstream/work/all-odd-q-lefschetz-depth-and-conditional-first-gap-fresh-review.md) | `1a560246f2b4131d7098ea489aedc1035146831c33d098181bc93fea51e0cbc4` |
+| [Depth theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md) | `97127100644cb989008a7670b53398f0b6bf5fead091ae1fc5f0bb4caf22dee8` |
+| [Depth review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-odd-q-lefschetz-depth-and-conditional-first-gap-fresh-review.md) | `1a560246f2b4131d7098ea489aedc1035146831c33d098181bc93fea51e0cbc4` |
 
 For a degree-two operator, a homogeneous string beginning in degree $a$ with length $r$ has center $a+r-1$. Depth three at bottom $m$ is equivalent to the complete list
 
@@ -187,7 +187,7 @@ $$
 
 The projective parameter for $\alpha$ makes the projection closed; the dimension bound makes it proper. Its complement supplies actual five-forms with injective multiplication $\Lambda^2X\to\Lambda^7X$.
 
-The cubic input is the accepted [all-dimensional cubic theorem](../input/upstream/output/cubic-concentration-all-dimensions.tex), SHA-256 `b74a0f6589832ac94b31f1f9e7b2ce4aa185bd6ac56cbecff79657c819f1e47c`. That complete theorem source was read. At dimension ten its closed window contains only integer degrees four through six, so it supplies an actual nonzero $\Psi$ with $H_\Psi^3=0$. The incoming image in degree three is precisely $\mathbb C\Psi$. Therefore the required kernel identity
+The cubic input is the accepted [all-dimensional cubic theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex), SHA-256 `b74a0f6589832ac94b31f1f9e7b2ce4aa185bd6ac56cbecff79657c819f1e47c`. That complete theorem source was read. At dimension ten its closed window contains only integer degrees four through six, so it supplies an actual nonzero $\Psi$ with $H_\Psi^3=0$. The incoming image in degree three is precisely $\mathbb C\Psi$. Therefore the required kernel identity
 
 $$
 \ker(\Psi:\Lambda^3X\to\Lambda^6X)=\mathbb C\Psi

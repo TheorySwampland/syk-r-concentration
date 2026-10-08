@@ -10,10 +10,10 @@ The reviewer did not participate in this derivation. Every section was checked f
 
 The following accepted inputs were read, with their displayed hashes verified:
 
-* [Contravariant ideal descent](../input/upstream/work/adjacent-laughlin-contravariant-ideal-descent.md), SHA-256 `a8c9d83dbfe06a34e9494c739ab1a1e1f5ad25290c846dace24d8c6da1fae0ce`.
-* [Complete uniform algebraic review](../input/upstream/work/adjacent-laughlin-uniform-algebraic-review.md), SHA-256 `64933d8d6cd93596003dd27b0a2c1ebcc785cb944364333241931cce4846f128`.
-* [Paired-shuffle identity](../input/upstream/work/adjacent-laughlin-shuffle-identities.md), SHA-256 `cc1d22c828764919bfa3f3d3acaa022ecd0693d745f5392fe7b46011daa1a017`.
-* [Actual family convention](../input/upstream/work/adjacent-laughlin-family-and-quintic-certificate.md), SHA-256 `84594c5193e6be6eb196573512b76def730b4179d43b90f086808865001ee77c`.
+* [Contravariant ideal descent](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-contravariant-ideal-descent.md), SHA-256 `a8c9d83dbfe06a34e9494c739ab1a1e1f5ad25290c846dace24d8c6da1fae0ce`.
+* [Complete uniform algebraic review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-uniform-algebraic-review.md), SHA-256 `64933d8d6cd93596003dd27b0a2c1ebcc785cb944364333241931cce4846f128`.
+* [Paired-shuffle identity](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-shuffle-identities.md), SHA-256 `cc1d22c828764919bfa3f3d3acaa022ecd0693d745f5392fe7b46011daa1a017`.
+* [Actual family convention](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-family-and-quintic-certificate.md), SHA-256 `84594c5193e6be6eb196573512b76def730b4179d43b90f086808865001ee77c`.
 
 Only the accepted operator theorem and exterior conventions are needed from these dependencies. The old finite quintic certificate is not a premise.
 

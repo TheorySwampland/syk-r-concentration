@@ -20,10 +20,10 @@ The certificate does not determine whether the generic endpoint multiplicity at 
 | --- | --- | --- |
 | [Nonic color certificate](critical-pfaffian-q9-certificate.json) | `c8c8c4a3e2440d7ddc8be58efb601329955246e0f3bdd1114090e56d468d8868` | Ordered exhaustive colors, counts, omitted vertices, and tail matching |
 | [Search source](critical-pfaffian-q9.cpp) | `2ce8048d12f3a094ba518333d30f7d78e5c9d592798d9dbfd74662dc967dc3f5` | Reproducible construction; not its own independent verifier |
-| [Accepted rank-$q$ source](../input/upstream/work/principal-image-rank-q-refinement.md) | `280edfc859a159485b94388af5ecacfd4ff4bcca9bef12d09e60b97198fa3ddc` | Uniform coefficient rank for one generic form and every nonboundary endpoint class |
-| [Source-bound rank-$q$ review](../input/upstream/work/principal-image-rank-q-algebraic-review.md) | `914dc5cc4df2c570c99d18806715087d6bbce844444b7b2629cee0044a8fcdd7` | Accepted independent proof audit |
+| [Accepted rank-$q$ source](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/principal-image-rank-q-refinement.md) | `280edfc859a159485b94388af5ecacfd4ff4bcca9bef12d09e60b97198fa3ddc` | Uniform coefficient rank for one generic form and every nonboundary endpoint class |
+| [Source-bound rank-$q$ review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/principal-image-rank-q-algebraic-review.md) | `914dc5cc4df2c570c99d18806715087d6bbce844444b7b2629cee0044a8fcdd7` | Accepted independent proof audit |
 
-The rank-$q$ result is accepted in item 64 of the [upstream report](../input/upstream/output/RESULTS.md). Both its source and full review were read for this assembly. The stronger rank-$q+1$ refinement is unnecessary.
+The rank-$q$ result is accepted in item 64 of the [upstream report](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/RESULTS.md). Both its source and full review were read for this assembly. The stronger rank-$q+1$ refinement is unnecessary.
 
 The [search record](critical-pfaffian-q9.md) and [bounded-search summary](critical-pfaffian-q9-search-summary.json) preserve the construction details and failed attempts to obtain the stronger one-vertex omission. Those failures are not part of the proof and give no lower bound on generic endpoint cohomology.
 

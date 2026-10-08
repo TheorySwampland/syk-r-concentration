@@ -89,7 +89,7 @@ The shadow argument is valid for these truncated polynomial modules. Given a non
 
 ## Auxiliary input and its scope
 
-The [generic injection theorem](../input/upstream/work/exterior-product-density-rank-stratum-injectivity.md), SHA-256 `69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079`, and its [complete review](../input/upstream/work/exterior-product-density-generator-gap-review.md), SHA-256 `c469c0acd9b844cfc95ce716a1a350c0782898464bdab58e3973622a6a6b44be`, were read in full. All three uses have $p<q$ and satisfy the theorem exactly at $16=q+2p+1$:
+The [generic injection theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-rank-stratum-injectivity.md), SHA-256 `69daf43fd15a18a1dce931e3f44ec6dc539b24d35b70f3a73223d0b674f25079`, and its [complete review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/exterior-product-density-generator-gap-review.md), SHA-256 `c469c0acd9b844cfc95ce716a1a350c0782898464bdab58e3973622a6a6b44be`, were read in full. All three uses have $p<q$ and satisfy the theorem exactly at $16=q+2p+1$:
 
 $$
 (q,p)=(9,3),\quad(7,4),\quad(11,2).
@@ -97,7 +97,7 @@ $$
 
 They supply the required nonempty full coefficient opens for $\tau$, $\sigma$, and the auxiliary eleven-form $\xi$.
 
-The accepted [cubic theorem](../input/upstream/output/cubic-concentration-all-dimensions.tex), unchanged SHA-256 `b74a0f6589832ac94b31f1f9e7b2ce4aa185bd6ac56cbecff79657c819f1e47c`, has support $[7,9]$ at dimension sixteen. Exactness below seven gives
+The accepted [cubic theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/cubic-concentration-all-dimensions.tex), unchanged SHA-256 `b74a0f6589832ac94b31f1f9e7b2ce4aa185bd6ac56cbecff79657c819f1e47c`, has support $[7,9]$ at dimension sixteen. Exactness below seven gives
 
 $$
 \ker\mu_\Psi|_{\Lambda^3}=\mathbb C\Psi,
@@ -109,7 +109,7 @@ $$
 
 Degree-one injection makes $\dim\Psi X=16$, so the degree-four rank is $\binom{16}{4}-16=1804$. Top duality identifies that rank with the degree-nine rank. These are boundary-space identities in degrees three, four, and six; no false injection assertion in those degrees is made.
 
-The quintic use is independently covered by accepted GCW at $(q,N)=(5,16)$, with support $[6,10]$. It can also be deduced without any new finite premise from the accepted [alphabet and first-gap theorem](../input/upstream/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md), SHA-256 `97127100644cb989008a7670b53398f0b6bf5fead091ae1fc5f0bb4caf22dee8`, and its [complete review](../input/upstream/work/all-odd-q-lefschetz-depth-and-conditional-first-gap-fresh-review.md), SHA-256 `1a560246f2b4131d7098ea489aedc1035146831c33d098181bc93fea51e0cbc4`. Both were read completely. At $q=5$ its required strong alphabet is exactly dimensions nine and thirteen, supplied by the accepted inverse-four-form and adjacent endpoints; there is no missing interior member. The first-gap theorem therefore gives dimension sixteen unconditionally in this specialization.
+The quintic use is independently covered by accepted GCW at $(q,N)=(5,16)$, with support $[6,10]$. It can also be deduced without any new finite premise from the accepted [alphabet and first-gap theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-odd-q-lefschetz-depth-and-conditional-first-gap.md), SHA-256 `97127100644cb989008a7670b53398f0b6bf5fead091ae1fc5f0bb4caf22dee8`, and its [complete review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/all-odd-q-lefschetz-depth-and-conditional-first-gap-fresh-review.md), SHA-256 `1a560246f2b4131d7098ea489aedc1035146831c33d098181bc93fea51e0cbc4`. Both were read completely. At $q=5$ its required strong alphabet is exactly dimensions nine and thirteen, supplied by the accepted inverse-four-form and adjacent endpoints; there is no missing interior member. The first-gap theorem therefore gives dimension sixteen unconditionally in this specialization.
 
 Consequently a good quintic has $\ker\mu_\rho|_{\Lambda^5}=\mathbb C\rho$, has injective multiplication on $\Lambda^2X$, and by duality has surjective multiplication $\Lambda^9X\to\Lambda^{14}X$. No nonic conclusion under review is used to justify this quintic input.
 

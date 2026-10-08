@@ -10,7 +10,7 @@ The reviewer did not contribute to this extension. Every section was checked ind
 
 The preceding [rational-pole source](generalized-laughlin-rational-pole-induction.md), SHA-256 `a4a7b86b2c0eface25705ca10ecd3053d4590309dc5be096af9b32a6506c42e5`, already passed this reviewer's [complete independent review](generalized-laughlin-rational-pole-review.md), SHA-256 `55bbbf85bb4cdfee79100fc48c01dbc75c859a18b9791f0d13b861d2026c7684`. Those hashes remain unchanged.
 
-The new converse uses [contravariant ideal descent](../input/upstream/work/adjacent-laughlin-contravariant-ideal-descent.md), SHA-256 `a8c9d83dbfe06a34e9494c739ab1a1e1f5ad25290c846dace24d8c6da1fae0ce`, and its [complete algebraic review](../input/upstream/work/adjacent-laughlin-uniform-algebraic-review.md), SHA-256 `64933d8d6cd93596003dd27b0a2c1ebcc785cb944364333241931cce4846f128`. Their full-ring pairing, transpose, and product-rule hypotheses were checked against the present use.
+The new converse uses [contravariant ideal descent](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-contravariant-ideal-descent.md), SHA-256 `a8c9d83dbfe06a34e9494c739ab1a1e1f5ad25290c846dace24d8c6da1fae0ce`, and its [complete algebraic review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-uniform-algebraic-review.md), SHA-256 `64933d8d6cd93596003dd27b0a2c1ebcc785cb944364333241931cce4846f128`. Their full-ring pairing, transpose, and product-rule hypotheses were checked against the present use.
 
 ## Necessity and parameter quantifier
 

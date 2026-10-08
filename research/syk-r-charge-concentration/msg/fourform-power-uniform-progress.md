@@ -16,7 +16,7 @@ The bounded archive and primary-literature search found no theorem establishing 
 
 The positive conclusions imported here are exactly:
 
-* \(k=1\), every odd \(N\ge7\), from the accepted [inverse-four-form seed theorem](../input/upstream/output/uniform-fourform-seeds.tex).
+* \(k=1\), every odd \(N\ge7\), from the accepted [inverse-four-form seed theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/uniform-fourform-seeds.tex).
 * \((k,N)=(3,21)\), from the accepted [corrected Casimir four-form certificate](casimir-strong-nonic-seed.md) and its [independent review](nonic-casimir-review.md). Its one witness proves generic success in the full four-form coefficient space at this pair, as well as on its recorded pencil.
 
 The accepted adjacent Laughlin seed theorem concerns a general inverse \(4k\)-form, not necessarily a power of a four-form. The [reviewed Casimir comparison](casimir-uniform-analysis.md) already disproves identifying its uncorrected power with that adjacent witness at \((N,p)=(13,4)\).
@@ -70,9 +70,9 @@ Consequently the map \(\Theta\mapsto\Theta^k\) is not dominant onto all inverse 
 
 ## Archive and primary-source boundary
 
-The upstream [symplectic Schur calculation](../input/upstream/work/strongodd-symplectic-schur.md) and its [review](../input/upstream/work/strongodd-symplectic-schur-independent-review.md) already treat the minimal dimension \(N=6k+1\). The current [odd symplectic analysis](odd-symplectic-seed-schur.md) and its [whole review](odd-symplectic-seed-review.md) extend its contraction inverse and low-primitive obstruction throughout \(N\ge6k+1\). Their positive results allow arbitrary high-degree mixed coefficients, a freedom absent in a prescribed four-form power.
+The upstream [symplectic Schur calculation](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/strongodd-symplectic-schur.md) and its [review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/strongodd-symplectic-schur-independent-review.md) already treat the minimal dimension \(N=6k+1\). The current [odd symplectic analysis](odd-symplectic-seed-schur.md) and its [whole review](odd-symplectic-seed-review.md) extend its contraction inverse and low-primitive obstruction throughout \(N\ge6k+1\). Their positive results allow arbitrary high-degree mixed coefficients, a freedom absent in a prescribed four-form power.
 
-Likewise, the upstream [balanced two-variable extension](../input/upstream/work/critical-two-variable-balanced-extension-obstruction.md) and [genuine mixed repair](../input/upstream/work/critical-two-variable-genuine-mixed-repair.md) already supply the unrestricted extension mechanism. The distinction in this note is its restriction to actual four-form coefficients and the resulting quadratic correction, not a claim to have discovered the general Schur argument.
+Likewise, the upstream [balanced two-variable extension](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-two-variable-balanced-extension-obstruction.md) and [genuine mixed repair](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/critical-two-variable-genuine-mixed-repair.md) already supply the unrestricted extension mechanism. The distinction in this note is its restriction to actual four-form coefficients and the resulting quadratic correction, not a claim to have discovered the general Schur argument.
 
 The following primary texts were checked directly.
 

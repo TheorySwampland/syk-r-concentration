@@ -93,8 +93,8 @@ The complete following source and review pairs were read; historical certificate
 
 | Artifact | Digest | Role |
 | --- | --- | --- |
-| [Top-domain theorem](../input/upstream/work/higher-boundary-top-domain-rank-q-candidate.md) | `3a19f79c34c02aa4d83f07d1a4d9872afb974917eb64e2d3c9adcbdd68ce07e5` | Actual coefficient rank with the boundary quotient |
-| [Completed top-domain review](../input/upstream/work/higher-boundary-top-domain-rank-q-compressed-review.md) | `a0b7cf2edcd315d43c6cb99b60080f4ac66529af5e14316e5d4d04162de7656e` | Acceptance with precisely the four hypotheses |
+| [Top-domain theorem](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-top-domain-rank-q-candidate.md) | `3a19f79c34c02aa4d83f07d1a4d9872afb974917eb64e2d3c9adcbdd68ce07e5` | Actual coefficient rank with the boundary quotient |
+| [Completed top-domain review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/higher-boundary-top-domain-rank-q-compressed-review.md) | `a0b7cf2edcd315d43c6cb99b60080f4ac66529af5e14316e5d4d04162de7656e` | Acceptance with precisely the four hypotheses |
 | [Preceding concentration assembly](septic-second-boundary-concentration.md) | `e9e3a2cef37942e71ac8c3cf16ef387e6d5334749b2c7c86938d1251564b4026` | Generic GCW26 and GCW27 |
 | [Completed concentration review](septic-second-boundary-review.md) | `7a451d491d450e913c0f292a4e1ce1f896a6005e58a296078d3dd7c1f2a343f8` | Complete acceptance, including fixed RC |
 | [Preceding boundary criterion](septic-second-boundary-criterion.md) | `9ad8d28088318610dde4d3c68e65ffe84f21cde766808f26ba08fce34d4a478b` | Earlier cone and generic-intersection specialization |

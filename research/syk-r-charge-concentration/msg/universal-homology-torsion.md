@@ -27,7 +27,7 @@ $$
 \tag{3}
 $$
 
-The final implication uses the accepted all-dimensional cubic GCW theorem, recorded in [upstream result 21](../input/upstream/output/RESULTS.md). It does not infer polynomial exactness merely from specialization. The added argument proves saturation of the actual incoming image.
+The final implication uses the accepted all-dimensional cubic GCW theorem, recorded in [upstream result 21](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/RESULTS.md). It does not infer polynomial exactness merely from specialization. The added argument proves saturation of the actual incoming image.
 
 Here is the more general statement that gives (2). Let $q\ge3$ be odd, $0\le t<q$, $k=q+t$, and
 
