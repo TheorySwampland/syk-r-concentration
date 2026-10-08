@@ -7,3 +7,10 @@
 /work/strong-septic27-sl2-candidate-build/generator
 /work/strong-septic27-sl2-degree-ten-build/generator
 /msg/strong-septic27-sl2-degree-ten-artifact/spin-*-H.u32le
+
+# Rebuildable independent binaries and debug bundles are preserved locally.
+/work/strong-septic27-sl2-degree-ten-independent-build-retained/independent-verifier
+/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test*/native
+/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test*/scalar
+/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test*/sanitizer
+/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test*/sanitizer.dSYM/

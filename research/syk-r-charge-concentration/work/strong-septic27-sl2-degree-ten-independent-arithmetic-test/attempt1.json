@@ -1,0 +1,133 @@
+{
+  "scope": "synthetic arithmetic only; no physical source or data read",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "source_sha256": {
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-septic27-sl2-degree-ten-independent-arithmetic-test.cpp": "f84a0933f159085d62bca32af635972985a5631c3537599e7590a58755af460a",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-septic27-sl2-degree-ten-independent-arithmetic.hpp": "e0decaee0aed5f7080ee17b0fa1a87fc7d35d469b12483048640cb56b6e1ebd2",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-septic27-sl2-degree-ten-independent-arithmetic-test.py": "d9b3497295333113d894bb23fe4f30931247d7f2f270e7e438a1b809c796b996"
+  },
+  "command": [
+    {
+      "argv": [
+        "clang++",
+        "-std=c++20",
+        "-O3",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-pthread",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-septic27-sl2-degree-ten-independent-arithmetic-test.cpp",
+        "-o",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test/native"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.3946385000599548,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test/native"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.5821481250459328,
+      "stdout": "{\"status\":\"pass\",\"scope\":\"synthetic arithmetic only\",\"backend\":\"ordinary binary64 NEON FMA\",\"gram_case_count\":75,\"determinant_case_count\":102,\"launch_failure_case_count\":9,\"assertion_count\":1301}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "clang++",
+        "-std=c++20",
+        "-O3",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-pthread",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-U__aarch64__",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-septic27-sl2-degree-ten-independent-arithmetic-test.cpp",
+        "-o",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test/scalar"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.8883390000555664,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test/scalar"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.41899429098702967,
+      "stdout": "{\"status\":\"pass\",\"scope\":\"synthetic arithmetic only\",\"backend\":\"ordinary binary64 scalar FMA\",\"gram_case_count\":75,\"determinant_case_count\":102,\"launch_failure_case_count\":9,\"assertion_count\":1301}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "clang++",
+        "-std=c++20",
+        "-O3",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-pthread",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-O1",
+        "-g",
+        "-fsanitize=address,undefined",
+        "-fno-omit-frame-pointer",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-septic27-sl2-degree-ten-independent-arithmetic-test.cpp",
+        "-o",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test/sanitizer"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.4899347920436412,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test/sanitizer"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.7484887919854373,
+      "stdout": "{\"status\":\"pass\",\"scope\":\"synthetic arithmetic only\",\"backend\":\"ordinary binary64 NEON FMA\",\"gram_case_count\":75,\"determinant_case_count\":102,\"launch_failure_case_count\":9,\"assertion_count\":1301}\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "clang++",
+        "-std=c++20",
+        "-O3",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-pthread",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-S",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-septic27-sl2-degree-ten-independent-arithmetic-test.cpp",
+        "-o",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test/native.s"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.8677105830283836,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "artifact_sha256": {
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test/native": "ff5a4aebf0d9fa7ca367d2e33e24c90995249d7ab28035569b811f58f3e8a282",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test/scalar": "f87da29e89b3c4ac1e21c6231b459ccf2efd2a3155d256bd3b3f948e776d2ba7",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-septic27-sl2-degree-ten-independent-arithmetic-test/sanitizer": "35458b15e16c230c138c2f069826d8f8af436b1e98367fb6f6685e658b50b186",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-septic27-sl2-degree-ten-independent-arithmetic-test.log": "0a94db320df32ba7a1794c6f1b49a887d840c204320ba8225fa49579b2b5416d"
+  },
+  "status": "fail",
+  "error": "RuntimeError('Expected ordinary binary64 FMA instructions absent')"
+}

@@ -1,0 +1,30 @@
+{
+  "purpose": "Durable byte copies for pause recovery; the original frozen paths and identities remain the execution contract. A lost original build requires explicit rebinding before use.",
+  "original_build_record_sha256": "c9ce4b4bd48e92871e47672f7d369422dcd89437b14410b4d31a0ff31da57f8b",
+  "artifact": {
+    "executable": {
+      "original_path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/strong-septic27-independent-build-n2l_1fjy/build/independent-verifier",
+      "retained_path": "work/strong-septic27-sl2-degree-ten-independent-build-retained/independent-verifier",
+      "bytes": 100728,
+      "sha256": "6dd25047c60e6b62a5f2581520e51be2fced4e8539334de985c1ea29cfa25268"
+    },
+    "assembly": {
+      "original_path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/strong-septic27-independent-build-n2l_1fjy/build/independent-verifier.s",
+      "retained_path": "work/strong-septic27-sl2-degree-ten-independent-build-retained/independent-verifier.s",
+      "bytes": 601439,
+      "sha256": "deb079ede3a34ef9f0fa02a9489a6ae106c4641cf728a4de4ebf28b6d99f6513"
+    },
+    "compile_log": {
+      "original_path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/strong-septic27-independent-build-n2l_1fjy/build/compile.log",
+      "retained_path": "work/strong-septic27-sl2-degree-ten-independent-build-retained/compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "contract_log": {
+      "original_path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/strong-septic27-independent-build-n2l_1fjy/build/contract.log",
+      "retained_path": "work/strong-septic27-sl2-degree-ten-independent-build-retained/contract.log",
+      "bytes": 158,
+      "sha256": "4a259c64431adf34cdedd4d38be6d90a6fa6c06ddf4bf647438aeaf75d51e3b7"
+    }
+  }
+}
