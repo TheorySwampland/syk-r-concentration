@@ -1,0 +1,31 @@
+{
+  "started_utc": "2026-10-08T01:21:49.270130+00:00",
+  "binding": {
+    "msg/strong-septic27-sl2-degree-ten.cpp": "a45f0bd60c4b1b937ed60b0c99537bee91800e3dd09f368b237de7279c052070",
+    "msg/strong-septic27-sl2-degree-ten-plan.md": "6fb2429488b2ccd7b086b76d50b7504609af12b5f34a6b4096b0c5b884513585",
+    "msg/strong-septic27-sl2-degree-ten-backend.hpp": "262e5608db217008c8c00b1664fbe0b9fe861817145449530022bfa50c6eb505",
+    "msg/strong-septic27-sl2-degree-ten-projector.hpp": "86bffe5c247eef5f5da29157affca9eb9467c00150dfc7033dde9ec1ed940f68",
+    "msg/strong-septic27-sl2-degree-ten-backend-test.cpp": "4f049bb61104f8125d6bcc29ec1ab4104710ff4da7ad38ca8fff77be7b0fedb3",
+    "msg/strong-septic27-sl2-degree-ten-backend-test.md": "8f285bb584ede2d3fe95eb335b9dc5de887701827c7035edae3163b5a5b34a61",
+    "msg/strong-quintic25-sl2-degree-ten-shake.hpp": "ecf1dfde5153ce982251a82f98e734ccc29bad162c6ffea7acc2a2b443338210",
+    "msg/strong-septic27-sl2-candidate.md": "fec1932dfd4c7919bddb808422a61a3291697a3af3f092d7ae2114759127580b",
+    "msg/strong-septic27-sl2-candidate-artifact/coefficient.txt": "95ad9bda2359660bfcdb360b271d26a6cdfcb12054ef847bcf222782b2111798",
+    "msg/strong-septic27-sl2-incoming-independent.md": "a694bb823da70aa6510bc7880e5adf162c8d52b325d48ce50006942fda5ebf6f",
+    "msg/strong-septic27-sl2-incoming-independent-review.md": "bca6d22905eb30ead4a73dd9965a4a94d252737cf82d6c8dd0d8d66c205803fd",
+    "msg/strong-septic27-sl2-incoming-independent-artifact/report.json": "6941036c1636ab36c559b30577876e976a47e313163a301de5306d5d670278c7",
+    "work/strong-septic27-sl2-degree-ten-build/generator": "9e379d1c962673db68d27a658cad0824be9b7597064b1c38bd8f0e94ae794542",
+    "msg/strong-septic27-sl2-degree-ten-run.py": "c31c8f77427d990fd8a9dd2a0408f4802a7a792520b2bfd4a38d8ce36e503115",
+    "msg/strong-septic27-sl2-degree-ten-preflight-review.md": "d6f639df53adec49809a6aa36844075cbc48eebf431cfcbaf3c00559399df404"
+  },
+  "command": [
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/work/strong-septic27-sl2-degree-ten-build/generator",
+    "--execute-fixed-septic27",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-septic27-sl2-candidate-artifact/coefficient.txt",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration/msg/strong-septic27-sl2-degree-ten-artifact"
+  ],
+  "compile_command": "clang++ -std=c++20 -O3 -fno-fast-math -ffp-contract=off -Wall -Wextra research/syk-r-charge-concentration/msg/strong-septic27-sl2-degree-ten.cpp -o research/syk-r-charge-concentration/work/strong-septic27-sl2-degree-ten-build/generator",
+  "compile_working_directory": "/Users/Reiko/Project/Research/syk-r-concentration",
+  "initial_free_disk_bytes": 106156519424,
+  "expected_full_archive_payload_bytes": 57395060432,
+  "dominant_live_array_bound_bytes": 12491624112
+}

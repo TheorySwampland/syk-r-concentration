@@ -1,0 +1,1922 @@
+{
+  "schema": "septic27-degree-ten-interrupted-retention-v1",
+  "status": "INTERRUPTED_AT_OWNER_REQUEST",
+  "reason": "Owner reported CPU temperature near 100 C and requested pausing if the marginal benefit was limited; root stopped the finite-range computation.",
+  "recorded_utc": "2026-10-08T03:07:59.805387+00:00",
+  "launcher_failure_type": "KeyboardInterrupt",
+  "child_returncode": -15,
+  "launcher_session_exit_code": 130,
+  "elapsed_seconds": 6272.35925387498,
+  "frozen_bindings_match_at_retention": true,
+  "completed_determinant_spins": [
+    85,
+    83,
+    82,
+    81,
+    80,
+    79,
+    78,
+    77,
+    76,
+    75,
+    74,
+    73,
+    72,
+    71,
+    70,
+    69,
+    68,
+    67,
+    66,
+    65,
+    64,
+    63,
+    62,
+    61,
+    60,
+    59,
+    58,
+    57,
+    56,
+    55,
+    54,
+    53,
+    52,
+    51,
+    50,
+    49,
+    48,
+    47,
+    46,
+    45,
+    44,
+    43,
+    42,
+    41,
+    40,
+    39,
+    38,
+    37,
+    36,
+    35,
+    34,
+    33,
+    32,
+    31,
+    30,
+    29,
+    28,
+    27,
+    26,
+    25,
+    24,
+    23,
+    22,
+    21,
+    20,
+    19,
+    18,
+    17,
+    16,
+    15,
+    14,
+    13,
+    12,
+    11
+  ],
+  "unfinished_determinant_spins": [
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "last_spin": {
+    "spin": 10,
+    "highest_bank_retained": true,
+    "Gram_upper_retained": true,
+    "determinant_record_retained": false
+  },
+  "highest_bank_count": 75,
+  "highest_bank_bytes": 44589478952,
+  "Gram_upper_count": 75,
+  "Gram_upper_bytes": 1123757712,
+  "bank_content_hashing_performed": false,
+  "binary_content_hashing_note": "Original highest banks remain local outside Git. No completed all-bank hash manifest exists. Gram and mask bytes are retained in Git; their SHA-256 is not recomputed for this interruption archive.",
+  "independent_physical_reconstruction_run": false,
+  "FULL_PASS_handoff_emitted": false,
+  "files": [
+    {
+      "path": "execution.log",
+      "bytes": 1707508,
+      "git_retained": true,
+      "sha256": "bd866d0755dc326f9faa99fde72b7ab08dcb6b967ea9e3f666327475db68645d"
+    },
+    {
+      "path": "launcher-failure.json",
+      "bytes": 3118,
+      "git_retained": true,
+      "sha256": "080e38482847ba27da9ff6f1bec8b3ed0894b3d604fb01e2868986fb9f192dce"
+    },
+    {
+      "path": "spin-010-Gram-upper.u32le",
+      "bytes": 25411320,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-010-H.u32le",
+      "bytes": 2102303808,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-010-mask.u32le",
+      "bytes": 589872,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-011-Gram-upper.u32le",
+      "bytes": 30054504,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-011-H.u32le",
+      "bytes": 2231025600,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-011-mask.u32le",
+      "bytes": 575600,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-011.json",
+      "bytes": 41678,
+      "git_retained": true,
+      "sha256": "214ba64308d19db0ac62a277f12a7d22276b0c10b49e2efd6c6954e9bef62d08"
+    },
+    {
+      "path": "spin-012-Gram-upper.u32le",
+      "bytes": 32554380,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-012-H.u32le",
+      "bytes": 2259378856,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-012-mask.u32le",
+      "bytes": 560084,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-012.json",
+      "bytes": 43380,
+      "git_retained": true,
+      "sha256": "2879f7bd36dc8da92c4f709e8ab6d453db13f0fc08e3e24c51c4d7a4dd6f54c5"
+    },
+    {
+      "path": "spin-013-Gram-upper.u32le",
+      "bytes": 36954204,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-013-H.u32le",
+      "bytes": 2337802544,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-013-mask.u32le",
+      "bytes": 543928,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-013.json",
+      "bytes": 46270,
+      "git_retained": true,
+      "sha256": "6388732be5314a4026c261542bdc515da6e3588e4ba34aebc10303ae041e00c0"
+    },
+    {
+      "path": "spin-014-Gram-upper.u32le",
+      "bytes": 38869744,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-014-H.u32le",
+      "bytes": 2321781760,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-014-mask.u32le",
+      "bytes": 526720,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-014.json",
+      "bytes": 47496,
+      "git_retained": true,
+      "sha256": "608cbaedd3070505646a9701709189a33387e3c03e0bff46f45bec8d3b209393"
+    },
+    {
+      "path": "spin-015-Gram-upper.u32le",
+      "bytes": 42679560,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-015-H.u32le",
+      "bytes": 2351403568,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-015-mask.u32le",
+      "bytes": 509072,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-015.json",
+      "bytes": 49743,
+      "git_retained": true,
+      "sha256": "1fc64bc4d8edda22f71ca5a98287dce3ac5bc9bbc771e28829797a72bd74adda"
+    },
+    {
+      "path": "spin-016-Gram-upper.u32le",
+      "bytes": 43851612,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-016-H.u32le",
+      "bytes": 2296895560,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-016-mask.u32le",
+      "bytes": 490580,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-016.json",
+      "bytes": 50451,
+      "git_retained": true,
+      "sha256": "bf38220ba37171e2e5e364604ec689c08de4a17e8a130ffe368e362e83bdeb58"
+    },
+    {
+      "path": "spin-017-Gram-upper.u32le",
+      "bytes": 46841520,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-017-H.u32le",
+      "bytes": 2283214404,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-017-mask.u32le",
+      "bytes": 471836,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-017.json",
+      "bytes": 52109,
+      "git_retained": true,
+      "sha256": "1c8216c523b3bf259a72215117e0e03d089301edc1b00bc552fadfc4cfe512dd"
+    },
+    {
+      "path": "spin-018-Gram-upper.u32le",
+      "bytes": 47074104,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-018-H.u32le",
+      "bytes": 2194922268,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-018-mask.u32le",
+      "bytes": 452468,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-018.json",
+      "bytes": 52237,
+      "git_retained": true,
+      "sha256": "f990ae68a2587d09db41bc532e38cfee7541342b7374bfbd959447032b736205"
+    },
+    {
+      "path": "spin-019-Gram-upper.u32le",
+      "bytes": 49133784,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-019-H.u32le",
+      "bytes": 2146185888,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-019-mask.u32le",
+      "bytes": 433048,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-019.json",
+      "bytes": 53339,
+      "git_retained": true,
+      "sha256": "69c000644641945ec48dd548495772748830126bfb09297fb23b5808a14ad22e"
+    },
+    {
+      "path": "spin-020-Gram-upper.u32le",
+      "bytes": 48481704,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-020-H.u32le",
+      "bytes": 2034242676,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-020-mask.u32le",
+      "bytes": 413212,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-020.json",
+      "bytes": 52990,
+      "git_retained": true,
+      "sha256": "db12bd7e743afbe573a95fff7ecee2429cf30bd7d47ee8c6d67ea573734361b0"
+    },
+    {
+      "path": "spin-021-Gram-upper.u32le",
+      "bytes": 49531104,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-021-H.u32le",
+      "bytes": 1958095808,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-021-mask.u32le",
+      "bytes": 393508,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-021.json",
+      "bytes": 53592,
+      "git_retained": true,
+      "sha256": "fcef51b806640f4fa2006912397f336c2d75e3ba77e987828064974e4d7eaf21"
+    },
+    {
+      "path": "spin-022-Gram-upper.u32le",
+      "bytes": 48010200,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-022-H.u32le",
+      "bytes": 1830227208,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-022-mask.u32le",
+      "bytes": 373592,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-022.json",
+      "bytes": 52764,
+      "git_retained": true,
+      "sha256": "c6096efe775d3bdda71f0fa203dd39f247a99835acf54e89d59bb7622babbe16"
+    },
+    {
+      "path": "spin-023-Gram-upper.u32le",
+      "bytes": 48147484,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-023-H.u32le",
+      "bytes": 1736645504,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-023-mask.u32le",
+      "bytes": 353984,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-023.json",
+      "bytes": 52793,
+      "git_retained": true,
+      "sha256": "578ed3bc1be9d8fd1e39a537e6c5350bb39becefba3109052e7285db720925f0"
+    },
+    {
+      "path": "spin-024-Gram-upper.u32le",
+      "bytes": 45878620,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-024-H.u32le",
+      "bytes": 1601211728,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-024-mask.u32le",
+      "bytes": 334352,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-024.json",
+      "bytes": 51573,
+      "git_retained": true,
+      "sha256": "c52251263a546632f1d3223c1d62a947c7dd3abb5b506e04529964db31009deb"
+    },
+    {
+      "path": "spin-025-Gram-upper.u32le",
+      "bytes": 45267612,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-025-H.u32le",
+      "bytes": 1499330288,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-025-mask.u32le",
+      "bytes": 315184,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-025.json",
+      "bytes": 51203,
+      "git_retained": true,
+      "sha256": "f9dfbee7ed9b79eedba9c0ec2132a9a7e105cb205a5f819efcfb37bcdb8cc12c"
+    },
+    {
+      "path": "spin-026-Gram-upper.u32le",
+      "bytes": 42439684,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-026-H.u32le",
+      "bytes": 1364057688,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-026-mask.u32le",
+      "bytes": 296148,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-026.json",
+      "bytes": 49569,
+      "git_retained": true,
+      "sha256": "71765fd3a8d38d0498d0ade45dcef3f878138aa9cfc54f3e6efcd25b73c974c3"
+    },
+    {
+      "path": "spin-027-Gram-upper.u32le",
+      "bytes": 41159664,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-027-H.u32le",
+      "bytes": 1259719776,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-027-mask.u32le",
+      "bytes": 277716,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-027.json",
+      "bytes": 48770,
+      "git_retained": true,
+      "sha256": "3e129e4e330c6ab5a40ed1edb314da99f23fb02e1072feae20ae2fa26f148ac8"
+    },
+    {
+      "path": "spin-028-Gram-upper.u32le",
+      "bytes": 38045364,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-028-H.u32le",
+      "bytes": 1131958604,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-028-mask.u32le",
+      "bytes": 259564,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-028.json",
+      "bytes": 46946,
+      "git_retained": true,
+      "sha256": "d1802bbaeef86a687545b77aa7a74a6957b2ed19557d17d45a7dbd2e1f2e3c40"
+    },
+    {
+      "path": "spin-029-Gram-upper.u32le",
+      "bytes": 36337812,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-029-H.u32le",
+      "bytes": 1031881344,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-029-mask.u32le",
+      "bytes": 242112,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-029.json",
+      "bytes": 45851,
+      "git_retained": true,
+      "sha256": "543debcf40e75cb96138bfa2f5fcd108914eaa624a5c7ffa3f5c99dd8ccabb43"
+    },
+    {
+      "path": "spin-030-Gram-upper.u32le",
+      "bytes": 33056580,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-030-H.u32le",
+      "bytes": 914868900,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-030-mask.u32le",
+      "bytes": 225060,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-030.json",
+      "bytes": 43667,
+      "git_retained": true,
+      "sha256": "179145e3779804d23cd9d7861b6eb40cb2b23e485380bd6ec97b3cf376577716"
+    },
+    {
+      "path": "spin-031-Gram-upper.u32le",
+      "bytes": 31133940,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-031-H.u32le",
+      "bytes": 823684440,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-031-mask.u32le",
+      "bytes": 208792,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-031.json",
+      "bytes": 42412,
+      "git_retained": true,
+      "sha256": "7598f21ab2e1b6eed43e8de52422a07880e79e61b386371b686ba676086ca4db"
+    },
+    {
+      "path": "spin-032-Gram-upper.u32le",
+      "bytes": 27907920,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-032-H.u32le",
+      "bytes": 720884880,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-032-mask.u32le",
+      "bytes": 193008,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-032.json",
+      "bytes": 40161,
+      "git_retained": true,
+      "sha256": "62e7e00bbd2f967ba91e0c52fe4974525a3e44fefb52638e20e3af57ca8887e7"
+    },
+    {
+      "path": "spin-033-Gram-upper.u32le",
+      "bytes": 25898404,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-033-H.u32le",
+      "bytes": 640674272,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-033-mask.u32le",
+      "bytes": 178064,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-033.json",
+      "bytes": 38663,
+      "git_retained": true,
+      "sha256": "30395ad7f9eeb1ecff3fa5f2e43db0820632b5b0c2d56cfc450f6ce43b427b3f"
+    },
+    {
+      "path": "spin-034-Gram-upper.u32le",
+      "bytes": 22882612,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-034-H.u32le",
+      "bytes": 553525176,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-034-mask.u32le",
+      "bytes": 163668,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-034.json",
+      "bytes": 36341,
+      "git_retained": true,
+      "sha256": "a45c818c4ca8e675ccc4c878c9739a8de01ae4bd977b4d55d134236ac3d4d2d3"
+    },
+    {
+      "path": "spin-035-Gram-upper.u32le",
+      "bytes": 20949864,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-035-H.u32le",
+      "bytes": 485840096,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-035-mask.u32le",
+      "bytes": 150136,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-035.json",
+      "bytes": 34731,
+      "git_retained": true,
+      "sha256": "ac3bf15c981b350dbe0cb1ddd01edbec2690fecfaa0d3de9074e4e64764f07d7"
+    },
+    {
+      "path": "spin-036-Gram-upper.u32le",
+      "bytes": 18222684,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-036-H.u32le",
+      "bytes": 414045456,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-036-mask.u32le",
+      "bytes": 137192,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-036.json",
+      "bytes": 32356,
+      "git_retained": true,
+      "sha256": "3e6e1b12efdb20389d17d00c1413f20337a2bcf6ad8a3c4b98712076eade6080"
+    },
+    {
+      "path": "spin-037-Gram-upper.u32le",
+      "bytes": 16479540,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-037-H.u32le",
+      "bytes": 359082920,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-037-mask.u32le",
+      "bytes": 125116,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-037.json",
+      "bytes": 30770,
+      "git_retained": true,
+      "sha256": "094d2212c7b0255eee313d2188347820b1652ff8c546e69c37150c751120ca12"
+    },
+    {
+      "path": "spin-038-Gram-upper.u32le",
+      "bytes": 14113984,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-038-H.u32le",
+      "bytes": 301817216,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-038-mask.u32le",
+      "bytes": 113636,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-038.json",
+      "bytes": 28436,
+      "git_retained": true,
+      "sha256": "bd2a866ef3d24d626faebc5dcd194328dab98c4b5af2d437a79886674a9f1bb9"
+    },
+    {
+      "path": "spin-039-Gram-upper.u32le",
+      "bytes": 12575112,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-039-H.u32le",
+      "bytes": 258251084,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-039-mask.u32le",
+      "bytes": 103012,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-039.json",
+      "bytes": 26819,
+      "git_retained": true,
+      "sha256": "b15225e8e8937a45ac244d44d8df1732756fd22b010ac72fc5285c6c328d9eca"
+    },
+    {
+      "path": "spin-040-Gram-upper.u32le",
+      "bytes": 10630660,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-040-H.u32le",
+      "bytes": 214328120,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-040-mask.u32le",
+      "bytes": 92984,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-040.json",
+      "bytes": 24616,
+      "git_retained": true,
+      "sha256": "9f44d5c736a9fc6d8981e7d421d4ec74c7d31ff71940a2136af84fdc0bd85bfb"
+    },
+    {
+      "path": "spin-041-Gram-upper.u32le",
+      "bytes": 9344164,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-041-H.u32le",
+      "bytes": 181014004,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-041-mask.u32le",
+      "bytes": 83764,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-041.json",
+      "bytes": 23034,
+      "git_retained": true,
+      "sha256": "de5bfaa214936a297a53438eafb806beecd69e0dd78c78954fde87cb1f9a269b"
+    },
+    {
+      "path": "spin-042-Gram-upper.u32le",
+      "bytes": 7757860,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-042-H.u32le",
+      "bytes": 147911280,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-042-mask.u32le",
+      "bytes": 75120,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-042.json",
+      "bytes": 21007,
+      "git_retained": true,
+      "sha256": "f6fd19c023232080af837cd9bc0ed4120184e687ef46b1929d37a68e8541bda9"
+    },
+    {
+      "path": "spin-043-Gram-upper.u32le",
+      "bytes": 6745464,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-043-H.u32le",
+      "bytes": 123459984,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-043-mask.u32le",
+      "bytes": 67244,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-043.json",
+      "bytes": 19542,
+      "git_retained": true,
+      "sha256": "b625e66eebf60b79b241f9e3ee45b76c35b26c6e11d6d7618c639644306cf08b"
+    },
+    {
+      "path": "spin-044-Gram-upper.u32le",
+      "bytes": 5507880,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-044-H.u32le",
+      "bytes": 99374100,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-044-mask.u32le",
+      "bytes": 59900,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-044.json",
+      "bytes": 17610,
+      "git_retained": true,
+      "sha256": "5f2c55476e89cab82105860542c03b69e18b236b260219ffa5c4f34e5820c6a5"
+    },
+    {
+      "path": "spin-045-Gram-upper.u32le",
+      "bytes": 4727812,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-045-H.u32le",
+      "bytes": 81866768,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-045-mask.u32le",
+      "bytes": 53264,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-045.json",
+      "bytes": 16325,
+      "git_retained": true,
+      "sha256": "fe6fd4c326b3151a181ad837bfc2cd49fecf0da5060c38fc7c90aab6dde1f508"
+    },
+    {
+      "path": "spin-046-Gram-upper.u32le",
+      "bytes": 3800524,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-046-H.u32le",
+      "bytes": 64925848,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-046-mask.u32le",
+      "bytes": 47116,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-046.json",
+      "bytes": 14604,
+      "git_retained": true,
+      "sha256": "88155cdf96712e27b7e7bd571214e631fb195b67d604da9ef8ccb79450b7769d"
+    },
+    {
+      "path": "spin-047-Gram-upper.u32le",
+      "bytes": 3213112,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-047-H.u32le",
+      "bytes": 52712268,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-047-mask.u32le",
+      "bytes": 41604,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-047.json",
+      "bytes": 13396,
+      "git_retained": true,
+      "sha256": "dd96e3d7df1a476818a247619bd761cf45b98acc1b81cdd69d51a8e1564f47d2"
+    },
+    {
+      "path": "spin-048-Gram-upper.u32le",
+      "bytes": 2538004,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-048-H.u32le",
+      "bytes": 41139536,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-048-mask.u32le",
+      "bytes": 36536,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-048.json",
+      "bytes": 11864,
+      "git_retained": true,
+      "sha256": "cc3639b9c35f50cd05a65d7612005fadc6c2e5e1de2437365a5bf6f9a377792a"
+    },
+    {
+      "path": "spin-049-Gram-upper.u32le",
+      "bytes": 2123860,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-049-H.u32le",
+      "bytes": 32992960,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-049-mask.u32le",
+      "bytes": 32032,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-049.json",
+      "bytes": 10852,
+      "git_retained": true,
+      "sha256": "ae038ac42914cf20ef26daf7fb1f0da9b8642f5a46485b786434a86c4239d667"
+    },
+    {
+      "path": "spin-050-Gram-upper.u32le",
+      "bytes": 1643484,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-050-H.u32le",
+      "bytes": 25288272,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-050-mask.u32le",
+      "bytes": 27912,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-050.json",
+      "bytes": 9559,
+      "git_retained": true,
+      "sha256": "cdeb1e0dffd9f949270374658cb9ecc97e7b8111dfd59ea83ed9b5e809ad9add"
+    },
+    {
+      "path": "spin-051-Gram-upper.u32le",
+      "bytes": 1356304,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-051-H.u32le",
+      "bytes": 19989024,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-051-mask.u32le",
+      "bytes": 24288,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-051.json",
+      "bytes": 8767,
+      "git_retained": true,
+      "sha256": "fbaafa5a2b466a7eec16dfe6eecd308745a1eaf8c92396ee2d1acc8a33181370"
+    },
+    {
+      "path": "spin-052-Gram-upper.u32le",
+      "bytes": 1032484,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-052-H.u32le",
+      "bytes": 15075128,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-052-mask.u32le",
+      "bytes": 20996,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-052.json",
+      "bytes": 7726,
+      "git_retained": true,
+      "sha256": "c813c8f4e51c70d77c445012815f0762302650c4e507363c0bd94bdf7cf48f79"
+    },
+    {
+      "path": "spin-053-Gram-upper.u32le",
+      "bytes": 841104,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-053-H.u32le",
+      "bytes": 11744352,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-053-mask.u32le",
+      "bytes": 18124,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-053.json",
+      "bytes": 7025,
+      "git_retained": true,
+      "sha256": "b363c70c5c69db85d40b14753b587edfbbe5a7be16af44067d4fa209d05cdfcd"
+    },
+    {
+      "path": "spin-054-Gram-upper.u32le",
+      "bytes": 623844,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-054-H.u32le",
+      "bytes": 8666856,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-054-mask.u32le",
+      "bytes": 15532,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-054.json",
+      "bytes": 6142,
+      "git_retained": true,
+      "sha256": "6179893b7a466dce66cbdc10cca6efd3e41467b03f986e258c99ba637c933e33"
+    },
+    {
+      "path": "spin-055-Gram-upper.u32le",
+      "bytes": 505012,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-055-H.u32le",
+      "bytes": 6676600,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-055-mask.u32le",
+      "bytes": 13300,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-055.json",
+      "bytes": 5609,
+      "git_retained": true,
+      "sha256": "f5e14ef99b1f22b667fc70b32dac55a0014edecc8d30fb0733b5ba517ef927f1"
+    },
+    {
+      "path": "spin-056-Gram-upper.u32le",
+      "bytes": 365512,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-056-H.u32le",
+      "bytes": 4821684,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-056-mask.u32le",
+      "bytes": 11292,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-056.json",
+      "bytes": 4869,
+      "git_retained": true,
+      "sha256": "b863fee2265ae0b79415f8a8f0934050021cf3c34d7a6f51ad19fb30342fac5c"
+    },
+    {
+      "path": "spin-057-Gram-upper.u32le",
+      "bytes": 291084,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-057-H.u32le",
+      "bytes": 3651504,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-057-mask.u32le",
+      "bytes": 9584,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-057.json",
+      "bytes": 4403,
+      "git_retained": true,
+      "sha256": "7458c0b6f2a9f409dd80abd68938c4845b9f1e384dbc421bddb4f41528a297c3"
+    },
+    {
+      "path": "spin-058-Gram-upper.u32le",
+      "bytes": 206724,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-058-H.u32le",
+      "bytes": 2587260,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-058-mask.u32le",
+      "bytes": 8060,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-058.json",
+      "bytes": 3800,
+      "git_retained": true,
+      "sha256": "9bab72c5d1a710986deb7de00134a662f9a483ccccdae418c13fabed40676b71"
+    },
+    {
+      "path": "spin-059-Gram-upper.u32le",
+      "bytes": 161880,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-059-H.u32le",
+      "bytes": 1924384,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-059-mask.u32le",
+      "bytes": 6776,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-059.json",
+      "bytes": 3453,
+      "git_retained": true,
+      "sha256": "368ef597986f5fc1e2979b229d74bc1c46095f80dff3a0b4676b9e3f53996031"
+    },
+    {
+      "path": "spin-060-Gram-upper.u32le",
+      "bytes": 111864,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-060-H.u32le",
+      "bytes": 1331040,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-060-mask.u32le",
+      "bytes": 5640,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-060.json",
+      "bytes": 2973,
+      "git_retained": true,
+      "sha256": "082d8fe268f6d76320b67436e7bb4c223c8b0fc336cb6aa83eb098e6b47cbc95"
+    },
+    {
+      "path": "spin-061-Gram-upper.u32le",
+      "bytes": 87780,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-061-H.u32le",
+      "bytes": 981464,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-061-mask.u32le",
+      "bytes": 4696,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-061.json",
+      "bytes": 2701,
+      "git_retained": true,
+      "sha256": "f5ca92690d0f7fd6ebf0a6ce5ca4f18d04289dd0c6e56bb8768be697b74729b5"
+    },
+    {
+      "path": "spin-062-Gram-upper.u32le",
+      "bytes": 58140,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-062-H.u32le",
+      "bytes": 656200,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-062-mask.u32le",
+      "bytes": 3860,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-062.json",
+      "bytes": 2318,
+      "git_retained": true,
+      "sha256": "e388987e69570bd67bea4677546a8c4b02bed91087cf7e24301a8d19ad4ca9f4"
+    },
+    {
+      "path": "spin-063-Gram-upper.u32le",
+      "bytes": 44700,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-063-H.u32le",
+      "bytes": 473820,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-063-mask.u32le",
+      "bytes": 3180,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-063.json",
+      "bytes": 2112,
+      "git_retained": true,
+      "sha256": "fe81abc1be8c1a40ae4b1009852f41f6f1be056e9f9f75d1bb3f2c2b9960833d"
+    },
+    {
+      "path": "spin-064-Gram-upper.u32le",
+      "bytes": 29040,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-064-H.u32le",
+      "bytes": 310080,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-064-mask.u32le",
+      "bytes": 2584,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-064.json",
+      "bytes": 1829,
+      "git_retained": true,
+      "sha256": "942ad901df8a67cfb94821cae630a58e697fd49d4b461eb3db74edc1d315a2d0"
+    },
+    {
+      "path": "spin-065-Gram-upper.u32le",
+      "bytes": 22260,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-065-H.u32le",
+      "bytes": 220920,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-065-mask.u32le",
+      "bytes": 2104,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-065.json",
+      "bytes": 1676,
+      "git_retained": true,
+      "sha256": "af8dab976df33856b73f4b374f2fda5567f27b04676329748e395d1066418236"
+    },
+    {
+      "path": "spin-066-Gram-upper.u32le",
+      "bytes": 13612,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-066-H.u32le",
+      "bytes": 138088,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-066-mask.u32le",
+      "bytes": 1684,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-066.json",
+      "bytes": 1470,
+      "git_retained": true,
+      "sha256": "a1d68da762f27072ace9c3d00f9a2a8c2bc967f969d9acbb68101046437bcde6"
+    },
+    {
+      "path": "spin-067-Gram-upper.u32le",
+      "bytes": 10512,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-067-H.u32le",
+      "bytes": 97632,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-067-mask.u32le",
+      "bytes": 1356,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-067.json",
+      "bytes": 1383,
+      "git_retained": true,
+      "sha256": "714430e0da6231ef3dca4e40e025aee8399de5bb52353bb2c5aef9b9727a9cac"
+    },
+    {
+      "path": "spin-068-Gram-upper.u32le",
+      "bytes": 6160,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-068-H.u32le",
+      "bytes": 58740,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-068-mask.u32le",
+      "bytes": 1068,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-068.json",
+      "bytes": 1223,
+      "git_retained": true,
+      "sha256": "5ef74a8fae401b216c6aef7a5db8498c1362e863d926fb7d5dc4e74b5fef68ac"
+    },
+    {
+      "path": "spin-069-Gram-upper.u32le",
+      "bytes": 4704,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-069-H.u32le",
+      "bytes": 40704,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-069-mask.u32le",
+      "bytes": 848,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-069.json",
+      "bytes": 1160,
+      "git_retained": true,
+      "sha256": "71079e67c4e9501c18634ffb344653595937224f7e7b7604bf51ec7b7ac86cab"
+    },
+    {
+      "path": "spin-070-Gram-upper.u32le",
+      "bytes": 2664,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-070-H.u32le",
+      "bytes": 23616,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-070-mask.u32le",
+      "bytes": 656,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-070.json",
+      "bytes": 1056,
+      "git_retained": true,
+      "sha256": "a49a850ee0dad18d5ca763d27da620a6d16bf806eb908d007f59e973bdb647cf"
+    },
+    {
+      "path": "spin-071-Gram-upper.u32le",
+      "bytes": 1984,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-071-H.u32le",
+      "bytes": 15872,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-071-mask.u32le",
+      "bytes": 512,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-071.json",
+      "bytes": 1008,
+      "git_retained": true,
+      "sha256": "6ec4d83bd40da5dd9609146443e8505bdf84494bca69fa3db8b518abf75464b5"
+    },
+    {
+      "path": "spin-072-Gram-upper.u32le",
+      "bytes": 1012,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-072-H.u32le",
+      "bytes": 8536,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-072-mask.u32le",
+      "bytes": 388,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-072.json",
+      "bytes": 924,
+      "git_retained": true,
+      "sha256": "af186da2b0ba0a306757933735b45b00754dabcab16e988243682d1f5876cbc7"
+    },
+    {
+      "path": "spin-073-Gram-upper.u32le",
+      "bytes": 840,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-073-H.u32le",
+      "bytes": 6000,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-073-mask.u32le",
+      "bytes": 300,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-073.json",
+      "bytes": 900,
+      "git_retained": true,
+      "sha256": "5c02289cc3380026c95c1666774416cccc86a6a0767166e7206c972ac2ebe957"
+    },
+    {
+      "path": "spin-074-Gram-upper.u32le",
+      "bytes": 364,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-074-H.u32le",
+      "bytes": 2860,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-074-mask.u32le",
+      "bytes": 220,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-074.json",
+      "bytes": 843,
+      "git_retained": true,
+      "sha256": "03f0c788175f0175834dba2bd98c9fea9075e8d076e86646365697f2b52e6e26"
+    },
+    {
+      "path": "spin-075-Gram-upper.u32le",
+      "bytes": 312,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-075-H.u32le",
+      "bytes": 2016,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-075-mask.u32le",
+      "bytes": 168,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-075.json",
+      "bytes": 835,
+      "git_retained": true,
+      "sha256": "09ec94ae276f4a08e90cd744dd657529976111e16dfb2bf1f205a41c6ae413fd"
+    },
+    {
+      "path": "spin-076-Gram-upper.u32le",
+      "bytes": 144,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-076-H.u32le",
+      "bytes": 960,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-076-mask.u32le",
+      "bytes": 120,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-076.json",
+      "bytes": 791,
+      "git_retained": true,
+      "sha256": "1c9a77719e1670f9b5fe4f3b5434cbbec0f176c8a7d00950d59fc456345b5f9c"
+    },
+    {
+      "path": "spin-077-Gram-upper.u32le",
+      "bytes": 112,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-077-H.u32le",
+      "bytes": 616,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-077-mask.u32le",
+      "bytes": 88,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-077.json",
+      "bytes": 783,
+      "git_retained": true,
+      "sha256": "7f0cc4ffae51db51fc1070442777cfc5b430b3f2d17bf152d9613a791c8c41a9"
+    },
+    {
+      "path": "spin-078-Gram-upper.u32le",
+      "bytes": 40,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-078-H.u32le",
+      "bytes": 240,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-078-mask.u32le",
+      "bytes": 60,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-078.json",
+      "bytes": 757,
+      "git_retained": true,
+      "sha256": "11b5025c974c614917dd083bbe8b78c2e9513799de32c19a495d86ab67c8d222"
+    },
+    {
+      "path": "spin-079-Gram-upper.u32le",
+      "bytes": 40,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-079-H.u32le",
+      "bytes": 176,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-079-mask.u32le",
+      "bytes": 44,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-079.json",
+      "bytes": 756,
+      "git_retained": true,
+      "sha256": "638eaa6145ad2ba3bb95216bc4b601c7de7ad2630284f7f022646a70437a237a"
+    },
+    {
+      "path": "spin-080-Gram-upper.u32le",
+      "bytes": 12,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-080-H.u32le",
+      "bytes": 56,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-080-mask.u32le",
+      "bytes": 28,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-080.json",
+      "bytes": 731,
+      "git_retained": true,
+      "sha256": "bd2a2d6e267b0887eded493dace2990d5f3a85e928f8bb524106e8c5a3a3d522"
+    },
+    {
+      "path": "spin-081-Gram-upper.u32le",
+      "bytes": 12,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-081-H.u32le",
+      "bytes": 40,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-081-mask.u32le",
+      "bytes": 20,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-081.json",
+      "bytes": 729,
+      "git_retained": true,
+      "sha256": "38b073a27d37b3b3c3ea8bca140f0ad0db11af0998ff86596a7b954993cfb5d2"
+    },
+    {
+      "path": "spin-082-Gram-upper.u32le",
+      "bytes": 4,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-082-H.u32le",
+      "bytes": 12,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-082-mask.u32le",
+      "bytes": 12,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-082.json",
+      "bytes": 718,
+      "git_retained": true,
+      "sha256": "0c9cb4571e5f71ea3f4733ddddcf71ecbd468a3df6ed78c4b9c813f26711fd6d"
+    },
+    {
+      "path": "spin-083-Gram-upper.u32le",
+      "bytes": 4,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-083-H.u32le",
+      "bytes": 8,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-083-mask.u32le",
+      "bytes": 8,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-083.json",
+      "bytes": 717,
+      "git_retained": true,
+      "sha256": "e75af490fa0aa9ef855701dca74bdd4bb86ac9dd81ddbc7b552121dda04e9f08"
+    },
+    {
+      "path": "spin-085-Gram-upper.u32le",
+      "bytes": 4,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-085-H.u32le",
+      "bytes": 4,
+      "git_retained": false,
+      "sha256": null
+    },
+    {
+      "path": "spin-085-mask.u32le",
+      "bytes": 4,
+      "git_retained": true,
+      "sha256": null
+    },
+    {
+      "path": "spin-085.json",
+      "bytes": 714,
+      "git_retained": true,
+      "sha256": "e3f22a891c025824b0e7bffeca5ab4a8860c283dfbe299e2b861041a22bc0fdb"
+    }
+  ]
+}
