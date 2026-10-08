@@ -1989,3 +1989,26 @@ At the first boundary $N=3q+1$, $p=q$, the remaining possible obstruction shapes
 \]
 
 The [complete refinement](../msg/veronese-bcr-range-refinement.md), SHA-256 `71fff27b091b57a502900ba3e1d2b5e11aa5dc377c60e3b77124b9c1762d46ac`, passed a fresh independent [whole-source review](../msg/veronese-bcr-range-refinement-review.md), SHA-256 `9dbabb8cc57f8b58e66dfb758c92dd4f0b5224d5859cc03debd2b28a38b439d9`. Root read the full source and review and directly inspected the primary corollary and proof. The earlier frozen sources remain intact; this result supplies the explicit scope clarification. No computation, rank scan, or certificate replay was used. The retained shapes remain unresolved, and generic RC coverage is unchanged.
+
+## 85. Conditional septic27 concentration extension
+
+Suppose one actual $C\in\Lambda^7\mathbb C^{27}$ has incoming rank $r_3(C)=2925$ and outgoing rank $r_{10}(C)=8433360$, equivalently $H_C^{10}=0$ on that incoming-rank locus. Then generic GCW and the fixed RC statement hold at
+
+\[
+\boxed{N=40,42,43,45.}
+\]
+
+Full-space open intersection with accepted GCW27 gives a strong coefficient $D$ of support $[11,16]$. Accepted depth inheritance supplies one rank-26 quadratic $L$ with both $L^2:H_D^{11}\hookrightarrow H_D^{15}$ and $L:H_D^{12}\hookrightarrow H_D^{14}$. The original invariant witness is not required to have these extra properties. Applying the already accepted auxiliary transfers to this same strong full-depth pair gives:
+
+| Auxiliary dimension | Resulting dimension | Support |
+| ---: | ---: | --- |
+| 13 | 40 | $[17,23]$ |
+| 15 | 42 | $[18,24]$ |
+| 16 | 43 | $[18,25]$ |
+| 18 | 45 | $[19,26]$ |
+
+The fifteen-variable theorem is uniform in the old bottom and applies at eleven, supplying dimension 42. The eighteen-variable theorem retains the actual incoming boundary at relative degree seven; it establishes exactness there rather than outgoing injection. Each resulting interval is the integer closed GCW window, so the full-coefficient-space open and exact Euler indices give RC with its original zero-index clause.
+
+The [complete conditional corollary](../msg/strong-septic27-concentration-corollary.md), SHA-256 `59cde85afcbeb9ca259840effc8acd1c3e609c1e246c47415b974fe9e0652f29`, passed a fresh [whole-source review](../msg/strong-septic27-concentration-corollary-review.md), SHA-256 `7bb8a2960ade31845d9ef78474f7d9736a796ca6991b5574e887cc9d5543dbd0`. The reviewer read all five complete direct premise pairs and the fixed baseline; root read the complete corollary and review. No certificate was replayed.
+
+The septic27 critical premise is not accepted by this result. Accordingly the accepted coverage at the start of this file remains unchanged. Once that premise is independently established, the conditional coverage would be every $7\le N\le43$, plus $45$, with first gap $44$. The transfer outputs have no proved reusable strongness or depth, and this implication does not license iteration or prove universal RC.
