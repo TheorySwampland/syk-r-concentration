@@ -1,6 +1,6 @@
 {
   "schema": "evidence-cleanup-v1",
-  "status": "FILES_CLEANED_HISTORY_PENDING",
+  "status": "CLEANUP_COMPLETE",
   "date_utc": "2026-10-08T04:55:40.789551+00:00",
   "pre_cleanup_HEAD": "b72d07fd23d42b37a32f76504e3d5e67ab13c011",
   "authorization": "Owner requested upstream evidence citation first, cleanup, and commit; prior authorization includes related generated-artifact Git history.",
@@ -53,5 +53,23 @@
   },
   "observed_remote_main": "b72d07fd23d42b37a32f76504e3d5e67ab13c011",
   "pre_cleanup_commit_count": 94,
-  "history_cleanup_method": "Exact path filtering of all local refs, no automatic gc or repacking; explicit object pruning after tree/connectivity validation; lease-protected update of remote main."
+  "history_cleanup_method": "Exact path filtering of all local refs, no automatic gc or repacking; explicit object pruning after tree/connectivity validation; lease-protected update of remote main.",
+  "history_commit_count_preserved": 95,
+  "commit_map": "commit-map.txt",
+  "post_filter_HEAD": "0c8a25220b6e6e3f7ec7ed3c629e021ec09aa07e",
+  "retained_HEAD_tree_unchanged_by_history_filter": true,
+  "removed_paths_in_reachable_history": 0,
+  "reflogs_expired": true,
+  "unreachable_objects_pruned": true,
+  "repacking_performed": false,
+  "git_connectivity_check": "PASS",
+  "measured_pre_cleanup_repository_kib": 129200,
+  "measured_post_cleanup_repository_kib": 27684,
+  "measured_post_cleanup_git_kib": 15952,
+  "measurement_note": "Measured after file removal, history filtering, object pruning, and lease-protected remote rewrite; final bookkeeping adds only small records.",
+  "remote_history_rewrite_verified": true,
+  "remote_main_verified_after_rewrite": "0c8a25220b6e6e3f7ec7ed3c629e021ec09aa07e",
+  "remote_verification_note": "Explicit force-with-lease used observed_remote_main; final bookkeeping is a normal descendant commit and is checked against the live remote after publication.",
+  "largest_reachable_blob_bytes": 649525,
+  "largest_reachable_blob_kind": "cleanup deletion manifest; no legacy matrix/vector array blob remains"
 }
