@@ -1917,3 +1917,51 @@ For odd order, use $r=q,J=0$. Then $S\le(q+1)^{q-1}t^{q-1}$, and applying coeffi
 The [complete efficient construction](../msg/laughlin-efficient-common-quotient.md), SHA-256 `3505a9c992635a8c0f321a1b4624e0211fb7dc23be1c6ed62bc06f45894a616d`, passed a [fresh whole-source review](../msg/laughlin-efficient-common-quotient-review.md) without correction. The reviewer read both complete dependencies and checked all mixed subsets, both digit arguments, the cases $B=1,J=0,r=2$, every constant, normalization, actual incoming maps, spectators, and the floor. Root read the whole proof and review. No computation, rank scan, or certificate replay was used.
 
 This is a growing vanishing range for the explicit Laughlin family. For fixed $q$ it has order $m^{1/(2q-2)}$, while $\dim V_m=m(q-1)+1$ grows linearly. The central concentration window and full generic RC remain unresolved; accepted generic parameter coverage is unchanged.
+
+## 82. Actual coordinate filling and a stable partition length bound
+
+Let $q\ge3$ be odd, $s\ge q+1$, and $d\ge0$. For the stable Veronese homology $\mathcal K^{(q)}_{d,s}$ of result 3, every surviving partition satisfies
+
+\[
+\boxed{\ell(\mu)\le d+q-s+1.}
+\]
+
+A nonpositive right side forces zero homology. The bound holds in every coefficient degree and for every multiplicity, before imposing a finite-dimensional width cutoff.
+
+The proof splits the actual transposed complex along one coordinate $E=\mathbb Ce\oplus U$. At fixed $e$-weight $w$, the terms containing $e$ in the exterior factor form a subcomplex; the terms without it form the quotient. At chain index $d$, their row homologies are, up to fixed symmetric tensor factors, $\widetilde{\mathcal K}^{(q)}_{d-w+1,s-1}(U)$ and $\widetilde{\mathcal K}^{(q)}_{d-w,s}(U)$. The cross-row map is retained in the short exact sequence. The primary vanishing theorem for uniform matching complexes gives $\mathcal K^{(q)}_{b,t}=0$ when $t\ge q+b$. The resulting long exact sequence kills every coordinate weight $w\ge d+q-s+2$. Highest weights and stable transposition then give the displayed length bound.
+
+At the maximal weight $d+1$, there is an explicit right inverse. All coefficient factors have the form $e\wedge a$, and the exterior factor already contains $e$. An incoming factor from $\Lambda^qU$ is the only surviving omission; exterior comultiplication splits off that factor and fills the entire weight space. Thus the proof uses actual boundaries rather than a dimension comparison.
+
+At the first physical boundary $N=3q+1$, $p=q$, the stable excess is $s=2q+1$. Combining the accepted exact-width reduction with this theorem leaves only possible shapes
+
+\[
+\boxed{\mu=(3q+1,\nu),\quad |\nu|=q(d-1),\quad
+\ell(\mu)\le d-q,\quad \ell(\nu)\le d-q-1,\quad \nu_1>q.}
+\]
+
+In particular the entire previously identified zero-correction family $(s+q,q^{d-2},q-1,1)$, including every chain multiplicity, consists of upper boundaries. The rectangular tail $(q^{d-1})$ is also excluded. The other shapes satisfying the displayed constraints remain uncontrolled.
+
+The [complete proof](../msg/veronese-extremal-coordinate-filling.md), SHA-256 `3b6bf51d0735aea8b6af513ab71265313fddbc33bfaae3d93b0b16c16be853ee`, passed an uninvolved [whole-source review](../msg/veronese-extremal-coordinate-filling-review.md), SHA-256 `12958b08621f43a77fc8293e0568ed800292c9ce72c784b18c865539096040f1`. Root read the complete proof and review, and directly checked [Raicu, Theorem 2.2 and its proof, pp. 1209–1210](https://ems.press/content/serial-article-files/32122?nt=1). The review verifies both actual row maps, every residual degree, the augmented case, all multiplicities, and the physical excess. No numerical rank experiment or certificate replay was used. This shape exclusion does not extend the accepted finite coefficient interval or prove any new generic RC parameter.
+
+## 83. Cluster obstruction to literal-square contraction
+
+Let $p\ge2$ be even, $m\ge3$ odd, $W=\mathbb C[u]_{\le m(p-1)}$, $n=\dim W$, and $A=\Delta_p^m\in\Lambda^pW$. Regard its literal square $F=A^2$ as a covariant $2p$-form on $E=W^*$. For a codimension-$c$ subspace $H\subset E$, of dimension $N\ge p$, let $T_{F|H}$ be its symmetric middle contraction on $\Lambda^pH$. If some $1\le d\le p$ satisfies
+
+\[
+d+c\le n,\qquad
+m\left\lfloor\frac{(d-1)^2}{4}\right\rfloor>\binom d2+dc,
+\]
+
+then every such restriction satisfies
+
+\[
+\boxed{\operatorname{corank}T_{F|H}\ge\binom{N-d}{p-d}>0.}
+\]
+
+In the shuffle expression for $A^2$, clustering any $d$ slots forces the indicated minimum vanishing order, by distributing the slots between its two factors. The total order of any $d$ distinct evaluation derivatives through order $d+c-1$ is at most $\binom d2+dc$. Thus the whole $d$th exterior power of that osculating space annihilates $F$. Its intersection with every codimension-$c$ subspace contains a $d$-plane $D$; wedging its volume with $\Lambda^{p-d}(H/D)$ gives the explicit radical subspace and corank.
+
+Taking $d=5$ proves that for even $p\ge6$, the full contraction at $m=3$ has corank at least $\binom{n-5}{p-5}$, and every hyperplane restriction at odd $m\ge5$ has corank at least $\binom{n-6}{p-5}$. In particular, the accepted $A=\Delta_6^3$ on sixteen orbitals has all ordinary power maps of maximal rank, but its literal degree-twelve square has middle contraction corank at least eleven on $\Lambda^6W^*$. The nonsingular contraction supplied by its ordinary square Lefschetz theorem instead concerns the degree-four top dual and source degree two. These are different maps.
+
+The [complete obstruction](../msg/laughlin-square-contraction-obstruction.md), SHA-256 `0e3e252a3127b2123dae3b601570e1ba5d146bc33c650c32e5ed9b81b0cfcc32`, passed a fresh [whole-source review](../msg/laughlin-square-contraction-obstruction-review.md), SHA-256 `9a12d69d73c1f49bd67ee06340577234a65b69ae529340fe20dc4e63ebddea81`. Root read both complete files. The review checked the full contraction identity, all restrictions, exact radical dimension, accepted order-six premise, top-dual translation, and every limitation. No rank experiment or certificate replay was used.
+
+This excludes the proposed literal-square hyperplane construction in the stated range. It leaves higher-codimension restrictions outside the inequality open, as well as unrestricted inverse forms and the uniform interior strong-seed problem. These special-family kernels do not refute generic RC or alter its accepted coverage.

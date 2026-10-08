@@ -12,6 +12,8 @@ The [strong quintic seed on 25 variables](msg/strong-quintic25-sl2-degree-ten.md
 
 An [explicit Laughlin block quotient](msg/laughlin-common-block-quotient.md) and its [polynomial threshold](msg/laughlin-efficient-common-quotient.md) now prove a growing exact range for every odd order $q\ge3$ and every integer $K\ge0$: if $m\ge4(q-1)(q-2)(q+1)^{2q-2}(K+1)^{2q-2}$ is odd, then $H^p_{\Delta_q^m}=0$ for all $0\le p\le K$, including the actual incoming image and arbitrary spectators. Complete independent reviews passed. The same construction proves eventual even-order Koszul exactness and common-map universality for every fixed target. These explicit-family results do not reach the moving central window or change the generic RC coverage above; see results 80–81.
 
+The [actual coordinate-filling theorem](msg/veronese-extremal-coordinate-filling.md) now bounds every stable obstruction partition by $\ell(\mu)\le d+q-s+1$. At the first universal boundary this removes the complete zero-correction family and rectangular tail in every coefficient degree, while shorter shapes remain open. A separate [cluster obstruction](msg/laughlin-square-contraction-obstruction.md) rules out the proposed literal Laughlin-square hyperplane construction of strong seeds in its stated range. Both complete proofs passed fresh independent review; results 82–83 record their scope.
+
 ## Orientation
 
 * [Input guide](input/README.md): provenance and the accepted boundary of the imported research.
