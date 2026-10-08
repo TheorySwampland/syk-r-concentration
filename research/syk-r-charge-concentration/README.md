@@ -10,6 +10,8 @@ The [rational strong nonic seed](msg/casimir-strong-nonic-seed.md) at $N=21$ has
 
 The [strong quintic seed on 25 variables](msg/strong-quintic25-sl2-degree-ten.md) now passes [complete independent reconstruction and proof review](msg/strong-quintic25-sl2-degree-ten-review.md). Its exact degree-ten rank, combined with accepted full-space openness and actual thirteen- and fifteen-variable transfer theorems, adds dimensions 38, 40, 53, and 55. The [retention record](msg/strong-quintic25-sl2-degree-ten-retention.md) identifies the complete versioned Gram evidence and the ten-gigabyte vector banks preserved locally outside Git. The [common seed criterion](msg/common-degree-ten-seed-bridge.md) still leaves strong septic27 and nonic29 unproved; they would give septic40 and nonic32. A separate [exact auxiliary induction criterion](msg/two-variable-auxiliary-induction-criterion.md) targets unbounded dimension, with its mixed-action existence step also unresolved.
 
+An [explicit Laughlin block quotient](msg/laughlin-common-block-quotient.md) and its [polynomial threshold](msg/laughlin-efficient-common-quotient.md) now prove a growing exact range for every odd order $q\ge3$ and every integer $K\ge0$: if $m\ge4(q-1)(q-2)(q+1)^{2q-2}(K+1)^{2q-2}$ is odd, then $H^p_{\Delta_q^m}=0$ for all $0\le p\le K$, including the actual incoming image and arbitrary spectators. Complete independent reviews passed. The same construction proves eventual even-order Koszul exactness and common-map universality for every fixed target. These explicit-family results do not reach the moving central window or change the generic RC coverage above; see results 80–81.
+
 ## Orientation
 
 * [Input guide](input/README.md): provenance and the accepted boundary of the imported research.

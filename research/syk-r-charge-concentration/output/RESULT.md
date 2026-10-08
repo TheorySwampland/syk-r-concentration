@@ -1441,7 +1441,7 @@ For the exterior application, set $p=q-1$. The actual zero-shuffle kernel is sta
 
 The transformed kernel is symmetric rational with only diagonal poles and is stable under $F_{p,m}$, since $D-(m-1)(p-1)=m$. The rational theorem therefore kills the actual kernel. Only the forward implication from a zero shuffle to its confluence is used; no injectivity of restriction and no pairing on a fractional-power module are assumed.
 
-The [complete proof](../msg/generalized-laughlin-rational-pole-induction.md), SHA-256 `a4a7b86b2c0eface25705ca10ecd3053d4590309dc5be096af9b32a6506c42e5`, passed one [complete independent review](../msg/generalized-laughlin-rational-pole-review.md) without correction. The reviewer checked the full rational argument, its polynomial dependencies, and the literal exterior map. No matrix experiment or archived certificate replay was needed. Exactness in later physical degrees, with their incoming images, and the full fixed RC objective remain unresolved.
+The [complete proof](../msg/generalized-laughlin-rational-pole-induction.md), SHA-256 `a4a7b86b2c0eface25705ca10ecd3053d4590309dc5be096af9b32a6506c42e5`, passed one [complete independent review](../msg/generalized-laughlin-rational-pole-review.md) without correction. The reviewer checked the full rational argument, its polynomial dependencies, and the literal exterior map. No matrix experiment or archived certificate replay was needed. This argument does not treat later physical degrees. Result 80 separately proves their eventual exactness for sufficiently large exponents; the full fixed RC objective remains unresolved.
 
 ## 68. Exact rational matching resonance
 
@@ -1714,7 +1714,7 @@ Every nonbalanced assignment doubles a pair in $A$ and vanishes at the requested
 
 The [complete source](../msg/even-laughlin-nontriangular-injection.md), SHA-256 `ba9b46985a2f895662569ed1ce8facfe8b1e5bc337933bbb340c031eaf617151`, passed a [fresh independent review](../msg/even-laughlin-nontriangular-injection-review.md). The review corrected one range omission in a separate odd-cycle application: the imported cross-factor cutoff is used only for $m\ge9$. The theorem above and its proof were unchanged. Root read the whole proof, corrected application and review.
 
-For the odd-form problem, the top-orbital contraction of $\Delta_q^m$ is this even form with $r=q-1$, so it injects through degree $q-1$ on the entire original space. The actual two-orbital cycle equation also contains other source components; they cannot be dropped to infer an isolated even-form kernel equation. The required adjacent-coefficient syzygy statement remains open for $q\ge5$; result 77 supplies a separate cubic bridge. No odd-form exactness or generic RC parameter follows from this injection alone.
+For the odd-form problem, the top-orbital contraction of $\Delta_q^m$ is this even form with $r=q-1$, so it injects through degree $q-1$ on the entire original space. The actual two-orbital cycle equation also contains other source components; they cannot be dropped to infer an isolated even-form kernel equation. Result 77 supplies a separate cubic bridge, and result 80 proves the higher-order adjacent-coefficient Koszul statement for sufficiently large exponents. No odd-form exactness or generic RC parameter follows from this injection alone.
 
 ## 77. Cubic Laughlin exactness at the next incoming degree
 
@@ -1761,7 +1761,7 @@ Differentiation forces $\lambda=-\mu'$, so $\delta=Av'-A'v$ with $v=-\mu$. A fin
 
 The [complete proof](../msg/even-laughlin-three-coefficient-r2.md), SHA-256 `73d5829fcc526c13357e696a9e7062439274d8a119d0bc52f83b05c9758382e3`, passed a [fresh whole-source review](../msg/laughlin-cubic-next-boundary-review.md) without correction. The reviewer checked the full rank lemma, incidence, exact coefficient rank, spectator scope, contraction signs, shared scalar and physical cutoff, with an independent rank-component audit. Root read the complete frozen proof and review. No matrix experiment or certificate replay was used.
 
-The rank formula holds at $m=9,11$, but it does not reach the sufficient threshold of this argument; no failure at those exponents is asserted. The corresponding higher-order syzygy theorem, later physical degrees, and full RC remain unresolved. Generic cubic RC was already known, so this explicit-family exactness adds no generic RC dimension.
+The rank formula holds at $m=9,11$, but it does not reach the sufficient threshold of this argument; no failure at those exponents is asserted. Result 80 supplies higher-order syzygy and later-degree exactness for sufficiently large exponents by a different construction. The moving central window and full RC remain unresolved. Generic cubic RC was already known, so this explicit-family exactness adds no generic RC dimension.
 
 ## 78. Collective exterior strength and bounded Koszul exactness
 
@@ -1817,3 +1817,103 @@ The [complete actual-net proof](../msg/even-laughlin-net-quadratic-independence.
 That distinction is necessary in general. For every even $r\ge4$, three-generator examples have arbitrarily long prescribed collective injection and no linear coefficient syzygies, yet possess a non-Koszul own-degree relation. A quartic refinement also has all six scalar quadratic products independent. In that refinement, take disjoint two-planes with volumes $\omega_a$, distinct nodes $t_a$, $B=\sum_a\omega_a$, $\Omega_i=\sum_a t_a^i\omega_a$, and $A_i=B\Omega_i$ for $i=0,1,2$. Symplectic Lefschetz and quadratic interpolation prove the three positive properties. The relation $(\Omega_1\theta,-B\theta,0)$, with $\theta$ occupying one vector in each of two different blocks, has a coefficient outside the generator span and is not Koszul. Increasing the number of blocks makes the injection cutoff arbitrarily large. Every nonzero net member has strength one.
 
 The [complete obstruction](../msg/even-form-veronese-syzygy-obstruction.md), SHA-256 `cbd82a8fb60194865af98b789570371da17e02ee9202c1017ef60c32a6b23013`, passed a [fresh whole-source review](../msg/even-form-veronese-syzygy-obstruction-review.md), including arbitrary spectators and the quartic refinement. Root read both complete files. These examples disprove the sufficiency of the three partial properties, not exactness of the actual Laughlin net or generic RC. No parameter range is added by result 79.
+
+## 80. Common Laughlin quotient and bounded-degree exactness
+
+Fix $r\ge2$, $J\ge0$, and $t\ge1$, and let
+
+\[
+V_{m,J}=\mathbb C[u]_{\le m(r-1)+J},\qquad
+A_j(U)=\Delta_r(U)^m[z^j]\prod_{a=1}^r(1-zu_a)^m,
+\quad 0\le j\le J.
+\]
+
+For every sufficiently large odd $m$, there is one surjective linear map
+
+\[
+\boxed{\phi_m:V_{m,J}\longrightarrow
+\bigoplus_{j=0}^J\bigoplus_{b=1}^t U_{j,b},\qquad
+(\Lambda^r\phi_m)(A_j)=\sum_{b=1}^t\operatorname{vol}_{j,b},}
+\]
+
+where all $U_{j,b}$ are disjoint $r$-dimensional spaces. The map is an explicit coordinate projection followed by one scalar normalization per block. The threshold depends only on $r,J,t$. This is a common exterior quotient of the actual tuple; no strength hypothesis or abstract universality theorem is needed.
+
+To construct it, select each block's orbitals near $0,m,\ldots,(r-1)m$, with fixed integer offsets summing to its color $j$. Distinct powers of an integer base make every unintended $r$-subset have the wrong total degree, including subsets using multiple orbitals from one band. The coefficient of an intended block is a polynomial in $m$. If its positive proper offset prefixes are $P_1,\ldots,P_{r-1}$, the unique highest-degree contribution transfers only between neighboring variables and places all $j$ coefficient-factor units in the last variable. Its leading coefficient is
+
+\[
+\frac{(-1)^{j+\sum_aP_a}}{j!\prod_aP_a!}\ne0.
+\]
+
+All finitely many intended coefficients are consequently nonzero for every sufficiently large odd $m$. Their disjoint supports permit all normalizations within one map.
+
+The quotient gives three consequences. First, for every fixed target dimension $n$, the tuple is eventually universal under common linear maps: every ordered tuple in $(\Lambda^r\mathbb C^n)^{J+1}$ is its image. For $n\ge r$, take $t=\binom nr$ and map the block volumes to the basis-volume terms of each requested target form; when $n<r$, every target form is zero. The threshold is independent of the target coefficients.
+
+Second, for even $r$, fix any coefficient cutoff $K$. For every sufficiently large odd $m$, the actual first Koszul homology of $(A_0,\ldots,A_J)$ vanishes through coefficient degree $K$, including after arbitrary finite-dimensional spectator enlargement. This is the complete middle exactness in result 78, with $s=J+1$ and arbitrary exterior coefficients. In particular, $J=2,K=r$ settles the own-degree three-coefficient relation for every fixed even $r$ and all sufficiently large odd exponents, including triangular exponents.
+
+Third, for odd $q\ge3$, put $V_m=\mathbb C[u]_{\le m(q-1)}$ and $C_m=\Delta_q^m$. For each fixed physical cutoff $K$ and every sufficiently large odd $m$,
+
+\[
+\boxed{H_{C_m}^p=0\qquad(0\le p\le K).}
+\]
+
+The same threshold works after any finite-dimensional spectator enlargement. There is no nontriangular restriction. On one odd-volume block, the differential pairs degree zero with the top volume and leaves cohomology in degrees $1,\ldots,q-1$. Taking $t=K+1$ disjoint blocks makes the minimum cohomology degree $t$. The even Koszul argument uses the analogous block injection and tensor Künneth calculation. In both cases, splitting the quotient and scaling its kernel to zero transfers the spectator-stable target exactness by semicontinuity of the whole complex. Both incoming and outgoing differential ranks are retained, so the odd statement is actual cohomology vanishing even for $p\ge q$.
+
+The [complete quotient proof](../msg/laughlin-common-block-quotient.md), SHA-256 `b836cd23d5f8bd787204f17d3b9dd2cd0ab77842d912ac32b2f0eb0dbb20fb4a`, passed a [fresh whole-source review](../msg/laughlin-common-block-quotient-review.md) without correction. Root read the entire source and review. The review checked all mixed subsets, the unique leading coefficient, one common normalization, target universality, both complexes, spectators, and the exact quantifiers. No numerical rank experiment or certificate replay was used.
+
+A separate quantitative result proves actual collective-strength growth. For $J=2$, every $r\ge2$, every $n\ge2$, and odd
+
+\[
+m\ge36r(r-1)(n^{r-1}-1)^2,
+\qquad
+\boxed{\operatorname{cstr}(A_0,A_1,A_2)
+\ge\left\lceil\frac{n}{\binom r{\lfloor r/2\rfloor}}\right\rceil.}
+\]
+
+Independent tensor-leg selections isolate an $n$-diagonal for every nonzero coefficient combination. An adjacent-flow term dominates the total absolute remainder when $m\ge8LS^2$, where $L$ is the number of nonadjacent transfer edges and $S$ bounds the offset prefixes. This proves all diagonal entries nonzero. Naslund's [diagonal partition-rank theorem, Lemma 11](https://arxiv.org/pdf/1701.04475), and the exterior shuffle formula then give the displayed bound. The tensor-leg maps in this estimate are not asserted to be one common exterior map. Thus collective strength grows at least as $\Omega_r(m^{1/(2r-2)})$; the abstract threshold in result 78 remains unevaluated.
+
+The [complete quantitative source](../msg/laughlin-quantitative-collective-strength.md), SHA-256 `36ab5e1edc52a7e848bce1870a4354a9c885f6aff84042a7863115ca5123a349`, passed its own [fresh complete review](../msg/laughlin-quantitative-strength-review.md). Root read the proof, the primary partition-rank statement and proof, and the review. The latter also verifies an explicit exponential threshold for the first quotient construction. Result 81 improves that threshold to polynomial growth in the cutoff. These explicit-family results do not establish the moving central window or add a completed generic RC parameter.
+
+## 81. Effective growing Laughlin vanishing range
+
+For odd $q\ge3$, define
+
+\[
+D_q=4(q-1)(q-2)(q+1)^{2q-2},\qquad
+V_m=\mathbb C[u]_{\le m(q-1)},\qquad C_m=\Delta_q^m.
+\]
+
+For every integer $t\ge1$ and every positive odd $m$,
+
+\[
+\boxed{m\ge D_qt^{2q-2}
+\quad\Longrightarrow\quad H_{C_m}^p=0
+\quad\text{for every integer }0\le p<t.}
+\]
+
+The conclusion holds after arbitrary finite-dimensional spectator enlargement and includes the full actual incoming image. No nontriangular condition is required. In particular, for odd $m\ge D_q$ it controls every degree
+
+\[
+0\le p\le
+\left\lfloor(m/D_q)^{1/(2q-2)}\right\rfloor-1.
+\]
+
+The proof improves the orbital selection in result 80. A fixed set of integer weights for the bands first forces any degree-compatible $r$-subset to contain exactly one orbital per band. A second positional encoding then forces all of those orbitals to have the same block label and the required color. This excludes every mixed subset while keeping the largest offset prefix polynomial in the number of blocks.
+
+More precisely, for the coefficient tuple of order $r\ge2$, colors $0\le j\le J$, and $t$ blocks per color, put
+
+\[
+B=(J+1)t,\qquad
+C_r=\sum_{i=0}^{r-2}(r+1)^i,\qquad
+S_0=(J+1)(B^{r-1}-1),
+\]
+\[
+S=\bigl(rS_0+(r+1)J+1\bigr)C_r+S_0.
+\]
+
+The common block quotient exists for every odd $m\ge4r(r-1)S^2$. The actual coefficient domination estimate from result 80 makes every retained block coefficient nonzero; the same inequality also enforces the strict orbital-separation and physical-cutoff bounds. Since $S=O_{r,J}(t^{r-1})$, this is a polynomial threshold. For even $r$, taking $t=K+1$ gives complete first Koszul exactness through coefficient degree $K$ with this explicit bound.
+
+For odd order, use $r=q,J=0$. Then $S\le(q+1)^{q-1}t^{q-1}$, and applying coefficient domination directly to $\Delta_q^m$ requires only $m\ge4(q-1)(q-2)S^2$. This gives the displayed $D_q$. The common quotient to $t$ odd volumes and the spectator-stable whole-complex degeneration of result 80 prove the cohomology assertion. The cutoff $p<t$ gives exactly the stated integer floor.
+
+The [complete efficient construction](../msg/laughlin-efficient-common-quotient.md), SHA-256 `3505a9c992635a8c0f321a1b4624e0211fb7dc23be1c6ed62bc06f45894a616d`, passed a [fresh whole-source review](../msg/laughlin-efficient-common-quotient-review.md) without correction. The reviewer read both complete dependencies and checked all mixed subsets, both digit arguments, the cases $B=1,J=0,r=2$, every constant, normalization, actual incoming maps, spectators, and the floor. Root read the whole proof and review. No computation, rank scan, or certificate replay was used.
+
+This is a growing vanishing range for the explicit Laughlin family. For fixed $q$ it has order $m^{1/(2q-2)}$, while $\dim V_m=m(q-1)+1$ grows linearly. The central concentration window and full generic RC remain unresolved; accepted generic parameter coverage is unchanged.
