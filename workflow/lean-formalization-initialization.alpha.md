@@ -1,6 +1,6 @@
 # Lean Formalization Initialization
 
-## 初始化
+## 核心流程
 
 1. 创建 `unit_root` = `research/<unit>/`，确定待形式化的数学目标、原文版本和可复用的源码。接续任务应说明已有实现与剩余缺口。
 
@@ -14,4 +14,4 @@
 
 任务可从 `ENTRY.md` 启动，已有工作可从当前状态接续。例如：
 
-> Start the Lean formalization task for research unit `unit_root`. Read `ENTRY.md` in full and resume existing work from its current state. Commit in natural batches and account for concurrent tasks.
+> Start the Lean formalization task for research unit `unit_root`. Read `ENTRY.md` in full and resume existing work from its current state. Commit in natural batches with concurrent tasks in mind. When conflict-free, sync with the remote without stashing or resetting uncommitted changes.
