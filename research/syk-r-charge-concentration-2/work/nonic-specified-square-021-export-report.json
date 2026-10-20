@@ -1,0 +1,54 @@
+{
+  "status": "specified_original_ordered_minor_export_verified",
+  "case": "021",
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-021-manifest.json",
+    "bytes": 19859,
+    "sha256": "f5e90d05bedc88471e073442ebc87affaf7c3e946b430d7c81a0d864acc7716a"
+  },
+  "attempt": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-021-export-attempt.json",
+    "bytes": 1423,
+    "sha256": "78aed2a8784a523e436c093059cdccb79273408e806e2c8f91916eaac8357fc8"
+  },
+  "request": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-021-export-request.json",
+    "bytes": 4096,
+    "sha256": "265be097fa7396cc3637783f7b2041faf3b354f9fa58e947cd86af0ed3e3dfb1"
+  },
+  "native_result": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-021-export.json",
+    "bytes": 5501,
+    "sha256": "d8439fc7422af7a03b0c15461dc1e72f4111829422356c264c9489e2d5f37c0f"
+  },
+  "minor": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-specified-square-021-minor.bin",
+    "bytes": 16171100,
+    "sha256": "64c3c449bf250b58e0dfaae3f9efa17d3bdc5b44702862efda48826b825f8e68"
+  },
+  "execution": {
+    "wall_seconds": 0.33787779102567583,
+    "sampled_peak_resident_bytes": 30162944,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-specified-square-021-export.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-specified-square-021-export.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "command": [
+    "/Users/Reiko/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-sparse-selected-minor-export.py",
+    "--request",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-021-export-request.json",
+    "--result",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-021-export.json"
+  ],
+  "original_B_sha256_verified": true,
+  "source_selector_bijection_verified": true,
+  "scope": "Only the originally prescribed ordered B021 minor. A nonsingular selected minor proves full B rank. No full-B upper bound, inverse action, wall/kernel or orbit release is inferred."
+}

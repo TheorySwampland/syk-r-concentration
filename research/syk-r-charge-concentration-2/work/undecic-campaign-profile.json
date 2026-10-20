@@ -1,0 +1,1502 @@
+{
+  "schema": "undecic-campaign-profile-v1",
+  "common": {
+    "status": "explicit remaining-nine source profile; no preparation or numerical execution authorized",
+    "case_order": [
+      "230",
+      "122",
+      "131",
+      "032",
+      "113",
+      "023",
+      "041",
+      "014",
+      "005"
+    ],
+    "prime": 251,
+    "ambient_dimension": 35,
+    "source_degree": 12,
+    "coefficient_degree": 11,
+    "target_degree": 23,
+    "quotient_vector_encoded": 4681,
+    "coordinate_charges": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56,
+      64,
+      128,
+      192,
+      256,
+      320,
+      384,
+      448,
+      512,
+      1024,
+      1536,
+      2048,
+      2560,
+      3072,
+      3584,
+      4096,
+      8192,
+      12288,
+      16384,
+      20480,
+      24576,
+      28672
+    ],
+    "coefficient_old_character": [
+      0,
+      4681
+    ],
+    "coefficient_old_dimension": [
+      10430,
+      12890
+    ],
+    "coefficient_space_dimension": 23320,
+    "coefficient_record_bytes": 10,
+    "coefficient_binary_bytes": 233200,
+    "nonzero_coefficient_count": 23223,
+    "nonzero_coefficient_count_by_old_character": {
+      "0": 10388,
+      "4681": 12835
+    },
+    "inherited_seed": 202610200351211251,
+    "rng_called": false,
+    "historical_origin_prefix": "tmp/undecic-pilot-050",
+    "coefficient_origin": {
+      "archive": {
+        "path": "work/undecic-pilot-050-input/archive.json",
+        "sha256": "c3a407181537e457070d878e4547832928d028deb735effe251d1490f9462aad",
+        "bytes": 2758
+      },
+      "origin_manifest": {
+        "path": "work/undecic-pilot-050-input/manifest.json",
+        "sha256": "2ed9fb4190d52c3f24a50d27396cd73f1f1c9a9015ef0ee390d1479f616bfb06",
+        "bytes": 7752
+      },
+      "coefficient_binary": {
+        "path": "work/undecic-pilot-050-input/coefficient.bin",
+        "sha256": "fb60c73694d36b7e4c0ce5dc2f006f72ce14844e87037bd70223ebc10d37e3f9",
+        "bytes": 233200
+      },
+      "coefficient_json": {
+        "path": "work/undecic-pilot-050-input/coefficient.json",
+        "sha256": "4725b0f551f7319f6ba0bc37acc74d9915d132dd0317188bb4a22c355832a93a",
+        "bytes": 1482803
+      }
+    },
+    "input_file": {
+      "resource_plan": {
+        "path": "work/undecic-star-resource-plan.json",
+        "sha256": "3701b2ba7b53efe184cf18d6b1e336c7a642a07d782c5297b12aab5afe2f9f6f",
+        "bytes": 14112
+      },
+      "census": {
+        "path": "work/undecic-five-fano-census.json",
+        "sha256": "1f58d13d02f0bce779ec3db56337526157209f36b378dd4f76f8b23874ad72cb",
+        "bytes": 26167
+      }
+    },
+    "source_file": {
+      "resource_plan_script": {
+        "path": "work/undecic-star-resource-plan.py",
+        "sha256": "200617530d8427d47e281c5a5e3d11dc5f9180d2d371c6dff3090958add7479e",
+        "bytes": 7304
+      },
+      "census_script": {
+        "path": "work/undecic-five-fano-census.py",
+        "sha256": "41bd8a9b8e9f9a606264faeadc90a52f1f1f4f41aef1b63eb6c40a1690c130c4",
+        "bytes": 11778
+      },
+      "reference_preparation_script": {
+        "path": "work/nonic-finite-star-prepare.py",
+        "sha256": "aa1813d54ebb384ecad10a0509339929bdd1cd05c93fc0f36a0559723c4844dd",
+        "bytes": 5705,
+        "resource_plan_snapshot_sha256": "aa1813d54ebb384ecad10a0509339929bdd1cd05c93fc0f36a0559723c4844dd"
+      },
+      "constructor_source": {
+        "path": "work/undecic-wall-stream.cpp",
+        "sha256": "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+        "bytes": 15015
+      },
+      "constructor_wrapper": {
+        "path": "work/undecic-wall-stream.py",
+        "sha256": "23d25b36994aa491286489ef4816e36b5969127443e2437d2f861217147d09a9",
+        "bytes": 13871
+      },
+      "basis_helper": {
+        "path": "work/undecic-star-prepare.py",
+        "sha256": "2519cad7ad4fb82ab46abe8dd525ae0de65a4fb74631eece8fd3087fc589ca07",
+        "bytes": 22360
+      }
+    },
+    "limit": {
+      "array_cap_bytes": 3221225472,
+      "resident_cap_bytes": 8589934592,
+      "stage_time_limit_seconds": 300,
+      "workspace_reserve_bytes": 3221225472,
+      "metadata_reserve_bytes": 67108864,
+      "free_reserve_bytes": 17179869184,
+      "cumulative_raw_output_cap_bytes": 59055800320
+    },
+    "retention_policy": "preserve existing evidence; retain normal raw artifacts and at most one complete failed residual; stop on first incomplete or nonzero identity",
+    "numerical_acceptance": "complete B, X, physical Schur, and saved Schur factor identities; measured rank is never inferred from the expected incoming dimension"
+  },
+  "case": {
+    "230": {
+      "type_label": "230",
+      "type": [
+        2,
+        3,
+        0
+      ],
+      "multiplicity": 10,
+      "source_old_character": [
+        4672,
+        9
+      ],
+      "source_old_character_blocks": [
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "source_old_dimension": [
+        24015,
+        23533
+      ],
+      "source_dimension": 47548,
+      "row_count": 16085,
+      "column_count": 31463,
+      "residual_dimension_if_full_row_rank": 15378,
+      "star_coordinate": 15,
+      "incoming_dimension": 0,
+      "incoming_coordinate": [],
+      "output_prefix": "tmp/undecic-pilot-230",
+      "expected_raw_nullity": 0,
+      "expected_wall_rank": 47548,
+      "expected_schur_rank_if_B_full_row_rank": 15378,
+      "expected_rank_is_not_measured": true,
+      "resource_plan_orbit": {
+        "type": [
+          2,
+          3,
+          0
+        ],
+        "old_character": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "representative_encoded": 4672,
+        "partner_encoded": 9,
+        "multiplicity": 10,
+        "incoming_dimension": 0,
+        "coordinate_zero_based": 15,
+        "row_dimension": 16085,
+        "column_dimension": 31463,
+        "wall_dimension": 47548,
+        "residual_dimension_if_B_full_row_rank": 15378,
+        "B_float32_bytes": 2024329420,
+        "X_float32_bytes": 989420520,
+        "S_float32_bytes": 945931536,
+        "schur_base_array_bytes": 2924772576,
+        "B_full_support_record_count": 1527886,
+        "D_full_support_record_count_both_halves": 1446676,
+        "B_triplet_max_bytes": 15278860,
+        "D_triplet_max_bytes": 14466760,
+        "D_native_entry_max_bytes": 17360112,
+        "planned_peak_with_3GiB_workspace_and_64MiB_misc": 6230467024,
+        "retained_binary_bytes_excluding_residual_factor": 3990421064
+      },
+      "resource": {
+        "preparation_raw_bytes": 993968,
+        "preparation_minimum_free_bytes": 17247972016,
+        "complete_normal_raw_bytes": 4936914692,
+        "largest_failed_residual_bytes": 5060823550,
+        "maximum_stage_end_raw_bytes": 7301743532,
+        "retained_case_raw_quota_bytes": 10064847106,
+        "initial_free_bytes": 27244716290,
+        "stage_aware_initial_free_bytes": 24548721580,
+        "maximum_single_array_bytes": 2024329420,
+        "B_support_record_bound": 1527886,
+        "D_support_record_bound": 1446676,
+        "schur_peak_with_workspace_reserve_bytes": 6230467024,
+        "stage": {
+          "construct-b": {
+            "new_normal_bytes": 15278860,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 16272828,
+            "minimum_free_bytes": 17262256908
+          },
+          "factor-b": {
+            "new_normal_bytes": 2024329420,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 2040602248,
+            "minimum_free_bytes": 19271307468
+          },
+          "check-b": {
+            "new_normal_bytes": 190192,
+            "failed_residual_bytes": 5060823550,
+            "cumulative_normal_bytes": 2040792440,
+            "minimum_free_bytes": 22307991790
+          },
+          "solve": {
+            "new_normal_bytes": 989420520,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3030212960,
+            "minimum_free_bytes": 18236398568
+          },
+          "check-x": {
+            "new_normal_bytes": 125852,
+            "failed_residual_bytes": 2473551300,
+            "cumulative_normal_bytes": 3030338812,
+            "minimum_free_bytes": 19720655200
+          },
+          "construct-d": {
+            "new_normal_bytes": 14466760,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3044805572,
+            "minimum_free_bytes": 17261444808
+          },
+          "capture-s": {
+            "new_normal_bytes": 1892109120,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 4936914692,
+            "minimum_free_bytes": 19139087168
+          },
+          "check-s": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2364828840,
+            "cumulative_normal_bytes": 4936914692,
+            "minimum_free_bytes": 19611806888
+          },
+          "check-s-factor": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2364828840,
+            "cumulative_normal_bytes": 4936914692,
+            "minimum_free_bytes": 19611806888
+          }
+        }
+      }
+    },
+    "122": {
+      "type_label": "122",
+      "type": [
+        1,
+        2,
+        2
+      ],
+      "multiplicity": 1080,
+      "source_old_character": [
+        9288,
+        13825
+      ],
+      "source_old_character_blocks": [
+        [
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          3
+        ]
+      ],
+      "source_old_dimension": [
+        25001,
+        24015
+      ],
+      "source_dimension": 49016,
+      "row_count": 16434,
+      "column_count": 32582,
+      "residual_dimension_if_full_row_rank": 16148,
+      "star_coordinate": 8,
+      "incoming_dimension": 0,
+      "incoming_coordinate": [],
+      "output_prefix": "tmp/undecic-pilot-122",
+      "expected_raw_nullity": 0,
+      "expected_wall_rank": 49016,
+      "expected_schur_rank_if_B_full_row_rank": 16148,
+      "expected_rank_is_not_measured": true,
+      "resource_plan_orbit": {
+        "type": [
+          1,
+          2,
+          2
+        ],
+        "old_character": [
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        "representative_encoded": 9288,
+        "partner_encoded": 13825,
+        "multiplicity": 1080,
+        "incoming_dimension": 0,
+        "coordinate_zero_based": 8,
+        "row_dimension": 16434,
+        "column_dimension": 32582,
+        "wall_dimension": 49016,
+        "residual_dimension_if_B_full_row_rank": 16148,
+        "B_float32_bytes": 2141810352,
+        "X_float32_bytes": 1061504928,
+        "S_float32_bytes": 1043031616,
+        "schur_base_array_bytes": 3166041472,
+        "B_full_support_record_count": 1368852,
+        "D_full_support_record_count_both_halves": 1351680,
+        "B_triplet_max_bytes": 13688520,
+        "D_triplet_max_bytes": 13516800,
+        "D_native_entry_max_bytes": 16220160,
+        "planned_peak_with_3GiB_workspace_and_64MiB_misc": 6470595968,
+        "retained_binary_bytes_excluding_residual_factor": 4274569672
+      },
+      "resource": {
+        "preparation_raw_bytes": 1017456,
+        "preparation_minimum_free_bytes": 17247995504,
+        "complete_normal_raw_bytes": 5318186048,
+        "largest_failed_residual_bytes": 5354525880,
+        "maximum_stage_end_raw_bytes": 7925765088,
+        "retained_case_raw_quota_bytes": 10739820792,
+        "initial_free_bytes": 27919689976,
+        "stage_aware_initial_free_bytes": 25172743136,
+        "maximum_single_array_bytes": 2141810352,
+        "B_support_record_bound": 1368852,
+        "D_support_record_bound": 1351680,
+        "schur_peak_with_workspace_reserve_bytes": 6470595968,
+        "stage": {
+          "construct-b": {
+            "new_normal_bytes": 13688520,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 14705976,
+            "minimum_free_bytes": 17260666568
+          },
+          "factor-b": {
+            "new_normal_bytes": 2141810352,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 2156516328,
+            "minimum_free_bytes": 19388788400
+          },
+          "check-b": {
+            "new_normal_bytes": 196064,
+            "failed_residual_bytes": 5354525880,
+            "cumulative_normal_bytes": 2156712392,
+            "minimum_free_bytes": 22601699992
+          },
+          "solve": {
+            "new_normal_bytes": 1061504928,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3218217320,
+            "minimum_free_bytes": 18308482976
+          },
+          "check-x": {
+            "new_normal_bytes": 130328,
+            "failed_residual_bytes": 2653762320,
+            "cumulative_normal_bytes": 3218347648,
+            "minimum_free_bytes": 19900870696
+          },
+          "construct-d": {
+            "new_normal_bytes": 13516800,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3231864448,
+            "minimum_free_bytes": 17260494848
+          },
+          "capture-s": {
+            "new_normal_bytes": 2086321600,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 5318186048,
+            "minimum_free_bytes": 19333299648
+          },
+          "check-s": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2607579040,
+            "cumulative_normal_bytes": 5318186048,
+            "minimum_free_bytes": 19854557088
+          },
+          "check-s-factor": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2607579040,
+            "cumulative_normal_bytes": 5318186048,
+            "minimum_free_bytes": 19854557088
+          }
+        }
+      }
+    },
+    "131": {
+      "type_label": "131",
+      "type": [
+        1,
+        3,
+        1
+      ],
+      "multiplicity": 120,
+      "source_old_character": [
+        8776,
+        12289
+      ],
+      "source_old_character_blocks": [
+        [
+          0,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "source_old_dimension": [
+        25001,
+        23533
+      ],
+      "source_dimension": 48534,
+      "row_count": 16292,
+      "column_count": 32242,
+      "residual_dimension_if_full_row_rank": 15950,
+      "star_coordinate": 8,
+      "incoming_dimension": 0,
+      "incoming_coordinate": [],
+      "output_prefix": "tmp/undecic-pilot-131",
+      "expected_raw_nullity": 0,
+      "expected_wall_rank": 48534,
+      "expected_schur_rank_if_B_full_row_rank": 15950,
+      "expected_rank_is_not_measured": true,
+      "resource_plan_orbit": {
+        "type": [
+          1,
+          3,
+          1
+        ],
+        "old_character": [
+          0,
+          1,
+          1,
+          1,
+          2
+        ],
+        "representative_encoded": 8776,
+        "partner_encoded": 12289,
+        "multiplicity": 120,
+        "incoming_dimension": 0,
+        "coordinate_zero_based": 8,
+        "row_dimension": 16292,
+        "column_dimension": 32242,
+        "wall_dimension": 48534,
+        "residual_dimension_if_B_full_row_rank": 15950,
+        "B_float32_bytes": 2101146656,
+        "X_float32_bytes": 1039429600,
+        "S_float32_bytes": 1017610000,
+        "schur_base_array_bytes": 3096469200,
+        "B_full_support_record_count": 1431962,
+        "D_full_support_record_count_both_halves": 1412596,
+        "B_triplet_max_bytes": 14319620,
+        "D_triplet_max_bytes": 14125960,
+        "D_native_entry_max_bytes": 16951152,
+        "planned_peak_with_3GiB_workspace_and_64MiB_misc": 6401754688,
+        "retained_binary_bytes_excluding_residual_factor": 4187641580
+      },
+      "resource": {
+        "preparation_raw_bytes": 1009744,
+        "preparation_minimum_free_bytes": 17247987792,
+        "complete_normal_raw_bytes": 5205829884,
+        "largest_failed_residual_bytes": 5252866640,
+        "maximum_stage_end_raw_bytes": 7749854884,
+        "retained_case_raw_quota_bytes": 10525805388,
+        "initial_free_bytes": 27705674572,
+        "stage_aware_initial_free_bytes": 24996832932,
+        "maximum_single_array_bytes": 2101146656,
+        "B_support_record_bound": 1431962,
+        "D_support_record_bound": 1412596,
+        "schur_peak_with_workspace_reserve_bytes": 6401754688,
+        "stage": {
+          "construct-b": {
+            "new_normal_bytes": 14319620,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 15329364,
+            "minimum_free_bytes": 17261297668
+          },
+          "factor-b": {
+            "new_normal_bytes": 2101146656,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 2116476020,
+            "minimum_free_bytes": 19348124704
+          },
+          "check-b": {
+            "new_normal_bytes": 194136,
+            "failed_residual_bytes": 5252866640,
+            "cumulative_normal_bytes": 2116670156,
+            "minimum_free_bytes": 22500038824
+          },
+          "solve": {
+            "new_normal_bytes": 1039429600,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3156099756,
+            "minimum_free_bytes": 18286407648
+          },
+          "check-x": {
+            "new_normal_bytes": 128968,
+            "failed_residual_bytes": 2598574000,
+            "cumulative_normal_bytes": 3156228724,
+            "minimum_free_bytes": 19845681016
+          },
+          "construct-d": {
+            "new_normal_bytes": 14125960,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3170354684,
+            "minimum_free_bytes": 17261104008
+          },
+          "capture-s": {
+            "new_normal_bytes": 2035475200,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 5205829884,
+            "minimum_free_bytes": 19282453248
+          },
+          "check-s": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2544025000,
+            "cumulative_normal_bytes": 5205829884,
+            "minimum_free_bytes": 19791003048
+          },
+          "check-s-factor": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2544025000,
+            "cumulative_normal_bytes": 5205829884,
+            "minimum_free_bytes": 19791003048
+          }
+        }
+      }
+    },
+    "032": {
+      "type_label": "032",
+      "type": [
+        0,
+        3,
+        2
+      ],
+      "multiplicity": 360,
+      "source_old_character": [
+        9289,
+        13824
+      ],
+      "source_old_character_blocks": [
+        [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          3
+        ]
+      ],
+      "source_old_dimension": [
+        26150,
+        23533
+      ],
+      "source_dimension": 49683,
+      "row_count": 16652,
+      "column_count": 33031,
+      "residual_dimension_if_full_row_rank": 16379,
+      "star_coordinate": 1,
+      "incoming_dimension": 0,
+      "incoming_coordinate": [],
+      "output_prefix": "tmp/undecic-pilot-032",
+      "expected_raw_nullity": 0,
+      "expected_wall_rank": 49683,
+      "expected_schur_rank_if_B_full_row_rank": 16379,
+      "expected_rank_is_not_measured": true,
+      "resource_plan_orbit": {
+        "type": [
+          0,
+          3,
+          2
+        ],
+        "old_character": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "representative_encoded": 9289,
+        "partner_encoded": 13824,
+        "multiplicity": 360,
+        "incoming_dimension": 0,
+        "coordinate_zero_based": 1,
+        "row_dimension": 16652,
+        "column_dimension": 33031,
+        "wall_dimension": 49683,
+        "residual_dimension_if_B_full_row_rank": 16379,
+        "B_float32_bytes": 2200128848,
+        "X_float32_bytes": 1090972432,
+        "S_float32_bytes": 1073086564,
+        "schur_base_array_bytes": 3255031428,
+        "B_full_support_record_count": 1386980,
+        "D_full_support_record_count_both_halves": 1391052,
+        "B_triplet_max_bytes": 13869800,
+        "D_triplet_max_bytes": 13910520,
+        "D_native_entry_max_bytes": 16692624,
+        "planned_peak_with_3GiB_workspace_and_64MiB_misc": 6560058388,
+        "retained_binary_bytes_excluding_residual_factor": 4392996292
+      },
+      "resource": {
+        "preparation_raw_bytes": 1028128,
+        "preparation_minimum_free_bytes": 17248006176,
+        "complete_normal_raw_bytes": 5466675776,
+        "largest_failed_residual_bytes": 5500322120,
+        "maximum_stage_end_raw_bytes": 8149392186,
+        "retained_case_raw_quota_bytes": 11034106760,
+        "initial_free_bytes": 28213975944,
+        "stage_aware_initial_free_bytes": 25396370234,
+        "maximum_single_array_bytes": 2200128848,
+        "B_support_record_bound": 1386980,
+        "D_support_record_bound": 1391052,
+        "schur_peak_with_workspace_reserve_bytes": 6560058388,
+        "stage": {
+          "construct-b": {
+            "new_normal_bytes": 13869800,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 14897928,
+            "minimum_free_bytes": 17260847848
+          },
+          "factor-b": {
+            "new_normal_bytes": 2200128848,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 2215026776,
+            "minimum_free_bytes": 19447106896
+          },
+          "check-b": {
+            "new_normal_bytes": 198732,
+            "failed_residual_bytes": 5500322120,
+            "cumulative_normal_bytes": 2215225508,
+            "minimum_free_bytes": 22747498900
+          },
+          "solve": {
+            "new_normal_bytes": 1090972432,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3306197940,
+            "minimum_free_bytes": 18337950480
+          },
+          "check-x": {
+            "new_normal_bytes": 132124,
+            "failed_residual_bytes": 2727431080,
+            "cumulative_normal_bytes": 3306330064,
+            "minimum_free_bytes": 19974541252
+          },
+          "construct-d": {
+            "new_normal_bytes": 13910520,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3320240584,
+            "minimum_free_bytes": 17260888568
+          },
+          "capture-s": {
+            "new_normal_bytes": 2146435192,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 5466675776,
+            "minimum_free_bytes": 19393413240
+          },
+          "check-s": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2682716410,
+            "cumulative_normal_bytes": 5466675776,
+            "minimum_free_bytes": 19929694458
+          },
+          "check-s-factor": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2682716410,
+            "cumulative_normal_bytes": 5466675776,
+            "minimum_free_bytes": 19929694458
+          }
+        }
+      }
+    },
+    "113": {
+      "type_label": "113",
+      "type": [
+        1,
+        1,
+        3
+      ],
+      "multiplicity": 2160,
+      "source_old_character": [
+        9352,
+        14017
+      ],
+      "source_old_character_blocks": [
+        [
+          0,
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          3
+        ]
+      ],
+      "source_old_dimension": [
+        25001,
+        25001
+      ],
+      "source_dimension": 50002,
+      "row_count": 16872,
+      "column_count": 33130,
+      "residual_dimension_if_full_row_rank": 16258,
+      "star_coordinate": 1,
+      "incoming_dimension": 0,
+      "incoming_coordinate": [],
+      "output_prefix": "tmp/undecic-pilot-113",
+      "expected_raw_nullity": 0,
+      "expected_wall_rank": 50002,
+      "expected_schur_rank_if_B_full_row_rank": 16258,
+      "expected_rank_is_not_measured": true,
+      "resource_plan_orbit": {
+        "type": [
+          1,
+          1,
+          3
+        ],
+        "old_character": [
+          0,
+          1,
+          2,
+          2,
+          2
+        ],
+        "representative_encoded": 9352,
+        "partner_encoded": 14017,
+        "multiplicity": 2160,
+        "incoming_dimension": 0,
+        "coordinate_zero_based": 1,
+        "row_dimension": 16872,
+        "column_dimension": 33130,
+        "wall_dimension": 50002,
+        "residual_dimension_if_B_full_row_rank": 16258,
+        "B_float32_bytes": 2235877440,
+        "X_float32_bytes": 1097219904,
+        "S_float32_bytes": 1057290256,
+        "schur_base_array_bytes": 3251730064,
+        "B_full_support_record_count": 1307758,
+        "D_full_support_record_count_both_halves": 1282696,
+        "B_triplet_max_bytes": 13077580,
+        "D_triplet_max_bytes": 12826960,
+        "D_native_entry_max_bytes": 15392352,
+        "planned_peak_with_3GiB_workspace_and_64MiB_misc": 6555456752,
+        "retained_binary_bytes_excluding_residual_factor": 4417325372
+      },
+      "resource": {
+        "preparation_raw_bytes": 1033232,
+        "preparation_minimum_free_bytes": 17248011280,
+        "complete_normal_raw_bytes": 5475208284,
+        "largest_failed_residual_bytes": 5589693600,
+        "maximum_stage_end_raw_bytes": 8118433924,
+        "retained_case_raw_quota_bytes": 11132010748,
+        "initial_free_bytes": 28311879932,
+        "stage_aware_initial_free_bytes": 25365411972,
+        "maximum_single_array_bytes": 2235877440,
+        "B_support_record_bound": 1307758,
+        "D_support_record_bound": 1282696,
+        "schur_peak_with_workspace_reserve_bytes": 6555456752,
+        "stage": {
+          "construct-b": {
+            "new_normal_bytes": 13077580,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 14110812,
+            "minimum_free_bytes": 17260055628
+          },
+          "factor-b": {
+            "new_normal_bytes": 2235877440,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 2249988252,
+            "minimum_free_bytes": 19482855488
+          },
+          "check-b": {
+            "new_normal_bytes": 200008,
+            "failed_residual_bytes": 5589693600,
+            "cumulative_normal_bytes": 2250188260,
+            "minimum_free_bytes": 22836871656
+          },
+          "solve": {
+            "new_normal_bytes": 1097219904,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3347408164,
+            "minimum_free_bytes": 18344197952
+          },
+          "check-x": {
+            "new_normal_bytes": 132520,
+            "failed_residual_bytes": 2743049760,
+            "cumulative_normal_bytes": 3347540684,
+            "minimum_free_bytes": 19990160328
+          },
+          "construct-d": {
+            "new_normal_bytes": 12826960,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3360367644,
+            "minimum_free_bytes": 17259805008
+          },
+          "capture-s": {
+            "new_normal_bytes": 2114840640,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 5475208284,
+            "minimum_free_bytes": 19361818688
+          },
+          "check-s": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2643225640,
+            "cumulative_normal_bytes": 5475208284,
+            "minimum_free_bytes": 19890203688
+          },
+          "check-s-factor": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2643225640,
+            "cumulative_normal_bytes": 5475208284,
+            "minimum_free_bytes": 19890203688
+          }
+        }
+      }
+    },
+    "023": {
+      "type_label": "023",
+      "type": [
+        0,
+        2,
+        3
+      ],
+      "multiplicity": 2160,
+      "source_old_character": [
+        9353,
+        14016
+      ],
+      "source_old_character_blocks": [
+        [
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          3
+        ]
+      ],
+      "source_old_dimension": [
+        26150,
+        24015
+      ],
+      "source_dimension": 50165,
+      "row_count": 16794,
+      "column_count": 33371,
+      "residual_dimension_if_full_row_rank": 16577,
+      "star_coordinate": 1,
+      "incoming_dimension": 0,
+      "incoming_coordinate": [],
+      "output_prefix": "tmp/undecic-pilot-023",
+      "expected_raw_nullity": 0,
+      "expected_wall_rank": 50165,
+      "expected_schur_rank_if_B_full_row_rank": 16577,
+      "expected_rank_is_not_measured": true,
+      "resource_plan_orbit": {
+        "type": [
+          0,
+          2,
+          3
+        ],
+        "old_character": [
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "representative_encoded": 9353,
+        "partner_encoded": 14016,
+        "multiplicity": 2160,
+        "incoming_dimension": 0,
+        "coordinate_zero_based": 1,
+        "row_dimension": 16794,
+        "column_dimension": 33371,
+        "wall_dimension": 50165,
+        "residual_dimension_if_B_full_row_rank": 16577,
+        "B_float32_bytes": 2241730296,
+        "X_float32_bytes": 1113576552,
+        "S_float32_bytes": 1099187716,
+        "schur_base_array_bytes": 3326340820,
+        "B_full_support_record_count": 1312950,
+        "D_full_support_record_count_both_halves": 1320948,
+        "B_triplet_max_bytes": 13129500,
+        "D_triplet_max_bytes": 13209480,
+        "D_native_entry_max_bytes": 15851376,
+        "planned_peak_with_3GiB_workspace_and_64MiB_misc": 6630526532,
+        "retained_binary_bytes_excluding_residual_factor": 4481869384
+      },
+      "resource": {
+        "preparation_raw_bytes": 1035840,
+        "preparation_minimum_free_bytes": 17248013888,
+        "complete_normal_raw_bytes": 5581656476,
+        "largest_failed_residual_bytes": 5604325740,
+        "maximum_stage_end_raw_bytes": 8329625766,
+        "retained_case_raw_quota_bytes": 11253091080,
+        "initial_free_bytes": 28432960264,
+        "stage_aware_initial_free_bytes": 25576603814,
+        "maximum_single_array_bytes": 2241730296,
+        "B_support_record_bound": 1312950,
+        "D_support_record_bound": 1320948,
+        "schur_peak_with_workspace_reserve_bytes": 6630526532,
+        "stage": {
+          "construct-b": {
+            "new_normal_bytes": 13129500,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 14165340,
+            "minimum_free_bytes": 17260107548
+          },
+          "factor-b": {
+            "new_normal_bytes": 2241730296,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 2255895636,
+            "minimum_free_bytes": 19488708344
+          },
+          "check-b": {
+            "new_normal_bytes": 200660,
+            "failed_residual_bytes": 5604325740,
+            "cumulative_normal_bytes": 2256096296,
+            "minimum_free_bytes": 22851504448
+          },
+          "solve": {
+            "new_normal_bytes": 1113576552,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3369672848,
+            "minimum_free_bytes": 18360554600
+          },
+          "check-x": {
+            "new_normal_bytes": 133484,
+            "failed_residual_bytes": 2783941380,
+            "cumulative_normal_bytes": 3369806332,
+            "minimum_free_bytes": 20031052912
+          },
+          "construct-d": {
+            "new_normal_bytes": 13209480,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3383015812,
+            "minimum_free_bytes": 17260187528
+          },
+          "capture-s": {
+            "new_normal_bytes": 2198640664,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 5581656476,
+            "minimum_free_bytes": 19445618712
+          },
+          "check-s": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2747969290,
+            "cumulative_normal_bytes": 5581656476,
+            "minimum_free_bytes": 19994947338
+          },
+          "check-s-factor": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2747969290,
+            "cumulative_normal_bytes": 5581656476,
+            "minimum_free_bytes": 19994947338
+          }
+        }
+      }
+    },
+    "041": {
+      "type_label": "041",
+      "type": [
+        0,
+        4,
+        1
+      ],
+      "multiplicity": 30,
+      "source_old_character": [
+        8777,
+        12288
+      ],
+      "source_old_character_blocks": [
+        [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "source_old_dimension": [
+        26150,
+        25534
+      ],
+      "source_dimension": 51684,
+      "row_count": 17685,
+      "column_count": 33999,
+      "residual_dimension_if_full_row_rank": 16314,
+      "star_coordinate": 1,
+      "incoming_dimension": 1,
+      "incoming_coordinate": [
+        30
+      ],
+      "output_prefix": "tmp/undecic-pilot-041",
+      "expected_raw_nullity": 1,
+      "expected_wall_rank": 51683,
+      "expected_schur_rank_if_B_full_row_rank": 16313,
+      "expected_rank_is_not_measured": true,
+      "resource_plan_orbit": {
+        "type": [
+          0,
+          4,
+          1
+        ],
+        "old_character": [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "representative_encoded": 8777,
+        "partner_encoded": 12288,
+        "multiplicity": 30,
+        "incoming_dimension": 1,
+        "coordinate_zero_based": 1,
+        "row_dimension": 17685,
+        "column_dimension": 33999,
+        "wall_dimension": 51684,
+        "residual_dimension_if_B_full_row_rank": 16314,
+        "B_float32_bytes": 2405089260,
+        "X_float32_bytes": 1154052360,
+        "S_float32_bytes": 1064586384,
+        "schur_base_array_bytes": 3372691104,
+        "B_full_support_record_count": 1722934,
+        "D_full_support_record_count_both_halves": 1606948,
+        "B_triplet_max_bytes": 17229340,
+        "D_triplet_max_bytes": 16069480,
+        "D_native_entry_max_bytes": 19283376,
+        "planned_peak_with_3GiB_workspace_and_64MiB_misc": 6680308816,
+        "retained_binary_bytes_excluding_residual_factor": 4658086968
+      },
+      "resource": {
+        "preparation_raw_bytes": 1060144,
+        "preparation_minimum_free_bytes": 17248038192,
+        "complete_normal_raw_bytes": 5723277108,
+        "largest_failed_residual_bytes": 6012723150,
+        "maximum_stage_end_raw_bytes": 8436308630,
+        "retained_case_raw_quota_bytes": 11803109122,
+        "initial_free_bytes": 28982978306,
+        "stage_aware_initial_free_bytes": 25683286678,
+        "maximum_single_array_bytes": 2405089260,
+        "B_support_record_bound": 1722934,
+        "D_support_record_bound": 1606948,
+        "schur_peak_with_workspace_reserve_bytes": 6680308816,
+        "stage": {
+          "construct-b": {
+            "new_normal_bytes": 17229340,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 18289484,
+            "minimum_free_bytes": 17264207388
+          },
+          "factor-b": {
+            "new_normal_bytes": 2405089260,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 2423378744,
+            "minimum_free_bytes": 19652067308
+          },
+          "check-b": {
+            "new_normal_bytes": 206736,
+            "failed_residual_bytes": 6012723150,
+            "cumulative_normal_bytes": 2423585480,
+            "minimum_free_bytes": 23259907934
+          },
+          "solve": {
+            "new_normal_bytes": 1154052360,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3577637840,
+            "minimum_free_bytes": 18401030408
+          },
+          "check-x": {
+            "new_normal_bytes": 135996,
+            "failed_residual_bytes": 2885130900,
+            "cumulative_normal_bytes": 3577773836,
+            "minimum_free_bytes": 20132244944
+          },
+          "construct-d": {
+            "new_normal_bytes": 16069480,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3593843316,
+            "minimum_free_bytes": 17263047528
+          },
+          "capture-s": {
+            "new_normal_bytes": 2129433792,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 5723277108,
+            "minimum_free_bytes": 19376411840
+          },
+          "check-s": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2661465960,
+            "cumulative_normal_bytes": 5723277108,
+            "minimum_free_bytes": 19908444008
+          },
+          "check-s-factor": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2661465960,
+            "cumulative_normal_bytes": 5723277108,
+            "minimum_free_bytes": 19908444008
+          }
+        }
+      }
+    },
+    "014": {
+      "type_label": "014",
+      "type": [
+        0,
+        1,
+        4
+      ],
+      "multiplicity": 6480,
+      "source_old_character": [
+        9361,
+        14040
+      ],
+      "source_old_character_blocks": [
+        [
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "source_old_dimension": [
+        26150,
+        25001
+      ],
+      "source_dimension": 51151,
+      "row_count": 17232,
+      "column_count": 33919,
+      "residual_dimension_if_full_row_rank": 16687,
+      "star_coordinate": 1,
+      "incoming_dimension": 0,
+      "incoming_coordinate": [],
+      "output_prefix": "tmp/undecic-pilot-014",
+      "expected_raw_nullity": 0,
+      "expected_wall_rank": 51151,
+      "expected_schur_rank_if_B_full_row_rank": 16687,
+      "expected_rank_is_not_measured": true,
+      "resource_plan_orbit": {
+        "type": [
+          0,
+          1,
+          4
+        ],
+        "old_character": [
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "representative_encoded": 9361,
+        "partner_encoded": 14040,
+        "multiplicity": 6480,
+        "incoming_dimension": 0,
+        "coordinate_zero_based": 1,
+        "row_dimension": 17232,
+        "column_dimension": 33919,
+        "wall_dimension": 51151,
+        "residual_dimension_if_B_full_row_rank": 16687,
+        "B_float32_bytes": 2337968832,
+        "X_float32_bytes": 1150201536,
+        "S_float32_bytes": 1113823876,
+        "schur_base_array_bytes": 3414226948,
+        "B_full_support_record_count": 1266416,
+        "D_full_support_record_count_both_halves": 1255556,
+        "B_triplet_max_bytes": 12664160,
+        "D_triplet_max_bytes": 12555560,
+        "D_native_entry_max_bytes": 15066672,
+        "planned_peak_with_3GiB_workspace_and_64MiB_misc": 6717627956,
+        "retained_binary_bytes_excluding_residual_factor": 4628265580
+      },
+      "resource": {
+        "preparation_raw_bytes": 1051616,
+        "preparation_minimum_free_bytes": 17248029664,
+        "complete_normal_raw_bytes": 5742696728,
+        "largest_failed_residual_bytes": 5844922080,
+        "maximum_stage_end_raw_bytes": 8527256418,
+        "retained_case_raw_quota_bytes": 11654727672,
+        "initial_free_bytes": 28834596856,
+        "stage_aware_initial_free_bytes": 25774234466,
+        "maximum_single_array_bytes": 2337968832,
+        "B_support_record_bound": 1266416,
+        "D_support_record_bound": 1255556,
+        "schur_peak_with_workspace_reserve_bytes": 6717627956,
+        "stage": {
+          "construct-b": {
+            "new_normal_bytes": 12664160,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 13715776,
+            "minimum_free_bytes": 17259642208
+          },
+          "factor-b": {
+            "new_normal_bytes": 2337968832,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 2351684608,
+            "minimum_free_bytes": 19584946880
+          },
+          "check-b": {
+            "new_normal_bytes": 204604,
+            "failed_residual_bytes": 5844922080,
+            "cumulative_normal_bytes": 2351889212,
+            "minimum_free_bytes": 23092104732
+          },
+          "solve": {
+            "new_normal_bytes": 1150201536,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3502090748,
+            "minimum_free_bytes": 18397179584
+          },
+          "check-x": {
+            "new_normal_bytes": 135676,
+            "failed_residual_bytes": 2875503840,
+            "cumulative_normal_bytes": 3502226424,
+            "minimum_free_bytes": 20122617564
+          },
+          "construct-d": {
+            "new_normal_bytes": 12555560,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3514781984,
+            "minimum_free_bytes": 17259533608
+          },
+          "capture-s": {
+            "new_normal_bytes": 2227914744,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 5742696728,
+            "minimum_free_bytes": 19474892792
+          },
+          "check-s": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2784559690,
+            "cumulative_normal_bytes": 5742696728,
+            "minimum_free_bytes": 20031537738
+          },
+          "check-s-factor": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2784559690,
+            "cumulative_normal_bytes": 5742696728,
+            "minimum_free_bytes": 20031537738
+          }
+        }
+      }
+    },
+    "005": {
+      "type_label": "005",
+      "type": [
+        0,
+        0,
+        5
+      ],
+      "multiplicity": 3888,
+      "source_old_character": [
+        9362,
+        14043
+      ],
+      "source_old_character_blocks": [
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "source_old_dimension": [
+        26150,
+        26150
+      ],
+      "source_dimension": 52300,
+      "row_count": 17856,
+      "column_count": 34444,
+      "residual_dimension_if_full_row_rank": 16588,
+      "star_coordinate": 0,
+      "incoming_dimension": 0,
+      "incoming_coordinate": [],
+      "output_prefix": "tmp/undecic-pilot-005",
+      "expected_raw_nullity": 0,
+      "expected_wall_rank": 52300,
+      "expected_schur_rank_if_B_full_row_rank": 16588,
+      "expected_rank_is_not_measured": true,
+      "resource_plan_orbit": {
+        "type": [
+          0,
+          0,
+          5
+        ],
+        "old_character": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "representative_encoded": 9362,
+        "partner_encoded": 14043,
+        "multiplicity": 3888,
+        "incoming_dimension": 0,
+        "coordinate_zero_based": 0,
+        "row_dimension": 17856,
+        "column_dimension": 34444,
+        "wall_dimension": 52300,
+        "residual_dimension_if_B_full_row_rank": 16588,
+        "B_float32_bytes": 2460128256,
+        "X_float32_bytes": 1184781312,
+        "S_float32_bytes": 1100646976,
+        "schur_base_array_bytes": 3470209600,
+        "B_full_support_record_count": 1223328,
+        "D_full_support_record_count_both_halves": 1288224,
+        "B_triplet_max_bytes": 12233280,
+        "D_triplet_max_bytes": 12882240,
+        "D_native_entry_max_bytes": 15458688,
+        "planned_peak_with_3GiB_workspace_and_64MiB_misc": 6774002624,
+        "retained_binary_bytes_excluding_residual_factor": 4771742064
+      },
+      "resource": {
+        "preparation_raw_bytes": 1070000,
+        "preparation_minimum_free_bytes": 17248048048,
+        "complete_normal_raw_bytes": 5873001424,
+        "largest_failed_residual_bytes": 6150320640,
+        "maximum_stage_end_raw_bytes": 8624618864,
+        "retained_case_raw_quota_bytes": 12090430928,
+        "initial_free_bytes": 29270300112,
+        "stage_aware_initial_free_bytes": 25871596912,
+        "maximum_single_array_bytes": 2460128256,
+        "B_support_record_bound": 1223328,
+        "D_support_record_bound": 1288224,
+        "schur_peak_with_workspace_reserve_bytes": 6774002624,
+        "stage": {
+          "construct-b": {
+            "new_normal_bytes": 12233280,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 13303280,
+            "minimum_free_bytes": 17259211328
+          },
+          "factor-b": {
+            "new_normal_bytes": 2460128256,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 2473431536,
+            "minimum_free_bytes": 19707106304
+          },
+          "check-b": {
+            "new_normal_bytes": 209200,
+            "failed_residual_bytes": 6150320640,
+            "cumulative_normal_bytes": 2473640736,
+            "minimum_free_bytes": 23397507888
+          },
+          "solve": {
+            "new_normal_bytes": 1184781312,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3658422048,
+            "minimum_free_bytes": 18431759360
+          },
+          "check-x": {
+            "new_normal_bytes": 137776,
+            "failed_residual_bytes": 2961953280,
+            "cumulative_normal_bytes": 3658559824,
+            "minimum_free_bytes": 20209069104
+          },
+          "construct-d": {
+            "new_normal_bytes": 12882240,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 3671442064,
+            "minimum_free_bytes": 17259860288
+          },
+          "capture-s": {
+            "new_normal_bytes": 2201559360,
+            "failed_residual_bytes": 0,
+            "cumulative_normal_bytes": 5873001424,
+            "minimum_free_bytes": 19448537408
+          },
+          "check-s": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2751617440,
+            "cumulative_normal_bytes": 5873001424,
+            "minimum_free_bytes": 19998595488
+          },
+          "check-s-factor": {
+            "new_normal_bytes": 0,
+            "failed_residual_bytes": 2751617440,
+            "cumulative_normal_bytes": 5873001424,
+            "minimum_free_bytes": 19998595488
+          }
+        }
+      }
+    }
+  }
+}

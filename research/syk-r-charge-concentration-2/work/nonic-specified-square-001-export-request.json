@@ -1,0 +1,76 @@
+{
+  "prime": 251,
+  "original_rows": 18543,
+  "original_columns": 18543,
+  "original_B": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-001-cross-block.bin",
+    "bytes": 18886320,
+    "sha256": "41677c977e504c820e245a414d300bf2d7e0d8093b3fa5dcf00ae12ed6e0aec9"
+  },
+  "row_selector": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-specified-square-001-selected-rows.u32",
+    "bytes": 74160,
+    "sha256": "711bd5193605c339c41bd12b75a3973cfa79132324082676672f5e21453dd4aa"
+  },
+  "column_selector": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-specified-square-001-selected-columns.u32",
+    "bytes": 74160,
+    "sha256": "85606f78704775540025b82e9bb2d62f6462ce3653df0b752eb097555bbb2d5e"
+  },
+  "minor_output": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-specified-square-001-minor.bin",
+  "source_binding": {
+    "original_rank_metadata": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-case-001-rank.json",
+      "bytes": 657402,
+      "sha256": "9461a7d5f095c0401ad78ed1ad1501896503469d0b5101377682867a3624e82d"
+    },
+    "family_manifest": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-case-001-manifest.json",
+      "bytes": 3907,
+      "sha256": "c23f9da5aa3bd6e1967ab9bbe15c0c722323d2973bd2fe19ad03347d9e1d7b65"
+    },
+    "physical_metadata": {
+      "coefficient_seed": "202610213111485251",
+      "coefficient_sha256": "87217418e8a895c4abc28af6c1f40543b0c7ac10d47bfddbf99fd66276d8b831",
+      "column_basis_sha256": "3c3f29141a2de45e11792b9f70c938f8d8163ea0cf4cc8f5824b9b7f742119e9",
+      "constructor_sha256": "3080002288aa77b4dcc5a4fdd54c836f9d63913a8e3b2da797fc852c5c26958e",
+      "engine_source_sha256": "a636de0de438e201b12bc4be7905e4affa1d5ebdad2d58d409ddc7a1e86f1d07",
+      "row_basis_sha256": "59bf9b1e0c076886db90e99fe82ca23b8c78acb34e410d49c2a45f366b78597d"
+    },
+    "physical_family": {
+      "coefficient_binary": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-star-coefficient.bin",
+        "bytes": 68910,
+        "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961"
+      },
+      "coefficient_json": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-star-coefficient.json",
+        "bytes": 717679,
+        "sha256": "87217418e8a895c4abc28af6c1f40543b0c7ac10d47bfddbf99fd66276d8b831"
+      },
+      "source_mask": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-case-001-source-mask.bin",
+        "bytes": 148344,
+        "sha256": "d68c536e297cac1d9ecc36c807d55ede5f0918dfa05b0014c07eaf842abd40c4"
+      },
+      "row_mask": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-case-001-row-mask.bin",
+        "bytes": 74172,
+        "sha256": "59bf9b1e0c076886db90e99fe82ca23b8c78acb34e410d49c2a45f366b78597d"
+      },
+      "column_mask": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-case-001-column-mask.bin",
+        "bytes": 74172,
+        "sha256": "3c3f29141a2de45e11792b9f70c938f8d8163ea0cf4cc8f5824b9b7f742119e9"
+      }
+    },
+    "canonical_character": 1024,
+    "coordinate": 28,
+    "wall_dimension": 37086,
+    "coefficient_seed": 202610213111485251,
+    "basis_order": "increasing unsigned 31-bit support mask within each piece",
+    "pairing": "top(row wedge coefficient wedge column)",
+    "selector_source": "original rank JSON minor.row_index/column_index, order preserved",
+    "basis_bytes_recomputed": false
+  }
+}

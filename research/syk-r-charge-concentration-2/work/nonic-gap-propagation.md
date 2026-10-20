@@ -2,7 +2,7 @@
 
 Date: 2026-10-20. Author: Lacia research team.
 
-Status: conditional deduction from accepted propagation statements. This note does not certify the remaining mixed-wall bounds or review their proofs. It supplements the [earlier consequence note](nonic-wall-consequence.md) with the newer [two-variable incidence theorem](uniform-wall-bootstrap.md).
+Status update, 2026-10-20: the formerly conditional input (1) is now established by the [complete mixed-wall certificate](nonic-mixed-global-closure.md). The [concentration theorem](nonic-restored-concentration.md) therefore proves RC at $N=32$. The deduction below remains unchanged; its subsequent degree-twelve target is still open. This note supplements the [earlier consequence note](nonic-wall-consequence.md) with the [two-variable incidence theorem](uniform-wall-bootstrap.md).
 
 ## Conditional input
 

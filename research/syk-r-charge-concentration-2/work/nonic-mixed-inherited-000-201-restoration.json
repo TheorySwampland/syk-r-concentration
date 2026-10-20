@@ -1,0 +1,139 @@
+{
+  "status": "mixed_inherited_bound_restored",
+  "record_kind": "aggregate_of_closed_certificates",
+  "prime": 251,
+  "ambient_dimension": 31,
+  "coefficient_degree": 9,
+  "source_degree": 11,
+  "path_base": "research unit root",
+  "orbit_id": "00,b0",
+  "character_orbit_size": 1,
+  "old_star": {
+    "old_case": "000",
+    "dimension": 39162,
+    "rank_B": 14095,
+    "rank_S_lower_bound": 10962,
+    "rank_A_lower_bound": 39152,
+    "exact_A_rank_claimed": false,
+    "exact_S_rank_claimed": false,
+    "raw_nullity_upper_bound": 10,
+    "rank_identity": "rank(A000) = 2 rank(B000) + rank(S000)",
+    "rank_composition": "2*14095+10962=39152",
+    "preparation": {
+      "path": "work/nonic-retained-star-000-manifest.json",
+      "bytes": 887440,
+      "sha256": "5ec0f745ecad0809b04abc0ed74103ba7d7db082a7dd79d60888a6273ea980ed"
+    },
+    "source_schur": {
+      "path": "tmp/nonic-finite-case-000-schur.f32",
+      "sha256": "7eb9cb99537e7be88c16312155af61df1db5899e71ebde2ed8636cecc009d343",
+      "rows": 10972,
+      "cols": 10972,
+      "byte_count": 481539136,
+      "format": "float32-le-row-major"
+    },
+    "closed_gate": {
+      "b": {
+        "report": {
+          "path": "work/nonic-retained-star-000-b-report.json",
+          "bytes": 5298,
+          "sha256": "c798d7b64f81ade2a49c0233196732745a0d5ca3e189b321746ea0d3487b66b4"
+        },
+        "native": {
+          "path": "work/nonic-retained-star-000-b.json",
+          "bytes": 3804,
+          "sha256": "de2b7827394cb96638a564d4963c69e361e482d894d83f80aa3954be056a5bcd"
+        },
+        "checked_entries": 353319365,
+        "nonzero_residual_count": 0
+      },
+      "x": {
+        "report": {
+          "path": "work/nonic-retained-star-000-x-report.json",
+          "bytes": 5938,
+          "sha256": "99f1e36ca9d0c46c827f3736ea2fac60e7f9840af56f8ed1ea4182c9aec3c138"
+        },
+        "native": {
+          "path": "work/nonic-retained-star-000-x.json",
+          "bytes": 4578,
+          "sha256": "dd4d042dce7c9ea0685ee58256c65fa2922ad0974b5af9f06d2e54bfb6db1404"
+        },
+        "checked_entries": 154650340,
+        "nonzero_residual_count": 0
+      },
+      "schur": {
+        "report": {
+          "path": "work/nonic-retained-star-000-schur-report.json",
+          "bytes": 6569,
+          "sha256": "ebc1a3f1765fb82cf293d394bf31df51768b1c2cb635ac86910f387b26ea6e28"
+        },
+        "native": {
+          "path": "work/nonic-retained-star-000-schur.json",
+          "bytes": 5450,
+          "sha256": "3b66f16f13fac9b639c98c434c64f6374451a1326addd265979614a89d0f04d3"
+        },
+        "checked_entries": 120384784,
+        "nonzero_residual_count": 0
+      },
+      "specified_s_minor": {
+        "report": {
+          "path": "work/nonic-retained-star-000-minor-report.json",
+          "bytes": 10353,
+          "sha256": "f4ffb6803cfc48229a09a8759aa8110412808a9e225decc1f0a2213bd5fcc4f0"
+        },
+        "native": {
+          "path": "work/nonic-retained-star-000-minor-residual.json",
+          "bytes": 5557,
+          "sha256": "e2d5d91fd1ba8bd3e6ddd979230290f3b65a6153ea450059b8ce9cf85b61eab3"
+        },
+        "candidate": {
+          "path": "work/nonic-retained-star-000-minor-candidate.json",
+          "bytes": 4552,
+          "sha256": "4a7be7d591abfb405c4f1c3b1e73220972b9f5fe98ebe9cbc9919a7f60f09dbc"
+        },
+        "preparation": {
+          "path": "work/nonic-retained-star-000-minor-manifest.json",
+          "bytes": 847376,
+          "sha256": "8908b24e19c6b1cf55284478cd6d1ad868ce4891902bfae0bf03db1b925bfea6"
+        },
+        "certified_minor_rank": 10962,
+        "physical_S_rank_lower_bound": 10962,
+        "checked_entries": 120165444,
+        "nonzero_residual_count": 0
+      }
+    }
+  },
+  "old_square": {
+    "old_case": "201",
+    "literal_old_character_witness": 1033,
+    "dimension": 37806,
+    "rank_B": 18903,
+    "rank_A": 37806,
+    "raw_nullity": 0,
+    "aggregate": {
+      "path": "work/nonic-square-201-wall-restoration.json",
+      "bytes": 1685,
+      "sha256": "cdb52b20419cf82499f8c55714eb862a0e2fa05830818aefedfe31cccc843094"
+    }
+  },
+  "mixed_bound": {
+    "source_dimension": 76968,
+    "generic_wall_rank_lower_bound": 76958,
+    "generic_raw_nullity_upper_bound": 10,
+    "generic_incoming_rank_lower_bound": 10,
+    "generic_h11_upper_bound": 0,
+    "weighted_h11_upper_bound": 0
+  },
+  "existing_argument": {
+    "method": "inherited old-orbit rank-open intersection, zero-perturbation witness, accepted generic incoming open, and established whole-family transport",
+    "reference": "work/nonic-mixed-grading-route.md",
+    "old_witness_characters_are_representatives_not_an_asserted_literal_quotient_pair": true,
+    "generic_incoming_not_asserted_at_one_unchanged_numerical_tuple": true,
+    "proof_rechecked_for_aggregate": false,
+    "incoming_or_transport_recomputed": false
+  },
+  "acceptance": "root accepted the complete actual B/X/S/minor native chain and final minor report; this record integrates its rank lower bound with the already accepted old201 wall",
+  "historical_files_changed": false,
+  "numerical_jobs_launched_for_aggregate": false,
+  "rank_recomputed_for_aggregate": false
+}

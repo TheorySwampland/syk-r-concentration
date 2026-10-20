@@ -1,0 +1,64 @@
+{
+  "status": "single_authorized_stage_attempt_started",
+  "case": "011",
+  "stage": "check",
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-011-manifest.json",
+    "bytes": 19876,
+    "sha256": "5a7369a12f86a104ed33b84e5b6fa51108c02d980b309db4cfb27557aef82992"
+  },
+  "adapter": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-minor-restore.py",
+    "bytes": 36765,
+    "sha256": "5fef27f9e9138d9a44d7d6af15796a4291fb59c426c020cfcecbb23b829b652c"
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-star-check-21db296e119420cdcc101c3e",
+    "--rows",
+    "17358",
+    "--cols",
+    "17358",
+    "--rank",
+    "17358",
+    "--prime",
+    "251",
+    "--factor-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-specified-square-011-factor.f32",
+    "--factor-format",
+    "float32-le-row-major",
+    "--factor-sha256",
+    "84d54d0841c12ef4cb367d0404816b0f62727696da733e8ab88d1d54dd937874",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-specified-square-011-minor.bin",
+    "--input-sha256",
+    "6d3460e19d3be901b5f0b2dcf76bb52c7b885f347745e3c0b795c6ec5fd298c3",
+    "--row-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-specified-square-011-row-order.u32",
+    "--row-order-sha256",
+    "6b6128440f0b020239d136c4a28e2d525430315e5d0d095105e0f9ffa3d2c7f4",
+    "--column-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-specified-square-011-column-order.u32",
+    "--column-order-sha256",
+    "6b6128440f0b020239d136c4a28e2d525430315e5d0d095105e0f9ffa3d2c7f4",
+    "--row-panel",
+    "256",
+    "--column-tile",
+    "1024",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-specified-square-011-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-011-check.json"
+  ],
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "4"
+  },
+  "time_limit_seconds": 300,
+  "measured_resident_byte_cap": 8589934592,
+  "retry_permitted": false,
+  "dependency": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-011-factor-report.json",
+    "bytes": 2998,
+    "sha256": "c21125b90e3c4660aa36416ffc292c0a8757564e813779b1fd5783593fb3d275"
+  }
+}

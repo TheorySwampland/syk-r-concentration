@@ -1,0 +1,57 @@
+{
+  "status": "mixed_inherited_bound_restored",
+  "record_kind": "aggregate_of_closed_certificates",
+  "prime": 251,
+  "ambient_dimension": 31,
+  "coefficient_degree": 9,
+  "source_degree": 11,
+  "path_base": "research unit root",
+  "orbit_id": "OO,b0",
+  "character_orbit_size": 36,
+  "old_star": {
+    "old_case": "200",
+    "literal_old_character_witness": 27,
+    "dimension": 42555,
+    "rank": 42554,
+    "raw_nullity": 1,
+    "aggregate": {
+      "path": "work/nonic-chi27-wall-restoration.json",
+      "bytes": 8751,
+      "sha256": "799dbfe9597430c55eaaeb95a3fa35cca337baccdd5938e9ffec2263d3f7ee6c"
+    }
+  },
+  "old_square": {
+    "old_case": "201",
+    "literal_old_character_witness": 1033,
+    "dimension": 37806,
+    "rank_B": 18903,
+    "rank_A": 37806,
+    "raw_nullity": 0,
+    "aggregate": {
+      "path": "work/nonic-square-201-wall-restoration.json",
+      "bytes": 1685,
+      "sha256": "cdb52b20419cf82499f8c55714eb862a0e2fa05830818aefedfe31cccc843094"
+    }
+  },
+  "mixed_bound": {
+    "source_dimension": 80361,
+    "generic_wall_rank_lower_bound": 80360,
+    "generic_raw_nullity_upper_bound": 1,
+    "generic_incoming_rank_lower_bound": 1,
+    "generic_h11_upper_bound": 0,
+    "weighted_h11_upper_bound": 0
+  },
+  "existing_argument": {
+    "method": "inherited old-orbit rank-open intersection, zero-perturbation witness, accepted generic incoming open, and established whole-family transport",
+    "reference": "work/nonic-mixed-grading-route.md",
+    "old_witness_characters_are_representatives_not_an_asserted_literal_quotient_pair": true,
+    "generic_incoming_not_asserted_at_one_unchanged_numerical_tuple": true,
+    "proof_rechecked_for_aggregate": false,
+    "incoming_or_transport_recomputed": false,
+    "specific_zero_perturbation_reference": "work/nonic-mixed-chi27-result.md#zero-perturbation-orbit"
+  },
+  "acceptance": "packages the already accepted OO,b0 row as one mixed-orbit leaf; both old-root rank certificates and the existing mixed generic argument were accepted before this packaging",
+  "historical_files_changed": false,
+  "numerical_jobs_launched_for_aggregate": false,
+  "rank_recomputed_for_aggregate": false
+}

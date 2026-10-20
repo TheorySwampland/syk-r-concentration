@@ -1,0 +1,104 @@
+{
+  "status": "launch_requested",
+  "case": "000",
+  "stage": "schur",
+  "pid": 83300,
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-000-manifest.json",
+    "bytes": 887440,
+    "sha256": "5ec0f745ecad0809b04abc0ed74103ba7d7db082a7dd79d60888a6273ea980ed"
+  },
+  "predecessor": {
+    "b": {
+      "report": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-000-b-report.json",
+        "bytes": 5298,
+        "sha256": "c798d7b64f81ade2a49c0233196732745a0d5ca3e189b321746ea0d3487b66b4"
+      },
+      "native_result": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-000-b.json",
+        "bytes": 3804,
+        "sha256": "de2b7827394cb96638a564d4963c69e361e482d894d83f80aa3954be056a5bcd"
+      }
+    },
+    "x": {
+      "report": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-000-x-report.json",
+        "bytes": 5938,
+        "sha256": "99f1e36ca9d0c46c827f3736ea2fac60e7f9840af56f8ed1ea4182c9aec3c138"
+      },
+      "native_result": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-000-x.json",
+        "bytes": 4578,
+        "sha256": "dd4d042dce7c9ea0685ee58256c65fa2922ad0974b5af9f06d2e54bfb6db1404"
+      }
+    }
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-legacy-star-provenance-9e355be3242f368ad3534547",
+    "--stage",
+    "schur",
+    "--rows",
+    "14095",
+    "--cols",
+    "25067",
+    "--prime",
+    "251",
+    "--column-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-star-000-column-order.u32",
+    "--column-order-sha256",
+    "d6e067a8342b680fd3bdff9389deba53a23ddad294925904f63b5dd9031d620e",
+    "--x-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-000-X.f32",
+    "--x-sha256",
+    "e33fc280a0dc02dab5aab93f84e6ed4d0330db7ecedb2b57b30a0351680f2888",
+    "--d-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-000-D.bin",
+    "--d-sha256",
+    "1643f803c837d5897cadb61386e531f3a87d5243f231e37bccfd628f8eba0c98",
+    "--schur-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-000-schur.f32",
+    "--schur-sha256",
+    "7eb9cb99537e7be88c16312155af61df1db5899e71ebde2ed8636cecc009d343",
+    "--symmetry",
+    "alternating",
+    "--row-panel",
+    "256",
+    "--column-tile",
+    "1024",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-star-000-schur-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-000-schur.json"
+  ],
+  "time_limit_seconds": 300,
+  "resident_byte_cap": 8589934592,
+  "actual_free_disk_bytes": 45272887296,
+  "disk_budget": {
+    "array_bytes": {
+      "X_mapping": 618601360,
+      "S_mapping": 481539136,
+      "negative_X_uint16_tile": 28866560,
+      "sparse_product_int64_tile": 205348864,
+      "pivot_product_double_tile": 115466240,
+      "X_transpose_double_panel": 28866560,
+      "gemm_product_double_panel": 2097152,
+      "sparse_entry_capacity": 17197632,
+      "row_offset": 200544
+    },
+    "index_allowance_bytes": 10894976,
+    "base_bytes": 1509079024,
+    "workspace_reserve_bytes": 1073741824,
+    "planned_peak_bytes": 2582820848,
+    "checked_entries": 120384784,
+    "integer_dot_bound": 880937500,
+    "integer_exact_limit": 9007199254740992,
+    "maximum_failure_stream_bytes": 1203847840,
+    "new_order_bytes": 0,
+    "disk_reserve_bytes": 17179869184,
+    "metadata_and_log_allowance_bytes": 67108864,
+    "time_limit_seconds": 300,
+    "minimum_free_disk_before_launch_bytes": 18450825888
+  },
+  "partial_output_preserved": true
+}

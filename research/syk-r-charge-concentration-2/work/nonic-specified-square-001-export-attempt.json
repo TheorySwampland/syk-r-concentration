@@ -1,0 +1,31 @@
+{
+  "status": "single_authorized_stage_attempt_started",
+  "case": "001",
+  "stage": "export",
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-001-manifest.json",
+    "bytes": 19875,
+    "sha256": "4a665a64d6eaf5149785065d6f67b1181ef419e950aa2b4363813e18d767491e"
+  },
+  "adapter": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-minor-restore.py",
+    "bytes": 36765,
+    "sha256": "5fef27f9e9138d9a44d7d6af15796a4291fb59c426c020cfcecbb23b829b652c"
+  },
+  "command": [
+    "/Users/Reiko/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-sparse-selected-minor-export.py",
+    "--request",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-001-export-request.json",
+    "--result",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-specified-square-001-export.json"
+  ],
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "4"
+  },
+  "time_limit_seconds": 300,
+  "measured_resident_byte_cap": 8589934592,
+  "retry_permitted": false,
+  "dependency": null
+}

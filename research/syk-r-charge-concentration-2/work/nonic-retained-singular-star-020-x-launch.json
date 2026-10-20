@@ -1,0 +1,59 @@
+{
+  "status": "launch_requested",
+  "case": "020",
+  "stage": "x",
+  "pid": 75911,
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-manifest.json",
+    "bytes": 1564482,
+    "sha256": "a53548ca913458cc5b55bae202d61c5717db6914b9ae4fc45f268de2216b951d"
+  },
+  "predecessor": {
+    "b": {
+      "report": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-b-report.json",
+        "bytes": 8021,
+        "sha256": "b282730e83ac5d3bcc96fa5d9ee772de09d4169186eba5d551a2bf8ce54ab231"
+      },
+      "native_result": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-b.json",
+        "bytes": 3834,
+        "sha256": "181718ca7a8043ada86742978b7fe09af08af70385be2db24da5523c3955174b"
+      }
+    }
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-invertible-star-provenance-6c021051780461a498da1cb7",
+    "--stage",
+    "x",
+    "--rows",
+    "14752",
+    "--cols",
+    "25688",
+    "--prime",
+    "251",
+    "--column-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-star-020-column-order.u32",
+    "--column-order-sha256",
+    "02041ccb1ddd049372539f43c8d89a13a6c3f4f036c962fc84670df018126aba",
+    "--x-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-020-X.f32",
+    "--x-sha256",
+    "33cd431c6add2e2978d8e82e517183ece6801a9d80813907882fff1bd5fa6eee",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-020-cross-block.bin",
+    "--input-sha256",
+    "2feb3cfbc33f82d1a01e58411bb40361bea1e8bb185cd08f4efbb43e6fd0d072",
+    "--row-panel",
+    "256",
+    "--column-tile",
+    "1024",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-star-020-x-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-x.json"
+  ],
+  "time_limit_seconds": 300,
+  "resident_byte_cap": 8589934592,
+  "partial_output_preserved": true
+}

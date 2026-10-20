@@ -1,0 +1,2895 @@
+{
+  "status": "complete exact bounded common-annihilator census",
+  "q": 9,
+  "n": 33,
+  "p": 12,
+  "complement_degree": 21,
+  "full_label": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "partial_label": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "H2_generator": [
+    [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3
+    ]
+  ],
+  "normalizer_quotient_orbit_count_including_zero": 27,
+  "quotient_character_count_including_zero": 8192,
+  "case_count": 26,
+  "case": [
+    {
+      "case_id": "w1170",
+      "normalizer_orbit_index": 0,
+      "representative_encoded": 1170,
+      "full_block_type": [
+        0,
+        0,
+        4
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "normalizer_orbit_multiplicity": 648,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1896,
+        1302,
+        1896,
+        1302
+      ],
+      "coefficient_dimension": 13060,
+      "local_signature_count": [
+        56,
+        56,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        56,
+        978,
+        7100,
+        5309,
+        1104
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1344,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.23769341700244695,
+      "peak_resident_bytes": 26918912
+    },
+    {
+      "case_id": "w1169",
+      "normalizer_orbit_index": 1,
+      "representative_encoded": 1169,
+      "full_block_type": [
+        0,
+        1,
+        3
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        0
+      ],
+      "normalizer_orbit_multiplicity": 864,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1896,
+        1302,
+        1896,
+        1364
+      ],
+      "coefficient_dimension": 13122,
+      "local_signature_count": [
+        22,
+        56,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        877,
+        8957,
+        8234,
+        1418
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1008,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.29901337501360103,
+      "peak_resident_bytes": 28147712
+    },
+    {
+      "case_id": "w1161",
+      "normalizer_orbit_index": 2,
+      "representative_encoded": 1161,
+      "full_block_type": [
+        0,
+        2,
+        2
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "normalizer_orbit_multiplicity": 216,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          3
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1896,
+        1302,
+        1852,
+        1546
+      ],
+      "coefficient_dimension": 13260,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        4354,
+        7235,
+        1229
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2160,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.141893208026886,
+      "peak_resident_bytes": 27410432
+    },
+    {
+      "case_id": "w1097",
+      "normalizer_orbit_index": 3,
+      "representative_encoded": 1097,
+      "full_block_type": [
+        0,
+        3,
+        1
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "normalizer_orbit_multiplicity": 24,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          3
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1896,
+        1302,
+        2093,
+        1540
+      ],
+      "coefficient_dimension": 13495,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        2727,
+        537
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 336,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.02603904198622331,
+      "peak_resident_bytes": 25837568
+    },
+    {
+      "case_id": "w1160",
+      "normalizer_orbit_index": 5,
+      "representative_encoded": 1160,
+      "full_block_type": [
+        1,
+        1,
+        2
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "normalizer_orbit_multiplicity": 216,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          3
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1896,
+        1364,
+        1896,
+        1364
+      ],
+      "coefficient_dimension": 13184,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        8262,
+        10932,
+        1588
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 672,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.26730200002202764,
+      "peak_resident_bytes": 28999680
+    },
+    {
+      "case_id": "w1096",
+      "normalizer_orbit_index": 6,
+      "representative_encoded": 1096,
+      "full_block_type": [
+        1,
+        2,
+        1
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "normalizer_orbit_multiplicity": 72,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          3
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1896,
+        1364,
+        1852,
+        1546
+      ],
+      "coefficient_dimension": 13322,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        2219,
+        7403,
+        1145
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1080,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.0925910830264911,
+      "peak_resident_bytes": 27181056
+    },
+    {
+      "case_id": "w584",
+      "normalizer_orbit_index": 7,
+      "representative_encoded": 584,
+      "full_block_type": [
+        1,
+        3,
+        0
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "normalizer_orbit_multiplicity": 4,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1896,
+        1364,
+        2093,
+        1540
+      ],
+      "coefficient_dimension": 13557,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        2219,
+        1508,
+        285
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 0,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 0,
+      "elapsed_seconds": 0.039887959021143615,
+      "peak_resident_bytes": 25952256
+    },
+    {
+      "case_id": "w576",
+      "normalizer_orbit_index": 8,
+      "representative_encoded": 576,
+      "full_block_type": [
+        2,
+        2,
+        0
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "normalizer_orbit_multiplicity": 3,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          3
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1852,
+        1546,
+        1852,
+        1546
+      ],
+      "coefficient_dimension": 13460,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        2219,
+        2502,
+        398
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 0,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 0,
+      "elapsed_seconds": 0.039156666956841946,
+      "peak_resident_bytes": 26099712
+    },
+    {
+      "case_id": "w5266",
+      "normalizer_orbit_index": 9,
+      "representative_encoded": 5266,
+      "full_block_type": [
+        0,
+        0,
+        4
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "normalizer_orbit_multiplicity": 648,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          2
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        676,
+        676,
+        676,
+        676
+      ],
+      "coefficient_dimension": 9368,
+      "local_signature_count": [
+        56,
+        56,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        56,
+        978,
+        7100,
+        5309,
+        978
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 5376,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.25007254199590534,
+      "peak_resident_bytes": 27082752
+    },
+    {
+      "case_id": "w5265",
+      "normalizer_orbit_index": 10,
+      "representative_encoded": 5265,
+      "full_block_type": [
+        0,
+        1,
+        3
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "normalizer_orbit_multiplicity": 864,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          1
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          2
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        676,
+        676,
+        850,
+        850
+      ],
+      "coefficient_dimension": 9716,
+      "local_signature_count": [
+        22,
+        56,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        877,
+        8957,
+        8234,
+        1492
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 5328,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 2,
+      "elapsed_seconds": 0.2928162079770118,
+      "peak_resident_bytes": 28098560
+    },
+    {
+      "case_id": "w5257",
+      "normalizer_orbit_index": 11,
+      "representative_encoded": 5257,
+      "full_block_type": [
+        0,
+        2,
+        2
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "normalizer_orbit_multiplicity": 216,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          2
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        676,
+        676,
+        1036,
+        1036
+      ],
+      "coefficient_dimension": 10088,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        4354,
+        7235,
+        1516
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 5152,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.14355737500591204,
+      "peak_resident_bytes": 27312128
+    },
+    {
+      "case_id": "w5193",
+      "normalizer_orbit_index": 12,
+      "representative_encoded": 5193,
+      "full_block_type": [
+        0,
+        3,
+        1
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "normalizer_orbit_multiplicity": 24,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          2
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        676,
+        676,
+        926,
+        926
+      ],
+      "coefficient_dimension": 9868,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        2727,
+        687
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 15384,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 2,
+      "elapsed_seconds": 0.02608191699255258,
+      "peak_resident_bytes": 25968640
+    },
+    {
+      "case_id": "w4681",
+      "normalizer_orbit_index": 13,
+      "representative_encoded": 4681,
+      "full_block_type": [
+        0,
+        4,
+        0
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalizer_orbit_multiplicity": 1,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        676,
+        676,
+        1772,
+        1772
+      ],
+      "coefficient_dimension": 11560,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        202,
+        114
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 4032,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.010549582948442549,
+      "peak_resident_bytes": 25542656
+    },
+    {
+      "case_id": "w5256",
+      "normalizer_orbit_index": 14,
+      "representative_encoded": 5256,
+      "full_block_type": [
+        1,
+        1,
+        2
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "normalizer_orbit_multiplicity": 216,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          1
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          2
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        850,
+        850,
+        850,
+        850
+      ],
+      "coefficient_dimension": 10064,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        8262,
+        10932,
+        1930
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 5088,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.26320704200770706,
+      "peak_resident_bytes": 28950528
+    },
+    {
+      "case_id": "w5192",
+      "normalizer_orbit_index": 15,
+      "representative_encoded": 5192,
+      "full_block_type": [
+        1,
+        2,
+        1
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "normalizer_orbit_multiplicity": 72,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          2
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        850,
+        850,
+        1036,
+        1036
+      ],
+      "coefficient_dimension": 10436,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        2219,
+        7403,
+        1635
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 4688,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 4,
+      "elapsed_seconds": 0.08957933401688933,
+      "peak_resident_bytes": 27099136
+    },
+    {
+      "case_id": "w4680",
+      "normalizer_orbit_index": 16,
+      "representative_encoded": 4680,
+      "full_block_type": [
+        1,
+        3,
+        0
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "normalizer_orbit_multiplicity": 4,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        850,
+        850,
+        926,
+        926
+      ],
+      "coefficient_dimension": 10216,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        2219,
+        1508,
+        446
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 12024,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 2,
+      "elapsed_seconds": 0.04052825004328042,
+      "peak_resident_bytes": 26001408
+    },
+    {
+      "case_id": "w4672",
+      "normalizer_orbit_index": 17,
+      "representative_encoded": 4672,
+      "full_block_type": [
+        2,
+        2,
+        0
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "normalizer_orbit_multiplicity": 3,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          2
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1036,
+        1036,
+        1036,
+        1036
+      ],
+      "coefficient_dimension": 10808,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        2219,
+        2502,
+        700
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 4032,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.039691834012046456,
+      "peak_resident_bytes": 26148864
+    },
+    {
+      "case_id": "w17554",
+      "normalizer_orbit_index": 18,
+      "representative_encoded": 17554,
+      "full_block_type": [
+        0,
+        0,
+        4
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "normalizer_orbit_multiplicity": 1296,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          4
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          7
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          7
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1115,
+        1115,
+        1115,
+        1115
+      ],
+      "coefficient_dimension": 11124,
+      "local_signature_count": [
+        56,
+        56,
+        56,
+        56,
+        18
+      ],
+      "stage_state_count": [
+        56,
+        978,
+        7100,
+        5309,
+        1082
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 3360,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.2602288750349544,
+      "peak_resident_bytes": 27197440
+    },
+    {
+      "case_id": "w17553",
+      "normalizer_orbit_index": 19,
+      "representative_encoded": 17553,
+      "full_block_type": [
+        0,
+        1,
+        3
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "normalizer_orbit_multiplicity": 1728,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          7
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          7
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1115,
+        1115,
+        1205,
+        1205
+      ],
+      "coefficient_dimension": 11304,
+      "local_signature_count": [
+        22,
+        56,
+        56,
+        56,
+        18
+      ],
+      "stage_state_count": [
+        22,
+        877,
+        8957,
+        8234,
+        1652
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 3168,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 2,
+      "elapsed_seconds": 0.3122846250189468,
+      "peak_resident_bytes": 28213248
+    },
+    {
+      "case_id": "w17545",
+      "normalizer_orbit_index": 20,
+      "representative_encoded": 17545,
+      "full_block_type": [
+        0,
+        2,
+        2
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "normalizer_orbit_multiplicity": 432,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          4
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          7
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          7
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1115,
+        1115,
+        1345,
+        1345
+      ],
+      "coefficient_dimension": 11584,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        18
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        4354,
+        7235,
+        1608
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 4680,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 2,
+      "elapsed_seconds": 0.16191270895069465,
+      "peak_resident_bytes": 27459584
+    },
+    {
+      "case_id": "w17481",
+      "normalizer_orbit_index": 21,
+      "representative_encoded": 17481,
+      "full_block_type": [
+        0,
+        3,
+        1
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "normalizer_orbit_multiplicity": 48,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          7
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1115,
+        1115,
+        1435,
+        1435
+      ],
+      "coefficient_dimension": 11764,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        18
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        2727,
+        753
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 4944,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.033425208006519824,
+      "peak_resident_bytes": 25985024
+    },
+    {
+      "case_id": "w16969",
+      "normalizer_orbit_index": 22,
+      "representative_encoded": 16969,
+      "full_block_type": [
+        0,
+        4,
+        0
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "normalizer_orbit_multiplicity": 2,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1115,
+        1115,
+        1180,
+        1180
+      ],
+      "coefficient_dimension": 11254,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        202,
+        120
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2016,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.011570249975193292,
+      "peak_resident_bytes": 25559040
+    },
+    {
+      "case_id": "w17544",
+      "normalizer_orbit_index": 23,
+      "representative_encoded": 17544,
+      "full_block_type": [
+        1,
+        1,
+        2
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        4
+      ],
+      "normalizer_orbit_multiplicity": 432,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          7
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          4
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          7
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1205,
+        1205,
+        1205,
+        1205
+      ],
+      "coefficient_dimension": 11484,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        18
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        8262,
+        10932,
+        2081
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2880,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.3218663340085186,
+      "peak_resident_bytes": 29097984
+    },
+    {
+      "case_id": "w17480",
+      "normalizer_orbit_index": 24,
+      "representative_encoded": 17480,
+      "full_block_type": [
+        1,
+        2,
+        1
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        4
+      ],
+      "normalizer_orbit_multiplicity": 144,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          7
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          7
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1205,
+        1205,
+        1345,
+        1345
+      ],
+      "coefficient_dimension": 11764,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        18
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        2219,
+        7403,
+        1627
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 3396,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.10475191700970754,
+      "peak_resident_bytes": 26984448
+    },
+    {
+      "case_id": "w16968",
+      "normalizer_orbit_index": 25,
+      "representative_encoded": 16968,
+      "full_block_type": [
+        1,
+        3,
+        0
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        4
+      ],
+      "normalizer_orbit_multiplicity": 8,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          7
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          7
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1205,
+        1205,
+        1435,
+        1435
+      ],
+      "coefficient_dimension": 11944,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        2219,
+        1508,
+        460
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 4608,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.043023375037591904,
+      "peak_resident_bytes": 25968640
+    },
+    {
+      "case_id": "w16960",
+      "normalizer_orbit_index": 26,
+      "representative_encoded": 16960,
+      "full_block_type": [
+        2,
+        2,
+        0
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        4
+      ],
+      "normalizer_orbit_multiplicity": 6,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          4
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          7
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          4
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          7
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1960,
+        1506,
+        1896,
+        1302,
+        1345,
+        1345,
+        1345,
+        1345
+      ],
+      "coefficient_dimension": 12044,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        18
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        2219,
+        2502,
+        658
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2016,
+      "original_H2_common_annihilator_dimension": 78624,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.04495554103050381,
+      "peak_resident_bytes": 26083328
+    }
+  ],
+  "zero_common_annihilator_case_id": [
+    "w584",
+    "w576"
+  ],
+  "method": "Four full-block Boolean degree branches indexed by epsilon,delta; independent zeta choices are unioned in the partial block only.",
+  "resource_limit_per_worker": {
+    "cpu_seconds": 25,
+    "parent_timeout_seconds": 29,
+    "resident_gate_bytes": 251658240,
+    "authorized_resident_bytes": 268435456
+  },
+  "no_physical_basis": true,
+  "no_physical_matrix": true,
+  "no_hall_calculation": true,
+  "no_rank_calculation": true,
+  "no_randomness": true,
+  "elapsed_seconds_all_worker": 4.639809917018283
+}

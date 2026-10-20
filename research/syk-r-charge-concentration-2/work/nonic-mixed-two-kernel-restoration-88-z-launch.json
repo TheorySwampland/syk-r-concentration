@@ -1,0 +1,41 @@
+{
+  "status": "launched_no_repeat",
+  "stage": "z",
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-two-kernel-aa0eec5b3e70c3aa7c65ff91",
+    "--stage",
+    "z",
+    "--prime",
+    "251",
+    "--kernel-rows",
+    "41524",
+    "--b-size",
+    "18244",
+    "--kernel-cols",
+    "1088",
+    "--b-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-111-cross-block.bin",
+    "--b-sha256",
+    "92a7869108389d134632610b658fa61141f268017c3b9ba4719bc6029a788894",
+    "--z-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-two-kernel-88-Z.f32",
+    "--z-sha256",
+    "d38abd92b29b5d97223ac0882e56cc27a75045d3575fa54e853262e66407cb8e",
+    "--u-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-two-kernel-88-U-residual.f32",
+    "--u-sha256",
+    "c2a704dfd606937b2ad842ee9af0685e983b4243c53ca2d7785d8ae1fadd487c",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-two-kernel-restoration-88-z-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-two-kernel-restoration-88-z-native.json"
+  ],
+  "time_limit_seconds": 300,
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "4"
+  },
+  "pid": 74761,
+  "root_go": true,
+  "operator": "rank_engine_plan"
+}

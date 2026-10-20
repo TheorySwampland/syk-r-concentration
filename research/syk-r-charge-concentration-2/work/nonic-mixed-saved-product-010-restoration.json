@@ -1,0 +1,485 @@
+{
+  "status": "generic_mixed_case010_cohomology_upper_bound_restored",
+  "record_kind": "aggregate_of_closed_certificates",
+  "date": "2026-10-20",
+  "prime": 251,
+  "path_base": "research unit root",
+  "mixed_orbit": "00,b1",
+  "literal_old_character": 64,
+  "partner_old_character": 1097,
+  "partner_case": "211",
+  "perturbation_old_character": 1033,
+  "orbit_weight": 6,
+  "scope": "Restores only the generic h11 upper bound zero for mixed orbit (00,b1), literal character64; no exact H2-rank or global completion claim.",
+  "source": {
+    "product_manifest": {
+      "path": "work/nonic-mixed-saved-product-010-manifest.json",
+      "bytes": 436591,
+      "sha256": "d6cc649cd07df9d72e20429b55177bbb1d2ff3404bc49111e7da82cc6862ca95"
+    },
+    "product_collect": {
+      "path": "work/nonic-mixed-saved-product-010-report.json",
+      "bytes": 8680,
+      "sha256": "d91acd02a1ecf0726584f2d744b74890380d276f150ebc53cb1af34f66a69a9a"
+    },
+    "H2_minor_manifest": {
+      "path": "work/nonic-mixed-saved-product-010-terminal-manifest.json",
+      "bytes": 850069,
+      "sha256": "11ae7681112886734683d856d3cb0ab77e878ceb1ebffc4452a2ddf675980c5e"
+    },
+    "H2_minor_report": {
+      "path": "work/nonic-mixed-saved-product-010-terminal-report.json",
+      "bytes": 15145,
+      "sha256": "705d8d7b0770daf862fcb49d8b465ac976d6a3889f54faa080a877ec3d6cc6aa"
+    },
+    "H2_minor_full_identity": {
+      "path": "work/nonic-mixed-saved-product-010-terminal-residual.json",
+      "bytes": 5550,
+      "sha256": "b07286be995b6784a338ba30007e3904b93d160b07627b5e2bd9f5ca6e988e9e"
+    },
+    "original_literal_manifest": {
+      "path": "work/nonic-mixed-second-order-manifest.json",
+      "bytes": 5151,
+      "sha256": "82f2fe99bae2e119e6bc7ef430a7223306de8b2d37f3eef069f0a91f2fb0b590"
+    },
+    "original_coupling_metadata": {
+      "path": "work/nonic-mixed-second-order-coupling.json",
+      "bytes": 89187,
+      "sha256": "01d596bc27848cc2cc5b2d5f9a22b4ad95c2bdad5f61c91b2b17542dff673181"
+    },
+    "original_kernel_metadata": {
+      "path": "work/nonic-mixed-second-order-kernel.json",
+      "bytes": 773079,
+      "sha256": "dd69ea308a81d7f19025661a149d10db373198b764ee7ee7f4940fb9104eb60b"
+    },
+    "closure_reference": {
+      "path": "work/nonic-mixed-saved-product-ordinary-closure-reference.json",
+      "bytes": 13540,
+      "sha256": "7402c74350802ed72e32f899167ce93ad75daf7c88f3562db7e0659994f80798"
+    },
+    "second_order_reduction": {
+      "path": "work/nonic-mixed-coupling-route.md",
+      "bytes": 10998,
+      "sha256": "1af3bce4edac1191373186cf11a1e65f9a5c5029ed4f07504ba0c22537ff035e"
+    },
+    "original_rank_implication": {
+      "path": "work/nonic-mixed-second-order-result.md",
+      "bytes": 6605,
+      "sha256": "6619ee42082bae94a10d3e521772473d3694df248f53676d522485a9091a7eed"
+    },
+    "orbit_and_incoming_dimension": {
+      "path": "work/nonic-mixed-grading-route.md",
+      "bytes": 20151,
+      "sha256": "031dcc63511a6b0f28dab23803c854c034981c0dd2befb0a273bfd43cbc62083"
+    },
+    "generic_incoming_injection": {
+      "path": "work/nonic-finite-character-incoming.md",
+      "bytes": 8215,
+      "sha256": "3768bf8e62720a6406af1dc4fcfabd142a2aa401b7f4dea8c0126f26a6f755e8"
+    },
+    "existing_actual_incoming_metadata": {
+      "path": "work/nonic-mixed-second-order-coupling.json",
+      "bytes": 89187,
+      "sha256": "01d596bc27848cc2cc5b2d5f9a22b4ad95c2bdad5f61c91b2b17542dff673181"
+    },
+    "complete_physical_kernel_report": {
+      "path": "work/nonic-retained-singular-star-010-kernel-report.json",
+      "bytes": 10748,
+      "sha256": "ad07ef020fa7061f941da8806fb6f011a21b112da101abdc8dc305356b77d478"
+    },
+    "complete_physical_kernel_native": {
+      "path": "work/nonic-retained-singular-star-010-kernel.json",
+      "bytes": 4315,
+      "sha256": "0ec6dbe0d0919ac0f82cc8b15e7e07b650aae288e768768f3fd36a1791f9c31c"
+    },
+    "complete_physical_kernel_manifest": {
+      "path": "work/nonic-retained-singular-star-010-manifest.json",
+      "bytes": 1564716,
+      "sha256": "2cd93b74564e014968e24c26e0f57fc957eea9082aaeedfc182b53408c58b73f"
+    },
+    "square_partner_report": {
+      "path": "work/nonic-retained-square-211-report.json",
+      "bytes": 3310,
+      "sha256": "3ad4f13346fd2be3af354c598dd158bc85563c175db5880f6cc4178827ed325b"
+    },
+    "square_partner_native": {
+      "path": "work/nonic-retained-square-211-residual.json",
+      "bytes": 3814,
+      "sha256": "13c545385c98600520dcb205df8db8e5011bb52ed855322bf7a8b1cfe47216ed"
+    },
+    "square_partner_manifest": {
+      "path": "work/nonic-retained-square-211-manifest.json",
+      "bytes": 410356,
+      "sha256": "48255e5b6947c2c7c2416ff2f5fcb5ec3994054f2827655396d673171f4fe0af"
+    }
+  },
+  "physical_input_binding": {
+    "g": {
+      "path": "tmp/nonic-mixed-second-order-cross-block.bin",
+      "sha256": "73d3870979f40a38a5486980eda5ddddfd236adf5de38f21145ac6126bfcfb9b",
+      "bytes": 25594760
+    },
+    "k": {
+      "path": "tmp/nonic-mixed-second-order-kernel.f32",
+      "sha256": "18d641b6707b6d3da1a25f4f42ed2069e53b26860529445c7d2e749a37876244",
+      "bytes": 70884448,
+      "rows": 39206,
+      "cols": 452,
+      "format": "float32-le-row-major"
+    },
+    "b": {
+      "path": "tmp/nonic-finite-case-211-cross-block.bin",
+      "bytes": 16048560,
+      "sha256": "3839a4601e1330535821cb997c36d30e63053377c5b4a4bce0dd51125ee84755",
+      "rows": 19562,
+      "cols": 19562
+    },
+    "u": {
+      "path": "tmp/nonic-mixed-second-order-U.f32",
+      "sha256": "b3d98bf0e6dd57a654041b6b523ad595863d3c35500fd9da8b17c70548932f5b",
+      "bytes": 70736192,
+      "rows": 39124,
+      "cols": 452,
+      "format": "float32-le-row-major"
+    },
+    "z": {
+      "path": "tmp/nonic-mixed-second-order-Z.f32",
+      "sha256": "7c047ce14ace38a98490a5b21ad22dc731a0c5e1f9a4ee4fcd82ecbb48fba92b",
+      "bytes": 35368096,
+      "rows": 19562,
+      "cols": 452,
+      "format": "float32-le-row-major"
+    },
+    "h2": {
+      "path": "tmp/nonic-mixed-second-order-H2.f32",
+      "sha256": "1aa1dd176849c7d6e95a81942a102d598cb9ca853398d849cdbe491713d26afd",
+      "bytes": 817216,
+      "rows": 452,
+      "cols": 452,
+      "format": "float32-le-row-major"
+    }
+  },
+  "physical_basis_sha256": {
+    "old_wall": {
+      "W": "b57b0fed9653e19af7a014990628c115ffa4ddcbed9358b2a85f7a3b7b810fd2",
+      "U": "d3c9bcb5311d5ef98033097e8ed97b932fd2e5d31b645019fd2a4675bea6f9cd"
+    },
+    "partner": {
+      "W": "efd1ad395be63ab5427baf09e0ee8c0eeb21bc6a9124b54c5c287f0297535b0e",
+      "U": "f1179b10022bb0bf3d223ddcedc38a901f12b556af667eb39aba6a3455d7783b"
+    }
+  },
+  "old_root": {
+    "wall_dimension": 39206,
+    "physical_wall_rank": 38754,
+    "complete_kernel_dimension": 452,
+    "rank_B_partner": 19562,
+    "rank_A_partner": 39124,
+    "partner_dimension": 39124,
+    "partner_invertible": true
+  },
+  "product_identity": {
+    "u": {
+      "identity": "G^T*K=U",
+      "checked_entries": 17684048,
+      "nonzero_residual_count": 0,
+      "report": {
+        "path": "work/nonic-mixed-saved-product-010-u-report.json",
+        "bytes": 5379,
+        "sha256": "921d9827adb16818dfbee933222662a60ae15fb7b9929ba958ca571de582c8ac"
+      },
+      "native": {
+        "path": "work/nonic-mixed-saved-product-010-u-native.json",
+        "bytes": 2680,
+        "sha256": "675566e67d9304135b053167022ca65994712f004384b05fe1cb8687c38c06df"
+      },
+      "residual": {
+        "path": "tmp/nonic-mixed-saved-product-010-u-residual.bin",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "nonzero_count": 0,
+        "rows": 39124,
+        "cols": 452,
+        "format": "packed little-endian <IIH>; row,column,product-minus-saved modulo251"
+      }
+    },
+    "z": {
+      "identity": "B*Z=U_W",
+      "checked_entries": 8842024,
+      "nonzero_residual_count": 0,
+      "report": {
+        "path": "work/nonic-mixed-saved-product-010-z-report.json",
+        "bytes": 5370,
+        "sha256": "237b94381e04275aca28b86a91faddf425c76592f04e6198909a9312f2d3603c"
+      },
+      "native": {
+        "path": "work/nonic-mixed-saved-product-010-z-native.json",
+        "bytes": 2669,
+        "sha256": "20194153d0c084b7a5e46e65c70569366ddffbd1f4fe6ca7ffc15e40a847ba9c"
+      },
+      "residual": {
+        "path": "tmp/nonic-mixed-saved-product-010-z-residual.bin",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "nonzero_count": 0,
+        "rows": 19562,
+        "cols": 452,
+        "format": "packed little-endian <IIH>; row,column,product-minus-saved modulo251"
+      }
+    },
+    "h2": {
+      "identity": "U_U^T*Z-Z^T*U_U=H2",
+      "checked_entries": 204304,
+      "nonzero_residual_count": 0,
+      "report": {
+        "path": "work/nonic-mixed-saved-product-010-h2-report.json",
+        "bytes": 5383,
+        "sha256": "49c04b90cb9231c67ecdbe7ecec9d262ec2dd5d026eaa87a1979f813f7b654d7"
+      },
+      "native": {
+        "path": "work/nonic-mixed-saved-product-010-h2-native.json",
+        "bytes": 2908,
+        "sha256": "8596a0e141d26cbcc108cd9ece6fb3ae010fe8c5f32ec9451dbf4ae47bf6728f"
+      },
+      "residual": {
+        "path": "tmp/nonic-mixed-saved-product-010-h2-residual.bin",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "nonzero_count": 0,
+        "rows": 452,
+        "cols": 452,
+        "format": "packed little-endian <IIH>; row,column,product-minus-saved modulo251"
+      }
+    }
+  },
+  "H2_minor": {
+    "source_ref": "H2_minor_report",
+    "source_dimension": 452,
+    "specified_minor_size": 442,
+    "checked_entries": 195364,
+    "nonzero_residual_count": 0,
+    "certified_minor_rank": 442,
+    "rank_H2_lower_bound": 442,
+    "exact_rank_H2_claimed": false,
+    "determinant_mod_251_in_new_local_order": 202,
+    "source_selector": {
+      "selected_rows": {
+        "path": "tmp/nonic-mixed-saved-product-010-terminal-source-row.u32",
+        "bytes": 1768,
+        "sha256": "13b3340c76c96bf9cbe7a0cd0985192977740095f01242a6ee7098d93f94d904",
+        "count": 442,
+        "source_dimension": 452,
+        "order": "given order, not sorted"
+      },
+      "selected_columns": {
+        "path": "tmp/nonic-mixed-saved-product-010-terminal-source-column.u32",
+        "bytes": 1768,
+        "sha256": "ad113b120e3514621797370c0fbe265a3c2ffb453aff5716b16a3505525bd2cf",
+        "count": 442,
+        "source_dimension": 452,
+        "order": "given order, not sorted"
+      }
+    },
+    "local_factor_order": {
+      "row_order": {
+        "path": "tmp/nonic-mixed-saved-product-010-terminal-candidate-row-order.u32",
+        "sha256": "13b3340c76c96bf9cbe7a0cd0985192977740095f01242a6ee7098d93f94d904",
+        "bytes": 1768,
+        "byte_count": 1768,
+        "format": "uint32-le",
+        "rows": 442,
+        "cols": 1
+      },
+      "column_order": {
+        "path": "tmp/nonic-mixed-saved-product-010-terminal-candidate-column-order.u32",
+        "sha256": "13b3340c76c96bf9cbe7a0cd0985192977740095f01242a6ee7098d93f94d904",
+        "bytes": 1768,
+        "byte_count": 1768,
+        "format": "uint32-le",
+        "rows": 442,
+        "cols": 1
+      }
+    },
+    "source_selector_and_local_order_distinct_roles": true,
+    "legacy_rank_or_determinant_assumed": false
+  },
+  "existing_incoming": {
+    "recorded_actual_incoming_rank_lower_bound": 10,
+    "source": {
+      "path": "work/nonic-mixed-second-order-coupling.json",
+      "bytes": 89187,
+      "sha256": "01d596bc27848cc2cc5b2d5f9a22b4ad95c2bdad5f61c91b2b17542dff673181"
+    },
+    "source_json_field": "incoming_consistency.incoming_rank",
+    "recomputed_in_this_bookkeeping_task": false,
+    "recorded_kernel_coordinate_identity": "K[selected_rows,:]=I; V=K*C implies rank(V)=rank(C)",
+    "recorded_selected_kernel_rows_are_identity": true,
+    "recorded_kernel_times_coordinate_equals_incoming": true,
+    "recorded_second_order_times_coordinate_is_zero": true,
+    "recorded_coordinate_minor": {
+      "size": 10,
+      "index_base": 0,
+      "order": "factorization_order_not_sorted",
+      "row_index": [
+        0,
+        1,
+        6,
+        7,
+        8,
+        17,
+        218,
+        302,
+        330,
+        358
+      ],
+      "column_index": [
+        7,
+        8,
+        0,
+        1,
+        2,
+        6,
+        3,
+        5,
+        4,
+        9
+      ],
+      "determinant_mod_prime": 154,
+      "upper_diagonal_mod_prime": [
+        94,
+        78,
+        186,
+        6,
+        184,
+        65,
+        190,
+        190,
+        190,
+        190
+      ]
+    },
+    "incoming_binary_descriptor_from_JSON_only": {
+      "path": "tmp/nonic-mixed-second-order-incoming.bin",
+      "sha256": "8e081831b367d480b301c063b43cc3f055a32ce6ce744cb92cab326be355d2eb",
+      "bytes": 540880
+    },
+    "rank": 10,
+    "source_ref": "existing_actual_incoming_metadata",
+    "generic_structural_source_ref": "generic_incoming_injection",
+    "reuse": "The existing constant incoming minor persists for C0+t*gamma; odd-degree square zero puts its image in the kernel.",
+    "proof_recomputed": false,
+    "proof_rechecked": false
+  },
+  "existing_structural_argument": {
+    "second_order_source_ref": "second_order_reduction",
+    "literal_rank_source_ref": "original_rank_implication",
+    "whole_family_transport": {
+      "preparation_manifest": {
+        "path": "work/nonic-mixed-second-order-manifest.json",
+        "bytes": 5151,
+        "sha256": "82f2fe99bae2e119e6bc7ef430a7223306de8b2d37f3eef069f0a91f2fb0b590"
+      },
+      "old_perturbation_charge": 1033,
+      "target_family_charge": 1033,
+      "whole_family_operation": "identity: already in the selected charge-1033 family",
+      "structural_source_key": "rank_implication"
+    },
+    "identity": "A64+t^2*G*A1097^-1*G^T; complete old kernel restriction t^2*H2+O(t^4)",
+    "finite_field_to_characteristic_zero": "Existing nonzero polynomial minor rank-open argument reused.",
+    "historical_wall_or_H2_rank_claims_reused_as_proof": false,
+    "proof_recomputed": false,
+    "proof_rechecked": false
+  },
+  "bound": {
+    "generic_wall_rank_lower_bound": 78320,
+    "rank_lower_bound_sum": [
+      38754,
+      39124,
+      442
+    ],
+    "formal_wall_source_dimension": 78330,
+    "generic_raw_nullity_upper_bound": 10,
+    "incoming_rank_lower_bound": 10,
+    "generic_cohomology_h11_upper_bound": 0,
+    "cohomology_upper_bound_identity": "78330-(38754+39124+442)-10=0",
+    "orbit_weight": 6,
+    "weighted_cohomology_upper_bound": 0,
+    "generic_bound_restored": true
+  },
+  "execution_record": {
+    "u": {
+      "native_wall_seconds": 1.4263557919766754,
+      "peak_resident_bytes": 325828608
+    },
+    "z": {
+      "native_wall_seconds": 1.0994994170032442,
+      "peak_resident_bytes": 201834496
+    },
+    "h2": {
+      "native_wall_seconds": 0.8295557500096038,
+      "peak_resident_bytes": 260341760
+    },
+    "terminal": {
+      "combined_native_wall_seconds": 0.23053154296940193,
+      "peak_resident_bytes": 11091968
+    }
+  },
+  "acceptance": "The sole numerical operator completed all authorized gates and requested this bounded closure; source preparation and closure workflow were accepted by root.",
+  "closed_work_file": [
+    "work/nonic-mixed-saved-product-010-h2-launch.json",
+    "work/nonic-mixed-saved-product-010-h2-native.json",
+    "work/nonic-mixed-saved-product-010-h2-report.json",
+    "work/nonic-mixed-saved-product-010-manifest.json",
+    "work/nonic-mixed-saved-product-010-report.json",
+    "work/nonic-mixed-saved-product-010-source-plan.json",
+    "work/nonic-mixed-saved-product-010-terminal-candidate.json",
+    "work/nonic-mixed-saved-product-010-terminal-check-launch.json",
+    "work/nonic-mixed-saved-product-010-terminal-factor-launch.json",
+    "work/nonic-mixed-saved-product-010-terminal-factor.json",
+    "work/nonic-mixed-saved-product-010-terminal-manifest.json",
+    "work/nonic-mixed-saved-product-010-terminal-report.json",
+    "work/nonic-mixed-saved-product-010-terminal-residual.json",
+    "work/nonic-mixed-saved-product-010-u-launch.json",
+    "work/nonic-mixed-saved-product-010-u-native.json",
+    "work/nonic-mixed-saved-product-010-u-report.json",
+    "work/nonic-mixed-saved-product-010-z-launch.json",
+    "work/nonic-mixed-saved-product-010-z-native.json",
+    "work/nonic-mixed-saved-product-010-z-report.json",
+    "work/nonic-mixed-saved-product-010-restoration.json",
+    "work/nonic-mixed-saved-product-010-result.md"
+  ],
+  "shared_source_file": [
+    "work/nonic-mixed-saved-product-check.py",
+    "work/nonic-mixed-saved-product-terminal.py",
+    "work/nonic-mixed-saved-product-engine.cpp"
+  ],
+  "retained_new_tmp_file": [
+    "tmp/nonic-mixed-saved-product-010-h2-residual.bin",
+    "tmp/nonic-mixed-saved-product-010-h2.stderr",
+    "tmp/nonic-mixed-saved-product-010-h2.stdout",
+    "tmp/nonic-mixed-saved-product-010-terminal-candidate-column-lapack.u32",
+    "tmp/nonic-mixed-saved-product-010-terminal-candidate-column-order.u32",
+    "tmp/nonic-mixed-saved-product-010-terminal-candidate-factor.f32",
+    "tmp/nonic-mixed-saved-product-010-terminal-candidate-row-lapack.u32",
+    "tmp/nonic-mixed-saved-product-010-terminal-candidate-row-order.u32",
+    "tmp/nonic-mixed-saved-product-010-terminal-check.stderr",
+    "tmp/nonic-mixed-saved-product-010-terminal-check.stdout",
+    "tmp/nonic-mixed-saved-product-010-terminal-factor.stderr",
+    "tmp/nonic-mixed-saved-product-010-terminal-factor.stdout",
+    "tmp/nonic-mixed-saved-product-010-terminal-residual.bin",
+    "tmp/nonic-mixed-saved-product-010-terminal-source-column.u32",
+    "tmp/nonic-mixed-saved-product-010-terminal-source-row.u32",
+    "tmp/nonic-mixed-saved-product-010-u-residual.bin",
+    "tmp/nonic-mixed-saved-product-010-u.stderr",
+    "tmp/nonic-mixed-saved-product-010-u.stdout",
+    "tmp/nonic-mixed-saved-product-010-z-residual.bin",
+    "tmp/nonic-mixed-saved-product-010-z.stderr",
+    "tmp/nonic-mixed-saved-product-010-z.stdout"
+  ],
+  "old_ledger_changed": false,
+  "historical_files_changed": false,
+  "numerical_job_launched_for_aggregate": false,
+  "raw_math_artifact_read_or_hashed_for_aggregate": false,
+  "rank_recomputed_for_aggregate": false,
+  "independent_review_performed_for_aggregate": false
+}

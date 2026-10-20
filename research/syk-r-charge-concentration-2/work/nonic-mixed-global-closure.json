@@ -1,0 +1,403 @@
+{
+  "status": "all_18_mixed_orbit_bounds_closed",
+  "record_kind": "aggregate_of_closed_orbit_certificates",
+  "schema_version": 1,
+  "path_base": "research unit root",
+  "prime": 251,
+  "ambient_dimension": 31,
+  "coefficient_degree": 9,
+  "source_degree": 11,
+  "source_ledger": {
+    "path": "work/nonic-mixed-restored-ledger.json",
+    "bytes": 54504,
+    "sha256": "e5a28fb07bc465860324f0549e2f34fd4f0846aad36391076ab89e9729a830c9"
+  },
+  "orbit_count": 18,
+  "character_count": 1024,
+  "missing_bound_count": 0,
+  "coefficient_family": {
+    "description": "C0 + gamma in the direct sum of old charge-zero and old charge-1033 degree-nine coefficient spaces",
+    "old_charge_zero_parameter_count": 11485,
+    "old_charge_1033_parameter_count": 8568,
+    "total_parameter_count": 20053,
+    "irreducible": true,
+    "transport": "previously established whole-family transports place every orbit rank-open condition in this common family",
+    "simultaneous_existence": "the finite intersection of all nonempty orbit rank opens with the accepted incoming open is nonempty over the algebraic closure",
+    "one_unchanged_numerical_coefficient_tuple_claimed": false
+  },
+  "orbit": [
+    {
+      "orbit_id": "00,b0",
+      "character_orbit_size": 1,
+      "source_dimension": 76968,
+      "generic_wall_rank_lower_bound": 76958,
+      "generic_raw_nullity_upper_bound": 10,
+      "generic_incoming_rank_lower_bound": 10,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-inherited-000-201-restoration.json",
+        "bytes": 5170,
+        "sha256": "13a4ee01109be73be40f0392747f4ec96418dff3cc72084c58f285cd0e1196e2"
+      }
+    },
+    {
+      "orbit_id": "00,b1",
+      "character_orbit_size": 6,
+      "source_dimension": 78330,
+      "generic_wall_rank_lower_bound": 78320,
+      "generic_raw_nullity_upper_bound": 10,
+      "generic_incoming_rank_lower_bound": 10,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-saved-product-010-restoration.json",
+        "bytes": 18317,
+        "sha256": "1b10e03b7b6f9e411d60ab8fb4d904b0aeea3eb778d2f90d29bec08cfaddffbb"
+      }
+    },
+    {
+      "orbit_id": "00,b2",
+      "character_orbit_size": 9,
+      "source_dimension": 80824,
+      "generic_wall_rank_lower_bound": 80820,
+      "generic_raw_nullity_upper_bound": 4,
+      "generic_incoming_rank_lower_bound": 4,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-saved-product-020-restoration.json",
+        "bytes": 18183,
+        "sha256": "6e3ef27d9e38c3cc55cdb43e96fc281c0389f84ac06655f8f0e34b8994278d41"
+      }
+    },
+    {
+      "orbit_id": "01,b0",
+      "character_orbit_size": 2,
+      "source_dimension": 75969,
+      "generic_wall_rank_lower_bound": 75830,
+      "generic_raw_nullity_upper_bound": 139,
+      "generic_incoming_rank_lower_bound": 8,
+      "generic_h11_upper_bound": 131,
+      "weighted_h11_upper_bound": 262,
+      "closed_aggregate": {
+        "path": "work/nonic-exact-first-pairing-result.json",
+        "bytes": 14958,
+        "sha256": "a49edea6df8287ba90fcd74f2d799aff4d27dc209d616a4470a17ae06f1afa7f"
+      }
+    },
+    {
+      "orbit_id": "01,b1",
+      "character_orbit_size": 12,
+      "source_dimension": 78012,
+      "generic_wall_rank_lower_bound": 78010,
+      "generic_raw_nullity_upper_bound": 2,
+      "generic_incoming_rank_lower_bound": 2,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-two-kernel-restoration-88-restoration.json",
+        "bytes": 27491,
+        "sha256": "75b035c39628963529c729236022081cf47978f8ca716a7dc1a7c8791beff624"
+      }
+    },
+    {
+      "orbit_id": "01,b2",
+      "character_orbit_size": 18,
+      "source_dimension": 80472,
+      "generic_wall_rank_lower_bound": 80472,
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_incoming_rank_lower_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-two-kernel-restoration-344-restoration.json",
+        "bytes": 27531,
+        "sha256": "312f69c030fc608ca9c3a4824ef8aa0f2ee46876a2609a65e8db891952e1b8df"
+      }
+    },
+    {
+      "orbit_id": "0O,b0",
+      "character_orbit_size": 12,
+      "source_dimension": 78171,
+      "generic_wall_rank_lower_bound": 78164,
+      "generic_raw_nullity_upper_bound": 7,
+      "generic_incoming_rank_lower_bound": 6,
+      "generic_h11_upper_bound": 1,
+      "weighted_h11_upper_bound": 12,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-saved-product-24-restoration.json",
+        "bytes": 13940,
+        "sha256": "a8112fedee386936ecfc2cac26d07bb51e1181476731150befc77c58c633f47d"
+      }
+    },
+    {
+      "orbit_id": "0O,b1",
+      "character_orbit_size": 72,
+      "source_dimension": 80648,
+      "generic_wall_rank_lower_bound": 80646,
+      "generic_raw_nullity_upper_bound": 2,
+      "generic_incoming_rank_lower_bound": 2,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-saved-product-88-restoration.json",
+        "bytes": 18488,
+        "sha256": "b1f4b87c13f76283f39bdc69541af61a2b0cade60051a996fd44fd49e589d50e"
+      }
+    },
+    {
+      "orbit_id": "0O,b2",
+      "character_orbit_size": 108,
+      "source_dimension": 82992,
+      "generic_wall_rank_lower_bound": 82992,
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_incoming_rank_lower_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-saved-product-344-restoration.json",
+        "bytes": 17252,
+        "sha256": "593fc87136162e9eaa832243537398a2e64f74f876092b14e5254061ccdcf34e"
+      }
+    },
+    {
+      "orbit_id": "11,b0",
+      "character_orbit_size": 1,
+      "source_dimension": 79641,
+      "generic_wall_rank_lower_bound": 79634,
+      "generic_raw_nullity_upper_bound": 7,
+      "generic_incoming_rank_lower_bound": 7,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-inherited-27-001-restoration.json",
+        "bytes": 3152,
+        "sha256": "655eab164b9ac7a46a38b45bb9cdb0a53af61893fd6666d837a9b8b489f0caaa"
+      }
+    },
+    {
+      "orbit_id": "11,b1",
+      "character_orbit_size": 6,
+      "source_dimension": 78306,
+      "generic_wall_rank_lower_bound": 78302,
+      "generic_raw_nullity_upper_bound": 4,
+      "generic_incoming_rank_lower_bound": 4,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-inherited-91-011-restoration.json",
+        "bytes": 5082,
+        "sha256": "b47d414342dc8cb954400d95e82a110ce7698756ea5831cdc4570cf42a3ea733"
+      }
+    },
+    {
+      "orbit_id": "11,b2",
+      "character_orbit_size": 9,
+      "source_dimension": 79676,
+      "generic_wall_rank_lower_bound": 79676,
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_incoming_rank_lower_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-inherited-220-021-restoration.json",
+        "bytes": 5091,
+        "sha256": "bd69e83c47cc4928cc4d513a48b032fde3798a56ee9d65f5f88c44fa7cc1211d"
+      }
+    },
+    {
+      "orbit_id": "1O,b0",
+      "character_orbit_size": 12,
+      "source_dimension": 78159,
+      "generic_wall_rank_lower_bound": 78156,
+      "generic_raw_nullity_upper_bound": 3,
+      "generic_incoming_rank_lower_bound": 3,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-compatible-27-restoration.json",
+        "bytes": 14563,
+        "sha256": "96b72eeb7223fc33d3d8fdc43835801e75600a93204780a2e5c69b92f49a9a40"
+      }
+    },
+    {
+      "orbit_id": "1O,b1",
+      "character_orbit_size": 72,
+      "source_dimension": 80074,
+      "generic_wall_rank_lower_bound": 80074,
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_incoming_rank_lower_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-star-inverse-111-complete.json",
+        "bytes": 13221,
+        "sha256": "c468496206cd5f61c401ad4d72a8baebdd530b98bdeea4fe3a9748aac2d33b1a"
+      }
+    },
+    {
+      "orbit_id": "1O,b2",
+      "character_orbit_size": 108,
+      "source_dimension": 82428,
+      "generic_wall_rank_lower_bound": 82428,
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_incoming_rank_lower_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-star-inverse-1346-complete.json",
+        "bytes": 13283,
+        "sha256": "0800333032abdcc29c222ed87f362f2e813481f0256a18a0b866f84884d964fd"
+      }
+    },
+    {
+      "orbit_id": "OO,b0",
+      "character_orbit_size": 36,
+      "source_dimension": 80361,
+      "generic_wall_rank_lower_bound": 80360,
+      "generic_raw_nullity_upper_bound": 1,
+      "generic_incoming_rank_lower_bound": 1,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-inherited-27-201-restoration.json",
+        "bytes": 2168,
+        "sha256": "f6a3103501e19a725267ece8ec3dee730310d9971a008b1791cdb71f69d23925"
+      }
+    },
+    {
+      "orbit_id": "OO,b1",
+      "character_orbit_size": 216,
+      "source_dimension": 82710,
+      "generic_wall_rank_lower_bound": 82710,
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_incoming_rank_lower_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-inherited-91-211-restoration.json",
+        "bytes": 4378,
+        "sha256": "040df955043f802a66c3bd961a2f7eff485705bb839ccfc79a55424fa7c927d7"
+      }
+    },
+    {
+      "orbit_id": "OO,b2",
+      "character_orbit_size": 324,
+      "source_dimension": 84948,
+      "generic_wall_rank_lower_bound": 84948,
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_incoming_rank_lower_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "weighted_h11_upper_bound": 0,
+      "closed_aggregate": {
+        "path": "work/nonic-mixed-inherited-220-221-restoration.json",
+        "bytes": 4388,
+        "sha256": "5e822b7a08e394599768b8e3be1427e8ef6bece4657b98d832ac0cb210ebe69b"
+      }
+    }
+  ],
+  "total": {
+    "weighted_source_dimension": 84672315,
+    "weighted_wall_rank_lower_bound": 84671576,
+    "generic_raw_nullity_upper_bound": 739,
+    "generic_incoming_rank_lower_bound": 465,
+    "generic_h11_upper_bound": 274,
+    "zero_orbit_count": 16,
+    "zero_character_count": 1010,
+    "h11_target": 454,
+    "raw_target": 919,
+    "h11_target_met": true,
+    "raw_target_met": true,
+    "weighted_h11_composition": "2*131+12*1=274",
+    "raw_composition": "84672315-84671576=739",
+    "cohomology_composition": "739-465=274"
+  },
+  "generic_consequence": {
+    "field_251": "on a nonempty Zariski open of the common coefficient family over the algebraic closure, wall rank is at least 84671576 and incoming rank is 465",
+    "characteristic_zero": "the accepted integer minor lifting and nonempty-open argument gives the same generic rank and cohomology upper bounds in characteristic zero",
+    "ambient_coefficient_space": "existence in the common family makes the corresponding wall-rank and incoming-rank opens nonempty in the full coefficient space",
+    "separate_action_open_intersected_here": false,
+    "RC32_consequence_recorded_by_main_research_owner": true
+  },
+  "accepted_structural_reference": [
+    {
+      "path": "work/nonic-exact-first-pairing-result.md",
+      "bytes": 5872,
+      "sha256": "07c0238db0fbe99e6e5583c9c0721865a4389076ed3422fbaf24a20b8f32645f",
+      "use": "previously accepted structural argument; not rechecked during aggregation"
+    },
+    {
+      "path": "work/nonic-mixed-chi27-result.md",
+      "bytes": 3885,
+      "sha256": "69a5a054f22afb9a3558857612f26a95aca95d2e4c4bf10cf4457bf23f6a8ae1",
+      "use": "previously accepted structural argument; not rechecked during aggregation"
+    },
+    {
+      "path": "work/nonic-mixed-compatible-27-certified-result.md",
+      "bytes": 4733,
+      "sha256": "c73da465ec905d46158e144f7507871398037563c329526750e2239ae34cf1c0",
+      "use": "previously accepted structural argument; not rechecked during aggregation"
+    },
+    {
+      "path": "work/nonic-mixed-grading-route.md",
+      "bytes": 20151,
+      "sha256": "031dcc63511a6b0f28dab23803c854c034981c0dd2befb0a273bfd43cbc62083",
+      "use": "previously accepted structural argument; not rechecked during aggregation"
+    },
+    {
+      "path": "work/nonic-mixed-saved-product-010-result.md",
+      "bytes": 2197,
+      "sha256": "be7e4d4fe212bb9d66ffa38a4cede8226ff4983350ff6bba46bb0b8c8338abf2",
+      "use": "previously accepted structural argument; not rechecked during aggregation"
+    },
+    {
+      "path": "work/nonic-mixed-saved-product-020-result.md",
+      "bytes": 2141,
+      "sha256": "98cc05b1808c197c2f1a0514b75f4232684d8482d1e3563cdf030c42b8981ca7",
+      "use": "previously accepted structural argument; not rechecked during aggregation"
+    },
+    {
+      "path": "work/nonic-mixed-saved-product-24-result.md",
+      "bytes": 2981,
+      "sha256": "cb126549f7eb18f918cf91e109d554b9b51fc9f2b01a71c3de6efe2584bcf847",
+      "use": "previously accepted structural argument; not rechecked during aggregation"
+    },
+    {
+      "path": "work/nonic-mixed-saved-product-344-result.md",
+      "bytes": 2057,
+      "sha256": "bddf7e5bd12dbbb1ed25cfd44ec1549adcdc38f2df930375015ede7623936989",
+      "use": "previously accepted structural argument; not rechecked during aggregation"
+    },
+    {
+      "path": "work/nonic-mixed-saved-product-88-result.md",
+      "bytes": 2218,
+      "sha256": "ff0bcb6d8caf40e3dfbcca9b3c19183c13a39cfdad26fb305072435824d554e7",
+      "use": "previously accepted structural argument; not rechecked during aggregation"
+    },
+    {
+      "path": "work/nonic-mixed-two-kernel-restoration-344-result.md",
+      "bytes": 2019,
+      "sha256": "151e09e0e2e041dfe1d6902c01717270a9ea943a566acb2f313b5d039e961d05",
+      "use": "previously accepted structural argument; not rechecked during aggregation"
+    },
+    {
+      "path": "work/nonic-mixed-two-kernel-restoration-88-result.md",
+      "bytes": 2017,
+      "sha256": "0a9203ea859b3351b4c35527abbac1afea08085b8f71fcccc241bdae4909b897",
+      "use": "previously accepted structural argument; not rechecked during aggregation"
+    },
+    {
+      "path": "work/nonic-star-inverse-restoration.md",
+      "bytes": 8390,
+      "sha256": "a703c6293ebb64be2dd1ed830eaf0ce2191d5db835c0d08c4beaea21ea108779",
+      "use": "previously accepted structural argument; not rechecked during aggregation"
+    }
+  ],
+  "historical_ledger_unchanged": true,
+  "historical_weighted_bound12_used": false,
+  "arithmetic_source": "direct weighted sum of the 18 accepted live-ledger rows",
+  "numerical_jobs_launched_for_aggregate": false,
+  "proofs_rechecked_for_aggregate": false,
+  "large_artifacts_read_or_rehashed_for_aggregate": false
+}

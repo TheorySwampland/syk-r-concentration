@@ -1,0 +1,101 @@
+{
+  "status": "launch_requested",
+  "case": "020",
+  "stage": "minor",
+  "pid": 76332,
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-manifest.json",
+    "bytes": 1564482,
+    "sha256": "a53548ca913458cc5b55bae202d61c5717db6914b9ae4fc45f268de2216b951d"
+  },
+  "predecessor": {
+    "b": {
+      "report": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-b-report.json",
+        "bytes": 8021,
+        "sha256": "b282730e83ac5d3bcc96fa5d9ee772de09d4169186eba5d551a2bf8ce54ab231"
+      },
+      "native_result": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-b.json",
+        "bytes": 3834,
+        "sha256": "181718ca7a8043ada86742978b7fe09af08af70385be2db24da5523c3955174b"
+      }
+    },
+    "x": {
+      "report": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-x-report.json",
+        "bytes": 8677,
+        "sha256": "01adec9d26a9a24dc17d2bd62c7b2b89fbe1329d6896dc99e508f5c4f4a8d288"
+      },
+      "native_result": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-x.json",
+        "bytes": 4619,
+        "sha256": "096b74b7405f4099687be80dad07abd35bd74a6696aa61ae71f883fc362b416b"
+      }
+    },
+    "schur": {
+      "report": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-schur-report.json",
+        "bytes": 9327,
+        "sha256": "54ec3add4e0cd40de78958f8e203ac925538194994d9ff0f491ec3079ca8a6f3"
+      },
+      "native_result": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-schur.json",
+        "bytes": 5512,
+        "sha256": "9c937fd1b9c82b3b4247fc18a9c28d0926840902b2aa330c321f8ea661b1036c"
+      }
+    }
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-invertible-star-factor-d86aaaa53849f288bda1397e",
+    "--rows",
+    "9868",
+    "--cols",
+    "9868",
+    "--rank",
+    "9868",
+    "--prime",
+    "251",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-020-schur.f32",
+    "--input-sha256",
+    "ee881fbf5a7ebc42ee813d4f9691fdc432eabe03d5ba0a191b5638f8d47d7eaa",
+    "--factor-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-020-kernel-index.schur-factor.f32",
+    "--factor-format",
+    "float32-le-row-major",
+    "--factor-sha256",
+    "01d17687e04e5d8e5a662f5e764931227006c598f9230d4eb5728923d9217472",
+    "--row-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-star-020-s-row-order.u32",
+    "--row-order-sha256",
+    "b173a7d3d6f8d0cebf97352f198519de42367d6758080a2ccc59bb74a35a392f",
+    "--column-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-star-020-s-column-order.u32",
+    "--column-order-sha256",
+    "b173a7d3d6f8d0cebf97352f198519de42367d6758080a2ccc59bb74a35a392f",
+    "--input-rows",
+    "10936",
+    "--input-cols",
+    "10936",
+    "--selected-rows",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-star-020-selected-rows.u32",
+    "--selected-rows-sha256",
+    "4b136a14550e6a345b80f948fc456513699c9b59790af8bc68dd56ee0217939d",
+    "--selected-columns",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-star-020-selected-columns.u32",
+    "--selected-columns-sha256",
+    "697f1cae699524f305137c6b8d304f2dde013d63ff82332f6ac325c262234892",
+    "--row-panel",
+    "256",
+    "--column-tile",
+    "1024",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-star-020-minor-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-minor.json"
+  ],
+  "time_limit_seconds": 300,
+  "resident_byte_cap": 8589934592,
+  "partial_output_preserved": true
+}

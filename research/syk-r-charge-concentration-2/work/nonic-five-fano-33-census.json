@@ -1,0 +1,1512 @@
+{
+  "status": "exact bounded combinatorial census; no physical rank claim",
+  "dimension": 33,
+  "coefficient_degree": 9,
+  "wall_degree": 12,
+  "partial_labels": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "deleted_labels": [
+    1,
+    2
+  ],
+  "top_character_encoded": 12288,
+  "selected_quotient_vector_encoded": 12873,
+  "partial_local_hilbert": [
+    [
+      1,
+      0,
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  ],
+  "coefficient_choice": [
+    {
+      "last_quotient_component": 3,
+      "type": "top_charge",
+      "coefficient_tau": 1506,
+      "coefficient_tau_plus_v": 1896,
+      "coefficient_dimension": 3402,
+      "partial_volume_common_kernel_lower_bound": 0
+    },
+    {
+      "last_quotient_component": 1,
+      "type": "deleted_label",
+      "coefficient_tau": 1506,
+      "coefficient_tau_plus_v": 676,
+      "coefficient_dimension": 2182,
+      "partial_volume_common_kernel_lower_bound": 1184040
+    },
+    {
+      "last_quotient_component": 4,
+      "type": "outside_deleted_plane",
+      "coefficient_tau": 1506,
+      "coefficient_tau_plus_v": 1115,
+      "coefficient_dimension": 2621,
+      "partial_volume_common_kernel_lower_bound": 1184040
+    }
+  ],
+  "orbit_count": 33,
+  "quotient_character_count": 16384,
+  "wall_dimension_sum": 354817320,
+  "incoming_dimension_sum": 5456,
+  "minimum_wall_dimension": 17556,
+  "maximum_wall_dimension": 24871,
+  "wall_dimension_distribution": [
+    [
+      17556,
+      6
+    ],
+    [
+      18048,
+      8
+    ],
+    [
+      18244,
+      144
+    ],
+    [
+      18678,
+      48
+    ],
+    [
+      18874,
+      432
+    ],
+    [
+      18932,
+      432
+    ],
+    [
+      19015,
+      1
+    ],
+    [
+      19562,
+      1728
+    ],
+    [
+      20145,
+      16
+    ],
+    [
+      20192,
+      1296
+    ],
+    [
+      20220,
+      12
+    ],
+    [
+      20634,
+      96
+    ],
+    [
+      20762,
+      288
+    ],
+    [
+      21207,
+      4
+    ],
+    [
+      21219,
+      4
+    ],
+    [
+      21240,
+      2
+    ],
+    [
+      21251,
+      864
+    ],
+    [
+      21304,
+      864
+    ],
+    [
+      21473,
+      24
+    ],
+    [
+      21793,
+      3456
+    ],
+    [
+      22267,
+      6
+    ],
+    [
+      22282,
+      2592
+    ],
+    [
+      22481,
+      72
+    ],
+    [
+      22735,
+      216
+    ],
+    [
+      22920,
+      72
+    ],
+    [
+      23134,
+      432
+    ],
+    [
+      23296,
+      4
+    ],
+    [
+      23388,
+      864
+    ],
+    [
+      23415,
+      216
+    ],
+    [
+      23629,
+      864
+    ],
+    [
+      23791,
+      24
+    ],
+    [
+      23883,
+      1296
+    ],
+    [
+      24871,
+      1
+    ]
+  ],
+  "incoming_dimension_distribution": [
+    [
+      0,
+      13111
+    ],
+    [
+      1,
+      2668
+    ],
+    [
+      2,
+      142
+    ],
+    [
+      4,
+      140
+    ],
+    [
+      5,
+      24
+    ],
+    [
+      6,
+      292
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      30,
+      1
+    ]
+  ],
+  "dimension_only_incoming_defect": 0,
+  "wall_pairing_symmetry": "symmetric; no alternating parity obstruction",
+  "orbit": [
+    {
+      "full_block_type": [
+        0,
+        0,
+        4
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 1296,
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "partner": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "representative_encoded": 1170,
+      "partner_encoded": 14043,
+      "old_wall_dimension": [
+        11679,
+        12204
+      ],
+      "wall_dimension": 23883,
+      "target_dimension": 23883,
+      "old_incoming_dimension": [
+        0,
+        0
+      ],
+      "incoming_dimension": 0,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        1,
+        3
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 864,
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        0
+      ],
+      "partner": [
+        0,
+        3,
+        3,
+        3,
+        3
+      ],
+      "representative_encoded": 1169,
+      "partner_encoded": 14040,
+      "old_wall_dimension": [
+        11679,
+        11709
+      ],
+      "wall_dimension": 23388,
+      "target_dimension": 23388,
+      "old_incoming_dimension": [
+        0,
+        1
+      ],
+      "incoming_dimension": 1,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        2,
+        2
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 216,
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "partner": [
+        0,
+        0,
+        3,
+        3,
+        3
+      ],
+      "representative_encoded": 1161,
+      "partner_encoded": 14016,
+      "old_wall_dimension": [
+        11679,
+        11056
+      ],
+      "wall_dimension": 22735,
+      "target_dimension": 22735,
+      "old_incoming_dimension": [
+        0,
+        6
+      ],
+      "incoming_dimension": 6,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        3,
+        1
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 24,
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "partner": [
+        0,
+        0,
+        0,
+        3,
+        3
+      ],
+      "representative_encoded": 1097,
+      "partner_encoded": 13824,
+      "old_wall_dimension": [
+        11679,
+        9794
+      ],
+      "wall_dimension": 21473,
+      "target_dimension": 21473,
+      "old_incoming_dimension": [
+        0,
+        4
+      ],
+      "incoming_dimension": 4,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        4,
+        0
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 1,
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "partner": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "representative_encoded": 585,
+      "partner_encoded": 12288,
+      "old_wall_dimension": [
+        11679,
+        13192
+      ],
+      "wall_dimension": 24871,
+      "target_dimension": 24871,
+      "old_incoming_dimension": [
+        0,
+        30
+      ],
+      "incoming_dimension": 30,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        1,
+        0,
+        3
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 864,
+      "representative": [
+        0,
+        2,
+        2,
+        2,
+        0
+      ],
+      "partner": [
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "representative_encoded": 1168,
+      "partner_encoded": 14041,
+      "old_wall_dimension": [
+        11425,
+        12204
+      ],
+      "wall_dimension": 23629,
+      "target_dimension": 23629,
+      "old_incoming_dimension": [
+        0,
+        0
+      ],
+      "incoming_dimension": 0,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        1,
+        1,
+        2
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 432,
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "partner": [
+        1,
+        0,
+        3,
+        3,
+        3
+      ],
+      "representative_encoded": 1160,
+      "partner_encoded": 14017,
+      "old_wall_dimension": [
+        11425,
+        11709
+      ],
+      "wall_dimension": 23134,
+      "target_dimension": 23134,
+      "old_incoming_dimension": [
+        0,
+        1
+      ],
+      "incoming_dimension": 1,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        1,
+        2,
+        1
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 72,
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "partner": [
+        1,
+        0,
+        0,
+        3,
+        3
+      ],
+      "representative_encoded": 1096,
+      "partner_encoded": 13825,
+      "old_wall_dimension": [
+        11425,
+        11056
+      ],
+      "wall_dimension": 22481,
+      "target_dimension": 22481,
+      "old_incoming_dimension": [
+        0,
+        6
+      ],
+      "incoming_dimension": 6,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        1,
+        3,
+        0
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 4,
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "partner": [
+        1,
+        0,
+        0,
+        0,
+        3
+      ],
+      "representative_encoded": 584,
+      "partner_encoded": 12289,
+      "old_wall_dimension": [
+        11425,
+        9794
+      ],
+      "wall_dimension": 21219,
+      "target_dimension": 21219,
+      "old_incoming_dimension": [
+        0,
+        4
+      ],
+      "incoming_dimension": 4,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        2,
+        0,
+        2
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 216,
+      "representative": [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "partner": [
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "representative_encoded": 1152,
+      "partner_encoded": 14025,
+      "old_wall_dimension": [
+        11211,
+        12204
+      ],
+      "wall_dimension": 23415,
+      "target_dimension": 23415,
+      "old_incoming_dimension": [
+        1,
+        0
+      ],
+      "incoming_dimension": 1,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        2,
+        1,
+        1
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 72,
+      "representative": [
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      "partner": [
+        1,
+        1,
+        0,
+        3,
+        3
+      ],
+      "representative_encoded": 1088,
+      "partner_encoded": 13833,
+      "old_wall_dimension": [
+        11211,
+        11709
+      ],
+      "wall_dimension": 22920,
+      "target_dimension": 22920,
+      "old_incoming_dimension": [
+        1,
+        1
+      ],
+      "incoming_dimension": 2,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        2,
+        2,
+        0
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 6,
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "partner": [
+        1,
+        1,
+        0,
+        0,
+        3
+      ],
+      "representative_encoded": 576,
+      "partner_encoded": 12297,
+      "old_wall_dimension": [
+        11211,
+        11056
+      ],
+      "wall_dimension": 22267,
+      "target_dimension": 22267,
+      "old_incoming_dimension": [
+        1,
+        6
+      ],
+      "incoming_dimension": 7,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        3,
+        0,
+        1
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 24,
+      "representative": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "partner": [
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "representative_encoded": 1024,
+      "partner_encoded": 13897,
+      "old_wall_dimension": [
+        11587,
+        12204
+      ],
+      "wall_dimension": 23791,
+      "target_dimension": 23791,
+      "old_incoming_dimension": [
+        5,
+        0
+      ],
+      "incoming_dimension": 5,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        3,
+        1,
+        0
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 4,
+      "representative": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "partner": [
+        1,
+        1,
+        1,
+        0,
+        3
+      ],
+      "representative_encoded": 512,
+      "partner_encoded": 12361,
+      "old_wall_dimension": [
+        11587,
+        11709
+      ],
+      "wall_dimension": 23296,
+      "target_dimension": 23296,
+      "old_incoming_dimension": [
+        5,
+        1
+      ],
+      "incoming_dimension": 6,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        4,
+        0,
+        0
+      ],
+      "partial_type": "zero_top_pair",
+      "multiplicity": 1,
+      "representative": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "partner": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "representative_encoded": 0,
+      "partner_encoded": 12873,
+      "old_wall_dimension": [
+        6811,
+        12204
+      ],
+      "wall_dimension": 19015,
+      "target_dimension": 19015,
+      "old_incoming_dimension": [
+        0,
+        0
+      ],
+      "incoming_dimension": 0,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        0,
+        4
+      ],
+      "partial_type": "deleted_pair",
+      "multiplicity": 1296,
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "partner": [
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "representative_encoded": 5266,
+      "partner_encoded": 9947,
+      "old_wall_dimension": [
+        10096,
+        10096
+      ],
+      "wall_dimension": 20192,
+      "target_dimension": 20192,
+      "old_incoming_dimension": [
+        0,
+        0
+      ],
+      "incoming_dimension": 0,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        1,
+        3
+      ],
+      "partial_type": "deleted_pair",
+      "multiplicity": 1728,
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "partner": [
+        0,
+        3,
+        3,
+        3,
+        2
+      ],
+      "representative_encoded": 5265,
+      "partner_encoded": 9944,
+      "old_wall_dimension": [
+        10096,
+        9466
+      ],
+      "wall_dimension": 19562,
+      "target_dimension": 19562,
+      "old_incoming_dimension": [
+        0,
+        0
+      ],
+      "incoming_dimension": 0,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        2,
+        2
+      ],
+      "partial_type": "deleted_pair",
+      "multiplicity": 432,
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "partner": [
+        0,
+        0,
+        3,
+        3,
+        2
+      ],
+      "representative_encoded": 5257,
+      "partner_encoded": 9920,
+      "old_wall_dimension": [
+        10096,
+        8778
+      ],
+      "wall_dimension": 18874,
+      "target_dimension": 18874,
+      "old_incoming_dimension": [
+        0,
+        0
+      ],
+      "incoming_dimension": 0,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        3,
+        1
+      ],
+      "partial_type": "deleted_pair",
+      "multiplicity": 48,
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "partner": [
+        0,
+        0,
+        0,
+        3,
+        2
+      ],
+      "representative_encoded": 5193,
+      "partner_encoded": 9728,
+      "old_wall_dimension": [
+        10096,
+        8582
+      ],
+      "wall_dimension": 18678,
+      "target_dimension": 18678,
+      "old_incoming_dimension": [
+        0,
+        2
+      ],
+      "incoming_dimension": 2,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        4,
+        0
+      ],
+      "partial_type": "deleted_pair",
+      "multiplicity": 2,
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "partner": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "representative_encoded": 4681,
+      "partner_encoded": 8192,
+      "old_wall_dimension": [
+        10096,
+        11144
+      ],
+      "wall_dimension": 21240,
+      "target_dimension": 21240,
+      "old_incoming_dimension": [
+        0,
+        2
+      ],
+      "incoming_dimension": 2,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        1,
+        1,
+        2
+      ],
+      "partial_type": "deleted_pair",
+      "multiplicity": 432,
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "partner": [
+        1,
+        0,
+        3,
+        3,
+        2
+      ],
+      "representative_encoded": 5256,
+      "partner_encoded": 9921,
+      "old_wall_dimension": [
+        9466,
+        9466
+      ],
+      "wall_dimension": 18932,
+      "target_dimension": 18932,
+      "old_incoming_dimension": [
+        0,
+        0
+      ],
+      "incoming_dimension": 0,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        1,
+        2,
+        1
+      ],
+      "partial_type": "deleted_pair",
+      "multiplicity": 144,
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "partner": [
+        1,
+        0,
+        0,
+        3,
+        2
+      ],
+      "representative_encoded": 5192,
+      "partner_encoded": 9729,
+      "old_wall_dimension": [
+        9466,
+        8778
+      ],
+      "wall_dimension": 18244,
+      "target_dimension": 18244,
+      "old_incoming_dimension": [
+        0,
+        0
+      ],
+      "incoming_dimension": 0,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        1,
+        3,
+        0
+      ],
+      "partial_type": "deleted_pair",
+      "multiplicity": 8,
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "partner": [
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "representative_encoded": 4680,
+      "partner_encoded": 8193,
+      "old_wall_dimension": [
+        9466,
+        8582
+      ],
+      "wall_dimension": 18048,
+      "target_dimension": 18048,
+      "old_incoming_dimension": [
+        0,
+        2
+      ],
+      "incoming_dimension": 2,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        2,
+        2,
+        0
+      ],
+      "partial_type": "deleted_pair",
+      "multiplicity": 6,
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "partner": [
+        1,
+        1,
+        0,
+        0,
+        2
+      ],
+      "representative_encoded": 4672,
+      "partner_encoded": 8201,
+      "old_wall_dimension": [
+        8778,
+        8778
+      ],
+      "wall_dimension": 17556,
+      "target_dimension": 17556,
+      "old_incoming_dimension": [
+        0,
+        0
+      ],
+      "incoming_dimension": 0,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        0,
+        4
+      ],
+      "partial_type": "outside_plane",
+      "multiplicity": 2592,
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "partner": [
+        3,
+        3,
+        3,
+        3,
+        7
+      ],
+      "representative_encoded": 17554,
+      "partner_encoded": 30427,
+      "old_wall_dimension": [
+        11141,
+        11141
+      ],
+      "wall_dimension": 22282,
+      "target_dimension": 22282,
+      "old_incoming_dimension": [
+        0,
+        0
+      ],
+      "incoming_dimension": 0,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        1,
+        3
+      ],
+      "partial_type": "outside_plane",
+      "multiplicity": 3456,
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "partner": [
+        0,
+        3,
+        3,
+        3,
+        7
+      ],
+      "representative_encoded": 17553,
+      "partner_encoded": 30424,
+      "old_wall_dimension": [
+        11141,
+        10652
+      ],
+      "wall_dimension": 21793,
+      "target_dimension": 21793,
+      "old_incoming_dimension": [
+        0,
+        0
+      ],
+      "incoming_dimension": 0,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        2,
+        2
+      ],
+      "partial_type": "outside_plane",
+      "multiplicity": 864,
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "partner": [
+        0,
+        0,
+        3,
+        3,
+        7
+      ],
+      "representative_encoded": 17545,
+      "partner_encoded": 30400,
+      "old_wall_dimension": [
+        11141,
+        10110
+      ],
+      "wall_dimension": 21251,
+      "target_dimension": 21251,
+      "old_incoming_dimension": [
+        0,
+        1
+      ],
+      "incoming_dimension": 1,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        3,
+        1
+      ],
+      "partial_type": "outside_plane",
+      "multiplicity": 96,
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "partner": [
+        0,
+        0,
+        0,
+        3,
+        7
+      ],
+      "representative_encoded": 17481,
+      "partner_encoded": 30208,
+      "old_wall_dimension": [
+        11141,
+        9493
+      ],
+      "wall_dimension": 20634,
+      "target_dimension": 20634,
+      "old_incoming_dimension": [
+        0,
+        4
+      ],
+      "incoming_dimension": 4,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        0,
+        4,
+        0
+      ],
+      "partial_type": "outside_plane",
+      "multiplicity": 4,
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "partner": [
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "representative_encoded": 16969,
+      "partner_encoded": 28672,
+      "old_wall_dimension": [
+        11141,
+        10066
+      ],
+      "wall_dimension": 21207,
+      "target_dimension": 21207,
+      "old_incoming_dimension": [
+        0,
+        1
+      ],
+      "incoming_dimension": 1,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        1,
+        1,
+        2
+      ],
+      "partial_type": "outside_plane",
+      "multiplicity": 864,
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        4
+      ],
+      "partner": [
+        1,
+        0,
+        3,
+        3,
+        7
+      ],
+      "representative_encoded": 17544,
+      "partner_encoded": 30401,
+      "old_wall_dimension": [
+        10652,
+        10652
+      ],
+      "wall_dimension": 21304,
+      "target_dimension": 21304,
+      "old_incoming_dimension": [
+        0,
+        0
+      ],
+      "incoming_dimension": 0,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        1,
+        2,
+        1
+      ],
+      "partial_type": "outside_plane",
+      "multiplicity": 288,
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        4
+      ],
+      "partner": [
+        1,
+        0,
+        0,
+        3,
+        7
+      ],
+      "representative_encoded": 17480,
+      "partner_encoded": 30209,
+      "old_wall_dimension": [
+        10652,
+        10110
+      ],
+      "wall_dimension": 20762,
+      "target_dimension": 20762,
+      "old_incoming_dimension": [
+        0,
+        1
+      ],
+      "incoming_dimension": 1,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        1,
+        3,
+        0
+      ],
+      "partial_type": "outside_plane",
+      "multiplicity": 16,
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        4
+      ],
+      "partner": [
+        1,
+        0,
+        0,
+        0,
+        7
+      ],
+      "representative_encoded": 16968,
+      "partner_encoded": 28673,
+      "old_wall_dimension": [
+        10652,
+        9493
+      ],
+      "wall_dimension": 20145,
+      "target_dimension": 20145,
+      "old_incoming_dimension": [
+        0,
+        4
+      ],
+      "incoming_dimension": 4,
+      "dimension_only_incoming_defect": 0
+    },
+    {
+      "full_block_type": [
+        2,
+        2,
+        0
+      ],
+      "partial_type": "outside_plane",
+      "multiplicity": 12,
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        4
+      ],
+      "partner": [
+        1,
+        1,
+        0,
+        0,
+        7
+      ],
+      "representative_encoded": 16960,
+      "partner_encoded": 28681,
+      "old_wall_dimension": [
+        10110,
+        10110
+      ],
+      "wall_dimension": 20220,
+      "target_dimension": 20220,
+      "old_incoming_dimension": [
+        1,
+        1
+      ],
+      "incoming_dimension": 2,
+      "dimension_only_incoming_defect": 0
+    }
+  ],
+  "elapsed_seconds": 0.03116479201707989,
+  "peak_rss_bytes": 25509888
+}

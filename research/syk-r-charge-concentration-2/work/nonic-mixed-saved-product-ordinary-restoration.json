@@ -1,0 +1,155 @@
+{
+  "status": "four_ordinary_saved_second_order_cases_restored",
+  "record_kind": "index_of_closed_aggregates",
+  "date": "2026-10-20",
+  "prime": 251,
+  "path_base": "research unit root",
+  "scope": "Only ordinary cases344,88,020,010; existingcase24 and all other branches remain separate.",
+  "case": [
+    {
+      "case": "344",
+      "literal_old_character": 344,
+      "orbit": "0O,b2",
+      "orbit_weight": 108,
+      "complete_kernel_dimension": 1824,
+      "certified_H2_minor_rank": 1824,
+      "bound": {
+        "generic_wall_rank_lower_bound": 82992,
+        "rank_lower_bound_sum": [
+          40784,
+          40384,
+          1824
+        ],
+        "formal_wall_source_dimension": 82992,
+        "generic_raw_nullity_upper_bound": 0,
+        "incoming_rank_lower_bound": 0,
+        "generic_cohomology_h11_upper_bound": 0,
+        "cohomology_upper_bound_identity": "82992-(40784+40384+1824)-0=0",
+        "orbit_weight": 108,
+        "weighted_cohomology_upper_bound": 0,
+        "generic_bound_restored": true
+      },
+      "restoration": {
+        "path": "work/nonic-mixed-saved-product-344-restoration.json",
+        "bytes": 17252,
+        "sha256": "593fc87136162e9eaa832243537398a2e64f74f876092b14e5254061ccdcf34e"
+      },
+      "result": {
+        "path": "work/nonic-mixed-saved-product-344-result.md",
+        "bytes": 2057,
+        "sha256": "bddf7e5bd12dbbb1ed25cfd44ec1549adcdc38f2df930375015ede7623936989"
+      }
+    },
+    {
+      "case": "88",
+      "literal_old_character": 88,
+      "orbit": "0O,b1",
+      "orbit_weight": 72,
+      "complete_kernel_dimension": 1400,
+      "certified_H2_minor_rank": 1398,
+      "bound": {
+        "generic_wall_rank_lower_bound": 80646,
+        "rank_lower_bound_sum": [
+          40124,
+          39124,
+          1398
+        ],
+        "formal_wall_source_dimension": 80648,
+        "generic_raw_nullity_upper_bound": 2,
+        "incoming_rank_lower_bound": 2,
+        "generic_cohomology_h11_upper_bound": 0,
+        "cohomology_upper_bound_identity": "80648-(40124+39124+1398)-2=0",
+        "orbit_weight": 72,
+        "weighted_cohomology_upper_bound": 0,
+        "generic_bound_restored": true
+      },
+      "restoration": {
+        "path": "work/nonic-mixed-saved-product-88-restoration.json",
+        "bytes": 18488,
+        "sha256": "b1f4b87c13f76283f39bdc69541af61a2b0cade60051a996fd44fd49e589d50e"
+      },
+      "result": {
+        "path": "work/nonic-mixed-saved-product-88-result.md",
+        "bytes": 2218,
+        "sha256": "ff0bcb6d8caf40e3dfbcca9b3c19183c13a39cfdad26fb305072435824d554e7"
+      }
+    },
+    {
+      "case": "020",
+      "literal_old_character": 320,
+      "orbit": "00,b2",
+      "orbit_weight": 9,
+      "complete_kernel_dimension": 1068,
+      "certified_H2_minor_rank": 1064,
+      "bound": {
+        "generic_wall_rank_lower_bound": 80820,
+        "rank_lower_bound_sum": [
+          39372,
+          40384,
+          1064
+        ],
+        "formal_wall_source_dimension": 80824,
+        "generic_raw_nullity_upper_bound": 4,
+        "incoming_rank_lower_bound": 4,
+        "generic_cohomology_h11_upper_bound": 0,
+        "cohomology_upper_bound_identity": "80824-(39372+40384+1064)-4=0",
+        "orbit_weight": 9,
+        "weighted_cohomology_upper_bound": 0,
+        "generic_bound_restored": true
+      },
+      "restoration": {
+        "path": "work/nonic-mixed-saved-product-020-restoration.json",
+        "bytes": 18183,
+        "sha256": "6e3ef27d9e38c3cc55cdb43e96fc281c0389f84ac06655f8f0e34b8994278d41"
+      },
+      "result": {
+        "path": "work/nonic-mixed-saved-product-020-result.md",
+        "bytes": 2141,
+        "sha256": "98cc05b1808c197c2f1a0514b75f4232684d8482d1e3563cdf030c42b8981ca7"
+      }
+    },
+    {
+      "case": "010",
+      "literal_old_character": 64,
+      "orbit": "00,b1",
+      "orbit_weight": 6,
+      "complete_kernel_dimension": 452,
+      "certified_H2_minor_rank": 442,
+      "bound": {
+        "generic_wall_rank_lower_bound": 78320,
+        "rank_lower_bound_sum": [
+          38754,
+          39124,
+          442
+        ],
+        "formal_wall_source_dimension": 78330,
+        "generic_raw_nullity_upper_bound": 10,
+        "incoming_rank_lower_bound": 10,
+        "generic_cohomology_h11_upper_bound": 0,
+        "cohomology_upper_bound_identity": "78330-(38754+39124+442)-10=0",
+        "orbit_weight": 6,
+        "weighted_cohomology_upper_bound": 0,
+        "generic_bound_restored": true
+      },
+      "restoration": {
+        "path": "work/nonic-mixed-saved-product-010-restoration.json",
+        "bytes": 18317,
+        "sha256": "1b10e03b7b6f9e411d60ab8fb4d904b0aeea3eb778d2f90d29bec08cfaddffbb"
+      },
+      "result": {
+        "path": "work/nonic-mixed-saved-product-010-result.md",
+        "bytes": 2197,
+        "sha256": "be7e4d4fe212bb9d66ffa38a4cede8226ff4983350ff6bba46bb0b8c8338abf2"
+      }
+    }
+  ],
+  "closed_orbit_count": 4,
+  "closed_character_weight": 195,
+  "weighted_cohomology_upper_bound": 0,
+  "global_mixed_ledger_updated_by_this_index": false,
+  "global_completion_claimed": false,
+  "numerical_job_launched_for_index": false,
+  "raw_math_artifact_read_or_hashed_for_index": false,
+  "proof_rechecked_for_index": false,
+  "existing_case24_files_modified": false
+}

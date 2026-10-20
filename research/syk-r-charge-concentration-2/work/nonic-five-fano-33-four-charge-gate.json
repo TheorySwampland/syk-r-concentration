@@ -1,0 +1,2744 @@
+{
+  "status": "complete exact bounded common-annihilator census",
+  "q": 9,
+  "n": 33,
+  "p": 12,
+  "complement_degree": 21,
+  "full_label": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "partial_label": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "tau": [
+    0,
+    0,
+    0,
+    0,
+    3
+  ],
+  "fixed_v": [
+    1,
+    1,
+    1,
+    1,
+    3
+  ],
+  "case_source": "nonic-five-fano-33-census.json",
+  "case_count": 32,
+  "case": [
+    {
+      "case_id": "w1170",
+      "census_orbit_index": 0,
+      "representative_encoded": 1170,
+      "full_block_type": [
+        0,
+        0,
+        4
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "partner": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 1296,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1302,
+        1896
+      ],
+      "coefficient_dimension": 6600,
+      "local_signature_count": [
+        56,
+        56,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        56,
+        978,
+        7100,
+        5309,
+        2180
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1689944,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.24096466699847952,
+      "peak_resident_bytes": 27164672
+    },
+    {
+      "case_id": "w1169",
+      "census_orbit_index": 1,
+      "representative_encoded": 1169,
+      "full_block_type": [
+        0,
+        1,
+        3
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        0
+      ],
+      "partner": [
+        0,
+        3,
+        3,
+        3,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 864,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1302,
+        1896
+      ],
+      "coefficient_dimension": 6600,
+      "local_signature_count": [
+        22,
+        56,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        877,
+        8957,
+        8234,
+        3386
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1268970,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.28632250003283843,
+      "peak_resident_bytes": 28213248
+    },
+    {
+      "case_id": "w1161",
+      "census_orbit_index": 2,
+      "representative_encoded": 1161,
+      "full_block_type": [
+        0,
+        2,
+        2
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "partner": [
+        0,
+        0,
+        3,
+        3,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 216,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1302,
+        1852
+      ],
+      "coefficient_dimension": 6556,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        4354,
+        7235,
+        2811
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 848476,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.1386569170281291,
+      "peak_resident_bytes": 27148288
+    },
+    {
+      "case_id": "w1097",
+      "census_orbit_index": 3,
+      "representative_encoded": 1097,
+      "full_block_type": [
+        0,
+        3,
+        1
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "partner": [
+        0,
+        0,
+        0,
+        3,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 24,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1302,
+        2093
+      ],
+      "coefficient_dimension": 6797,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        2727,
+        1124
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 434750,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 2,
+      "elapsed_seconds": 0.025334833015222102,
+      "peak_resident_bytes": 25919488
+    },
+    {
+      "case_id": "w585",
+      "census_orbit_index": 4,
+      "representative_encoded": 585,
+      "full_block_type": [
+        0,
+        4,
+        0
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "partner": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 1,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1302,
+        1960
+      ],
+      "coefficient_dimension": 6664,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        202,
+        140
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 78624,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.009991667000576854,
+      "peak_resident_bytes": 25214976
+    },
+    {
+      "case_id": "w1168",
+      "census_orbit_index": 5,
+      "representative_encoded": 1168,
+      "full_block_type": [
+        1,
+        0,
+        3
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        2,
+        2,
+        2,
+        0
+      ],
+      "partner": [
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 864,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          3,
+          3,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1364,
+        1896
+      ],
+      "coefficient_dimension": 6662,
+      "local_signature_count": [
+        22,
+        56,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        877,
+        8957,
+        8234,
+        3121
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2083253,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.28490629099542275,
+      "peak_resident_bytes": 27951104
+    },
+    {
+      "case_id": "w1160",
+      "census_orbit_index": 6,
+      "representative_encoded": 1160,
+      "full_block_type": [
+        1,
+        1,
+        2
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "partner": [
+        1,
+        0,
+        3,
+        3,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 432,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1364,
+        1896
+      ],
+      "coefficient_dimension": 6662,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        8262,
+        10932,
+        4246
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1662615,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.26907841698266566,
+      "peak_resident_bytes": 28819456
+    },
+    {
+      "case_id": "w1096",
+      "census_orbit_index": 7,
+      "representative_encoded": 1096,
+      "full_block_type": [
+        1,
+        2,
+        1
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "partner": [
+        1,
+        0,
+        0,
+        3,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 72,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1364,
+        1852
+      ],
+      "coefficient_dimension": 6618,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        2219,
+        7403,
+        2842
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1241713,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.09159225004259497,
+      "peak_resident_bytes": 27049984
+    },
+    {
+      "case_id": "w584",
+      "census_orbit_index": 8,
+      "representative_encoded": 584,
+      "full_block_type": [
+        1,
+        3,
+        0
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "partner": [
+        1,
+        0,
+        0,
+        0,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 4,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1364,
+        2093
+      ],
+      "coefficient_dimension": 6859,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        2219,
+        1508,
+        620
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 829323,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.03860966605134308,
+      "peak_resident_bytes": 25788416
+    },
+    {
+      "case_id": "w1152",
+      "census_orbit_index": 9,
+      "representative_encoded": 1152,
+      "full_block_type": [
+        2,
+        0,
+        2
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "partner": [
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 216,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1546,
+        1896
+      ],
+      "coefficient_dimension": 6844,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        4354,
+        7235,
+        2735
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2476898,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.16525224997894838,
+      "peak_resident_bytes": 27279360
+    },
+    {
+      "case_id": "w1088",
+      "census_orbit_index": 10,
+      "representative_encoded": 1088,
+      "full_block_type": [
+        2,
+        1,
+        1
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      "partner": [
+        1,
+        1,
+        0,
+        3,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 72,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          0,
+          3,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1546,
+        1896
+      ],
+      "coefficient_dimension": 6844,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        2219,
+        7403,
+        2900
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2056596,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.08565874997293577,
+      "peak_resident_bytes": 27197440
+    },
+    {
+      "case_id": "w576",
+      "census_orbit_index": 11,
+      "representative_encoded": 576,
+      "full_block_type": [
+        2,
+        2,
+        0
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "partner": [
+        1,
+        1,
+        0,
+        0,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 6,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1546,
+        1852
+      ],
+      "coefficient_dimension": 6800,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        2219,
+        2502,
+        1010
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1635286,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.03729937499156222,
+      "peak_resident_bytes": 25853952
+    },
+    {
+      "case_id": "w1024",
+      "census_orbit_index": 12,
+      "representative_encoded": 1024,
+      "full_block_type": [
+        3,
+        0,
+        1
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "partner": [
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 24,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          3,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1540,
+        1896
+      ],
+      "coefficient_dimension": 6838,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        2727,
+        1131
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2870879,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.026047708000987768,
+      "peak_resident_bytes": 26017792
+    },
+    {
+      "case_id": "w512",
+      "census_orbit_index": 13,
+      "representative_encoded": 512,
+      "full_block_type": [
+        3,
+        1,
+        0
+      ],
+      "partial_type": "zero_top_pair",
+      "representative": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "partner": [
+        1,
+        1,
+        1,
+        0,
+        3
+      ],
+      "normalizer_orbit_multiplicity": 4,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1540,
+        1896
+      ],
+      "coefficient_dimension": 6838,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        12
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        1508,
+        671
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2450913,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.015531582990661263,
+      "peak_resident_bytes": 25706496
+    },
+    {
+      "case_id": "w5266",
+      "census_orbit_index": 15,
+      "representative_encoded": 5266,
+      "full_block_type": [
+        0,
+        0,
+        4
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "partner": [
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "normalizer_orbit_multiplicity": 1296,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          1
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        676,
+        676
+      ],
+      "coefficient_dimension": 4754,
+      "local_signature_count": [
+        56,
+        56,
+        56,
+        56,
+        14
+      ],
+      "stage_state_count": [
+        56,
+        978,
+        7100,
+        5309,
+        1634
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2028364,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.25321958295535296,
+      "peak_resident_bytes": 26804224
+    },
+    {
+      "case_id": "w5265",
+      "census_orbit_index": 16,
+      "representative_encoded": 5265,
+      "full_block_type": [
+        0,
+        1,
+        3
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "partner": [
+        0,
+        3,
+        3,
+        3,
+        2
+      ],
+      "normalizer_orbit_multiplicity": 1728,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          1
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        676,
+        850
+      ],
+      "coefficient_dimension": 4928,
+      "local_signature_count": [
+        22,
+        56,
+        56,
+        56,
+        14
+      ],
+      "stage_state_count": [
+        22,
+        877,
+        8957,
+        8234,
+        2505
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2016224,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 2,
+      "elapsed_seconds": 0.2911842079483904,
+      "peak_resident_bytes": 28098560
+    },
+    {
+      "case_id": "w5257",
+      "census_orbit_index": 17,
+      "representative_encoded": 5257,
+      "full_block_type": [
+        0,
+        2,
+        2
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "partner": [
+        0,
+        0,
+        3,
+        3,
+        2
+      ],
+      "normalizer_orbit_multiplicity": 432,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          1
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        676,
+        1036
+      ],
+      "coefficient_dimension": 5114,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        14
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        4354,
+        7235,
+        2470
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2005092,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 5,
+      "elapsed_seconds": 0.14228870801161975,
+      "peak_resident_bytes": 27131904
+    },
+    {
+      "case_id": "w5193",
+      "census_orbit_index": 18,
+      "representative_encoded": 5193,
+      "full_block_type": [
+        0,
+        3,
+        1
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "partner": [
+        0,
+        0,
+        0,
+        3,
+        2
+      ],
+      "normalizer_orbit_multiplicity": 48,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          1
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        676,
+        926
+      ],
+      "coefficient_dimension": 5004,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        14
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        2727,
+        1142
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2034760,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.02642983297118917,
+      "peak_resident_bytes": 25575424
+    },
+    {
+      "case_id": "w4681",
+      "census_orbit_index": 19,
+      "representative_encoded": 4681,
+      "full_block_type": [
+        0,
+        4,
+        0
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "partner": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "normalizer_orbit_multiplicity": 2,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        676,
+        1772
+      ],
+      "coefficient_dimension": 5850,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        14
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        202,
+        170
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1977788,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.010280332993716002,
+      "peak_resident_bytes": 25231360
+    },
+    {
+      "case_id": "w5256",
+      "census_orbit_index": 20,
+      "representative_encoded": 5256,
+      "full_block_type": [
+        1,
+        1,
+        2
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "partner": [
+        1,
+        0,
+        3,
+        3,
+        2
+      ],
+      "normalizer_orbit_multiplicity": 432,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          1
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        850,
+        850
+      ],
+      "coefficient_dimension": 5102,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        14
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        8262,
+        10932,
+        3354
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 2004388,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.2625328750000335,
+      "peak_resident_bytes": 28966912
+    },
+    {
+      "case_id": "w5192",
+      "census_orbit_index": 21,
+      "representative_encoded": 5192,
+      "full_block_type": [
+        1,
+        2,
+        1
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "partner": [
+        1,
+        0,
+        0,
+        3,
+        2
+      ],
+      "normalizer_orbit_multiplicity": 144,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          1
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        850,
+        1036
+      ],
+      "coefficient_dimension": 5288,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        14
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        2219,
+        7403,
+        2648
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1993080,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 6,
+      "elapsed_seconds": 0.09266029199352488,
+      "peak_resident_bytes": 27049984
+    },
+    {
+      "case_id": "w4680",
+      "census_orbit_index": 22,
+      "representative_encoded": 4680,
+      "full_block_type": [
+        1,
+        3,
+        0
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "partner": [
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "normalizer_orbit_multiplicity": 8,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        850,
+        926
+      ],
+      "coefficient_dimension": 5178,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        14
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        2219,
+        1508,
+        702
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1999736,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.03786337503697723,
+      "peak_resident_bytes": 26017792
+    },
+    {
+      "case_id": "w4672",
+      "census_orbit_index": 23,
+      "representative_encoded": 4672,
+      "full_block_type": [
+        2,
+        2,
+        0
+      ],
+      "partial_type": "deleted_pair",
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "partner": [
+        1,
+        1,
+        0,
+        0,
+        2
+      ],
+      "normalizer_orbit_multiplicity": 6,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1036,
+        1036
+      ],
+      "coefficient_dimension": 5474,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        14
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        2219,
+        2502,
+        1105
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1981372,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 6,
+      "elapsed_seconds": 0.0377597080077976,
+      "peak_resident_bytes": 25935872
+    },
+    {
+      "case_id": "w17554",
+      "census_orbit_index": 24,
+      "representative_encoded": 17554,
+      "full_block_type": [
+        0,
+        0,
+        4
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "partner": [
+        3,
+        3,
+        3,
+        3,
+        7
+      ],
+      "normalizer_orbit_multiplicity": 2592,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          7
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          4
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1115,
+        1115
+      ],
+      "coefficient_dimension": 5632,
+      "local_signature_count": [
+        56,
+        56,
+        56,
+        56,
+        24
+      ],
+      "stage_state_count": [
+        56,
+        978,
+        7100,
+        5309,
+        2113
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1866748,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 1,
+      "elapsed_seconds": 0.2621708340011537,
+      "peak_resident_bytes": 27197440
+    },
+    {
+      "case_id": "w17553",
+      "census_orbit_index": 25,
+      "representative_encoded": 17553,
+      "full_block_type": [
+        0,
+        1,
+        3
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "partner": [
+        0,
+        3,
+        3,
+        3,
+        7
+      ],
+      "normalizer_orbit_multiplicity": 3456,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          7
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          4
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1115,
+        1205
+      ],
+      "coefficient_dimension": 5722,
+      "local_signature_count": [
+        22,
+        56,
+        56,
+        56,
+        24
+      ],
+      "stage_state_count": [
+        22,
+        877,
+        8957,
+        8234,
+        3474
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1853915,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 2,
+      "elapsed_seconds": 0.31236362498020753,
+      "peak_resident_bytes": 28098560
+    },
+    {
+      "case_id": "w17545",
+      "census_orbit_index": 26,
+      "representative_encoded": 17545,
+      "full_block_type": [
+        0,
+        2,
+        2
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "partner": [
+        0,
+        0,
+        3,
+        3,
+        7
+      ],
+      "normalizer_orbit_multiplicity": 864,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          7
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          4
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1115,
+        1345
+      ],
+      "coefficient_dimension": 5862,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        24
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        4354,
+        7235,
+        3536
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1842326,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.15876441600266844,
+      "peak_resident_bytes": 27279360
+    },
+    {
+      "case_id": "w17481",
+      "census_orbit_index": 27,
+      "representative_encoded": 17481,
+      "full_block_type": [
+        0,
+        3,
+        1
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "partner": [
+        0,
+        0,
+        0,
+        3,
+        7
+      ],
+      "normalizer_orbit_multiplicity": 96,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          2,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          4
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1115,
+        1435
+      ],
+      "coefficient_dimension": 5952,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        24
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        2727,
+        1848
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1829737,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.034177125024143606,
+      "peak_resident_bytes": 26132480
+    },
+    {
+      "case_id": "w16969",
+      "census_orbit_index": 28,
+      "representative_encoded": 16969,
+      "full_block_type": [
+        0,
+        4,
+        0
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "partner": [
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "normalizer_orbit_multiplicity": 4,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1115,
+        1180
+      ],
+      "coefficient_dimension": 5697,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        24
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        475,
+        202,
+        298
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1888424,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 2,
+      "elapsed_seconds": 0.010860209004022181,
+      "peak_resident_bytes": 25231360
+    },
+    {
+      "case_id": "w17544",
+      "census_orbit_index": 29,
+      "representative_encoded": 17544,
+      "full_block_type": [
+        1,
+        1,
+        2
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        4
+      ],
+      "partner": [
+        1,
+        0,
+        3,
+        3,
+        7
+      ],
+      "normalizer_orbit_multiplicity": 864,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          2,
+          7
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          4
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1205,
+        1205
+      ],
+      "coefficient_dimension": 5812,
+      "local_signature_count": [
+        22,
+        22,
+        56,
+        56,
+        24
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        8262,
+        10932,
+        4819
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1841362,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.2971546669723466,
+      "peak_resident_bytes": 28983296
+    },
+    {
+      "case_id": "w17480",
+      "census_orbit_index": 30,
+      "representative_encoded": 17480,
+      "full_block_type": [
+        1,
+        2,
+        1
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        4
+      ],
+      "partner": [
+        1,
+        0,
+        0,
+        3,
+        7
+      ],
+      "normalizer_orbit_multiplicity": 288,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          7
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          4
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1205,
+        1345
+      ],
+      "coefficient_dimension": 5952,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        56,
+        24
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        2219,
+        7403,
+        4046
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1829371,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 4,
+      "elapsed_seconds": 0.10805212502600625,
+      "peak_resident_bytes": 27426816
+    },
+    {
+      "case_id": "w16968",
+      "census_orbit_index": 31,
+      "representative_encoded": 16968,
+      "full_block_type": [
+        1,
+        3,
+        0
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        4
+      ],
+      "partner": [
+        1,
+        0,
+        0,
+        0,
+        7
+      ],
+      "normalizer_orbit_multiplicity": 16,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          7
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1205,
+        1435
+      ],
+      "coefficient_dimension": 6042,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        24
+      ],
+      "stage_state_count": [
+        22,
+        427,
+        2219,
+        1508,
+        1214
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1817816,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.04402149998350069,
+      "peak_resident_bytes": 25837568
+    },
+    {
+      "case_id": "w16960",
+      "census_orbit_index": 32,
+      "representative_encoded": 16960,
+      "full_block_type": [
+        2,
+        2,
+        0
+      ],
+      "partial_type": "outside_plane",
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        4
+      ],
+      "partner": [
+        1,
+        1,
+        0,
+        0,
+        7
+      ],
+      "normalizer_orbit_multiplicity": 12,
+      "status": "complete",
+      "coefficient_old_character": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          7
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          4
+        ]
+      ],
+      "coefficient_dimension_by_character": [
+        1506,
+        1896,
+        1345,
+        1345
+      ],
+      "coefficient_dimension": 6092,
+      "local_signature_count": [
+        22,
+        22,
+        22,
+        22,
+        24
+      ],
+      "stage_state_count": [
+        22,
+        171,
+        2219,
+        2502,
+        1813
+      ],
+      "total_source_monomial_count": 354817320,
+      "common_annihilator_dimension": 1816296,
+      "original_two_character_common_annihilator_dimension": 3415980,
+      "bad_final_signature_count": 3,
+      "elapsed_seconds": 0.045225582958664745,
+      "peak_resident_bytes": 26066944
+    }
+  ],
+  "zero_common_annihilator_case_id": [],
+  "method": "Four separate Boolean degree signatures for each local complement; exact weighted dynamic programming at total complement degree 21.",
+  "resource_limit_per_worker": {
+    "cpu_seconds": 25,
+    "parent_timeout_seconds": 29,
+    "resident_gate_bytes": 251658240,
+    "authorized_resident_bytes": 268435456
+  },
+  "no_physical_basis": true,
+  "no_physical_matrix": true,
+  "no_hall_calculation": true,
+  "no_rank_calculation": true,
+  "no_randomness": true,
+  "launcher_note": "The initial finite RLIMIT_DATA setting was rejected by the platform before any dynamic program ran; resident memory is instead checked every 8192 updates and after every block.",
+  "elapsed_seconds_all_worker": 5.328691249946132
+}

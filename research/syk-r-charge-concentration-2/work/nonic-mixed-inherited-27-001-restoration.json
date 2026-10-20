@@ -1,0 +1,82 @@
+{
+  "status": "mixed_inherited_bound_restored",
+  "record_kind": "aggregate_of_closed_certificates",
+  "prime": 251,
+  "ambient_dimension": 31,
+  "coefficient_degree": 9,
+  "source_degree": 11,
+  "path_base": "research unit root",
+  "orbit_id": "11,b0",
+  "character_orbit_size": 1,
+  "old_star": {
+    "old_case": "200",
+    "literal_old_character_witness": 27,
+    "dimension": 42555,
+    "rank_lower_bound": 42554,
+    "raw_nullity_upper_bound": 1,
+    "certificate": {
+      "path": "work/nonic-chi27-wall-restoration.json",
+      "bytes": 8751,
+      "sha256": "799dbfe9597430c55eaaeb95a3fa35cca337baccdd5938e9ffec2263d3f7ee6c"
+    }
+  },
+  "old_square": {
+    "old_case": "001",
+    "literal_old_character_witness": 1024,
+    "dimension": 37086,
+    "rank_B_lower_bound": 18540,
+    "rank_A_lower_bound": 37080,
+    "full_B_exact_rank_claimed": false,
+    "raw_nullity_upper_bound": 6,
+    "certificate": {
+      "report": {
+        "path": "work/nonic-specified-square-001-check-report.json",
+        "bytes": 11024,
+        "sha256": "45a0f2b2d4abc9dc6b995c1a0085e8e44eb65b263352eb855f584d8320f33801"
+      },
+      "native": {
+        "path": "work/nonic-specified-square-001-check.json",
+        "bytes": 3813,
+        "sha256": "d3422c7c9d0e3f0776359d598503dd80bb68cdbd90a97484c658533b39fe7c5d"
+      },
+      "preparation": {
+        "path": "work/nonic-specified-square-001-manifest.json",
+        "bytes": 19875,
+        "sha256": "4a665a64d6eaf5149785065d6f67b1181ef419e950aa2b4363813e18d767491e"
+      },
+      "export": {
+        "path": "work/nonic-specified-square-001-export-report.json",
+        "bytes": 2972,
+        "sha256": "a2d406d3e8a8a0a96f4021cb88b132cf96b84c3e5ce00cc5ab2b7dd7a0af5b52"
+      },
+      "factor": {
+        "path": "work/nonic-specified-square-001-factor-report.json",
+        "bytes": 2998,
+        "sha256": "b2f5d3972e06047273023590492e2ef1217c796e1e9c3ff6c5fb486a8a498294"
+      }
+    },
+    "specified_minor_checked_entries": 343731600,
+    "specified_minor_nonzero_residual_count": 0,
+    "identity": "rank([[0,B],[-B^T,0]]) = 2 rank(B)"
+  },
+  "mixed_bound": {
+    "source_dimension": 79641,
+    "generic_wall_rank_lower_bound": 79634,
+    "generic_raw_nullity_upper_bound": 7,
+    "generic_incoming_rank_lower_bound": 7,
+    "generic_h11_upper_bound": 0,
+    "weighted_h11_upper_bound": 0
+  },
+  "existing_argument": {
+    "method": "inherited old-orbit rank-open intersection, zero-perturbation witness, accepted generic incoming open, and established whole-family transport",
+    "reference": "work/nonic-mixed-grading-route.md",
+    "old_witness_characters_are_representatives_not_an_asserted_literal_quotient_pair": true,
+    "generic_incoming_not_asserted_at_one_unchanged_numerical_tuple": true,
+    "proof_rechecked_for_aggregate": false,
+    "incoming_or_transport_recomputed": false
+  },
+  "acceptance": "sole operator closed the actual specified-minor identity under the root-authorized bounded closure workflow; this record integrates its rank lower bound",
+  "historical_files_changed": false,
+  "numerical_jobs_launched_for_aggregate": false,
+  "rank_recomputed_for_aggregate": false
+}

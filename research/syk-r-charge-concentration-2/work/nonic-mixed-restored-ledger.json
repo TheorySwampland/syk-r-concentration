@@ -1,5 +1,5 @@
 {
-  "status": "live restored ledger; only closed accepted dependencies contribute bounds",
+  "status": "closed restored ledger; all 18 orbit bounds have closed accepted dependencies",
   "schema_version": 1,
   "path_base": "research unit root",
   "coefficient_family": "old charge-zero coefficient plus charge-1033 perturbation, with recorded whole-family transports",
@@ -19,15 +19,21 @@
   "historical_ledger_unchanged": true,
   "historical_weighted_bound12_accepted": false,
   "summary": {
-    "accepted_bounded_orbit_count": 10,
-    "accepted_bounded_character_count": 908,
-    "accepted_zero_orbit_count": 8,
-    "accepted_zero_character_count": 894,
+    "accepted_bounded_orbit_count": 18,
+    "accepted_bounded_character_count": 1024,
+    "accepted_zero_orbit_count": 16,
+    "accepted_zero_character_count": 1010,
     "weighted_h11_upper_bound_in_accepted_sectors": 274,
-    "global_h11_upper_bound": null,
-    "missing_accepted_bound_orbit_count": 8,
-    "missing_accepted_bound_character_count": 116,
-    "historically_bounded_orbits_still_pending": 8
+    "global_h11_upper_bound": 274,
+    "missing_accepted_bound_orbit_count": 0,
+    "missing_accepted_bound_character_count": 0,
+    "historically_bounded_orbits_still_pending": 0,
+    "weighted_source_dimension": 84672315,
+    "weighted_wall_rank_lower_bound": 84671576,
+    "global_raw_nullity_upper_bound": 739,
+    "global_incoming_rank_lower_bound": 465,
+    "h11_target_met": true,
+    "raw_target_met": true
   },
   "record": [
     {
@@ -42,18 +48,102 @@
         "201"
       ],
       "orbit_id": "00,b0",
-      "status": "historical_bound_pending_restoration",
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_bound_accepted": false,
-      "generic_h11_zero_accepted": false,
-      "weighted_h11_upper_bound": null,
+      "status": "accepted_restored_bound",
+      "generic_raw_nullity_upper_bound": 10,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": true,
+      "weighted_h11_upper_bound": 0,
       "historical_reported": {
         "generic_raw_nullity_upper_bound": 10,
         "generic_h11_upper_bound": 0,
         "accepted_by_this_ledger": false
       },
-      "closed_evidence": []
+      "closed_evidence": [
+        {
+          "path": "work/nonic-mixed-inherited-000-201-restoration.json",
+          "bytes": 5170,
+          "sha256": "13a4ee01109be73be40f0392747f4ec96418dff3cc72084c58f285cd0e1196e2"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 76958,
+      "closure": {
+        "method": "inherited old-orbit rank-open intersection, zero-perturbation witness, accepted generic incoming open, and established whole-family transport",
+        "generic_incoming_rank_lower_bound": 10,
+        "proof": "work/nonic-mixed-grading-route.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      },
+      "accepted_checks": {
+        "b": {
+          "report": {
+            "path": "work/nonic-retained-star-000-b-report.json",
+            "bytes": 5298,
+            "sha256": "c798d7b64f81ade2a49c0233196732745a0d5ca3e189b321746ea0d3487b66b4"
+          },
+          "native": {
+            "path": "work/nonic-retained-star-000-b.json",
+            "bytes": 3804,
+            "sha256": "de2b7827394cb96638a564d4963c69e361e482d894d83f80aa3954be056a5bcd"
+          },
+          "checked_entries": 353319365,
+          "nonzero_residual_count": 0
+        },
+        "x": {
+          "report": {
+            "path": "work/nonic-retained-star-000-x-report.json",
+            "bytes": 5938,
+            "sha256": "99f1e36ca9d0c46c827f3736ea2fac60e7f9840af56f8ed1ea4182c9aec3c138"
+          },
+          "native": {
+            "path": "work/nonic-retained-star-000-x.json",
+            "bytes": 4578,
+            "sha256": "dd4d042dce7c9ea0685ee58256c65fa2922ad0974b5af9f06d2e54bfb6db1404"
+          },
+          "checked_entries": 154650340,
+          "nonzero_residual_count": 0
+        },
+        "schur": {
+          "report": {
+            "path": "work/nonic-retained-star-000-schur-report.json",
+            "bytes": 6569,
+            "sha256": "ebc1a3f1765fb82cf293d394bf31df51768b1c2cb635ac86910f387b26ea6e28"
+          },
+          "native": {
+            "path": "work/nonic-retained-star-000-schur.json",
+            "bytes": 5450,
+            "sha256": "3b66f16f13fac9b639c98c434c64f6374451a1326addd265979614a89d0f04d3"
+          },
+          "checked_entries": 120384784,
+          "nonzero_residual_count": 0
+        },
+        "specified_s_minor": {
+          "report": {
+            "path": "work/nonic-retained-star-000-minor-report.json",
+            "bytes": 10353,
+            "sha256": "f4ffb6803cfc48229a09a8759aa8110412808a9e225decc1f0a2213bd5fcc4f0"
+          },
+          "native": {
+            "path": "work/nonic-retained-star-000-minor-residual.json",
+            "bytes": 5557,
+            "sha256": "e2d5d91fd1ba8bd3e6ddd979230290f3b65a6153ea450059b8ce9cf85b61eab3"
+          },
+          "candidate": {
+            "path": "work/nonic-retained-star-000-minor-candidate.json",
+            "bytes": 4552,
+            "sha256": "4a7be7d591abfb405c4f1c3b1e73220972b9f5fe98ebe9cbc9919a7f60f09dbc"
+          },
+          "preparation": {
+            "path": "work/nonic-retained-star-000-minor-manifest.json",
+            "bytes": 847376,
+            "sha256": "8908b24e19c6b1cf55284478cd6d1ad868ce4891902bfae0bf03db1b925bfea6"
+          },
+          "certified_minor_rank": 10962,
+          "physical_S_rank_lower_bound": 10962,
+          "checked_entries": 120165444,
+          "nonzero_residual_count": 0
+        }
+      }
     },
     {
       "full_type": "00",
@@ -67,18 +157,96 @@
         "211"
       ],
       "orbit_id": "00,b1",
-      "status": "historical_bound_pending_restoration",
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_bound_accepted": false,
-      "generic_h11_zero_accepted": false,
-      "weighted_h11_upper_bound": null,
+      "status": "accepted_restored_bound",
+      "generic_raw_nullity_upper_bound": 10,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": true,
+      "weighted_h11_upper_bound": 0,
       "historical_reported": {
         "generic_raw_nullity_upper_bound": 10,
         "generic_h11_upper_bound": 0,
         "accepted_by_this_ledger": false
       },
-      "closed_evidence": []
+      "closed_evidence": [
+        {
+          "path": "work/nonic-mixed-saved-product-010-restoration.json",
+          "bytes": 18317,
+          "sha256": "1b10e03b7b6f9e411d60ab8fb4d904b0aeea3eb778d2f90d29bec08cfaddffbb"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 78320,
+      "closure": {
+        "method": "closed physical kernel and saved U/Z/H2 identities with terminal minor full identity and existing reduction, incoming and transport",
+        "H2_rank_lower_bound": 442,
+        "exact_H2_rank_claimed": false,
+        "generic_incoming_rank_lower_bound": 10,
+        "proof": "work/nonic-mixed-saved-product-010-result.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      },
+      "accepted_checks": {
+        "u": {
+          "checked_entries": 17684048,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-010-u-report.json",
+            "bytes": 5379,
+            "sha256": "921d9827adb16818dfbee933222662a60ae15fb7b9929ba958ca571de582c8ac"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-010-u-native.json",
+            "bytes": 2680,
+            "sha256": "675566e67d9304135b053167022ca65994712f004384b05fe1cb8687c38c06df"
+          }
+        },
+        "z": {
+          "checked_entries": 8842024,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-010-z-report.json",
+            "bytes": 5370,
+            "sha256": "237b94381e04275aca28b86a91faddf425c76592f04e6198909a9312f2d3603c"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-010-z-native.json",
+            "bytes": 2669,
+            "sha256": "20194153d0c084b7a5e46e65c70569366ddffbd1f4fe6ca7ffc15e40a847ba9c"
+          }
+        },
+        "h2": {
+          "checked_entries": 204304,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-010-h2-report.json",
+            "bytes": 5383,
+            "sha256": "49c04b90cb9231c67ecdbe7ecec9d262ec2dd5d026eaa87a1979f813f7b654d7"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-010-h2-native.json",
+            "bytes": 2908,
+            "sha256": "8596a0e141d26cbcc108cd9ece6fb3ae010fe8c5f32ec9451dbf4ae47bf6728f"
+          }
+        },
+        "H2_minor": {
+          "specified_minor_size": 442,
+          "checked_entries": 195364,
+          "nonzero_residual_count": 0,
+          "certified_minor_rank": 442,
+          "rank_H2_lower_bound": 442,
+          "exact_rank_H2_claimed": false,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-010-terminal-report.json",
+            "bytes": 15145,
+            "sha256": "705d8d7b0770daf862fcb49d8b465ac976d6a3889f54faa080a877ec3d6cc6aa"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-010-terminal-residual.json",
+            "bytes": 5550,
+            "sha256": "b07286be995b6784a338ba30007e3904b93d160b07627b5e2bd9f5ca6e988e9e"
+          }
+        }
+      }
     },
     {
       "full_type": "00",
@@ -92,18 +260,96 @@
         "221"
       ],
       "orbit_id": "00,b2",
-      "status": "historical_bound_pending_restoration",
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_bound_accepted": false,
-      "generic_h11_zero_accepted": false,
-      "weighted_h11_upper_bound": null,
+      "status": "accepted_restored_bound",
+      "generic_raw_nullity_upper_bound": 4,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": true,
+      "weighted_h11_upper_bound": 0,
       "historical_reported": {
         "generic_raw_nullity_upper_bound": 4,
         "generic_h11_upper_bound": 0,
         "accepted_by_this_ledger": false
       },
-      "closed_evidence": []
+      "closed_evidence": [
+        {
+          "path": "work/nonic-mixed-saved-product-020-restoration.json",
+          "bytes": 18183,
+          "sha256": "6e3ef27d9e38c3cc55cdb43e96fc281c0389f84ac06655f8f0e34b8994278d41"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 80820,
+      "closure": {
+        "method": "closed physical kernel and saved U/Z/H2 identities with terminal minor full identity and existing reduction, incoming and transport",
+        "H2_rank_lower_bound": 1064,
+        "exact_H2_rank_claimed": false,
+        "generic_incoming_rank_lower_bound": 4,
+        "proof": "work/nonic-mixed-saved-product-020-result.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      },
+      "accepted_checks": {
+        "u": {
+          "checked_entries": 43130112,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-020-u-report.json",
+            "bytes": 5392,
+            "sha256": "9d342d31cb7d2781699731328c9abdbc14a9a67e44235e0fd50fdb1f4f481b3f"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-020-u-native.json",
+            "bytes": 2692,
+            "sha256": "5f2f3885d23a50c0e2035078b9fac89af87dfbd3842c944adb1737c1ab897e8a"
+          }
+        },
+        "z": {
+          "checked_entries": 21565056,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-020-z-report.json",
+            "bytes": 5382,
+            "sha256": "8d0e95f242f131fcdbb47a8dbba13f9e6155d3ec67e8ba1962ecc5de523ffc45"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-020-z-native.json",
+            "bytes": 2679,
+            "sha256": "a76a8cf8b721315d621fff93598634a33380d84b693c534d47030d9c57eed31a"
+          }
+        },
+        "h2": {
+          "checked_entries": 1140624,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-020-h2-report.json",
+            "bytes": 5400,
+            "sha256": "85233cf20dd8647922a41c6bf8d0368d6aa2a28274f2da4b0957705f8fb9a92f"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-020-h2-native.json",
+            "bytes": 2933,
+            "sha256": "22f329f259744b51f4b028285ae7d893339570dfec5fde8669dd924713565788"
+          }
+        },
+        "H2_minor": {
+          "specified_minor_size": 1064,
+          "checked_entries": 1132096,
+          "nonzero_residual_count": 0,
+          "certified_minor_rank": 1064,
+          "rank_H2_lower_bound": 1064,
+          "exact_rank_H2_claimed": false,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-020-terminal-report.json",
+            "bytes": 15195,
+            "sha256": "9f100f511fffb67f305eacde8b82e58ddf032306604843f82280a3de3698fe9f"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-020-terminal-residual.json",
+            "bytes": 5577,
+            "sha256": "e7fffad08fcd40b789b22d1ece743a515a69e86754436f9d5f15ac62132c9bb5"
+          }
+        }
+      }
     },
     {
       "full_type": "01",
@@ -161,18 +407,145 @@
         "111"
       ],
       "orbit_id": "01,b1",
-      "status": "historical_bound_pending_restoration",
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_bound_accepted": false,
-      "generic_h11_zero_accepted": false,
-      "weighted_h11_upper_bound": null,
+      "status": "accepted_restored_bound",
+      "generic_raw_nullity_upper_bound": 2,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": true,
+      "weighted_h11_upper_bound": 0,
       "historical_reported": {
         "generic_raw_nullity_upper_bound": 2,
         "generic_h11_upper_bound": 0,
         "accepted_by_this_ledger": false
       },
-      "closed_evidence": []
+      "closed_evidence": [
+        {
+          "path": "work/nonic-mixed-two-kernel-restoration-88-restoration.json",
+          "bytes": 27491,
+          "sha256": "75b035c39628963529c729236022081cf47978f8ca716a7dc1a7c8791beff624"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 78010,
+      "closure": {
+        "method": "closed physical kernels, first-order T/LA pairing and residual U/Z/H2 identities with terminal v2 full identity and existing reduction, incoming and transport",
+        "actual_partner_old_character": 1089,
+        "first_order_rank": 312,
+        "residual_kernel_dimension": 1088,
+        "H2_rank_lower_bound": 1086,
+        "exact_H2_rank_claimed": false,
+        "generic_incoming_rank_lower_bound": 2,
+        "proof": "work/nonic-mixed-two-kernel-restoration-88-result.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      },
+      "accepted_checks": {
+        "u": {
+          "checked_entries": 51083200,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-u-report.json",
+            "bytes": 5535,
+            "sha256": "a174c15b5b96977269a2ffb949d8d3d282dcc0245b2feddd71e866099ae4e247"
+          },
+          "native": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-u-native.json",
+            "bytes": 2702,
+            "sha256": "ce6ab372ccca17668b29470b7df5ba481823b5fc30be5733d32ed22045ae912f"
+          }
+        },
+        "t": {
+          "checked_entries": 436800,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-t-report.json",
+            "bytes": 5661,
+            "sha256": "99c0ca21f66fad560ea1927c7144ea96e4391e073df73a4b2ab15be88c6dcfa4"
+          },
+          "native": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-t-native.json",
+            "bytes": 2658,
+            "sha256": "7e73f93bdd804f351d543b2d2543aa03b569d6ba56a3a0ba07aa209d711462f3"
+          }
+        },
+        "la": {
+          "checked_entries": 1523200,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-la-report.json",
+            "bytes": 5700,
+            "sha256": "5858e9a0656768b92a211d287f4bd7cc0d0a31f6807550099e9e93b6432bcc0d"
+          },
+          "native": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-la-native.json",
+            "bytes": 2494,
+            "sha256": "7d129f068806f5064287505fdd5f3a5003e040ea9b64685f3e04a7ccb1cb2cef"
+          }
+        },
+        "ures": {
+          "checked_entries": 39698944,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-ures-report.json",
+            "bytes": 5703,
+            "sha256": "7e51c2ca76df7610872e3179ac7271b03a247b4a1e38e804a019af6b80651d62"
+          },
+          "native": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-ures-native.json",
+            "bytes": 2686,
+            "sha256": "b03aa52b8cf0716349ae9ee895b8fba1cadc9951463e750e6917f6cd383ec259"
+          }
+        },
+        "z": {
+          "checked_entries": 19849472,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-z-report.json",
+            "bytes": 5534,
+            "sha256": "84ca45bfc3a8c68d9deb90c1e4dcbd6741a1c73daa91e6488c2e6034cc32835f"
+          },
+          "native": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-z-native.json",
+            "bytes": 2689,
+            "sha256": "c51dac1c947b05dd00eca17adb130d4f74b59b44f5c1b60ec0df0c7b4feaca4d"
+          }
+        },
+        "h2": {
+          "checked_entries": 1183744,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-h2-report.json",
+            "bytes": 5549,
+            "sha256": "9b8916fc55362bdb10caebbba2a80eb1b7baf837c5b3a7c17c84d4c802ce1606"
+          },
+          "native": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-h2-native.json",
+            "bytes": 2940,
+            "sha256": "b3d6dd5c81fa0b9e375fae2db3b7e93dc0aaa11d265c0d502004a3a8172dbf33"
+          }
+        },
+        "t_factor": {
+          "checked_entries": 436800,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-t_factor-report.json",
+            "bytes": 6260,
+            "sha256": "6b943d064c318fa58b8960c98f23b32c3eed16299e85e9b8c234365ae97c5776"
+          },
+          "native": {
+            "path": "work/nonic-mixed-two-kernel-restoration-88-t_factor-native.json",
+            "bytes": 5098,
+            "sha256": "03f2dae736612b993fd44381376d94097393ba9598870ac2775e5faaf613ebc0"
+          }
+        },
+        "H2_minor": {
+          "specified_minor_size": 1086,
+          "checked_entries": 1179396,
+          "nonzero_residual_count": 0,
+          "rank_H2_lower_bound": 1086,
+          "exact_rank_H2_claimed": false,
+          "source": "closed aggregate source terminal_v2 report and full identity"
+        }
+      }
     },
     {
       "full_type": "01",
@@ -432,18 +805,96 @@
         "211"
       ],
       "orbit_id": "0O,b1",
-      "status": "historical_bound_pending_restoration",
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_bound_accepted": false,
-      "generic_h11_zero_accepted": false,
-      "weighted_h11_upper_bound": null,
+      "status": "accepted_restored_bound",
+      "generic_raw_nullity_upper_bound": 2,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": true,
+      "weighted_h11_upper_bound": 0,
       "historical_reported": {
         "generic_raw_nullity_upper_bound": 2,
         "generic_h11_upper_bound": 0,
         "accepted_by_this_ledger": false
       },
-      "closed_evidence": []
+      "closed_evidence": [
+        {
+          "path": "work/nonic-mixed-saved-product-88-restoration.json",
+          "bytes": 18488,
+          "sha256": "b1f4b87c13f76283f39bdc69541af61a2b0cade60051a996fd44fd49e589d50e"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 80646,
+      "closure": {
+        "method": "closed physical kernel and saved U/Z/H2 identities with terminal minor full identity and existing reduction, incoming and transport",
+        "H2_rank_lower_bound": 1398,
+        "exact_H2_rank_claimed": false,
+        "generic_incoming_rank_lower_bound": 2,
+        "proof": "work/nonic-mixed-saved-product-88-result.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      },
+      "accepted_checks": {
+        "u": {
+          "checked_entries": 54773600,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-88-u-report.json",
+            "bytes": 5378,
+            "sha256": "47baea4ee845f0b4c373b9e13f341fd6600c80c63953b9ef1b12ddceda82f474"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-88-u-native.json",
+            "bytes": 2698,
+            "sha256": "cae6fa393d7ef8e3fac1348f4da82f4f09cc578e5fb520955175968b6ae6eb66"
+          }
+        },
+        "z": {
+          "checked_entries": 27386800,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-88-z-report.json",
+            "bytes": 5368,
+            "sha256": "0622d11f8b7c4482c2640685db52c21a6c60a17e55f7e4f162f4f427d30a5087"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-88-z-native.json",
+            "bytes": 2678,
+            "sha256": "8bc9edcce86d0050775122ba03eefc0b82132735630f4eb81e918fc3448b62a6"
+          }
+        },
+        "h2": {
+          "checked_entries": 1960000,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-88-h2-report.json",
+            "bytes": 5384,
+            "sha256": "03a02f49eb8d4a40dd3d2616cc753a9debe371205061bb090550d248d9e73c5c"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-88-h2-native.json",
+            "bytes": 2932,
+            "sha256": "3a48fef2d3972cb3b49b98533557863f7b9e415ef1830ac805244bc48cfcd6d7"
+          }
+        },
+        "H2_minor": {
+          "specified_minor_size": 1398,
+          "checked_entries": 1954404,
+          "nonzero_residual_count": 0,
+          "certified_minor_rank": 1398,
+          "rank_H2_lower_bound": 1398,
+          "exact_rank_H2_claimed": false,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-88-terminal-report.json",
+            "bytes": 15158,
+            "sha256": "177ea42c7aae982e984ee5f0587857911934e6f728c1ca8f2c0ee3cdfdfd79bf"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-88-terminal-residual.json",
+            "bytes": 5573,
+            "sha256": "197c8de1a7162fabc1bd75a55123a2d3f57686d0eb0bfdad735c84e46a1cda39"
+          }
+        }
+      }
     },
     {
       "full_type": "0O",
@@ -560,18 +1011,32 @@
         "001"
       ],
       "orbit_id": "11,b0",
-      "status": "historical_bound_pending_restoration",
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_bound_accepted": false,
-      "generic_h11_zero_accepted": false,
-      "weighted_h11_upper_bound": null,
+      "status": "accepted_restored_bound",
+      "generic_raw_nullity_upper_bound": 7,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": true,
+      "weighted_h11_upper_bound": 0,
       "historical_reported": {
         "generic_raw_nullity_upper_bound": 7,
         "generic_h11_upper_bound": 0,
         "accepted_by_this_ledger": false
       },
-      "closed_evidence": []
+      "closed_evidence": [
+        {
+          "path": "work/nonic-mixed-inherited-27-001-restoration.json",
+          "bytes": 3152,
+          "sha256": "655eab164b9ac7a46a38b45bb9cdb0a53af61893fd6666d837a9b8b489f0caaa"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 79634,
+      "closure": {
+        "method": "inherited old-orbit rank-open intersection, zero-perturbation witness, accepted generic incoming open, and established whole-family transport",
+        "generic_incoming_rank_lower_bound": 7,
+        "proof": "work/nonic-mixed-grading-route.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      }
     },
     {
       "full_type": "11",
@@ -585,18 +1050,32 @@
         "011"
       ],
       "orbit_id": "11,b1",
-      "status": "historical_bound_pending_restoration",
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_bound_accepted": false,
-      "generic_h11_zero_accepted": false,
-      "weighted_h11_upper_bound": null,
+      "status": "accepted_restored_bound",
+      "generic_raw_nullity_upper_bound": 4,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": true,
+      "weighted_h11_upper_bound": 0,
       "historical_reported": {
         "generic_raw_nullity_upper_bound": 4,
         "generic_h11_upper_bound": 0,
         "accepted_by_this_ledger": false
       },
-      "closed_evidence": []
+      "closed_evidence": [
+        {
+          "path": "work/nonic-mixed-inherited-91-011-restoration.json",
+          "bytes": 5082,
+          "sha256": "b47d414342dc8cb954400d95e82a110ce7698756ea5831cdc4570cf42a3ea733"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 78302,
+      "closure": {
+        "method": "inherited old-orbit rank-open intersection, zero-perturbation witness, accepted generic incoming open, and established whole-family transport",
+        "generic_incoming_rank_lower_bound": 4,
+        "proof": "work/nonic-mixed-grading-route.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      }
     },
     {
       "full_type": "11",
@@ -610,18 +1089,32 @@
         "021"
       ],
       "orbit_id": "11,b2",
-      "status": "historical_bound_pending_restoration",
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_bound_accepted": false,
-      "generic_h11_zero_accepted": false,
-      "weighted_h11_upper_bound": null,
+      "status": "accepted_restored_bound",
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": true,
+      "weighted_h11_upper_bound": 0,
       "historical_reported": {
         "generic_raw_nullity_upper_bound": 0,
         "generic_h11_upper_bound": 0,
         "accepted_by_this_ledger": false
       },
-      "closed_evidence": []
+      "closed_evidence": [
+        {
+          "path": "work/nonic-mixed-inherited-220-021-restoration.json",
+          "bytes": 5091,
+          "sha256": "bd69e83c47cc4928cc4d513a48b032fde3798a56ee9d65f5f88c44fa7cc1211d"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 79676,
+      "closure": {
+        "method": "inherited old-orbit rank-open intersection, zero-perturbation witness, accepted generic incoming open, and established whole-family transport",
+        "generic_incoming_rank_lower_bound": 0,
+        "proof": "work/nonic-mixed-grading-route.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      }
     },
     {
       "full_type": "1O",
@@ -876,14 +1369,9 @@
       },
       "closed_evidence": [
         {
-          "path": "work/nonic-square-201-wall-restoration.json",
-          "bytes": 1685,
-          "sha256": "cdb52b20419cf82499f8c55714eb862a0e2fa05830818aefedfe31cccc843094"
-        },
-        {
-          "path": "work/nonic-chi27-wall-restoration.json",
-          "bytes": 8751,
-          "sha256": "799dbfe9597430c55eaaeb95a3fa35cca337baccdd5938e9ffec2263d3f7ee6c"
+          "path": "work/nonic-mixed-inherited-27-201-restoration.json",
+          "bytes": 2168,
+          "sha256": "f6a3103501e19a725267ece8ec3dee730310d9971a008b1791cdb71f69d23925"
         }
       ],
       "generic_wall_rank_lower_bound": 80360,
@@ -892,7 +1380,8 @@
         "proof": "work/nonic-mixed-chi27-result.md#zero-perturbation-orbit",
         "proof_rechecked_for_ledger": false,
         "weight": 36,
-        "new_rank_computation": false
+        "new_rank_computation": false,
+        "generic_incoming_rank_lower_bound": 1
       }
     },
     {

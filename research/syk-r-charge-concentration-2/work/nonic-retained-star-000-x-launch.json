@@ -1,0 +1,86 @@
+{
+  "status": "launch_requested",
+  "case": "000",
+  "stage": "x",
+  "pid": 83189,
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-000-manifest.json",
+    "bytes": 887440,
+    "sha256": "5ec0f745ecad0809b04abc0ed74103ba7d7db082a7dd79d60888a6273ea980ed"
+  },
+  "predecessor": {
+    "b": {
+      "report": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-000-b-report.json",
+        "bytes": 5298,
+        "sha256": "c798d7b64f81ade2a49c0233196732745a0d5ca3e189b321746ea0d3487b66b4"
+      },
+      "native_result": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-000-b.json",
+        "bytes": 3804,
+        "sha256": "de2b7827394cb96638a564d4963c69e361e482d894d83f80aa3954be056a5bcd"
+      }
+    }
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-legacy-star-provenance-9e355be3242f368ad3534547",
+    "--stage",
+    "x",
+    "--rows",
+    "14095",
+    "--cols",
+    "25067",
+    "--prime",
+    "251",
+    "--column-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-star-000-column-order.u32",
+    "--column-order-sha256",
+    "d6e067a8342b680fd3bdff9389deba53a23ddad294925904f63b5dd9031d620e",
+    "--x-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-000-X.f32",
+    "--x-sha256",
+    "e33fc280a0dc02dab5aab93f84e6ed4d0330db7ecedb2b57b30a0351680f2888",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-000-cross-block.bin",
+    "--input-sha256",
+    "3908c932af95973494a29ac252d2b1d4f70e452e127ef3e6bf368dd430a95aea",
+    "--row-panel",
+    "256",
+    "--column-tile",
+    "1024",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-star-000-x-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-000-x.json"
+  ],
+  "time_limit_seconds": 300,
+  "resident_byte_cap": 8589934592,
+  "actual_free_disk_bytes": 45273079808,
+  "disk_budget": {
+    "array_bytes": {
+      "X_mapping": 618601360,
+      "S_mapping": 0,
+      "negative_X_uint16_tile": 28866560,
+      "sparse_product_int64_tile": 115466240,
+      "pivot_product_double_tile": 0,
+      "X_transpose_double_panel": 0,
+      "gemm_product_double_panel": 0,
+      "sparse_entry_capacity": 22606704,
+      "row_offset": 112768
+    },
+    "index_allowance_bytes": 10894976,
+    "base_bytes": 796548608,
+    "workspace_reserve_bytes": 1073741824,
+    "planned_peak_bytes": 1870290432,
+    "checked_entries": 154650340,
+    "integer_dot_bound": 880937500,
+    "integer_exact_limit": 9007199254740992,
+    "maximum_failure_stream_bytes": 1546503400,
+    "new_order_bytes": 100268,
+    "disk_reserve_bytes": 17179869184,
+    "metadata_and_log_allowance_bytes": 67108864,
+    "time_limit_seconds": 300,
+    "minimum_free_disk_before_launch_bytes": 18793581716
+  },
+  "partial_output_preserved": true
+}

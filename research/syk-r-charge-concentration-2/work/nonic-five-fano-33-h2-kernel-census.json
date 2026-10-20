@@ -1,0 +1,8097 @@
+{
+  "status": "exact common-kernel character and pairing census; no physical rank",
+  "q": 9,
+  "n": 33,
+  "p": 12,
+  "h2": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      3
+    ]
+  ],
+  "normalizer_orbit_count": 27,
+  "quotient_character_count": 8192,
+  "common_kernel_total": 78624,
+  "maximum_single_common_kernel_dimension": 288,
+  "nonzero_common_kernel_character_count": 360,
+  "nonzero_common_kernel_orbit_count": 4,
+  "characterwise_cohomology_lower_bound": 78144,
+  "maximum_old_wall_dimension": 47766,
+  "old_character_orbit": [
+    {
+      "key": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "representative_encoded": 585,
+      "canonical_encoded": 0,
+      "multiplicity": 1,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 43886,
+      "incoming_dimension": 30,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        0,
+        4,
+        0,
+        1
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "representative_encoded": 4681,
+      "canonical_encoded": 4096,
+      "multiplicity": 1,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 42480,
+      "incoming_dimension": 4,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        0,
+        4,
+        0,
+        4
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "representative_encoded": 16969,
+      "canonical_encoded": 16384,
+      "multiplicity": 2,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 42414,
+      "incoming_dimension": 2,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        1,
+        3,
+        0,
+        0
+      ],
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "representative_encoded": 584,
+      "canonical_encoded": 1,
+      "multiplicity": 4,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 44515,
+      "incoming_dimension": 10,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        1,
+        3,
+        0,
+        1
+      ],
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "representative_encoded": 4680,
+      "canonical_encoded": 4097,
+      "multiplicity": 4,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 36096,
+      "incoming_dimension": 4,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        4
+      ],
+      "representative_encoded": 16968,
+      "canonical_encoded": 16385,
+      "multiplicity": 8,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 40290,
+      "incoming_dimension": 8,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "representative_encoded": 576,
+      "canonical_encoded": 9,
+      "multiplicity": 3,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 44534,
+      "incoming_dimension": 14,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "representative_encoded": 4672,
+      "canonical_encoded": 4105,
+      "multiplicity": 3,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 35112,
+      "incoming_dimension": 0,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        2,
+        2,
+        0,
+        4
+      ],
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        4
+      ],
+      "representative_encoded": 16960,
+      "canonical_encoded": 16393,
+      "multiplicity": 6,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 40440,
+      "incoming_dimension": 4,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        0,
+        3,
+        1,
+        0
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "representative_encoded": 1097,
+      "canonical_encoded": 1097,
+      "multiplicity": 24,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 45264,
+      "incoming_dimension": 9,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "representative_encoded": 5193,
+      "canonical_encoded": 5193,
+      "multiplicity": 24,
+      "old_common_kernel_dimension": [
+        0,
+        42,
+        0,
+        42
+      ],
+      "common_kernel_dimension": 84,
+      "wall_dimension": 37356,
+      "incoming_dimension": 4,
+      "cohomology_lower_bound_from_common_kernel": 80
+    },
+    {
+      "key": [
+        0,
+        3,
+        1,
+        4
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "representative_encoded": 17481,
+      "canonical_encoded": 17481,
+      "multiplicity": 48,
+      "old_common_kernel_dimension": [
+        0,
+        42,
+        0,
+        42
+      ],
+      "common_kernel_dimension": 84,
+      "wall_dimension": 41268,
+      "incoming_dimension": 8,
+      "cohomology_lower_bound_from_common_kernel": 76
+    },
+    {
+      "key": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "representative_encoded": 1096,
+      "canonical_encoded": 1096,
+      "multiplicity": 72,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 45401,
+      "incoming_dimension": 8,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "representative_encoded": 5192,
+      "canonical_encoded": 5192,
+      "multiplicity": 72,
+      "old_common_kernel_dimension": [
+        0,
+        72,
+        0,
+        72
+      ],
+      "common_kernel_dimension": 144,
+      "wall_dimension": 36488,
+      "incoming_dimension": 0,
+      "cohomology_lower_bound_from_common_kernel": 144
+    },
+    {
+      "key": [
+        1,
+        2,
+        1,
+        4
+      ],
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        4
+      ],
+      "representative_encoded": 17480,
+      "canonical_encoded": 17480,
+      "multiplicity": 144,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 41524,
+      "incoming_dimension": 2,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "representative_encoded": 1161,
+      "canonical_encoded": 1161,
+      "multiplicity": 216,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 46150,
+      "incoming_dimension": 7,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "representative_encoded": 5257,
+      "canonical_encoded": 5257,
+      "multiplicity": 216,
+      "old_common_kernel_dimension": [
+        0,
+        144,
+        0,
+        144
+      ],
+      "common_kernel_dimension": 288,
+      "wall_dimension": 37748,
+      "incoming_dimension": 0,
+      "cohomology_lower_bound_from_common_kernel": 288
+    },
+    {
+      "key": [
+        0,
+        2,
+        2,
+        4
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "representative_encoded": 17545,
+      "canonical_encoded": 17545,
+      "multiplicity": 432,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 42502,
+      "incoming_dimension": 2,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "representative_encoded": 1160,
+      "canonical_encoded": 1160,
+      "multiplicity": 216,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 46268,
+      "incoming_dimension": 2,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "representative_encoded": 5256,
+      "canonical_encoded": 5256,
+      "multiplicity": 216,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 37864,
+      "incoming_dimension": 0,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        1,
+        1,
+        2,
+        4
+      ],
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        4
+      ],
+      "representative_encoded": 17544,
+      "canonical_encoded": 17544,
+      "multiplicity": 432,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 42608,
+      "incoming_dimension": 0,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        0
+      ],
+      "representative_encoded": 1169,
+      "canonical_encoded": 1169,
+      "multiplicity": 864,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 47017,
+      "incoming_dimension": 1,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        0,
+        1,
+        3,
+        1
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "representative_encoded": 5265,
+      "canonical_encoded": 5265,
+      "multiplicity": 864,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 39124,
+      "incoming_dimension": 0,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "representative_encoded": 17553,
+      "canonical_encoded": 17553,
+      "multiplicity": 1728,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 43586,
+      "incoming_dimension": 0,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "representative_encoded": 1170,
+      "canonical_encoded": 1170,
+      "multiplicity": 648,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 47766,
+      "incoming_dimension": 0,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        0,
+        0,
+        4,
+        1
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "representative_encoded": 5266,
+      "canonical_encoded": 5266,
+      "multiplicity": 648,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 40384,
+      "incoming_dimension": 0,
+      "cohomology_lower_bound_from_common_kernel": 0
+    },
+    {
+      "key": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "representative_encoded": 17554,
+      "canonical_encoded": 17554,
+      "multiplicity": 1296,
+      "old_common_kernel_dimension": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "common_kernel_dimension": 0,
+      "wall_dimension": 44564,
+      "incoming_dimension": 0,
+      "cohomology_lower_bound_from_common_kernel": 0
+    }
+  ],
+  "extra_direction": [
+    {
+      "w": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "w_encoded": 4681,
+      "normalizer_orbit_multiplicity": 1,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 7056,
+      "maximum_common_kernel_rectangle_float32_bytes": 28224,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 1152,
+          "right_character_encoded": 5248,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2176,
+          "right_character_encoded": 6272,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3200,
+          "right_character_encoded": 7296,
+          "left_character": [
+            0,
+            0,
+            2,
+            6,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 1216,
+          "right_character_encoded": 5312,
+          "left_character": [
+            0,
+            0,
+            3,
+            2,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2240,
+          "right_character_encoded": 6336,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 17408,
+          "right_character_encoded": 21504,
+          "left_character": [
+            0,
+            0,
+            0,
+            2,
+            4
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 18432,
+          "right_character_encoded": 22528,
+          "left_character": [
+            0,
+            0,
+            0,
+            4,
+            4
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 19456,
+          "right_character_encoded": 23552,
+          "left_character": [
+            0,
+            0,
+            0,
+            6,
+            4
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 16512,
+          "right_character_encoded": 20608,
+          "left_character": [
+            0,
+            0,
+            2,
+            0,
+            4
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 16576,
+          "right_character_encoded": 20672,
+          "left_character": [
+            0,
+            0,
+            3,
+            0,
+            4
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3760
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 24
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        },
+        {
+          "dimension": [
+            84,
+            84
+          ],
+          "multiplicity": 24
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "w_encoded": 16969,
+      "normalizer_orbit_multiplicity": 2,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 7056,
+      "maximum_common_kernel_rectangle_float32_bytes": 28224,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 5248,
+          "right_character_encoded": 21632,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6272,
+          "right_character_encoded": 22656,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 7296,
+          "right_character_encoded": 23680,
+          "left_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 5312,
+          "right_character_encoded": 21696,
+          "left_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 22720,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 5120,
+          "right_character_encoded": 21504,
+          "left_character": [
+            0,
+            0,
+            0,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 6144,
+          "right_character_encoded": 22528,
+          "left_character": [
+            0,
+            0,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 7168,
+          "right_character_encoded": 23552,
+          "left_character": [
+            0,
+            0,
+            0,
+            6,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 4224,
+          "right_character_encoded": 20608,
+          "left_character": [
+            0,
+            0,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 4288,
+          "right_character_encoded": 20672,
+          "left_character": [
+            0,
+            0,
+            3,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3760
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 24
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        },
+        {
+          "dimension": [
+            84,
+            84
+          ],
+          "multiplicity": 24
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "w_encoded": 584,
+      "normalizer_orbit_multiplicity": 4,
+      "maximum_paired_common_kernel_sum": 576,
+      "maximum_common_kernel_rectangle_entries": 82944,
+      "maximum_common_kernel_rectangle_float32_bytes": 331776,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 5122,
+          "right_character_encoded": 5123,
+          "left_character": [
+            2,
+            0,
+            0,
+            2,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6146,
+          "right_character_encoded": 6147,
+          "left_character": [
+            2,
+            0,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            0,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 7170,
+          "right_character_encoded": 7171,
+          "left_character": [
+            2,
+            0,
+            0,
+            6,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            0,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4226,
+          "right_character_encoded": 4227,
+          "left_character": [
+            2,
+            0,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            2,
+            0,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4290,
+          "right_character_encoded": 4291,
+          "left_character": [
+            2,
+            0,
+            3,
+            0,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            3,
+            0,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 5122,
+          "right_character_encoded": 5123,
+          "left_character": [
+            2,
+            0,
+            0,
+            2,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6146,
+          "right_character_encoded": 6147,
+          "left_character": [
+            2,
+            0,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            0,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 7170,
+          "right_character_encoded": 7171,
+          "left_character": [
+            2,
+            0,
+            0,
+            6,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            0,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4226,
+          "right_character_encoded": 4227,
+          "left_character": [
+            2,
+            0,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            2,
+            0,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4290,
+          "right_character_encoded": 4291,
+          "left_character": [
+            2,
+            0,
+            3,
+            0,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            3,
+            0,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3844
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 36
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 108
+        },
+        {
+          "dimension": [
+            84,
+            84
+          ],
+          "multiplicity": 9
+        },
+        {
+          "dimension": [
+            84,
+            144
+          ],
+          "multiplicity": 18
+        },
+        {
+          "dimension": [
+            144,
+            144
+          ],
+          "multiplicity": 27
+        },
+        {
+          "dimension": [
+            288,
+            288
+          ],
+          "multiplicity": 54
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "w_encoded": 4680,
+      "normalizer_orbit_multiplicity": 4,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 7056,
+      "maximum_common_kernel_rectangle_float32_bytes": 28224,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 1160,
+          "right_character_encoded": 5257,
+          "left_character": [
+            0,
+            1,
+            2,
+            2,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2184,
+          "right_character_encoded": 6281,
+          "left_character": [
+            0,
+            1,
+            2,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3208,
+          "right_character_encoded": 7305,
+          "left_character": [
+            0,
+            1,
+            2,
+            6,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 1224,
+          "right_character_encoded": 5321,
+          "left_character": [
+            0,
+            1,
+            3,
+            2,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2248,
+          "right_character_encoded": 6345,
+          "left_character": [
+            0,
+            1,
+            3,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 16386,
+          "right_character_encoded": 20483,
+          "left_character": [
+            2,
+            0,
+            0,
+            0,
+            4
+          ],
+          "right_character": [
+            3,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 16387,
+          "right_character_encoded": 20482,
+          "left_character": [
+            3,
+            0,
+            0,
+            0,
+            4
+          ],
+          "right_character": [
+            2,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 16388,
+          "right_character_encoded": 20485,
+          "left_character": [
+            4,
+            0,
+            0,
+            0,
+            4
+          ],
+          "right_character": [
+            5,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 16389,
+          "right_character_encoded": 20484,
+          "left_character": [
+            5,
+            0,
+            0,
+            0,
+            4
+          ],
+          "right_character": [
+            4,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 16390,
+          "right_character_encoded": 20487,
+          "left_character": [
+            6,
+            0,
+            0,
+            0,
+            4
+          ],
+          "right_character": [
+            7,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3742
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 60
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        },
+        {
+          "dimension": [
+            84,
+            84
+          ],
+          "multiplicity": 6
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        1,
+        1,
+        1,
+        4
+      ],
+      "w_encoded": 16968,
+      "normalizer_orbit_multiplicity": 8,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 12096,
+      "maximum_common_kernel_rectangle_float32_bytes": 48384,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 5248,
+          "right_character_encoded": 21633,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            1,
+            0,
+            2,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6272,
+          "right_character_encoded": 22657,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            0,
+            2,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 7296,
+          "right_character_encoded": 23681,
+          "left_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "right_character": [
+            1,
+            0,
+            2,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 5312,
+          "right_character_encoded": 21697,
+          "left_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "right_character": [
+            1,
+            0,
+            3,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 22721,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            0,
+            3,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 5192,
+          "right_character_encoded": 21577,
+          "left_character": [
+            0,
+            1,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        },
+        {
+          "left_character_encoded": 6216,
+          "right_character_encoded": 22601,
+          "left_character": [
+            0,
+            1,
+            1,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        },
+        {
+          "left_character_encoded": 7240,
+          "right_character_encoded": 23625,
+          "left_character": [
+            0,
+            1,
+            1,
+            6,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        },
+        {
+          "left_character_encoded": 5121,
+          "right_character_encoded": 21504,
+          "left_character": [
+            1,
+            0,
+            0,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        },
+        {
+          "left_character_encoded": 6145,
+          "right_character_encoded": 22528,
+          "left_character": [
+            1,
+            0,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3760
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 42
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 54
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        },
+        {
+          "dimension": [
+            84,
+            84
+          ],
+          "multiplicity": 6
+        },
+        {
+          "dimension": [
+            84,
+            144
+          ],
+          "multiplicity": 18
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "w_encoded": 576,
+      "normalizer_orbit_multiplicity": 3,
+      "maximum_paired_common_kernel_sum": 576,
+      "maximum_common_kernel_rectangle_entries": 82944,
+      "maximum_common_kernel_rectangle_float32_bytes": 331776,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 5248,
+          "right_character_encoded": 5257,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6272,
+          "right_character_encoded": 6281,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 7296,
+          "right_character_encoded": 7305,
+          "left_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 5312,
+          "right_character_encoded": 5321,
+          "left_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 6345,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 5248,
+          "right_character_encoded": 5257,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6272,
+          "right_character_encoded": 6281,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 7296,
+          "right_character_encoded": 7305,
+          "left_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 5312,
+          "right_character_encoded": 5321,
+          "left_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 6345,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3820
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 48
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 144
+        },
+        {
+          "dimension": [
+            84,
+            144
+          ],
+          "multiplicity": 24
+        },
+        {
+          "dimension": [
+            144,
+            144
+          ],
+          "multiplicity": 24
+        },
+        {
+          "dimension": [
+            288,
+            288
+          ],
+          "multiplicity": 36
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "w_encoded": 4672,
+      "normalizer_orbit_multiplicity": 3,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 0,
+      "maximum_common_kernel_rectangle_float32_bytes": 0,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 1152,
+          "right_character_encoded": 5257,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2176,
+          "right_character_encoded": 6281,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3200,
+          "right_character_encoded": 7305,
+          "left_character": [
+            0,
+            0,
+            2,
+            6,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 1216,
+          "right_character_encoded": 5321,
+          "left_character": [
+            0,
+            0,
+            3,
+            2,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2240,
+          "right_character_encoded": 6345,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 1152,
+          "right_character_encoded": 5257,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2176,
+          "right_character_encoded": 6281,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3200,
+          "right_character_encoded": 7305,
+          "left_character": [
+            0,
+            0,
+            2,
+            6,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 1216,
+          "right_character_encoded": 5321,
+          "left_character": [
+            0,
+            0,
+            3,
+            2,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2240,
+          "right_character_encoded": 6345,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3736
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        0,
+        1,
+        1,
+        4
+      ],
+      "w_encoded": 16960,
+      "normalizer_orbit_multiplicity": 6,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 12096,
+      "maximum_common_kernel_rectangle_float32_bytes": 48384,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 5248,
+          "right_character_encoded": 21641,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6272,
+          "right_character_encoded": 22665,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 7296,
+          "right_character_encoded": 23689,
+          "left_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 5312,
+          "right_character_encoded": 21705,
+          "left_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 22729,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 5184,
+          "right_character_encoded": 21577,
+          "left_character": [
+            0,
+            0,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        },
+        {
+          "left_character_encoded": 6208,
+          "right_character_encoded": 22601,
+          "left_character": [
+            0,
+            0,
+            1,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        },
+        {
+          "left_character_encoded": 7232,
+          "right_character_encoded": 23625,
+          "left_character": [
+            0,
+            0,
+            1,
+            6,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        },
+        {
+          "left_character_encoded": 5129,
+          "right_character_encoded": 21504,
+          "left_character": [
+            1,
+            1,
+            0,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        },
+        {
+          "left_character_encoded": 6153,
+          "right_character_encoded": 22528,
+          "left_character": [
+            1,
+            1,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3760
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 48
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 48
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        },
+        {
+          "dimension": [
+            84,
+            144
+          ],
+          "multiplicity": 24
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "w_encoded": 1097,
+      "normalizer_orbit_multiplicity": 24,
+      "maximum_paired_common_kernel_sum": 576,
+      "maximum_common_kernel_rectangle_entries": 82944,
+      "maximum_common_kernel_rectangle_float32_bytes": 331776,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 6272,
+          "right_character_encoded": 7369,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 7305,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6400,
+          "right_character_encoded": 7497,
+          "left_character": [
+            0,
+            0,
+            4,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            5,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6464,
+          "right_character_encoded": 7433,
+          "left_character": [
+            0,
+            0,
+            5,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            4,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6528,
+          "right_character_encoded": 7625,
+          "left_character": [
+            0,
+            0,
+            6,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            7,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 6272,
+          "right_character_encoded": 7369,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 7305,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6400,
+          "right_character_encoded": 7497,
+          "left_character": [
+            0,
+            0,
+            4,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            5,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6464,
+          "right_character_encoded": 7433,
+          "left_character": [
+            0,
+            0,
+            5,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            4,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6528,
+          "right_character_encoded": 7625,
+          "left_character": [
+            0,
+            0,
+            6,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            7,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3820
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 42
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 42
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 108
+        },
+        {
+          "dimension": [
+            84,
+            84
+          ],
+          "multiplicity": 6
+        },
+        {
+          "dimension": [
+            84,
+            288
+          ],
+          "multiplicity": 18
+        },
+        {
+          "dimension": [
+            144,
+            144
+          ],
+          "multiplicity": 6
+        },
+        {
+          "dimension": [
+            144,
+            288
+          ],
+          "multiplicity": 18
+        },
+        {
+          "dimension": [
+            288,
+            288
+          ],
+          "multiplicity": 36
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "w_encoded": 5193,
+      "normalizer_orbit_multiplicity": 24,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 7056,
+      "maximum_common_kernel_rectangle_float32_bytes": 28224,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 128,
+          "right_character_encoded": 5321,
+          "left_character": [
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2176,
+          "right_character_encoded": 7369,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3200,
+          "right_character_encoded": 6345,
+          "left_character": [
+            0,
+            0,
+            2,
+            6,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 192,
+          "right_character_encoded": 5257,
+          "left_character": [
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2240,
+          "right_character_encoded": 7305,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 18432,
+          "right_character_encoded": 23625,
+          "left_character": [
+            0,
+            0,
+            0,
+            4,
+            4
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 19456,
+          "right_character_encoded": 22601,
+          "left_character": [
+            0,
+            0,
+            0,
+            6,
+            4
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 18505,
+          "right_character_encoded": 23552,
+          "left_character": [
+            1,
+            1,
+            1,
+            4,
+            4
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 19529,
+          "right_character_encoded": 22528,
+          "left_character": [
+            1,
+            1,
+            1,
+            6,
+            4
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 128,
+          "right_character_encoded": 5321,
+          "left_character": [
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3740
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 64
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        },
+        {
+          "dimension": [
+            84,
+            84
+          ],
+          "multiplicity": 4
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "w_encoded": 17481,
+      "normalizer_orbit_multiplicity": 48,
+      "maximum_paired_common_kernel_sum": 372,
+      "maximum_common_kernel_rectangle_entries": 24192,
+      "maximum_common_kernel_rectangle_float32_bytes": 96768,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 5257,
+          "right_character_encoded": 20672,
+          "left_character": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5321,
+          "right_character_encoded": 20608,
+          "left_character": [
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5385,
+          "right_character_encoded": 20800,
+          "left_character": [
+            1,
+            1,
+            4,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            5,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5449,
+          "right_character_encoded": 20736,
+          "left_character": [
+            1,
+            1,
+            5,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            4,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5513,
+          "right_character_encoded": 20928,
+          "left_character": [
+            1,
+            1,
+            6,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            7,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 5257,
+          "right_character_encoded": 20672,
+          "left_character": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5321,
+          "right_character_encoded": 20608,
+          "left_character": [
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5385,
+          "right_character_encoded": 20800,
+          "left_character": [
+            1,
+            1,
+            4,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            5,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5449,
+          "right_character_encoded": 20736,
+          "left_character": [
+            1,
+            1,
+            5,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            4,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5513,
+          "right_character_encoded": 20928,
+          "left_character": [
+            1,
+            1,
+            6,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            7,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3758
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 46
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 198
+        },
+        {
+          "dimension": [
+            84,
+            84
+          ],
+          "multiplicity": 4
+        },
+        {
+          "dimension": [
+            84,
+            288
+          ],
+          "multiplicity": 18
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "w_encoded": 1096,
+      "normalizer_orbit_multiplicity": 72,
+      "maximum_paired_common_kernel_sum": 576,
+      "maximum_common_kernel_rectangle_entries": 82944,
+      "maximum_common_kernel_rectangle_float32_bytes": 331776,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 6146,
+          "right_character_encoded": 7242,
+          "left_character": [
+            2,
+            0,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            2,
+            1,
+            1,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6218,
+          "right_character_encoded": 7170,
+          "left_character": [
+            2,
+            1,
+            1,
+            4,
+            1
+          ],
+          "right_character": [
+            2,
+            0,
+            0,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6147,
+          "right_character_encoded": 7243,
+          "left_character": [
+            3,
+            0,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            3,
+            1,
+            1,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6219,
+          "right_character_encoded": 7171,
+          "left_character": [
+            3,
+            1,
+            1,
+            4,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            0,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6148,
+          "right_character_encoded": 7244,
+          "left_character": [
+            4,
+            0,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            4,
+            1,
+            1,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 6146,
+          "right_character_encoded": 7242,
+          "left_character": [
+            2,
+            0,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            2,
+            1,
+            1,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6218,
+          "right_character_encoded": 7170,
+          "left_character": [
+            2,
+            1,
+            1,
+            4,
+            1
+          ],
+          "right_character": [
+            2,
+            0,
+            0,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6147,
+          "right_character_encoded": 7243,
+          "left_character": [
+            3,
+            0,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            3,
+            1,
+            1,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6219,
+          "right_character_encoded": 7171,
+          "left_character": [
+            3,
+            1,
+            1,
+            4,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            0,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6148,
+          "right_character_encoded": 7244,
+          "left_character": [
+            4,
+            0,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            4,
+            1,
+            1,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3792
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 62
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 30
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 156
+        },
+        {
+          "dimension": [
+            84,
+            144
+          ],
+          "multiplicity": 4
+        },
+        {
+          "dimension": [
+            84,
+            288
+          ],
+          "multiplicity": 6
+        },
+        {
+          "dimension": [
+            144,
+            144
+          ],
+          "multiplicity": 4
+        },
+        {
+          "dimension": [
+            144,
+            288
+          ],
+          "multiplicity": 30
+        },
+        {
+          "dimension": [
+            288,
+            288
+          ],
+          "multiplicity": 12
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "w_encoded": 5192,
+      "normalizer_orbit_multiplicity": 72,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 0,
+      "maximum_common_kernel_rectangle_float32_bytes": 0,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 136,
+          "right_character_encoded": 5312,
+          "left_character": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2184,
+          "right_character_encoded": 7360,
+          "left_character": [
+            0,
+            1,
+            2,
+            4,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3208,
+          "right_character_encoded": 6336,
+          "left_character": [
+            0,
+            1,
+            2,
+            6,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 200,
+          "right_character_encoded": 5248,
+          "left_character": [
+            0,
+            1,
+            3,
+            0,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2248,
+          "right_character_encoded": 7296,
+          "left_character": [
+            0,
+            1,
+            3,
+            4,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 136,
+          "right_character_encoded": 5312,
+          "left_character": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2184,
+          "right_character_encoded": 7360,
+          "left_character": [
+            0,
+            1,
+            2,
+            4,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3208,
+          "right_character_encoded": 6336,
+          "left_character": [
+            0,
+            1,
+            2,
+            6,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 200,
+          "right_character_encoded": 5248,
+          "left_character": [
+            0,
+            1,
+            3,
+            0,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2248,
+          "right_character_encoded": 7296,
+          "left_character": [
+            0,
+            1,
+            3,
+            4,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3736
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        1,
+        1,
+        2,
+        4
+      ],
+      "w_encoded": 17480,
+      "normalizer_orbit_multiplicity": 144,
+      "maximum_paired_common_kernel_sum": 372,
+      "maximum_common_kernel_rectangle_entries": 24192,
+      "maximum_common_kernel_rectangle_float32_bytes": 96768,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 5194,
+          "right_character_encoded": 20482,
+          "left_character": [
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            2,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5195,
+          "right_character_encoded": 20483,
+          "left_character": [
+            3,
+            1,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5196,
+          "right_character_encoded": 20484,
+          "left_character": [
+            4,
+            1,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            4,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5197,
+          "right_character_encoded": 20485,
+          "left_character": [
+            5,
+            1,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            5,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5198,
+          "right_character_encoded": 20486,
+          "left_character": [
+            6,
+            1,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            6,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 5194,
+          "right_character_encoded": 20482,
+          "left_character": [
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            2,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5195,
+          "right_character_encoded": 20483,
+          "left_character": [
+            3,
+            1,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            3,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5196,
+          "right_character_encoded": 20484,
+          "left_character": [
+            4,
+            1,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            4,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5197,
+          "right_character_encoded": 20485,
+          "left_character": [
+            5,
+            1,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            5,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5198,
+          "right_character_encoded": 20486,
+          "left_character": [
+            6,
+            1,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            6,
+            0,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3746
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 62
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 68
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 210
+        },
+        {
+          "dimension": [
+            84,
+            144
+          ],
+          "multiplicity": 4
+        },
+        {
+          "dimension": [
+            84,
+            288
+          ],
+          "multiplicity": 6
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "w_encoded": 1161,
+      "normalizer_orbit_multiplicity": 216,
+      "maximum_paired_common_kernel_sum": 576,
+      "maximum_common_kernel_rectangle_entries": 82944,
+      "maximum_common_kernel_rectangle_float32_bytes": 331776,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 6400,
+          "right_character_encoded": 7561,
+          "left_character": [
+            0,
+            0,
+            4,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            6,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6464,
+          "right_character_encoded": 7625,
+          "left_character": [
+            0,
+            0,
+            5,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            7,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6528,
+          "right_character_encoded": 7433,
+          "left_character": [
+            0,
+            0,
+            6,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            4,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6592,
+          "right_character_encoded": 7497,
+          "left_character": [
+            0,
+            0,
+            7,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            5,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4304,
+          "right_character_encoded": 5209,
+          "left_character": [
+            0,
+            2,
+            3,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            3,
+            1,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 6400,
+          "right_character_encoded": 7561,
+          "left_character": [
+            0,
+            0,
+            4,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            6,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6464,
+          "right_character_encoded": 7625,
+          "left_character": [
+            0,
+            0,
+            5,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            7,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6528,
+          "right_character_encoded": 7433,
+          "left_character": [
+            0,
+            0,
+            6,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            4,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6592,
+          "right_character_encoded": 7497,
+          "left_character": [
+            0,
+            0,
+            7,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            5,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4304,
+          "right_character_encoded": 5209,
+          "left_character": [
+            0,
+            2,
+            3,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            3,
+            1,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3782
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 56
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 52
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 160
+        },
+        {
+          "dimension": [
+            84,
+            84
+          ],
+          "multiplicity": 3
+        },
+        {
+          "dimension": [
+            84,
+            144
+          ],
+          "multiplicity": 2
+        },
+        {
+          "dimension": [
+            84,
+            288
+          ],
+          "multiplicity": 8
+        },
+        {
+          "dimension": [
+            144,
+            144
+          ],
+          "multiplicity": 5
+        },
+        {
+          "dimension": [
+            144,
+            288
+          ],
+          "multiplicity": 8
+        },
+        {
+          "dimension": [
+            288,
+            288
+          ],
+          "multiplicity": 20
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "w_encoded": 5257,
+      "normalizer_orbit_multiplicity": 216,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 7056,
+      "maximum_common_kernel_rectangle_float32_bytes": 28224,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 0,
+          "right_character_encoded": 5257,
+          "left_character": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2048,
+          "right_character_encoded": 7305,
+          "left_character": [
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3072,
+          "right_character_encoded": 6281,
+          "left_character": [
+            0,
+            0,
+            0,
+            6,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 64,
+          "right_character_encoded": 5321,
+          "left_character": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2112,
+          "right_character_encoded": 7369,
+          "left_character": [
+            0,
+            0,
+            1,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            3,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 16576,
+          "right_character_encoded": 21577,
+          "left_character": [
+            0,
+            0,
+            3,
+            0,
+            4
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 17481,
+          "right_character_encoded": 20672,
+          "left_character": [
+            1,
+            1,
+            1,
+            2,
+            4
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 84,
+          "right_common_kernel_dimension": 84,
+          "sum": 168,
+          "product": 7056
+        },
+        {
+          "left_character_encoded": 0,
+          "right_character_encoded": 5257,
+          "left_character": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2048,
+          "right_character_encoded": 7305,
+          "left_character": [
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3072,
+          "right_character_encoded": 6281,
+          "left_character": [
+            0,
+            0,
+            0,
+            6,
+            0
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3738
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 68
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        },
+        {
+          "dimension": [
+            84,
+            84
+          ],
+          "multiplicity": 2
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "w_encoded": 17545,
+      "normalizer_orbit_multiplicity": 432,
+      "maximum_paired_common_kernel_sum": 372,
+      "maximum_common_kernel_rectangle_entries": 24192,
+      "maximum_common_kernel_rectangle_float32_bytes": 96768,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 23625,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 7360,
+          "right_character_encoded": 22601,
+          "left_character": [
+            0,
+            0,
+            3,
+            6,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 6281,
+          "right_character_encoded": 23552,
+          "left_character": [
+            1,
+            1,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 7305,
+          "right_character_encoded": 22528,
+          "left_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5385,
+          "right_character_encoded": 20864,
+          "left_character": [
+            1,
+            1,
+            4,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            6,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 23625,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 7360,
+          "right_character_encoded": 22601,
+          "left_character": [
+            0,
+            0,
+            3,
+            6,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 6281,
+          "right_character_encoded": 23552,
+          "left_character": [
+            1,
+            1,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 7305,
+          "right_character_encoded": 22528,
+          "left_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5385,
+          "right_character_encoded": 20864,
+          "left_character": [
+            1,
+            1,
+            4,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            6,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3748
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 58
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 70
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 208
+        },
+        {
+          "dimension": [
+            84,
+            84
+          ],
+          "multiplicity": 2
+        },
+        {
+          "dimension": [
+            84,
+            144
+          ],
+          "multiplicity": 2
+        },
+        {
+          "dimension": [
+            84,
+            288
+          ],
+          "multiplicity": 8
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "w_encoded": 1160,
+      "normalizer_orbit_multiplicity": 216,
+      "maximum_paired_common_kernel_sum": 576,
+      "maximum_common_kernel_rectangle_entries": 82944,
+      "maximum_common_kernel_rectangle_float32_bytes": 331776,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 4240,
+          "right_character_encoded": 5144,
+          "left_character": [
+            0,
+            2,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            3,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4248,
+          "right_character_encoded": 5136,
+          "left_character": [
+            0,
+            3,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            2,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4256,
+          "right_character_encoded": 5160,
+          "left_character": [
+            0,
+            4,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            5,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4264,
+          "right_character_encoded": 5152,
+          "left_character": [
+            0,
+            5,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            4,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4272,
+          "right_character_encoded": 5176,
+          "left_character": [
+            0,
+            6,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            7,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 4240,
+          "right_character_encoded": 5144,
+          "left_character": [
+            0,
+            2,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            3,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4248,
+          "right_character_encoded": 5136,
+          "left_character": [
+            0,
+            3,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            2,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4256,
+          "right_character_encoded": 5160,
+          "left_character": [
+            0,
+            4,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            5,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4264,
+          "right_character_encoded": 5152,
+          "left_character": [
+            0,
+            5,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            4,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4272,
+          "right_character_encoded": 5176,
+          "left_character": [
+            0,
+            6,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            7,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3772
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 68
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 44
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 176
+        },
+        {
+          "dimension": [
+            84,
+            144
+          ],
+          "multiplicity": 4
+        },
+        {
+          "dimension": [
+            144,
+            144
+          ],
+          "multiplicity": 4
+        },
+        {
+          "dimension": [
+            144,
+            288
+          ],
+          "multiplicity": 16
+        },
+        {
+          "dimension": [
+            288,
+            288
+          ],
+          "multiplicity": 12
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "w_encoded": 5256,
+      "normalizer_orbit_multiplicity": 216,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 0,
+      "maximum_common_kernel_rectangle_float32_bytes": 0,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 8,
+          "right_character_encoded": 5248,
+          "left_character": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2056,
+          "right_character_encoded": 7296,
+          "left_character": [
+            0,
+            1,
+            0,
+            4,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3080,
+          "right_character_encoded": 6272,
+          "left_character": [
+            0,
+            1,
+            0,
+            6,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 72,
+          "right_character_encoded": 5312,
+          "left_character": [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2120,
+          "right_character_encoded": 7360,
+          "left_character": [
+            0,
+            1,
+            1,
+            4,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 8,
+          "right_character_encoded": 5248,
+          "left_character": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2056,
+          "right_character_encoded": 7296,
+          "left_character": [
+            0,
+            1,
+            0,
+            4,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3080,
+          "right_character_encoded": 6272,
+          "left_character": [
+            0,
+            1,
+            0,
+            6,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 72,
+          "right_character_encoded": 5312,
+          "left_character": [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2120,
+          "right_character_encoded": 7360,
+          "left_character": [
+            0,
+            1,
+            1,
+            4,
+            0
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3736
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        1,
+        2,
+        2,
+        4
+      ],
+      "w_encoded": 17544,
+      "normalizer_orbit_multiplicity": 432,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 12096,
+      "maximum_common_kernel_rectangle_float32_bytes": 48384,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 5248,
+          "right_character_encoded": 20488,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            1,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6272,
+          "right_character_encoded": 23560,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            0,
+            1,
+            0,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 7296,
+          "right_character_encoded": 22536,
+          "left_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "right_character": [
+            0,
+            1,
+            0,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 5312,
+          "right_character_encoded": 20552,
+          "left_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            1,
+            1,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 23624,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            0,
+            1,
+            1,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 5128,
+          "right_character_encoded": 20608,
+          "left_character": [
+            0,
+            1,
+            0,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        },
+        {
+          "left_character_encoded": 5192,
+          "right_character_encoded": 20672,
+          "left_character": [
+            0,
+            1,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        },
+        {
+          "left_character_encoded": 4232,
+          "right_character_encoded": 21504,
+          "left_character": [
+            0,
+            1,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            0,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        },
+        {
+          "left_character_encoded": 4289,
+          "right_character_encoded": 21577,
+          "left_character": [
+            1,
+            0,
+            3,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 144,
+          "right_common_kernel_dimension": 84,
+          "sum": 228,
+          "product": 12096
+        },
+        {
+          "left_character_encoded": 5248,
+          "right_character_encoded": 20488,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            1,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3740
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 68
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 68
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        },
+        {
+          "dimension": [
+            84,
+            144
+          ],
+          "multiplicity": 4
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        2,
+        2,
+        2,
+        0
+      ],
+      "w_encoded": 1169,
+      "normalizer_orbit_multiplicity": 864,
+      "maximum_paired_common_kernel_sum": 576,
+      "maximum_common_kernel_rectangle_entries": 82944,
+      "maximum_common_kernel_rectangle_float32_bytes": 331776,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 7249,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            2,
+            1,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6168,
+          "right_character_encoded": 7305,
+          "left_character": [
+            0,
+            3,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4376,
+          "right_character_encoded": 5513,
+          "left_character": [
+            0,
+            3,
+            4,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            6,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4440,
+          "right_character_encoded": 5577,
+          "left_character": [
+            0,
+            3,
+            5,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            7,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4504,
+          "right_character_encoded": 5385,
+          "left_character": [
+            0,
+            3,
+            6,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            4,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 7249,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            2,
+            1,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 6168,
+          "right_character_encoded": 7305,
+          "left_character": [
+            0,
+            3,
+            0,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            2,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4376,
+          "right_character_encoded": 5513,
+          "left_character": [
+            0,
+            3,
+            4,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            6,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4440,
+          "right_character_encoded": 5577,
+          "left_character": [
+            0,
+            3,
+            5,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            7,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4504,
+          "right_character_encoded": 5385,
+          "left_character": [
+            0,
+            3,
+            6,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            4,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3760
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 69
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 63
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 180
+        },
+        {
+          "dimension": [
+            84,
+            288
+          ],
+          "multiplicity": 3
+        },
+        {
+          "dimension": [
+            144,
+            288
+          ],
+          "multiplicity": 9
+        },
+        {
+          "dimension": [
+            288,
+            288
+          ],
+          "multiplicity": 12
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "w_encoded": 5265,
+      "normalizer_orbit_multiplicity": 864,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 0,
+      "maximum_common_kernel_rectangle_float32_bytes": 0,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 192,
+          "right_character_encoded": 5201,
+          "left_character": [
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "right_character": [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2240,
+          "right_character_encoded": 7249,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            2,
+            1,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3264,
+          "right_character_encoded": 6225,
+          "left_character": [
+            0,
+            0,
+            3,
+            6,
+            0
+          ],
+          "right_character": [
+            1,
+            2,
+            1,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 200,
+          "right_character_encoded": 5209,
+          "left_character": [
+            0,
+            1,
+            3,
+            0,
+            0
+          ],
+          "right_character": [
+            1,
+            3,
+            1,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2248,
+          "right_character_encoded": 7257,
+          "left_character": [
+            0,
+            1,
+            3,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            3,
+            1,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 192,
+          "right_character_encoded": 5201,
+          "left_character": [
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          "right_character": [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2240,
+          "right_character_encoded": 7249,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            2,
+            1,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 3264,
+          "right_character_encoded": 6225,
+          "left_character": [
+            0,
+            0,
+            3,
+            6,
+            0
+          ],
+          "right_character": [
+            1,
+            2,
+            1,
+            4,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 200,
+          "right_character_encoded": 5209,
+          "left_character": [
+            0,
+            1,
+            3,
+            0,
+            0
+          ],
+          "right_character": [
+            1,
+            3,
+            1,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 2248,
+          "right_character_encoded": 7257,
+          "left_character": [
+            0,
+            1,
+            3,
+            4,
+            0
+          ],
+          "right_character": [
+            1,
+            3,
+            1,
+            6,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3736
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        }
+      ]
+    },
+    {
+      "w": [
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "w_encoded": 17553,
+      "normalizer_orbit_multiplicity": 1728,
+      "maximum_paired_common_kernel_sum": 372,
+      "maximum_common_kernel_rectangle_entries": 24192,
+      "maximum_common_kernel_rectangle_float32_bytes": 96768,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 4312,
+          "right_character_encoded": 21577,
+          "left_character": [
+            0,
+            3,
+            3,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5257,
+          "right_character_encoded": 20504,
+          "left_character": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            3,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5201,
+          "right_character_encoded": 20672,
+          "left_character": [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5248,
+          "right_character_encoded": 20497,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            1,
+            2,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6272,
+          "right_character_encoded": 23569,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            2,
+            0,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 4312,
+          "right_character_encoded": 21577,
+          "left_character": [
+            0,
+            3,
+            3,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            1,
+            1,
+            2,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5257,
+          "right_character_encoded": 20504,
+          "left_character": [
+            1,
+            1,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            3,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5201,
+          "right_character_encoded": 20672,
+          "left_character": [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            3,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 84,
+          "sum": 372,
+          "product": 24192
+        },
+        {
+          "left_character_encoded": 5248,
+          "right_character_encoded": 20497,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            1,
+            2,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6272,
+          "right_character_encoded": 23569,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            1,
+            2,
+            0,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3739
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 69
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 213
+        },
+        {
+          "dimension": [
+            84,
+            288
+          ],
+          "multiplicity": 3
+        }
+      ]
+    },
+    {
+      "w": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "w_encoded": 1170,
+      "normalizer_orbit_multiplicity": 648,
+      "maximum_paired_common_kernel_sum": 576,
+      "maximum_common_kernel_rectangle_entries": 82944,
+      "maximum_common_kernel_rectangle_float32_bytes": 331776,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 4240,
+          "right_character_encoded": 5122,
+          "left_character": [
+            0,
+            2,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            2,
+            0,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4312,
+          "right_character_encoded": 5194,
+          "left_character": [
+            0,
+            3,
+            3,
+            0,
+            1
+          ],
+          "right_character": [
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4226,
+          "right_character_encoded": 5136,
+          "left_character": [
+            2,
+            0,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            2,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4114,
+          "right_character_encoded": 5248,
+          "left_character": [
+            2,
+            2,
+            0,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4291,
+          "right_character_encoded": 5201,
+          "left_character": [
+            3,
+            0,
+            3,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 4240,
+          "right_character_encoded": 5122,
+          "left_character": [
+            0,
+            2,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            2,
+            0,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4312,
+          "right_character_encoded": 5194,
+          "left_character": [
+            0,
+            3,
+            3,
+            0,
+            1
+          ],
+          "right_character": [
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4226,
+          "right_character_encoded": 5136,
+          "left_character": [
+            2,
+            0,
+            2,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            2,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4114,
+          "right_character_encoded": 5248,
+          "left_character": [
+            2,
+            2,
+            0,
+            0,
+            1
+          ],
+          "right_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        },
+        {
+          "left_character_encoded": 4291,
+          "right_character_encoded": 5201,
+          "left_character": [
+            3,
+            0,
+            3,
+            0,
+            1
+          ],
+          "right_character": [
+            1,
+            2,
+            1,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 288,
+          "sum": 576,
+          "product": 82944
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3742
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 204
+        },
+        {
+          "dimension": [
+            288,
+            288
+          ],
+          "multiplicity": 6
+        }
+      ]
+    },
+    {
+      "w": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "w_encoded": 5266,
+      "normalizer_orbit_multiplicity": 648,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 0,
+      "maximum_common_kernel_rectangle_float32_bytes": 0,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 1152,
+          "right_character_encoded": 4114,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            0
+          ],
+          "right_character": [
+            2,
+            2,
+            0,
+            0,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 1160,
+          "right_character_encoded": 4122,
+          "left_character": [
+            0,
+            1,
+            2,
+            2,
+            0
+          ],
+          "right_character": [
+            2,
+            3,
+            0,
+            0,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 1040,
+          "right_character_encoded": 4226,
+          "left_character": [
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          "right_character": [
+            2,
+            0,
+            2,
+            0,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 1104,
+          "right_character_encoded": 4290,
+          "left_character": [
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "right_character": [
+            2,
+            0,
+            3,
+            0,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 144,
+          "right_character_encoded": 5122,
+          "left_character": [
+            0,
+            2,
+            2,
+            0,
+            0
+          ],
+          "right_character": [
+            2,
+            0,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 1152,
+          "right_character_encoded": 4114,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            0
+          ],
+          "right_character": [
+            2,
+            2,
+            0,
+            0,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 1160,
+          "right_character_encoded": 4122,
+          "left_character": [
+            0,
+            1,
+            2,
+            2,
+            0
+          ],
+          "right_character": [
+            2,
+            3,
+            0,
+            0,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 1040,
+          "right_character_encoded": 4226,
+          "left_character": [
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          "right_character": [
+            2,
+            0,
+            2,
+            0,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 1104,
+          "right_character_encoded": 4290,
+          "left_character": [
+            0,
+            2,
+            1,
+            2,
+            0
+          ],
+          "right_character": [
+            2,
+            0,
+            3,
+            0,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 144,
+          "right_character_encoded": 5122,
+          "left_character": [
+            0,
+            2,
+            2,
+            0,
+            0
+          ],
+          "right_character": [
+            2,
+            0,
+            0,
+            2,
+            1
+          ],
+          "left_common_kernel_dimension": 0,
+          "right_common_kernel_dimension": 288,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3736
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        }
+      ]
+    },
+    {
+      "w": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "w_encoded": 17554,
+      "normalizer_orbit_multiplicity": 1296,
+      "maximum_paired_common_kernel_sum": 288,
+      "maximum_common_kernel_rectangle_entries": 0,
+      "maximum_common_kernel_rectangle_float32_bytes": 0,
+      "top_pair_by_sum": [
+        {
+          "left_character_encoded": 5248,
+          "right_character_encoded": 20498,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            2,
+            2,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6272,
+          "right_character_encoded": 23570,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            2,
+            2,
+            0,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 7296,
+          "right_character_encoded": 22546,
+          "left_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "right_character": [
+            2,
+            2,
+            0,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 5312,
+          "right_character_encoded": 20562,
+          "left_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "right_character": [
+            2,
+            2,
+            1,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 23634,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            2,
+            2,
+            1,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "top_pair_by_product": [
+        {
+          "left_character_encoded": 5248,
+          "right_character_encoded": 20498,
+          "left_character": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "right_character": [
+            2,
+            2,
+            0,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6272,
+          "right_character_encoded": 23570,
+          "left_character": [
+            0,
+            0,
+            2,
+            4,
+            1
+          ],
+          "right_character": [
+            2,
+            2,
+            0,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 7296,
+          "right_character_encoded": 22546,
+          "left_character": [
+            0,
+            0,
+            2,
+            6,
+            1
+          ],
+          "right_character": [
+            2,
+            2,
+            0,
+            4,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 5312,
+          "right_character_encoded": 20562,
+          "left_character": [
+            0,
+            0,
+            3,
+            2,
+            1
+          ],
+          "right_character": [
+            2,
+            2,
+            1,
+            0,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        },
+        {
+          "left_character_encoded": 6336,
+          "right_character_encoded": 23634,
+          "left_character": [
+            0,
+            0,
+            3,
+            4,
+            1
+          ],
+          "right_character": [
+            2,
+            2,
+            1,
+            6,
+            5
+          ],
+          "left_common_kernel_dimension": 288,
+          "right_common_kernel_dimension": 0,
+          "sum": 288,
+          "product": 0
+        }
+      ],
+      "pair_dimension_histogram": [
+        {
+          "dimension": [
+            0,
+            0
+          ],
+          "multiplicity": 3736
+        },
+        {
+          "dimension": [
+            0,
+            84
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            144
+          ],
+          "multiplicity": 72
+        },
+        {
+          "dimension": [
+            0,
+            288
+          ],
+          "multiplicity": 216
+        }
+      ]
+    }
+  ],
+  "scope": "K_common is the intersection of kernels over the whole old coefficient space, not the full kernel of any actual old coefficient. Pair dimensions and rectangle bytes refer only to these fixed common subspaces and do not certify rank, invertibility, first-order sufficiency, or physical factorization resource use.",
+  "elapsed_seconds": 0.2829657080001198,
+  "peak_resident_bytes": 28688384
+}
