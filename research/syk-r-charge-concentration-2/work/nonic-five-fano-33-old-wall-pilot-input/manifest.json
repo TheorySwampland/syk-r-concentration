@@ -1,0 +1,531 @@
+{
+  "schema": "nonic-five-fano-33-old-wall-preparation-v1",
+  "status": "complete literal source preparation; no physical matrix or rank",
+  "prime": 251,
+  "seed": 202610200332912251,
+  "sampling": "Python random.Random(202610200332912251).randrange(251), exactly once per full degree-nine support in increasing unsigned 33-bit mask order",
+  "python_version": "3.14.6",
+  "python_implementation": "CPython",
+  "coordinate_count": 29,
+  "ambient_dimension": 29,
+  "source_degree": 10,
+  "coefficient_degree": 9,
+  "target_degree": 19,
+  "coordinate_charges": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    128,
+    192,
+    256,
+    320,
+    384,
+    448,
+    512,
+    1024,
+    1536,
+    2048,
+    2560,
+    3072,
+    3584,
+    12288
+  ],
+  "original_coordinate_count": 33,
+  "original_source_degree": 12,
+  "original_coordinate_charges": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    128,
+    192,
+    256,
+    320,
+    384,
+    448,
+    512,
+    1024,
+    1536,
+    2048,
+    2560,
+    3072,
+    3584,
+    12288,
+    16384,
+    20480,
+    24576,
+    28672
+  ],
+  "original_quotient_character": [
+    1,
+    1,
+    2,
+    2,
+    1
+  ],
+  "full_source_character_pair": [
+    [
+      1,
+      1,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      3,
+      3
+    ]
+  ],
+  "source_old_character": [
+    1161,
+    1728,
+    13449,
+    14016
+  ],
+  "source_old_character_blocks": [
+    [
+      1,
+      1,
+      2,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      3,
+      0
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      3
+    ],
+    [
+      0,
+      0,
+      3,
+      3,
+      3
+    ]
+  ],
+  "complete_source_old_dimension": [
+    3304,
+    2871,
+    1744,
+    1518
+  ],
+  "reduced_source_old_dimension": [
+    3304,
+    2871,
+    1744,
+    1446
+  ],
+  "coefficient_old_character": [
+    0,
+    585,
+    12288,
+    12873
+  ],
+  "coefficient_old_character_blocks": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      3
+    ]
+  ],
+  "original_coefficient_space_dimension": 6664,
+  "original_coefficient_old_dimension": [
+    1960,
+    1896,
+    1506,
+    1302
+  ],
+  "coefficient_space_dimension": 4175,
+  "coefficient_old_dimension": [
+    1372,
+    1744,
+    294,
+    765
+  ],
+  "projected_coefficient_without_z_count": 3116,
+  "projected_coefficient_with_z_count": 1059,
+  "original_nonzero_coefficient_count": 6636,
+  "nonzero_coefficient_count": 4159,
+  "complete_source_dimension": 9437,
+  "source_dimension": 9365,
+  "common_source_dimension": 72,
+  "row_count": 9365,
+  "column_count": 9365,
+  "direct_pair_row_and_column_file": "source_mask",
+  "star_coordinate": 28,
+  "complete_star_row_count": 3262,
+  "star_row_count": 3190,
+  "star_column_count": 6175,
+  "residual_dimension_if_full_row_rank": 2985,
+  "incoming_dimension": 0,
+  "basis_order": "increasing unsigned support mask in every basis and coefficient file",
+  "index_base": 0,
+  "index_map_missing_sentinel": -1,
+  "index_map_scope": "complete/reduced/common twenty-nine-variable source bases",
+  "source_mask_semantics": "reduced 9365-element basis used for both direct pair axes",
+  "matrix_pairing": "Q(row,column)=top(row wedge C wedge column)",
+  "wall_symmetry": "symmetric",
+  "coefficient_projection": {
+    "parent_file": "full_coefficient_binary",
+    "child_file": "coefficient_binary",
+    "index_file": "projected_to_full_coefficient_index",
+    "mode": "literal record projection without changing coordinates, values, or signs",
+    "selection": "full 33-bit support mask is less than 2^29",
+    "full_rng_draw_count": 6664,
+    "projection_rng_draw_count": 0,
+    "no_resampling": true
+  },
+  "common_source_construction": {
+    "method": "explicit two pattern families in the frozen source note",
+    "full_block_source_degree": 9,
+    "full_block_character": [
+      0,
+      0,
+      3,
+      3
+    ],
+    "pattern_count": [
+      56,
+      16
+    ],
+    "source_count": 72,
+    "z_added": true,
+    "coefficient_support_pair_checks": 224352,
+    "disjoint_pair_count": 0
+  },
+  "rank_reconstruction": {
+    "partial_pair_basis": [
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "partial_pair_matrix": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "tensor_multiplicity": 4,
+    "original_wall_dimension": 37748,
+    "original_common_dimension": 288,
+    "original_kernel_dimension_formula": "288 + 4 * nullity(reduced 9365-square)",
+    "original_rank_formula": "4 * rank(reduced 9365-square)"
+  },
+  "selected_old_character_census": {
+    "key": [
+      0,
+      2,
+      2,
+      1
+    ],
+    "representative": [
+      1,
+      1,
+      2,
+      2,
+      1
+    ],
+    "representative_encoded": 5257,
+    "canonical_encoded": 5257,
+    "multiplicity": 216,
+    "old_common_kernel_dimension": [
+      0,
+      144,
+      0,
+      144
+    ],
+    "common_kernel_dimension": 288,
+    "wall_dimension": 37748,
+    "incoming_dimension": 0,
+    "cohomology_lower_bound_from_common_kernel": 288
+  },
+  "preparation_script_sha256": "de2dee680dfd47229d77c40aaf611e0f15eddbca1bc436e6196393149cf699b4",
+  "input_file": {
+    "nonic-five-fano-33-h2-kernel-census.json": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-h2-kernel-census.json",
+      "sha256": "50fee4de221fd29d50e24087d5c943488eeaa1bf0893ed20a42388ac411e5283",
+      "bytes": 169585,
+      "frozen_sha256": "50fee4de221fd29d50e24087d5c943488eeaa1bf0893ed20a42388ac411e5283"
+    }
+  },
+  "source_file": {
+    "nonic-five-fano-33-h2-kernel-census.py": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-h2-kernel-census.py",
+      "sha256": "2762cd4ffacf47743b48ca93087b697aa29a474523b6bfb45b8b5ae0c1f9c2df",
+      "bytes": 11912,
+      "frozen_sha256": "2762cd4ffacf47743b48ca93087b697aa29a474523b6bfb45b8b5ae0c1f9c2df"
+    },
+    "nonic-five-fano-33-old-wall-plan.md": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-plan.md",
+      "sha256": "b8be3e85b2a6e71dec2012477fc3a19dd118cfd3004b420e6cd52514f0885e8e",
+      "bytes": 9611,
+      "frozen_sha256": "b8be3e85b2a6e71dec2012477fc3a19dd118cfd3004b420e6cd52514f0885e8e"
+    },
+    "nonic-five-fano-33-old-wall-source-note.md": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-source-note.md",
+      "sha256": "3ab3e64be091d0a0158f490e7d6212b75adb09c93f30e3313753e76f08aa9a23",
+      "bytes": 10918,
+      "frozen_sha256": "3ab3e64be091d0a0158f490e7d6212b75adb09c93f30e3313753e76f08aa9a23"
+    },
+    "undecic-wall-stream.cpp": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-wall-stream.cpp",
+      "sha256": "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+      "bytes": 15015,
+      "frozen_sha256": "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f"
+    },
+    "undecic-wall-stream.py": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-wall-stream.py",
+      "sha256": "23d25b36994aa491286489ef4816e36b5969127443e2437d2f861217147d09a9",
+      "bytes": 13871,
+      "frozen_sha256": "23d25b36994aa491286489ef4816e36b5969127443e2437d2f861217147d09a9"
+    },
+    "undecic-star-prepare.py": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-star-prepare.py",
+      "sha256": "2519cad7ad4fb82ab46abe8dd525ae0de65a4fb74631eece8fd3087fc589ca07",
+      "bytes": 22360,
+      "frozen_sha256": "2519cad7ad4fb82ab46abe8dd525ae0de65a4fb74631eece8fd3087fc589ca07"
+    },
+    "undecic-wall-safe-rank-engine.cpp": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-wall-safe-rank-engine.cpp",
+      "sha256": "cf2e6bc64f2d9e558f5803a92867257c3a682835a33f4367c64179f05ce03bbe",
+      "bytes": 209,
+      "frozen_sha256": "cf2e6bc64f2d9e558f5803a92867257c3a682835a33f4367c64179f05ce03bbe"
+    },
+    "undecic-wall-safe-rank-engine.py": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-wall-safe-rank-engine.py",
+      "sha256": "6acf850a6c95fe477a3703702f41d8a380cbe84317355c46a4fb5239fa3bd564",
+      "bytes": 9390,
+      "frozen_sha256": "6acf850a6c95fe477a3703702f41d8a380cbe84317355c46a4fb5239fa3bd564"
+    },
+    "undecic-safe-backend.py": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-backend.py",
+      "sha256": "b512adfacac5dcf7634a460c52bcf5ad5fc51e3dfec32810a83d65045accb1e2",
+      "bytes": 20283,
+      "frozen_sha256": "b512adfacac5dcf7634a460c52bcf5ad5fc51e3dfec32810a83d65045accb1e2"
+    },
+    "undecic-pluq-safe-adapter.h": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pluq-safe-adapter.h",
+      "sha256": "b29bfe5d0261113433a92330e953b72b82e3f9c02a4d05e6e5df6b7a0789a565",
+      "bytes": 4991,
+      "frozen_sha256": "b29bfe5d0261113433a92330e953b72b82e3f9c02a4d05e6e5df6b7a0789a565"
+    },
+    "nonic-five-fano-33-old-wall-prepare.py": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-prepare.py",
+      "sha256": "de2dee680dfd47229d77c40aaf611e0f15eddbca1bc436e6196393149cf699b4",
+      "bytes": 25550,
+      "current_pilot_source": true
+    },
+    "nonic-five-fano-33-old-wall-run.py": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-run.py",
+      "sha256": "ac1e166b95e37325d00d6fc24a5c5d6a867b99ef3a5a75414a0d0f51b1eeebaf",
+      "bytes": 23670,
+      "current_pilot_source": true
+    },
+    "nonic-five-fano-33-old-wall-factor-check.py": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-factor-check.py",
+      "sha256": "9e6b57f725660c00f7802b2954f4f229dd8fa31a3c5052357f5b0645dc662015",
+      "bytes": 30318,
+      "current_pilot_source": true
+    }
+  },
+  "source_sha256": {
+    "nonic-five-fano-33-h2-kernel-census.py": "2762cd4ffacf47743b48ca93087b697aa29a474523b6bfb45b8b5ae0c1f9c2df",
+    "nonic-five-fano-33-old-wall-plan.md": "b8be3e85b2a6e71dec2012477fc3a19dd118cfd3004b420e6cd52514f0885e8e",
+    "nonic-five-fano-33-old-wall-source-note.md": "3ab3e64be091d0a0158f490e7d6212b75adb09c93f30e3313753e76f08aa9a23",
+    "undecic-wall-stream.cpp": "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+    "undecic-wall-stream.py": "23d25b36994aa491286489ef4816e36b5969127443e2437d2f861217147d09a9",
+    "undecic-star-prepare.py": "2519cad7ad4fb82ab46abe8dd525ae0de65a4fb74631eece8fd3087fc589ca07",
+    "undecic-wall-safe-rank-engine.cpp": "cf2e6bc64f2d9e558f5803a92867257c3a682835a33f4367c64179f05ce03bbe",
+    "undecic-wall-safe-rank-engine.py": "6acf850a6c95fe477a3703702f41d8a380cbe84317355c46a4fb5239fa3bd564",
+    "undecic-safe-backend.py": "b512adfacac5dcf7634a460c52bcf5ad5fc51e3dfec32810a83d65045accb1e2",
+    "undecic-pluq-safe-adapter.h": "b29bfe5d0261113433a92330e953b72b82e3f9c02a4d05e6e5df6b7a0789a565",
+    "nonic-five-fano-33-old-wall-prepare.py": "de2dee680dfd47229d77c40aaf611e0f15eddbca1bc436e6196393149cf699b4",
+    "nonic-five-fano-33-old-wall-run.py": "ac1e166b95e37325d00d6fc24a5c5d6a867b99ef3a5a75414a0d0f51b1eeebaf",
+    "nonic-five-fano-33-old-wall-factor-check.py": "9e6b57f725660c00f7802b2954f4f229dd8fa31a3c5052357f5b0645dc662015"
+  },
+  "file": {
+    "full_coefficient_binary": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-full-coefficient.bin",
+      "sha256": "92ce18736927bdde71837dbd692e069d7a8c9fc94c7548daf4b98dd42c3ca0d8",
+      "bytes": 66640,
+      "record_count": 6664,
+      "record_format": "<QH",
+      "record_bytes": 10
+    },
+    "coefficient_binary": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-coefficient.bin",
+      "sha256": "304a046eec8c2255d2f5a2eab8a1b059717fba754cafa7df7153905562e6fdaf",
+      "bytes": 41750,
+      "record_count": 4175,
+      "record_format": "<QH",
+      "record_bytes": 10
+    },
+    "projected_to_full_coefficient_index": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-projected-to-full-coefficient.u32",
+      "sha256": "c3634ce9db548d51ae948f93ca2e1a4ad83d7feef3bc5a19320053dfcd7f9e76",
+      "bytes": 16700,
+      "record_count": 4175,
+      "record_format": "<I",
+      "record_bytes": 4
+    },
+    "complete_source_mask": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-source-mask.bin",
+      "sha256": "7790d503214c530e0f1b9dc5960218f5652604153f1c11e400769ec4fa9377ef",
+      "bytes": 75496,
+      "record_count": 9437,
+      "record_format": "<Q",
+      "record_bytes": 8
+    },
+    "source_mask": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-reduced-mask.bin",
+      "sha256": "14db03c65fec9a611505af9d231e5d328ca6c133ed24b9be135a8823b6d599c1",
+      "bytes": 74920,
+      "record_count": 9365,
+      "record_format": "<Q",
+      "record_bytes": 8
+    },
+    "common_source_mask": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-common-mask.bin",
+      "sha256": "ebbe3b30088f7ee429d2a4e4911bd1e7e26dcf2bb1c15061f65ff2e90574e346",
+      "bytes": 576,
+      "record_count": 72,
+      "record_format": "<Q",
+      "record_bytes": 8
+    },
+    "complete_to_reduced_index": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-complete-to-reduced.i32",
+      "sha256": "2b054a186d7c867ac41909798f9bc709d95d5b74b4d627aba539a97cf3fcfad8",
+      "bytes": 37748,
+      "record_count": 9437,
+      "record_format": "<i",
+      "record_bytes": 4
+    },
+    "reduced_to_complete_index": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-reduced-to-complete.u32",
+      "sha256": "9e4f7ebc82aeed673872dee159e787cc710883ac9ddbcc0d7ea9316a49e829d8",
+      "bytes": 37460,
+      "record_count": 9365,
+      "record_format": "<I",
+      "record_bytes": 4
+    },
+    "complete_to_common_index": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-complete-to-common.i32",
+      "sha256": "4038a613ebc877691e7b37cfa27d888b263bf433dca5648ded2439c47fb414e6",
+      "bytes": 37748,
+      "record_count": 9437,
+      "record_format": "<i",
+      "record_bytes": 4
+    },
+    "common_to_complete_index": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-common-to-complete.u32",
+      "sha256": "7bde567f9256207c4c3c87b80a0b8b7f2cb2a9e6b0d8350826c1c05175718657",
+      "bytes": 288,
+      "record_count": 72,
+      "record_format": "<I",
+      "record_bytes": 4
+    }
+  },
+  "native_mode": "pair",
+  "generic_prepare_manifest_accepted_by_pair_mode": false,
+  "requires_dedicated_runner_manifest_validation": true,
+  "no_physical_matrix": true,
+  "no_rank_calculation": true,
+  "resource_limit": {
+    "cpu_seconds": 55,
+    "elapsed_gate_seconds": 58,
+    "resident_gate_bytes": 503316480,
+    "authorized_elapsed_seconds": 60,
+    "authorized_resident_bytes": 536870912
+  },
+  "elapsed_seconds": 0.12339433300076053,
+  "peak_resident_bytes": 31817728
+}

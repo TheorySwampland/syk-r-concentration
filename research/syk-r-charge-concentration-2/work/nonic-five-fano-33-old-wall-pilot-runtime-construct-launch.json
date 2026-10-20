@@ -1,0 +1,42 @@
+{
+  "stage": "construct",
+  "started_utc": "2026-10-20T12:23:03.123839+00:00",
+  "argv": [
+    "uv",
+    "run",
+    "--no-project",
+    "python",
+    "-B",
+    "research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-run.py",
+    "--stage",
+    "construct"
+  ],
+  "cwd": "/Users/Reiko/Project/Research/syk-r-concentration",
+  "plan": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-run-plan.json",
+    "bytes": 8828,
+    "sha256": "9eb8cadea47ac9adc175104f5da619c0eb8c26a6963ad1dba4d1a71bca2f812a"
+  },
+  "preparation": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-manifest.json",
+    "bytes": 16783,
+    "sha256": "b76a91a5c9b7f81e272e61c469d024f0986abf98b4821e4cf397bbe96289f0b1"
+  },
+  "predecessor": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-prepare-stage.json",
+    "bytes": 2132,
+    "sha256": "f98121cc56d2e60816cbe12e835e4de4799f42679684dd15bbc9e9caa85d8842"
+  },
+  "retirement": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/retire-122-131-eight-01.verified.json",
+    "bytes": 36281,
+    "sha256": "d62be13787f76f37f001f46e6b02dbcdee73fca90af79016acc7ad73ac1e439e"
+  },
+  "df_stdout": "Filesystem   1024-blocks      Used Available Capacity  Mounted on\n/dev/disk3s5   482797652 413042432  38875220    92%    /System/Volumes/Data\n",
+  "available_bytes": 39808225280,
+  "seconds_limit": 300,
+  "aggregate_rss_limit_bytes": 8589934592,
+  "single_array_limit_bytes": 3221225472,
+  "sole_heavy_launcher": true,
+  "no_retry": true
+}

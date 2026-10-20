@@ -1,0 +1,92 @@
+{
+  "member": {
+    "admission": {
+      "bytes": 11423,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-122-admission.json",
+      "sha256": "b2150544e9423d4f3f9e59b8896397abb498f58c2f9afb716d1da999645103a7"
+    },
+    "artifact": {
+      "accepted_certificate": {
+        "bytes": 19186,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-122-certificate.json",
+        "sha256": "04393a9b5a6dc13d9ea35c88eed584fe7237539ee1c65ca3ecf735f4cf5fbd19"
+      },
+      "accepted_identity": {
+        "bytes": 5105,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-122-S-factor-identity.json",
+        "sha256": "a61d4a2581c0e7bd27c27c52da95f3bf86f83de56500e090eaacd7ad9f58d74f"
+      },
+      "artifact": "122-S-factor",
+      "closed_case": "122",
+      "identity_field": {
+        "bytes": "factor_mapped_bytes",
+        "path": "factor_input",
+        "sha256": "factor_sha256"
+      },
+      "logical_alias": [
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-122-S-capture.factor.f32"
+      ],
+      "original": {
+        "bytes": 1043031616,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-122-S-capture.factor.f32",
+        "sha256": "8c289452a43923e5657b8975e1f198b1cfa5460a1f61042158392df561729a6f"
+      }
+    },
+    "compressed_object": {
+      "bytes": 376279247,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/retained-archive/object/8c289452a43923e5657b8975e1f198b1cfa5460a1f61042158392df561729a6f.zst",
+      "sha256": "01aea7cdd07f57ef248ec62a5ce3cef9ec8d0fc06261dea2c913d0204cf8b48f"
+    },
+    "copy_receipt": {
+      "bytes": 6418,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-122-s-factor-01.verified.json",
+      "sha256": "a0512f8680394418198071ea52d347f9edf7888aba011a748e73503e1bd57ce8"
+    },
+    "current_object_hash": {
+      "bytes": 376279247,
+      "sha256": "01aea7cdd07f57ef248ec62a5ce3cef9ec8d0fc06261dea2c913d0204cf8b48f"
+    },
+    "object_holder_check": {
+      "other_holder_count": 0,
+      "own_pid_ignored": 32979,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/retained-archive/object/8c289452a43923e5657b8975e1f198b1cfa5460a1f61042158392df561729a6f.zst"
+    },
+    "object_stat": {
+      "allocated_bytes": 392118272,
+      "bytes": 376279247,
+      "ctime_ns": 1792497803266553679,
+      "device": 16777232,
+      "inode": 169820690,
+      "mode": 384,
+      "mtime_ns": 1792497801821655875
+    },
+    "original_stat": {
+      "allocated_bytes": 1043034112,
+      "bytes": 1043031616,
+      "ctime_ns": 1792497101704266057,
+      "device": 16777232,
+      "inode": 169818350,
+      "mode": 420,
+      "mtime_ns": 1792497101704266057
+    },
+    "raw_holder_check": {
+      "other_holder_count": 0,
+      "own_pid_ignored": 32979,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-122-S-capture.factor.f32"
+    },
+    "raw_link_count_before": 1
+  },
+  "operation_id": "retire-122-131-eight-01",
+  "preflight_receipt": {
+    "bytes": 28931,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/retire-122-131-eight-01.preflight.json",
+    "sha256": "65366b8e08e6b30c234a99962bbfe058d065b1d13b9bdce4051567348c8e8ef0"
+  },
+  "root_go": {
+    "bytes": 8987,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-122-131-root-go.json",
+    "sha256": "4e211c96be16a6673669f2636ea7a6dbaec7eec960b4e92c9549074c2156fc14"
+  },
+  "schema_version": 2,
+  "status": "intent_to_unlink_exact_verified_raw_path"
+}

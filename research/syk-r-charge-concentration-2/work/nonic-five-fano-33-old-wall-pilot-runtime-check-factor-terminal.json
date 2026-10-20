@@ -1,0 +1,120 @@
+{
+  "stage": "check-factor",
+  "accepted": true,
+  "failure": null,
+  "exit_code": 0,
+  "elapsed_seconds": 8.790391666989308,
+  "peak_aggregate_rss_bytes": 573734912,
+  "sample_interval_seconds": 0.1,
+  "descendant_pid": [
+    33865,
+    33867,
+    33869,
+    33871,
+    33874,
+    33876,
+    33885,
+    33889,
+    33899,
+    33910,
+    33924,
+    33936,
+    33955,
+    33963,
+    33966,
+    33977,
+    33988,
+    33997,
+    33999,
+    34022,
+    34034,
+    34042,
+    34066,
+    34075,
+    34079,
+    34089,
+    34112,
+    34124,
+    34147
+  ],
+  "launch": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-runtime-check-factor-launch.json",
+    "bytes": 1843,
+    "sha256": "87e096222e70b2caf5a9edbfd2354b8918cd68fd4dbc54b9bc2f1afdf401837e"
+  },
+  "stdout": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-runtime-check-factor.stdout",
+    "bytes": 1353,
+    "sha256": "c00c443e8e933becce87394d2f86197318a60bf697e2e241597550ae302940b3"
+  },
+  "stderr": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-runtime-check-factor.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "completion": {
+    "schema": "nonic-five-fano-33-old-wall-stage-v1",
+    "status": "completed",
+    "stage": "check-factor",
+    "accepted": true,
+    "failure": null,
+    "launch": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-check-factor-launch.json",
+      "bytes": 3245,
+      "sha256": "e32e22a29ee4508452071922e9c02871a5aa0280897fc6a07eaf6c118d5b7fd7"
+    },
+    "run_plan": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-run-plan.json",
+      "bytes": 8828,
+      "sha256": "9eb8cadea47ac9adc175104f5da619c0eb8c26a6963ad1dba4d1a71bca2f812a"
+    },
+    "runtime": {
+      "returncode": 0,
+      "stop_reason": null,
+      "elapsed_seconds": 8.27882754104212,
+      "sampled_process_tree_peak_rss_bytes": 522338304,
+      "rss_sample_count": 111,
+      "rss_sample_interval_seconds": 0.05,
+      "rss_scope": "selected subprocess and its current descendants",
+      "sampled_rss_can_miss_transient_peaks": true,
+      "time_limit_seconds": 300,
+      "rss_cap_bytes": 8589934592,
+      "stdout": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-check-factor.stdout",
+        "bytes": 298,
+        "sha256": "a7681143e2fc9c95223a12dbc43e283bac560687faae30c503f4ce2378c42c21"
+      },
+      "stderr": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-check-factor.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "data": {
+      "identity": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-check-identity.json",
+        "bytes": 3853,
+        "sha256": "f5b9635635472153a319bdec549e4e76caa0ee712d0e4aaa1fb88d7b64a4d6ee"
+      },
+      "certificate": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-check-certificate.json",
+        "bytes": 5080,
+        "sha256": "dc69d0aae6806e650bac0593f9d03fe4a2933cc4af3fc72d25b697ddaad65cf7"
+      },
+      "field": "F_251",
+      "certified_reduced_rank_over_F251": 9365,
+      "certified_reduced_nullity_over_F251": 0,
+      "certified_original_wall_rank_over_F251": 37460,
+      "certified_original_wall_nullity_over_F251": 288,
+      "integer_lift_original_wall_rank_lower_bound": 37460,
+      "integer_lift_original_wall_nullity_upper_bound": 288,
+      "characteristic_zero_common_kernel_saturation": true,
+      "actual_kernel_extracted": false,
+      "scope": "one literal old-H2 character block only; no perturbative rank or RC claim"
+    },
+    "no_retry": true,
+    "later_stage_started": false
+  },
+  "finished_utc": "2026-10-20T12:24:00.977766+00:00",
+  "no_retry": true
+}

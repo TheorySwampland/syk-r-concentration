@@ -1,0 +1,20 @@
+{
+  "stage_record": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-factor-stage.json",
+  "status": "completed",
+  "data": {
+    "rank_candidate": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-Q-rank.json",
+      "bytes": 662273,
+      "sha256": "d79a80ff39ec76c19a9fda6dd93d9c56c21f64e81df48e3082bc8ffae91a41ad"
+    },
+    "factor": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-factor.f32",
+      "bytes": 350812900,
+      "sha256": "1c9f1b9caa029376e78e81cb49db2c56e65048bb4518ae3ea59e57636588916d"
+    },
+    "candidate_rank": 9365,
+    "exact_rank_accepted": false,
+    "pending_gate": "complete physical matrix versus retained factor identity"
+  },
+  "failure": null
+}

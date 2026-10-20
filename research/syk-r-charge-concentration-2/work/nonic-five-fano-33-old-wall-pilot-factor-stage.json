@@ -1,0 +1,56 @@
+{
+  "schema": "nonic-five-fano-33-old-wall-stage-v1",
+  "status": "completed",
+  "stage": "factor",
+  "accepted": true,
+  "failure": null,
+  "launch": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-factor-launch.json",
+    "bytes": 3650,
+    "sha256": "c04d509d32eef6fbc707614c24352e0ed323b532df10ed05ceca1edc3f307aea"
+  },
+  "run_plan": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-run-plan.json",
+    "bytes": 8828,
+    "sha256": "9eb8cadea47ac9adc175104f5da619c0eb8c26a6963ad1dba4d1a71bca2f812a"
+  },
+  "runtime": {
+    "returncode": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 3.088919874979183,
+    "sampled_process_tree_peak_rss_bytes": 486391808,
+    "rss_sample_count": 42,
+    "rss_sample_interval_seconds": 0.05,
+    "rss_scope": "selected subprocess and its current descendants",
+    "sampled_rss_can_miss_transient_peaks": true,
+    "time_limit_seconds": 300,
+    "rss_cap_bytes": 8589934592,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-factor.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-factor.stderr",
+      "bytes": 52,
+      "sha256": "3d9f41167eaa50f8b92d6c9f377e9f41de046e63e9d5be67da7fdfd2da208048"
+    }
+  },
+  "data": {
+    "rank_candidate": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-Q-rank.json",
+      "bytes": 662273,
+      "sha256": "d79a80ff39ec76c19a9fda6dd93d9c56c21f64e81df48e3082bc8ffae91a41ad"
+    },
+    "factor": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-factor.f32",
+      "bytes": 350812900,
+      "sha256": "1c9f1b9caa029376e78e81cb49db2c56e65048bb4518ae3ea59e57636588916d"
+    },
+    "candidate_rank": 9365,
+    "exact_rank_accepted": false,
+    "pending_gate": "complete physical matrix versus retained factor identity"
+  },
+  "no_retry": true,
+  "later_stage_started": false
+}

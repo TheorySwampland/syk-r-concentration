@@ -1,0 +1,27 @@
+{
+  "stage_record": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-check-factor-stage.json",
+  "status": "completed",
+  "data": {
+    "identity": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-check-identity.json",
+      "bytes": 3853,
+      "sha256": "f5b9635635472153a319bdec549e4e76caa0ee712d0e4aaa1fb88d7b64a4d6ee"
+    },
+    "certificate": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-check-certificate.json",
+      "bytes": 5080,
+      "sha256": "dc69d0aae6806e650bac0593f9d03fe4a2933cc4af3fc72d25b697ddaad65cf7"
+    },
+    "field": "F_251",
+    "certified_reduced_rank_over_F251": 9365,
+    "certified_reduced_nullity_over_F251": 0,
+    "certified_original_wall_rank_over_F251": 37460,
+    "certified_original_wall_nullity_over_F251": 288,
+    "integer_lift_original_wall_rank_lower_bound": 37460,
+    "integer_lift_original_wall_nullity_upper_bound": 288,
+    "characteristic_zero_common_kernel_saturation": true,
+    "actual_kernel_extracted": false,
+    "scope": "one literal old-H2 character block only; no perturbative rank or RC claim"
+  },
+  "failure": null
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "nonic-five-fano-33-old-wall-stage-v1",
+  "status": "completed",
+  "stage": "prepare",
+  "accepted": true,
+  "failure": null,
+  "launch": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-prepare-launch.json",
+    "bytes": 2695,
+    "sha256": "b2eec38c7cdcc895f83197e663db09404a258c6bfd2df03d077cb3c4b88e0fc0"
+  },
+  "run_plan": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-run-plan.json",
+    "bytes": 8828,
+    "sha256": "9eb8cadea47ac9adc175104f5da619c0eb8c26a6963ad1dba4d1a71bca2f812a"
+  },
+  "runtime": {
+    "returncode": 0,
+    "stop_reason": null,
+    "elapsed_seconds": 0.2075860000331886,
+    "sampled_process_tree_peak_rss_bytes": 49561600,
+    "rss_sample_count": 3,
+    "rss_sample_interval_seconds": 0.05,
+    "rss_scope": "selected subprocess and its current descendants",
+    "sampled_rss_can_miss_transient_peaks": true,
+    "time_limit_seconds": 60,
+    "rss_cap_bytes": 536870912,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-prepare.stdout",
+      "bytes": 756,
+      "sha256": "450fecb4ea8357569e06022add7033b0a7590b04225800a2ace7ed859aa2fa92"
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-prepare.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "data": {
+    "preparation": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-manifest.json",
+      "bytes": 16783,
+      "sha256": "b76a91a5c9b7f81e272e61c469d024f0986abf98b4821e4cf397bbe96289f0b1"
+    },
+    "source_raw_bytes": 389326,
+    "physical_matrix_generated": false,
+    "rank_computed": false
+  },
+  "no_retry": true,
+  "later_stage_started": false
+}

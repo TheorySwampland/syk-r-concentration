@@ -1,0 +1,228 @@
+{
+  "status": "complete_oracle_launch_reserved_no_retry",
+  "created_utc": "2026-10-20T12:23:52.472745+00:00",
+  "pid": 33871,
+  "adapter": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-factor-check.py",
+    "bytes": 30318,
+    "sha256": "9e6b57f725660c00f7802b2954f4f229dd8fa31a3c5052357f5b0645dc662015"
+  },
+  "input": {
+    "preparation": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-manifest.json",
+      "bytes": 16783,
+      "sha256": "b76a91a5c9b7f81e272e61c469d024f0986abf98b4821e4cf397bbe96289f0b1"
+    },
+    "construction": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-Q-construction.json",
+      "bytes": 6138,
+      "sha256": "67ae4f29f45d8103c29f9e2a0e986905e8e1ed9d848ca3dfef6d7f94a01acb7c"
+    },
+    "candidate_factor": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-old-wall-pilot-Q-rank.json",
+      "bytes": 662273,
+      "sha256": "d79a80ff39ec76c19a9fda6dd93d9c56c21f64e81df48e3082bc8ffae91a41ad"
+    }
+  },
+  "preparation_file": {
+    "full_coefficient_binary": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-full-coefficient.bin",
+      "bytes": 66640,
+      "sha256": "92ce18736927bdde71837dbd692e069d7a8c9fc94c7548daf4b98dd42c3ca0d8"
+    },
+    "coefficient_binary": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-coefficient.bin",
+      "bytes": 41750,
+      "sha256": "304a046eec8c2255d2f5a2eab8a1b059717fba754cafa7df7153905562e6fdaf"
+    },
+    "projected_to_full_coefficient_index": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-projected-to-full-coefficient.u32",
+      "bytes": 16700,
+      "sha256": "c3634ce9db548d51ae948f93ca2e1a4ad83d7feef3bc5a19320053dfcd7f9e76"
+    },
+    "complete_source_mask": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-source-mask.bin",
+      "bytes": 75496,
+      "sha256": "7790d503214c530e0f1b9dc5960218f5652604153f1c11e400769ec4fa9377ef"
+    },
+    "source_mask": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-reduced-mask.bin",
+      "bytes": 74920,
+      "sha256": "14db03c65fec9a611505af9d231e5d328ca6c133ed24b9be135a8823b6d599c1"
+    },
+    "common_source_mask": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-common-mask.bin",
+      "bytes": 576,
+      "sha256": "ebbe3b30088f7ee429d2a4e4911bd1e7e26dcf2bb1c15061f65ff2e90574e346"
+    },
+    "complete_to_reduced_index": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-complete-to-reduced.i32",
+      "bytes": 37748,
+      "sha256": "2b054a186d7c867ac41909798f9bc709d95d5b74b4d627aba539a97cf3fcfad8"
+    },
+    "reduced_to_complete_index": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-reduced-to-complete.u32",
+      "bytes": 37460,
+      "sha256": "9e4f7ebc82aeed673872dee159e787cc710883ac9ddbcc0d7ea9316a49e829d8"
+    },
+    "complete_to_common_index": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-complete-to-common.i32",
+      "bytes": 37748,
+      "sha256": "4038a613ebc877691e7b37cfa27d888b263bf433dca5648ded2439c47fb414e6"
+    },
+    "common_to_complete_index": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-common-to-complete.u32",
+      "bytes": 288,
+      "sha256": "7bde567f9256207c4c3c87b80a0b8b7f2cb2a9e6b0d8350826c1c05175718657"
+    }
+  },
+  "checker": {
+    "build_manifest": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-safe-full-manifest.json",
+      "bytes": 106247,
+      "sha256": "20dbdb9a6ed872deda3f7fc16c22d5b8fd37cd858a6b7d442d64092b363391e8"
+    },
+    "accepted_build_certificate": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-safe-full-certificate.json",
+      "bytes": 3652,
+      "sha256": "8f30b0f2d40a89c47e7d75324f1a76bf8114763d96defdb42b728a97a9f0e476"
+    },
+    "source": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-safe-full-residual-engine.cpp",
+      "sha256": "827bfa6cfc09456cd2de54d1408f9e4abf97b553c8328e61b0663d191e156321",
+      "bytes": 30390
+    },
+    "binary": {
+      "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-pluq-safe-full-residual-a91e42b4dd7049b89e3c",
+      "sha256": "52e13029a7185d3edaa7fb95dda088cb4898a69428e86f4ec7e21199b8b3bfe2",
+      "bytes": 82608,
+      "build_key_sha256": "a91e42b4dd7049b89e3c776f89d328d6b0f6b24bc7c2af10467c807f9d4c51ed"
+    },
+    "runtime_library": [
+      {
+        "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libfflas.1.dylib",
+        "sha256": "655f41aad53ca2468c8346d9928f564212af7f76cb7cea124dc0f047215da64c",
+        "bytes": 668112
+      },
+      {
+        "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libfflas_c.1.dylib",
+        "sha256": "5cfbd9b8cccaa6be7af303172c2cc627fc1a5cff08c744eb9b3578ef874959c0",
+        "bytes": 73936
+      },
+      {
+        "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libffpack.1.dylib",
+        "sha256": "d782de1e104817eba7d890392f2d8794a6eb7b71a1f80e6f64bba5d01828d4e4",
+        "bytes": 997088
+      },
+      {
+        "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libffpack_c.1.dylib",
+        "sha256": "3c1be90b88dc5ef4dca2cb947cb25959136403f6e06a363e8f1e6be1d7495a5a",
+        "bytes": 722528
+      },
+      {
+        "path": "/opt/homebrew/Cellar/givaro/4.2.2/lib/libgivaro.9.dylib",
+        "sha256": "8a050ffdbc25f58284bf3d15e117eadcc4cad42e8a454ff3aa6a3b4932b95045",
+        "bytes": 342944
+      }
+    ],
+    "compile_header_closure": "Bound by the immutable accepted build manifest; not rescanned.",
+    "old_matrix_or_factor_read": false
+  },
+  "data": {
+    "rows": 9365,
+    "cols": 9365,
+    "rank": 9365,
+    "dense_source": false,
+    "minor_determinant": 102,
+    "matrix": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q.bin",
+      "bytes": 3418980,
+      "sha256": "17a01616444de7ec522bd08a83ad1a9a242c2877901f435030cb2246d14e8cac"
+    },
+    "factor": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-factor.f32",
+      "bytes": 350812900,
+      "sha256": "1c9f1b9caa029376e78e81cb49db2c56e65048bb4518ae3ea59e57636588916d"
+    },
+    "row_order": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-check-row-order.u32",
+      "bytes": 37460,
+      "sha256": "bbcc125a545f0286e6a5a543222c77470a62dbe5638c2f26293e1c71232aa1d9",
+      "format": "uint32-le"
+    },
+    "column_order": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-check-column-order.u32",
+      "bytes": 37460,
+      "sha256": "7a6ed57d6b94cc43254937942ae50603f1da207dba50fe69ee0366a2cc627f5f",
+      "format": "uint32-le"
+    }
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-pluq-safe-full-residual-a91e42b4dd7049b89e3c",
+    "--rows",
+    "9365",
+    "--cols",
+    "9365",
+    "--rank",
+    "9365",
+    "--prime",
+    "251",
+    "--factor-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-factor.f32",
+    "--factor-format",
+    "float32-le-row-major",
+    "--factor-sha256",
+    "1c9f1b9caa029376e78e81cb49db2c56e65048bb4518ae3ea59e57636588916d",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q.bin",
+    "--input-sha256",
+    "17a01616444de7ec522bd08a83ad1a9a242c2877901f435030cb2246d14e8cac",
+    "--row-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-check-row-order.u32",
+    "--row-order-sha256",
+    "bbcc125a545f0286e6a5a543222c77470a62dbe5638c2f26293e1c71232aa1d9",
+    "--column-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-check-column-order.u32",
+    "--column-order-sha256",
+    "7a6ed57d6b94cc43254937942ae50603f1da207dba50fe69ee0366a2cc627f5f",
+    "--row-panel",
+    "256",
+    "--column-tile",
+    "1024",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-check-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-five-fano-33-old-wall-pilot-Q-check-identity.json"
+  ],
+  "resource": {
+    "array_bytes": {
+      "factor_mapped_bytes": 350812900,
+      "l_panel_bytes": 19179520,
+      "u_tile_bytes": 76718080,
+      "output_panel_bytes": 2097152,
+      "csr_column_bytes": 1367592,
+      "csr_value_bytes": 683796
+    },
+    "index_allowance_bytes": 9587328,
+    "base_bytes": 460446368,
+    "workspace_reserve_bytes": 1073741824,
+    "planned_peak_bytes": 1534188192,
+    "checked_entries": 87703225,
+    "exact_integer_dot_bound": 585312500,
+    "exact_integer_limit": 9007199254740992,
+    "complete_failure_residual_bytes": 877032250,
+    "new_order_bytes": 74920
+  },
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "4"
+  },
+  "total_stage_time_cap_seconds": 300,
+  "native_time_cap_seconds": 285,
+  "minimum_free_disk_bytes": 18124085218,
+  "single_array_byte_cap": 3221225472,
+  "resident_byte_cap": 8589934592,
+  "physical_matrix_constructed": false,
+  "factorization_performed": false,
+  "no_retry": true
+}
