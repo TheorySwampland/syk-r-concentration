@@ -1,0 +1,187 @@
+{
+  "status": "literal character bases and metadata preserved; no native stream, solve, or rank launched",
+  "literal_character": 91,
+  "literal_character_components": [
+    3,
+    3,
+    1,
+    0,
+    0
+  ],
+  "orbit_type": "210",
+  "uses_canonical_character_basis": false,
+  "canonical_orbit_character_for_comparison_only": 73,
+  "coordinate_charges": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    128,
+    192,
+    0,
+    64,
+    128,
+    192,
+    256,
+    512,
+    768,
+    0,
+    256,
+    512,
+    768,
+    1024,
+    1024,
+    0
+  ],
+  "source_degree": 11,
+  "source_dimension": 43586,
+  "incoming_degree_two_dimension": 0,
+  "coordinate": 21,
+  "coordinate_charge": 256,
+  "star_incoming_partner_character": 347,
+  "star_incoming_partner_degree_one_dimension": 0,
+  "row_count": 16078,
+  "column_count": 27508,
+  "residual_dimension_if_full_row_rank": 11430,
+  "two_isotropic_spectator_halves": false,
+  "prime": 251,
+  "coefficient_seed": 202610213111485251,
+  "coefficient_resampled": false,
+  "same_literal_coefficient_as_historical_character_329": true,
+  "coefficient_space_dimension": 11485,
+  "nonzero_coefficient_count": 11442,
+  "basis_order": "increasing unsigned 31-bit support mask within each piece",
+  "mask_binary_format": "little-endian uint32, no header",
+  "pairing": "top(row wedge coefficient wedge column)",
+  "dense_float_bytes": 1769094496,
+  "planned_stage_cap_seconds": 300,
+  "planned_rank_array_limit_bytes": 2147483648,
+  "planned_peak_process_limit_bytes": 6442450944,
+  "perturbation_prepared": false,
+  "row_basis": {
+    "path": "work/nonic-mixed-chi91-row-mask.bin",
+    "path_base": "research unit root",
+    "bytes": 64312,
+    "sha256": "0a766b17d842d02a6a7420b948de0ac22edb3c5ef6bdf3f4e1a5b48897bc066b"
+  },
+  "column_basis": {
+    "path": "work/nonic-mixed-chi91-column-mask.bin",
+    "path_base": "research unit root",
+    "bytes": 110032,
+    "sha256": "35e066e27e44dffec270aba87443acf38271c1b5a93452a1fbf769e3d293103e"
+  },
+  "source_basis": {
+    "path": "work/nonic-mixed-chi91-source-mask.bin",
+    "path_base": "research unit root",
+    "bytes": 174344,
+    "sha256": "2d50e25ff8cb48f4688258847071e7baaf68bb0e73638a2b9caebbf2a90f10e7"
+  },
+  "old_coefficient_binary": {
+    "path": "work/nonic-finite-star-coefficient.bin",
+    "path_base": "research unit root",
+    "bytes": 68910,
+    "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961"
+  },
+  "old_coefficient_json": {
+    "path": "work/nonic-finite-star-coefficient.json",
+    "path_base": "research unit root",
+    "bytes": 717679,
+    "sha256": "87217418e8a895c4abc28af6c1f40543b0c7ac10d47bfddbf99fd66276d8b831"
+  },
+  "file": {
+    "coefficient_json": {
+      "path": "work/nonic-finite-star-coefficient.json",
+      "path_base": "research unit root",
+      "bytes": 717679,
+      "sha256": "87217418e8a895c4abc28af6c1f40543b0c7ac10d47bfddbf99fd66276d8b831"
+    },
+    "coefficient_binary": {
+      "path": "work/nonic-finite-star-coefficient.bin",
+      "path_base": "research unit root",
+      "bytes": 68910,
+      "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961"
+    },
+    "source_mask": {
+      "path": "work/nonic-mixed-chi91-source-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 174344,
+      "sha256": "2d50e25ff8cb48f4688258847071e7baaf68bb0e73638a2b9caebbf2a90f10e7"
+    },
+    "row_mask": {
+      "path": "work/nonic-mixed-chi91-row-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 64312,
+      "sha256": "0a766b17d842d02a6a7420b948de0ac22edb3c5ef6bdf3f4e1a5b48897bc066b"
+    },
+    "column_mask": {
+      "path": "work/nonic-mixed-chi91-column-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 110032,
+      "sha256": "35e066e27e44dffec270aba87443acf38271c1b5a93452a1fbf769e3d293103e"
+    },
+    "basis_helper_source": {
+      "path": "work/nonic-finite-star-prepare.py",
+      "path_base": "research unit root",
+      "bytes": 5705,
+      "sha256": "aa1813d54ebb384ecad10a0509339929bdd1cd05c93fc0f36a0559723c4844dd"
+    },
+    "preparation_source": {
+      "path": "work/nonic-mixed-chi91-prepare-snapshot.py",
+      "path_base": "research unit root",
+      "bytes": 6921,
+      "sha256": "5ab3d76060f61f9c21b0020bb926baa7a9951839c36b268d4d637b91ddba22f0"
+    },
+    "constructor_source": {
+      "path": "work/nonic-wall-star-stream.cpp",
+      "path_base": "research unit root",
+      "bytes": 12939,
+      "sha256": "3080002288aa77b4dcc5a4fdd54c836f9d63913a8e3b2da797fc852c5c26958e"
+    },
+    "D_constructor_source": {
+      "path": "work/nonic-wall-D-stream.cpp",
+      "path_base": "research unit root",
+      "bytes": 7424,
+      "sha256": "6d316f88a34a5e5942065b9f57ee154cb38a858c01b5472deaef0c66566f7c8f"
+    }
+  },
+  "planned_B_argv": [
+    "/tmp/nonic-wall-star-stream",
+    "--row-basis",
+    "work/nonic-mixed-chi91-row-mask.bin",
+    "--column-basis",
+    "work/nonic-mixed-chi91-column-mask.bin",
+    "--coeff",
+    "work/nonic-finite-star-coefficient.bin",
+    "--prime",
+    "251",
+    "--coordinate",
+    "21",
+    "--output",
+    "tmp/nonic-mixed-chi91-cross-block.bin"
+  ],
+  "planned_D_argv": [
+    "/tmp/nonic-wall-D-stream",
+    "--basis",
+    "work/nonic-mixed-chi91-column-mask.bin",
+    "--coeff",
+    "work/nonic-finite-star-coefficient.bin",
+    "--prime",
+    "251",
+    "--coordinate",
+    "21",
+    "--output",
+    "tmp/nonic-mixed-chi91-D.bin"
+  ],
+  "elapsed_seconds": 0.0399592500180006
+}

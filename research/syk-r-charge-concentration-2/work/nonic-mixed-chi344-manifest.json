@@ -1,0 +1,200 @@
+{
+  "status": "literal bases and metadata prepared; no native stream, solve, or rank launched",
+  "literal_character": 344,
+  "literal_character_components": [
+    0,
+    3,
+    1,
+    1,
+    0
+  ],
+  "orbit_type": "120",
+  "uses_canonical_character_basis": false,
+  "canonical_orbit_character_for_comparison_only": 321,
+  "coordinate_charges": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    128,
+    192,
+    0,
+    64,
+    128,
+    192,
+    256,
+    512,
+    768,
+    0,
+    256,
+    512,
+    768,
+    1024,
+    1024,
+    0
+  ],
+  "source_degree": 11,
+  "source_dimension": 42608,
+  "incoming_degree_two_dimension": 0,
+  "coordinate": 0,
+  "coordinate_charge": 1,
+  "star_incoming_partner_character": 345,
+  "star_incoming_partner_degree_one_dimension": 0,
+  "row_count": 15880,
+  "column_count": 26728,
+  "residual_dimension_if_full_row_rank": 10848,
+  "star_selection": "canonical old120 preferred coordinate7 maps to literal coordinate0 under T on the first full region followed by full-region exchange; literal basis and counts independently enumerated from the original charges",
+  "two_isotropic_spectator_halves": false,
+  "prime": 251,
+  "coefficient_seed": 202610213111485251,
+  "coefficient_resampled": false,
+  "same_literal_coefficient_as_historical_character_329": true,
+  "coefficient_space_dimension": 11485,
+  "nonzero_coefficient_count": 11442,
+  "basis_order": "increasing unsigned 31-bit support mask within each piece",
+  "mask_binary_format": "little-endian uint32, no header",
+  "pairing": "top(row wedge coefficient wedge column)",
+  "dense_float_bytes": 1697762560,
+  "planned_stage_cap_seconds": 300,
+  "planned_rank_array_limit_bytes": 2147483648,
+  "planned_peak_process_limit_bytes": 6442450944,
+  "perturbation_prepared": false,
+  "row_basis": {
+    "path": "work/nonic-mixed-chi344-row-mask.bin",
+    "path_base": "research unit root",
+    "bytes": 63520,
+    "sha256": "197a2d27df6b898318ebb95f3d3b2a937ffbab546efbc8abe136c777b48b1d15"
+  },
+  "column_basis": {
+    "path": "work/nonic-mixed-chi344-column-mask.bin",
+    "path_base": "research unit root",
+    "bytes": 106912,
+    "sha256": "dec1b40f85c393caa26663fdcb9eb49e9e74f600cb26ef81859d294fe0b6edbd"
+  },
+  "source_basis": {
+    "path": "work/nonic-mixed-chi344-source-mask.bin",
+    "path_base": "research unit root",
+    "bytes": 170432,
+    "sha256": "b137f72f02f3efcad5f457681a8cb988f3cc5374ae82a4db59574c6f7d4be15b"
+  },
+  "old_coefficient_binary": {
+    "path": "work/nonic-finite-star-coefficient.bin",
+    "path_base": "research unit root",
+    "bytes": 68910,
+    "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961"
+  },
+  "old_coefficient_json": {
+    "path": "work/nonic-finite-star-coefficient.json",
+    "path_base": "research unit root",
+    "bytes": 717679,
+    "sha256": "87217418e8a895c4abc28af6c1f40543b0c7ac10d47bfddbf99fd66276d8b831"
+  },
+  "file": {
+    "coefficient_json": {
+      "path": "work/nonic-finite-star-coefficient.json",
+      "path_base": "research unit root",
+      "bytes": 717679,
+      "sha256": "87217418e8a895c4abc28af6c1f40543b0c7ac10d47bfddbf99fd66276d8b831"
+    },
+    "coefficient_binary": {
+      "path": "work/nonic-finite-star-coefficient.bin",
+      "path_base": "research unit root",
+      "bytes": 68910,
+      "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961"
+    },
+    "source_mask": {
+      "path": "work/nonic-mixed-chi344-source-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 170432,
+      "sha256": "b137f72f02f3efcad5f457681a8cb988f3cc5374ae82a4db59574c6f7d4be15b"
+    },
+    "row_mask": {
+      "path": "work/nonic-mixed-chi344-row-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 63520,
+      "sha256": "197a2d27df6b898318ebb95f3d3b2a937ffbab546efbc8abe136c777b48b1d15"
+    },
+    "column_mask": {
+      "path": "work/nonic-mixed-chi344-column-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 106912,
+      "sha256": "dec1b40f85c393caa26663fdcb9eb49e9e74f600cb26ef81859d294fe0b6edbd"
+    },
+    "basis_helper_source": {
+      "path": "work/nonic-finite-star-prepare.py",
+      "path_base": "research unit root",
+      "bytes": 5705,
+      "sha256": "aa1813d54ebb384ecad10a0509339929bdd1cd05c93fc0f36a0559723c4844dd"
+    },
+    "preparation_source": {
+      "path": "work/nonic-mixed-chi344-prepare-snapshot.py",
+      "path_base": "research unit root",
+      "bytes": 8356,
+      "sha256": "77320bd2b85fadb0b79816a41158ee4b183c5c3c528f9ce4e3e51943440d5dcf"
+    },
+    "planning_record": {
+      "path": "work/nonic-mixed-chi344-plan-snapshot.json",
+      "path_base": "research unit root",
+      "bytes": 30306,
+      "sha256": "5311f092c0f287d009dc4e2ca8cd87350bb1bed3e94399cf5834351a55ef2cc2"
+    },
+    "selection_census": {
+      "path": "work/nonic-mixed-chi344-census-snapshot.json",
+      "path_base": "research unit root",
+      "bytes": 415064,
+      "sha256": "4f4b0989520d356676aa68d37771379a3f443899e07ac96e05fb78f2fc63bcc3"
+    },
+    "constructor_source": {
+      "path": "work/nonic-wall-star-stream.cpp",
+      "path_base": "research unit root",
+      "bytes": 12939,
+      "sha256": "3080002288aa77b4dcc5a4fdd54c836f9d63913a8e3b2da797fc852c5c26958e"
+    },
+    "D_constructor_source": {
+      "path": "work/nonic-wall-D-stream.cpp",
+      "path_base": "research unit root",
+      "bytes": 7424,
+      "sha256": "6d316f88a34a5e5942065b9f57ee154cb38a858c01b5472deaef0c66566f7c8f"
+    }
+  },
+  "planned_B_argv": [
+    "/tmp/nonic-wall-star-stream",
+    "--row-basis",
+    "work/nonic-mixed-chi344-row-mask.bin",
+    "--column-basis",
+    "work/nonic-mixed-chi344-column-mask.bin",
+    "--coeff",
+    "work/nonic-finite-star-coefficient.bin",
+    "--prime",
+    "251",
+    "--coordinate",
+    "0",
+    "--output",
+    "tmp/nonic-mixed-chi344-cross-block.bin"
+  ],
+  "planned_D_argv": [
+    "/tmp/nonic-wall-D-stream",
+    "--basis",
+    "work/nonic-mixed-chi344-column-mask.bin",
+    "--coeff",
+    "work/nonic-finite-star-coefficient.bin",
+    "--prime",
+    "251",
+    "--coordinate",
+    "0",
+    "--output",
+    "tmp/nonic-mixed-chi344-D.bin"
+  ],
+  "elapsed_seconds": 0.04507858300348744
+}

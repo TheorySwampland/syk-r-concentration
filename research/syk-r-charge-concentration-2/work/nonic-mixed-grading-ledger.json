@@ -3,11 +3,11 @@
   "target_h11": 454,
   "target_raw": 919,
   "generic_incoming_dimension": 465,
-  "closed_h11_zero_orbit_count": 5,
-  "closed_h11_zero_character_count": 349,
+  "closed_h11_zero_orbit_count": 10,
+  "closed_h11_zero_character_count": 769,
   "weighted_h11_upper_bound_in_covered_sectors": 121824,
   "global_h11_upper_bound": null,
-  "unbounded_orbit_count": 12,
+  "unbounded_orbit_count": 7,
   "record": [
     {
       "full_type": "00",
@@ -23,7 +23,21 @@
         "000",
         "201"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "000",
+          "evidence_status": "star and Schur complete",
+          "raw_nullity_upper_bound_generic": 10,
+          "h11_upper_bound_generic": 0
+        },
+        {
+          "old_case": "201",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        }
+      ]
     },
     {
       "full_type": "00",
@@ -49,8 +63,28 @@
         "old_kernel_dimension": 452,
         "second_order_rank": 442,
         "raw_nullity_upper_bound_generic": 10,
-        "h11_upper_bound_generic": 0
-      }
+        "h11_upper_bound_generic": 0,
+        "literal_old_character_pair": [
+          64,
+          1097
+        ],
+        "perturbation_old_character": 1033,
+        "transported_perturbation_old_character": 1033
+      },
+      "old_evidence": [
+        {
+          "old_case": "010",
+          "evidence_status": "star and Schur complete",
+          "raw_nullity_upper_bound_generic": 452,
+          "h11_upper_bound_generic": 442
+        },
+        {
+          "old_case": "211",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        }
+      ]
     },
     {
       "full_type": "00",
@@ -76,8 +110,28 @@
         "old_kernel_dimension": 1068,
         "second_order_rank": 1064,
         "raw_nullity_upper_bound_generic": 4,
-        "h11_upper_bound_generic": 0
-      }
+        "h11_upper_bound_generic": 0,
+        "literal_old_character_pair": [
+          320,
+          1353
+        ],
+        "perturbation_old_character": 1033,
+        "transported_perturbation_old_character": 1033
+      },
+      "old_evidence": [
+        {
+          "old_case": "020",
+          "evidence_status": "new production certificate nonic-mixed-second-order-020-schur.json",
+          "raw_nullity_upper_bound_generic": 1068,
+          "h11_upper_bound_generic": 1064
+        },
+        {
+          "old_case": "221",
+          "evidence_status": "completed prior certificate reused; not rerun",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        }
+      ]
     },
     {
       "full_type": "01",
@@ -93,7 +147,21 @@
         "100",
         "101"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "100",
+          "evidence_status": "uncomputed",
+          "raw_nullity_upper_bound_generic": null,
+          "h11_upper_bound_generic": null
+        },
+        {
+          "old_case": "101",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 714,
+          "h11_upper_bound_generic": 712
+        }
+      ]
     },
     {
       "full_type": "01",
@@ -109,7 +177,21 @@
         "110",
         "111"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "110",
+          "evidence_status": "uncomputed",
+          "raw_nullity_upper_bound_generic": null,
+          "h11_upper_bound_generic": null
+        },
+        {
+          "old_case": "111",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 312,
+          "h11_upper_bound_generic": 312
+        }
+      ]
     },
     {
       "full_type": "01",
@@ -118,14 +200,51 @@
       "source_dimension": 80472,
       "incoming_degree_two_dimension": 0,
       "ordinary_h11_parity": 0,
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_zero_certified": false,
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_zero_certified": true,
       "old_case_pair": [
         "120",
         "121"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": {
+        "record": "nonic-mixed-two-kernel-344-coupling.json",
+        "method": "first-order kernel pairing and second-order residual form",
+        "old_character_pair": [
+          328,
+          1345
+        ],
+        "literal_old_character_pair": [
+          344,
+          1345
+        ],
+        "perturbation_old_character": 1049,
+        "transported_perturbation_old_character": 1033,
+        "old_kernel_dimension": 1824,
+        "right_old_kernel_dimension": 1128,
+        "first_order_record": "nonic-mixed-two-kernel-344-residual.json",
+        "first_order_rank": 1128,
+        "first_order_residual_dimension": 696,
+        "second_order_rank": 696,
+        "raw_nullity_upper_bound_generic": 0,
+        "h11_upper_bound_generic": 0
+      },
+      "old_evidence": [
+        {
+          "old_case": "120",
+          "evidence_status": "new literal character 344 certificate nonic-mixed-chi344-schur.json",
+          "raw_nullity_upper_bound_generic": 1824,
+          "h11_upper_bound_generic": 1824,
+          "source_record": "nonic-mixed-chi344-schur.json",
+          "literal_old_character": 344
+        },
+        {
+          "old_case": "121",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 1128,
+          "h11_upper_bound_generic": 1128
+        }
+      ]
     },
     {
       "full_type": "0O",
@@ -141,7 +260,21 @@
         "100",
         "201"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "100",
+          "evidence_status": "uncomputed",
+          "raw_nullity_upper_bound_generic": null,
+          "h11_upper_bound_generic": null
+        },
+        {
+          "old_case": "201",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        }
+      ]
     },
     {
       "full_type": "0O",
@@ -157,7 +290,21 @@
         "110",
         "211"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "110",
+          "evidence_status": "uncomputed",
+          "raw_nullity_upper_bound_generic": null,
+          "h11_upper_bound_generic": null
+        },
+        {
+          "old_case": "211",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        }
+      ]
     },
     {
       "full_type": "0O",
@@ -166,14 +313,47 @@
       "source_dimension": 82992,
       "incoming_degree_two_dimension": 0,
       "ordinary_h11_parity": 0,
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_zero_certified": false,
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_zero_certified": true,
       "old_case_pair": [
         "120",
         "221"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": {
+        "record": "nonic-mixed-second-order-344-coupling.json",
+        "method": "second-order kernel form",
+        "old_character_pair": [
+          336,
+          1369
+        ],
+        "literal_old_character_pair": [
+          344,
+          1353
+        ],
+        "perturbation_old_character": 1041,
+        "transported_perturbation_old_character": 1033,
+        "old_kernel_dimension": 1824,
+        "second_order_rank": 1824,
+        "raw_nullity_upper_bound_generic": 0,
+        "h11_upper_bound_generic": 0
+      },
+      "old_evidence": [
+        {
+          "old_case": "120",
+          "evidence_status": "new literal character 344 certificate nonic-mixed-chi344-schur.json",
+          "raw_nullity_upper_bound_generic": 1824,
+          "h11_upper_bound_generic": 1824,
+          "source_record": "nonic-mixed-chi344-schur.json",
+          "literal_old_character": 344
+        },
+        {
+          "old_case": "221",
+          "evidence_status": "completed prior certificate reused; not rerun",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        }
+      ]
     },
     {
       "full_type": "11",
@@ -189,7 +369,21 @@
         "200",
         "001"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "200",
+          "evidence_status": "uncomputed",
+          "raw_nullity_upper_bound_generic": null,
+          "h11_upper_bound_generic": null
+        },
+        {
+          "old_case": "001",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 6,
+          "h11_upper_bound_generic": 0
+        }
+      ]
     },
     {
       "full_type": "11",
@@ -198,14 +392,30 @@
       "source_dimension": 78306,
       "incoming_degree_two_dimension": 4,
       "ordinary_h11_parity": 0,
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_zero_certified": false,
+      "generic_raw_nullity_upper_bound": 4,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_zero_certified": true,
       "old_case_pair": [
         "210",
         "011"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "210",
+          "evidence_status": "new literal character 91 certificate nonic-mixed-chi91-schur.json",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0,
+          "source_record": "nonic-mixed-chi91-schur.json",
+          "literal_old_character": 91
+        },
+        {
+          "old_case": "011",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 4,
+          "h11_upper_bound_generic": 0
+        }
+      ]
     },
     {
       "full_type": "11",
@@ -221,7 +431,21 @@
         "220",
         "021"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "220",
+          "evidence_status": "completed prior certificate reused; not rerun",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        },
+        {
+          "old_case": "021",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        }
+      ]
     },
     {
       "full_type": "1O",
@@ -237,7 +461,21 @@
         "200",
         "101"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "200",
+          "evidence_status": "uncomputed",
+          "raw_nullity_upper_bound_generic": null,
+          "h11_upper_bound_generic": null
+        },
+        {
+          "old_case": "101",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 714,
+          "h11_upper_bound_generic": 712
+        }
+      ]
     },
     {
       "full_type": "1O",
@@ -246,14 +484,47 @@
       "source_dimension": 80074,
       "incoming_degree_two_dimension": 0,
       "ordinary_h11_parity": 0,
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_zero_certified": false,
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_zero_certified": true,
       "old_case_pair": [
         "210",
         "111"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": {
+        "record": "nonic-mixed-second-order-111-coupling.json",
+        "method": "second-order kernel form",
+        "old_character_pair": [
+          81,
+          1112
+        ],
+        "literal_old_character_pair": [
+          91,
+          1089
+        ],
+        "perturbation_old_character": 1050,
+        "transported_perturbation_old_character": 1033,
+        "old_kernel_dimension": 312,
+        "second_order_rank": 312,
+        "raw_nullity_upper_bound_generic": 0,
+        "h11_upper_bound_generic": 0
+      },
+      "old_evidence": [
+        {
+          "old_case": "210",
+          "evidence_status": "new literal character 91 certificate nonic-mixed-chi91-schur.json",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0,
+          "source_record": "nonic-mixed-chi91-schur.json",
+          "literal_old_character": 91
+        },
+        {
+          "old_case": "111",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 312,
+          "h11_upper_bound_generic": 312
+        }
+      ]
     },
     {
       "full_type": "1O",
@@ -269,7 +540,21 @@
         "220",
         "121"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "220",
+          "evidence_status": "completed prior certificate reused; not rerun",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        },
+        {
+          "old_case": "121",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 1128,
+          "h11_upper_bound_generic": 1128
+        }
+      ]
     },
     {
       "full_type": "OO",
@@ -285,7 +570,21 @@
         "200",
         "201"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "200",
+          "evidence_status": "uncomputed",
+          "raw_nullity_upper_bound_generic": null,
+          "h11_upper_bound_generic": null
+        },
+        {
+          "old_case": "201",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        }
+      ]
     },
     {
       "full_type": "OO",
@@ -294,14 +593,30 @@
       "source_dimension": 82710,
       "incoming_degree_two_dimension": 0,
       "ordinary_h11_parity": 0,
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_zero_certified": false,
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_zero_certified": true,
       "old_case_pair": [
         "210",
         "211"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "210",
+          "evidence_status": "new literal character 91 certificate nonic-mixed-chi91-schur.json",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0,
+          "source_record": "nonic-mixed-chi91-schur.json",
+          "literal_old_character": 91
+        },
+        {
+          "old_case": "211",
+          "evidence_status": "square cross block complete",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        }
+      ]
     },
     {
       "full_type": "OO",
@@ -317,7 +632,23 @@
         "220",
         "221"
       ],
-      "mixed_certificate": null
+      "mixed_certificate": null,
+      "old_evidence": [
+        {
+          "old_case": "220",
+          "evidence_status": "completed prior certificate reused; not rerun",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        },
+        {
+          "old_case": "221",
+          "evidence_status": "completed prior certificate reused; not rerun",
+          "raw_nullity_upper_bound_generic": 0,
+          "h11_upper_bound_generic": 0
+        }
+      ]
     }
-  ]
+  ],
+  "latest_literal_old_certificate": "nonic-mixed-chi344-schur.json",
+  "latest_mixed_certificate": "nonic-mixed-two-kernel-344-coupling.json"
 }

@@ -1,0 +1,290 @@
+{
+  "status": "prepared literal coupling with observed old kernel dimension 1824; no coupling rank claimed",
+  "prime": 251,
+  "seed": 202610201033452442,
+  "coefficient_resampled": false,
+  "perturbation_degree": 9,
+  "perturbation_old_character": 1041,
+  "perturbation_space_dimension": 8568,
+  "nonzero_perturbation_term_count": 8544,
+  "row_old_character": 344,
+  "column_old_character": 1353,
+  "row_case": "literal chi344, old type 120",
+  "column_case": "221",
+  "rows": 42608,
+  "columns": 40384,
+  "row_old_wall_nullity": 1824,
+  "row_old_wall_nullity_symbol": "k = 1824, observed in the physical chi344 Schur certificate",
+  "column_old_wall_nullity": 0,
+  "incoming_degree_two_dimension": 0,
+  "target_second_order_rank": 1824,
+  "target_second_order_rank_formula": "k = 1824",
+  "pairing": "G(row,column)=top(row wedge gamma1041 wedge column)",
+  "old_coefficient_preserved": true,
+  "old_coefficient_json": {
+    "path": "work/nonic-finite-star-coefficient.json",
+    "path_base": "research unit root",
+    "bytes": 717679,
+    "sha256": "87217418e8a895c4abc28af6c1f40543b0c7ac10d47bfddbf99fd66276d8b831"
+  },
+  "old_coefficient_binary": {
+    "path": "work/nonic-finite-star-coefficient.bin",
+    "path_base": "research unit root",
+    "bytes": 68910,
+    "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961"
+  },
+  "perturbation_json": {
+    "path": "work/nonic-mixed-second-order-344-coefficient.json",
+    "path_base": "research unit root",
+    "bytes": 540943,
+    "sha256": "7e8e0c698dedf51ed621fde376ffa42d8466a2be6470ba06732d2df4fe23fba1"
+  },
+  "perturbation_binary": {
+    "path": "work/nonic-mixed-second-order-344-coefficient.bin",
+    "path_base": "research unit root",
+    "bytes": 51408,
+    "sha256": "6fdfefe9460e7e10d2dd760a9988c75490c6d2bed278abead789694aa6f813df"
+  },
+  "coefficient_transport": {
+    "source_perturbation_json": {
+      "path": "work/nonic-mixed-second-order-coefficient.json",
+      "path_base": "research unit root",
+      "bytes": 539181,
+      "sha256": "c83ea7b22985f3f1e7d5ce29262388771fbe2f03f729f85f55be74011bdd5151"
+    },
+    "source_perturbation_binary": {
+      "path": "work/nonic-mixed-second-order-coefficient.bin",
+      "path_base": "research unit root",
+      "bytes": 51408,
+      "sha256": "12c60660d7188048b0a59c2b3d94bdf95dbb9379d8f74b0a8352e8483ac22579"
+    },
+    "transport_applied_to_gamma": "inverse of the recorded whole-family map",
+    "coordinate_image_1041_to_1033": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      7,
+      8,
+      10,
+      13,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "coordinate_image_1033_to_1041": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      7,
+      10,
+      12,
+      13,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "whole_family_label_operation_1041_to_1033": "(I,T), with no full-region exchange",
+    "top_orientation_sign_both_directions": 1,
+    "exterior_monomial_sign": "parity of inversions in the coordinate-image list of the increasing original support",
+    "negative_monomial_sign_count": 3302,
+    "signed_round_trip_to_original_gamma_exact": true,
+    "C0_transformed_for_this_literal_probe": false,
+    "whole_family_scope": "the forward map sends unchanged C0 plus transported gamma to forward(C0) plus the original gamma, inside the character-1033 family"
+  },
+  "transport_plan": {
+    "path": "work/nonic-mixed-second-order-344-transport-plan-snapshot.json",
+    "path_base": "research unit root",
+    "bytes": 30306,
+    "sha256": "5311f092c0f287d009dc4e2ca8cd87350bb1bed3e94399cf5834351a55ef2cc2"
+  },
+  "row_basis": {
+    "original_prefix": "nonic-mixed-chi344",
+    "old_character": 344,
+    "basis_order": "original physical W basis followed by original U basis",
+    "W_dimension": 15880,
+    "U_dimension": 26728,
+    "original_W": {
+      "path": "work/nonic-mixed-chi344-row-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 63520,
+      "sha256": "197a2d27df6b898318ebb95f3d3b2a937ffbab546efbc8abe136c777b48b1d15"
+    },
+    "original_U": {
+      "path": "work/nonic-mixed-chi344-column-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 106912,
+      "sha256": "dec1b40f85c393caa26663fdcb9eb49e9e74f600cb26ef81859d294fe0b6edbd"
+    },
+    "original_sorted_source": {
+      "path": "work/nonic-mixed-chi344-source-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 170432,
+      "sha256": "b137f72f02f3efcad5f457681a8cb988f3cc5374ae82a4db59574c6f7d4be15b"
+    },
+    "combined_basis": {
+      "path": "work/nonic-mixed-second-order-344-row-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 170432,
+      "sha256": "27fef7f54f44e413ee739247663855486e2fa1f48b0756aa23cebab670c3c8b6"
+    }
+  },
+  "column_basis": {
+    "original_prefix": "nonic-finite-case-221",
+    "old_character": 1353,
+    "basis_order": "original physical W basis followed by original U basis",
+    "W_dimension": 20192,
+    "U_dimension": 20192,
+    "original_W": {
+      "path": "work/nonic-finite-case-221-row-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 80768,
+      "sha256": "135b38e69d4df07f5b044301a059764b6c29194133fc203b6c7c78c71838eef4"
+    },
+    "original_U": {
+      "path": "work/nonic-finite-case-221-column-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 80768,
+      "sha256": "4cbe8fe324adef79ec1208006600f4f44222ff2b24a2a984e5c5bf82c31234f1"
+    },
+    "original_sorted_source": {
+      "path": "work/nonic-finite-case-221-source-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 161536,
+      "sha256": "558663c5e50ef659f2d7c144538b4d79b969a5adafb8b06c493e69c114d8e954"
+    },
+    "combined_basis": {
+      "path": "work/nonic-mixed-second-order-344-column-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 161536,
+      "sha256": "1bd9743a30becf5343399d8028b6c3fa1f708e8e61ea8543884ae3e18072b891"
+    }
+  },
+  "old_row_rank_certificate": {
+    "path": "work/nonic-mixed-chi344-rank.json",
+    "path_base": "research unit root",
+    "bytes": 1096768,
+    "sha256": "59d4f1337a207fba951fcb88519dc7c24df34b3ad6ce5198b3e613549f711bab"
+  },
+  "planned_old_row_rank_certificate": "work/nonic-mixed-chi344-rank.json",
+  "planned_old_row_schur_certificate": "work/nonic-mixed-chi344-schur.json",
+  "old_column_rank_certificate": {
+    "path": "work/nonic-finite-case-221-rank.json",
+    "path_base": "research unit root",
+    "bytes": 717953,
+    "sha256": "5d71324b2875956eac6256a81d8589ea0fd096c9495278d70343a5abce54e8ef"
+  },
+  "old_row_manifest": {
+    "path": "work/nonic-mixed-chi344-manifest.json",
+    "path_base": "research unit root",
+    "bytes": 6237,
+    "sha256": "c535b4a539b22973bd7e6fb0931b9afff216bba45adebfc34cf9bb13b14efdb8"
+  },
+  "old_column_manifest": {
+    "path": "work/nonic-finite-case-221-manifest.json",
+    "path_base": "research unit root",
+    "bytes": 4088,
+    "sha256": "fe0f8f8b420f855c7655780c96426ac828d60a4b233400f97bbf61cbd965a82c"
+  },
+  "preparation_source": {
+    "path": "work/nonic-mixed-second-order-344-prepare-snapshot.py",
+    "path_base": "research unit root",
+    "bytes": 9249,
+    "sha256": "23207799281e18fa9b0f0133a3702c2487ea72e9e0f772616f162ee6f5c8889a"
+  },
+  "transport_helper_source": {
+    "path": "work/nonic-mixed-second-order-111-prepare-snapshot.py",
+    "path_base": "research unit root",
+    "bytes": 11023,
+    "sha256": "a209686fb509998ddcd19453fb38dbbf6f802197db751badfbc74dd039f34d87"
+  },
+  "cross_generator_source": {
+    "path": "work/nonic-mixed-cross-stream.cpp",
+    "path_base": "research unit root",
+    "bytes": 7606,
+    "sha256": "6f1e14dea6cb219aa962d84799d5e910e2cdb6216e17e7bcaac28f66be8d36a2"
+  },
+  "included_generator_source": {
+    "path": "work/nonic-wall-star-stream.cpp",
+    "path_base": "research unit root",
+    "bytes": 12939,
+    "sha256": "3080002288aa77b4dcc5a4fdd54c836f9d63913a8e3b2da797fc852c5c26958e"
+  },
+  "planned_cross_argv": [
+    "/tmp/nonic-mixed-cross-stream",
+    "--row-basis",
+    "work/nonic-mixed-second-order-344-row-mask.bin",
+    "--column-basis",
+    "work/nonic-mixed-second-order-344-column-mask.bin",
+    "--coeff",
+    "work/nonic-mixed-second-order-344-coefficient.bin",
+    "--prime",
+    "251",
+    "--output",
+    "tmp/nonic-mixed-second-order-344-cross-block.bin"
+  ],
+  "stream_format": "packed little-endian uint32 row, uint32 column, uint16 residue",
+  "elapsed_seconds": 0.22609862498939037,
+  "old_row_schur_certificate": {
+    "path": "work/nonic-mixed-chi344-schur.json",
+    "path_base": "research unit root",
+    "bytes": 318577,
+    "sha256": "3ad50ca038e88508da7ba2f299ef7bb615542f5626670c8c067a07b862ef2d5f"
+  },
+  "actual_kernel_finalization": {
+    "pre_schur_manifest": {
+      "path": "work/nonic-mixed-second-order-344-manifest-pre-schur-snapshot.json",
+      "path_base": "research unit root",
+      "bytes": 8798,
+      "sha256": "9d2e442e635493b5ca954000f157ed2dbb21d45b1562b1bf961ed8c21a0c10eb"
+    },
+    "source": {
+      "path": "work/nonic-mixed-second-order-344-finalize.py",
+      "path_base": "research unit root",
+      "bytes": 2088,
+      "sha256": "2b9de4fb1190ec6c96cd6a96e6abcb35b89048260790d15e613f23c688f0c126"
+    },
+    "reason": "the physical Schur result now determines k; this is not a theoretical lower bound"
+  }
+}

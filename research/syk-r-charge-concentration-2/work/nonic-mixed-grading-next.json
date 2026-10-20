@@ -5,8 +5,8 @@
   "surplus_h11_budget_above_parity": 440,
   "remaining_orbit_count_after_first_pilot": 14,
   "remaining_character_count_after_first_pilot": 684,
-  "current_remaining_orbit_count": 13,
-  "current_remaining_character_count": 675,
+  "current_remaining_orbit_count": 8,
+  "current_remaining_character_count": 255,
   "label_map": {
     "I": [
       0,
@@ -123,6 +123,26 @@
         "mapped_right_character": 1353,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
+      },
+      "known_literal_left_raw_nullity": null,
+      "literal_left_new_evidence": null,
+      "current_mixed_certificate": {
+        "record": "nonic-mixed-second-order-020-coupling.json",
+        "method": "second-order kernel form",
+        "old_character_pair": [
+          320,
+          1353
+        ],
+        "old_kernel_dimension": 1068,
+        "second_order_rank": 1064,
+        "raw_nullity_upper_bound_generic": 4,
+        "h11_upper_bound_generic": 0,
+        "literal_old_character_pair": [
+          320,
+          1353
+        ],
+        "perturbation_old_character": 1033,
+        "transported_perturbation_old_character": 1033
       }
     },
     {
@@ -130,8 +150,8 @@
       "full_type": "OO",
       "nonzero_partial_count": 1,
       "character_orbit_size": 216,
-      "currently_generic_h11_zero_certified": false,
-      "current_generic_h11_upper_bound": null,
+      "currently_generic_h11_zero_certified": true,
+      "current_generic_h11_upper_bound": 0,
       "purpose": "new literal 210 block, shared with next two",
       "literal_left_character": 91,
       "literal_right_character": 1097,
@@ -208,15 +228,18 @@
         "mapped_right_character": 1115,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
-      }
+      },
+      "known_literal_left_raw_nullity": 0,
+      "literal_left_new_evidence": "nonic-mixed-chi91-schur.json",
+      "current_mixed_certificate": null
     },
     {
       "priority": 2,
       "full_type": "11",
       "nonzero_partial_count": 1,
       "character_orbit_size": 6,
-      "currently_generic_h11_zero_certified": false,
-      "current_generic_h11_upper_bound": null,
+      "currently_generic_h11_zero_certified": true,
+      "current_generic_h11_upper_bound": 0,
       "purpose": "reuse the same new literal 210 block",
       "literal_left_character": 91,
       "literal_right_character": 1088,
@@ -293,15 +316,18 @@
         "mapped_right_character": 1088,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
-      }
+      },
+      "known_literal_left_raw_nullity": 0,
+      "literal_left_new_evidence": "nonic-mixed-chi91-schur.json",
+      "current_mixed_certificate": null
     },
     {
       "priority": 2,
       "full_type": "1O",
       "nonzero_partial_count": 1,
       "character_orbit_size": 72,
-      "currently_generic_h11_zero_certified": false,
-      "current_generic_h11_upper_bound": null,
+      "currently_generic_h11_zero_certified": true,
+      "current_generic_h11_upper_bound": 0,
       "purpose": "reuse the same new literal 210 block",
       "literal_left_character": 91,
       "literal_right_character": 1089,
@@ -378,6 +404,26 @@
         "mapped_right_character": 1112,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
+      },
+      "known_literal_left_raw_nullity": 0,
+      "literal_left_new_evidence": "nonic-mixed-chi91-schur.json",
+      "current_mixed_certificate": {
+        "record": "nonic-mixed-second-order-111-coupling.json",
+        "method": "second-order kernel form",
+        "old_character_pair": [
+          81,
+          1112
+        ],
+        "literal_old_character_pair": [
+          91,
+          1089
+        ],
+        "perturbation_old_character": 1050,
+        "transported_perturbation_old_character": 1033,
+        "old_kernel_dimension": 312,
+        "second_order_rank": 312,
+        "raw_nullity_upper_bound_generic": 0,
+        "h11_upper_bound_generic": 0
       }
     },
     {
@@ -385,8 +431,8 @@
       "full_type": "0O",
       "nonzero_partial_count": 2,
       "character_orbit_size": 108,
-      "currently_generic_h11_zero_certified": false,
-      "current_generic_h11_upper_bound": null,
+      "currently_generic_h11_zero_certified": true,
+      "current_generic_h11_upper_bound": 0,
       "purpose": "new literal 120 kernel; reuse 221 solve",
       "literal_left_character": 344,
       "literal_right_character": 1353,
@@ -463,6 +509,26 @@
         "mapped_right_character": 1369,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
+      },
+      "known_literal_left_raw_nullity": 1824,
+      "literal_left_new_evidence": "nonic-mixed-chi344-schur.json",
+      "current_mixed_certificate": {
+        "record": "nonic-mixed-second-order-344-coupling.json",
+        "method": "second-order kernel form",
+        "old_character_pair": [
+          336,
+          1369
+        ],
+        "literal_old_character_pair": [
+          344,
+          1353
+        ],
+        "perturbation_old_character": 1041,
+        "transported_perturbation_old_character": 1033,
+        "old_kernel_dimension": 1824,
+        "second_order_rank": 1824,
+        "raw_nullity_upper_bound_generic": 0,
+        "h11_upper_bound_generic": 0
       }
     },
     {
@@ -548,7 +614,10 @@
         "mapped_right_character": 1368,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
-      }
+      },
+      "known_literal_left_raw_nullity": null,
+      "literal_left_new_evidence": null,
+      "current_mixed_certificate": null
     },
     {
       "priority": 5,
@@ -633,15 +702,18 @@
         "mapped_right_character": 1113,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
-      }
+      },
+      "known_literal_left_raw_nullity": null,
+      "literal_left_new_evidence": null,
+      "current_mixed_certificate": null
     },
     {
       "priority": 6,
       "full_type": "01",
       "nonzero_partial_count": 2,
       "character_orbit_size": 18,
-      "currently_generic_h11_zero_certified": false,
-      "current_generic_h11_upper_bound": null,
+      "currently_generic_h11_zero_certified": true,
+      "current_generic_h11_upper_bound": 0,
       "purpose": "reuse literal 120; first and higher order",
       "literal_left_character": 344,
       "literal_right_character": 1345,
@@ -718,6 +790,30 @@
         "mapped_right_character": 1345,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
+      },
+      "known_literal_left_raw_nullity": 1824,
+      "literal_left_new_evidence": "nonic-mixed-chi344-schur.json",
+      "current_mixed_certificate": {
+        "record": "nonic-mixed-two-kernel-344-coupling.json",
+        "method": "first-order kernel pairing and second-order residual form",
+        "old_character_pair": [
+          328,
+          1345
+        ],
+        "literal_old_character_pair": [
+          344,
+          1345
+        ],
+        "perturbation_old_character": 1049,
+        "transported_perturbation_old_character": 1033,
+        "old_kernel_dimension": 1824,
+        "right_old_kernel_dimension": 1128,
+        "first_order_record": "nonic-mixed-two-kernel-344-residual.json",
+        "first_order_rank": 1128,
+        "first_order_residual_dimension": 696,
+        "second_order_rank": 696,
+        "raw_nullity_upper_bound_generic": 0,
+        "h11_upper_bound_generic": 0
       }
     },
     {
@@ -803,7 +899,10 @@
         "mapped_right_character": 1089,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
-      }
+      },
+      "known_literal_left_raw_nullity": null,
+      "literal_left_new_evidence": null,
+      "current_mixed_certificate": null
     },
     {
       "priority": 7,
@@ -888,7 +987,10 @@
         "mapped_right_character": 1051,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
-      }
+      },
+      "known_literal_left_raw_nullity": null,
+      "literal_left_new_evidence": null,
+      "current_mixed_certificate": null
     },
     {
       "priority": 7,
@@ -973,7 +1075,10 @@
         "mapped_right_character": 1024,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
-      }
+      },
+      "known_literal_left_raw_nullity": null,
+      "literal_left_new_evidence": null,
+      "current_mixed_certificate": null
     },
     {
       "priority": 7,
@@ -1058,7 +1163,10 @@
         "mapped_right_character": 1048,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
-      }
+      },
+      "known_literal_left_raw_nullity": null,
+      "literal_left_new_evidence": null,
+      "current_mixed_certificate": null
     },
     {
       "priority": 8,
@@ -1143,7 +1251,10 @@
         "mapped_right_character": 1049,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
-      }
+      },
+      "known_literal_left_raw_nullity": null,
+      "literal_left_new_evidence": null,
+      "current_mixed_certificate": null
     },
     {
       "priority": 8,
@@ -1228,7 +1339,10 @@
         "mapped_right_character": 1025,
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
-      }
+      },
+      "known_literal_left_raw_nullity": null,
+      "literal_left_new_evidence": null,
+      "current_mixed_certificate": null
     }
   ],
   "first_order_obstruction": [

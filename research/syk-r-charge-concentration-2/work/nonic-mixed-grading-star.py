@@ -67,9 +67,32 @@ def run():
             "raw_nullity_upper_bound_generic": new_020["residual_nullity"],
             "cohomology_upper_bound_generic": new_020["residual_nullity"] - 4,
         }
+    new_210_path = DIRECTORY / "nonic-mixed-chi91-schur.json"
+    if new_210_path.exists():
+        new_210 = json.loads(new_210_path.read_text())
+        old["210"] = {
+            "status": f"new literal character 91 certificate {new_210_path.name}",
+            "raw_nullity_upper_bound_generic": new_210["residual_nullity"],
+            "cohomology_upper_bound_generic": new_210["residual_nullity"],
+            "source_record": new_210_path.name,
+            "literal_old_character": 91,
+        }
+    new_120_path = DIRECTORY / "nonic-mixed-chi344-schur.json"
+    if new_120_path.exists():
+        new_120 = json.loads(new_120_path.read_text())
+        old["120"] = {
+            "status": f"new literal character 344 certificate {new_120_path.name}",
+            "raw_nullity_upper_bound_generic": new_120["residual_nullity"],
+            "cohomology_upper_bound_generic": new_120["residual_nullity"],
+            "source_record": new_120_path.name,
+            "literal_old_character": 344,
+        }
     mixed_paths = {
         ("00", 1): DIRECTORY / "nonic-mixed-second-order-coupling.json",
         ("00", 2): DIRECTORY / "nonic-mixed-second-order-020-coupling.json",
+        ("1O", 1): DIRECTORY / "nonic-mixed-second-order-111-coupling.json",
+        ("0O", 2): DIRECTORY / "nonic-mixed-second-order-344-coupling.json",
+        ("01", 2): DIRECTORY / "nonic-mixed-two-kernel-344-coupling.json",
     }
     records = []
     for full_type, first, second, full_weight in (
@@ -126,6 +149,7 @@ def run():
                     "evidence_status": evidence.get("status", "uncomputed"),
                     "raw_nullity_upper_bound_generic": raw_upper,
                     "h11_upper_bound_generic": evidence.get("cohomology_upper_bound_generic"),
+                    **{key: evidence[key] for key in ("source_record", "literal_old_character") if key in evidence},
                 })
             both_zero = all(r["h11_upper_bound_generic"] == 0 for r in inheritance)
             pilot_path = mixed_paths.get((full_type, b))
@@ -133,15 +157,37 @@ def run():
                 json.loads(pilot_path.read_text())
                 if pilot_path is not None and pilot_path.exists() else None
             )
+            first_order_path = DIRECTORY / "nonic-mixed-two-kernel-344-residual.json"
+            first_order = (
+                json.loads(first_order_path.read_text())
+                if (full_type, b) == ("01", 2) and pilot is not None else None
+            )
+            old_kernel_dimension = (
+                first_order["a_cols"] if first_order is not None
+                else pilot.get("kernel_cols", pilot.get("rhs_width")) if pilot is not None else None
+            )
+            new_raw_upper = (
+                pilot.get("formal_wall_nullity_upper_bound", old_kernel_dimension - pilot["rank"])
+                if pilot is not None else None
+            )
             mixed_certificate = (
                 {
                     "record": pilot_path.name,
-                    "method": "second-order kernel form",
+                    "method": "first-order kernel pairing and second-order residual form" if first_order is not None else "second-order kernel form",
                     "old_character_pair": [character, character ^ RELATION_INTEGER],
-                    "old_kernel_dimension": pilot["kernel_cols"],
+                    "literal_old_character_pair": {("1O", 1): [91, 1089], ("0O", 2): [344, 1353], ("01", 2): [344, 1345]}.get((full_type, b), [character, character ^ RELATION_INTEGER]),
+                    "perturbation_old_character": {("1O", 1): 1050, ("0O", 2): 1041, ("01", 2): 1049}.get((full_type, b), 1033),
+                    "transported_perturbation_old_character": 1033,
+                    "old_kernel_dimension": old_kernel_dimension,
                     "second_order_rank": pilot["rank"],
-                    "raw_nullity_upper_bound_generic": pilot["kernel_cols"] - pilot["rank"],
-                    "h11_upper_bound_generic": max(0, pilot["kernel_cols"] - pilot["rank"] - incoming),
+                    "raw_nullity_upper_bound_generic": new_raw_upper,
+                    "h11_upper_bound_generic": max(0, new_raw_upper - incoming),
+                    **({
+                        "right_old_kernel_dimension": first_order["d_cols"],
+                        "first_order_record": first_order_path.name,
+                        "first_order_rank": first_order["rank"],
+                        "first_order_residual_dimension": first_order["residual_dimension"],
+                    } if first_order is not None else {}),
                 }
                 if pilot is not None
                 else None
@@ -234,7 +280,7 @@ def run():
                 "full_type", "nonzero_partial_count", "character_orbit_size",
                 "source_dimension", "incoming_degree_two_dimension", "ordinary_h11_parity",
                 "generic_raw_nullity_upper_bound", "generic_h11_upper_bound",
-                "generic_h11_zero_certified", "old_case_pair", "mixed_certificate",
+                "generic_h11_zero_certified", "old_case_pair", "mixed_certificate", "old_evidence",
             )
         } for r in records],
     }

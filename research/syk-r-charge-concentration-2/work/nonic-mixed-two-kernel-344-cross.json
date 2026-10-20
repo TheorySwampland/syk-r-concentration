@@ -1,0 +1,79 @@
+{
+  "status": "literal two-kernel cross stream generated",
+  "construction": {
+    "status": "exact physical mixed cross-block generated",
+    "ambient_dimension": 31,
+    "basis_degree": 11,
+    "coefficient_degree": 9,
+    "prime": 251,
+    "rows": 42608,
+    "columns": 37864,
+    "coefficient_records": 8568,
+    "coefficient_zero": 24,
+    "closed_disjoint_pairs": 2722560,
+    "nonzero_records": 2715702,
+    "matrix_bytes": 27157020,
+    "seconds": 0.195514,
+    "pairing": "top(row wedge coefficient wedge column)",
+    "basis_order": "supplied input order for each basis",
+    "coordinate_filter": false,
+    "record_format": "little-endian packed <IIH>"
+  },
+  "matrix": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-two-kernel-344-cross-block.bin",
+    "sha256": "6870774f96a936e0f100fe3ee3dfbc59fc0640fe06420706366ab7732b6f2388",
+    "bytes": 27157020
+  },
+  "stage": "cross",
+  "command": [
+    "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-mixed-cross-stream-603a62be0caccbca045f",
+    "--row-basis",
+    "work/nonic-mixed-two-kernel-344-row-mask.bin",
+    "--column-basis",
+    "work/nonic-mixed-two-kernel-344-column-mask.bin",
+    "--coeff",
+    "work/nonic-mixed-two-kernel-344-coefficient.bin",
+    "--prime",
+    "251",
+    "--output",
+    "tmp/nonic-mixed-two-kernel-344-cross-block.bin"
+  ],
+  "process_limit_seconds": 300,
+  "wall_seconds": 0.20101304101990536,
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-two-kernel-344-manifest.json",
+    "sha256": "a1257f6db1895e3ae8e6e403c6dac57cd5e64388da02b8e9375eba415c3a9f46",
+    "bytes": 9189
+  },
+  "a_kernel_certificate": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-second-order-344-kernel.json",
+    "sha256": "226cf0fc72980b3c865b55517f8a75d182761a5e18255690adae52057be48b13",
+    "bytes": 691552
+  },
+  "d_kernel_certificate": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-two-kernel-344-d-kernel.json",
+    "sha256": "ec8142799072a87991e5ecae6009263cdcb735148da98ada1278f817c91c8581",
+    "bytes": 1853652
+  },
+  "closed_certificate_sha256": {
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-two-kernel-344-manifest.json": "a1257f6db1895e3ae8e6e403c6dac57cd5e64388da02b8e9375eba415c3a9f46",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-second-order-344-kernel.json": "226cf0fc72980b3c865b55517f8a75d182761a5e18255690adae52057be48b13",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-two-kernel-344-d-kernel.json": "ec8142799072a87991e5ecae6009263cdcb735148da98ada1278f817c91c8581",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-chi344-schur.json": "3ad50ca038e88508da7ba2f299ef7bb615542f5626670c8c067a07b862ef2d5f",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-case-121-rank.json": "09a370581345564ead107db8f43ade50b647e6e3af418507fdf0ca3e6d189176"
+  },
+  "closed_certificate_unchanged": true,
+  "source_sha256": {
+    "nonic-wall-rank-engine.cpp": "a636de0de438e201b12bc4be7905e4affa1d5ebdad2d58d409ddc7a1e86f1d07",
+    "nonic-wall-schur-engine.cpp": "ad33cfa40912dc5f16914c1856561cda1bc365665f35251d1eb5cd73e390cea5",
+    "nonic-mixed-kernel-engine.cpp": "44aa10a4afe7cd1a81907ea8c3fe8223ab8b28683ba5f9b02a0d6cea252039a9",
+    "nonic-mixed-second-order-engine.cpp": "2c2f6e16f1c838793a87a3f9e005a715b76cb77a6a496e03a131932094de7f52",
+    "nonic-mixed-cross-stream.cpp": "6f1e14dea6cb219aa962d84799d5e910e2cdb6216e17e7bcaac28f66be8d36a2",
+    "nonic-wall-star-stream.cpp": "3080002288aa77b4dcc5a4fdd54c836f9d63913a8e3b2da797fc852c5c26958e"
+  },
+  "wrapper_sha256": "67b6ea7df8d3b18f6ae8f92897e52582147c1004a06ccb60ab875d8958d9b43d",
+  "incoming_dimension": 0,
+  "orbit_weight": 18,
+  "formal_wall_dimension": 80472,
+  "scope": "literal 344/1345 mixed orbit (01,b=2)"
+}

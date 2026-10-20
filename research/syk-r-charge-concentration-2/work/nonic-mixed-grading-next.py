@@ -11,6 +11,10 @@ census = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(census)
 star = json.loads((DIRECTORY / "nonic-mixed-grading-star.json").read_text())
 orbits = {(r["full_type"], r["nonzero_partial_count"]): r for r in star["record"]}
+chi91_path = DIRECTORY / "nonic-mixed-chi91-schur.json"
+chi91 = json.loads(chi91_path.read_text()) if chi91_path.exists() else None
+chi344_path = DIRECTORY / "nonic-mixed-chi344-schur.json"
+chi344 = json.loads(chi344_path.read_text()) if chi344_path.exists() else None
 
 I = list(range(8))
 T = [0, 3, 1, 2, 4, 7, 5, 6]
@@ -82,6 +86,7 @@ for priority, name, b, left, right, first, second, swap, purpose in jobs:
         "character_orbit_size": orbit["character_orbit_size"],
         "currently_generic_h11_zero_certified": orbit["generic_h11_zero_certified"],
         "current_generic_h11_upper_bound": orbit["generic_h11_upper_bound"],
+        "current_mixed_certificate": orbit["mixed_certificate"],
         "purpose": purpose,
         "literal_left_character": left,
         "literal_right_character": right,
@@ -98,6 +103,14 @@ for priority, name, b, left, right, first, second, swap, purpose in jobs:
         "minimum_raw_target_if_optimizing_this_orbit": orbit["incoming_degree_two_dimension"] + orbit["ordinary_h11_parity"],
         "cost_of_two_extra_h11_dimensions": 2 * orbit["character_orbit_size"],
         "known_literal_right_raw_nullity": known_literal_right_raw.get(right),
+        "known_literal_left_raw_nullity": (
+            chi91["residual_nullity"] if left == 91 and chi91 is not None
+            else chi344["residual_nullity"] if left == 344 and chi344 is not None else None
+        ),
+        "literal_left_new_evidence": (
+            chi91_path.name if left == 91 and chi91 is not None
+            else chi344_path.name if left == 344 and chi344 is not None else None
+        ),
         "whole_coordinate_transport": {
             "first_full_label_map": first,
             "second_full_label_map": second,

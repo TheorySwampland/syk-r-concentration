@@ -1,6 +1,6 @@
 # Coupled finite grading
 
-Status: the selected rank-ten quotient passes the degree/charge Hall gate including all five original regions, as well as the ordinary parity gate. Incoming injection and zero common annihilator are inherited. Five of its eighteen character orbits now have generic degree-eleven cohomology zero: three by inherited certificates and two by successful physical second-order kernel computations. They cover \(349\) characters. The remaining orbit and total-kernel status is tracked in the [upper-bound ledger](nonic-mixed-grading-ledger.json); the whole-family target remains unproved.
+Status: the selected rank-ten quotient passes the degree/charge Hall gate including all five original regions, as well as the ordinary parity gate. Incoming injection and zero common annihilator are inherited. Ten of its eighteen character orbits now have generic degree-eleven cohomology zero: five from old-block rank certificates, four from physical second-order kernel computations, and one from a first-order pairing followed by a second-order residual form. They cover \(769\) characters. The remaining orbit and total-kernel status is tracked in the [upper-bound ledger](nonic-mixed-grading-ledger.json); the whole-family target remains unproved.
 
 ## Coefficient family
 
@@ -89,29 +89,43 @@ The old type notation is \(abs\), where \(a\) is the number of nonzero full-regi
 | \(00\) | 2 | 9 | \(020+221\) | 80824 | 4 | Second order |
 | \(01\) | 0 | 2 | \(100+101\) | 75969 | 8 | No |
 | \(01\) | 1 | 12 | \(110+111\) | 78012 | 2 | No |
-| \(01\) | 2 | 18 | \(120+121\) | 80472 | 0 | No |
+| \(01\) | 2 | 18 | \(120+121\) | 80472 | 0 | First and second order |
 | \(0O\) | 0 | 12 | \(100+201\) | 78171 | 6 | No |
 | \(0O\) | 1 | 72 | \(110+211\) | 80648 | 2 | No |
-| \(0O\) | 2 | 108 | \(120+221\) | 82992 | 0 | No |
+| \(0O\) | 2 | 108 | \(120+221\) | 82992 | 0 | Second order |
 | \(11\) | 0 | 1 | \(200+001\) | 79641 | 7 | No |
-| \(11\) | 1 | 6 | \(210+011\) | 78306 | 4 | No |
+| \(11\) | 1 | 6 | \(210+011\) | 78306 | 4 | New literal old \(210\) |
 | \(11\) | 2 | 9 | \(220+021\) | 79676 | 0 | Inherited |
 | \(1O\) | 0 | 12 | \(200+101\) | 78159 | 3 | No |
-| \(1O\) | 1 | 72 | \(210+111\) | 80074 | 0 | No |
+| \(1O\) | 1 | 72 | \(210+111\) | 80074 | 0 | Second order |
 | \(1O\) | 2 | 108 | \(220+121\) | 82428 | 0 | No |
 | \(OO\) | 0 | 36 | \(200+201\) | 80361 | 1 | No |
-| \(OO\) | 1 | 216 | \(210+211\) | 82710 | 0 | No |
+| \(OO\) | 1 | 216 | \(210+211\) | 82710 | 0 | New literal old \(210\) |
 | \(OO\) | 2 | 324 | \(220+221\) | 84948 | 0 | Inherited |
 
 The counts sum to \(1024\), and the incoming dimensions sum with these weights to \(465\). Ordinary alternating parity forces only fourteen cohomology dimensions, hence raw kernel at least \(479\).
 
-The three inherited cases cover \(334\) characters. At \(\gamma=0\), both old summands have zero generic cohomology. Their nonempty rank-open sets intersect inside the old irreducible coefficient space, so the direct sum has the claimed rank at some common \(\alpha\). The corresponding nonzero minor persists as a nonzero polynomial on the enlarged family. This uses existing certificates without rerunning their computations.
+The initial three inherited cases cover \(334\) characters. At \(\gamma=0\), both old summands have zero generic cohomology. Their nonempty rank-open sets intersect inside the old irreducible coefficient space, so the direct sum has the claimed rank at some common \(\alpha\). The corresponding nonzero minor persists as a nonzero polynomial on the enlarged family. This uses existing certificates without rerunning their computations.
 
 The successful [second-order pilot](nonic-mixed-second-order-result.md) uses the literal old characters \(64\) and \(1097\), with the same old physical coefficient \(C_0\). The old \(010\) kernel has dimension \(452\); the old \(211\) partner is invertible. For one fixed allowed \(\gamma\), the \(452\times452\) effective second-order form has rank \(442\). Its actual ten incoming vectors have rank ten and are annihilated by this form. The resulting formal coefficient pencil therefore has generic raw nullity ten and \(H^{11}=0\) on the six characters of \(00,b=1\). This is a physical rank certificate, rather than a support argument.
 
 The second successful [physical coupling record](nonic-mixed-second-order-020-coupling.json) closes \(00,b=2\). Its new [old \(020\) Schur certificate](nonic-mixed-second-order-020-schur.json) gives wall rank \(39372\) in dimension \(40440\), hence raw nullity \(1068\). With the actual old \(221\) partner and the same fixed \(\gamma\), the effective form has rank \(1064\), leaving exactly the four verified incoming dimensions. Thus the nine characters of this orbit also have generic \(H^{11}=0\).
 
-The [star record](nonic-mixed-grading-star.json) supplies the exact old representative and mate for every row, the current certificate status, and all thirty-one coordinate choices. The [stopped old batch](nonic-finite-batch.json) is the source of the inherited evidence. In particular, old \(010,101,111,121\) had excess kernels at the stored specialization. Old \(100,110,120,200,210\) still lack a completed wall certificate in this snapshot.
+The new [literal old-\(210\) certificate](nonic-mixed-chi91-schur.json) has character \(91=(3,3,1,0,0)\), full physical wall rank \(43586/43586\), and full residual rank \(11430/11430\), at the same stored \(C_0\). Pairing it with literal old \(211\) character \(1097\) closes \(OO,b=1\), covering \(216\) characters. Pairing it with literal old \(011\) character \(1088\) gives raw nullity four, equal to incoming dimension, and closes \(11,b=1\), covering six more. The common coordinate transports in the continuation record place both conclusions in the selected \(1033\) family.
+
+The third successful [second-order coupling](nonic-mixed-second-order-111-coupling.json) uses this literal character-\(91\) block and old \(111\) character \(1089\). Its effective form has rank \(312/312\), giving full merged rank \(80074/80074\) and closing the \(72\) characters of \(1O,b=1\). The actual perturbation has old charge \(1050\), obtained by transporting the original perturbation with exterior signs. One common coordinate permutation then maps the whole coefficient witness and both bases into the selected charge-\(1033\) family.
+
+The fourth successful [second-order coupling](nonic-mixed-second-order-344-coupling.json) uses literal old character \(344\) and the invertible old \(221\) partner \(1353\). The new [old-\(120\) wall certificate](nonic-mixed-chi344-schur.json) gives rank \(40784/42608\), hence an actual kernel of dimension \(1824\). The charge-\(1041\) perturbation induces a full-rank \(1824\times1824\) second-order form, giving full merged rank \(82992\). After the common transport to charge \(1033\), this closes the \(108\) characters of \(0O,b=2\).
+
+The same literal kernel and the old \(121\) kernel at character \(1345\) now close \(01,b=2\). The [first-order pairing](nonic-mixed-two-kernel-344-residual.json), of size \(1824\times1128\), has rank \(1128\), leaving a \(696\)-dimensional residual. Its [second-order residual form](nonic-mixed-two-kernel-344-coupling.json) has full rank \(696\), with both compatible-solve conditions verified. The resulting physical rank bound is
+
+$$
+40784+36736+2\cdot1128+696=80472,
+$$
+
+the full merged dimension. Thus these eighteen characters also have generic \(H^{11}=0\). The next proposed \(1O,b=2\) computation instead needs the uncomputed literal character \(1346\) paired with old \(220\) character \(329\); the saved character-\(1345\) kernel cannot be substituted.
+
+The [star record](nonic-mixed-grading-star.json) supplies the exact old representative and mate for every row, the current certificate status, and all thirty-one coordinate choices. The [stopped old batch](nonic-finite-batch.json) is the source of the inherited evidence. In particular, old \(010,101,111,121\) had excess kernels at the stored specialization. Old \(100,110,200\) still lack a completed wall certificate in this snapshot.
 
 The [continuation plan](nonic-mixed-grading-next.md) prioritizes shared literal factors and the weighted global bound \(h^{11}\le454\), rather than requiring optimal rank in every small orbit. Every numerical transport must move the whole \(C_0+\gamma\), both source bases, and the exterior signs by one common coordinate permutation.
 
@@ -155,11 +169,11 @@ $$
 
 requiring \(6616304640\) bytes for one float32 array. Its conditional residual has dimension \(24492\), requiring \(2399432256\) bytes for a dense float32 square array. This largest case is \(OO,b=2\), which is already covered by inherited zero cohomology.
 
-Among the thirteen representatives unresolved after the two second-order certificates, the largest selected cross array is \(0O,b=2\):
+Among the eight representatives currently unresolved, the largest selected cross array is \(1O,b=2\):
 
 $$
-29832\times53160,\qquad
-6343476480\text{ bytes}.
+29652\times52776,\qquad
+6259655808\text{ bytes}.
 $$
 
 Every selected direct star exceeds the old two-GiB per-array limit. The family therefore needs a reduction exploiting the old block decomposition (1), or a different exact algorithm; a direct reuse of the former dense star workflow is not yet authorized or resource-compatible. The record gives conditional residual sizes, without asserting full row rank.
