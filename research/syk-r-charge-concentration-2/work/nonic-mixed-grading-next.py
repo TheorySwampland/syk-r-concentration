@@ -15,6 +15,10 @@ chi91_path = DIRECTORY / "nonic-mixed-chi91-schur.json"
 chi91 = json.loads(chi91_path.read_text()) if chi91_path.exists() else None
 chi344_path = DIRECTORY / "nonic-mixed-chi344-schur.json"
 chi344 = json.loads(chi344_path.read_text()) if chi344_path.exists() else None
+chi1346_path = DIRECTORY / "nonic-mixed-second-order-1346-kernel.json"
+chi1346 = json.loads(chi1346_path.read_text()) if chi1346_path.exists() else None
+chi88_path = DIRECTORY / "nonic-mixed-chi88-schur.json"
+chi88 = json.loads(chi88_path.read_text()) if chi88_path.exists() else None
 
 I = list(range(8))
 T = [0, 3, 1, 2, 4, 7, 5, 6]
@@ -55,10 +59,10 @@ jobs = [
     (2, "11", 1, 91, 1088, "U", "U", False, "reuse the same new literal 210 block"),
     (2, "1O", 1, 91, 1089, "T", "U", True, "reuse the same new literal 210 block"),
     (3, "0O", 2, 344, 1353, "I", "T", False, "new literal 120 kernel; reuse 221 solve"),
-    (4, "1O", 2, 329, 1346, "U", "I", True, "reuse literal 220; construct actual 121 at1346"),
-    (5, "0O", 1, 88, 1097, "I", "T", False, "new literal 110 kernel; reuse retained 211 solve"),
+    (4, "1O", 2, 329, 1346, "U", "I", True, "completed literal1346 kernel and second-order coupling against220"),
+    (5, "0O", 1, 88, 1097, "I", "T", False, "completed literal110 kernel second-order coupling against211"),
     (6, "01", 2, 344, 1345, "I", "U", False, "reuse literal 120; first and higher order"),
-    (6, "01", 1, 88, 1089, "I", "U", False, "reuse literal 110; first and higher order"),
+    (6, "01", 1, 88, 1089, "I", "U", False, "completed literal110/111 first-order pairing and second-order residual"),
     (7, "OO", 0, 27, 1033, "T", "T", False, "new literal 200 block, shared with next two"),
     (7, "11", 0, 27, 1024, "U", "U", False, "reuse the same new literal 200 block"),
     (7, "1O", 0, 27, 1025, "T", "U", True, "reuse the same new literal 200 block"),
@@ -67,6 +71,8 @@ jobs = [
 ]
 known_literal_right_raw = {1353: 0, 1097: 0, 1088: 4, 1089: 312, 1345: 1128,
                            1033: 0, 1024: 6, 1025: 714}
+if chi1346 is not None:
+    known_literal_right_raw[1346] = chi1346["kernel_dimension"]
 records = []
 for priority, name, b, left, right, first, second, swap, purpose in jobs:
     orbit = orbits[name, b]
@@ -103,13 +109,18 @@ for priority, name, b, left, right, first, second, swap, purpose in jobs:
         "minimum_raw_target_if_optimizing_this_orbit": orbit["incoming_degree_two_dimension"] + orbit["ordinary_h11_parity"],
         "cost_of_two_extra_h11_dimensions": 2 * orbit["character_orbit_size"],
         "known_literal_right_raw_nullity": known_literal_right_raw.get(right),
+        "literal_right_new_evidence": (
+            chi1346_path.name if right == 1346 and chi1346 is not None else None
+        ),
         "known_literal_left_raw_nullity": (
             chi91["residual_nullity"] if left == 91 and chi91 is not None
-            else chi344["residual_nullity"] if left == 344 and chi344 is not None else None
+            else chi344["residual_nullity"] if left == 344 and chi344 is not None
+            else chi88["residual_nullity"] if left == 88 and chi88 is not None else None
         ),
         "literal_left_new_evidence": (
             chi91_path.name if left == 91 and chi91 is not None
-            else chi344_path.name if left == 344 and chi344 is not None else None
+            else chi344_path.name if left == 344 and chi344 is not None
+            else chi88_path.name if left == 88 and chi88 is not None else None
         ),
         "whole_coordinate_transport": {
             "first_full_label_map": first,

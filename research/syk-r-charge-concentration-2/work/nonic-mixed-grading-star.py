@@ -87,12 +87,25 @@ def run():
             "source_record": new_120_path.name,
             "literal_old_character": 344,
         }
+    new_110_path = DIRECTORY / "nonic-mixed-chi88-schur.json"
+    if new_110_path.exists():
+        new_110 = json.loads(new_110_path.read_text())
+        old["110"] = {
+            "status": f"new literal character 88 certificate {new_110_path.name}",
+            "raw_nullity_upper_bound_generic": new_110["residual_nullity"],
+            "cohomology_upper_bound_generic": new_110["residual_nullity"] - 2,
+            "source_record": new_110_path.name,
+            "literal_old_character": 88,
+        }
     mixed_paths = {
         ("00", 1): DIRECTORY / "nonic-mixed-second-order-coupling.json",
         ("00", 2): DIRECTORY / "nonic-mixed-second-order-020-coupling.json",
         ("1O", 1): DIRECTORY / "nonic-mixed-second-order-111-coupling.json",
         ("0O", 2): DIRECTORY / "nonic-mixed-second-order-344-coupling.json",
         ("01", 2): DIRECTORY / "nonic-mixed-two-kernel-344-coupling.json",
+        ("1O", 2): DIRECTORY / "nonic-mixed-second-order-1346-coupling.json",
+        ("0O", 1): DIRECTORY / "nonic-mixed-second-order-88-coupling.json",
+        ("01", 1): DIRECTORY / "nonic-mixed-two-kernel-88-coupling.json",
     }
     records = []
     for full_type, first, second, full_weight in (
@@ -157,10 +170,13 @@ def run():
                 json.loads(pilot_path.read_text())
                 if pilot_path is not None and pilot_path.exists() else None
             )
-            first_order_path = DIRECTORY / "nonic-mixed-two-kernel-344-residual.json"
+            first_order_path = {
+                ("01", 2): DIRECTORY / "nonic-mixed-two-kernel-344-residual.json",
+                ("01", 1): DIRECTORY / "nonic-mixed-two-kernel-88-residual.json",
+            }.get((full_type, b))
             first_order = (
                 json.loads(first_order_path.read_text())
-                if (full_type, b) == ("01", 2) and pilot is not None else None
+                if first_order_path is not None and pilot is not None else None
             )
             old_kernel_dimension = (
                 first_order["a_cols"] if first_order is not None
@@ -175,13 +191,18 @@ def run():
                     "record": pilot_path.name,
                     "method": "first-order kernel pairing and second-order residual form" if first_order is not None else "second-order kernel form",
                     "old_character_pair": [character, character ^ RELATION_INTEGER],
-                    "literal_old_character_pair": {("1O", 1): [91, 1089], ("0O", 2): [344, 1353], ("01", 2): [344, 1345]}.get((full_type, b), [character, character ^ RELATION_INTEGER]),
-                    "perturbation_old_character": {("1O", 1): 1050, ("0O", 2): 1041, ("01", 2): 1049}.get((full_type, b), 1033),
+                    "literal_old_character_pair": {("1O", 1): [91, 1089], ("0O", 2): [344, 1353], ("01", 2): [344, 1345], ("1O", 2): [329, 1346], ("0O", 1): [88, 1097], ("01", 1): [88, 1089]}.get((full_type, b), [character, character ^ RELATION_INTEGER]),
+                    "perturbation_old_character": {("1O", 1): 1050, ("0O", 2): 1041, ("01", 2): 1049, ("1O", 2): 1035, ("0O", 1): 1041, ("01", 1): 1049}.get((full_type, b), 1033),
                     "transported_perturbation_old_character": 1033,
                     "old_kernel_dimension": old_kernel_dimension,
                     "second_order_rank": pilot["rank"],
                     "raw_nullity_upper_bound_generic": new_raw_upper,
                     "h11_upper_bound_generic": max(0, new_raw_upper - incoming),
+                    **({
+                        "old_kernel_character": 1346,
+                        "old_kernel_record": "nonic-mixed-second-order-1346-kernel.json",
+                        "literal_old_rank_record": "nonic-mixed-chi1346-rank.json",
+                    } if (full_type, b) == ("1O", 2) else {}),
                     **({
                         "right_old_kernel_dimension": first_order["d_cols"],
                         "first_order_record": first_order_path.name,

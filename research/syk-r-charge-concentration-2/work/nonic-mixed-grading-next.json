@@ -5,8 +5,8 @@
   "surplus_h11_budget_above_parity": 440,
   "remaining_orbit_count_after_first_pilot": 14,
   "remaining_character_count_after_first_pilot": 684,
-  "current_remaining_orbit_count": 8,
-  "current_remaining_character_count": 255,
+  "current_remaining_orbit_count": 5,
+  "current_remaining_character_count": 63,
   "label_map": {
     "I": [
       0,
@@ -536,9 +536,9 @@
       "full_type": "1O",
       "nonzero_partial_count": 2,
       "character_orbit_size": 108,
-      "currently_generic_h11_zero_certified": false,
-      "current_generic_h11_upper_bound": 1128,
-      "purpose": "reuse literal 220; construct actual 121 at1346",
+      "currently_generic_h11_zero_certified": true,
+      "current_generic_h11_upper_bound": 0,
+      "purpose": "completed literal1346 kernel and second-order coupling against220",
       "literal_left_character": 329,
       "literal_right_character": 1346,
       "literal_left_parts": [
@@ -571,7 +571,7 @@
       "ordinary_h11_parity": 0,
       "minimum_raw_target_if_optimizing_this_orbit": 0,
       "cost_of_two_extra_h11_dimensions": 216,
-      "known_literal_right_raw_nullity": null,
+      "known_literal_right_raw_nullity": 1128,
       "whole_coordinate_transport": {
         "first_full_label_map": "U",
         "second_full_label_map": "I",
@@ -617,16 +617,37 @@
       },
       "known_literal_left_raw_nullity": null,
       "literal_left_new_evidence": null,
-      "current_mixed_certificate": null
+      "current_mixed_certificate": {
+        "record": "nonic-mixed-second-order-1346-coupling.json",
+        "method": "second-order kernel form",
+        "old_character_pair": [
+          337,
+          1368
+        ],
+        "literal_old_character_pair": [
+          329,
+          1346
+        ],
+        "perturbation_old_character": 1035,
+        "transported_perturbation_old_character": 1033,
+        "old_kernel_dimension": 1128,
+        "second_order_rank": 1128,
+        "raw_nullity_upper_bound_generic": 0,
+        "h11_upper_bound_generic": 0,
+        "old_kernel_character": 1346,
+        "old_kernel_record": "nonic-mixed-second-order-1346-kernel.json",
+        "literal_old_rank_record": "nonic-mixed-chi1346-rank.json"
+      },
+      "literal_right_new_evidence": "nonic-mixed-second-order-1346-kernel.json"
     },
     {
       "priority": 5,
       "full_type": "0O",
       "nonzero_partial_count": 1,
       "character_orbit_size": 72,
-      "currently_generic_h11_zero_certified": false,
-      "current_generic_h11_upper_bound": null,
-      "purpose": "new literal 110 kernel; reuse retained 211 solve",
+      "currently_generic_h11_zero_certified": true,
+      "current_generic_h11_upper_bound": 0,
+      "purpose": "completed literal110 kernel second-order coupling against211",
       "literal_left_character": 88,
       "literal_right_character": 1097,
       "literal_left_parts": [
@@ -703,9 +724,26 @@
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
       },
-      "known_literal_left_raw_nullity": null,
-      "literal_left_new_evidence": null,
-      "current_mixed_certificate": null
+      "known_literal_left_raw_nullity": 1400,
+      "literal_left_new_evidence": "nonic-mixed-chi88-schur.json",
+      "current_mixed_certificate": {
+        "record": "nonic-mixed-second-order-88-coupling.json",
+        "method": "second-order kernel form",
+        "old_character_pair": [
+          80,
+          1113
+        ],
+        "literal_old_character_pair": [
+          88,
+          1097
+        ],
+        "perturbation_old_character": 1041,
+        "transported_perturbation_old_character": 1033,
+        "old_kernel_dimension": 1400,
+        "second_order_rank": 1398,
+        "raw_nullity_upper_bound_generic": 2,
+        "h11_upper_bound_generic": 0
+      }
     },
     {
       "priority": 6,
@@ -821,9 +859,9 @@
       "full_type": "01",
       "nonzero_partial_count": 1,
       "character_orbit_size": 12,
-      "currently_generic_h11_zero_certified": false,
-      "current_generic_h11_upper_bound": null,
-      "purpose": "reuse literal 110; first and higher order",
+      "currently_generic_h11_zero_certified": true,
+      "current_generic_h11_upper_bound": 0,
+      "purpose": "completed literal110/111 first-order pairing and second-order residual",
       "literal_left_character": 88,
       "literal_right_character": 1089,
       "literal_left_parts": [
@@ -900,9 +938,30 @@
         "mapped_perturbation_character": 1033,
         "scope": "transport whole C0+gamma and both bases with exterior monomial signs"
       },
-      "known_literal_left_raw_nullity": null,
-      "literal_left_new_evidence": null,
-      "current_mixed_certificate": null
+      "known_literal_left_raw_nullity": 1400,
+      "literal_left_new_evidence": "nonic-mixed-chi88-schur.json",
+      "current_mixed_certificate": {
+        "record": "nonic-mixed-two-kernel-88-coupling.json",
+        "method": "first-order kernel pairing and second-order residual form",
+        "old_character_pair": [
+          72,
+          1089
+        ],
+        "literal_old_character_pair": [
+          88,
+          1089
+        ],
+        "perturbation_old_character": 1049,
+        "transported_perturbation_old_character": 1033,
+        "old_kernel_dimension": 1400,
+        "second_order_rank": 1086,
+        "raw_nullity_upper_bound_generic": 2,
+        "h11_upper_bound_generic": 0,
+        "right_old_kernel_dimension": 312,
+        "first_order_record": "nonic-mixed-two-kernel-88-residual.json",
+        "first_order_rank": 312,
+        "first_order_residual_dimension": 1088
+      }
     },
     {
       "priority": 7,
