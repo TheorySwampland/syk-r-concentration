@@ -4,7 +4,7 @@ Date: 2026-10-20.
 
 Status: new analytic deduction, with a complete argument below from the accepted upstream degree-\(q\) input and small-injection seed. No independent review or new unconditional RC parameter is claimed. The result improves a sufficient wall-witness threshold; it does not supply the witness.
 
-Continuation: at the primary and secondary walls, the [two-block construction](star-construction-route.md) improves the range to \(q\ge3r\). The [higher-layer reconstruction](higher-layer-route.md) treats exterior corrections under an explicit lower-gap premise. The all-dimension theorem below is retained with its stated original range.
+Continuation: the [unified monomial proof](unified-star-route.md) now gives the full binomial bound for either star parity, in the linear range \(q\ge\max\{3r,2r+3\}\), at every ambient dimension covered below. The [unified exterior correction](unified-correction-route.md) treats higher degrees under its stated lower-gap premise. The proof below retains its original auxiliary-coefficient method and range.
 
 ## Result
 

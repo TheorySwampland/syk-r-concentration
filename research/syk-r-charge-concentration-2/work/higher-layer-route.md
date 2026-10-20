@@ -4,6 +4,8 @@ Date: 2026-10-20. Author: Lacia research team.
 
 Status: new deduction with a complete argument below, awaiting independent review. The general theorem assumes a lower cohomology gap; inherited nonic concentration supplies that premise for the degree-11 action theorem on 31 or more variables. The abstract reconstruction permits arbitrarily many incoming layers for its auxiliary odd coefficients, while the physical application stays below the second incoming layer of the physical coefficient. No new unconditional RC parameter or universal concentration theorem is claimed.
 
+The later [every-parity correction theorem](unified-correction-route.md) removes the matching and auxiliary-tuple conditions from the physical application, permits even star degree, and treats every coefficient degree from $r$ through $q-1$. The incoming Koszul construction below remains a proved auxiliary mechanism and records how the earlier result was obtained.
+
 ## Result
 
 Let $q,r$ be odd, $r\ge3$, let $t\ge1$, and put $p=q+t$. Assume

@@ -4,7 +4,7 @@ Date: 2026-10-20. Author: Lacia.
 
 Status: new complete deduction within this exploration, awaiting independent review. The proof below replaces the quadratic support-dimension restriction in the [averaged matching argument](averaged-matching-star-range.md). It supplies a coefficient with actual next-degree exactness in every sufficiently large linear coefficient subspace, using two lower-degree injection blocks. It does not construct the separate wall coefficient needed to prove a new RC parameter.
 
-The subsequent [scaled extension](scaled-star-propagation.md) preserves the range $q\ge3r$ in every larger ambient dimension and gives a conditional cumulative propagation formula.
+The subsequent [scaled extension](scaled-star-propagation.md) preserves the range $q\ge3r$ in every larger ambient dimension and gives a conditional cumulative propagation formula. The later [unified monomial proof](unified-star-route.md) gives the stronger full binomial action bound in every such dimension and allows either star parity, without requiring an auxiliary exact coefficient. The two-block exact-coefficient construction below remains valid.
 
 ## Result
 

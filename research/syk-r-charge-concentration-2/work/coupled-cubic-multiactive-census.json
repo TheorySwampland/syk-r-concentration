@@ -1,0 +1,93 @@
+{
+  "status": "exact coefficient arithmetic; no physical wall matrix",
+  "three_block_dimension": [
+    7,
+    9,
+    10
+  ],
+  "local_rank_polynomial": {
+    "7": [
+      1,
+      7,
+      21,
+      7,
+      1
+    ],
+    "9": [
+      1,
+      9,
+      36,
+      80,
+      36,
+      9,
+      1
+    ],
+    "10": [
+      1,
+      10,
+      45,
+      119,
+      119,
+      45,
+      10,
+      1
+    ]
+  },
+  "coefficient_extraction_polynomial": {
+    "7": [
+      1,
+      6,
+      6,
+      1
+    ],
+    "9": [
+      1,
+      8,
+      24,
+      24,
+      8,
+      1
+    ],
+    "10": [
+      1,
+      9,
+      35,
+      0,
+      35,
+      9,
+      1
+    ]
+  },
+  "pure_degree_3_rank_bound": {
+    "7": 25299,
+    "9": 21363,
+    "10": 20952
+  },
+  "degree_2_plus_1_bound_by_constant_block": {
+    "7": 11121,
+    "9": 8613,
+    "10": 8781
+  },
+  "trilinear_rank_bound": 15528,
+  "uniform_degree_3_rank_bound": 8613,
+  "three_multiplier_source_dimension": 7701,
+  "ideal_dimension": {
+    "2": {
+      "degree_12": 9010001,
+      "degree_23": 820014628
+    },
+    "3": {
+      "degree_12": 26066,
+      "degree_23": 532661476
+    },
+    "4": {
+      "degree_12": 1,
+      "degree_23": 78344714
+    }
+  },
+  "leading_target_dimension": 454316762,
+  "one_cohomology_layer_removed": 597348,
+  "actual_second_layer_rank_bound": 623380,
+  "actual_second_layer_kernel_bound": 8386621,
+  "unresolved_free_source_dimension": 8386416
+}

@@ -160,9 +160,9 @@ N_\delta(vK,-)=0.
 \tag{10}
 \]
 
-For pure \(\delta\), the endpoint corank is therefore at least 180. These classes are independent of the nondegenerate space (4). At the smallest currently allowed critical dimension \(d=181\), the sufficient target \(2d+e\le560\) permits only eighteen additional endpoint kernel dimensions beyond these 180.
+For pure \(\delta\), these 180 kernel classes are independent of the nondegenerate space (4). The later [linear-factor cone theorem](symmetry-breaking-endpoint-reduction.md) gives the much stronger universal bound \(e\ge64{,}512{,}239\), excluding pure \(\delta\) at the target \(2d+e\le560\). Thus the earlier eighteen-dimensional numerical margin based only on these isolates is superseded.
 
-This is a lower bound and a statement of the remaining numerical margin, not an upper bound on \(e\). The factor argument does not apply to \(\theta_H+t\delta\) when the added invariant coefficient acts nontrivially on \(vK\).
+The linear-factor obstruction does not apply to a general mixed \(\theta_H+t\delta\). The same later note gives an exact quotient and an absolute sufficient rank criterion for that mixed family, with the incoming boundaries retained.
 
 ## Breaking only the finite component
 

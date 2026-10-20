@@ -1,0 +1,325 @@
+{
+  "scope": "Hilbert-coefficient and incidence arithmetic; not a wall-rank certificate.",
+  "block_size": [
+    7,
+    9,
+    9,
+    10
+  ],
+  "local_free_hilbert": [
+    [
+      1,
+      7,
+      21,
+      7,
+      1
+    ],
+    [
+      1,
+      9,
+      36,
+      80,
+      36,
+      9,
+      1
+    ],
+    [
+      1,
+      9,
+      36,
+      80,
+      36,
+      9,
+      1
+    ],
+    [
+      1,
+      10,
+      45,
+      119,
+      119,
+      45,
+      10,
+      1
+    ]
+  ],
+  "local_homology_hilbert": [
+    [
+      0,
+      0,
+      0,
+      27,
+      27,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      81,
+      81,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      81,
+      81,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      81,
+      162,
+      81,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "whole_free_hilbert": [
+    1,
+    35,
+    595,
+    6508,
+    51038,
+    302779,
+    1397736,
+    5089176,
+    14660433,
+    33228794,
+    58474591,
+    78344714,
+    78344714,
+    58474591,
+    33228794,
+    14660433,
+    5089176,
+    1397736,
+    302779,
+    51038,
+    6508,
+    595,
+    35,
+    1
+  ],
+  "one_homology": [
+    {
+      "block_index": 1,
+      "block_size": 7,
+      "complement_free_prefix": [
+        1,
+        28,
+        378,
+        3267
+      ],
+      "degree_record": [
+        {
+          "local_degree": 3,
+          "homology_dimension": 27,
+          "complement_degree": 3,
+          "tuple_dimension": 9801,
+          "elementary_rank_lower_bound": 12870,
+          "evaluation_rank_lower_bound": 12870,
+          "source_dimension": 264627,
+          "incidence_closes": true
+        },
+        {
+          "local_degree": 4,
+          "homology_dimension": 27,
+          "complement_degree": 2,
+          "tuple_dimension": 1134,
+          "elementary_rank_lower_bound": 24310,
+          "evaluation_rank_lower_bound": 24310,
+          "source_dimension": 30618,
+          "incidence_closes": true
+        }
+      ],
+      "total_dimension": 295245,
+      "covered_dimension": 295245,
+      "uncovered_dimension": 0
+    },
+    {
+      "block_index": 2,
+      "block_size": 9,
+      "complement_free_prefix": [
+        1,
+        26,
+        325,
+        2567
+      ],
+      "degree_record": [
+        {
+          "local_degree": 3,
+          "homology_dimension": 3,
+          "complement_degree": 3,
+          "tuple_dimension": 7701,
+          "elementary_rank_lower_bound": 3003,
+          "evaluation_rank_lower_bound": 8613,
+          "source_dimension": 23103,
+          "incidence_closes": true
+        },
+        {
+          "local_degree": 4,
+          "homology_dimension": 81,
+          "complement_degree": 2,
+          "tuple_dimension": 975,
+          "elementary_rank_lower_bound": 6435,
+          "evaluation_rank_lower_bound": 6435,
+          "source_dimension": 78975,
+          "incidence_closes": true
+        },
+        {
+          "local_degree": 5,
+          "homology_dimension": 81,
+          "complement_degree": 1,
+          "tuple_dimension": 78,
+          "elementary_rank_lower_bound": 12870,
+          "evaluation_rank_lower_bound": 12870,
+          "source_dimension": 6318,
+          "incidence_closes": true
+        },
+        {
+          "local_degree": 6,
+          "homology_dimension": 3,
+          "complement_degree": 0,
+          "tuple_dimension": 3,
+          "elementary_rank_lower_bound": 24310,
+          "evaluation_rank_lower_bound": 24310,
+          "source_dimension": 9,
+          "incidence_closes": true
+        }
+      ],
+      "total_dimension": 108405,
+      "covered_dimension": 108405,
+      "uncovered_dimension": 0
+    },
+    {
+      "block_index": 3,
+      "block_size": 9,
+      "complement_free_prefix": [
+        1,
+        26,
+        325,
+        2567
+      ],
+      "degree_record": [
+        {
+          "local_degree": 3,
+          "homology_dimension": 3,
+          "complement_degree": 3,
+          "tuple_dimension": 7701,
+          "elementary_rank_lower_bound": 3003,
+          "evaluation_rank_lower_bound": 8613,
+          "source_dimension": 23103,
+          "incidence_closes": true
+        },
+        {
+          "local_degree": 4,
+          "homology_dimension": 81,
+          "complement_degree": 2,
+          "tuple_dimension": 975,
+          "elementary_rank_lower_bound": 6435,
+          "evaluation_rank_lower_bound": 6435,
+          "source_dimension": 78975,
+          "incidence_closes": true
+        },
+        {
+          "local_degree": 5,
+          "homology_dimension": 81,
+          "complement_degree": 1,
+          "tuple_dimension": 78,
+          "elementary_rank_lower_bound": 12870,
+          "evaluation_rank_lower_bound": 12870,
+          "source_dimension": 6318,
+          "incidence_closes": true
+        },
+        {
+          "local_degree": 6,
+          "homology_dimension": 3,
+          "complement_degree": 0,
+          "tuple_dimension": 3,
+          "elementary_rank_lower_bound": 24310,
+          "evaluation_rank_lower_bound": 24310,
+          "source_dimension": 9,
+          "incidence_closes": true
+        }
+      ],
+      "total_dimension": 108405,
+      "covered_dimension": 108405,
+      "uncovered_dimension": 0
+    },
+    {
+      "block_index": 4,
+      "block_size": 10,
+      "complement_free_prefix": [
+        1,
+        25,
+        300,
+        2264
+      ],
+      "degree_record": [
+        {
+          "local_degree": 4,
+          "homology_dimension": 81,
+          "complement_degree": 2,
+          "tuple_dimension": 900,
+          "elementary_rank_lower_bound": 3003,
+          "evaluation_rank_lower_bound": 3003,
+          "source_dimension": 72900,
+          "incidence_closes": true
+        },
+        {
+          "local_degree": 5,
+          "homology_dimension": 162,
+          "complement_degree": 1,
+          "tuple_dimension": 75,
+          "elementary_rank_lower_bound": 6435,
+          "evaluation_rank_lower_bound": 6435,
+          "source_dimension": 12150,
+          "incidence_closes": true
+        },
+        {
+          "local_degree": 6,
+          "homology_dimension": 81,
+          "complement_degree": 0,
+          "tuple_dimension": 3,
+          "elementary_rank_lower_bound": 12870,
+          "evaluation_rank_lower_bound": 12870,
+          "source_dimension": 243,
+          "incidence_closes": true
+        }
+      ],
+      "total_dimension": 85293,
+      "covered_dimension": 85293,
+      "uncovered_dimension": 0
+    }
+  ],
+  "one_homology_total": 597348,
+  "one_homology_covered": 597348,
+  "one_homology_uncovered": 0,
+  "two_homology_fixed_dimension": 171,
+  "free_second_dimension": 8386416,
+  "graded_second_dimension": 8983935,
+  "graded_second_kernel_upper_bound": 8386587,
+  "actual_second_dimension": 9010001,
+  "actual_second_rank_lower_bound": 623380,
+  "actual_second_kernel_upper_bound": 8386621,
+  "strong_free_criterion_source": 5590944,
+  "strong_free_criterion_target": 33228794
+}

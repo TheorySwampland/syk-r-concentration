@@ -4,7 +4,7 @@ Date: 2026-10-20. Author: Lacia.
 
 Status: complete new deduction within this exploration, awaiting independent review. It strengthens the range of the [odd-star reconstruction theorem](higher-star-route.md) at the two relevant walls. It supplies no coefficient meeting the resulting sufficient corank bound and no additional unconditional RC parameter.
 
-Continuation: the [two-block construction](star-construction-route.md) now proves the same wall bound throughout $q\ge3r$, removing the quadratic restriction below. This note retains the matching method and its independent sufficient range.
+Continuation: the [two-block construction](star-construction-route.md) proves the same wall bound throughout $q\ge3r$, and the later [unified monomial proof](unified-star-route.md) extends the full binomial bound to every larger ambient dimension and either star parity. This note retains the matching method and its independent sufficient range.
 
 ## Result
 

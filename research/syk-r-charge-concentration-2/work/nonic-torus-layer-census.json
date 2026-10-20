@@ -1,0 +1,647 @@
+{
+  "status": "exact character dimension census; not a rank certificate",
+  "local_type": {
+    "zero": {
+      "multiplicity": 1,
+      "F": [
+        1,
+        1,
+        3,
+        1,
+        1
+      ],
+      "H": [
+        0,
+        0,
+        0,
+        3,
+        3
+      ]
+    },
+    "short": {
+      "multiplicity": 6,
+      "F": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "H": [
+        0,
+        0,
+        0,
+        2,
+        2
+      ]
+    },
+    "long": {
+      "multiplicity": 6,
+      "F": [
+        0,
+        0,
+        1
+      ],
+      "H": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    "double_short": {
+      "multiplicity": 6,
+      "F": [
+        0
+      ],
+      "H": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    }
+  },
+  "dimension": 31,
+  "spectator_count": 3,
+  "weight_count": 130321,
+  "total": {
+    "layer2_source11": 911106,
+    "layer3_target20": 30392628,
+    "layer2_to3_defect": 0,
+    "layer3_source11": 1860,
+    "layer4_target20": 2353245,
+    "layer3_to4_defect": 0,
+    "E11": 84672315
+  },
+  "maximum_per_weight": {
+    "layer2_source11": 4986,
+    "layer3_target20": 21300,
+    "layer3_source11": 132,
+    "layer4_target20": 2517,
+    "E11": 62091
+  },
+  "record": [
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 0,
+        "long": 0,
+        "double_short": 4
+      },
+      "weight_count": 1296,
+      "layer2_source11": 0,
+      "layer3_target20": 0,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 0
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 0,
+        "long": 1,
+        "double_short": 3
+      },
+      "weight_count": 5184,
+      "layer2_source11": 0,
+      "layer3_target20": 0,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 1
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 0,
+        "long": 2,
+        "double_short": 2
+      },
+      "weight_count": 7776,
+      "layer2_source11": 0,
+      "layer3_target20": 0,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 7
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 0,
+        "long": 3,
+        "double_short": 1
+      },
+      "weight_count": 5184,
+      "layer2_source11": 0,
+      "layer3_target20": 6,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 24
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 0,
+        "long": 4,
+        "double_short": 0
+      },
+      "weight_count": 1296,
+      "layer2_source11": 0,
+      "layer3_target20": 28,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 1,
+      "layer3_to4_defect": 0,
+      "E11": 63
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 1,
+        "long": 0,
+        "double_short": 3
+      },
+      "weight_count": 5184,
+      "layer2_source11": 0,
+      "layer3_target20": 0,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 8
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 1,
+        "long": 1,
+        "double_short": 2
+      },
+      "weight_count": 15552,
+      "layer2_source11": 0,
+      "layer3_target20": 0,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 31
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 1,
+        "long": 2,
+        "double_short": 1
+      },
+      "weight_count": 15552,
+      "layer2_source11": 0,
+      "layer3_target20": 20,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 87
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 1,
+        "long": 3,
+        "double_short": 0
+      },
+      "weight_count": 5184,
+      "layer2_source11": 0,
+      "layer3_target20": 92,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 5,
+      "layer3_to4_defect": 0,
+      "E11": 213
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 2,
+        "long": 0,
+        "double_short": 2
+      },
+      "weight_count": 7776,
+      "layer2_source11": 0,
+      "layer3_target20": 0,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 118
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 2,
+        "long": 1,
+        "double_short": 1
+      },
+      "weight_count": 15552,
+      "layer2_source11": 0,
+      "layer3_target20": 70,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 300
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 2,
+        "long": 2,
+        "double_short": 0
+      },
+      "weight_count": 7776,
+      "layer2_source11": 0,
+      "layer3_target20": 304,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 21,
+      "layer3_to4_defect": 0,
+      "E11": 699
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 3,
+        "long": 0,
+        "double_short": 1
+      },
+      "weight_count": 5184,
+      "layer2_source11": 0,
+      "layer3_target20": 252,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 999
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 3,
+        "long": 1,
+        "double_short": 0
+      },
+      "weight_count": 5184,
+      "layer2_source11": 6,
+      "layer3_target20": 1008,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 84,
+      "layer3_to4_defect": 0,
+      "E11": 2249
+    },
+    {
+      "type_count": {
+        "zero": 0,
+        "short": 4,
+        "long": 0,
+        "double_short": 0
+      },
+      "weight_count": 1296,
+      "layer2_source11": 66,
+      "layer3_target20": 3336,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 330,
+      "layer3_to4_defect": 0,
+      "E11": 7132
+    },
+    {
+      "type_count": {
+        "zero": 1,
+        "short": 0,
+        "long": 0,
+        "double_short": 3
+      },
+      "weight_count": 864,
+      "layer2_source11": 0,
+      "layer3_target20": 0,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 24
+    },
+    {
+      "type_count": {
+        "zero": 1,
+        "short": 0,
+        "long": 1,
+        "double_short": 2
+      },
+      "weight_count": 2592,
+      "layer2_source11": 0,
+      "layer3_target20": 0,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 65
+    },
+    {
+      "type_count": {
+        "zero": 1,
+        "short": 0,
+        "long": 2,
+        "double_short": 1
+      },
+      "weight_count": 2592,
+      "layer2_source11": 0,
+      "layer3_target20": 28,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 164
+    },
+    {
+      "type_count": {
+        "zero": 1,
+        "short": 0,
+        "long": 3,
+        "double_short": 0
+      },
+      "weight_count": 864,
+      "layer2_source11": 0,
+      "layer3_target20": 138,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 9,
+      "layer3_to4_defect": 0,
+      "E11": 384
+    },
+    {
+      "type_count": {
+        "zero": 1,
+        "short": 1,
+        "long": 0,
+        "double_short": 2
+      },
+      "weight_count": 2592,
+      "layer2_source11": 0,
+      "layer3_target20": 0,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 229
+    },
+    {
+      "type_count": {
+        "zero": 1,
+        "short": 1,
+        "long": 1,
+        "double_short": 1
+      },
+      "weight_count": 5184,
+      "layer2_source11": 0,
+      "layer3_target20": 102,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 548
+    },
+    {
+      "type_count": {
+        "zero": 1,
+        "short": 1,
+        "long": 2,
+        "double_short": 0
+      },
+      "weight_count": 2592,
+      "layer2_source11": 6,
+      "layer3_target20": 464,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 36,
+      "layer3_to4_defect": 0,
+      "E11": 1238
+    },
+    {
+      "type_count": {
+        "zero": 1,
+        "short": 2,
+        "long": 0,
+        "double_short": 1
+      },
+      "weight_count": 2592,
+      "layer2_source11": 3,
+      "layer3_target20": 378,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 1786
+    },
+    {
+      "type_count": {
+        "zero": 1,
+        "short": 2,
+        "long": 1,
+        "double_short": 0
+      },
+      "weight_count": 2592,
+      "layer2_source11": 51,
+      "layer3_target20": 1560,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 141,
+      "layer3_to4_defect": 0,
+      "E11": 3933
+    },
+    {
+      "type_count": {
+        "zero": 1,
+        "short": 3,
+        "long": 0,
+        "double_short": 0
+      },
+      "weight_count": 864,
+      "layer2_source11": 306,
+      "layer3_target20": 5220,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 549,
+      "layer3_to4_defect": 0,
+      "E11": 12354
+    },
+    {
+      "type_count": {
+        "zero": 2,
+        "short": 0,
+        "long": 0,
+        "double_short": 2
+      },
+      "weight_count": 216,
+      "layer2_source11": 0,
+      "layer3_target20": 0,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 432
+    },
+    {
+      "type_count": {
+        "zero": 2,
+        "short": 0,
+        "long": 1,
+        "double_short": 1
+      },
+      "weight_count": 432,
+      "layer2_source11": 3,
+      "layer3_target20": 156,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 984
+    },
+    {
+      "type_count": {
+        "zero": 2,
+        "short": 0,
+        "long": 2,
+        "double_short": 0
+      },
+      "weight_count": 216,
+      "layer2_source11": 36,
+      "layer3_target20": 720,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 60,
+      "layer3_to4_defect": 0,
+      "E11": 2169
+    },
+    {
+      "type_count": {
+        "zero": 2,
+        "short": 1,
+        "long": 0,
+        "double_short": 1
+      },
+      "weight_count": 432,
+      "layer2_source11": 24,
+      "layer3_target20": 588,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 3153
+    },
+    {
+      "type_count": {
+        "zero": 2,
+        "short": 1,
+        "long": 1,
+        "double_short": 0
+      },
+      "weight_count": 432,
+      "layer2_source11": 192,
+      "layer3_target20": 2448,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 234,
+      "layer3_to4_defect": 0,
+      "E11": 6822
+    },
+    {
+      "type_count": {
+        "zero": 2,
+        "short": 2,
+        "long": 0,
+        "double_short": 0
+      },
+      "weight_count": 216,
+      "layer2_source11": 918,
+      "layer3_target20": 8260,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 4,
+      "layer4_target20": 910,
+      "layer3_to4_defect": 0,
+      "E11": 21264
+    },
+    {
+      "type_count": {
+        "zero": 3,
+        "short": 0,
+        "long": 0,
+        "double_short": 1
+      },
+      "weight_count": 24,
+      "layer2_source11": 90,
+      "layer3_target20": 936,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 0,
+      "layer4_target20": 0,
+      "layer3_to4_defect": 0,
+      "E11": 5517
+    },
+    {
+      "type_count": {
+        "zero": 3,
+        "short": 0,
+        "long": 1,
+        "double_short": 0
+      },
+      "weight_count": 24,
+      "layer2_source11": 525,
+      "layer3_target20": 3892,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 4,
+      "layer4_target20": 388,
+      "layer3_to4_defect": 0,
+      "E11": 11757
+    },
+    {
+      "type_count": {
+        "zero": 3,
+        "short": 1,
+        "long": 0,
+        "double_short": 0
+      },
+      "weight_count": 24,
+      "layer2_source11": 2256,
+      "layer3_target20": 13208,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 32,
+      "layer4_target20": 1511,
+      "layer3_to4_defect": 0,
+      "E11": 36411
+    },
+    {
+      "type_count": {
+        "zero": 4,
+        "short": 0,
+        "long": 0,
+        "double_short": 0
+      },
+      "weight_count": 1,
+      "layer2_source11": 4986,
+      "layer3_target20": 21300,
+      "layer2_to3_defect": 0,
+      "layer3_source11": 132,
+      "layer4_target20": 2517,
+      "layer3_to4_defect": 0,
+      "E11": 62091
+    }
+  ]
+}

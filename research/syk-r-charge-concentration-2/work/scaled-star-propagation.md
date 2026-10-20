@@ -4,6 +4,8 @@ Date: 2026-10-20. Author: Lacia.
 
 Status: new complete deduction within this exploration, awaiting independent review. This extends the linear range $q\ge3r$ of the [two-block theorem](star-construction-route.md) to arbitrary ambient dimensions. It gives an explicit conditional propagation formula. No new unconditional vanishing range is claimed: the inherited degree-$q$ theorem already implies $H^{q+1}=0$ for $N\ge4q+1$ by a short block construction.
 
+The later [monomial reconstruction theorem](unified-star-route.md) supplies the stronger full binomial action bound in every ambient dimension and permits either star parity. The cumulative propagation mechanism and inherited vanishing observation below remain valid.
+
 ## Result
 
 Let $q,r$ be odd, $r\ge3$, and $q\ge3r$. Define

@@ -1,0 +1,639 @@
+{
+  "status": "exact finite Hilbert-polynomial calculation; no wall-rank witness",
+  "block_dimension": [
+    7,
+    9,
+    9,
+    10
+  ],
+  "local_free_string_polynomial": [
+    [
+      1,
+      7,
+      21,
+      7,
+      1
+    ],
+    [
+      1,
+      9,
+      36,
+      80,
+      36,
+      9,
+      1
+    ],
+    [
+      1,
+      9,
+      36,
+      80,
+      36,
+      9,
+      1
+    ],
+    [
+      1,
+      10,
+      45,
+      119,
+      119,
+      45,
+      10,
+      1
+    ]
+  ],
+  "local_homology_polynomial": [
+    [
+      0,
+      0,
+      0,
+      27,
+      27,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      81,
+      81,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      81,
+      81,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      81,
+      162,
+      81,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "full_second_ideal_layer_dimension": 9010001,
+  "fixed_common_kernel_dimension": 205,
+  "all_free_degree_three_weight": 6508,
+  "all_free_degree_six_weight": 1397736,
+  "omitted_axis_degree_six_weight": [
+    98415,
+    36135,
+    36135,
+    28431
+  ],
+  "source_formula": "205 + 6508*C(4-ell,3-ell) + 1397736*C(4-ell,2-ell) + sum_j w_j*C(3-r_j,2-r_j); r_j=ell-1 if axis j is contained in L, otherwise ell",
+  "stratum_formula": "(ell-number_of_contained_axes)*(4-ell)",
+  "quotient": "T / (T intersect Ann(J)); fixed kernel dimension 205",
+  "action_rank_census": {
+    "1": {
+      "annihilator_dimension": 3,
+      "maximum_source_dimension": 177398,
+      "exact_projective_action_rank_locus_dimension": 177192,
+      "uniform_evaluation_rank_sufficient_for_incidence": 177193,
+      "maximizing_exact_contained_axis_set": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "stratum": [
+        {
+          "exact_contained_coordinate_axis": [],
+          "projection_rank_after_omitting_axis": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "grassmann_stratum_dimension": 3,
+          "annihilator_source_dimension": 6713,
+          "source_quotient_dimension": 6508,
+          "projective_quotient_incidence_dimension": 6510
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            1
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            3,
+            3,
+            3
+          ],
+          "grassmann_stratum_dimension": 2,
+          "annihilator_source_dimension": 105128,
+          "source_quotient_dimension": 104923,
+          "projective_quotient_incidence_dimension": 104924
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            2
+          ],
+          "projection_rank_after_omitting_axis": [
+            3,
+            2,
+            3,
+            3
+          ],
+          "grassmann_stratum_dimension": 2,
+          "annihilator_source_dimension": 42848,
+          "source_quotient_dimension": 42643,
+          "projective_quotient_incidence_dimension": 42644
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            3
+          ],
+          "projection_rank_after_omitting_axis": [
+            3,
+            3,
+            2,
+            3
+          ],
+          "grassmann_stratum_dimension": 2,
+          "annihilator_source_dimension": 42848,
+          "source_quotient_dimension": 42643,
+          "projective_quotient_incidence_dimension": 42644
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            4
+          ],
+          "projection_rank_after_omitting_axis": [
+            3,
+            3,
+            3,
+            2
+          ],
+          "grassmann_stratum_dimension": 2,
+          "annihilator_source_dimension": 35144,
+          "source_quotient_dimension": 34939,
+          "projective_quotient_incidence_dimension": 34940
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            1,
+            2
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "grassmann_stratum_dimension": 1,
+          "annihilator_source_dimension": 141263,
+          "source_quotient_dimension": 141058,
+          "projective_quotient_incidence_dimension": 141058
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            1,
+            3
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            3,
+            2,
+            3
+          ],
+          "grassmann_stratum_dimension": 1,
+          "annihilator_source_dimension": 141263,
+          "source_quotient_dimension": 141058,
+          "projective_quotient_incidence_dimension": 141058
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            1,
+            4
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            3,
+            3,
+            2
+          ],
+          "grassmann_stratum_dimension": 1,
+          "annihilator_source_dimension": 133559,
+          "source_quotient_dimension": 133354,
+          "projective_quotient_incidence_dimension": 133354
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            2,
+            3
+          ],
+          "projection_rank_after_omitting_axis": [
+            3,
+            2,
+            2,
+            3
+          ],
+          "grassmann_stratum_dimension": 1,
+          "annihilator_source_dimension": 78983,
+          "source_quotient_dimension": 78778,
+          "projective_quotient_incidence_dimension": 78778
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            2,
+            4
+          ],
+          "projection_rank_after_omitting_axis": [
+            3,
+            2,
+            3,
+            2
+          ],
+          "grassmann_stratum_dimension": 1,
+          "annihilator_source_dimension": 71279,
+          "source_quotient_dimension": 71074,
+          "projective_quotient_incidence_dimension": 71074
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            3,
+            4
+          ],
+          "projection_rank_after_omitting_axis": [
+            3,
+            3,
+            2,
+            2
+          ],
+          "grassmann_stratum_dimension": 1,
+          "annihilator_source_dimension": 71279,
+          "source_quotient_dimension": 71074,
+          "projective_quotient_incidence_dimension": 71074
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            1,
+            2,
+            3
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            2,
+            2,
+            3
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 177398,
+          "source_quotient_dimension": 177193,
+          "projective_quotient_incidence_dimension": 177192
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            1,
+            2,
+            4
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            2,
+            3,
+            2
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 169694,
+          "source_quotient_dimension": 169489,
+          "projective_quotient_incidence_dimension": 169488
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            1,
+            3,
+            4
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            3,
+            2,
+            2
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 169694,
+          "source_quotient_dimension": 169489,
+          "projective_quotient_incidence_dimension": 169488
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            2,
+            3,
+            4
+          ],
+          "projection_rank_after_omitting_axis": [
+            3,
+            2,
+            2,
+            2
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 107414,
+          "source_quotient_dimension": 107209,
+          "projective_quotient_incidence_dimension": 107208
+        }
+      ]
+    },
+    "2": {
+      "annihilator_dimension": 2,
+      "maximum_source_dimension": 1744623,
+      "exact_projective_action_rank_locus_dimension": 1744417,
+      "uniform_evaluation_rank_sufficient_for_incidence": 1744418,
+      "maximizing_exact_contained_axis_set": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "stratum": [
+        {
+          "exact_contained_coordinate_axis": [],
+          "projection_rank_after_omitting_axis": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "grassmann_stratum_dimension": 4,
+          "annihilator_source_dimension": 1610073,
+          "source_quotient_dimension": 1609868,
+          "projective_quotient_incidence_dimension": 1609871
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            1
+          ],
+          "projection_rank_after_omitting_axis": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "grassmann_stratum_dimension": 2,
+          "annihilator_source_dimension": 1708488,
+          "source_quotient_dimension": 1708283,
+          "projective_quotient_incidence_dimension": 1708284
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            2
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            1,
+            2,
+            2
+          ],
+          "grassmann_stratum_dimension": 2,
+          "annihilator_source_dimension": 1646208,
+          "source_quotient_dimension": 1646003,
+          "projective_quotient_incidence_dimension": 1646004
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            3
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            2,
+            1,
+            2
+          ],
+          "grassmann_stratum_dimension": 2,
+          "annihilator_source_dimension": 1646208,
+          "source_quotient_dimension": 1646003,
+          "projective_quotient_incidence_dimension": 1646004
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            4
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "grassmann_stratum_dimension": 2,
+          "annihilator_source_dimension": 1638504,
+          "source_quotient_dimension": 1638299,
+          "projective_quotient_incidence_dimension": 1638300
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            1,
+            2
+          ],
+          "projection_rank_after_omitting_axis": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 1744623,
+          "source_quotient_dimension": 1744418,
+          "projective_quotient_incidence_dimension": 1744417
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            1,
+            3
+          ],
+          "projection_rank_after_omitting_axis": [
+            1,
+            2,
+            1,
+            2
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 1744623,
+          "source_quotient_dimension": 1744418,
+          "projective_quotient_incidence_dimension": 1744417
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            1,
+            4
+          ],
+          "projection_rank_after_omitting_axis": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 1736919,
+          "source_quotient_dimension": 1736714,
+          "projective_quotient_incidence_dimension": 1736713
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            2,
+            3
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            1,
+            1,
+            2
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 1682343,
+          "source_quotient_dimension": 1682138,
+          "projective_quotient_incidence_dimension": 1682137
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            2,
+            4
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            1,
+            2,
+            1
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 1674639,
+          "source_quotient_dimension": 1674434,
+          "projective_quotient_incidence_dimension": 1674433
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            3,
+            4
+          ],
+          "projection_rank_after_omitting_axis": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 1674639,
+          "source_quotient_dimension": 1674434,
+          "projective_quotient_incidence_dimension": 1674433
+        }
+      ]
+    },
+    "3": {
+      "annihilator_dimension": 1,
+      "maximum_source_dimension": 4709584,
+      "exact_projective_action_rank_locus_dimension": 4709378,
+      "uniform_evaluation_rank_sufficient_for_incidence": 4709379,
+      "maximizing_exact_contained_axis_set": [
+        [
+          1
+        ]
+      ],
+      "stratum": [
+        {
+          "exact_contained_coordinate_axis": [],
+          "projection_rank_after_omitting_axis": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "grassmann_stratum_dimension": 3,
+          "annihilator_source_dimension": 4611169,
+          "source_quotient_dimension": 4610964,
+          "projective_quotient_incidence_dimension": 4610966
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            1
+          ],
+          "projection_rank_after_omitting_axis": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 4709584,
+          "source_quotient_dimension": 4709379,
+          "projective_quotient_incidence_dimension": 4709378
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            2
+          ],
+          "projection_rank_after_omitting_axis": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 4647304,
+          "source_quotient_dimension": 4647099,
+          "projective_quotient_incidence_dimension": 4647098
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            3
+          ],
+          "projection_rank_after_omitting_axis": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 4647304,
+          "source_quotient_dimension": 4647099,
+          "projective_quotient_incidence_dimension": 4647098
+        },
+        {
+          "exact_contained_coordinate_axis": [
+            4
+          ],
+          "projection_rank_after_omitting_axis": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "grassmann_stratum_dimension": 0,
+          "annihilator_source_dimension": 4639600,
+          "source_quotient_dimension": 4639395,
+          "projective_quotient_incidence_dimension": 4639394
+        }
+      ]
+    }
+  },
+  "rank_four_projective_locus_dimension": 9009795,
+  "nonsimple_form_evaluation_rank_lower_bound": 189618,
+  "rank_one_dimension_gap": 12426,
+  "rank_two_three_conclusion": "The available 189618 lower bound does not close these incidences. The sufficient ranks listed are dimension-count thresholds only."
+}

@@ -1,0 +1,159 @@
+# Local quadratic obstruction in the free quotient
+
+Date: 2026-10-20. Author: Lacia research team. Status: direct algebraic derivation, not independently reviewed. This restricts one sufficient strategy for the [coupled cubic construction](coupled-cubic-ideal-route.md); it does not rule out the actual construction or prove a wall-kernel lower bound.
+
+## Result
+
+Fix the four disjoint cubic blocks of dimensions \(7,9,9,10\) on their established local rank open. Put
+
+\[
+M_i=\Lambda V_i/\operatorname{Ann}(a_i),
+\qquad
+D=\bigotimes_{i=1}^4M_i.
+\]
+
+For arbitrary local quadratic classes \(L_i\in M_i^2\), there is a subspace
+
+\[
+U\subset D^6,\qquad \dim U\ge74,
+\]
+
+annihilated by every homogeneous cubic, and hence every homogeneous quartic, in \(L_1,L_2,L_3,L_4\). Consequently, if the eight-form multipliers have classes
+
+\[
+\beta_i=P_i(L_1,L_2,L_3,L_4)\in D^8,
+\qquad \deg P_i=4,
+\]
+
+then the multiplication map
+
+\[
+\mu_\beta:D^6\otimes\mathbb C^4\longrightarrow D^{14},
+\qquad
+(x_1,x_2,x_3,x_4)\longmapsto\sum_i\beta_i x_i
+\]
+
+has kernel dimension at least \(296\). In particular, this entire multiplier family fails the proposed sufficient criterion that \(\mu_\beta\) be injective.
+
+The corresponding free-quotient Koszul differential
+
+\[
+\delta_\beta:
+D^6\otimes\Lambda^2\mathbb C^4
+\longrightarrow
+D^{14}\otimes\Lambda^3\mathbb C^4,
+\qquad
+x\otimes u\longmapsto\sum_i\beta_i x\otimes(e_i\wedge u)
+\]
+
+has kernel dimension at least \(444\).
+
+These are statements about the free quotient. They do not imply that the full associated-graded differential, or multiplication by the actual eleven-form, has a kernel of this dimension.
+
+## Local argument
+
+For a nonzero cubic \(a\in\Lambda^3W\), the quotient
+
+\[
+M=\Lambda W/\operatorname{Ann}(a)
+\]
+
+is a graded Frobenius algebra of socle degree \(s=\dim W-3\). Its perfect pairing is
+
+\[
+M^d\times M^{s-d}\longrightarrow\mathbb C,
+\qquad
+(x,y)\longmapsto\operatorname{top}(axy).
+\]
+
+Indeed, if \(ax\ne0\), perfect exterior duality supplies \(y\) with \(\operatorname{top}(axy)\ne0\). The dimension of \(M^d\) is the rank of multiplication by \(a\) in source degree \(d\).
+
+The recorded local rank profiles give
+
+\[
+\begin{aligned}
+\dim M_1^1&=\dim M_1^3=7,\\
+\dim M_2^1&=\dim M_2^5=9,\\
+\dim M_3^1&=\dim M_3^5=9,\\
+\dim M_4^3&=119,\qquad \dim M_4^5=45.
+\end{aligned}
+\]
+
+For the seven-dimensional block, Frobenius duality identifies
+
+\[
+L_1:M_1^1\longrightarrow M_1^3
+\]
+
+with the bilinear form
+
+\[
+(x,y)\longmapsto\operatorname{top}(a_1L_1xy)
+\]
+
+on \(M_1^1\). This form is alternating, since \(x,y\) have odd degree. Its dimension is seven, so it has a nonzero radical. Choose a nonzero \(x_1\in M_1^1\) with \(L_1x_1=0\).
+
+For either nine-dimensional block, the same argument applies to
+
+\[
+L_j^2:M_j^1\longrightarrow M_j^5,\qquad j=2,3.
+\]
+
+It is represented by an alternating bilinear form on a nine-dimensional space. Choose nonzero \(x_j\in M_j^1\) with \(L_j^2x_j=0\).
+
+Finally, let
+
+\[
+K=\ker(L_4:M_4^3\longrightarrow M_4^5).
+\]
+
+The dimension inequality alone gives \(\dim K\ge119-45=74\).
+
+Set
+
+\[
+U=\mathbb Cx_1\otimes\mathbb Cx_2\otimes
+\mathbb Cx_3\otimes K\subset D^6.
+\]
+
+For a monomial \(L_1^{r_1}L_2^{r_2}L_3^{r_3}L_4^{r_4}\) to act nontrivially on \(U\), it is necessary that
+
+\[
+r_1=r_4=0,\qquad r_2\le1,\qquad r_3\le1.
+\]
+
+Its total exponent is therefore at most two. This proves the claimed annihilation by every cubic or quartic in the four local quadratics. Both map-kernel bounds follow by tensoring \(U\) with the corresponding exterior-generator space.
+
+## Associated-graded distinction
+
+Let \(J=(a_1,a_2,a_3,a_4)\subset E=\Lambda V\), and write
+
+\[
+R_i=E_i/(a_i),\qquad
+H_i=\operatorname{Ann}(a_i)/(a_i).
+\]
+
+There is a natural surjection \(R_i\to M_i\) with kernel \(H_i\). The actual associated-graded piece is
+
+\[
+\operatorname{gr}_J^k(E)
+\cong
+\bigoplus_{|S|=k}
+\left(
+\bigotimes_{i\in S}M_i
+\otimes
+\bigotimes_{i\notin S}R_i
+\right)[3k].
+\]
+
+Projecting every remaining \(R_i\) factor to \(M_i\) gives a surjection of the leading multiplication complexes onto the free quotient
+
+\[
+D\otimes\Lambda^\bullet\mathbb C^4.
+\]
+
+The full leading differential multiplies by the relevant multiplier and uses the projections \(R_i\to M_i\) as a new cubic generator is inserted. Its quotient differential is \(\delta_\beta\) above.
+
+A cycle in this quotient can lift to a vector whose full leading image is nonzero in the kernel of the quotient map. Thus the \(444\)-dimensional quotient kernel does not automatically lift to the actual \(\operatorname{gr}_J^2\to\operatorname{gr}_J^3\) kernel. Even a lifted leading cycle can still be removed by a subsequent \(J^4\) term of the actual multiplication.
+
+The practical conclusion is limited and concrete: proving the four-column injectivity criterion, or injectivity of the free-quotient second Koszul differential, requires multipliers outside the algebra generated by one fixed quadratic per block. Arbitrary eight-forms, several local quadratics, and quadratics coupling different blocks are not excluded by this argument.

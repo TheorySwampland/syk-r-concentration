@@ -1,0 +1,84 @@
+{
+  "status": "actual quotient constructor; no physical rank test",
+  "script_sha256": "5775b47362da205eba1befb4ecdda71bb4d85d5efe4a860c013bc833bc018de9",
+  "local_basis": [
+    "1",
+    "z",
+    "p1",
+    "p2",
+    "p3",
+    "u",
+    "tau"
+  ],
+  "local_degree": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    3,
+    4
+  ],
+  "local_lift_bit_mask": [
+    0,
+    1,
+    6,
+    24,
+    96,
+    84,
+    30
+  ],
+  "local_phi": [
+    [
+      7,
+      1
+    ],
+    [
+      25,
+      1
+    ],
+    [
+      97,
+      1
+    ],
+    [
+      42,
+      1
+    ],
+    [
+      84,
+      1
+    ]
+  ],
+  "all_49_local_products_verified_after_physical_phi_multiplication": true,
+  "four_factor_plus_three_spectator_hilbert": [
+    1,
+    7,
+    33,
+    111,
+    297,
+    651,
+    1197,
+    1875,
+    2517,
+    2915,
+    2915,
+    2517,
+    1875,
+    1197,
+    651,
+    297,
+    111,
+    33,
+    7,
+    1
+  ],
+  "degree_six_actual_multiplier_quotient_dimension": 1197,
+  "koszul_row_count": 10068,
+  "koszul_column_count": 3906,
+  "one_multiplier_generic_support_count": 57798,
+  "one_multiplier_maximum_column_support": 252,
+  "koszul_generic_support_count": 693576,
+  "matrix_allocated": false,
+  "rank_tested": false
+}
