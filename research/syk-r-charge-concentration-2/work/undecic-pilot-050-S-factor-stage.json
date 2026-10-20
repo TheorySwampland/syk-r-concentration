@@ -1,0 +1,92 @@
+{
+  "status": "completed",
+  "completed_utc": "2026-10-20T10:09:03.844483+00:00",
+  "launch": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-S-factor-launch.json",
+    "sha256": "ef2168bf6b7258242919866ad00b7475fc1092b6fb19c22039f20b5871e271fb",
+    "byte_count": 2800881
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-residual-033ba04ae9d58f2ebbe61ba7",
+    "--rows",
+    "13145",
+    "--cols",
+    "13145",
+    "--input-rows",
+    "13145",
+    "--input-cols",
+    "13145",
+    "--rank",
+    "13145",
+    "--prime",
+    "251",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-S.f32",
+    "--input-sha256",
+    "f38e5b9c38e7813c92c40eb3a8490463e7eac6461bb42a32243208fd5e93561c",
+    "--factor-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-S-capture.factor.f32",
+    "--factor-format",
+    "float32-le-row-major",
+    "--factor-sha256",
+    "3f305a17abbfd11a319f28a022f879378ef6038362e6113144c641585367f6be",
+    "--row-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-S-capture.row-order.u32",
+    "--row-order-sha256",
+    "f46b6c1db6beca4fcecaf67643cd377a1c43ecdec1c2c9bd2a84298b4905a1e6",
+    "--column-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-S-capture.column-order.u32",
+    "--column-order-sha256",
+    "9f2d7e551c15fba4c104388fc898c065357d52135d9078e15615a0d06c790af7",
+    "--row-panel",
+    "256",
+    "--column-tile",
+    "1024",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-S-factor-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-S-factor-identity.json"
+  ],
+  "execution": {
+    "wall_seconds": 22.68011670897249,
+    "sampled_peak_resident_bytes": 1534115840,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-S-factor.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-S-factor.stderr",
+      "bytes": 121,
+      "sha256": "b489ad7346a90d98adbe141ad987b70aaa5fc481baaa3ed4561b234a55142953"
+    }
+  },
+  "failure": null,
+  "wall_seconds": 23.025932707998436,
+  "time_limit_seconds": 300,
+  "resident_byte_cap": 8589934592,
+  "single_array_byte_cap": 3221225472,
+  "retained_artifact": {
+    "native_result": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-S-factor-identity.json",
+      "sha256": "d8c4b1de53bd3dfe98c3a99e168c98395adb2b9bd25edddb83aae3622bf7a2d5",
+      "byte_count": 5101
+    },
+    "complete_residual_stream": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-S-factor-residual.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_count": 0
+    },
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-S-factor.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_count": 0
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-S-factor.stderr",
+      "sha256": "b489ad7346a90d98adbe141ad987b70aaa5fc481baaa3ed4561b234a55142953",
+      "byte_count": 121
+    }
+  },
+  "no_retry": true
+}

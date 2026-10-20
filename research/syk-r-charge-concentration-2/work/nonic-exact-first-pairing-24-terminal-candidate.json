@@ -1,0 +1,90 @@
+{
+  "status": "terminal_first_pairing_candidate_awaiting_full_residual",
+  "plan": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-terminal-plan.json",
+    "bytes": 8728,
+    "sha256": "51f9e25fa3ff6c651b9ee7ddb3f1bf6d3ed110fc62e43460634398c4f1c9bbdf"
+  },
+  "input_binding": {
+    "parent_report": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-report.json",
+      "bytes": 5686,
+      "sha256": "5f7e7a1f77232bd981a21fc80e9a794eaa3ba45bacc8c8be3dfd0f33e4432056"
+    },
+    "parent_native": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-native.json",
+      "bytes": 3814,
+      "sha256": "28fe54bf4511b4c8721d20a68d3dcb463fe92a1819c5b4a8219f5dca9796305f"
+    },
+    "matrix": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-T-transpose.f32",
+      "bytes": 2615904,
+      "sha256": "be9e1f3e0d315a52b531938199b91fe0e6de30e9ec94af31e80fe1e0e1c0e77c",
+      "rows": 744,
+      "cols": 879,
+      "format": "float32-le-row-major-canonical",
+      "identity": "T_transpose=U^T*K24"
+    },
+    "left_kernel_metadata": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-second-order-24-kernel.json",
+      "bytes": 747005,
+      "sha256": "b5883f25c48afd05615fe0b7441d961a9ddc1e225af3a8dd49b03f7bbd7b7dc0"
+    },
+    "right_kernel_metadata": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-compatible-27-row-kernel.json",
+      "bytes": 1752506,
+      "sha256": "293a9de11121a39f11da55d2f94ccbc998dd6327ca21bfd3f8530ab47632fa26"
+    }
+  },
+  "candidate_factor": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-terminal-factor.json",
+    "bytes": 4506,
+    "sha256": "1c577d8da30ed8710697aa6213849381c9c04f02eeb588a409223e4163407b40"
+  },
+  "execution": {
+    "command": [
+      "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-factor-33be347a492f89dea62e7f24",
+      "--rows",
+      "744",
+      "--cols",
+      "879",
+      "--input-rows",
+      "744",
+      "--input-cols",
+      "879",
+      "--prime",
+      "251",
+      "--input",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-T-transpose.f32",
+      "--input-sha256",
+      "be9e1f3e0d315a52b531938199b91fe0e6de30e9ec94af31e80fe1e0e1c0e77c",
+      "--artifact-prefix",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-terminal-candidate",
+      "--output",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-terminal-factor.json"
+    ],
+    "wall_seconds": 0.5505698749911971,
+    "sampled_peak_resident_bytes": 32768,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-terminal-factor.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-terminal-factor.stderr",
+      "sha256": "128d863e38bbd99974752608e90a1e0f2a34dc118257229878b535e53049e4a7",
+      "bytes": 89
+    },
+    "launch": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-terminal-factor-launch.json",
+      "bytes": 1330,
+      "sha256": "07394bfd905ed72995138ba616b284cfa8fe88ca1595ea93daafcf05921249dc"
+    }
+  },
+  "native_wall_seconds_used": 0.5505698749911971,
+  "remaining_native_wall_seconds": 299.4494301250088,
+  "candidate_rank": 742,
+  "certified_rank": null,
+  "rank_certified": false,
+  "refactor_on_failure": false
+}

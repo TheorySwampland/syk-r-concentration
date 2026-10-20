@@ -1,0 +1,85 @@
+{
+  "status": "exact_original_physical_cross_generated",
+  "plan": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-plan.json",
+    "bytes": 14741,
+    "sha256": "eea1c485e4817a736d0da94ee8424dfc7eacdd464beb7174b56a62a65648087b"
+  },
+  "execution": {
+    "command": [
+      "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-exact-first-pairing-24-cross-f935f4629f730b7490c29967",
+      "--row-basis",
+      "work/nonic-mixed-two-kernel-24-row-mask.bin",
+      "--column-basis",
+      "work/nonic-mixed-two-kernel-24-column-mask.bin",
+      "--coeff",
+      "work/nonic-mixed-two-kernel-344-coefficient.bin",
+      "--prime",
+      "251",
+      "--output",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-cross-block.bin"
+    ],
+    "launch": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-cross-launch.json",
+      "bytes": 981,
+      "sha256": "c70b08b4cd3199396246aaf7541a1c8954741f9f6b563a15e9d81701feb77392"
+    },
+    "wall_seconds": 0.7826412499998696,
+    "sampled_peak_resident_bytes": 10797056,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-cross.stdout",
+      "bytes": 486,
+      "sha256": "1ef924d46e52d7a5e517577b1c104cb38aec39c169303d37a4e155ad9d8bb882"
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-cross.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "native": {
+    "status": "exact physical mixed cross-block generated",
+    "ambient_dimension": 31,
+    "basis_degree": 11,
+    "coefficient_degree": 9,
+    "prime": 251,
+    "rows": 40365,
+    "columns": 35604,
+    "coefficient_records": 8568,
+    "coefficient_zero": 24,
+    "closed_disjoint_pairs": 2538732,
+    "nonzero_records": 2531880,
+    "matrix_bytes": 25318800,
+    "seconds": 0.194641,
+    "pairing": "top(row wedge coefficient wedge column)",
+    "basis_order": "supplied input order for each basis",
+    "coordinate_filter": false,
+    "record_format": "little-endian packed <IIH>"
+  },
+  "g": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-cross-block.bin",
+    "bytes": 25318800,
+    "sha256": "21366e2d73d773746ee4e1d77297c3bbf7a31a62a3ea3cefd73430d49ff4339a",
+    "rows": 40365,
+    "cols": 35604,
+    "format": "triplet-u32-u32-u16-le"
+  },
+  "original_planned_argv": [
+    "/tmp/nonic-mixed-cross-stream",
+    "--row-basis",
+    "work/nonic-mixed-two-kernel-24-row-mask.bin",
+    "--column-basis",
+    "work/nonic-mixed-two-kernel-24-column-mask.bin",
+    "--coeff",
+    "work/nonic-mixed-two-kernel-344-coefficient.bin",
+    "--prime",
+    "251",
+    "--output",
+    "tmp/nonic-mixed-two-kernel-24-cross-block.bin"
+  ],
+  "command_changes": [
+    "provenance-bound executable path",
+    "fresh output path"
+  ],
+  "basis_and_coefficient_unchanged": true
+}

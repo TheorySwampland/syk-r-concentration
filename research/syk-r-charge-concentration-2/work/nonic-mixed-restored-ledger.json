@@ -1,0 +1,551 @@
+{
+  "status": "live restored ledger; only closed accepted dependencies contribute bounds",
+  "schema_version": 1,
+  "path_base": "research unit root",
+  "coefficient_family": "old charge-zero coefficient plus charge-1033 perturbation, with recorded whole-family transports",
+  "ambient_dimension": 31,
+  "coefficient_degree": 9,
+  "source_degree": 11,
+  "character_count": 1024,
+  "orbit_count": 18,
+  "target_h11": 454,
+  "target_raw": 919,
+  "generic_incoming_dimension": 465,
+  "historical_ledger": {
+    "path": "work/nonic-mixed-grading-ledger.json",
+    "bytes": 42668,
+    "sha256": "abc4b52303a3cc082235ab4122bb3082b9586894b98270dffc7d3658b3eb020a"
+  },
+  "historical_ledger_unchanged": true,
+  "historical_weighted_bound12_accepted": false,
+  "summary": {
+    "accepted_bounded_orbit_count": 3,
+    "accepted_bounded_character_count": 50,
+    "accepted_zero_orbit_count": 2,
+    "accepted_zero_character_count": 48,
+    "weighted_h11_upper_bound_in_accepted_sectors": 262,
+    "global_h11_upper_bound": null,
+    "missing_accepted_bound_orbit_count": 15,
+    "missing_accepted_bound_character_count": 974,
+    "historically_bounded_orbits_still_pending": 15
+  },
+  "record": [
+    {
+      "full_type": "00",
+      "nonzero_partial_count": 0,
+      "character_orbit_size": 1,
+      "source_dimension": 76968,
+      "incoming_degree_two_dimension": 10,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "000",
+        "201"
+      ],
+      "orbit_id": "00,b0",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 10,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "00",
+      "nonzero_partial_count": 1,
+      "character_orbit_size": 6,
+      "source_dimension": 78330,
+      "incoming_degree_two_dimension": 10,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "010",
+        "211"
+      ],
+      "orbit_id": "00,b1",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 10,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "00",
+      "nonzero_partial_count": 2,
+      "character_orbit_size": 9,
+      "source_dimension": 80824,
+      "incoming_degree_two_dimension": 4,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "020",
+        "221"
+      ],
+      "orbit_id": "00,b2",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 4,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "01",
+      "nonzero_partial_count": 0,
+      "character_orbit_size": 2,
+      "source_dimension": 75969,
+      "incoming_degree_two_dimension": 8,
+      "ordinary_h11_parity": 1,
+      "old_case_pair": [
+        "100",
+        "101"
+      ],
+      "orbit_id": "01,b0",
+      "status": "accepted_new_bound",
+      "generic_raw_nullity_upper_bound": 139,
+      "generic_h11_upper_bound": 131,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": 262,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": null,
+        "generic_h11_upper_bound": null,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": [
+        {
+          "path": "work/nonic-exact-first-pairing-result.json",
+          "bytes": 14958,
+          "sha256": "a49edea6df8287ba90fcd74f2d799aff4d27dc209d616a4470a17ae06f1afa7f"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 75830,
+      "closure": {
+        "method": "closed exact first-pairing rank and existing generic lift/whole-family transport",
+        "first_order_rank": 742,
+        "old_kernel_dimension": [
+          879,
+          744
+        ],
+        "generic_incoming_rank_lower_bound": 8,
+        "proof": "work/nonic-exact-first-pairing-result.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      }
+    },
+    {
+      "full_type": "01",
+      "nonzero_partial_count": 1,
+      "character_orbit_size": 12,
+      "source_dimension": 78012,
+      "incoming_degree_two_dimension": 2,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "110",
+        "111"
+      ],
+      "orbit_id": "01,b1",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 2,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "01",
+      "nonzero_partial_count": 2,
+      "character_orbit_size": 18,
+      "source_dimension": 80472,
+      "incoming_degree_two_dimension": 0,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "120",
+        "121"
+      ],
+      "orbit_id": "01,b2",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 0,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "0O",
+      "nonzero_partial_count": 0,
+      "character_orbit_size": 12,
+      "source_dimension": 78171,
+      "incoming_degree_two_dimension": 6,
+      "ordinary_h11_parity": 1,
+      "old_case_pair": [
+        "100",
+        "201"
+      ],
+      "orbit_id": "0O,b0",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 7,
+        "generic_h11_upper_bound": 1,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": [],
+      "pending_announcement": {
+        "U_Z_H2_source_gate": "parent accepted complete source identities",
+        "terminal_minor_size": 872,
+        "terminal_minor_status": "pending",
+        "consumed_in_accepted_summary": false
+      }
+    },
+    {
+      "full_type": "0O",
+      "nonzero_partial_count": 1,
+      "character_orbit_size": 72,
+      "source_dimension": 80648,
+      "incoming_degree_two_dimension": 2,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "110",
+        "211"
+      ],
+      "orbit_id": "0O,b1",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 2,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "0O",
+      "nonzero_partial_count": 2,
+      "character_orbit_size": 108,
+      "source_dimension": 82992,
+      "incoming_degree_two_dimension": 0,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "120",
+        "221"
+      ],
+      "orbit_id": "0O,b2",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 0,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "11",
+      "nonzero_partial_count": 0,
+      "character_orbit_size": 1,
+      "source_dimension": 79641,
+      "incoming_degree_two_dimension": 7,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "200",
+        "001"
+      ],
+      "orbit_id": "11,b0",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 7,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "11",
+      "nonzero_partial_count": 1,
+      "character_orbit_size": 6,
+      "source_dimension": 78306,
+      "incoming_degree_two_dimension": 4,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "210",
+        "011"
+      ],
+      "orbit_id": "11,b1",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 4,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "11",
+      "nonzero_partial_count": 2,
+      "character_orbit_size": 9,
+      "source_dimension": 79676,
+      "incoming_degree_two_dimension": 0,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "220",
+        "021"
+      ],
+      "orbit_id": "11,b2",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 0,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "1O",
+      "nonzero_partial_count": 0,
+      "character_orbit_size": 12,
+      "source_dimension": 78159,
+      "incoming_degree_two_dimension": 3,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "200",
+        "101"
+      ],
+      "orbit_id": "1O,b0",
+      "status": "accepted_new_bound",
+      "generic_raw_nullity_upper_bound": 3,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": true,
+      "weighted_h11_upper_bound": 0,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": null,
+        "generic_h11_upper_bound": null,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": [
+        {
+          "path": "work/nonic-mixed-compatible-27-restoration.json",
+          "bytes": 14563,
+          "sha256": "96b72eeb7223fc33d3d8fdc43835801e75600a93204780a2e5c69b92f49a9a40"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 78156,
+      "closure": {
+        "method": "closed compatible second-order rank and existing generic lift/whole-family transport",
+        "second_order_rank": 742,
+        "old_kernel_dimension": [
+          744,
+          1
+        ],
+        "generic_incoming_rank_lower_bound": 3,
+        "proof": "work/nonic-mixed-compatible-27-certified-result.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      }
+    },
+    {
+      "full_type": "1O",
+      "nonzero_partial_count": 1,
+      "character_orbit_size": 72,
+      "source_dimension": 80074,
+      "incoming_degree_two_dimension": 0,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "210",
+        "111"
+      ],
+      "orbit_id": "1O,b1",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 0,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "1O",
+      "nonzero_partial_count": 2,
+      "character_orbit_size": 108,
+      "source_dimension": 82428,
+      "incoming_degree_two_dimension": 0,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "220",
+        "121"
+      ],
+      "orbit_id": "1O,b2",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 0,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "OO",
+      "nonzero_partial_count": 0,
+      "character_orbit_size": 36,
+      "source_dimension": 80361,
+      "incoming_degree_two_dimension": 1,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "200",
+        "201"
+      ],
+      "orbit_id": "OO,b0",
+      "status": "accepted_restored_bound",
+      "generic_raw_nullity_upper_bound": 1,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": true,
+      "weighted_h11_upper_bound": 0,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 1,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": [
+        {
+          "path": "work/nonic-square-201-wall-restoration.json",
+          "bytes": 1685,
+          "sha256": "cdb52b20419cf82499f8c55714eb862a0e2fa05830818aefedfe31cccc843094"
+        },
+        {
+          "path": "work/nonic-chi27-wall-restoration.json",
+          "bytes": 8751,
+          "sha256": "799dbfe9597430c55eaaeb95a3fa35cca337baccdd5938e9ffec2263d3f7ee6c"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 80360,
+      "closure": {
+        "method": "existing zero-perturbation rank-open intersection and whole-family orbit transport",
+        "proof": "work/nonic-mixed-chi27-result.md#zero-perturbation-orbit",
+        "proof_rechecked_for_ledger": false,
+        "weight": 36,
+        "new_rank_computation": false
+      }
+    },
+    {
+      "full_type": "OO",
+      "nonzero_partial_count": 1,
+      "character_orbit_size": 216,
+      "source_dimension": 82710,
+      "incoming_degree_two_dimension": 0,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "210",
+        "211"
+      ],
+      "orbit_id": "OO,b1",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 0,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    },
+    {
+      "full_type": "OO",
+      "nonzero_partial_count": 2,
+      "character_orbit_size": 324,
+      "source_dimension": 84948,
+      "incoming_degree_two_dimension": 0,
+      "ordinary_h11_parity": 0,
+      "old_case_pair": [
+        "220",
+        "221"
+      ],
+      "orbit_id": "OO,b2",
+      "status": "historical_bound_pending_restoration",
+      "generic_raw_nullity_upper_bound": null,
+      "generic_h11_upper_bound": null,
+      "generic_h11_bound_accepted": false,
+      "generic_h11_zero_accepted": false,
+      "weighted_h11_upper_bound": null,
+      "historical_reported": {
+        "generic_raw_nullity_upper_bound": 0,
+        "generic_h11_upper_bound": 0,
+        "accepted_by_this_ledger": false
+      },
+      "closed_evidence": []
+    }
+  ],
+  "scope": "Generic mixed-orbit upper bounds only after the parent closes their actual certificate chain. Historical and announced pending values are never summed.",
+  "accepted_analytic_input_policy": "Existing incoming, Hall, parity, rank-open and whole-family transport arguments are referenced, not rechecked.",
+  "numerical_jobs_launched_for_ledger": false,
+  "proofs_rechecked_for_ledger": false
+}

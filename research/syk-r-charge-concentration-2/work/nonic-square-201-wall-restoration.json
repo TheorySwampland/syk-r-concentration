@@ -1,0 +1,51 @@
+{
+  "status": "old_201_physical_wall_restored",
+  "record_kind": "aggregate_of_closed_certificates",
+  "prime": 251,
+  "old_case": "201",
+  "literal_old_character": 1033,
+  "ambient_dimension": 31,
+  "coefficient_degree": 9,
+  "source_degree": 11,
+  "path_base": "research unit root",
+  "acceptance": "parent accepted the complete native result; this record only integrates that result",
+  "accepted_cross_block": {
+    "rows": 18903,
+    "cols": 18903,
+    "rank": 18903,
+    "checked_entries": 357323409,
+    "nonzero_residual_count": 0
+  },
+  "physical_wall": {
+    "dimension": 37806,
+    "rank": 37806,
+    "raw_nullity": 0,
+    "generic_h11_upper_bound": 0,
+    "identity": "rank([[0,B],[-B^T,0]]) = 2 rank(B)"
+  },
+  "certificate": {
+    "report": {
+      "path": "work/nonic-retained-square-201-report.json",
+      "bytes": 3308,
+      "sha256": "68c7e8964134b8d93b6827d7bcc7460b453ad10b0b866d8b9226659298fc6b27"
+    },
+    "native": {
+      "path": "work/nonic-retained-square-201-residual.json",
+      "bytes": 3812,
+      "sha256": "d0a885cfff2b20528d5f36ae5e28ec78e77e6e347d7ad8adddf9912a27b988b2"
+    },
+    "preparation": {
+      "path": "work/nonic-retained-square-201-manifest.json",
+      "bytes": 408077,
+      "sha256": "aed087727bedd57518dc5a6324bd0e1441fa3c8b4958580f0dd62e1efcde8d8d"
+    }
+  },
+  "execution_from_accepted_report": {
+    "wall_seconds": 68.7996545000351,
+    "new_pluq_executed": false
+  },
+  "scope": "Restores the old literal 201 physical wall; mixed-orbit use is recorded separately in the live restored ledger.",
+  "historical_files_changed": false,
+  "numerical_jobs_launched_for_aggregate": false,
+  "rank_recomputed_for_aggregate": false
+}

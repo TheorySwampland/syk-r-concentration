@@ -1,0 +1,133 @@
+{
+  "status": "exact_first_pairing_computed",
+  "prime": 251,
+  "plan": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-plan.json",
+    "bytes": 14741,
+    "sha256": "eea1c485e4817a736d0da94ee8424dfc7eacdd464beb7174b56a62a65648087b"
+  },
+  "cross_certificate": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-cross.json",
+    "bytes": 3303,
+    "sha256": "e6db179919a7a0801c0f14f2d3ac3f86ae077e1b1998ecea142c861bcf243f20"
+  },
+  "native_result": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-native.json",
+    "bytes": 3814,
+    "sha256": "28fe54bf4511b4c8721d20a68d3dcb463fe92a1819c5b4a8219f5dca9796305f"
+  },
+  "execution": {
+    "command": [
+      "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-exact-first-pairing-24-pairing-ff8a27dfc7872944eacec524",
+      "--stage",
+      "project",
+      "--prime",
+      "251",
+      "--a-rows",
+      "35604",
+      "--wall-pivot",
+      "14712",
+      "--wall-free",
+      "10941",
+      "--width",
+      "744",
+      "--k27-cols",
+      "879",
+      "--g-kernel-axis",
+      "column",
+      "--output-representation",
+      "canonical",
+      "--g-input",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-cross-block.bin",
+      "--g-sha256",
+      "21366e2d73d773746ee4e1d77297c3bbf7a31a62a3ea3cefd73430d49ff4339a",
+      "--k101-input",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-101-certified-kernel.f32",
+      "--k101-sha256",
+      "82b2d0cd264578b7359815053f81472a0cb919c93ce8830c90da8c0b93996be8",
+      "--k27-input",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-24-kernel.f32",
+      "--k27-sha256",
+      "1479d506f264ad5fff7ddbb07eb61219fd0fc4e8a091032c9818f16dc65ad7b1",
+      "--u-output",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-U.f32",
+      "--t-output",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-T-transpose.f32",
+      "--output",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-native.json"
+    ],
+    "launch": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-pairing-launch.json",
+      "bytes": 2093,
+      "sha256": "5e9e2dac44b1525273ffa38e14a7ca755c5e235b347b31ea74ca9972f0a75e3e"
+    },
+    "wall_seconds": 2.5595152500318363,
+    "sampled_peak_resident_bytes": 1239547904,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-pairing.stdout",
+      "bytes": 240,
+      "sha256": "f0c517fbabbccc7486ee4ae2a02b3d2b25d09c5bc27c0b269cb262969bfaf1e0"
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-pairing.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "source": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-compatible-integer-engine.cpp",
+    "bytes": 42666,
+    "sha256": "cecf3f649be863beaa157b93297ad66177a920cb128fb1325e7c5630212ef996"
+  },
+  "actual_input_memory_plan": {
+    "array_limit_bytes": 3221225472,
+    "resident_limit_bytes": 8589934592,
+    "workspace_reserve_bytes": 1073741824,
+    "io_and_metadata_allowance_bytes": 16777216,
+    "planned_peak_bytes": 2314694540,
+    "array_bytes": {
+      "K101_mapping": 105957504,
+      "right_kernel_mapping": 141923340,
+      "G_entry_capacity": 30382560,
+      "G_row_degree": 322920,
+      "G_col_degree": 284832,
+      "K101_canonical": 52978752,
+      "U_integer_accumulator": 240252480,
+      "U_output_float32": 120126240,
+      "U_canonical_double": 240252480,
+      "right_kernel_canonical_double": 283846680,
+      "T_integer_double": 5231808,
+      "T_output_float32": 2615904
+    }
+  },
+  "u": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-U.f32",
+    "bytes": 120126240,
+    "sha256": "fcd6ddd782e7a72016a537563e2faae29644df5fd3e3df983550cd28458874c6",
+    "rows": 40365,
+    "cols": 744,
+    "format": "float32-le-row-major-canonical",
+    "identity": "U=G*K101"
+  },
+  "t_transpose": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-T-transpose.f32",
+    "bytes": 2615904,
+    "sha256": "be9e1f3e0d315a52b531938199b91fe0e6de30e9ec94af31e80fe1e0e1c0e77c",
+    "rows": 744,
+    "cols": 879,
+    "format": "float32-le-row-major-canonical",
+    "identity": "T_transpose=U^T*K24"
+  },
+  "mathematical_t_shape": [
+    879,
+    744
+  ],
+  "mathematical_t_identity": "T=K24^T*U",
+  "mathematical_t_is_transpose_of_saved_matrix": true,
+  "compatibility_zero": false,
+  "t_nonzero_entries": 651333,
+  "rank_computed": false,
+  "rank": null,
+  "ledger_changed": false,
+  "scope": "Exact first pairing only; terminal rank and cohomology bound are separate."
+}

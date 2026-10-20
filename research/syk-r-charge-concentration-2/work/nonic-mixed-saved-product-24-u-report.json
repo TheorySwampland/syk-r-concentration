@@ -1,0 +1,94 @@
+{
+  "status": "saved_product_identity_verified",
+  "stage": "u",
+  "identity": "G^T*K=U",
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-24-manifest.json",
+    "bytes": 436208,
+    "sha256": "33e6591461eca9e4b33bc76781ae4e36cb15341fed5ea07214d7c0a8fa5e3a5d"
+  },
+  "partner_nonsingularity": {
+    "report": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-square-201-report.json",
+      "bytes": 3308,
+      "sha256": "68c7e8964134b8d93b6827d7bcc7460b453ad10b0b866d8b9226659298fc6b27"
+    },
+    "native": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-square-201-residual.json",
+      "bytes": 3812,
+      "sha256": "d0a885cfff2b20528d5f36ae5e28ec78e77e6e347d7ad8adddf9912a27b988b2"
+    },
+    "manifest": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-square-201-manifest.json",
+      "bytes": 408077,
+      "sha256": "aed087727bedd57518dc5a6324bd0e1441fa3c8b4958580f0dd62e1efcde8d8d"
+    },
+    "rank": 18903
+  },
+  "native_result": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-24-u-native.json",
+    "bytes": 2693,
+    "sha256": "f4912b2620ab8d520398878ef0649baee7535467037481119a0ac35edb8032fb"
+  },
+  "execution": {
+    "exit_code": 0,
+    "wall_seconds": 3.6772794169955887,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-saved-product-24-u.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-saved-product-24-u.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "launch": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-24-u-launch.json",
+      "bytes": 1528,
+      "sha256": "3253ec53798ab61ddf02308318bcde497a32edd6c9c85789b8259335bdcee3ba"
+    }
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-mixed-saved-product-24-2af7a7fcae18e3908152be7e",
+    "--stage",
+    "u",
+    "--prime",
+    "251",
+    "--kernel-rows",
+    "40365",
+    "--b-size",
+    "18903",
+    "--kernel-cols",
+    "879",
+    "--g-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-24-cross-block.bin",
+    "--g-sha256",
+    "76120ea3fe52340bb4b313933d1db1ce8575a99b140303fd5304b23f5c7e7fff",
+    "--k-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-24-kernel.f32",
+    "--k-sha256",
+    "1479d506f264ad5fff7ddbb07eb61219fd0fc4e8a091032c9818f16dc65ad7b1",
+    "--u-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-24-U.f32",
+    "--u-sha256",
+    "7346aaebbcb9939bc9a76c25d1a1ecb6d1775ee03f1055435145618350935253",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-saved-product-24-u-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-24-u-native.json"
+  ],
+  "checked_entries": 33231474,
+  "nonzero_residual_count": 0,
+  "residual": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-saved-product-24-u-residual.bin",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "nonzero_count": 0,
+    "rows": 37806,
+    "cols": 879,
+    "format": "packed little-endian <IIH>; row,column,product-minus-saved modulo251"
+  },
+  "rank_computed": false,
+  "rank_or_orbit_claim": false
+}

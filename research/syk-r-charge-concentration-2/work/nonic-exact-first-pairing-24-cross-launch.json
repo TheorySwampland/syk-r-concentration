@@ -1,0 +1,26 @@
+{
+  "status": "launch_requested",
+  "stage": "cross",
+  "pid": 37501,
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-exact-first-pairing-24-cross-f935f4629f730b7490c29967",
+    "--row-basis",
+    "work/nonic-mixed-two-kernel-24-row-mask.bin",
+    "--column-basis",
+    "work/nonic-mixed-two-kernel-24-column-mask.bin",
+    "--coeff",
+    "work/nonic-mixed-two-kernel-344-coefficient.bin",
+    "--prime",
+    "251",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-cross-block.bin"
+  ],
+  "plan": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-exact-first-pairing-24-plan.json",
+    "bytes": 14741,
+    "sha256": "eea1c485e4817a736d0da94ee8424dfc7eacdd464beb7174b56a62a65648087b"
+  },
+  "time_limit_seconds": 300,
+  "resident_byte_cap": 8589934592,
+  "partial_output_preserved": true
+}

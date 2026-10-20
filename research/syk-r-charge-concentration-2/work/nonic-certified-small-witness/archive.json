@@ -1,0 +1,79 @@
+{
+  "status": "lossless_small_witness_archive",
+  "scope": "Exact small matrix, saved factor and two complete mathematical order arrays for final24 and compatible27; original files retained unchanged. No numerical rerun.",
+  "file": [
+    {
+      "case": "final24",
+      "role": "matrix",
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-T-transpose.f32",
+      "archive_path": "work/nonic-certified-small-witness/final24-matrix.f32",
+      "bytes": 2615904,
+      "sha256": "be9e1f3e0d315a52b531938199b91fe0e6de30e9ec94af31e80fe1e0e1c0e77c",
+      "byte_identical": true
+    },
+    {
+      "case": "final24",
+      "role": "factor",
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-terminal-candidate-factor.f32",
+      "archive_path": "work/nonic-certified-small-witness/final24-factor.f32",
+      "bytes": 2615904,
+      "sha256": "f8c7bc61d7f54d650f02161e5695069e89c2bd31f0b35eb5f611539d33ba1373",
+      "byte_identical": true
+    },
+    {
+      "case": "final24",
+      "role": "row-order",
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-terminal-candidate-row-order.u32",
+      "archive_path": "work/nonic-certified-small-witness/final24-row-order.u32",
+      "bytes": 2976,
+      "sha256": "26313020efe2633f6768ac4e7e561e6b3f4389871852fee4f225eb4ffba4e915",
+      "byte_identical": true
+    },
+    {
+      "case": "final24",
+      "role": "column-order",
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-exact-first-pairing-24-terminal-candidate-column-order.u32",
+      "archive_path": "work/nonic-certified-small-witness/final24-column-order.u32",
+      "bytes": 3516,
+      "sha256": "72fcff068dc3230fa317899646232a11ecd4106a14943741c306df9e730f0eab",
+      "byte_identical": true
+    },
+    {
+      "case": "compatible27",
+      "role": "matrix",
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-compatible-27-certified-H2.f32",
+      "archive_path": "work/nonic-certified-small-witness/compatible27-matrix.f32",
+      "bytes": 2214144,
+      "sha256": "946ac0e55aef4cb6449ab807095db91da8f6b4d75ef0baf26f04b6031a333b02",
+      "byte_identical": true
+    },
+    {
+      "case": "compatible27",
+      "role": "factor",
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-compatible-27-certified-H2-factor-factor.f32",
+      "archive_path": "work/nonic-certified-small-witness/compatible27-factor.f32",
+      "bytes": 2214144,
+      "sha256": "d6150b242d01ab1ceb9bdd150f8241554e8ea609096c49f3cab6ddcd0392efa9",
+      "byte_identical": true
+    },
+    {
+      "case": "compatible27",
+      "role": "row-order",
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-compatible-27-certified-H2-factor-row-order.u32",
+      "archive_path": "work/nonic-certified-small-witness/compatible27-row-order.u32",
+      "bytes": 2976,
+      "sha256": "26313020efe2633f6768ac4e7e561e6b3f4389871852fee4f225eb4ffba4e915",
+      "byte_identical": true
+    },
+    {
+      "case": "compatible27",
+      "role": "column-order",
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-compatible-27-certified-H2-factor-column-order.u32",
+      "archive_path": "work/nonic-certified-small-witness/compatible27-column-order.u32",
+      "bytes": 2976,
+      "sha256": "83476f02424091ea11cf0a614924591cc451f6aa0f505929eace6e8397703640",
+      "byte_identical": true
+    }
+  ],
+  "total_archived_bytes": 9672540
+}

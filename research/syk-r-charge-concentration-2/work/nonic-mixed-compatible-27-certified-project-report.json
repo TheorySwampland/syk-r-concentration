@@ -1,0 +1,98 @@
+{
+  "status": "exact_compatible_projection_verified",
+  "stage": "project",
+  "manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-compatible-27-certified-manifest.json",
+    "sha256": "c205b38afc67bfc716600cc9eaef3b65b954d6d045f6910e1bb2b866c7d98612",
+    "bytes": 1783958
+  },
+  "execution": {
+    "command": [
+      "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-mixed-compatible-27-certified-integer-2905964ee02d3b8b39bd1b72",
+      "--stage",
+      "project",
+      "--prime",
+      "251",
+      "--a-rows",
+      "35604",
+      "--wall-pivot",
+      "15580",
+      "--wall-free",
+      "11395",
+      "--width",
+      "744",
+      "--k27-cols",
+      "1",
+      "--g-kernel-axis",
+      "row",
+      "--output-representation",
+      "balanced",
+      "--g-input",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-compatible-27-certified-G.bin",
+      "--g-sha256",
+      "c1607cb8706f15ac2c99dcd16a038d117689d2103676518e94ff36e7a642911a",
+      "--k101-input",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-101-certified-kernel.f32",
+      "--k101-sha256",
+      "82b2d0cd264578b7359815053f81472a0cb919c93ce8830c90da8c0b93996be8",
+      "--k27-input",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-chi27-kernel.f32",
+      "--k27-sha256",
+      "4ed6b28571a29d708ea796382b6e4cfb0dd5c6cbf407f45d5682702330466466",
+      "--u-output",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-compatible-27-certified-U.f32",
+      "--t-output",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-compatible-27-certified-T.f32",
+      "--output",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-compatible-27-certified-project-native.json"
+    ],
+    "wall_seconds": 2.327424874994904,
+    "sampled_peak_resident_bytes": 833617920,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-compatible-27-certified-project.stdout",
+      "sha256": "cf2de8774f826364a6556cf9f1aa71256f2eeb2ad24cf61707c381c9d88983e0",
+      "bytes": 255
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-compatible-27-certified-project.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  },
+  "single_array_byte_cap": 3221225472,
+  "resident_byte_cap": 8589934592,
+  "numerical_limit_seconds": 300,
+  "ledger_changed": false,
+  "predecessor": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-compatible-27-certified-cross-report.json",
+    "sha256": "82e3b591a621d54c9cb6a14c7bf15f65d6cca3dd7bf40af28f2064c2a91cfcd5",
+    "bytes": 2965
+  },
+  "native_result": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-compatible-27-certified-project-native.json",
+    "sha256": "8235d319cb04d909f7070ad002bbf0411ccf849a0836be64a16aa65e98115421",
+    "bytes": 3764
+  },
+  "u": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-compatible-27-certified-U.f32",
+    "sha256": "bab68c9f9a77a32716f38939d8f2cb36a0df4bdab2f46984e5da12ef6d23d291",
+    "rows": 42555,
+    "cols": 744,
+    "format": "float32-le-row-major-balanced",
+    "byte_count": 126643680,
+    "bytes": 126643680
+  },
+  "t": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-compatible-27-certified-T.f32",
+    "sha256": "b8165a505318b9cde5978c2447468576615e16cb09dc69206f760b77804d7951",
+    "rows": 744,
+    "cols": 1,
+    "format": "float32-le-row-major-balanced",
+    "byte_count": 2976,
+    "bytes": 2976
+  },
+  "actual_g_capacity_bytes": 32841588,
+  "actual_planned_peak_bytes": 2974048056,
+  "first_order_rank": 0,
+  "all_first_order_entries_checked": 744
+}

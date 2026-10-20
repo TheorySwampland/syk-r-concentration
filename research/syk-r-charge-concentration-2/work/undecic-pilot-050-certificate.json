@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "status": "accepted_complete_physical_undecic_pilot",
+  "accepted": true,
+  "aggregation_only": true,
+  "numerical_stage_rerun": false,
+  "created_utc": "2026-10-20T10:10:27.531051+00:00",
+  "type": "050",
+  "ambient_dimension": 35,
+  "source_degree": 12,
+  "coefficient_degree": 11,
+  "coordinate": 1,
+  "prime": 251,
+  "seed": "202610200351211251",
+  "literal_coefficient": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-input/coefficient.bin",
+    "sha256": "fb60c73694d36b7e4c0ce5dc2f006f72ce14844e87037bd70223ebc10d37e3f9",
+    "bytes": 233200
+  },
+  "shape": {
+    "B": [
+      14220,
+      27365
+    ],
+    "X": [
+      14220,
+      13145
+    ],
+    "D": [
+      27365,
+      27365
+    ],
+    "S": [
+      13145,
+      13145
+    ],
+    "wall": [
+      41585,
+      41585
+    ]
+  },
+  "certified_rank": {
+    "B": 14220,
+    "S": 13145,
+    "wall": 41585
+  },
+  "certified_nullity": {
+    "B_right": 13145,
+    "S": 0,
+    "wall": 0
+  },
+  "determinant_mod_prime": {
+    "ordered_B_pivot_minor": 2,
+    "S": 32,
+    "wall": 128
+  },
+  "rank_identity": "rank([[0,B],[B^T,D]])=2*14220+13145=41585",
+  "determinant_identity": "det(wall)=(-1)^14220*2^2*32=128 modulo 251",
+  "independent_check": {
+    "B_LU_entries": 389130300,
+    "B_kernel_entries": 186921900,
+    "physical_Schur_entries": 172791025,
+    "S_LU_entries": 172791025,
+    "total_entries": 921634250,
+    "all_nonzero_residual_counts_zero": true,
+    "randomized": false,
+    "fflas_used_by_checker": false,
+    "ffpack_used_by_checker": false
+  },
+  "certificate": {
+    "B-certificate": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-B-certificate.json",
+      "sha256": "6b1229a1e99f6fdfb036ca99f084ee8f65cee0e53e939fe8e5b6ab71775d4374",
+      "bytes": 620935
+    },
+    "B-factor-identity": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-B-factor-identity.json",
+      "sha256": "4d0c2d7693cc4a83eda71346da9bd991add83d702a721a8049c1667bb921eedc",
+      "bytes": 3772
+    },
+    "X-certificate": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-X-certificate.json",
+      "sha256": "bbe05e62382ace9734e073fbbee5c3756035fcc5f500c23ed34db2e7549d6ebf",
+      "bytes": 432917
+    },
+    "X-identity": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-X-identity.json",
+      "sha256": "7cdbc0fa2dc803a9873bafeb9055112be3bb53dbf24c28280e8c3b8e199a0ce3",
+      "bytes": 4526
+    },
+    "D-construction": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-D-construction.json",
+      "sha256": "ff29fd0cd13b83fc42ba4a8b53c6b6b475dc2d6b0b72304aa1c3ae45707d4b8e",
+      "bytes": 15036
+    },
+    "S-schur-certificate": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-S-schur-certificate.json",
+      "sha256": "c2046e3ccda96a6ef2064738e5b91150ec7993c0f883cdb3a5deb3a42b1f6378",
+      "bytes": 2802943
+    },
+    "S-schur-identity": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-S-schur-identity.json",
+      "sha256": "fe75fa3d9889e4bc855da3e85c85bcfca2ab33d6ff0828d5d7ea90e90545c6cb",
+      "bytes": 5403
+    },
+    "S-factor-certificate": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-S-factor-certificate.json",
+      "sha256": "2a93e4597c11c923a94180bb6174968896041c56b22c0e3f972bf19bb4ee70b3",
+      "bytes": 2803390
+    },
+    "S-factor-identity": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-S-factor-identity.json",
+      "sha256": "d8c4b1de53bd3dfe98c3a99e168c98395adb2b9bd25edddb83aae3622bf7a2d5",
+      "bytes": 5101
+    },
+    "B-rank": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-B-rank.json",
+      "sha256": "1a2839da7dadb64f489f7152ba429caf5704e85a66c653c98e012e61d7e57a2f",
+      "bytes": 1134910
+    },
+    "solve": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-solve.json",
+      "sha256": "eeffd5aeb34aad12aa32c4bec4ef31232d306d933691ea42769cb2d2e3ee383a",
+      "bytes": 554677
+    },
+    "schur": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-schur.json",
+      "sha256": "fdb749247e989f2c61a35167b7a757b5f1e16c7b700ebfc52dc68371e1d09562",
+      "bytes": 2288956
+    }
+  },
+  "scope": "one fixed-coefficient representative physical symmetric block, type050 over F_251; no remaining-orbit or whole undecic theorem claim",
+  "resource_limit": {
+    "stage_seconds": 300,
+    "resident_bytes": 8589934592,
+    "single_array_bytes": 3221225472,
+    "single_heavy_job": true
+  },
+  "raw_artifact_policy": "raw matrix/factor/permutation file identities are bound by the retained accepted native and enclosing certificates; this summary reads only small reports and the archived literal coefficient and does not repeat raw checks",
+  "small_capture_archive": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-S-capture/archive.json",
+    "bytes": 3174,
+    "sha256": "ec598137e7dd04cc171b7b50c6d031b472f95409c6286ae050f601604e8dbaad"
+  }
+}
