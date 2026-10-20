@@ -1,0 +1,66 @@
+{
+  "status": "singular_square_complete_kernel_verified",
+  "case": "111",
+  "literal_old_character": 1089,
+  "prime": 251,
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-111-manifest.json",
+    "bytes": 637339,
+    "sha256": "f0cce8f0233c99a2e036b8d962077a57330b586cebadb0c0cf2c30d0070e468f"
+  },
+  "rank_report": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-111-factor-report.json",
+    "bytes": 4694,
+    "sha256": "ade8529e1a0d9c425a5bb8a847c9a0090da535f1bcb045ad828eee01afeecc68"
+  },
+  "kernel_report": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-111-kernel-report.json",
+    "bytes": 5122,
+    "sha256": "a694d0faf86ff09daef9eb452a0da8dceea7c2c6e0415f64509e120fdc75508d"
+  },
+  "B_rank": 18088,
+  "physical_wall_rank": 36176,
+  "physical_wall_nullity": 312,
+  "K": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-111-kernel.f32",
+    "bytes": 45537024,
+    "sha256": "002fac1f9bd5243d0a3308d71132187476ed9dc764e1643fc4d5348996f91e64"
+  },
+  "physical_B": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-111-cross-block.bin",
+    "bytes": 16334300,
+    "sha256": "92a7869108389d134632610b658fa61141f268017c3b9ba4719bc6029a788894"
+  },
+  "physical_family": {
+    "coefficient_json": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-star-coefficient.json",
+      "bytes": 717679,
+      "sha256": "87217418e8a895c4abc28af6c1f40543b0c7ac10d47bfddbf99fd66276d8b831"
+    },
+    "coefficient_binary": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-star-coefficient.bin",
+      "bytes": 68910,
+      "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961"
+    },
+    "row_mask": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-case-111-row-mask.bin",
+      "bytes": 72976,
+      "sha256": "902533a54d1e5714ad42cd0b94ee84075a961ff1c5cab918d63b462894ae8fa1"
+    },
+    "column_mask": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-case-111-column-mask.bin",
+      "bytes": 72976,
+      "sha256": "6e8ffa377f191065f23f3f3af7ec3edcf0f57f608f6b6879e04eea154d7f18e9"
+    },
+    "source_mask": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-case-111-source-mask.bin",
+      "bytes": 145952,
+      "sha256": "03e786fe8136fc7b2d7aaa492329a59100636688f0083ee192bd7424c0e1bbaf"
+    }
+  },
+  "proof": "rank(A)=2 rank(B)>=2r; AK=0 and prescribed K rows=I give k independent kernel columns; 2n-2r=k.",
+  "raw_K_rechecked_by_completion": false,
+  "new_pluq_executed": false,
+  "ledger_changed": false,
+  "scope": "This literal singular square root only; no coupling or orbit release."
+}

@@ -1,0 +1,342 @@
+{
+  "status": "bounded_metadata_closure_reference_not_restoration",
+  "scope": "Only ordinary cases344,88,020,010. Extracted retained incoming claims and structural references; no proof or numerical recheck.",
+  "historical_H2_rank_claims_accepted_by_this_record": false,
+  "binary_read_or_hash_performed": false,
+  "frozen_file_modified": false,
+  "source": {
+    "rank_implication": {
+      "path": "work/nonic-mixed-second-order-result.md",
+      "bytes": 6605,
+      "sha256": "6619ee42082bae94a10d3e521772473d3694df248f53676d522485a9091a7eed",
+      "section": "Rank implication"
+    },
+    "whole_family_transport": {
+      "path": "work/nonic-mixed-grading-next.md",
+      "bytes": 18942,
+      "sha256": "0828ec9430453cd389a545dff4b92be47a1ce875463c8e8c997e7ac721cb534f",
+      "section": "One common transport"
+    },
+    "orbit_and_incoming_dimension": {
+      "path": "work/nonic-mixed-grading-route.md",
+      "bytes": 20151,
+      "sha256": "031dcc63511a6b0f28dab23803c854c034981c0dd2befb0a273bfd43cbc62083",
+      "section": "Character orbit; analytic orbit counts and incoming dimensions remain available"
+    },
+    "generic_incoming_injection": {
+      "path": "work/nonic-finite-character-incoming.md",
+      "bytes": 8215,
+      "sha256": "3768bf8e62720a6406af1dc4fcfabd142a2aa401b7f4dea8c0126f26a6f755e8",
+      "section": "Generic consequence"
+    },
+    "transport_snapshot": {
+      "path": "work/nonic-mixed-second-order-344-transport-plan-snapshot.json",
+      "bytes": 30306,
+      "sha256": "5311f092c0f287d009dc4e2ca8cd87350bb1bed3e94399cf5834351a55ef2cc2"
+    }
+  },
+  "case": [
+    {
+      "case": "344",
+      "literal_old_character": 344,
+      "partner_case": "221",
+      "orbit": "0O,b2",
+      "orbit_weight": 108,
+      "h": 1824,
+      "specified_minor_size": 1824,
+      "incoming": {
+        "recorded_actual_incoming_rank_lower_bound": 0,
+        "source": {
+          "path": "work/nonic-mixed-second-order-344-coupling.json",
+          "bytes": 71232,
+          "sha256": "d2f094a8675107c1237ffa52f104532eec355df837962496d0aaa4c763268793"
+        },
+        "source_json_field": "incoming_dimension",
+        "recomputed_in_this_bookkeeping_task": false,
+        "interpretation": "The merged degree-two incoming space is zero; no incoming binary or numeric rank check is needed."
+      },
+      "rank_to_cohomology_structural_source": {
+        "path": "work/nonic-mixed-second-order-344-result.md",
+        "bytes": 6203,
+        "sha256": "81ce79a768622b9028bff0f5d83e76b6d306c6cf3a013423c145d7732cc0e1f1",
+        "section": "Rank implication"
+      },
+      "rank_to_cohomology_general_source_key": "rank_implication",
+      "whole_family_transport": {
+        "preparation_manifest": {
+          "path": "work/nonic-mixed-second-order-344-manifest.json",
+          "bytes": 9655,
+          "sha256": "16dbcb4280d40a35b85491d1b460100aa2442a20f41b9b9dcd0ab437673785d1"
+        },
+        "old_perturbation_charge": 1041,
+        "target_family_charge": 1033,
+        "whole_family_operation": "(I,T)",
+        "structural_source_key": "whole_family_transport",
+        "whole_family_scope": "the forward map sends unchanged C0 plus transported gamma to forward(C0) plus the original gamma, inside the character-1033 family",
+        "top_orientation_sign_both_directions": 1,
+        "signed_round_trip_to_original_gamma_exact": true,
+        "C0_transformed_for_this_literal_probe": false
+      },
+      "orbit_weight_source_key": "orbit_and_incoming_dimension",
+      "generic_incoming_injection_source_key": "generic_incoming_injection",
+      "conditional_arithmetic": "1824 - 1824 - 0 = 0",
+      "conditional_h11_upper_bound": 0,
+      "conditional_weighted_upper_bound": 0,
+      "conditional_merged_dimension": 82992,
+      "conditional_merged_rank_lower_bound": 82992,
+      "new_terminal_PASS_and_root_acceptance_required": true
+    },
+    {
+      "case": "88",
+      "literal_old_character": 88,
+      "partner_case": "211",
+      "orbit": "0O,b1",
+      "orbit_weight": 72,
+      "h": 1400,
+      "specified_minor_size": 1398,
+      "incoming": {
+        "recorded_actual_incoming_rank_lower_bound": 2,
+        "source": {
+          "path": "work/nonic-mixed-second-order-88-coupling.json",
+          "bytes": 127648,
+          "sha256": "30faa427a034d1cf6e84633019eadbc857703ca4627a63c5a49375feb8a476b5"
+        },
+        "source_json_field": "incoming_consistency.incoming_rank",
+        "recomputed_in_this_bookkeeping_task": false,
+        "recorded_kernel_coordinate_identity": "K[selected_rows,:]=I; V=K*C implies rank(V)=rank(C)",
+        "recorded_selected_kernel_rows_are_identity": true,
+        "recorded_kernel_times_coordinate_equals_incoming": true,
+        "recorded_second_order_times_coordinate_is_zero": true,
+        "recorded_coordinate_minor": {
+          "size": 2,
+          "index_base": 0,
+          "order": "factorization_order_not_sorted",
+          "row_index": [
+            46,
+            66
+          ],
+          "column_index": [
+            0,
+            1
+          ],
+          "determinant_mod_prime": 42,
+          "upper_diagonal_mod_prime": [
+            65,
+            186
+          ]
+        },
+        "incoming_binary_descriptor_from_JSON_only": {
+          "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-88-incoming.bin",
+          "sha256": "45bb1fe4d46b68c3e2c07a63834be6d3a1b0e27adb0f9f454e4f3b3a09bdca28",
+          "bytes": 110220
+        }
+      },
+      "rank_to_cohomology_structural_source": {
+        "path": "work/nonic-mixed-second-order-88-result.md",
+        "bytes": 6006,
+        "sha256": "1c3831234e2fd7b6dee87b9380006e5b02439b7867f4ac53886237eae2bf079a",
+        "section": "Orbit (0O,b=1) and the concluding incoming argument"
+      },
+      "rank_to_cohomology_general_source_key": "rank_implication",
+      "whole_family_transport": {
+        "preparation_manifest": {
+          "path": "work/nonic-mixed-second-order-88-manifest.json",
+          "bytes": 9976,
+          "sha256": "8097e117f288c58d7b5f4e6f6ab49b798ef49c08e5aa221777eef944d54b72b0"
+        },
+        "old_perturbation_charge": 1041,
+        "target_family_charge": 1033,
+        "whole_family_operation": "(I,T)",
+        "structural_source_key": "whole_family_transport",
+        "whole_family_scope": "the forward map sends unchanged C0 plus transported gamma to forward(C0) plus the original gamma, inside the character-1033 family",
+        "top_orientation_sign_both_directions": 1,
+        "signed_round_trip_to_original_gamma_exact": true,
+        "C0_transformed_for_this_literal_probe": false
+      },
+      "orbit_weight_source_key": "orbit_and_incoming_dimension",
+      "generic_incoming_injection_source_key": "generic_incoming_injection",
+      "conditional_arithmetic": "1400 - 1398 - 2 = 0",
+      "conditional_h11_upper_bound": 0,
+      "conditional_weighted_upper_bound": 0,
+      "conditional_merged_dimension": 80648,
+      "conditional_merged_rank_lower_bound": 80646,
+      "new_terminal_PASS_and_root_acceptance_required": true
+    },
+    {
+      "case": "020",
+      "literal_old_character": 320,
+      "partner_case": "221",
+      "orbit": "00,b2",
+      "orbit_weight": 9,
+      "h": 1068,
+      "specified_minor_size": 1064,
+      "incoming": {
+        "recorded_actual_incoming_rank_lower_bound": 4,
+        "source": {
+          "path": "work/nonic-mixed-second-order-020-coupling.json",
+          "bytes": 122580,
+          "sha256": "c5bcf275c25c37dedd1558df3e5d8b58cc2b19ea4e77d051cf5be6ad5a85921f"
+        },
+        "source_json_field": "incoming_consistency.incoming_rank",
+        "recomputed_in_this_bookkeeping_task": false,
+        "recorded_kernel_coordinate_identity": "K[selected_rows,:]=I; V=K*C implies rank(V)=rank(C)",
+        "recorded_selected_kernel_rows_are_identity": true,
+        "recorded_kernel_times_coordinate_equals_incoming": true,
+        "recorded_second_order_times_coordinate_is_zero": true,
+        "recorded_coordinate_minor": {
+          "size": 4,
+          "index_base": 0,
+          "order": "factorization_order_not_sorted",
+          "row_index": [
+            56,
+            84,
+            336,
+            364
+          ],
+          "column_index": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "determinant_mod_prime": 113,
+          "upper_diagonal_mod_prime": [
+            231,
+            231,
+            20,
+            20
+          ]
+        },
+        "incoming_binary_descriptor_from_JSON_only": {
+          "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-020-incoming.bin",
+          "sha256": "af92809a7778c6655ac963cd27417f8c6f85da36495df3e386d0c3d2c299120b",
+          "bytes": 213570
+        }
+      },
+      "rank_to_cohomology_structural_source": {
+        "path": "work/nonic-mixed-second-order-020-result.md",
+        "bytes": 5476,
+        "sha256": "7e0a5a207c786e62a32c53a223d267b12662d405c4c55cb7218895e69bee579e",
+        "section": "Rank implication"
+      },
+      "rank_to_cohomology_general_source_key": "rank_implication",
+      "whole_family_transport": {
+        "preparation_manifest": {
+          "path": "work/nonic-mixed-second-order-020-manifest.json",
+          "bytes": 7150,
+          "sha256": "d7bd93732059dc64918c17317ac0beba01203d5cb8ec3a2eb35198bb6136f3d9"
+        },
+        "old_perturbation_charge": 1033,
+        "target_family_charge": 1033,
+        "whole_family_operation": "identity: already in the selected charge-1033 family",
+        "structural_source_key": "rank_implication"
+      },
+      "orbit_weight_source_key": "orbit_and_incoming_dimension",
+      "generic_incoming_injection_source_key": "generic_incoming_injection",
+      "conditional_arithmetic": "1068 - 1064 - 4 = 0",
+      "conditional_h11_upper_bound": 0,
+      "conditional_weighted_upper_bound": 0,
+      "conditional_merged_dimension": 80824,
+      "conditional_merged_rank_lower_bound": 80820,
+      "new_terminal_PASS_and_root_acceptance_required": true
+    },
+    {
+      "case": "010",
+      "literal_old_character": 64,
+      "partner_case": "211",
+      "orbit": "00,b1",
+      "orbit_weight": 6,
+      "h": 452,
+      "specified_minor_size": 442,
+      "incoming": {
+        "recorded_actual_incoming_rank_lower_bound": 10,
+        "source": {
+          "path": "work/nonic-mixed-second-order-coupling.json",
+          "bytes": 89187,
+          "sha256": "01d596bc27848cc2cc5b2d5f9a22b4ad95c2bdad5f61c91b2b17542dff673181"
+        },
+        "source_json_field": "incoming_consistency.incoming_rank",
+        "recomputed_in_this_bookkeeping_task": false,
+        "recorded_kernel_coordinate_identity": "K[selected_rows,:]=I; V=K*C implies rank(V)=rank(C)",
+        "recorded_selected_kernel_rows_are_identity": true,
+        "recorded_kernel_times_coordinate_equals_incoming": true,
+        "recorded_second_order_times_coordinate_is_zero": true,
+        "recorded_coordinate_minor": {
+          "size": 10,
+          "index_base": 0,
+          "order": "factorization_order_not_sorted",
+          "row_index": [
+            0,
+            1,
+            6,
+            7,
+            8,
+            17,
+            218,
+            302,
+            330,
+            358
+          ],
+          "column_index": [
+            7,
+            8,
+            0,
+            1,
+            2,
+            6,
+            3,
+            5,
+            4,
+            9
+          ],
+          "determinant_mod_prime": 154,
+          "upper_diagonal_mod_prime": [
+            94,
+            78,
+            186,
+            6,
+            184,
+            65,
+            190,
+            190,
+            190,
+            190
+          ]
+        },
+        "incoming_binary_descriptor_from_JSON_only": {
+          "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-incoming.bin",
+          "sha256": "8e081831b367d480b301c063b43cc3f055a32ce6ce744cb92cab326be355d2eb",
+          "bytes": 540880
+        }
+      },
+      "rank_to_cohomology_structural_source": {
+        "path": "work/nonic-mixed-second-order-result.md",
+        "bytes": 6605,
+        "sha256": "6619ee42082bae94a10d3e521772473d3694df248f53676d522485a9091a7eed",
+        "section": "Rank implication"
+      },
+      "rank_to_cohomology_general_source_key": "rank_implication",
+      "whole_family_transport": {
+        "preparation_manifest": {
+          "path": "work/nonic-mixed-second-order-manifest.json",
+          "bytes": 5151,
+          "sha256": "82f2fe99bae2e119e6bc7ef430a7223306de8b2d37f3eef069f0a91f2fb0b590"
+        },
+        "old_perturbation_charge": 1033,
+        "target_family_charge": 1033,
+        "whole_family_operation": "identity: already in the selected charge-1033 family",
+        "structural_source_key": "rank_implication"
+      },
+      "orbit_weight_source_key": "orbit_and_incoming_dimension",
+      "generic_incoming_injection_source_key": "generic_incoming_injection",
+      "conditional_arithmetic": "452 - 442 - 10 = 0",
+      "conditional_h11_upper_bound": 0,
+      "conditional_weighted_upper_bound": 0,
+      "conditional_merged_dimension": 78330,
+      "conditional_merged_rank_lower_bound": 78320,
+      "new_terminal_PASS_and_root_acceptance_required": true
+    }
+  ],
+  "conditional_total_character_weight": 195,
+  "conditional_total_weighted_upper_bound": 0
+}

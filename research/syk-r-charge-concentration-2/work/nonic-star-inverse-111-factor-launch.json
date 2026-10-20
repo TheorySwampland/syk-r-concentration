@@ -1,0 +1,91 @@
+{
+  "status": "launch_requested",
+  "stage": "factor",
+  "pid": 70426,
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-star-inverse-111-manifest.json",
+    "bytes": 1968597,
+    "sha256": "7d20461061ed45402bad9e0b7e30f36a283a81f39c95fa512dc1d3f27fba83f6"
+  },
+  "root_gate": {
+    "spectator_complete_kernel": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-111-complete.json",
+      "bytes": 3336,
+      "sha256": "5c1a0ebf2e0e13d6e0301aa426466815e8668968200f1b1300600a367284f036"
+    },
+    "star": {
+      "b": {
+        "report": {
+          "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-invertible-star-91-b-report.json",
+          "bytes": 5555,
+          "sha256": "94ade769a7532127d108402d6747c2f4a745a70b52b0fbe6e6dde81f4ebf5251"
+        },
+        "native_result": {
+          "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-invertible-star-91-b.json",
+          "bytes": 3829,
+          "sha256": "5c2c96ce91ab8d21f32b121674d19c9118f6c4cef639d26ae36c21bacf9bff39"
+        }
+      },
+      "x": {
+        "report": {
+          "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-invertible-star-91-x-report.json",
+          "bytes": 6213,
+          "sha256": "8fc3ee6036c60c7320a75a7f66576deb2f39381648f704ca0b610890c1e9a2ad"
+        },
+        "native_result": {
+          "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-invertible-star-91-x.json",
+          "bytes": 4591,
+          "sha256": "454e9b0902d2d1d3c6b2b2fd3ab00b9e85afc164f7668d1ce413f242cbdf524a"
+        }
+      },
+      "schur": {
+        "report": {
+          "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-invertible-star-91-schur-report.json",
+          "bytes": 6864,
+          "sha256": "6c60dfcd60a80e9af4a1836ca4bd3c794317ea120825c239c7d27d885bdf11a3"
+        },
+        "native_result": {
+          "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-invertible-star-91-schur.json",
+          "bytes": 5456,
+          "sha256": "482d773b81e84e40eab47e5d9e0cd3ca8d34aa8975c69fdaac4d83a4c266614c"
+        }
+      },
+      "factor": {
+        "report": {
+          "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-invertible-star-91-factor-report.json",
+          "bytes": 7567,
+          "sha256": "d3c585beac97eae190cd66dae8d5f03703ac151913c63ea8a893e1fcc102320f"
+        },
+        "native_result": {
+          "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-invertible-star-91-factor.json",
+          "bytes": 5146,
+          "sha256": "fb780d4711f0b3dd72b494b6e734f30cc3c04ce325020a3607ae5e10cd629d40"
+        }
+      }
+    }
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-factor-f1e5405b0a1a433d37de242c",
+    "--rows",
+    "312",
+    "--cols",
+    "312",
+    "--input-rows",
+    "312",
+    "--input-cols",
+    "312",
+    "--prime",
+    "251",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-111-H2.f32",
+    "--input-sha256",
+    "a2f9511d48883218c0fd7a65d491373ac905596193a89d88c5c37f8d71ea3dd6",
+    "--artifact-prefix",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-star-inverse-111-H2-candidate",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-star-inverse-111-factor.json"
+  ],
+  "remaining_seconds": 299.9927734590019,
+  "time_limit_seconds": 300,
+  "resident_byte_cap": 8589934592
+}

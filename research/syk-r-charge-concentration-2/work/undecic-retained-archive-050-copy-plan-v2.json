@@ -1,0 +1,95 @@
+{
+  "artifact": [
+    {
+      "accepted_certificate": {
+        "bytes": 5871,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-certificate.json",
+        "sha256": "615d3b72ce72ff551e11bf1ed8b84cf35defed3845e62e5770f141684cf3507b"
+      },
+      "accepted_identity": {
+        "bytes": 3772,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-B-factor-identity.json",
+        "sha256": "4d0c2d7693cc4a83eda71346da9bd991add83d702a721a8049c1667bb921eedc"
+      },
+      "artifact": "050-B-factor",
+      "closed_case": "050",
+      "copy_capacity_snapshot_passes": true,
+      "copy_output_quota_bytes": 1623630064,
+      "copy_required_physical_free_bytes": 18804547824,
+      "identity_field": {
+        "bytes": "factor_mapped_bytes",
+        "path": "factor_input",
+        "sha256": "factor_sha256"
+      },
+      "logical_alias": [
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-B-factor.f32"
+      ],
+      "object_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/retained-archive/object/5a019ff6579bdde15c3967ec82ec66d467200f69b488c511f5ae46cf353bb8b9.zst",
+      "observed_original_stat": {
+        "allocated_bytes": 1564360704,
+        "bytes": 1556521200,
+        "ctime_ns": 1792489101511156380,
+        "device": 16777232,
+        "inode": 169774419,
+        "mode": 420,
+        "mtime_ns": 1792489101510735756
+      },
+      "original": {
+        "bytes": 1556521200,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-B-factor.f32",
+        "sha256": "5a019ff6579bdde15c3967ec82ec66d467200f69b488c511f5ae46cf353bb8b9"
+      },
+      "original_stat_size_matches": true,
+      "restore_required_physical_free_bytes": 18737438960
+    }
+  ],
+  "catalog_root": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog",
+  "codec": {
+    "bytes": 205776,
+    "compress_flag": [
+      "--single-thread",
+      "-3",
+      "--check",
+      "-c",
+      "--"
+    ],
+    "decompress_flag": [
+      "--single-thread",
+      "-d",
+      "--check",
+      "-c",
+      "--"
+    ],
+    "input": "supervised raw-byte stdin",
+    "path": "/opt/homebrew/Cellar/zstd/1.5.7_1/bin/zstd",
+    "sha256": "aff8169fb421bb925fb16c44a7e0143fa2c7a941dc45cce76b15062a2ce54917",
+    "version": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***"
+  },
+  "compression_executed": false,
+  "concurrency": "caller unit-idle attestation, pre-open lsof check, advisory file and supervisor locks",
+  "created_utc": "2026-10-20T10:59:27.722697+00:00",
+  "decompression_executed": false,
+  "first_candidate": "050-B-factor",
+  "free_reserve_bytes": 17179869184,
+  "object_root": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/retained-archive/object",
+  "original_array_hashed": false,
+  "original_array_read": false,
+  "physical_free_bytes_snapshot": 49602146304,
+  "publication": "atomic no-clobber hard link; pending alias retained",
+  "receipt_reserve_bytes": 1048576,
+  "resident_byte_cap": 8589934592,
+  "restore_requires_exact_original_absence": true,
+  "retirement_available": false,
+  "same_operation_retry": false,
+  "schema_version": 1,
+  "snapshot_is_not_stage_admission": true,
+  "source_deleted_or_moved": false,
+  "stage_deadline_seconds": 300,
+  "stage_scope": "one artifact; original SHA256/count must equal frozen accepted certificate values",
+  "status": "source_only_metadata_plan_no_stage_authorization",
+  "supervisor": {
+    "bytes": 33855,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive.py",
+    "sha256": "07bc8d450baa649fba317aac8dc7f650daf90b39a6774e6d9ba0b16af7708716"
+  }
+}

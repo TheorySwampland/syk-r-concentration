@@ -1,0 +1,36 @@
+{
+  "status": "ordered_sparse_minor_export_verified",
+  "case": "1345",
+  "result": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-1345-export-result.json",
+    "bytes": 4619,
+    "sha256": "7ab61c90960b2f32074d98065b2fb102f2a2493c13376aa9303a2371b74b2f21"
+  },
+  "execution": {
+    "wall_seconds": 0.4567135000252165,
+    "sampled_peak_resident_bytes": 43401216,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-square-1345-export.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-square-1345-export.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "command": [
+    "/Users/Reiko/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-check.py",
+    "--case",
+    "1345",
+    "--stage",
+    "export-internal"
+  ],
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-1345-manifest.json",
+    "bytes": 637369,
+    "sha256": "9724220196e47257307634fd03f07b89ed8416cda692432765a40d65148ac410"
+  }
+}

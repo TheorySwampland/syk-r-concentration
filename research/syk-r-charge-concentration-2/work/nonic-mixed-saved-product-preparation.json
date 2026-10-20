@@ -1,0 +1,503 @@
+{
+  "status": "ordinary_saved_product_and_terminal_preparation_complete_not_numerically_checked",
+  "source": {
+    "nonic-mixed-saved-product-check.py": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-check.py",
+      "bytes": 29590,
+      "sha256": "54eed22446145df43582f1ea3145d9cc34d06386ca31a9a12a6a800f2e43b9fc"
+    },
+    "nonic-mixed-saved-product-terminal.py": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-terminal.py",
+      "bytes": 26585,
+      "sha256": "980076f8d2ef2d0e10149d2f63c1c9e514747e3663ef2369c2db7b01bdbd4124"
+    }
+  },
+  "shared_build_record": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-build.json",
+    "bytes": 418847,
+    "sha256": "dc514a8456eb38f73b47396cc90b7c80d2a776ff58885dbc44544eb389c9d766"
+  },
+  "case": {
+    "344": {
+      "product_manifest": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-344-manifest.json",
+        "bytes": 438409,
+        "sha256": "99fd8a59f5290b4fc68c927bb6bf58524c38dd7927e4476a27664915d3f0a39e"
+      },
+      "terminal_manifest": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-344-terminal-manifest.json",
+        "bytes": 850109,
+        "sha256": "795da76a9491f7013781328eff8c7e8f58e11b2f59df408668c16ad831fd27eb"
+      },
+      "source_plan": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-344-source-plan.json",
+        "bytes": 24649,
+        "sha256": "21422245efb9656b9f3c285a17c9745a39cc6ae170b8db9eb34bc6f5f9185f08"
+      },
+      "pending_kernel_gate": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-344-kernel-report.json",
+      "require_actual_kernel_PASS_before_product": true,
+      "require_actual_product_collect_PASS_before_terminal": true,
+      "product_native_binary": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-mixed-saved-product-b66f1b34e461949a9e280a9b",
+        "bytes": 100816,
+        "sha256": "9802bf3617dacf8f685f7ef4c778e81a39c02f92340a467a747c5ba3a69bba96"
+      },
+      "terminal_native_binary": {
+        "factor": {
+          "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-factor-55c2afea1c3846a80aae4ec1",
+          "sha256": "c4684e2cc443ee2ffdfb84ebe12f0ad54e346ea4d521cc3bba5ac93d50c09cec",
+          "bytes": 122560,
+          "build_key_sha256": "55c2afea1c3846a80aae4ec17afd365e64a007c8e4a90335864eb0fe4b458311",
+          "receipt": {
+            "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-factor-55c2afea1c3846a80aae4ec1.build.json",
+            "sha256": "b0afd43ae955555a9181ecaba2e38c526571d8b9971fbccd821b6bb2b8de7b3e",
+            "bytes": 874751
+          }
+        },
+        "residual": {
+          "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-residual-04ace221522f70b14386a233",
+          "sha256": "5fffcfd2a7d6777d5c6ecec59ef62bd0aef539d78f3b7c81ab2c7eede9554d93",
+          "bytes": 83272,
+          "build_key_sha256": "04ace221522f70b14386a2335dcaafdb4994dcf197d6aae202fae267008b8569",
+          "receipt": {
+            "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-residual-04ace221522f70b14386a233.build.json",
+            "sha256": "4f087937a56742ddeeac9522ece9885110b4bd9469539d913b13e4a594acf3b1",
+            "bytes": 873467
+          }
+        }
+      },
+      "next_command": [
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "344",
+          "--stage",
+          "u"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "344",
+          "--stage",
+          "z"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "344",
+          "--stage",
+          "h2"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "344",
+          "--stage",
+          "collect"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-terminal.py",
+          "--case",
+          "344",
+          "--stage",
+          "factor"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-terminal.py",
+          "--case",
+          "344",
+          "--stage",
+          "check"
+        ]
+      ],
+      "do_not_repeat_prepare_or_factor": true
+    },
+    "88": {
+      "product_manifest": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-88-manifest.json",
+        "bytes": 438359,
+        "sha256": "f474f772fa0a7c6105ccbdc0fe4355679a58a4ba9a7c46ecaf53f532335d6a67"
+      },
+      "terminal_manifest": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-88-terminal-manifest.json",
+        "bytes": 850078,
+        "sha256": "5c661d2ecfd6ae6bd122e3a8bcfcbe8efeefd535959d714658c4ffde38bbc5fb"
+      },
+      "source_plan": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-88-source-plan.json",
+        "bytes": 24575,
+        "sha256": "910d015a464cbe41a1894933398c6a25b1f51290ca7b24feef36ec600d43955a"
+      },
+      "pending_kernel_gate": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-88-kernel-report.json",
+      "require_actual_kernel_PASS_before_product": true,
+      "require_actual_product_collect_PASS_before_terminal": true,
+      "product_native_binary": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-mixed-saved-product-b66f1b34e461949a9e280a9b",
+        "bytes": 100816,
+        "sha256": "9802bf3617dacf8f685f7ef4c778e81a39c02f92340a467a747c5ba3a69bba96"
+      },
+      "terminal_native_binary": {
+        "factor": {
+          "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-factor-55c2afea1c3846a80aae4ec1",
+          "sha256": "c4684e2cc443ee2ffdfb84ebe12f0ad54e346ea4d521cc3bba5ac93d50c09cec",
+          "bytes": 122560,
+          "build_key_sha256": "55c2afea1c3846a80aae4ec17afd365e64a007c8e4a90335864eb0fe4b458311",
+          "receipt": {
+            "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-factor-55c2afea1c3846a80aae4ec1.build.json",
+            "sha256": "b0afd43ae955555a9181ecaba2e38c526571d8b9971fbccd821b6bb2b8de7b3e",
+            "bytes": 874751
+          }
+        },
+        "residual": {
+          "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-residual-04ace221522f70b14386a233",
+          "sha256": "5fffcfd2a7d6777d5c6ecec59ef62bd0aef539d78f3b7c81ab2c7eede9554d93",
+          "bytes": 83272,
+          "build_key_sha256": "04ace221522f70b14386a2335dcaafdb4994dcf197d6aae202fae267008b8569",
+          "receipt": {
+            "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-residual-04ace221522f70b14386a233.build.json",
+            "sha256": "4f087937a56742ddeeac9522ece9885110b4bd9469539d913b13e4a594acf3b1",
+            "bytes": 873467
+          }
+        }
+      },
+      "next_command": [
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "88",
+          "--stage",
+          "u"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "88",
+          "--stage",
+          "z"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "88",
+          "--stage",
+          "h2"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "88",
+          "--stage",
+          "collect"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-terminal.py",
+          "--case",
+          "88",
+          "--stage",
+          "factor"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-terminal.py",
+          "--case",
+          "88",
+          "--stage",
+          "check"
+        ]
+      ],
+      "do_not_repeat_prepare_or_factor": true
+    },
+    "020": {
+      "product_manifest": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-020-manifest.json",
+        "bytes": 436326,
+        "sha256": "1b35813258beba39fdcc953c37d4fafc749885b22801f49225a0ce4c9a2cf3e4"
+      },
+      "terminal_manifest": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-020-terminal-manifest.json",
+        "bytes": 850118,
+        "sha256": "a75eb24f6b8413df16bc581eb16bde69eb35d610e14e1f4511c411334bd53d5c"
+      },
+      "source_plan": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-020-source-plan.json",
+        "bytes": 24546,
+        "sha256": "f94629f2cd727b2925571c9187637dd55d112d1843de2cf14488ff656550ad7f"
+      },
+      "pending_kernel_gate": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-020-kernel-report.json",
+      "require_actual_kernel_PASS_before_product": true,
+      "require_actual_product_collect_PASS_before_terminal": true,
+      "product_native_binary": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-mixed-saved-product-b66f1b34e461949a9e280a9b",
+        "bytes": 100816,
+        "sha256": "9802bf3617dacf8f685f7ef4c778e81a39c02f92340a467a747c5ba3a69bba96"
+      },
+      "terminal_native_binary": {
+        "factor": {
+          "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-factor-55c2afea1c3846a80aae4ec1",
+          "sha256": "c4684e2cc443ee2ffdfb84ebe12f0ad54e346ea4d521cc3bba5ac93d50c09cec",
+          "bytes": 122560,
+          "build_key_sha256": "55c2afea1c3846a80aae4ec17afd365e64a007c8e4a90335864eb0fe4b458311",
+          "receipt": {
+            "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-factor-55c2afea1c3846a80aae4ec1.build.json",
+            "sha256": "b0afd43ae955555a9181ecaba2e38c526571d8b9971fbccd821b6bb2b8de7b3e",
+            "bytes": 874751
+          }
+        },
+        "residual": {
+          "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-residual-04ace221522f70b14386a233",
+          "sha256": "5fffcfd2a7d6777d5c6ecec59ef62bd0aef539d78f3b7c81ab2c7eede9554d93",
+          "bytes": 83272,
+          "build_key_sha256": "04ace221522f70b14386a2335dcaafdb4994dcf197d6aae202fae267008b8569",
+          "receipt": {
+            "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-residual-04ace221522f70b14386a233.build.json",
+            "sha256": "4f087937a56742ddeeac9522ece9885110b4bd9469539d913b13e4a594acf3b1",
+            "bytes": 873467
+          }
+        }
+      },
+      "next_command": [
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "020",
+          "--stage",
+          "u"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "020",
+          "--stage",
+          "z"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "020",
+          "--stage",
+          "h2"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "020",
+          "--stage",
+          "collect"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-terminal.py",
+          "--case",
+          "020",
+          "--stage",
+          "factor"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-terminal.py",
+          "--case",
+          "020",
+          "--stage",
+          "check"
+        ]
+      ],
+      "do_not_repeat_prepare_or_factor": true
+    },
+    "010": {
+      "product_manifest": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-010-manifest.json",
+        "bytes": 436591,
+        "sha256": "d6cc649cd07df9d72e20429b55177bbb1d2ff3404bc49111e7da82cc6862ca95"
+      },
+      "terminal_manifest": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-010-terminal-manifest.json",
+        "bytes": 850069,
+        "sha256": "11ae7681112886734683d856d3cb0ab77e878ceb1ebffc4452a2ddf675980c5e"
+      },
+      "source_plan": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-saved-product-010-source-plan.json",
+        "bytes": 24448,
+        "sha256": "cd38948fbe877672aed32d0673b0e118afbd85a426f7aa496348168b6a8d6813"
+      },
+      "pending_kernel_gate": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-star-010-kernel-report.json",
+      "require_actual_kernel_PASS_before_product": true,
+      "require_actual_product_collect_PASS_before_terminal": true,
+      "product_native_binary": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-mixed-saved-product-b66f1b34e461949a9e280a9b",
+        "bytes": 100816,
+        "sha256": "9802bf3617dacf8f685f7ef4c778e81a39c02f92340a467a747c5ba3a69bba96"
+      },
+      "terminal_native_binary": {
+        "factor": {
+          "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-factor-55c2afea1c3846a80aae4ec1",
+          "sha256": "c4684e2cc443ee2ffdfb84ebe12f0ad54e346ea4d521cc3bba5ac93d50c09cec",
+          "bytes": 122560,
+          "build_key_sha256": "55c2afea1c3846a80aae4ec17afd365e64a007c8e4a90335864eb0fe4b458311",
+          "receipt": {
+            "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-factor-55c2afea1c3846a80aae4ec1.build.json",
+            "sha256": "b0afd43ae955555a9181ecaba2e38c526571d8b9971fbccd821b6bb2b8de7b3e",
+            "bytes": 874751
+          }
+        },
+        "residual": {
+          "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-residual-04ace221522f70b14386a233",
+          "sha256": "5fffcfd2a7d6777d5c6ecec59ef62bd0aef539d78f3b7c81ab2c7eede9554d93",
+          "bytes": 83272,
+          "build_key_sha256": "04ace221522f70b14386a2335dcaafdb4994dcf197d6aae202fae267008b8569",
+          "receipt": {
+            "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-schur-residual-04ace221522f70b14386a233.build.json",
+            "sha256": "4f087937a56742ddeeac9522ece9885110b4bd9469539d913b13e4a594acf3b1",
+            "bytes": 873467
+          }
+        }
+      },
+      "next_command": [
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "010",
+          "--stage",
+          "u"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "010",
+          "--stage",
+          "z"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "010",
+          "--stage",
+          "h2"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-check.py",
+          "--case",
+          "010",
+          "--stage",
+          "collect"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-terminal.py",
+          "--case",
+          "010",
+          "--stage",
+          "factor"
+        ],
+        [
+          "uv",
+          "run",
+          "--no-project",
+          "python",
+          "work/nonic-mixed-saved-product-terminal.py",
+          "--case",
+          "010",
+          "--stage",
+          "check"
+        ]
+      ],
+      "do_not_repeat_prepare_or_factor": true
+    }
+  },
+  "native_numerical_stage_launched_by_this_preparation": false,
+  "numerical_launch_owner": "/root/rank_engine_plan",
+  "root_status_assumed": false,
+  "order": [
+    "344",
+    "88",
+    "020",
+    "010"
+  ]
+}

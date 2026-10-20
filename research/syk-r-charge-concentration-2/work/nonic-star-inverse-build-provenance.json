@@ -1,0 +1,206 @@
+{
+  "status": "prepared_native_build_provenance_archived",
+  "preparation_manifest": {
+    "111": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-star-inverse-111-manifest.json",
+      "bytes": 1968597,
+      "sha256": "7d20461061ed45402bad9e0b7e30f36a283a81f39c95fa512dc1d3f27fba83f6"
+    },
+    "1346": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-star-inverse-1346-manifest.json",
+      "bytes": 1968635,
+      "sha256": "3f15cca7e93ee43f375644a5ea4a23bb1b5eeec028c50911c1a71ce96cc25399"
+    }
+  },
+  "shared_material": "Both prepared manifests contain identical complete source and toolchain closures; each original receipt material and build key were checked during this bounded metadata archive.",
+  "native": {
+    "product": {
+      "binary": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-product-6509b6b8b3ce62f06287e31f",
+        "sha256": "3e4aabd6e9274ff8527df965303c7707edd5704fc4317b6dbcdea14490db14df",
+        "bytes": 137840
+      },
+      "build_key_sha256": "6509b6b8b3ce62f06287e31f427f26aed7940d03371348f04a85ec73a709dd1e",
+      "build_receipt": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-product-6509b6b8b3ce62f06287e31f.build.json",
+        "bytes": 2026396,
+        "sha256": "5aa0cacb96774406055f57a41d92d6b1f294604dee79b3ba19fb8721bc1d2c3e"
+      },
+      "command": [
+        "/usr/bin/clang++",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-star-inverse-integer-engine.cpp",
+        "-o",
+        "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-product-6509b6b8b3ce62f06287e31f.partial.63359",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "-Wno-deprecated-declarations",
+        "-isysroot",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk",
+        "-framework",
+        "Accelerate"
+      ],
+      "dynamic_link": "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-product-6509b6b8b3ce62f06287e31f:\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)\n\t/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)"
+    },
+    "solve": {
+      "binary": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-solve-38b43f1fcc76b3415a17a403",
+        "sha256": "fdf5cdd4593bfa3c7de8ce21aa83c068eede1ed60f522ff25be8bc7c85bd15fa",
+        "bytes": 83824
+      },
+      "build_key_sha256": "38b43f1fcc76b3415a17a403ecb93f747bee3e12aa17e542150e6847b9dd9785",
+      "build_receipt": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-solve-38b43f1fcc76b3415a17a403.build.json",
+        "bytes": 2027690,
+        "sha256": "173b93eacbc0b731bf55dff90b10d17828be0a76369b13386f81eb3c7ccf42c4"
+      },
+      "command": [
+        "/usr/bin/clang++",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-star-compatible-retained-solve-engine.cpp",
+        "-o",
+        "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-solve-38b43f1fcc76b3415a17a403.partial.63359",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "-Wno-deprecated-declarations",
+        "-I/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include",
+        "-Xpreprocessor",
+        "-fopenmp",
+        "-I/opt/homebrew/opt/libomp/include",
+        "-L/opt/homebrew/opt/libomp/lib",
+        "-lomp",
+        "-DFFLAS_COMPILED",
+        "-DFFPACK_COMPILED",
+        "-I/opt/homebrew/Cellar/givaro/4.2.2/include",
+        "-I/opt/homebrew/opt/gmp/include",
+        "-Xpreprocessor",
+        "-fopenmp",
+        "-I/opt/homebrew/opt/libomp/include",
+        "-L/opt/homebrew/opt/libomp/lib",
+        "-lomp",
+        "-L/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib",
+        "-lfflas",
+        "-lffpack",
+        "-L/opt/homebrew/Cellar/givaro/4.2.2/lib",
+        "-lgivaro",
+        "-L/opt/homebrew/opt/gmp/lib",
+        "-lgmpxx",
+        "-lgmp",
+        "-framework",
+        "Accelerate",
+        "-isysroot",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk"
+      ],
+      "dynamic_link": "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-solve-38b43f1fcc76b3415a17a403:\n\t/opt/homebrew/opt/libomp/lib/libomp.dylib (compatibility version 5.0.0, current version 5.0.0)\n\t/opt/homebrew/opt/fflas-ffpack/lib/libfflas.1.dylib (compatibility version 2.0.0, current version 2.0.0)\n\t/opt/homebrew/opt/fflas-ffpack/lib/libffpack.1.dylib (compatibility version 2.0.0, current version 2.0.0)\n\t/opt/homebrew/opt/givaro/lib/libgivaro.9.dylib (compatibility version 12.0.0, current version 12.2.0)\n\t/opt/homebrew/opt/gmp/lib/libgmpxx.4.dylib (compatibility version 12.0.0, current version 12.0.0)\n\t/opt/homebrew/opt/gmp/lib/libgmp.10.dylib (compatibility version 16.0.0, current version 16.0.0)\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)\n\t/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)"
+    },
+    "verify": {
+      "binary": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-verify-97f0208723b6715d639cc8bc",
+        "sha256": "18ff4719a0ea9cfaf789db2f14d56278e1865d016f86bf215ba2a7d7f8bfd909",
+        "bytes": 118544
+      },
+      "build_key_sha256": "97f0208723b6715d639cc8bccd7ba862b291db6554d1a6f19e074b7e02f51321",
+      "build_receipt": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-verify-97f0208723b6715d639cc8bc.build.json",
+        "bytes": 2026396,
+        "sha256": "2b041ef5f8e408708a0c49eaa3885a239b4f7d81f38f886b5fd2e9731049f699"
+      },
+      "command": [
+        "/usr/bin/clang++",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-compatible-integer-engine.cpp",
+        "-o",
+        "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-verify-97f0208723b6715d639cc8bc.partial.63359",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "-Wno-deprecated-declarations",
+        "-isysroot",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk",
+        "-framework",
+        "Accelerate"
+      ],
+      "dynamic_link": "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-verify-97f0208723b6715d639cc8bc:\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)\n\t/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)"
+    },
+    "factor": {
+      "binary": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-factor-f1e5405b0a1a433d37de242c",
+        "sha256": "ada3c545b053e034f89cb2e2e1da8e251b7a43f1b6d17860c126831480141c80",
+        "bytes": 122560
+      },
+      "build_key_sha256": "f1e5405b0a1a433d37de242c7c036daeb6ab01108d871ea0b17eb41b497c68a6",
+      "build_receipt": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-factor-f1e5405b0a1a433d37de242c.build.json",
+        "bytes": 2027687,
+        "sha256": "d60f3708d7a1492650b9f29ad8e978c30a27885312ae47f6aa0cb267a6e83a1e"
+      },
+      "command": [
+        "/usr/bin/clang++",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-safe-dense-factor-engine.cpp",
+        "-o",
+        "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-factor-f1e5405b0a1a433d37de242c.partial.63359",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "-Wno-deprecated-declarations",
+        "-I/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include",
+        "-Xpreprocessor",
+        "-fopenmp",
+        "-I/opt/homebrew/opt/libomp/include",
+        "-L/opt/homebrew/opt/libomp/lib",
+        "-lomp",
+        "-DFFLAS_COMPILED",
+        "-DFFPACK_COMPILED",
+        "-I/opt/homebrew/Cellar/givaro/4.2.2/include",
+        "-I/opt/homebrew/opt/gmp/include",
+        "-Xpreprocessor",
+        "-fopenmp",
+        "-I/opt/homebrew/opt/libomp/include",
+        "-L/opt/homebrew/opt/libomp/lib",
+        "-lomp",
+        "-L/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib",
+        "-lfflas",
+        "-lffpack",
+        "-L/opt/homebrew/Cellar/givaro/4.2.2/lib",
+        "-lgivaro",
+        "-L/opt/homebrew/opt/gmp/lib",
+        "-lgmpxx",
+        "-lgmp",
+        "-framework",
+        "Accelerate",
+        "-isysroot",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk"
+      ],
+      "dynamic_link": "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-factor-f1e5405b0a1a433d37de242c:\n\t/opt/homebrew/opt/libomp/lib/libomp.dylib (compatibility version 5.0.0, current version 5.0.0)\n\t/opt/homebrew/opt/fflas-ffpack/lib/libfflas.1.dylib (compatibility version 2.0.0, current version 2.0.0)\n\t/opt/homebrew/opt/fflas-ffpack/lib/libffpack.1.dylib (compatibility version 2.0.0, current version 2.0.0)\n\t/opt/homebrew/opt/givaro/lib/libgivaro.9.dylib (compatibility version 12.0.0, current version 12.2.0)\n\t/opt/homebrew/opt/gmp/lib/libgmpxx.4.dylib (compatibility version 12.0.0, current version 12.0.0)\n\t/opt/homebrew/opt/gmp/lib/libgmp.10.dylib (compatibility version 16.0.0, current version 16.0.0)\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)\n\t/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)"
+    },
+    "residual": {
+      "binary": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-residual-7073abbbc42005911515a858",
+        "sha256": "23a33e969840fcae76f54a9d40f86d7533458603f941e6f3263f88a10a9e951c",
+        "bytes": 83264
+      },
+      "build_key_sha256": "7073abbbc42005911515a858c9538d4a83c40d4a51af3b1594e6b4e648e82353",
+      "build_receipt": {
+        "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-residual-7073abbbc42005911515a858.build.json",
+        "bytes": 2026403,
+        "sha256": "13e20666c0266c8bb756ad6ad57e3ba84446cb59ad6d1d42440a7b8e72231520"
+      },
+      "command": [
+        "/usr/bin/clang++",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-safe-dense-residual-engine.cpp",
+        "-o",
+        "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-residual-7073abbbc42005911515a858.partial.63359",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "-Wno-deprecated-declarations",
+        "-isysroot",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk",
+        "-framework",
+        "Accelerate"
+      ],
+      "dynamic_link": "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-inverse-residual-7073abbbc42005911515a858:\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)\n\t/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)"
+    }
+  },
+  "binary_recompiled_or_rehashed": false,
+  "retained_data_read_or_hashed": false
+}

@@ -1,0 +1,100 @@
+{
+  "status": "singular_square_rank_lower_bound_verified",
+  "case": "1346",
+  "literal_old_character": 1346,
+  "B_rank_lower_bound": 18368,
+  "wall_rank_lower_bound": 36736,
+  "factor_scope": "full_B",
+  "input": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-chi1346-cross-block.bin",
+    "bytes": 16805200,
+    "sha256": "fb9a84a4f460be85510cbdadfe9d21515f717524907a061c7a7786355e9d5e7d"
+  },
+  "retained_factor": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-chi1346-factor.f32",
+    "bytes": 1433682496,
+    "sha256": "601659647000391d9cfe2a8e7bfd654491a37d216980f356c627aab5ffac1ddb"
+  },
+  "sparse_export_report": null,
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-1346-manifest.json",
+    "bytes": 637605,
+    "sha256": "0fe199b39e2f5975bb927c14b673ee9331e6f15c8ef4b1a5035bcf08a0d1abb1"
+  },
+  "native_result": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-1346-factor-result.json",
+    "bytes": 3855,
+    "sha256": "bb039798add9788fce779120fb0fd8c8f0a41f45ba3b820f80e67d51ec3c3354"
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-retained-star-check-58817f87b32519b53de48ab3",
+    "--rows",
+    "18932",
+    "--cols",
+    "18932",
+    "--rank",
+    "18368",
+    "--prime",
+    "251",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-chi1346-cross-block.bin",
+    "--input-sha256",
+    "fb9a84a4f460be85510cbdadfe9d21515f717524907a061c7a7786355e9d5e7d",
+    "--factor-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-chi1346-factor.f32",
+    "--factor-sha256",
+    "601659647000391d9cfe2a8e7bfd654491a37d216980f356c627aab5ffac1ddb",
+    "--factor-format",
+    "float32-le-row-major",
+    "--row-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-square-1346-factor-row-order.u32",
+    "--row-order-sha256",
+    "909358b5e78c15e02a6ccfd204a302266418af05614c2a042d8d94a386011162",
+    "--column-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-square-1346-factor-column-order.u32",
+    "--column-order-sha256",
+    "8ebc69ab37a0675ff70ec299972b390c05261d671dcf19f679299dafa3790dd8",
+    "--row-panel",
+    "256",
+    "--column-tile",
+    "1024",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-square-1346-factor-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-1346-factor-result.json"
+  ],
+  "execution": {
+    "wall_seconds": 72.21663729200372,
+    "sampled_peak_resident_bytes": 1649311744,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-square-1346-factor.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-square-1346-factor.stderr",
+      "bytes": 113,
+      "sha256": "a04a78eaa33736f1b8352e34c2638f29723ebdcb699b14b90f611e7c0ee4b95b"
+    }
+  },
+  "resource": {
+    "array_bytes": {
+      "factor_mapping": 1433682496,
+      "L_panel": 37617664,
+      "U_tile": 150470656,
+      "product_tile": 2097152,
+      "csr_column": 6722080,
+      "csr_value": 3361040
+    },
+    "index_allowance_bytes": 10811904,
+    "base_bytes": 1644762992,
+    "workspace_reserve_bytes": 1073741824,
+    "planned_peak_bytes": 2718504816,
+    "checked_entries": 358420624,
+    "integer_dot_bound": 1148000000,
+    "integer_exact_limit": 9007199254740992
+  },
+  "new_pluq_executed": false,
+  "ledger_changed": false,
+  "complete_kernel_certified": false
+}

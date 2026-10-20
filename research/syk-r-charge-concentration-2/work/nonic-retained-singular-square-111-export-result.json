@@ -1,0 +1,97 @@
+{
+  "status": "ordered_sparse_minor_export_verified",
+  "prime": 251,
+  "original_B": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-111-cross-block.bin",
+    "bytes": 16334300,
+    "sha256": "92a7869108389d134632610b658fa61141f268017c3b9ba4719bc6029a788894"
+  },
+  "original_rows": 18244,
+  "original_columns": 18244,
+  "original_record_count": 1633430,
+  "original_sha256_verified": true,
+  "all_original_coordinates_and_residues_checked": true,
+  "selector": {
+    "selector_row": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-square-111-selector-row.u32",
+      "bytes": 72352,
+      "sha256": "3e1975b666345d3a72835f1154a7e2207bc80ba46fb9e1f4333ac9c2d545be86"
+    },
+    "selector_column": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-square-111-selector-column.u32",
+      "bytes": 72352,
+      "sha256": "47124f607bdce413a538d33f6fde7ec5af95025dcb2d39eb5980249524fb5703"
+    }
+  },
+  "selector_bijection_verified": true,
+  "rows": 18088,
+  "cols": 18088,
+  "minor": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-singular-square-111-minor.bin",
+    "bytes": 16168600,
+    "sha256": "f4a71e5816085d614a90a957112c37efcef0cc2d3268e5bd80363469483190de"
+  },
+  "selected_record_count": 1616860,
+  "duplicate_triplet_rule": "addition_mod_prime",
+  "record_order": "original stream restricted to R x C; indices remapped by ordered selector inverses",
+  "meaning": "M[i,j]=B[R[i],C[j]]",
+  "dense_matrix_allocated": false,
+  "source_binding": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-111-manifest.json",
+    "bytes": 637339,
+    "sha256": "f0cce8f0233c99a2e036b8d962077a57330b586cebadb0c0cf2c30d0070e468f"
+  },
+  "peak_resident_bytes": 41271296,
+  "time_limit_seconds": 300,
+  "resident_byte_cap": 8589934592,
+  "single_array_byte_cap": 3221225472,
+  "elapsed_seconds": 0.31859191600233316,
+  "case": "111",
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-111-manifest.json",
+    "bytes": 637339,
+    "sha256": "f0cce8f0233c99a2e036b8d962077a57330b586cebadb0c0cf2c30d0070e468f"
+  },
+  "adapter_material": {
+    "adapter": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-check.py",
+      "bytes": 32639,
+      "sha256": "216128414681230c2f1b6d03f1f7698a8c1e36e85373d9db9a33fe5c0eb472d8"
+    },
+    "contract": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-singular-square-source-contract.json",
+      "bytes": 4766,
+      "sha256": "2c1a22e6916c73c125902dc7eb7b6f62bf715f530b4fda80450847ef4c0b6b3a"
+    },
+    "helper": {
+      "LU": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-factor-check.py",
+        "bytes": 19058,
+        "sha256": "fa1843be2402c4b9d548bd2f79845f487e620a2fe07b2af317e42fa984ef904f"
+      },
+      "K": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-kernel-check.py",
+        "bytes": 16676,
+        "sha256": "fa0a243d39424eccd5822e0244cc38d1cbdebe04702d6ce242e32681565c2d75"
+      },
+      "sparse_export": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-sparse-selected-minor-export.py",
+        "bytes": 7525,
+        "sha256": "0dd7dfbfd9224f8bfd7517fb9cfb02bf6d02a4a16864f5597057836f468de9f8"
+      }
+    },
+    "python": {
+      "executable": {
+        "path": "/Users/Reiko/.local/share/uv/python/cpython-3.14.6-macos-aarch64-none/bin/python3.14",
+        "bytes": 18106160,
+        "sha256": "58eea46bd68c84e30980ca1133d1b0efb139c878a4934a519dba0846b74069ef"
+      },
+      "version": "3.14.6 (main, Jun 23 2026, 15:46:31) [Clang 22.1.3 ]"
+    }
+  },
+  "exporter_source": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-sparse-selected-minor-export.py",
+    "bytes": 7525,
+    "sha256": "0dd7dfbfd9224f8bfd7517fb9cfb02bf6d02a4a16864f5597057836f468de9f8"
+  }
+}

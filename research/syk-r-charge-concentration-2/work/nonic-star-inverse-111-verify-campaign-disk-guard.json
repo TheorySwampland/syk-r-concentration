@@ -1,0 +1,16 @@
+{
+  "status": "campaign_prelaunch_disk_guard_passed",
+  "case": "111",
+  "stage": "verify",
+  "observed_utc": "2026-10-20T10:56:15.867261+00:00",
+  "free_disk_bytes": 51751583744,
+  "frozen_manifest_minimum_free_disk_bytes": 1265488288,
+  "replaced_disk_reserve_bytes": 1073741824,
+  "campaign_disk_reserve_bytes": 17179869184,
+  "additional_solve_intermediate_bytes": 28529280,
+  "text_log_allowance_bytes": 67108864,
+  "required_free_disk_bytes": 17467253792,
+  "admissible": true,
+  "preparation_manifest_sha256": "7d20461061ed45402bad9e0b7e30f36a283a81f39c95fa512dc1d3f27fba83f6",
+  "frozen_wrapper_unchanged": true
+}
