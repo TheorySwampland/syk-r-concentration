@@ -1,0 +1,185 @@
+{
+  "status": "static_compiled_double_routing_audit",
+  "scope": "Read-only inspection of the exact prior chi101 double executable, linked libraries, build helper, and installed headers; no arithmetic run or dynamic trace.",
+  "conclusion": {
+    "float64_storage_established": true,
+    "translation_unit_crossover_macro_is_zero": true,
+    "root_pluq_is_imported_compiled_specialization": true,
+    "installed_double_fgemm_contains_small_prime_float_conversion": true,
+    "prior_automatic_float_conversion_disabled_claim_established": false,
+    "reason": "The local DOUBLE_TO_FLOAT_CROSSOVER definition does not change specialization bodies already compiled into libffpack/libfflas.",
+    "dynamic_scope_limit": "This audit does not assert that every dynamic subcall used float conversion, nor does it supply a dynamic subcall count. It proves external dispatch and the surviving conditional float-conversion branch in the installed library.",
+    "rank_validity_scope": "This routing audit alone does not validate or refute the reported rank or locate the arithmetic failure."
+  },
+  "executed_binary": {
+    "provenance": "command[0] in nonic-mixed-101-double-rank.json",
+    "path": "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-spectator-full-factor-double-engine-f9239897f8ef374082be",
+    "resolved_path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-spectator-full-factor-double-engine-f9239897f8ef374082be",
+    "sha256": "a9740c4cabb21e1c59214a43df8956c0b4b082d49d71b704a2e5355d5d293a85",
+    "bytes": 122272
+  },
+  "prior_rank_record": {
+    "path": "nonic-mixed-101-double-rank.json",
+    "path_base": "this audit file's directory",
+    "sha256": "70e926820cebe5a7392e2043eefff4623724cd5a447115972715a8f10c4dcd34",
+    "bytes": 1504600,
+    "prime": 251,
+    "reported_rank": 17438,
+    "recorded_field_storage": "double",
+    "recorded_double_to_float_crossover": 0,
+    "recorded_automatic_float_conversion_disabled": true,
+    "record_unchanged_by_audit": true
+  },
+  "library": {
+    "ffpack": {
+      "linked_path": "/opt/homebrew/opt/fflas-ffpack/lib/libffpack.1.dylib",
+      "resolved_path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libffpack.1.dylib",
+      "sha256": "d782de1e104817eba7d890392f2d8794a6eb7b71a1f80e6f64bba5d01828d4e4",
+      "bytes": 997088
+    },
+    "fflas": {
+      "linked_path": "/opt/homebrew/opt/fflas-ffpack/lib/libfflas.1.dylib",
+      "resolved_path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libfflas.1.dylib",
+      "sha256": "655f41aad53ca2468c8346d9928f564212af7f76cb7cea124dc0f047215da64c",
+      "bytes": 668112
+    }
+  },
+  "symbol_evidence": {
+    "inspection": "nm -u on the executable; nm -gU and nm -u on the libraries; otool -L on the executable",
+    "field_abbreviation": "D = Givaro::ModularBalanced<double>",
+    "executable_undefined_import": [
+      {
+        "signature": "size_t FFPACK::PLUQ<D>(const D&, FFLAS::FFLAS_DIAG, size_t, size_t, double*, size_t, size_t*, size_t*)",
+        "mangled_macho_symbol": "__ZN6FFPACK4PLUQIN6Givaro15ModularBalancedIdEEEEmRKT_N5FFLAS10FFLAS_DIAGEmmNS4_11Element_ptrEmPmSA_",
+        "definition_library": "ffpack",
+        "definition_address": "0x4864"
+      },
+      {
+        "signature": "void FFLAS::ftrsm<D>(const D&, FFLAS_SIDE, FFLAS_UPLO, FFLAS_TRANSPOSE, FFLAS_DIAG, size_t, size_t, double, const double*, size_t, double*, size_t)",
+        "mangled_macho_symbol": "__ZN5FFLAS5ftrsmIN6Givaro15ModularBalancedIdEEEEvRKT_NS_10FFLAS_SIDEENS_10FFLAS_UPLOENS_15FFLAS_TRANSPOSEENS_10FFLAS_DIAGEmmNS4_7ElementENS4_16ConstElement_ptrEmNS4_11Element_ptrEm",
+        "definition_library": "fflas",
+        "definition_address": "0x1c0d0"
+      }
+    ],
+    "ffpack_undefined_import": [
+      "FFLAS::fgemm<Givaro::ModularBalanced<double>>",
+      "FFLAS::fgemv<Givaro::ModularBalanced<double>>",
+      "FFLAS::fger<Givaro::ModularBalanced<double>>",
+      "FFLAS::ftrsm<Givaro::ModularBalanced<double>>"
+    ],
+    "fflas_double_fgemm_export": {
+      "mangled_macho_symbol": "__ZN5FFLAS5fgemmIN6Givaro15ModularBalancedIdEEEENT_11Element_ptrERKS4_NS_15FFLAS_TRANSPOSEES8_mmmNS4_7ElementENS4_16ConstElement_ptrEmSA_mS9_S5_m",
+      "address": "0x27c9c"
+    }
+  },
+  "critical_disassembly": {
+    "tool": "xcrun llvm-objdump --disassemble --demangle with bounded start/stop addresses",
+    "address_convention": "unslid hexadecimal symbol/instruction addresses in the exact Mach-O arm64 libraries hashed above",
+    "pluq_dispatch": {
+      "library": "ffpack",
+      "exported_pluq_address": "0x4864",
+      "instruction": "0x4878: bl 0x5208",
+      "target": "FFPACK::_PLUQ<Givaro::ModularBalanced<double>>",
+      "target_address": "0x5208",
+      "recorded_base_case_threshold_argument": 256
+    },
+    "fgemm_dispatch": {
+      "library": "fflas",
+      "exported_fgemm_address": "0x27c9c",
+      "instruction": "0x27d38: bl 0x285c0",
+      "target": "FFLAS::fgemm<Givaro::ModularBalanced<double>> with MMHelper<ModularBalanced<double>,Winograd,DelayedTag,Sequential>&"
+    },
+    "small_prime_branch": {
+      "library": "fflas",
+      "function_address": "0x285c0",
+      "threshold_load": "0x28710: mov x8, #0x4089000000000000; 0x28714: fmov d3, x8",
+      "threshold_float64_bits": "0x4089000000000000",
+      "threshold_value": 800,
+      "comparison": "0x28718: fcmp d2, d3",
+      "skip_conversion_branch": "0x2871c: b.pl 0x28788",
+      "below_threshold_target_instruction": "0x28784: b 0x28c88",
+      "below_threshold_target": "FFLAS::Protected::fgemm_convert<Givaro::ModularBalanced<float>,Givaro::ModularBalanced<double>,FFLAS::ModeCategories::DelayedTag>",
+      "below_threshold_target_address": "0x28c88",
+      "prime_251_inference": "251 < 800. A nondegenerate characteristic-251 call reaching this conditional double-fgemm path selects the float-conversion branch. Reaching this path in every dynamic subcall is not asserted."
+    }
+  },
+  "header_evidence": {
+    "root": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack",
+    "default_crossover": {
+      "file": "fflas/fflas.h",
+      "line": 57,
+      "statement": "#ifndef DOUBLE_TO_FLOAT_CROSSOVER followed by #define DOUBLE_TO_FLOAT_CROSSOVER 800"
+    },
+    "compiled_declaration_chain": [
+      {
+        "file": "ffpack/ffpack.h",
+        "line": 1953,
+        "statement": "FFPACK_COMPILED includes interfaces/libs/ffpack_inst.h"
+      },
+      {
+        "file": "interfaces/libs/ffpack_inst.h",
+        "line": 30,
+        "statement": "Defines FFLAS_COMPILED if absent"
+      },
+      {
+        "file": "interfaces/libs/ffpack_inst.h",
+        "line": 42,
+        "statement": "INST_OR_DECL is <>; subsequent expansion selects ModularBalanced<double>"
+      },
+      {
+        "file": "interfaces/libs/ffpack_inst_implem.inl",
+        "line": 108,
+        "statement": "Explicit template<> specialization declaration for the eight-argument PLUQ"
+      },
+      {
+        "file": "fflas/fflas.h",
+        "line": 87,
+        "statement": "FFLAS_COMPILED includes L1/L2/L3 specialization declaration headers"
+      },
+      {
+        "file": "interfaces/libs/fflas_L3_inst_implem.inl",
+        "line": 53,
+        "statement": "Explicit template<> ftrsm specialization declaration"
+      },
+      {
+        "file": "interfaces/libs/fflas_L3_inst_implem.inl",
+        "line": 116,
+        "statement": "Explicit template<> fgemm specialization declaration"
+      }
+    ],
+    "conversion_source": [
+      {"file": "fflas/fflas_fgemm.inl", "line": 258},
+      {"file": "fflas/fflas_fgemm.inl", "line": 411},
+      {"file": "fflas/fflas_fgemv.inl", "line": 144},
+      {"file": "fflas/fflas_fger.inl", "line": 94}
+    ],
+    "implication": "Both FFPACK_COMPILED and FFLAS_COMPILED must be absent before the first library include to avoid these explicit specialization declarations. Removing only FFLAS_COMPILED is insufficient. Any new executable still needs its actual symbol routing established."
+  },
+  "build_provenance": {
+    "native_source": {
+      "path": "nonic-spectator-full-factor-double-engine.cpp",
+      "path_base": "this audit file's directory",
+      "sha256": "17703b0eaad6801e011f815c1825551eb903be81a0c9570e5e3e323770b0c9dc",
+      "bytes": 8860,
+      "local_crossover_definition_line": 9,
+      "direct_double_pluq_call_line": 63
+    },
+    "build_helper": {
+      "path": "nonic-mixed-second-order.py",
+      "path_base": "this audit file's directory",
+      "sha256": "7ce7e670bb2d0326d49747bd7cb67ac108b937485a8fc9641b4604fc39ef046e",
+      "bytes": 15443,
+      "build_function_line": 93,
+      "config_flag_append_line": 105
+    },
+    "config_path": "/opt/homebrew/opt/fflas-ffpack/bin/fflas-ffpack-config",
+    "observed_cflags": "-I/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include -Xpreprocessor -fopenmp -I/opt/homebrew/opt/libomp/include -L/opt/homebrew/opt/libomp/lib -lomp -DFFLAS_COMPILED -DFFPACK_COMPILED -I/opt/homebrew/Cellar/givaro/4.2.2/include -I/opt/homebrew/opt/gmp/include",
+    "cache_key": "SHA256(source bytes concatenated with shared backend source bytes), truncated to 20 hexadecimal characters in the executable filename",
+    "cache_key_excludes_compiler_flags_and_library_contents": true,
+    "cache_caveat": "Changing compiler flags alone can reuse the previous externally dispatched executable because the existing cache key is unchanged.",
+    "related_kernel_recovery_scope": "The prepared double spectator-kernel source has the same potential external ftrsm specialization issue if built with these compiled macros. This audit did not build or execute it."
+  },
+  "original_artifact_modified": false,
+  "numerical_job_run": false,
+  "dynamic_execution_observed": false
+}

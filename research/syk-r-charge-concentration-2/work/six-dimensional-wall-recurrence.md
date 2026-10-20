@@ -447,6 +447,53 @@ then basis reversal forces \(b_\beta\) to pair opposite reversal eigenspaces of 
 \]
 This assertion concerns the reciprocal slice only; the full sextic coefficient space contains anti-reciprocal elements for which that argument does not apply.
 
+### Anti-reciprocal coefficient
+
+The already accepted [sextic resultant-structure source, Section 3](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-primary-sextic-resultant-structure.md), with its [passing review](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/work/adjacent-laughlin-primary-sextic-resultant-structure-jack-review.md), identifies a different obstruction for anti-reciprocal coefficients of homogeneous middle degree. The following nonic evaluation sharpens its zero-weight term.
+
+Fix the conventions
+\[
+\mathcal R e_j=e_{24-j},\qquad
+\mathcal J_6R=\left(\prod_{i=1}^7z_i\right)^6R(z_1^{-1},\ldots,z_7^{-1}).
+\]
+Then \(\mathcal R\alpha=\alpha\) and
+\(\operatorname{Alt}(\mathcal R\beta)=-\Delta_7^3\mathcal J_6R\).
+Thus anti-reciprocity means \(\mathcal J_6R=-R\), but the actual exterior coefficient has \(\mathcal R\beta=+\beta\). Its pairing is \(\mathcal R\)-invariant. On all of \(B\), the reversal eigenspace dimensions are
+\[
+\dim B^+=781494,\qquad \dim B^-=780780.
+\]
+Both are even, so reversal alone gives no positive alternating-parity bound for the general, possibly nonhomogeneous anti-reciprocal family.
+
+If in addition \(\deg R=21\), then \(\beta\) has torus weight zero. Use half-weight units \(12-j\) on \(e_j\), and write \(B=\bigoplus_w B_w\). The only pairings are between \(B_w\) and \(B_{-w}\), and \(\mathcal R\) identifies these two spaces. For \(w>0\), the form \(b_\beta(x,\mathcal R y)\) on \(B_w\) is alternating, so odd \(\dim B_w\) forces two radical vectors. At weight zero the pairing splits further into alternating forms on \(B_0^+\) and \(B_0^-\). Therefore
+\[
+\tau\ge
+2\sum_{w>0}(\dim B_w\bmod2)
++(\dim B_0^+\bmod2)+(\dim B_0^-\bmod2).
+\tag{16e}
+\]
+The finite integer character count is specified completely by
+\[
+P(u,t)=\prod_{j=-12}^{12}(1+ut^j),\qquad
+c_w=[u^9t^w]P-[u^7t^w]P-\delta_{w0}.
+\]
+It gives \(c_0=33884\), and exactly \(35\) positive weights with odd \(c_w\):
+\[
+\{4,8,10,12,14,15,16,19,23,24,26,28,29,34,35,36,38,39,
+40,41,42,44,45,50,51,53,59,63,65,66,67,68,69,71,72\}.
+\]
+All nonzero weights are exchanged by reversal. Its trace \(714\) is consequently entirely on \(B_0\), giving
+\[
+\dim B_0^+=17299,\qquad \dim B_0^-=16585.
+\]
+Both are odd. Hence every homogeneous degree-\(21\) anti-reciprocal coefficient satisfies
+\[
+\boxed{\tau\ge72,\qquad h_{C'}^{11}\ge14\cdot72=1008>454.}
+\tag{16f}
+\]
+The old parity formula already gives \(70\); retaining reversal on the zero-weight block gives the additional two. This count uses only coefficients of the displayed 25-factor polynomial, not a multiplication matrix.
+
+A homogeneous middle-degree mixture of reciprocal and anti-reciprocal parts retains weight zero but has neither fixed reversal sign. The blocks on \(B_w\) need no longer be alternating after identifying opposite weights, and the full zero-weight space has even dimension. Thus neither (16d) nor (16e) applies automatically to that mixture. Nonhomogeneous anti-reciprocal coefficients also lose the separate weight-block argument. These statements remove those particular symmetry obstructions; they do not establish attainable rank, because every block still comes from the same actual \(\beta\).
+
 These restrictions are analytic and use no multiplication-rank computation or representation scan. They leave arbitrary \(\beta\) open. The accepted strong endpoint, even-power depth statements, and faithful resultant model do not supply maximal rank for this independent odd coefficient.
 
 ## Why old beta exactness alone is insufficient

@@ -1,0 +1,121 @@
+{
+  "status": "fixed_probe_trace_completed_no_failure",
+  "diagnostic_scope": "fixed_probe_observation_only",
+  "reported_rank_not_certified": 3,
+  "prime": 251,
+  "storage": "float32",
+  "scalar_storage": "float32",
+  "probe_count": 2,
+  "entry_function": "FFPACK::_PLUQ_nonic_trace_v2",
+  "direct_unique_recursive_entry": true,
+  "recursive_overlay_active": true,
+  "root_rows": 4,
+  "root_cols": 4,
+  "input_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-trace-v2-smoke-input.bin",
+  "input_sha256": "a44029b2584b63eb6a2fe657a27f318cede2763c3ec5f818efe43b1bb5aa27e4",
+  "known_vector_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-trace-v2-smoke-vector.u16",
+  "known_vector_sha256": "ea99f710d9d0b8ba192295c969a63ed7ce8fc5743da20d2057fa2b6d2c404bfb",
+  "known_vector_certificate_sha256": "",
+  "historical_rank_certificate_sha256": "",
+  "root_known_vector_exact_input_annihilation_verified": true,
+  "source_sha256": {
+    "engine": "8245c6fb32caf1d0a73549b712cb57dc263da86d73908faf3be3e6d5dbbb7abf",
+    "local_overlay": "682490cb421795a8759bb9d03c178dbc8ac1365b6e22143454f4a15c28cb0e7b",
+    "frozen_backend": "a636de0de438e201b12bc4be7905e4affa1d5ebdad2d58d409ddc7a1e86f1d07"
+  },
+  "probe_count_per_call": 2,
+  "probe_rule": "two fixed nonconstant splitmix64-mod251 column vectors; root probe zero is the previously verified physical null vector",
+  "probe_seed_uint64": [
+    7640891576956012809,
+    13503953896175478587
+  ],
+  "passing_probes_are_not_factorization_or_rank_certificates": true,
+  "entered_call_count": 1,
+  "completed_call_count": 1,
+  "failed_call_count": 0,
+  "basecase_call_count": 1,
+  "maximum_depth": 0,
+  "cumulative_snapshotted_entries": 16,
+  "input_action_scalar_products": 32,
+  "factor_action_scalar_products": 36,
+  "active_snapshot_bytes_at_report": 0,
+  "maximum_active_snapshot_bytes": 64,
+  "root_matrix_bytes": 64,
+  "single_array_byte_cap": 3221225472,
+  "measured_resident_byte_cap": 8589934592,
+  "peak_resident_bytes": 7618560,
+  "elapsed_seconds": 0.000217334,
+  "scope": "deterministic four-by-four entry interception smoke only",
+  "fixture": {
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        188
+      ],
+      [
+        0,
+        1,
+        0,
+        125
+      ],
+      [
+        0,
+        0,
+        1,
+        62
+      ],
+      [
+        1,
+        1,
+        1,
+        124
+      ]
+    ],
+    "known_null_vector": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "exact_rank": 3,
+    "rank_reason": "leading three-by-three identity; last row is sum of first three"
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-pluq-trace-v2-engine-25294aa1bc588e867a66",
+    "--rows",
+    "4",
+    "--cols",
+    "4",
+    "--prime",
+    "251",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-trace-v2-smoke-input.bin",
+    "--input-sha256",
+    "a44029b2584b63eb6a2fe657a27f318cede2763c3ec5f818efe43b1bb5aa27e4",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-trace-v2-smoke.json",
+    "--artifact-prefix",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-trace-v2-smoke",
+    "--known-vector",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-trace-v2-smoke-vector.u16",
+    "--known-vector-sha256",
+    "ea99f710d9d0b8ba192295c969a63ed7ce8fc5743da20d2057fa2b6d2c404bfb",
+    "--source-sha256",
+    "8245c6fb32caf1d0a73549b712cb57dc263da86d73908faf3be3e6d5dbbb7abf",
+    "--overlay-sha256",
+    "682490cb421795a8759bb9d03c178dbc8ac1365b6e22143454f4a15c28cb0e7b",
+    "--backend-sha256",
+    "a636de0de438e201b12bc4be7905e4affa1d5ebdad2d58d409ddc7a1e86f1d07"
+  ],
+  "wall_seconds": 0.5541578329866752,
+  "stdout": "",
+  "stderr": "",
+  "binary_sha256": "93df7001db8c370e87097c4c6d8ba2766c973859541ff615256e12473890191b",
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-trace-v2-manifest.json",
+    "sha256": "f9ecb0f9c066e7efa63dac6ebde5332fc7961e76ed934add8de41e3d3556cb23",
+    "bytes": 107079
+  }
+}
