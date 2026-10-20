@@ -87,6 +87,28 @@ When $\ell+t<q$, the lower-gap premise is unnecessary. Otherwise the actual inco
 
 For $q=9$, $p=11$, and $n=31$, the inherited RC theorem on 30 variables supplies the premise, so the action bound **455** is unconditional. The incoming space has dimension $\binom{31}{2}=465$ on its injection open. One actual coefficient with degree-11 raw kernel at most **920** would prove full RC at the first missing nonic dimension, $N=32$. Alternating parity sharpens the sufficient raw threshold to $919$ and the cohomology allowance to $454$. The construction below has not yet reached this full-wall bound.
 
+## Six-variable recurrence
+
+An [exact symplectic recurrence](../work/six-dimensional-wall-recurrence.md) treats $q\mapsto q+2$ and $n\mapsto n+6$ together. On $V\oplus W$, with $\dim W=6$, it uses the full $\operatorname{Sp}(W)$-invariant family
+
+$$
+C'=\alpha_{q+2}+\beta_q\omega+\gamma_{q-2}\omega^2+\delta_{q-4}\omega^3.
+$$
+
+The primitive strings have multiplicities $14,14,6,1$. After eliminating the actual $\alpha$-boundaries, the wall cohomology is exactly
+
+$$
+h_{C'}^{p+2}
+=14\dim H_\alpha^{p-1}
++14\dim\ker M_2+6\dim\ker M_1+\dim\ker M_0.
+$$
+
+The maps retain all shared coefficients and the actual second- and third-order connecting terms. For the step from $q=7,n=25,p=9$ to the present nonic wall, making this weighted sum at most $454$ would meet the raw target $919$. The inherited adjacent Laughlin theorem supplies $H_\alpha^8=0$ here and supplies the analogous zero endpoint for every secondary-wall step. This is an accepted algebraic input independent of the failing numerical backend.
+
+The other three rank conditions remain unproved. The first is exactly the previously studied actual resultant pairing on $H_\alpha^9$, of dimension $1562274$; its radical must have dimension at most $32$. A new elementary bound excludes every $\beta$ with a linear factor, forcing radical dimension at least $389367$. At the Laughlin point, retaining $SL_2$ invariance in $\beta$ forces at least $145$ radical dimensions; the previously excluded reciprocal slice forces at least $714$. Arbitrary $\beta$ remains open. The reduced spaces still have millions of dimensions, so this recurrence does not yet give a small numerical calculation.
+
+The [companion obstruction](../work/six-dimensional-wall-obstruction.md) proves that this entire symplectic family always has at least six true classes at the primary wall, with sharper lower bounds $6,14,$ or $20$ determined by binary parity. For $q=3\mapsto5$, its raw kernel is at least $37$, whereas an unrestricted coefficient already has raw kernel at most $24$. These symmetry defects do not exclude the present nonic target or the undecic targets; the remaining question is simultaneous rank of the actual induced maps.
+
 ## Nonic coupled construction
 
 The [complete partition census](../work/nonic-coupled-census.md) examines all 391 partitions of 31 variables into cubic blocks of size at least three. Eight survive the common-kernel test, and each has zero common degree-eleven annihilator. Generic actual coefficients are injective on the third ideal layer in each architecture. The [singleton continuation](../work/nonic-singleton-incidence.md) also removes every one-active-cubic second-layer stratum; it uses two nonsimple factors to obtain an actual evaluation-rank bound $27248$ where the elementary bound $12376$ is insufficient.
@@ -153,6 +175,8 @@ Here the zero-character isotropic source has dimension $5158923$, while its poss
 The stopped [physical rank ledger](../work/nonic-finite-wall-certificate.md) retains twelve reported canonical wall calculations and one additional cross-block calculation, all from the same stored coefficient over $\mathbb F_{251}$. These numerical records are on hold following the [old-$101$ diagnostic](../work/nonic-mixed-101-minor-diagnostic-result.md): an explicit nonzero vector annihilates both the claimed $17445\times17445$ minor and the full original cross block, but is not annihilated by the upper factor from a repeated same-input factorization. Thus the claimed minor determinant $113$ is false, and the shared backend's factorization contract is violated in this case. The cause and affected scope remain under investigation. This does not refute any analytic family obstruction above.
 
 The previously reported partial raw-kernel upper bound $181084$ on twelve type orbits, covering 1472 characters, is withdrawn pending repair of its numerical premises. No full-wall upper bound or new RC coverage is claimed. Historical certificates and retained factors remain available without overwriting the failed evidence.
+
+The separate [Sage backend provenance](../work/nonic-sage-backend-provenance.md) identifies the earlier torus calculation's current dispatch as PLUQ through Sage's own build and OpenBLAS, whereas the failing native engine uses the Homebrew build and Accelerate. This does not certify either implementation or establish the historical environment. No concrete failure has been found in the torus certificate group; whether the defect crosses these builds depends on locating its cause.
 
 ## Paired-coordinate obstruction
 

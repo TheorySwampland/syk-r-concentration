@@ -3996,5 +3996,422 @@
       }
     ]
   },
-  "conclusion_status": "localization evidence; no causal attribution established"
+  "conclusion_status": "localization evidence; no causal attribution established",
+  "column_band_detail": [
+    {
+      "factor_column_band_inclusive": [
+        7914,
+        7985
+      ],
+      "records": 55635,
+      "unique_factor_rows": 6688,
+      "factor_row_bounds": [
+        62,
+        8900
+      ],
+      "unique_factor_columns": 71,
+      "value_change": {
+        "lost": 12,
+        "introduced": 55431,
+        "changed": 192
+      },
+      "factor_row_256bin_counts": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          30
+        ],
+        [
+          5,
+          66
+        ],
+        [
+          6,
+          33
+        ],
+        [
+          7,
+          326
+        ],
+        [
+          8,
+          1739
+        ],
+        [
+          9,
+          1626
+        ],
+        [
+          10,
+          1943
+        ],
+        [
+          11,
+          2000
+        ],
+        [
+          12,
+          2040
+        ],
+        [
+          13,
+          2037
+        ],
+        [
+          14,
+          1010
+        ],
+        [
+          15,
+          1799
+        ],
+        [
+          16,
+          2040
+        ],
+        [
+          17,
+          2042
+        ],
+        [
+          18,
+          2045
+        ],
+        [
+          19,
+          2039
+        ],
+        [
+          20,
+          2041
+        ],
+        [
+          21,
+          2040
+        ],
+        [
+          22,
+          2040
+        ],
+        [
+          23,
+          2043
+        ],
+        [
+          24,
+          2042
+        ],
+        [
+          25,
+          2038
+        ],
+        [
+          26,
+          2037
+        ],
+        [
+          27,
+          2041
+        ],
+        [
+          28,
+          2036
+        ],
+        [
+          29,
+          2015
+        ],
+        [
+          30,
+          2094
+        ],
+        [
+          31,
+          2102
+        ],
+        [
+          32,
+          2080
+        ],
+        [
+          33,
+          3475
+        ],
+        [
+          34,
+          2679
+        ]
+      ]
+    },
+    {
+      "factor_column_band_inclusive": [
+        9204,
+        9815
+      ],
+      "records": 35312,
+      "unique_factor_rows": 72,
+      "factor_row_bounds": [
+        7918,
+        8894
+      ],
+      "unique_factor_columns": 527,
+      "value_change": {
+        "introduced": 35312
+      },
+      "factor_row_256bin_counts": [
+        [
+          30,
+          1537
+        ],
+        [
+          31,
+          3151
+        ],
+        [
+          32,
+          3399
+        ],
+        [
+          33,
+          15516
+        ],
+        [
+          34,
+          11709
+        ]
+      ]
+    }
+  ],
+  "value_change_localization": [
+    {
+      "category": "lost",
+      "records": 12,
+      "unique_rows": 9,
+      "unique_columns": 8,
+      "factor_row_bounds": [
+        62,
+        7918
+      ],
+      "factor_column_bounds": [
+        7914,
+        7921
+      ]
+    },
+    {
+      "category": "introduced",
+      "records": 90743,
+      "unique_rows": 6678,
+      "unique_columns": 598,
+      "factor_row_bounds": [
+        438,
+        8900
+      ],
+      "factor_column_bounds": [
+        7914,
+        9815
+      ]
+    },
+    {
+      "category": "changed",
+      "records": 192,
+      "unique_rows": 89,
+      "unique_columns": 8,
+      "factor_row_bounds": [
+        1693,
+        7933
+      ],
+      "factor_column_bounds": [
+        7914,
+        7921
+      ]
+    }
+  ],
+  "all_12_lost_entries": [
+    {
+      "factor_row": 62,
+      "factor_column": 7921,
+      "physical_row": 420,
+      "physical_column": 7084,
+      "original": 155,
+      "product": 0,
+      "residual": 96
+    },
+    {
+      "factor_row": 70,
+      "factor_column": 7920,
+      "physical_row": 428,
+      "physical_column": 7083,
+      "original": 155,
+      "product": 0,
+      "residual": 96
+    },
+    {
+      "factor_row": 494,
+      "factor_column": 7917,
+      "physical_row": 1,
+      "physical_column": 7105,
+      "original": 136,
+      "product": 0,
+      "residual": 115
+    },
+    {
+      "factor_row": 494,
+      "factor_column": 7920,
+      "physical_row": 1,
+      "physical_column": 7083,
+      "original": 236,
+      "product": 0,
+      "residual": 15
+    },
+    {
+      "factor_row": 582,
+      "factor_column": 7918,
+      "physical_row": 208,
+      "physical_column": 7106,
+      "original": 155,
+      "product": 0,
+      "residual": 96
+    },
+    {
+      "factor_row": 590,
+      "factor_column": 7917,
+      "physical_row": 216,
+      "physical_column": 7105,
+      "original": 155,
+      "product": 0,
+      "residual": 96
+    },
+    {
+      "factor_row": 614,
+      "factor_column": 7914,
+      "physical_row": 240,
+      "physical_column": 7102,
+      "original": 155,
+      "product": 0,
+      "residual": 96
+    },
+    {
+      "factor_row": 702,
+      "factor_column": 7916,
+      "physical_row": 329,
+      "physical_column": 7104,
+      "original": 114,
+      "product": 0,
+      "residual": 137
+    },
+    {
+      "factor_row": 710,
+      "factor_column": 7919,
+      "physical_row": 522,
+      "physical_column": 7082,
+      "original": 64,
+      "product": 0,
+      "residual": 187
+    },
+    {
+      "factor_row": 710,
+      "factor_column": 7920,
+      "physical_row": 522,
+      "physical_column": 7083,
+      "original": 157,
+      "product": 0,
+      "residual": 94
+    },
+    {
+      "factor_row": 710,
+      "factor_column": 7921,
+      "physical_row": 522,
+      "physical_column": 7084,
+      "original": 111,
+      "product": 0,
+      "residual": 140
+    },
+    {
+      "factor_row": 7918,
+      "factor_column": 7915,
+      "physical_row": 8643,
+      "physical_column": 7103,
+      "original": 218,
+      "product": 0,
+      "residual": 33
+    }
+  ],
+  "proportional_residual_column_class_count": 590,
+  "nontrivial_proportional_residual_column_class": [
+    {
+      "columns": [
+        9210,
+        9211,
+        9212,
+        9213,
+        9312,
+        9348
+      ],
+      "column_intervals_inclusive": [
+        [
+          9210,
+          9213
+        ],
+        [
+          9312,
+          9312
+        ],
+        [
+          9348,
+          9348
+        ]
+      ],
+      "nonzero_rows_per_column": 10,
+      "factor_row_bounds": [
+        7926,
+        8798
+      ],
+      "canonical_normalized_sparse_vector_sha256": "63caf79777654ecc864581d2779cb27f16a404f9a36ba75eb9b78b815ae3c731"
+    },
+    {
+      "columns": [
+        9587,
+        9588,
+        9589,
+        9590
+      ],
+      "column_intervals_inclusive": [
+        [
+          9587,
+          9590
+        ]
+      ],
+      "nonzero_rows_per_column": 10,
+      "factor_row_bounds": [
+        7926,
+        8798
+      ],
+      "canonical_normalized_sparse_vector_sha256": "8c451bebfc167437c377053a007f6597eb4f227a19ce35a059f1cc06373ccb32"
+    }
+  ],
+  "root_half_split": {
+    "split": 8901,
+    "top_half_nonzero_records": 90947,
+    "bottom_half_nonzero_records": 0
+  },
+  "inference": [
+    "Every mismatch is in factor rows below the root half-split 8901, with columns in two separated bands. This is localized corruption rather than a full-matrix transport failure.",
+    "Most failures introduce nonzero LU values where original B is zero; only 12 original nonzeros are lost.",
+    "A localized data-movement or block-assembly issue is consistent with this support, but no backend instruction is identified by these aggregates."
+  ]
 }
