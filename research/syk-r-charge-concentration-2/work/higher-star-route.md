@@ -4,6 +4,8 @@ Date: 2026-10-20.
 
 Status: new analytic deduction, with a complete argument below from the accepted upstream degree-\(q\) input and small-injection seed. No independent review or new unconditional RC parameter is claimed. The result improves a sufficient wall-witness threshold; it does not supply the witness.
 
+Continuation: at the primary and secondary walls, the [two-block construction](star-construction-route.md) improves the range to \(q\ge3r\). The [higher-layer reconstruction](higher-layer-route.md) treats exterior corrections under an explicit lower-gap premise. The all-dimension theorem below is retained with its stated original range.
+
 ## Result
 
 Let \(r\ge3\) be odd, let \(q\) be odd with

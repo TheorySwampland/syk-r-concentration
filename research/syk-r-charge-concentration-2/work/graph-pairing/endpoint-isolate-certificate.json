@@ -1,0 +1,300 @@
+{
+  "orbit": [
+    {
+      "mask_z_alpha": 4316026265,
+      "mask_alpha": 21058969,
+      "weight_alpha": [
+        -2,
+        -4,
+        2,
+        -4,
+        2,
+        3,
+        3
+      ],
+      "H_character": [
+        -2,
+        4,
+        -2,
+        4,
+        5
+      ],
+      "orbit_size": 20,
+      "distinct_characters": 20,
+      "classes_per_character": {
+        "1": 20
+      },
+      "invariant_complement_polynomial": [
+        1,
+        0,
+        5,
+        4,
+        12,
+        8,
+        14,
+        4,
+        9,
+        0,
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mask_z_alpha": 5440432645,
+      "mask_alpha": 1145465349,
+      "weight_alpha": [
+        4,
+        0,
+        -2,
+        -1,
+        -2,
+        4,
+        -3
+      ],
+      "H_character": [
+        -4,
+        -6,
+        -5,
+        -6,
+        0
+      ],
+      "orbit_size": 40,
+      "distinct_characters": 20,
+      "classes_per_character": {
+        "2": 20
+      },
+      "invariant_complement_polynomial": [
+        1,
+        0,
+        5,
+        4,
+        12,
+        8,
+        13,
+        4,
+        7,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mask_z_alpha": 5440449029,
+      "mask_alpha": 1145481733,
+      "weight_alpha": [
+        4,
+        2,
+        -2,
+        -1,
+        -2,
+        2,
+        -3
+      ],
+      "H_character": [
+        -2,
+        -6,
+        -5,
+        -6,
+        5
+      ],
+      "orbit_size": 40,
+      "distinct_characters": 40,
+      "classes_per_character": {
+        "1": 40
+      },
+      "invariant_complement_polynomial": [
+        1,
+        0,
+        5,
+        4,
+        12,
+        8,
+        13,
+        4,
+        7,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mask_z_alpha": 5442282006,
+      "mask_alpha": 1147314710,
+      "weight_alpha": [
+        1,
+        4,
+        1,
+        -2,
+        -2,
+        2,
+        -4
+      ],
+      "H_character": [
+        3,
+        0,
+        -3,
+        -3,
+        1
+      ],
+      "orbit_size": 20,
+      "distinct_characters": 20,
+      "classes_per_character": {
+        "1": 20
+      },
+      "invariant_complement_polynomial": [
+        1,
+        0,
+        5,
+        2,
+        10,
+        4,
+        11,
+        2,
+        8,
+        0,
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mask_z_alpha": 5442284052,
+      "mask_alpha": 1147316756,
+      "weight_alpha": [
+        3,
+        3,
+        1,
+        -2,
+        -2,
+        1,
+        -4
+      ],
+      "H_character": [
+        0,
+        -2,
+        -5,
+        -5,
+        5
+      ],
+      "orbit_size": 40,
+      "distinct_characters": 40,
+      "classes_per_character": {
+        "1": 40
+      },
+      "invariant_complement_polynomial": [
+        1,
+        0,
+        5,
+        2,
+        10,
+        4,
+        11,
+        2,
+        8,
+        0,
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mask_z_alpha": 5442808336,
+      "mask_alpha": 1147841040,
+      "weight_alpha": [
+        3,
+        2,
+        3,
+        -2,
+        -2,
+        0,
+        -4
+      ],
+      "H_character": [
+        -1,
+        0,
+        -5,
+        -5,
+        4
+      ],
+      "orbit_size": 20,
+      "distinct_characters": 20,
+      "classes_per_character": {
+        "1": 20
+      },
+      "invariant_complement_polynomial": [
+        1,
+        0,
+        5,
+        2,
+        10,
+        4,
+        11,
+        2,
+        8,
+        0,
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "total_classes": 180,
+  "total_characters": 160
+}

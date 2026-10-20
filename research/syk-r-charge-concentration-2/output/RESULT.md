@@ -2,7 +2,7 @@
 
 Updated 2026-10-20. The exact [Physics Atlas #39 proposition](../input/39-syk-r-charge-concentration.md) is **neither proved nor refuted**. The universal quantifiers over odd $q\ge3$, all $N\ge q$, and the full complex coefficient spaces remain the objective.
 
-This unit has read [ENTRY.md](../ENTRY.md) in full and integrated the specified prior research. Its main new result is a higher-degree coefficient-action bound, with a stronger range at the next concentration wall. Two exact character counts exclude or constrain possible graph witnesses. Complete derivations and executable records are linked below. The new results have been read for integration but have not received a separate independent mathematical review; they remain awaiting review.
+This unit has read [ENTRY.md](../ENTRY.md) in full and integrated the specified prior research. Its main new result is a higher-degree coefficient-action bound, now permitting odd star degree $r\le q/3$ at the next concentration wall. A finite incoming Koszul ladder extends the reconstruction conditionally to higher exterior degrees. Exact character and support obstructions exclude several proposed graph witness families. Complete derivations and executable records are linked below. The new results have been read for integration but have not received a separate independent mathematical review; they remain awaiting review.
 
 ## Inherited boundary
 
@@ -55,32 +55,49 @@ S_r(q)=\binom{q+r+2}{r}
 \tag{3}
 \]
 
-holds under the weaker condition
+now holds under the weaker condition
 
 \[
-q\ge
-\max\left\{3r+1,\left\lceil\frac{r^2+r-3}{2}\right\rceil\right\},
+q\ge3r,
 \qquad q,r\ \text{odd},\quad r\ge3.
 \tag{4}
 \]
 
-The [range improvement](../work/averaged-matching-star-range.md) replaces greedy matching by an average over disjoint supports. An arbitrary codimension-$c$ subspace of $\Lambda^rU$ contains a degree-$(r+1)$-exact coefficient when $\dim U\ge r(r+2)$ and $(r+2)c<\binom{\dim U}{r}$. Explicit inequalities show that this applies to every $c<S_r(q)$ in (4), while preserving the quotient injection and extension requirements.
+The [two-block proof](../work/star-construction-route.md) improves on the earlier [averaged matching argument](../work/averaged-matching-star-range.md). Degenerate an arbitrary large coefficient subspace to a monomial space and randomly partition its variables into two equal blocks. An elementary multiplication incidence supplies coefficients injecting through degrees $(r-1)/2$ and $(r+1)/2$ in the two restricted spaces. Their sum has actual cohomology vanishing through degree $r+1$. A weighted expectation bound guarantees a suitable partition, and openness lifts the coefficient back to the original subspace. At the endpoint $q=3r$, the established full RC range supplies the needed fixed-quotient injection; the next missing wall is not assumed.
 
 | $q$ | Applicable $r$ | New primary and secondary bound | Sufficient raw wall corank |
 | ---: | ---: | ---: | ---: |
+| 9 | 3 | 364 | 393 |
 | 11 | 3 | 560 | 595 |
-| 17 | 5 | 42,504 | 42,557 |
-| 27 | 7 | 8,347,680 | 8,347,763 |
+| 15 | 5 | 26,334 | 26,381 |
+| 21 | 7 | 2,035,800 | 2,035,865 |
+| 27 | 9 | 163,011,640 | 163,011,723 |
+| 33 | 11 | 13,340,783,196 | 13,340,783,297 |
 
 At $q=11$, the previous primary and secondary bound was $105$, and its raw corank target was $140$. The new bounds enlarge these targets to $560$ and $595$.
 
 Specifically, one actual coefficient on $3q+2$ variables with degree-$(q+1)$ multiplication corank at most $(3q+2)+S_r(q)$ would imply generic vanishing at $3q+3$. Its rank open intersects the full coefficient open of the action theorem, where the incoming space has dimension exactly $3q+2$. Alternatively, an actual common primary kernel of dimension at most $S_r(q)$ on the even seed can be removed by a secondary coefficient.
 
-Neither required witness has been constructed. A lower bound on the action of every individual class does not supply the missing upper bound on the number of classes.
+Neither required witness has been constructed. The two-block coefficient is an auxiliary degree-$r$ reconstruction tool, not the degree-$q$ wall witness. A lower bound on the action of every individual class does not supply the missing upper bound on the number of classes.
+
+## Higher exterior correction
+
+The [finite Koszul ladder](../work/higher-layer-route.md) treats corrections in $\Lambda^tW$, including $t\ge r$, where an auxiliary odd coefficient has a nonzero incoming space. It constructs a tuple of actual odd forms in every sufficiently large coefficient subspace. Exactness of successive quotient complexes reconstructs the correction while retaining their full generated ideal; a final multiplication incidence removes the residual term.
+
+One uniform consequence is the following conditional statement. Let $q\ge11$ be odd, $1\le t\le q-7$, $p=q+t$, and $n\ge2p+q$. **Assume** that a generic $q$-form on $n-1$ variables has $H^j=0$ for every $j<p$. Then, on a full coefficient open chosen before $\alpha$, every $\alpha\notin\beta\Lambda^tW$ satisfies
+
+\[
+\operatorname{codim}\{\gamma\in\Lambda^{q-1}W:
+   \alpha\gamma\in\beta\Lambda^{p-1}W\}
+\ge\binom{n-2q-t+4}{3}.
+\tag{5}
+\]
+
+For $q=11$ and $p=13,14,15$, its respective wall bounds are $680,816,969$. The lower-gap premise is not established at all these parameters, and (5) supplies neither that premise nor a physical wall witness. The auxiliary ladder handles arbitrarily many of its own incoming layers; the stated physical application remains below the second incoming layer of $\beta$.
 
 ## Graph obstruction
 
-Two new exact character censuses concern critical eleven-forms on 33 variables. They count complete exterior character spaces, without constructing or sampling multiplication matrices.
+The graph calculations concern critical eleven-forms on 33 variables and their wall extensions $B=\beta+xy\theta$ on 35 variables. Complete character counts give the following initial restrictions, without constructing or sampling multiplication matrices.
 
 | Full root-torus invariant coefficient family | Positive character deficit | Forced $d=\dim H_\beta^{11}$ | Forced raw corank of $\beta+xy\theta$ |
 | --- | ---: | ---: | ---: |
@@ -89,11 +106,15 @@ Two new exact character censuses concern critical eleven-forms on 33 variables. 
 
 All positive deficits occur outside the trivial character, so the incoming line removes none of them. Alternating parity supplies the displayed odd lower bounds for $d$. The raw kernels contain $x\ker\beta\oplus y\ker\beta$ for every $\theta$, without a lower-exactness assumption.
 
-The first family therefore cannot meet the new raw target 595. The second misses the older target 140 but remains compatible with 595. The enlarged residual double-star invariant family is distinct from the full root-torus family; only its inherited lower bound $d\ge71$ is used. No upper bound for either remaining candidate is established.
+The first family therefore cannot meet the new raw target 595. The second misses the older target 140 but remains compatible with 595. No upper bound for the parallel-edge candidate is established.
 
 The [derivation and resource assessment](../work/graph-threshold-reassessment.md), [C++ source](../work/graph-root-character-census.cpp), [cycle-graph record](../work/graph-root-character-census.json), and [parallel-edge record](../work/graph-parallel-character-census.json) preserve the calculation. Both censuses recover the exact exterior dimensions $\binom{32}{11}=129024480$ and $\binom{32}{10}=64512240$. They require small character arrays, not a large physical rank computation.
 
-On a critical injection locus, the relevant graph construction has wall cohomology $2d+e$, where $e$ is the corank of its actual endpoint pairing. The new sufficient condition is $2d+e\le560$. The enlarged double-star family's contact reduction still leaves a zero-character matrix of size 43,230; the parallel-edge family leaves size 95,142. No such matrix was allocated or rank-tested. A further analytic decomposition is needed before committing to a large computation.
+The [complete seven-vertex census](../work/seven-vertex-graph-obstruction.md) goes further. For **every** simple graph with seven vertices and sixteen edges, if both $\beta$ and $\theta$ are invariant under its full root torus, then the raw wall corank is at least **884**. All 21 isomorphism classes are covered. The proof combines the vertical critical kernel with an isotropic central block. It imposes no lower-degree exactness assumption and excludes the entire stated graph class at target 595.
+
+The [literal support obstruction](../work/graph-pairing-route.md) also excludes the larger residual double-star family when **both** coefficients preserve its residual group $H$, including the finite component. Eleven monomial orbits give 180 nontrivial-character critical kernel vectors, forcing $d\ge181$. Six further orbits combine with the complete central character deficit to force central raw kernel dimension at least 370. Thus the raw wall corank is at least **734**, again above 595 without a lower-exactness assumption. Compact certificates check that no allowed coefficient monomial has disjoint support from the exhibited annihilators. This conclusion does not exclude invariant $\beta$ with an unrestricted symmetry-breaking $\theta$.
+
+On a critical injection locus, the contact construction has wall cohomology $2d+e$, where $e$ is the corank of its actual endpoint pairing. The sufficient condition is $2d+e\le560$. The parallel-edge family's contact reduction still leaves a zero-character matrix of size 95,142, requiring more than the available memory for a dense matrix. No such matrix was allocated or rank-tested. A further analytic decomposition or a different construction is needed.
 
 ## Other retained result
 
@@ -101,10 +122,12 @@ The [structural route](../work/structural-route.md) gives an exact two-variable 
 
 The [obstruction route](../work/obstruction-route.md) finds no generic counterexample. It shows why the immediate parity constraints agree with RC and constructs a relative-invariant polynomial whose nonvanishing is equivalent to the stronger odd-wall endpoint vanishing. The polynomial's degree is $\binom{3q+2}{q+1}-3(3q+2)$; its nonvanishing is unproved in general. Generic stabilizer information rules out a particular nonabelian symmetry mechanism but does not determine the cohomology.
 
+The [critical-kernel route](../work/critical-kernel-route.md) derives an exact moving-kernel resolvent identity. Its cubic term restricts the tensor support to affinely collinear joint characters when the physical pencil is diagonalizable. It also proves a limitation: abstract tensor balance and even a closed semisimple pencil permit the sharp bound $\dim K=\dim A/3$, exponential at the exterior ambient dimension. Balanced irreducible Cartan examples provide another family with large regular kernels. Thus a sufficiently small upper bound must use additional exterior-algebra structure; semisimplicity alone would not finish the wall construction.
+
 ## Continuation
 
-The most direct missing input remains an upper bound or actual witness matching (3). The enlarged double-star family and the parallel-edge family are not excluded by the new action bound, but their endpoint pairing must be controlled along with critical cohomology. A useful next step is a structural reduction of those shared-coefficient pairings, with a total residual bound; dimension compatibility alone is insufficient.
+The most direct missing input remains an upper bound or actual witness matching (3). The full-root seven-vertex graph class and the jointly residual-invariant double-star construction are now excluded. The parallel-edge family remains dimensionally compatible, but both its critical cohomology and endpoint pairing need actual upper bounds. A useful next step is an analytic reduction of its shared-coefficient pairing, or a construction that breaks the obstructing symmetries without losing control of the incoming space.
 
-The higher-star argument also suggests improving the existence theorem for an exact odd coefficient in an arbitrary large linear subspace. That could permit larger star degree at fixed $q$, but still needs a construction or upper-bound mechanism to turn action rank into concentration.
+The auxiliary exact-coefficient problem now permits star degree proportional to $q$. Further numerical enlargement of that bound alone will not close the gap. The higher-layer ladder supplies a route to later action bounds once the lower gap is known, while retaining a separate unresolved requirement for relative tuple exactness through higher physical incoming layers.
 
 All source inputs and the older research unit were left unchanged. The full RC objective remains active and unresolved.

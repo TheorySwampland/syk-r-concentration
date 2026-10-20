@@ -1,10 +1,12 @@
 # Graph threshold reassessment after quadratic-star reconstruction
 
-Date: 2026-10-20. Authors: `/root/upstream_route` and `/root/upstream_route/higher_star`.
+Date: 2026-10-20. Author: Lacia research team.
 
-Status: a new consequence of the accepted upstream results and two new exact character censuses, with no rank experiment and no new RC case. The old \(K_7-C_5\) graph family has \(d\ge463\), excluding its pure two-auxiliary construction even under the cubic-star threshold. Its earlier bounds \(d\ge43\) and \(d\ge71\) remain valid but weaker. The parallel-edge graph has \(d\ge87\), excluding the upstream quadratic-star threshold but remaining numerically compatible with the cubic-star threshold. The enlarged double-star family retains the known \(d\ge71\) bound and is also not excluded by that threshold. No adequate upper bound is known for the latter two candidates.
+Status: a new consequence of the accepted upstream results and two new exact character censuses, with no rank experiment and no new RC case. The old \(K_7-C_5\) graph family has \(d\ge463\), excluding its pure two-auxiliary construction even under the cubic-star threshold. Its earlier bounds \(d\ge43\) and \(d\ge71\) remain valid but weaker. The parallel-edge graph has \(d\ge87\), excluding the upstream quadratic-star threshold but remaining numerically compatible with the cubic-star threshold. The double-star candidate was not excluded by the counts in this note; the subsequent support calculation below changes that assessment.
 
 Integration update: the [odd-star argument](higher-star-route.md) now supplies the cubic bound \(560\), with a complete derivation awaiting independent review. The word “prospective” below records the conditional comparison made while that derivation was in progress; the graph counts and their proofs do not depend on it.
+
+Continuation: the [complete seven-vertex census](seven-vertex-graph-obstruction.md) excludes every simple seven-vertex, sixteen-edge graph when both wall coefficients retain the full root torus. The [residual-group support obstruction](graph-pairing-route.md) excludes the larger double-star family when both coefficients retain its residual group, with raw corank at least \(734\). The remaining paragraphs preserve the earlier dimension and resource assessment; their statements that this jointly invariant family is still a candidate are superseded. An unrestricted secondary coefficient is not excluded.
 
 All upstream links below are pinned to commit `f429890f86e15b07b2a4dec3ac01ee1cbb96920c`.
 
