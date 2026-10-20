@@ -1,0 +1,119 @@
+{
+  "status": "mixed_inherited_zero_bound_restored",
+  "record_kind": "aggregate_of_closed_certificates",
+  "prime": 251,
+  "ambient_dimension": 31,
+  "coefficient_degree": 9,
+  "source_degree": 11,
+  "path_base": "research unit root",
+  "orbit_id": "OO,b2",
+  "character_orbit_size": 324,
+  "acceptance": "parent accepted each complete physical certificate chain; this record integrates its consequence",
+  "old_star": {
+    "old_case": "220",
+    "literal_old_character_witness": 329,
+    "dimension": 44564,
+    "rank": 44564,
+    "raw_nullity": 0,
+    "certificate": {
+      "report": {
+        "path": "work/nonic-retained-invertible-star-220-factor-report.json",
+        "bytes": 7881,
+        "sha256": "aed610b6955162a0aae8eccd161e44e0f9279bc1dcaf8f38ed3eccfd563fd0fa"
+      },
+      "native": {
+        "path": "work/nonic-retained-invertible-star-220-factor.json",
+        "bytes": 5150,
+        "sha256": "5d04990225d6a219b9bf1ea90c51a6c217fbe8eb01878cf3bea948321541ef90"
+      },
+      "preparation": {
+        "path": "work/nonic-retained-invertible-star-220-manifest.json",
+        "bytes": 1323561,
+        "sha256": "a50083f5cc8a93a6e91f7345fb401619572161df9526b1551f6bb37ec1e61205"
+      },
+      "preceding_gate": {
+        "b": {
+          "report": {
+            "path": "work/nonic-retained-invertible-star-220-b-report.json",
+            "bytes": 5863,
+            "sha256": "9930724ca7852e414d012ac4123272b258b3218bbe9c15f15ed42f0f311634d8"
+          },
+          "native_result": {
+            "path": "work/nonic-retained-invertible-star-220-b.json",
+            "bytes": 3832,
+            "sha256": "160d388a2f12afc22542df8b7d73482139cce8db46d69f5edbdce66aaac55e5b"
+          }
+        },
+        "x": {
+          "report": {
+            "path": "work/nonic-retained-invertible-star-220-x-report.json",
+            "bytes": 6523,
+            "sha256": "23a063b2c2f9d07b90fab47724fd58913e1f73705d35a110c0cd62d6de8667ce"
+          },
+          "native_result": {
+            "path": "work/nonic-retained-invertible-star-220-x.json",
+            "bytes": 4596,
+            "sha256": "275fb4437d3b6c9fb81f274c715cd00fcf08ed537f4b977a7b7afbce43f1b8ed"
+          }
+        },
+        "schur": {
+          "report": {
+            "path": "work/nonic-retained-invertible-star-220-schur-report.json",
+            "bytes": 7177,
+            "sha256": "7aa3461f897543d75eefe8b94dbe172b20e7fa71ed62d4858579de544574ab46"
+          },
+          "native_result": {
+            "path": "work/nonic-retained-invertible-star-220-schur.json",
+            "bytes": 5456,
+            "sha256": "b53a1c7f03b7263ed4ce49bb7c670610dde2eb8bb62c6d099192d759670330cc"
+          }
+        }
+      }
+    }
+  },
+  "old_square": {
+    "old_case": "221",
+    "literal_old_character_witness": 1353,
+    "cross_block_rank": 20192,
+    "cross_block_dimension": 20192,
+    "dimension": 40384,
+    "rank": 40384,
+    "raw_nullity": 0,
+    "identity": "rank([[0,B],[-B^T,0]]) = 2 rank(B)",
+    "certificate": {
+      "report": {
+        "path": "work/nonic-retained-square-221-report.json",
+        "bytes": 3314,
+        "sha256": "8c31edd76cec46613497256cf26f2869c5f183408fbd5ec6dc79342e548c1aa7"
+      },
+      "native": {
+        "path": "work/nonic-retained-square-221-residual.json",
+        "bytes": 3818,
+        "sha256": "b8fbf2b60eb5b8f3e68b3faf0cd75583d396ac25c9677b94a1d1989bf2a7be4e"
+      },
+      "preparation": {
+        "path": "work/nonic-retained-square-221-manifest.json",
+        "bytes": 410364,
+        "sha256": "e5b0a56e0789e326604e80a6f2e8d8a168ee80d1e35fce2eb2215dc763564f1d"
+      }
+    }
+  },
+  "mixed_bound": {
+    "source_dimension": 84948,
+    "generic_wall_rank_lower_bound": 84948,
+    "generic_raw_nullity_upper_bound": 0,
+    "generic_incoming_rank_lower_bound": 0,
+    "generic_h11_upper_bound": 0,
+    "weighted_h11_upper_bound": 0
+  },
+  "existing_argument": {
+    "method": "inherited old-orbit rank-open intersection, zero-perturbation witness, and established whole-family transport",
+    "reference": "work/nonic-mixed-grading-route.md",
+    "old_witness_characters_are_representatives_not_an_asserted_literal_quotient_pair": true,
+    "proof_rechecked_for_aggregate": false,
+    "incoming_or_transport_recomputed": false
+  },
+  "historical_files_changed": false,
+  "numerical_jobs_launched_for_aggregate": false,
+  "rank_recomputed_for_aggregate": false
+}

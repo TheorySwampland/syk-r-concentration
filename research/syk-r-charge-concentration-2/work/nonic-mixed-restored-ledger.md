@@ -2,7 +2,7 @@
 
 This is the explanation of the [new live ledger](nonic-mixed-restored-ledger.json). The [historical ledger](nonic-mixed-grading-ledger.json) remains unchanged and suspended. Accepted bounds below come from the newly closed certificate chains.
 
-Currently **four orbits, covering 62 characters**, have closed accepted bounds: \((OO,b=0)\) and \((1O,b=0)\) have generic \(h^{11}=0\), \((01,b=0)\) has \(h^{11}\le131\), and \((0O,b=0)\) has \(h^{11}\le1\). Their accepted weighted contribution is at most **274**. The other 14 orbits, covering 962 characters, have no bound entered here, so the global bound remains unset.
+Currently **six orbits, covering 602 characters**, have closed accepted bounds: \((OO,b=0,1,2)\) and \((1O,b=0)\) have generic \(h^{11}=0\), \((01,b=0)\) has \(h^{11}\le131\), and \((0O,b=0)\) has \(h^{11}\le1\). Their accepted weighted contribution is at most **274**. The other 12 orbits, covering 422 characters, have no bound entered here, so the global bound remains unset.
 
 ## Accepted closure
 
@@ -14,9 +14,11 @@ The [closed compatible-form aggregate](nonic-mixed-compatible-27-restoration.jso
 
 The [closed saved-product aggregate](nonic-mixed-saved-product-24-restoration.json) supplies \((0O,b=0)\): the actual source identities \(U=G^{\mathsf T}K\), \(BZ=U_W\), and \(H_2=U_U^{\mathsf T}Z-Z^{\mathsf T}U_U\), together with the certified 872-dimensional terminal minor, give generic wall rank at least 78164 in dimension 78171. Raw nullity is at most seven and the established incoming rank is six, so \(h^{11}\le1\); weight 12 gives contribution at most 12. The [closed result](nonic-mixed-saved-product-24-result.md) certifies a lower bound 872 for the second-order rank, without claiming its exact rank.
 
+The [closed old220/221 aggregate](nonic-mixed-inherited-220-221-restoration.json) supplies \((OO,b=2)\): the restored star wall has rank 44564 and the restored square wall has rank \(2(20192)=40384\). The inherited zero-perturbation argument gives full rank 84948, so \(h^{11}=0\) for its 324 characters. The [closed old210/211 aggregate](nonic-mixed-inherited-91-211-restoration.json) similarly combines the literal χ91 star witness of rank 43586 with the square-wall rank \(2(19562)=39124\), yielding full rank 82710 and \(h^{11}=0\) for the 216 characters of \((OO,b=1)\). These aggregates reuse the established old-orbit open-intersection and whole-family transport arguments; they do not assert that the individual witness labels form a literal quotient pair.
+
 ## Orbit status
 
-“Pending restoration” identifies one of the remaining 14 historical zero-bound rows; it is not an accepted upper bound.
+“Pending restoration” identifies one of the remaining 12 historical zero-bound rows; it is not an accepted upper bound.
 
 | Orbit | Weight | Accepted \(h^{11}\) upper bound | Status |
 | --- | ---: | ---: | --- |
@@ -36,10 +38,10 @@ The [closed saved-product aggregate](nonic-mixed-saved-product-24-restoration.js
 | 1O,b1 | 72 | — | Pending restoration |
 | 1O,b2 | 108 | — | Pending restoration |
 | OO,b0 | 36 | 0 | Accepted restored bound |
-| OO,b1 | 216 | — | Pending restoration |
-| OO,b2 | 324 | — | Pending restoration |
+| OO,b1 | 216 | 0 | Accepted restored bound |
+| OO,b2 | 324 | 0 | Accepted restored bound |
 
-The remaining 14 historical zero-bound rows have not been restored. The accepted contribution 274 includes the newly certified contribution 12 from \((0O,b=0)\); it does not assume any pending row vanishes. A global bound of 274 remains conditional on restoring all 14 remaining zero bounds.
+The remaining 12 historical zero-bound rows have not been restored. The accepted contribution 274 includes the newly certified contribution 12 from \((0O,b=0)\); it does not assume any pending row vanishes. A global bound of 274 remains conditional on restoring all 12 remaining zero bounds.
 
 ## Update rule
 

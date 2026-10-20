@@ -1,0 +1,13 @@
+{
+  "status": "campaign_prelaunch_disk_guard_passed",
+  "case": "220",
+  "stage": "factor",
+  "observed_utc": "2026-10-20T10:37:23.089015+00:00",
+  "free_disk_bytes": 55169642496,
+  "maximum_failure_stream_bytes": 1676507040,
+  "campaign_reserve_bytes": 17179869184,
+  "required_free_disk_bytes": 18856376224,
+  "admissible": true,
+  "preparation_manifest_sha256": "a50083f5cc8a93a6e91f7345fb401619572161df9526b1551f6bb37ec1e61205",
+  "frozen_wrapper_unchanged": true
+}

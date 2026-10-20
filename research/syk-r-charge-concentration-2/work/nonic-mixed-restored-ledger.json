@@ -19,15 +19,15 @@
   "historical_ledger_unchanged": true,
   "historical_weighted_bound12_accepted": false,
   "summary": {
-    "accepted_bounded_orbit_count": 4,
-    "accepted_bounded_character_count": 62,
-    "accepted_zero_orbit_count": 2,
-    "accepted_zero_character_count": 48,
+    "accepted_bounded_orbit_count": 6,
+    "accepted_bounded_character_count": 602,
+    "accepted_zero_orbit_count": 4,
+    "accepted_zero_character_count": 588,
     "weighted_h11_upper_bound_in_accepted_sectors": 274,
     "global_h11_upper_bound": null,
-    "missing_accepted_bound_orbit_count": 14,
-    "missing_accepted_bound_character_count": 962,
-    "historically_bounded_orbits_still_pending": 14
+    "missing_accepted_bound_orbit_count": 12,
+    "missing_accepted_bound_character_count": 422,
+    "historically_bounded_orbits_still_pending": 12
   },
   "record": [
     {
@@ -568,18 +568,32 @@
         "211"
       ],
       "orbit_id": "OO,b1",
-      "status": "historical_bound_pending_restoration",
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_bound_accepted": false,
-      "generic_h11_zero_accepted": false,
-      "weighted_h11_upper_bound": null,
+      "status": "accepted_restored_bound",
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": true,
+      "weighted_h11_upper_bound": 0,
       "historical_reported": {
         "generic_raw_nullity_upper_bound": 0,
         "generic_h11_upper_bound": 0,
         "accepted_by_this_ledger": false
       },
-      "closed_evidence": []
+      "closed_evidence": [
+        {
+          "path": "work/nonic-mixed-inherited-91-211-restoration.json",
+          "bytes": 4378,
+          "sha256": "040df955043f802a66c3bd961a2f7eff485705bb839ccfc79a55424fa7c927d7"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 82710,
+      "closure": {
+        "method": "inherited old-orbit rank-open intersection, zero-perturbation witness, and established whole-family transport",
+        "generic_incoming_rank_lower_bound": 0,
+        "proof": "work/nonic-mixed-grading-route.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      }
     },
     {
       "full_type": "OO",
@@ -593,18 +607,32 @@
         "221"
       ],
       "orbit_id": "OO,b2",
-      "status": "historical_bound_pending_restoration",
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_bound_accepted": false,
-      "generic_h11_zero_accepted": false,
-      "weighted_h11_upper_bound": null,
+      "status": "accepted_restored_bound",
+      "generic_raw_nullity_upper_bound": 0,
+      "generic_h11_upper_bound": 0,
+      "generic_h11_bound_accepted": true,
+      "generic_h11_zero_accepted": true,
+      "weighted_h11_upper_bound": 0,
       "historical_reported": {
         "generic_raw_nullity_upper_bound": 0,
         "generic_h11_upper_bound": 0,
         "accepted_by_this_ledger": false
       },
-      "closed_evidence": []
+      "closed_evidence": [
+        {
+          "path": "work/nonic-mixed-inherited-220-221-restoration.json",
+          "bytes": 4388,
+          "sha256": "5e822b7a08e394599768b8e3be1427e8ef6bece4657b98d832ac0cb210ebe69b"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 84948,
+      "closure": {
+        "method": "inherited old-orbit rank-open intersection, zero-perturbation witness, and established whole-family transport",
+        "generic_incoming_rank_lower_bound": 0,
+        "proof": "work/nonic-mixed-grading-route.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      }
     }
   ],
   "scope": "Generic mixed-orbit upper bounds only after the parent closes their actual certificate chain. Historical and announced pending values are never summed.",
