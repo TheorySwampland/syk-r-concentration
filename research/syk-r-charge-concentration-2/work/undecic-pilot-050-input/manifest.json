@@ -1,0 +1,239 @@
+{
+  "schema": "undecic-star-preparation-v1",
+  "status": "literal coefficient and selected source bases preserved; no matrix or rank computed",
+  "prime": 251,
+  "seed": 202610200351211251,
+  "sampling": "Python random.Random(seed).randrange(251), in increasing unsigned support-mask order",
+  "python_version": "3.14.6",
+  "type": [
+    0,
+    5,
+    0
+  ],
+  "type_label": "050",
+  "coordinate_count": 35,
+  "ambient_dimension": 35,
+  "coordinate_charges": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    128,
+    192,
+    256,
+    320,
+    384,
+    448,
+    512,
+    1024,
+    1536,
+    2048,
+    2560,
+    3072,
+    3584,
+    4096,
+    8192,
+    12288,
+    16384,
+    20480,
+    24576,
+    28672
+  ],
+  "source_degree": 12,
+  "coefficient_degree": 11,
+  "target_degree": 23,
+  "source_old_character": [
+    4681,
+    0
+  ],
+  "source_old_character_blocks": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "coefficient_old_character": [
+    0,
+    4681
+  ],
+  "quotient_vector_encoded": 4681,
+  "source_dimension": 41585,
+  "source_old_dimension": [
+    26150,
+    15435
+  ],
+  "incoming_dimension": 0,
+  "incoming_coordinate": [],
+  "coefficient_space_dimension": 23320,
+  "coefficient_old_dimension": [
+    10430,
+    12890
+  ],
+  "nonzero_coefficient_count": 23223,
+  "nonzero_coefficient_count_by_old_character": {
+    "0": 10388,
+    "4681": 12835
+  },
+  "star_coordinate": 1,
+  "row_count": 14220,
+  "column_count": 27365,
+  "residual_dimension_if_full_row_rank": 13145,
+  "basis_order": "increasing unsigned 35-bit support mask within source, row, and column",
+  "coordinate_partition": "stable source partition: row contains star coordinate; column avoids it",
+  "wall_basis_order": "row basis followed by column basis",
+  "mask_binary_format": "packed little-endian <Q>, no header",
+  "coefficient_binary_format": "packed little-endian <QH>, including zero residues, no header",
+  "matrix_pairing": "Q(row,column)=top(row wedge C wedge column)",
+  "wall_symmetry": "symmetric",
+  "meet_in_the_middle_split": [
+    17,
+    18
+  ],
+  "half_mask_count": 393216,
+  "enumerated_full_basis": "only selected degree-12 old-character pair and degree-11 old characters 0,v",
+  "resource_plan_orbit": {
+    "type": [
+      0,
+      5,
+      0
+    ],
+    "old_character": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "representative_encoded": 4681,
+    "partner_encoded": 0,
+    "multiplicity": 1,
+    "incoming_dimension": 0,
+    "coordinate_zero_based": 1,
+    "row_dimension": 14220,
+    "column_dimension": 27365,
+    "wall_dimension": 41585,
+    "residual_dimension_if_B_full_row_rank": 13145,
+    "B_float32_bytes": 1556521200,
+    "X_float32_bytes": 747687600,
+    "S_float32_bytes": 691164100,
+    "schur_base_array_bytes": 2186539300,
+    "B_full_support_record_count": 1072312,
+    "D_full_support_record_count_both_halves": 1007196,
+    "B_triplet_max_bytes": 10723120,
+    "D_triplet_max_bytes": 10071960,
+    "D_native_entry_max_bytes": 12086352,
+    "planned_peak_with_3GiB_workspace_and_64MiB_misc": 5486959988,
+    "retained_binary_bytes_excluding_residual_factor": 3017066540
+  },
+  "preparation_script_sha256": "2519cad7ad4fb82ab46abe8dd525ae0de65a4fb74631eece8fd3087fc589ca07",
+  "implementation_reference": "nonic-finite-star-prepare.py; separately implemented 64-bit undecic preparation",
+  "input_file": {
+    "resource_plan": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-star-resource-plan.json",
+      "sha256": "3701b2ba7b53efe184cf18d6b1e336c7a642a07d782c5297b12aab5afe2f9f6f",
+      "bytes": 14112
+    },
+    "census": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-five-fano-census.json",
+      "sha256": "1f58d13d02f0bce779ec3db56337526157209f36b378dd4f76f8b23874ad72cb",
+      "bytes": 26167
+    }
+  },
+  "source_file": {
+    "preparation_script": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-star-prepare.py",
+      "sha256": "2519cad7ad4fb82ab46abe8dd525ae0de65a4fb74631eece8fd3087fc589ca07",
+      "bytes": 22360
+    },
+    "resource_plan_script": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-star-resource-plan.py",
+      "sha256": "200617530d8427d47e281c5a5e3d11dc5f9180d2d371c6dff3090958add7479e",
+      "bytes": 7304
+    },
+    "census_script": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-five-fano-census.py",
+      "sha256": "41bd8a9b8e9f9a606264faeadc90a52f1f1f4f41aef1b63eb6c40a1690c130c4",
+      "bytes": 11778
+    },
+    "reference_preparation_script": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-star-prepare.py",
+      "sha256": "aa1813d54ebb384ecad10a0509339929bdd1cd05c93fc0f36a0559723c4844dd",
+      "bytes": 5705,
+      "resource_plan_snapshot_sha256": "aa1813d54ebb384ecad10a0509339929bdd1cd05c93fc0f36a0559723c4844dd"
+    },
+    "constructor_source": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-wall-stream.cpp",
+      "sha256": "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+      "bytes": 15015
+    },
+    "constructor_wrapper": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-wall-stream.py",
+      "sha256": "23d25b36994aa491286489ef4816e36b5969127443e2437d2f861217147d09a9",
+      "bytes": 13871
+    }
+  },
+  "optional_source_missing": [],
+  "file": {
+    "coefficient_json": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-coefficient.json",
+      "sha256": "4725b0f551f7319f6ba0bc37acc74d9915d132dd0317188bb4a22c355832a93a",
+      "bytes": 1482803,
+      "record_count": 23320,
+      "record_format": "JSON literal mask/coefficient term, including zero"
+    },
+    "coefficient_binary": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-coefficient.bin",
+      "sha256": "fb60c73694d36b7e4c0ce5dc2f006f72ce14844e87037bd70223ebc10d37e3f9",
+      "bytes": 233200,
+      "record_count": 23320,
+      "record_format": "<QH",
+      "record_bytes": 10
+    },
+    "source_mask": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-source-mask.bin",
+      "sha256": "0d49b6ad758d513d9b0f038816596625327f84978990733c70d09ac2d3c56418",
+      "bytes": 332680,
+      "record_count": 41585,
+      "record_format": "<Q",
+      "record_bytes": 8
+    },
+    "row_mask": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-row-mask.bin",
+      "sha256": "57cfa5fa6a95385e47556ca36943fdd336f9f757564e667baa50483af02a0ab9",
+      "bytes": 113760,
+      "record_count": 14220,
+      "record_format": "<Q",
+      "record_bytes": 8
+    },
+    "column_mask": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-column-mask.bin",
+      "sha256": "34cd535e110facaa9b2e0b681ac452ee499a0466b67b2bc8f830ffdc8ef21c1c",
+      "bytes": 218920,
+      "record_count": 27365,
+      "record_format": "<Q",
+      "record_bytes": 8
+    }
+  },
+  "elapsed_seconds": 0.35407195799052715
+}

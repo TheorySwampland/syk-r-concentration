@@ -1,0 +1,74 @@
+{
+  "status": "physical_star_kernel_verified",
+  "case": "27",
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-kernel-27-manifest.json",
+    "bytes": 224352,
+    "sha256": "e426379060902e092cbede2d237d6ec48f12fc8de7c1e890493375adc2aa4aec"
+  },
+  "native_result": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-kernel-27-residual.json",
+    "bytes": 4265,
+    "sha256": "f6cfbd6e3ecf98b18613a7584a981d06eabc2b5b710ad5bea0c96ae4063a4f2d"
+  },
+  "execution": {
+    "wall_seconds": 1.0029476250056177,
+    "sampled_peak_resident_bytes": 37797888,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-star-kernel-27.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-star-kernel-27.stderr",
+      "bytes": 92,
+      "sha256": "c15f74fb610ce60e24dcf468c194c3d992567ab1f4e2971b4ce9b76135fd1f7e"
+    }
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-kernel-check-65243f56df484e12e59953bd",
+    "--rows",
+    "15580",
+    "--cols",
+    "26975",
+    "--kernel-cols",
+    "1",
+    "--prime",
+    "251",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-chi27-cross-block.bin",
+    "--input-sha256",
+    "10534264cbb9a09f7f7b7e5330c3c02dcc96e8d95535dc1c43d0f493cbb750f0",
+    "--d-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-chi27-D.bin",
+    "--d-sha256",
+    "e07e70fd74fbb9928bf2799a3f25a31cf7983d8fd0258d0a6a02a9cd63ca2628",
+    "--kernel-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-chi27-kernel.f32",
+    "--kernel-sha256",
+    "4ed6b28571a29d708ea796382b6e4cfb0dd5c6cbf407f45d5682702330466466",
+    "--identity-rows",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-star-kernel-27-identity-row.u32",
+    "--identity-rows-sha256",
+    "4379bedbbb79b2d71e6e2fdf15889364f3a533b5e7d32ce6b612121ec6147ea5",
+    "--symmetry",
+    "alternating",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-retained-star-kernel-27-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-kernel-27-residual.json"
+  ],
+  "independent_kernel_columns_certified": 1,
+  "nonzero_residual_count": 0,
+  "checked_entries": 42555,
+  "complete_kernel_certified": false,
+  "separate_completeness_premise": {
+    "required_wall_rank_lower_bound": 42554,
+    "decomposition": "2*15580+11394=42554",
+    "not_certified_by_this_adapter": true
+  },
+  "incoming_proof_rechecked": false,
+  "rank_recomputed": false,
+  "ledger_changed": false,
+  "scope": "Physical saved K27 byte identity and normalization; no incoming proof or mixed coupling recheck."
+}

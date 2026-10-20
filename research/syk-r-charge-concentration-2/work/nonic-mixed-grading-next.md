@@ -2,6 +2,8 @@
 
 **Validation hold.** The [old-101 diagnostic](nonic-mixed-101-minor-diagnostic-result.md) disproves the historical selected minor and records a same-input inconsistency between exact sparse \(Bv=0\) and \(3949\) nonzero rows of \(Ux\) from the retained full float factor. The [overlapping-copy failure](nonic-pluq-overlap-result.md) has since been isolated and repaired. The [complete original-block certificate](nonic-pluq-safe-full-result.md) proves old-\(101\) rank \(17430\) and wall nullity \(744\) over \(\mathbb F_{251}\). Other numerical closures and kernel sizes in this continuation record remain **historical reported / provisional**, pending evidence restoration.
 
+**Restored input.** Full physical solve, Schur, and kernel checks now restore character \(27\) with raw nullity one and \(H^{11}=0\), and character \(24\) with complete raw kernel dimension \(879\); see the [current result](../output/RESULT.md). Their mixed partners and the previous sixteen orbit bounds remain on hold. The numerical input \(k_A=879\) in the final-stage budget below is therefore established over \(\mathbb F_{251}\), while the coupling rank and other orbit contributions remain conditional.
+
 The pre-hold totals were sixteen reported bounded orbits and \(1010\) characters, including fifteen reported zero orbits and \(998\) characters, with partial weighted upper sum \(12\). Those totals remain only in `historical_reported`; current accepted summaries are `null`, and no orbit has an active certified flag. This does not say the reported mathematical bounds are false. The hold may be narrowed if a specific affected path is isolated and its evidence is restored. The analytic transport, dimension, parity, and incoming information remains available.
 
 ## Conditional target and historical ledger
@@ -40,7 +42,7 @@ $$
 12+2(k_A+744-2T-8)=2k_A+1484-4T.
 $$
 
-Thus \(T\ge\lceil(k_A+515)/2\rceil\) suffices for the target \(454\), once those premises are established. Substituting the provisional reported value \(k_A=879\) gives the conditional threshold \(697\); rank \(742\) would give total upper bound \(274\). The residual cohomology bound in this substitution is \(1615-2T\). These formulas replace the former \(714\)-dimensional planning values \(1585-2T\) and \(682\); no coupling rank or accepted ledger entry follows from the corrected arithmetic. Existing manifests and snapshots containing the old dimensions remain historical evidence and must not be consumed by the repaired run.
+Thus \(T\ge\lceil(k_A+515)/2\rceil\) suffices for the target \(454\), once those premises are established. Substituting the restored value \(k_A=879\) gives the conditional threshold \(697\); rank \(742\) would give total upper bound \(274\). The residual cohomology bound in this substitution is \(1615-2T\). These formulas replace the former \(714\)-dimensional planning values \(1585-2T\) and \(682\); no coupling rank or accepted ledger entry follows from the corrected arithmetic. Existing manifests and snapshots containing the old dimensions remain historical evidence and must not be consumed by the repaired run.
 
 ## Historical literal pair
 

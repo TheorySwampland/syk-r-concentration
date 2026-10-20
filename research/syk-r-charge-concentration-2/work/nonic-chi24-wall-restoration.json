@@ -1,0 +1,268 @@
+{
+  "status": "old_chi24_physical_wall_and_complete_kernel_restored",
+  "record_kind": "aggregate_of_closed_certificates",
+  "prime": 251,
+  "character": 24,
+  "ambient_dimension": 31,
+  "coefficient_degree": 9,
+  "coefficient_character": 0,
+  "source_degree": 11,
+  "path_base": "research unit root",
+  "scope": "Only the unchanged old literal chi24 physical wall and its complete retained physical kernel at F_251. Existing actual incoming metadata is linked without proof recheck. No mixed coupling or ledger release.",
+  "source": {
+    "B_manifest": {
+      "path": "work/nonic-retained-star-24-manifest.json",
+      "sha256": "48beecd43066a71c0984ee28d0e35644ab3813d35f569a5d7f86f49a8d5333f4",
+      "bytes": 391318
+    },
+    "B_report": {
+      "path": "work/nonic-retained-star-24-report.json",
+      "sha256": "32dada783b624401bda5de80903eda1bf365e16fe3c1ea4551682a2c4c3bd434",
+      "bytes": 3188
+    },
+    "B_full_identity": {
+      "path": "work/nonic-retained-star-24-residual.json",
+      "sha256": "6077d4a87857156eb0b438f197e573244a2ad61ef763f76e60b51a075fcaaabd",
+      "bytes": 3787
+    },
+    "provenance_manifest": {
+      "path": "work/nonic-star-provenance-24-manifest.json",
+      "sha256": "d00d1f74837698dd27236dd0c020846fd498929abfaa742d580a02f3bb3bf0f6",
+      "bytes": 410778
+    },
+    "X_report": {
+      "path": "work/nonic-star-provenance-24-x-report.json",
+      "sha256": "0a70e5958b38d0f8abcbd3c63cf8249195ae0c8fe8590ceb360bd6bbe2af6503",
+      "bytes": 4101
+    },
+    "X_physical_identity": {
+      "path": "work/nonic-star-provenance-24-x.json",
+      "sha256": "fa440e76788150b10ab50e7de0ddde01c4a49dc77c2c0a8ff6f8bcfebbac5e9b",
+      "bytes": 4565
+    },
+    "S_report": {
+      "path": "work/nonic-star-provenance-24-schur-report.json",
+      "sha256": "d753158f7f3da84d78d1db98b17965f03c90f02345c32596783045a6d6271c04",
+      "bytes": 4953
+    },
+    "S_physical_identity": {
+      "path": "work/nonic-star-provenance-24-schur.json",
+      "sha256": "37497e8f55d9895ccc89a8178957126e3e507d6cc0bea4c934c93a828685f0e8",
+      "bytes": 5426
+    },
+    "S_minor_manifest": {
+      "path": "work/nonic-retained-schur-minor-24-manifest.json",
+      "sha256": "61e9bb96b29ca8e277b5cd60b73777362f4a6804b724eca1c543d5b3e7f46a67",
+      "bytes": 530238
+    },
+    "S_minor_report": {
+      "path": "work/nonic-retained-schur-minor-24-report.json",
+      "sha256": "ce31e90651a3c6dfa7cdff4813aef8651d6e508fa8ddd9cfdc623b61db2cf02e",
+      "bytes": 10409
+    },
+    "S_minor_full_identity": {
+      "path": "work/nonic-retained-schur-minor-24-residual.json",
+      "sha256": "fd5fa8d5a5b89d75dee14db14c5186e97af1d1cd2eee6ef0b033b79e8e12e00e",
+      "bytes": 5550
+    },
+    "K_manifest": {
+      "path": "work/nonic-retained-star-kernel-24-manifest.json",
+      "sha256": "baac281e7d3b27e709a4572033483cd217585d941ed72812ed265ec7b57f7686",
+      "bytes": 224151
+    },
+    "K_report": {
+      "path": "work/nonic-retained-star-kernel-24-report.json",
+      "sha256": "8d44fa9b245e6680193345d5646f8bf81ea3b739ec9038d53664bea16d8e8c7e",
+      "bytes": 3396
+    },
+    "K_physical_identity": {
+      "path": "work/nonic-retained-star-kernel-24-residual.json",
+      "sha256": "8d3f3f9924574e9726dc35c84157ca44a4f273182c872158e3ff53eccea0d8c5",
+      "bytes": 4296
+    },
+    "actual_incoming": {
+      "path": "work/nonic-mixed-incoming-24.json",
+      "sha256": "58ac8a6ff65c93385591b98cbdcaa8e8ff3dc04de695ead73bab08100f2f793f",
+      "bytes": 6361
+    }
+  },
+  "physical_input_binding": {
+    "B": {
+      "path": "tmp/nonic-mixed-chi24-cross-block.bin",
+      "sha256": "47b239d050a663bc474b34a0fc7048697c9264a1cf63749508c122e40b86309f",
+      "rows": 14712,
+      "cols": 25653
+    },
+    "X": {
+      "path": "tmp/nonic-mixed-chi24-X.f32",
+      "sha256": "ac4578d0a5f045d4262c316e597012534c422bc3646e68cb867b3d2b083c6566",
+      "rows": 14712,
+      "cols": 10941
+    },
+    "D": {
+      "path": "tmp/nonic-mixed-chi24-D.bin",
+      "sha256": "60f95dca698a94af4c49eb2d09cee10933d1bf54432f510cf082fdf92a158487",
+      "rows": 25653,
+      "cols": 25653
+    },
+    "S": {
+      "path": "tmp/nonic-mixed-chi24-schur.f32",
+      "sha256": "a67a41541137116f8665e2a748c861bac4836d924b594e5368493598d2c3df27",
+      "rows": 10941,
+      "cols": 10941
+    },
+    "K": {
+      "path": "tmp/nonic-mixed-second-order-24-kernel.f32",
+      "sha256": "1479d506f264ad5fff7ddbb07eb61219fd0fc4e8a091032c9818f16dc65ad7b1",
+      "rows": 40365,
+      "cols": 879
+    },
+    "identity_rows": {
+      "path": "tmp/nonic-retained-star-kernel-24-identity-row.u32",
+      "sha256": "ca8f68a18cdcab6ede32ab513cf3cb0dfdeb5bd19edf0c374fbc189d08d33629",
+      "count": 879
+    },
+    "wall_identity": "A24=[[0,B],[-B^T,D]]",
+    "kernel_row_order": "original physical W rows followed by original physical U rows",
+    "basis_sha256": {
+      "W": "048047dd43fe509eb605086b053860eeddd15f1ce646ece059a4f3e3af0e1a39",
+      "U": "c122a4ebf81f1a3c0b9cac4d95673478945611a0b01da8c877bf79d58bf25a49"
+    },
+    "column_order_sha256": "ba32664123b906b650c17f2053f46dc8cbeb44210622f191393dfe0847554685",
+    "layout": {
+      "source": "solve_certificate.kernel_column_order",
+      "source_certificate_sha256": "c3701b3fec3c3a175af5d57a6a22a87756d90e385ca14bcfe3cd04573dba4b49",
+      "column_order_sha256": "ba32664123b906b650c17f2053f46dc8cbeb44210622f191393dfe0847554685",
+      "column_order_bytes": 102612,
+      "pivot_order_sha256": "9b9ec6e46ac1c98eba8ddac44abbb3b6c2636bbb798ceb54efb26072eaba8ef3",
+      "pivot_order_bytes": 58848,
+      "free_order_sha256": "ab41634dc1d9b47e8e50573cc856b40bf3cd994d194d78cc0c9726020371b430",
+      "free_order_bytes": 43764,
+      "pivot_meaning": "physical B-column indices corresponding to X rows, in this order",
+      "free_meaning": "physical B-column indices corresponding to X columns and both S axes",
+      "schur_order_evidence": "exact Schur solve-certificate SHA256 binding",
+      "free_order_sorted": true,
+      "rank_factor_order_used_for_layout": false,
+      "later_B_identity_may_use_other_pivots": true
+    },
+    "physical_metadata_pointer": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-chi24-manifest.json",
+      "bytes": 6110,
+      "sha256": "89573d8158ba51098bf81823f785a49e2a112af821564cb517c4566f68689722"
+    },
+    "raw_artifact_hashes_copied_from_closed_certificates": true,
+    "raw_artifacts_read_or_hashed_for_aggregate": false
+  },
+  "B_evidence": {
+    "source_ref": "B_full_identity",
+    "certified_rank": 14712,
+    "full_row_rank": true,
+    "checked_entries": 377406936,
+    "nonzero_residual_count": 0,
+    "ordered_pivot_minor_determinant_mod_prime": 214
+  },
+  "X_evidence": {
+    "source_ref": "X_physical_identity",
+    "identity": "B[:,column_order[:M]]*X=B[:,column_order[M:]] modulo 251",
+    "checked_entries": 160963992,
+    "nonzero_residual_count": 0,
+    "kernel_basis_identity": "N[column_order,:]=[-X;I_10941]",
+    "kernel_complete_by_full_row_rank_and_free_coordinate_identity": true
+  },
+  "S_evidence": {
+    "physical_source_ref": "S_physical_identity",
+    "minor_report_ref": "S_minor_report",
+    "minor_identity_ref": "S_minor_full_identity",
+    "identity": "S=N^T*D*N modulo 251; N[column_order,:]=[-X;I]",
+    "checked_entries": 119705481,
+    "nonzero_residual_count": 0,
+    "physical_D_alternating_verified": true,
+    "physical_D_closure_verified": true,
+    "dimension": 10941,
+    "selected_minor_size": 10062,
+    "selected_minor_checked_entries": 101243844,
+    "selected_minor_nonzero_residual_count": 0,
+    "selected_order_minor_determinant_mod_prime": 184,
+    "local_permutation_sign": {
+      "row": 1,
+      "column": 1
+    },
+    "physical_rank_lower_bound": 10062
+  },
+  "K_evidence": {
+    "source_ref": "K_physical_identity",
+    "rows": 40365,
+    "cols": 879,
+    "identity": "[[0,B],[-B^T,D]]*K=0 modulo 251",
+    "checked_entries": 35480835,
+    "nonzero_residual_count": 0,
+    "identity_submatrix": "K[identity_rows,:]=I_879",
+    "identity_entries_checked": 772641,
+    "identity_nonzero_residual_count": 0,
+    "independent_columns": 879,
+    "complete_kernel_certified_by_combined_wall_bounds": true,
+    "native_K_certificate_alone_claims_completeness": false
+  },
+  "wall": {
+    "dimension": 40365,
+    "rank_identity": "rank(A24)=2*rank(B24)+rank(N^T*D*N)",
+    "rank_lower_bound": 39486,
+    "lower_bound_argument": "Certified full-row-rank B14712, X/S physical provenance, and nonsingular S minor10062 give rank(A24)>=2*14712+10062=39486.",
+    "rank_upper_bound": 39486,
+    "upper_bound_argument": "879 independent physical columns satisfy A24*K=0, so rank(A24)<=40365-879=39486.",
+    "certified_exact_rank": 39486,
+    "raw_nullity": 879,
+    "physical_wall_rank_restored": true,
+    "complete_physical_kernel_dimension": 879,
+    "physical_kernel_restored": true
+  },
+  "existing_incoming": {
+    "source_ref": "actual_incoming",
+    "status": "exact_actual_incoming_rank_certified",
+    "actual_C0": true,
+    "rank": 6,
+    "incoming_dimension": 6,
+    "minor_determinant_mod_prime": 102,
+    "source_dimension": 40365,
+    "basis": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-second-order-24-row-mask.bin",
+      "sha256": "d53a60496c75593f784b793e05c39ae0fe4b181a71d505ce18191446252c7b80",
+      "bytes": 161460
+    },
+    "coefficient": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-star-coefficient.bin",
+      "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961",
+      "bytes": 68910
+    },
+    "kernel_inclusion_proof_pointer": {
+      "path": "work/nonic-mixed-incoming-24.json",
+      "json_pointer": "/kernel_identity"
+    },
+    "certificate_unchanged": true,
+    "proof_recomputed": false,
+    "proof_rechecked": false
+  },
+  "execution_record": {
+    "X": {
+      "wall_seconds": 5.064169124991167,
+      "peak_resident_bytes": 822951936
+    },
+    "S": {
+      "wall_seconds": 27.45263066701591,
+      "peak_resident_bytes": 1549074432
+    },
+    "K": {
+      "wall_seconds": 3.004818791989237,
+      "peak_resident_bytes": 536608768
+    }
+  },
+  "mixed_coupling_restored": false,
+  "mixed_orbit_restored": false,
+  "ledger_release_authorized": false,
+  "ledger_changed": false,
+  "mixed_coupling_and_ledger_status": "HOLD",
+  "numerical_jobs_launched_for_aggregate": false,
+  "rank_recomputed_for_aggregate": false,
+  "incoming_recomputed_for_aggregate": false,
+  "historical_files_changed": false
+}

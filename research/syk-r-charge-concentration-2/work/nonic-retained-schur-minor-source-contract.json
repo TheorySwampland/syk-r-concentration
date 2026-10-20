@@ -1,0 +1,62 @@
+{
+  "status": "source_selector_and_local_permutation_contract_recorded",
+  "scope": "Coordinate semantics of saved Schur snapshots only; no numerical or physical provenance certification.",
+  "wrapper": {
+    "path": "work/nonic-retained-schur-minor-check.py",
+    "sha256": "e644f6be1b719d548d747e9fd801d56f8eef95c9c28ecf5bd10b08a25a8f5a4a"
+  },
+  "kernel_producer": {
+    "path": "work/nonic-mixed-kernel-engine.cpp",
+    "sha256": "44aa10a4afe7cd1a81907ea8c3fe8223ab8b28683ba5f9b02a0d6cea252039a9",
+    "function": "run_kernel",
+    "source_selector_read_line": 229,
+    "minor_construction_line": 240,
+    "local_factorization_line": 247,
+    "local_permutation_decode_line": 339,
+    "source_selector_output_line": 349,
+    "local_order_output_line": 353
+  },
+  "identity": "M[i,j]=S[R[i],C[j]]; M[P[i],Q[j]]=(L*U)[i,j]",
+  "source_selector_precedes_local_factorization": true,
+  "local_permutations_precomposed_into_source_selectors": false,
+  "source_coordinate_system": "Rows and columns of the fixed saved S snapshot, not physical support-mask indices.",
+  "case27": {
+    "source_size": 11395,
+    "minor_size": 11394,
+    "metadata": {
+      "path": "work/nonic-mixed-chi27-schur.json",
+      "sha256": "5337b88ab2f263b8c04392d11c5c85515939ab3a2f71b2490831ce802060999f"
+    },
+    "source_row_field": "minor.row_index",
+    "source_column_field": "minor.column_index",
+    "source_row_sha256": "4a909a9ea89f5c0764a19c63344f54dca608c94e0cc1f7ee9602e6790976ae45",
+    "source_column_sha256": "b8f7ddd458f1a67a0ba99e801b9503d6ad8c7d461752c4f17983866125ecf7fa",
+    "local_order_origin": "Fresh dense safe-factor output row_order and column_order; these act only on the selected M."
+  },
+  "case24": {
+    "source_size": 10941,
+    "minor_size": 10062,
+    "retained_metadata": {
+      "path": "work/nonic-mixed-second-order-24-kernel.json",
+      "sha256": "b5883f25c48afd05615fe0b7441d961a9ddc1e225af3a8dd49b03f7bbd7b7dc0"
+    },
+    "source_row_field": "schur_minor_factorization.schur_row_index",
+    "source_column_field": "schur_minor_factorization.schur_column_index",
+    "local_row_field": "schur_minor_factorization.row_order",
+    "local_column_field": "schur_minor_factorization.column_order",
+    "source_row_sha256": "0a198d0a0202ea40cfa4a66d751d0287bfb062e69039f30601acf90a6608703f",
+    "source_column_sha256": "32ec55851e65f74c8560bb5384ebaa43b1040adf769cf58dc8ecb19d53781563",
+    "source_selector_equality_checked_by_wrapper": "Both retained schur_* index arrays must equal the corresponding nonic-mixed-chi24-schur.json minor arrays before use.",
+    "local_orders_are_identity_in_saved_metadata": true,
+    "factor_refactor_authorized": false
+  },
+  "determinant": {
+    "native_value": "determinant of the leading candidate-rank minor in factor order, using S[R[P],C[Q]]",
+    "full_rank_selected_order_value": "native_value * sign(P) * sign(Q) modulo 251",
+    "rank_lower_bound_invariant_under_reordering": true
+  },
+  "physical_provenance_certified": false,
+  "physical_orbit_certified": false,
+  "K24_accepted": false,
+  "coupling_accepted": false
+}

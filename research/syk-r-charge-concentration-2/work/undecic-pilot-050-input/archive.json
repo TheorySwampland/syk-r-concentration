@@ -1,0 +1,41 @@
+{
+  "purpose": "Portable byte-identical copies of the fixed pilot literal input; original paths and all production evidence remain unchanged.",
+  "record": [
+    {
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-manifest.json",
+      "archive_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-input/manifest.json",
+      "byte_count": 7752,
+      "sha256": "2ed9fb4190d52c3f24a50d27396cd73f1f1c9a9015ef0ee390d1479f616bfb06"
+    },
+    {
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-coefficient.json",
+      "archive_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-input/coefficient.json",
+      "byte_count": 1482803,
+      "sha256": "4725b0f551f7319f6ba0bc37acc74d9915d132dd0317188bb4a22c355832a93a"
+    },
+    {
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-coefficient.bin",
+      "archive_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-input/coefficient.bin",
+      "byte_count": 233200,
+      "sha256": "fb60c73694d36b7e4c0ce5dc2f006f72ce14844e87037bd70223ebc10d37e3f9"
+    },
+    {
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-source-mask.bin",
+      "archive_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-input/source-mask.bin",
+      "byte_count": 332680,
+      "sha256": "0d49b6ad758d513d9b0f038816596625327f84978990733c70d09ac2d3c56418"
+    },
+    {
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-row-mask.bin",
+      "archive_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-input/row-mask.bin",
+      "byte_count": 113760,
+      "sha256": "57cfa5fa6a95385e47556ca36943fdd336f9f757564e667baa50483af02a0ab9"
+    },
+    {
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-column-mask.bin",
+      "archive_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-050-input/column-mask.bin",
+      "byte_count": 218920,
+      "sha256": "34cd535e110facaa9b2e0b681ac452ee499a0466b67b2bc8f830ffdc8ef21c1c"
+    }
+  ]
+}

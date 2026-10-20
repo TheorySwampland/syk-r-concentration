@@ -1,0 +1,211 @@
+{
+  "status": "old_chi27_physical_wall_and_cohomology_restored",
+  "record_kind": "aggregate_of_closed_certificates",
+  "prime": 251,
+  "character": 27,
+  "ambient_dimension": 31,
+  "coefficient_degree": 9,
+  "coefficient_character": 0,
+  "source_degree": 11,
+  "path_base": "research unit root",
+  "scope": "Only the unchanged old literal chi27 physical wall and its actual-C0 H11. No mixed orbit, partner, ledger, or stored physical-kernel acceptance.",
+  "source": {
+    "B_report": {
+      "path": "work/nonic-retained-star-27-report.json",
+      "sha256": "4376154c74bd29c68b380f789d3a271918e494a1a897e7de071447062f66a897",
+      "bytes": 3188
+    },
+    "B_full_identity": {
+      "path": "work/nonic-retained-star-27-residual.json",
+      "sha256": "6df237d9e64e6643e72a6efe545e70d7ed9c07998f82f57e2c1163b72c9a5cc6",
+      "bytes": 3788
+    },
+    "X_report": {
+      "path": "work/nonic-star-provenance-27-x-report.json",
+      "sha256": "18eae18307e5c545605236fba9e280ac2a3c1d0b6405dad2b3903479bb99b5ea",
+      "bytes": 4101
+    },
+    "X_physical_identity": {
+      "path": "work/nonic-star-provenance-27-x.json",
+      "sha256": "00f9a2a3e35858e74f4e9362a77d67f3588856bf6f368fdaec7cfc94e1b37d1f",
+      "bytes": 4549
+    },
+    "S_report": {
+      "path": "work/nonic-star-provenance-27-schur-report.json",
+      "sha256": "3e0618a865bbe1649bf903de933134c46cf4a6a60b1633faa0145f8052c4f983",
+      "bytes": 4954
+    },
+    "S_physical_identity": {
+      "path": "work/nonic-star-provenance-27-schur.json",
+      "sha256": "41906418ca4a59480cd92e17f880d74213c7489536d6dff3a73b030e65eec51e",
+      "bytes": 5428
+    },
+    "S_minor_report": {
+      "path": "work/nonic-retained-schur-minor-27-report.json",
+      "sha256": "53a604f9a1c473827d903e03b4943c5f2c8802dd2b0a6a279f35fef8b1fec679",
+      "bytes": 12941
+    },
+    "S_minor_full_identity": {
+      "path": "work/nonic-retained-schur-minor-27-residual.json",
+      "sha256": "4eadedce8795759e2ebcf149259b1baeb34bc2f6169edeabf9e2a8d13f0db175",
+      "bytes": 5553
+    },
+    "actual_incoming": {
+      "path": "work/nonic-mixed-incoming-27.json",
+      "sha256": "98efaeb256b866818606ec29f23d3fc6a50ab3c95e1a5ad45e5ab2a8c6a2b634",
+      "bytes": 4437
+    }
+  },
+  "accepted_mapping_pointer": {
+    "path": "work/nonic-mixed-chi27-result.md",
+    "section": "Physical calculation",
+    "use": "Previously accepted star-wall rank and cohomology mapping only; historical numerical conclusions and mixed-orbit closure are not used as restored evidence."
+  },
+  "physical_input_binding": {
+    "B": {
+      "path": "tmp/nonic-mixed-chi27-cross-block.bin",
+      "sha256": "10534264cbb9a09f7f7b7e5330c3c02dcc96e8d95535dc1c43d0f493cbb750f0",
+      "rows": 15580,
+      "cols": 26975
+    },
+    "X": {
+      "path": "tmp/nonic-mixed-chi27-X.f32",
+      "sha256": "64f5142ef0a4d87b3f0643dbf1881c633efe22c2e12f400c35013c6bdf588aac",
+      "rows": 15580,
+      "cols": 11395
+    },
+    "D": {
+      "path": "tmp/nonic-mixed-chi27-D.bin",
+      "sha256": "e07e70fd74fbb9928bf2799a3f25a31cf7983d8fd0258d0a6a02a9cd63ca2628",
+      "rows": 26975,
+      "cols": 26975
+    },
+    "S": {
+      "path": "tmp/nonic-mixed-chi27-schur.f32",
+      "sha256": "1f79cd62a84223bce5645f85b5c2e60f8328b8eba84ad87019213f1ef0d9e44d",
+      "rows": 11395,
+      "cols": 11395
+    },
+    "column_order_sha256": "cc0627d89c6ec8a163d1ffa3ab1ff78879652b6d65ffa823417805ec4eff3fb4",
+    "column_order_meaning": "First 15580 physical B columns are pivots, followed by 11395 free columns; these are X rows/columns and both S axes.",
+    "layout_reference": {
+      "source": "solve_certificate.kernel_column_order",
+      "source_certificate_sha256": "90179d5e265eeaa232f5e9d7787c755f7d23bfc7b72fabacd2f9c6497d3d18bb",
+      "column_order_sha256": "cc0627d89c6ec8a163d1ffa3ab1ff78879652b6d65ffa823417805ec4eff3fb4",
+      "column_order_bytes": 107900,
+      "pivot_order_sha256": "de99ef72257a1e1ddf594396e86f9ca2be85e2f19f540cc731da097a220a9261",
+      "pivot_order_bytes": 62320,
+      "free_order_sha256": "80076fce69e1e9cc5f3508a44fe557e7b2d42e1f6b6141f6759eccacf10fb35d",
+      "free_order_bytes": 45580,
+      "pivot_meaning": "physical B-column indices corresponding to X rows, in this order",
+      "free_meaning": "physical B-column indices corresponding to X columns and both S axes",
+      "schur_order_evidence": "exact Schur solve-certificate SHA256 binding",
+      "free_order_sorted": true,
+      "rank_factor_order_used_for_layout": false,
+      "later_B_identity_may_use_other_pivots": true
+    },
+    "incoming_basis": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-compatible-27-column-mask.bin",
+      "sha256": "1d2ad09489d857bc9affbffaf10296430a7956522e886af3c455b9af0875f733",
+      "bytes": 170220
+    },
+    "incoming_coefficient": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-star-coefficient.bin",
+      "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961",
+      "bytes": 68910
+    },
+    "raw_artifact_hashes_copied_from_closed_certificates": true,
+    "raw_artifacts_read_or_hashed_for_aggregate": false
+  },
+  "B_evidence": {
+    "source_ref": "B_full_identity",
+    "certified_rank": 15580,
+    "full_row_rank": true,
+    "checked_entries": 420270500,
+    "nonzero_residual_count": 0,
+    "ordered_pivot_minor_determinant_mod_prime": 156
+  },
+  "X_evidence": {
+    "source_ref": "X_physical_identity",
+    "identity": "B[:,column_order[:M]]*X=B[:,column_order[M:]] modulo 251",
+    "checked_entries": 177534100,
+    "nonzero_residual_count": 0,
+    "kernel_basis_identity": "N[column_order,:]=[-X;I_11395]",
+    "kernel_complete_by_full_row_rank_and_free_coordinate_identity": true
+  },
+  "S_evidence": {
+    "physical_source_ref": "S_physical_identity",
+    "minor_report_ref": "S_minor_report",
+    "minor_full_identity_ref": "S_minor_full_identity",
+    "identity": "S=N^T*D*N modulo 251; N[column_order,:]=[-X;I]",
+    "checked_entries": 129846025,
+    "nonzero_residual_count": 0,
+    "physical_D_alternating_verified": true,
+    "physical_D_closure_verified": true,
+    "S_alternating_by_full_identity": true,
+    "dimension": 11395,
+    "selected_minor_size": 11394,
+    "selected_minor_checked_entries": 129823236,
+    "selected_minor_nonzero_residual_count": 0,
+    "selected_order_minor_determinant_mod_prime": 132,
+    "local_permutation_sign": {
+      "row": 1,
+      "column": 1
+    },
+    "rank_lower_bound": 11394,
+    "rank_upper_bound": 11394,
+    "certified_exact_rank": 11394,
+    "rank_upper_bound_reason": "An alternating matrix of odd dimension 11395 over F_251 has even rank at most 11394.",
+    "exact_rank_uses_physical_provenance_and_alternation_not_minor_alone": true
+  },
+  "wall": {
+    "dimension": 42555,
+    "rank_identity": "rank(A27)=2*rank(B27)+rank(N^T*D*N)",
+    "rank_composition": "2*15580+11394=42554",
+    "certified_exact_rank": 42554,
+    "raw_nullity": 1,
+    "physical_wall_rank_restored": true
+  },
+  "incoming": {
+    "source_ref": "actual_incoming",
+    "status": "exact_actual_incoming_rank_certified",
+    "rank": 1,
+    "incoming_dimension": 1,
+    "minor_determinant_mod_prime": 28,
+    "actual_C0": true,
+    "matrix_identity": "V[:,j] is C0 wedge e_incoming_support_mask[j] in the supplied basis",
+    "kernel_inclusion_proof_pointer": {
+      "path": "work/nonic-mixed-incoming-27.json",
+      "json_pointer": "/kernel_identity"
+    },
+    "kernel_inclusion": {
+      "identity": "C0 wedge V = C0 wedge C0 wedge Lambda^2 = 0",
+      "justification": "C0 has odd degree nine and 2 is invertible in F_251",
+      "verification": "structural exterior-algebra identity; no wall or kernel product executed"
+    },
+    "certificate_unchanged": true,
+    "proof_recomputed": false
+  },
+  "cohomology": {
+    "degree": 11,
+    "character": 27,
+    "field": "F_251",
+    "dimension": 0,
+    "dimension_identity": "dim H11_27 = raw_nullity - actual_incoming_rank = 1-1 = 0",
+    "actual_C0_statement": true
+  },
+  "remaining_gate": {
+    "physical_K27_one_column_residual": "pending consumer gate; stored physical kernel not accepted by this aggregate",
+    "mixed_OO_b0": "on hold pending old 201 partner restoration",
+    "mixed_11_b0": "on hold pending old 001 partner restoration",
+    "mixed_coupling": "not restored or authorized by this record"
+  },
+  "stored_physical_K27_accepted": false,
+  "mixed_orbit_restored": false,
+  "ledger_release_authorized": false,
+  "ledger_changed": false,
+  "numerical_jobs_launched_for_aggregate": false,
+  "rank_recomputed_for_aggregate": false,
+  "incoming_recomputed_for_aggregate": false,
+  "historical_files_changed": false
+}

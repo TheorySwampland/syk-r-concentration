@@ -1,0 +1,43 @@
+{
+  "status": "literal_preparation_completed",
+  "command": [
+    "/Users/Reiko/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-star-prepare.py",
+    "--type",
+    "050",
+    "--coordinate",
+    "1",
+    "--prime",
+    "251",
+    "--seed",
+    "202610200351211251",
+    "--output-prefix",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050"
+  ],
+  "preflight_free_bytes": 65577582592,
+  "required_free_bytes": 24846511688,
+  "source": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-star-prepare.py",
+    "sha256": "2519cad7ad4fb82ab46abe8dd525ae0de65a4fb74631eece8fd3087fc589ca07",
+    "bytes": 22360
+  },
+  "supervisor": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-wall-stream.py",
+    "sha256": "23d25b36994aa491286489ef4816e36b5969127443e2437d2f861217147d09a9",
+    "bytes": 13871
+  },
+  "execution": {
+    "returncode": 0,
+    "stdout": "{\n  \"status\": \"literal coefficient and selected source bases preserved; no matrix or rank computed\",\n  \"manifest\": {\n    \"path\": \"/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-manifest.json\",\n    \"sha256\": \"2ed9fb4190d52c3f24a50d27396cd73f1f1c9a9015ef0ee390d1479f616bfb06\",\n    \"bytes\": 7752\n  },\n  \"type\": \"050\",\n  \"star_coordinate\": 1,\n  \"row_count\": 14220,\n  \"column_count\": 27365,\n  \"coefficient_space_dimension\": 23320,\n  \"nonzero_coefficient_count\": 23223,\n  \"elapsed_seconds\": 0.35407195799052715\n}\n",
+    "stderr": "",
+    "stop_reason": null,
+    "elapsed_seconds": 0.42095608299132437,
+    "observed_peak_rss_bytes": 48398336,
+    "rss_sample_count": 7,
+    "rss_sampling_seconds": 0.05,
+    "process_limit_seconds": 300,
+    "process_peak_budget_bytes": 8589934592,
+    "rss_budget_is_sampled_and_may_briefly_overshoot": true
+  },
+  "scope": "only fixed undecic type050 literal input preparation; no matrix or rank claim"
+}

@@ -1,0 +1,87 @@
+{
+  "status": "star_x_identity_verified",
+  "name": "nonic-star-provenance-27",
+  "stage": "x",
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-star-provenance-27-manifest.json",
+    "bytes": 410778,
+    "sha256": "ae61902351063b0648695cb55f2ac3dc4f3fc8c12f8de81f3634dc8d13ea9e19"
+  },
+  "native_result": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-star-provenance-27-x.json",
+    "bytes": 4549,
+    "sha256": "00f9a2a3e35858e74f4e9362a77d67f3588856bf6f368fdaec7cfc94e1b37d1f"
+  },
+  "execution": {
+    "wall_seconds": 6.221647625032347,
+    "sampled_peak_resident_bytes": 896385024,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-star-provenance-27-x.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-star-provenance-27-x.stderr",
+      "bytes": 70,
+      "sha256": "30d30096ca3af0322ef2550f6fd7297d9ecda5d93224c18e19e7995d7ade1fe8"
+    }
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-star-provenance-a9f659cd9a9ab71476069c20",
+    "--stage",
+    "x",
+    "--rows",
+    "15580",
+    "--cols",
+    "26975",
+    "--prime",
+    "251",
+    "--column-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-star-provenance-27-column-order.u32",
+    "--column-order-sha256",
+    "cc0627d89c6ec8a163d1ffa3ab1ff78879652b6d65ffa823417805ec4eff3fb4",
+    "--x-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-chi27-X.f32",
+    "--x-sha256",
+    "64f5142ef0a4d87b3f0643dbf1881c633efe22c2e12f400c35013c6bdf588aac",
+    "--row-panel",
+    "256",
+    "--column-tile",
+    "1024",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-star-provenance-27-x-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-star-provenance-27-x.json",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-chi27-cross-block.bin",
+    "--input-sha256",
+    "10534264cbb9a09f7f7b7e5330c3c02dcc96e8d95535dc1c43d0f493cbb750f0"
+  ],
+  "predecessor_X": null,
+  "independent_B_identity": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-retained-star-27-residual.json",
+    "bytes": 3788,
+    "sha256": "6df237d9e64e6643e72a6efe545e70d7ed9c07998f82f57e2c1163b72c9a5cc6"
+  },
+  "layout": {
+    "source": "solve_certificate.kernel_column_order",
+    "source_certificate_sha256": "90179d5e265eeaa232f5e9d7787c755f7d23bfc7b72fabacd2f9c6497d3d18bb",
+    "column_order_sha256": "cc0627d89c6ec8a163d1ffa3ab1ff78879652b6d65ffa823417805ec4eff3fb4",
+    "column_order_bytes": 107900,
+    "pivot_order_sha256": "de99ef72257a1e1ddf594396e86f9ca2be85e2f19f540cc731da097a220a9261",
+    "pivot_order_bytes": 62320,
+    "free_order_sha256": "80076fce69e1e9cc5f3508a44fe557e7b2d42e1f6b6141f6759eccacf10fb35d",
+    "free_order_bytes": 45580,
+    "pivot_meaning": "physical B-column indices corresponding to X rows, in this order",
+    "free_meaning": "physical B-column indices corresponding to X columns and both S axes",
+    "schur_order_evidence": "exact Schur solve-certificate SHA256 binding",
+    "free_order_sorted": true,
+    "rank_factor_order_used_for_layout": false,
+    "later_B_identity_may_use_other_pivots": true
+  },
+  "nonzero_residual_count": 0,
+  "checked_entries": 177534100,
+  "rank_recomputed": false,
+  "ledger_changed": false,
+  "scope": "Exact X and Schur provenance only; no rank, kernel, incoming, coupling or orbit restoration."
+}
