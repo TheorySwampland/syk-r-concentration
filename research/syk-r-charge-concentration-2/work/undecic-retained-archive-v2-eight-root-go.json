@@ -1,0 +1,171 @@
+{
+  "action": "retire_verified_original_set",
+  "adapter_source": {
+    "bytes": 38295,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2.py",
+    "sha256": "90a2f34c9566837649f8aeb0513c9f37b9d58a7615fed6643ad705bea7e9bc34"
+  },
+  "authorization": "PERMANENT_UNLINK_EXACT_VERIFIED_RAW_SET",
+  "authorizer": "root",
+  "execution_prerequisite": [
+    "undecic type230 numerical chain is terminal",
+    "no active numerical job or original-artifact writer/consumer",
+    "root read and accepted all eight verified-copy result records and exact-set candidate; current compressed objects must still pass native preflight"
+  ],
+  "member": [
+    {
+      "admission": {
+        "bytes": 10951,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-050-admission.json",
+        "sha256": "852606754beb23ddf7032c80704ecad3a5a926bfd7a50c1b924bac835a1e9609"
+      },
+      "artifact": "050-B-factor",
+      "copy_receipt": {
+        "bytes": 5854,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-050-b-factor-01.verified.json",
+        "sha256": "3d7afe0596463284b4ba2944360d645968a2462abf37a7ddc6ec0b8a1ea17e05"
+      },
+      "original": {
+        "bytes": 1556521200,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-B-factor.f32",
+        "sha256": "5a019ff6579bdde15c3967ec82ec66d467200f69b488c511f5ae46cf353bb8b9"
+      }
+    },
+    {
+      "admission": {
+        "bytes": 10951,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-050-admission.json",
+        "sha256": "852606754beb23ddf7032c80704ecad3a5a926bfd7a50c1b924bac835a1e9609"
+      },
+      "artifact": "050-X",
+      "copy_receipt": {
+        "bytes": 5790,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-050-x-01.verified.json",
+        "sha256": "660fcdf4cb31a9ec8f3187e37dedd3d2805441f3626827a111aae02dd789528e"
+      },
+      "original": {
+        "bytes": 747687600,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-X.f32",
+        "sha256": "89979602de6fd9746d480aeac65b8cd706fc0e9f05e5ac9c5b63c76ec2255518"
+      }
+    },
+    {
+      "admission": {
+        "bytes": 10951,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-050-admission.json",
+        "sha256": "852606754beb23ddf7032c80704ecad3a5a926bfd7a50c1b924bac835a1e9609"
+      },
+      "artifact": "050-S",
+      "copy_receipt": {
+        "bytes": 5806,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-050-s-01.verified.json",
+        "sha256": "3cc148e95f8378cd6b6d0a442695ab814f6075eab67f27c76e706def6d666f6f"
+      },
+      "original": {
+        "bytes": 691164100,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-S.f32",
+        "sha256": "f38e5b9c38e7813c92c40eb3a8490463e7eac6461bb42a32243208fd5e93561c"
+      }
+    },
+    {
+      "admission": {
+        "bytes": 10951,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-050-admission.json",
+        "sha256": "852606754beb23ddf7032c80704ecad3a5a926bfd7a50c1b924bac835a1e9609"
+      },
+      "artifact": "050-S-factor",
+      "copy_receipt": {
+        "bytes": 5862,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-050-s-factor-01.verified.json",
+        "sha256": "56a66543725ff14eb3b354374de26be604903aaa0d864affd3e241233ea5f4f6"
+      },
+      "original": {
+        "bytes": 691164100,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-050-S-capture.factor.f32",
+        "sha256": "3f305a17abbfd11a319f28a022f879378ef6038362e6113144c641585367f6be"
+      }
+    },
+    {
+      "admission": {
+        "bytes": 10944,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-221-admission.json",
+        "sha256": "63c9f0289845d6436667de38d79a23eb1d6dcf476d75018956d8340ea87a83f1"
+      },
+      "artifact": "221-B-factor",
+      "copy_receipt": {
+        "bytes": 5855,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-221-b-factor-01.verified.json",
+        "sha256": "689ee5d70e3290f13eb6d73b0e540caca7761981bf466b07bb332d07321eeba4"
+      },
+      "original": {
+        "bytes": 2064269124,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-B-factor.f32",
+        "sha256": "7154288e2085682814b240ac05fcd8e5ba954310cc61e5cc6755984d499fc817"
+      }
+    },
+    {
+      "admission": {
+        "bytes": 10944,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-221-admission.json",
+        "sha256": "63c9f0289845d6436667de38d79a23eb1d6dcf476d75018956d8340ea87a83f1"
+      },
+      "artifact": "221-X",
+      "copy_receipt": {
+        "bytes": 5798,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-221-x-01.verified.json",
+        "sha256": "bdb125f888eb2f1154eddbf2bf41bf8c1e31eaf61a91e4198a03637a9c6277bf"
+      },
+      "original": {
+        "bytes": 1011007008,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-X.f32",
+        "sha256": "7c31bd40cc583549f60c7774b6a0d7e18bd86d0020a33843c0b8378f0a391f9f"
+      }
+    },
+    {
+      "admission": {
+        "bytes": 10944,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-221-admission.json",
+        "sha256": "63c9f0289845d6436667de38d79a23eb1d6dcf476d75018956d8340ea87a83f1"
+      },
+      "artifact": "221-S",
+      "copy_receipt": {
+        "bytes": 5806,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-221-s-01.verified.json",
+        "sha256": "ff07d9639dd4e5e767cd74362e6b0fdc3d7547a1b285b9dfb6024da59ced2f7c"
+      },
+      "original": {
+        "bytes": 970447104,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-S.f32",
+        "sha256": "49e099b3a19357ea2d1ea7b116f5bcc84f74d526d6467e334a4cfbbf55c7c04d"
+      }
+    },
+    {
+      "admission": {
+        "bytes": 10944,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-221-admission.json",
+        "sha256": "63c9f0289845d6436667de38d79a23eb1d6dcf476d75018956d8340ea87a83f1"
+      },
+      "artifact": "221-S-factor",
+      "copy_receipt": {
+        "bytes": 5863,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-221-s-factor-01.verified.json",
+        "sha256": "d8a7f4c0a9e4544d593269ea9a445e8c9cda0be1aca97db18d6e2153bcf561b6"
+      },
+      "original": {
+        "bytes": 970447104,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-S-capture.factor.f32",
+        "sha256": "a10cf32a889ea85716c29d328d955f0f49d9f5d922ec688b3b7d1434453d07a8"
+      }
+    }
+  ],
+  "operation_id": "retire-050-221-eight-01",
+  "preserve": "all compressed objects, pending aliases, accepted metadata, source/build evidence and operation receipts",
+  "purpose": "replace eight regenerable raw array copies by independently verified lossless archives while retaining exact logical-path restoration",
+  "reviewed_candidate": {
+    "bytes": 23535,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-eight-retirement-candidate.json",
+    "sha256": "f268f729484edd1401e9ac32775eecdb83ad732cd1971563422d5fc709fa7ace"
+  },
+  "schema_version": 2,
+  "verify_compressed_sha256_before_unlink": true
+}

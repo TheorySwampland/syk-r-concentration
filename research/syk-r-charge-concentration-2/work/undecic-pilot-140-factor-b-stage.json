@@ -1,0 +1,102 @@
+{
+  "status": "completed",
+  "stage": "factor-b",
+  "case": {
+    "label": "140",
+    "type": [
+      1,
+      4,
+      0
+    ],
+    "rows": 17314,
+    "cols": 33221,
+    "free_size": 15907,
+    "source_dimension": 50535,
+    "source_old_character": [
+      4680,
+      1
+    ],
+    "prime": 251,
+    "star_coordinate": 1,
+    "incoming_dimension": 1,
+    "incoming_coordinate": [
+      0
+    ],
+    "seed": 202610200351211251,
+    "coefficient_binary_sha256": "fb60c73694d36b7e4c0ce5dc2f006f72ce14844e87037bd70223ebc10d37e3f9",
+    "coefficient_json_sha256": "4725b0f551f7319f6ba0bc37acc74d9915d132dd0317188bb4a22c355832a93a",
+    "origin_manifest_sha256": "2ed9fb4190d52c3f24a50d27396cd73f1f1c9a9015ef0ee390d1479f616bfb06"
+  },
+  "build_receipt": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-140-build-v2.json",
+    "sha256": "603dd26f4254807bb3f4b92efec15854c2dfeea0510f409258c4d20df1056097",
+    "byte_count": 667260
+  },
+  "launch": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-140-factor-b-launch.json",
+    "sha256": "5276dc29ac9ab7cb27f0a311dee227f0c8a8ad67b4778b52b805f750409ac7e9",
+    "byte_count": 3853
+  },
+  "command": [
+    "/Users/Reiko/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-wall-safe-rank-engine.py",
+    "--rows",
+    "17314",
+    "--cols",
+    "33221",
+    "--prime",
+    "251",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-140-B.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-140-B-rank.json",
+    "--factor-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-140-B-factor.f32",
+    "--seed",
+    "202610200351211251",
+    "--source-sha256",
+    "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+    "--coefficient-sha256",
+    "fb60c73694d36b7e4c0ce5dc2f006f72ce14844e87037bd70223ebc10d37e3f9",
+    "--row-basis-sha256",
+    "3d8b32924313f7109895a39c730c35b2a291ead16827ab3482837f6f7760addf",
+    "--column-basis-sha256",
+    "61e881f68437c13c4327b871cca302d7ca05a98e66e2d716cc84bcbacbe40e23"
+  ],
+  "execution": {
+    "wall_seconds": 24.611918916983996,
+    "sampled_peak_resident_bytes": 29163520,
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-140-factor-b-stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-140-factor-b-stderr",
+      "bytes": 55,
+      "sha256": "33a5e94837f4d1a4ea0929aa57b2f91f322b41adcb56ac068b406d8b56a26922"
+    }
+  },
+  "failure": null,
+  "accepted": true,
+  "retained_artifact": {
+    "native_result": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-140-B-rank.json",
+      "sha256": "667b71850f3a700c5a0e5c66398fcdcadce4a7086022ac68f20ef0b3e27dc1f9",
+      "byte_count": 1364230
+    },
+    "stdout": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-140-factor-b-stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_count": 0
+    },
+    "stderr": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-140-factor-b-stderr",
+      "sha256": "33a5e94837f4d1a4ea0929aa57b2f91f322b41adcb56ac068b406d8b56a26922",
+      "byte_count": 55
+    }
+  },
+  "no_retry": true,
+  "candidate_rank": 17314,
+  "exact_rank_certified": false
+}

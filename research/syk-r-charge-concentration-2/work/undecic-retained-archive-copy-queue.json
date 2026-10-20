@@ -1,0 +1,197 @@
+{
+  "schema": "undecic-explicit-copy-queue-v1",
+  "status": "root_authorized_copy_only_after_140_terminal",
+  "supervisor": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive.py",
+    "bytes": 33855,
+    "sha256": "07bc8d450baa649fba317aac8dc7f650daf90b39a6774e6d9ba0b16af7708716"
+  },
+  "first_copy_verified_receipt": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-050-b-factor-01.verified.json",
+    "sha256": "3d7afe0596463284b4ba2944360d645968a2462abf37a7ddc6ec0b8a1ea17e05"
+  },
+  "launch_role": "parent sole heavy launcher; unit idle between operations",
+  "order": [
+    {
+      "artifact": "050-X",
+      "operation_id": "copyonly-050-x-01",
+      "argv": [
+        "uv",
+        "run",
+        "--no-project",
+        "python",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive.py",
+        "copy",
+        "--artifact",
+        "050-X",
+        "--operation-id",
+        "copyonly-050-x-01",
+        "--expect-source-sha256",
+        "07bc8d450baa649fba317aac8dc7f650daf90b39a6774e6d9ba0b16af7708716",
+        "--assert-unit-idle"
+      ],
+      "expected_raw_bytes": 747687600,
+      "expected_raw_sha256": "89979602de6fd9746d480aeac65b8cd706fc0e9f05e5ac9c5b63c76ec2255518",
+      "output_quota_bytes": 814796464,
+      "minimum_physical_free_bytes": 17995714224,
+      "expected_verified_receipt": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-050-x-01.verified.json"
+    },
+    {
+      "artifact": "050-S",
+      "operation_id": "copyonly-050-s-01",
+      "argv": [
+        "uv",
+        "run",
+        "--no-project",
+        "python",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive.py",
+        "copy",
+        "--artifact",
+        "050-S",
+        "--operation-id",
+        "copyonly-050-s-01",
+        "--expect-source-sha256",
+        "07bc8d450baa649fba317aac8dc7f650daf90b39a6774e6d9ba0b16af7708716",
+        "--assert-unit-idle"
+      ],
+      "expected_raw_bytes": 691164100,
+      "expected_raw_sha256": "f38e5b9c38e7813c92c40eb3a8490463e7eac6461bb42a32243208fd5e93561c",
+      "output_quota_bytes": 758272964,
+      "minimum_physical_free_bytes": 17939190724,
+      "expected_verified_receipt": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-050-s-01.verified.json"
+    },
+    {
+      "artifact": "050-S-factor",
+      "operation_id": "copyonly-050-s-factor-01",
+      "argv": [
+        "uv",
+        "run",
+        "--no-project",
+        "python",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive.py",
+        "copy",
+        "--artifact",
+        "050-S-factor",
+        "--operation-id",
+        "copyonly-050-s-factor-01",
+        "--expect-source-sha256",
+        "07bc8d450baa649fba317aac8dc7f650daf90b39a6774e6d9ba0b16af7708716",
+        "--assert-unit-idle"
+      ],
+      "expected_raw_bytes": 691164100,
+      "expected_raw_sha256": "3f305a17abbfd11a319f28a022f879378ef6038362e6113144c641585367f6be",
+      "output_quota_bytes": 758272964,
+      "minimum_physical_free_bytes": 17939190724,
+      "expected_verified_receipt": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-050-s-factor-01.verified.json"
+    },
+    {
+      "artifact": "221-B-factor",
+      "operation_id": "copyonly-221-b-factor-01",
+      "argv": [
+        "uv",
+        "run",
+        "--no-project",
+        "python",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive.py",
+        "copy",
+        "--artifact",
+        "221-B-factor",
+        "--operation-id",
+        "copyonly-221-b-factor-01",
+        "--expect-source-sha256",
+        "07bc8d450baa649fba317aac8dc7f650daf90b39a6774e6d9ba0b16af7708716",
+        "--assert-unit-idle"
+      ],
+      "expected_raw_bytes": 2064269124,
+      "expected_raw_sha256": "7154288e2085682814b240ac05fcd8e5ba954310cc61e5cc6755984d499fc817",
+      "output_quota_bytes": 2131377988,
+      "minimum_physical_free_bytes": 19312295748,
+      "expected_verified_receipt": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-221-b-factor-01.verified.json"
+    },
+    {
+      "artifact": "221-X",
+      "operation_id": "copyonly-221-x-01",
+      "argv": [
+        "uv",
+        "run",
+        "--no-project",
+        "python",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive.py",
+        "copy",
+        "--artifact",
+        "221-X",
+        "--operation-id",
+        "copyonly-221-x-01",
+        "--expect-source-sha256",
+        "07bc8d450baa649fba317aac8dc7f650daf90b39a6774e6d9ba0b16af7708716",
+        "--assert-unit-idle"
+      ],
+      "expected_raw_bytes": 1011007008,
+      "expected_raw_sha256": "7c31bd40cc583549f60c7774b6a0d7e18bd86d0020a33843c0b8378f0a391f9f",
+      "output_quota_bytes": 1078115872,
+      "minimum_physical_free_bytes": 18259033632,
+      "expected_verified_receipt": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-221-x-01.verified.json"
+    },
+    {
+      "artifact": "221-S",
+      "operation_id": "copyonly-221-s-01",
+      "argv": [
+        "uv",
+        "run",
+        "--no-project",
+        "python",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive.py",
+        "copy",
+        "--artifact",
+        "221-S",
+        "--operation-id",
+        "copyonly-221-s-01",
+        "--expect-source-sha256",
+        "07bc8d450baa649fba317aac8dc7f650daf90b39a6774e6d9ba0b16af7708716",
+        "--assert-unit-idle"
+      ],
+      "expected_raw_bytes": 970447104,
+      "expected_raw_sha256": "49e099b3a19357ea2d1ea7b116f5bcc84f74d526d6467e334a4cfbbf55c7c04d",
+      "output_quota_bytes": 1037555968,
+      "minimum_physical_free_bytes": 18218473728,
+      "expected_verified_receipt": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-221-s-01.verified.json"
+    },
+    {
+      "artifact": "221-S-factor",
+      "operation_id": "copyonly-221-s-factor-01",
+      "argv": [
+        "uv",
+        "run",
+        "--no-project",
+        "python",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive.py",
+        "copy",
+        "--artifact",
+        "221-S-factor",
+        "--operation-id",
+        "copyonly-221-s-factor-01",
+        "--expect-source-sha256",
+        "07bc8d450baa649fba317aac8dc7f650daf90b39a6774e6d9ba0b16af7708716",
+        "--assert-unit-idle"
+      ],
+      "expected_raw_bytes": 970447104,
+      "expected_raw_sha256": "a10cf32a889ea85716c29d328d955f0f49d9f5d922ec688b3b7d1434453d07a8",
+      "output_quota_bytes": 1037555968,
+      "minimum_physical_free_bytes": 18218473728,
+      "expected_verified_receipt": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-221-s-factor-01.verified.json"
+    }
+  ],
+  "operation_count": 7,
+  "stop_on_first_failure": true,
+  "automatic_retry": false,
+  "originals_must_remain": true,
+  "raw_retirement_authorized": false,
+  "other_copy_authorized": false,
+  "remaining_nine_numerical_authorized": false,
+  "per_operation_limits": {
+    "whole_stage_seconds": 300,
+    "aggregate_resident_bytes": 8589934592,
+    "physical_free_reserve_bytes": 17179869184,
+    "receipt_reserve_bytes": 1048576
+  }
+}

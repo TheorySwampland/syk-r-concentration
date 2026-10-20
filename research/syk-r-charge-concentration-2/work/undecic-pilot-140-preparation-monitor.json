@@ -1,0 +1,22 @@
+{
+  "status": "preparation_completed",
+  "returncode": 0,
+  "failure": null,
+  "observed_utc": "2026-10-20T11:19:24.118568+00:00",
+  "command": [
+    "/Users/Reiko/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-140-prepare.py",
+    "--output-prefix",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-140"
+  ],
+  "initial_free_disk_bytes": 44515659776,
+  "initial_required_free_disk_bytes": 28461766604,
+  "time_limit_seconds": 300,
+  "resident_byte_cap": 8589934592,
+  "sampled_peak_resident_bytes": 41697280,
+  "wall_seconds": 0.43282975000329316,
+  "stdout": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-140-preparation-run.json",
+  "stderr": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-140-preparation.stderr",
+  "preparation_source_sha256": "d54e7094fb107ecc4046a451e4d437235e512a3d43c1c0503cea8de11b648193",
+  "preparation_source_spawns_no_children": true
+}
