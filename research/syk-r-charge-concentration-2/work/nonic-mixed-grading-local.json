@@ -1,0 +1,75 @@
+{
+  "retained_group_rank": 5,
+  "free_coordinate_count": 17,
+  "method": "integer capacitated matching on exact local degree support",
+  "case": [
+    {
+      "representative": [
+        0,
+        0
+      ],
+      "character_orbit_size": 1,
+      "source_dimension": 2540925,
+      "degree_nodes": [
+        50,
+        50
+      ],
+      "support_edges": 417,
+      "weighted_matching": 2540925,
+      "forced_kernel": 0,
+      "cut_source": [],
+      "cut_target": []
+    },
+    {
+      "representative": [
+        0,
+        1
+      ],
+      "character_orbit_size": 1,
+      "source_dimension": 2536578,
+      "degree_nodes": [
+        44,
+        44
+      ],
+      "support_edges": 410,
+      "weighted_matching": 2536578,
+      "forced_kernel": 0,
+      "cut_source": [],
+      "cut_target": []
+    },
+    {
+      "representative": [
+        0,
+        2
+      ],
+      "character_orbit_size": 12,
+      "source_dimension": 2609442,
+      "degree_nodes": [
+        57,
+        57
+      ],
+      "support_edges": 531,
+      "weighted_matching": 2609442,
+      "forced_kernel": 0,
+      "cut_source": [],
+      "cut_target": []
+    },
+    {
+      "representative": [
+        2,
+        2
+      ],
+      "character_orbit_size": 18,
+      "source_dimension": 2682306,
+      "degree_nodes": [
+        70,
+        70
+      ],
+      "support_edges": 686,
+      "weighted_matching": 2682306,
+      "forced_kernel": 0,
+      "cut_source": [],
+      "cut_target": []
+    }
+  ]
+}

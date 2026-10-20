@@ -2,7 +2,7 @@
 
 Updated 2026-10-20. The exact [Physics Atlas #39 proposition](../input/39-syk-r-charge-concentration.md) is **neither proved nor refuted**. The universal quantifiers over odd $q\ge3$, all $N\ge q$, and the full complex coefficient spaces remain the objective.
 
-This unit has read [ENTRY.md](../ENTRY.md) in full and integrated the specified prior research. The coefficient-action theorem reconstructs exterior corrections in every star parity and gives a sufficient raw wall-kernel target of $919$ for the first uncovered nonic case, $N=32$. Two proposed nonic symmetry constructions are now excluded: the continuous $T^9$ family forces at least $29208$ genuine classes, and even one independent full Fano sign factor forces at least $239782$. Exact finite-field calculations certify several large physical character blocks, but the other blocks expose a universal obstruction to that family. A separate ordered-color matching theorem gives actual exterior minors with shared coefficients; its present examples do not reach a new RC parameter. New five-cubic results also prove injection on a $6006350$-dimensional canonical subspace at the eleven-form wall. Complete proofs, exact calculations, and remaining gaps are linked below. These are exploratory results awaiting review; no review of the whole dependency chain is claimed.
+This unit has read [ENTRY.md](../ENTRY.md) in full and integrated the specified prior research. The coefficient-action theorem reconstructs exterior corrections in every star parity and gives a sufficient raw wall-kernel target of $919$ for the first uncovered nonic case, $N=32$. Several proposed symmetry constructions are excluded, including every rank-eleven paired-coordinate grading and any family preserving one independent full Fano sign factor. A new coupled rank-ten family removes these obstructions. Its first two actual second-order certificates have ranks $442$ and $1064$, proving vanishing for fifteen more character blocks; the full wall bound remains unresolved. Separate matching and five-cubic results supply actual minors and canonical-subspace injections. Complete proofs, exact calculations, and remaining gaps are linked below. These are exploratory results awaiting review; no review of the whole dependency chain is claimed.
 
 ## Inherited boundary
 
@@ -154,6 +154,46 @@ The stopped [physical rank ledger](../work/nonic-finite-wall-certificate.md) ret
 
 Normalizer transport and intersection of nonempty rank opens give a raw-kernel upper bound $181084$ on the twelve completed type orbits, covering 1472 characters. This is only a partial bound, and it does not assert that the stored tuple attains every transported rank. The universal obstruction made further block calculations unnecessary; no full-wall upper bound or new RC coverage is claimed.
 
+## Paired-coordinate obstruction
+
+The proposed replacement by fifteen equal-charge coordinate pairs and one neutral coordinate also fails whenever the pair labels have binary rank eleven. The [pair-code theorem](../work/nonic-pair-code-obstruction.md) proves, for every invariant nine-form in every such grading,
+
+\[
+\dim\ker C_{11}\ge1145,\qquad h_C^{11}\ge680.
+\]
+
+The proof covers all dimension-four relation codes, without a code scan or multiplication matrix. A short representation of the sum of the generator columns produces a decomposable common annihilator. The only two repetition patterns escaping the resulting dimension bound have independent-pair sectors whose residual alternating pairings force respectively $58784$ and $4320$ genuine classes. Elementary character parity alone would miss this obstruction.
+
+For rank-ten pair labels, the same argument excludes relation codes with fifteen distinct nonzero generator columns, forcing raw kernel at least $10626$. Rank-ten codes with repeated or zero generator columns are outside that extension.
+
+## Coupled finite grading
+
+The [new rank-ten construction](../work/nonic-mixed-grading-route.md) retains the original coordinate charges but quotients their character group by $v=(1,1,0,0,1)$, encoded as $1033$. Its full invariant coefficient space is
+
+\[
+C=\alpha_0+\gamma_{1033},
+\]
+
+where the subscripts are old characters. The two summands have dimensions $11485$ and $8568$. The new terms couple old character blocks in pairs, and no independent full Fano sign factor survives, even after changing the basis of sign generators.
+
+The $1024$ quotient characters form eighteen orbits under an explicit coordinate normalizer subgroup. Incoming injection and zero common annihilator are inherited. The strengthened support test records degrees in all five original coordinate regions and has zero weighted Hall deficit in every orbit. Ordinary parity forces only fourteen genuine classes. These tests remove known obstructions; they do not establish physical ranks.
+
+Three orbits, covering $334$ characters, already have generic $H^{11}=0$ by intersecting the old rank opens at $\gamma=0$. The [actual coupling construction](../work/nonic-mixed-coupling-route.md) also gives an explicit allowed perturbation injective on a selected $68887$-dimensional physical subspace, using local pairings of dimensions $4$, $9$, and $16$ and invariant Lefschetz maps. This does not yet imply injection on the old coefficient-dependent cohomology.
+
+One concrete reduction uses old characters $64$ and $1097$. At the stored coefficient, their wall matrices $A_0,B_0$ have respectively a $452$-dimensional kernel and full rank. If $K$ is a basis of $\ker A_0$ and $G$ is the actual cross block of one new coefficient, the second-order matrix is
+
+\[
+H_2=K^{\mathsf T}G B_0^{-1}G^{\mathsf T}K.
+\]
+
+The [completed physical certificate](../work/nonic-mixed-second-order-result.md) gives $\operatorname{rank}H_2=442$ over $\mathbb F_{251}$, with ordered minor determinant $202$. It also checks that the ten literal incoming vectors are independent and lie in its kernel. The leading $t^2$ Schur term of the physical pencil $\alpha_0+t\gamma_{1033}$ therefore proves wall rank at least $78320$ in dimension $78330$, so the merged orbit has generic $H^{11}=0$. Transporting the whole coefficient pencil gives this result for all six characters of type $(00,b=1)$.
+
+Both old blocks and the new cross block use one literal base coefficient and compatible saved bases. Independently transported generic rank certificates would not justify reusing their numerical factors. The kernel recovery, partner factorization, sparse cross construction, and second-order calculation took respectively $7.38$, $16.94$, $0.72$, and $2.96$ seconds. This finite certificate controls one orbit; it does not establish the full-wall target.
+
+The [second physical certificate](../work/nonic-mixed-second-order-020-result.md) uses old characters $320$ and $1353$ with the same base coefficient and the same perturbation. Completing the previously missing old $020$ Schur calculation gives rank $39372$ in dimension $40440$, hence a $1068$-dimensional old kernel. Its second-order form has rank $1064$, with ordered minor determinant $93$ modulo $251$. The four incoming vectors are independent and annihilated by the form. This proves merged rank at least $80820$ in dimension $80824$, and generic $H^{11}=0$ for all nine characters of $(00,b=2)$. Five of eighteen orbits, covering $349$ characters, are now solved.
+
+The [two-kernel continuation](../work/nonic-mixed-coupling-higher-order.md) handles pairs in which both old blocks are singular. It first measures $T=K_A^{\mathsf T}GK_D$, then restricts two second-order alternating forms to $\ker T^{\mathsf T}$ and $\ker T$. Compatible solves with the retained old rank minors suffice; no new factorization of a full complement is required. The note also removes the entire moving incoming image by a fixed principal deletion and gives the exact correction needed at third and later orders. A [finite-order bound](../work/nonic-mixed-coupling-finite-order.md) proves termination for each linear pencil, while an explicit delayed-lift example rules out a general low-order bound depending only on the old nullity.
+
 ## Ordered coefficient matching
 
 The [ordered matching theorem](../work/colored-matching-route.md) gives a separate upper-bound mechanism. For a sum of symmetric or alternating matrices whose individual coefficient supports are matchings, process whole colors in an arbitrary order, removing every currently available pair. The principal minor on all removed vertices is a nonzero polynomial in the actual shared coefficients.
@@ -164,9 +204,15 @@ For exterior multiplication on $n=2p+q$ variables, one $q$-subset color pairs ea
 
 At the genuine nonic target $(9,11,31)$, processing three disjoint colors leaves exactly $465$ permanently isolated vertices, indexed by the incoming degree-two monomials. Every remaining core vertex has a disjoint core partner. A continuation leaving at most $454$ additional vertices would meet the raw target $919$. No such continuation is known. General random-edge matching results do not justify the needed random-color estimate; the [probability assessment](../work/color-order-probability.md) records the dependency obstruction.
 
-The [second-order extension](../work/second-order-colored-matching.md) retains the exact quadratic Schur term $c_Jc_K/c_I$ after the first color. It proves two explicit three-color patterns with additional isolated matchings, including pairs of intersecting source subsets. Exterior signs determine whether coincident paths cancel or reinforce. Scales $1,s,s^2$, followed by new colors at exponents $4-2^{-i}$, permit ordinary matching to continue after this extra step. A cubic example improves the specified order's rank from $142$ to $154$; another ordinary order already attains $154$, so no improvement over the best ordinary order is established.
+The [second-order extension](../work/second-order-colored-matching.md) retains the exact quadratic Schur term $c_Jc_K/c_I$ after the first color. It proves two explicit three-color patterns with additional isolated matchings, including pairs of intersecting source subsets. Exterior signs determine whether coincident paths cancel or reinforce. Scales $1,s,s^2$, followed by new colors at exponents $4-2^{-i}$, permit ordinary matching to continue after this extra step.
 
-The same note calculates all quadratic collisions for a family replacing one coordinate of a fixed $q$-volume. If the replacement vectors span $r>0$ dimensions in a $2p$-dimensional complementary space, its exact rank is $2\binom{2p}{p}-2\binom{2p-r}{p}$. This supplies an explicit secondary-rank mechanism, but the family is too restricted for the present wall targets. Iterating interacting secondary matchings remains unproved.
+A new [three-color classification](../work/even-cycle-matching-separation.md) proves that the method can outperform **every** ordinary ordering. This occurs exactly when the three colors have a common intersection and disjoint private parts of equal even size $r$; the exact excess is $\binom{2p-2r}{p-r}$. For the cubic colors $123,145,167$ on eleven variables, every ordinary order gives rank $134$, while the actual rank is $140$. The other earlier example, with rank $154$, only improves a specified order.
+
+The [recursive Schur theorem](../work/recursive-schur-matching.md) permits finite compositions of fresh ordinary steps, fresh three-color steps, and reuse of the latest pivot with actual shared coefficients. It can augment an intersecting terminal family. That augmentation does not imply unrestricted iteration: all remaining vertices intersect the new pivot vertices, so another direct return through that pivot vanishes, and older inverse channels must be updated. No program attaining the nonic target is known.
+
+For a coefficient supported on $m$ monomial colors, the [finite-color inverse theorem](../work/finite-color-matching-inverse.md) bounds every color-graph component by $2^{r+1}$, where $r\le m-1$ is the affine rank of the color indicators. Exact inverses and Schur lifts remain inside these components. This preserves coefficient collisions but is not yet an efficient full-wall algorithm: rank subadditivity already requires at least $121$ colors at the nonic target, beyond the useful range of the crude exponential bound.
+
+The second-order note also calculates all quadratic collisions for a family replacing one coordinate of a fixed $q$-volume. If the replacement vectors span $r>0$ dimensions in a $2p$-dimensional complementary space, its exact rank is $2\binom{2p}{p}-2\binom{2p-r}{p}$. The larger [Pfaffian replacement family](../work/pfaffian-replacement-wick.md), allowing arbitrary two-form replacements and all their Pfaffian completion layers, has an exact Wick block decomposition. However, its layers mutually annihilate, forcing raw kernel at least $\frac{q+1}{2}\binom{2p}{p-q}$. This is $1155$ at $(q,p)=(9,11)$, excluding that completion at target $919$.
 
 ## Coupled-cubic candidate
 
@@ -281,6 +327,8 @@ All primitive lifting conditions and incoming boundaries are explicit. No bound 
 
 The [contact Schur calculation](../work/contact-schur-route.md) writes the wall kernel of $C=zL^k+\phi$ as the kernel of an exact Schur complement and gives a finite contraction formula for $(L^k)^{-1}$. If the tail $\phi$ is divisible by the fixed symplectic form $L$, a permanent kernel remains. At $q=11$ its dimension is at least **5984**, excluding every such tail at raw target $595$. Successive primitive corrections have a nonzero Schur coupling term, so their separate ranks cannot simply be added.
 
+For one paired monomial tail, the [exact single-contact formula](../work/paired-single-contact-rank.md) gives Schur rank $\binom{2p-2}{p-2}-\binom{2p-2}{p-2-2s}$ for $C=z\omega^s+\omega_1\cdots\omega_s a_{s+1}$. At the nonic wall this is $167940$. The formula retains the actual inverse Lefschetz operator; it does not determine the rank for several such tails together.
+
 The [five-block invariant calculation](../work/sl3-block-witness.md), with its [exact local algebra](../work/sl3-local-algebra.md), excludes the complete $SL_3^5$-invariant eleven-form family on $5(1+3+3^*)$ variables. Odd-dimensional alternating multiplicity blocks force at least **522240 genuine degree-12 classes**. Breaking one whole factor still leaves $SL_3^4$ and forces at least **55296** classes. These are representation-theoretic obstructions to the stated families, not generic counterexamples.
 
 ## Other retained result
@@ -299,7 +347,7 @@ The [quintic recurrence assessment](../work/quintic-recurrence-route.md) separat
 
 ## Continuation
 
-The nonic target remains an actual raw wall kernel at most $919$, sufficient for $N=32$. Both the continuous $T^9$ construction and the finite sign-group construction are excluded. A replacement grading must avoid every independent full Fano factor and must pass local isotropic-dimension cuts as well as incoming, parity, and common-support tests before a new rank batch. No replacement family has yet supplied the missing upper bound. The saved physical rank and Schur machinery is reusable.
+The nonic target remains an actual raw wall kernel at most $919$, sufficient for $N=32$. The continuous $T^9$ construction, the independent-Fano finite construction, and every rank-eleven paired-coordinate construction are excluded. The coupled rank-ten grading passes the present structural gates and has five solved character orbits after two successful second-order calculations. The [remaining-orbit plan](../work/nonic-mixed-grading-next.md) reuses literal factors across several orbits; the weighted cohomology of the remaining thirteen orbits must total at most $454$.
 
 The ordered-color theorem supplies a different route to actual upper bounds, with an explicit combinatorial target and no matrix allocation. Current orders are insufficient; controlling the residual core or its higher Schur terms remains open. At eleven-form order, both four- and five-cubic families have positive ideal-layer results, but their full wall target remains $595$. A mixed graph endpoint also remains possible only with an absolute bound on both its reduced endpoint and critical kernels.
 

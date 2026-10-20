@@ -1,0 +1,66 @@
+{
+  "status": "exact literal old020 D generated for mixed production",
+  "construction": {
+    "status": "exact physical residual pairing generated",
+    "ambient_dimension": 31,
+    "basis_degree": 11,
+    "coefficient_degree": 9,
+    "prime": 251,
+    "coordinate": 0,
+    "rows": 25688,
+    "columns": 25688,
+    "coefficient_records": 11485,
+    "coefficient_coordinate_absent": 8265,
+    "coefficient_zero_with_coordinate": 14,
+    "coefficient_used": 3206,
+    "nonzero_records": 1396702,
+    "minimum_row_degree": 19,
+    "maximum_row_degree": 536,
+    "matrix_bytes": 13967020,
+    "seconds": 0.0779918,
+    "pairing": "top(row wedge coefficient wedge column)",
+    "basis_order": "same input basis for row and column",
+    "record_format": "little-endian packed <IIH>",
+    "both_skew_entries_emitted": true
+  },
+  "matrix": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-second-order-020-D.bin",
+    "sha256": "ca76096dd5a7f90a7d4bb3554d87c7b117dfcf4960a37532940b0e3b65d0a587",
+    "bytes": 13967020
+  },
+  "command": [
+    "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-wall-D-stream-6d316f88a34a-3080002288aa",
+    "--basis",
+    "work/nonic-finite-case-020-column-mask.bin",
+    "--coeff",
+    "work/nonic-finite-star-coefficient.bin",
+    "--prime",
+    "251",
+    "--coordinate",
+    "0",
+    "--output",
+    "tmp/nonic-mixed-second-order-020-D.bin"
+  ],
+  "wall_seconds": 0.5802167499787174,
+  "process_limit_seconds": 300,
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-second-order-020-manifest.json",
+    "sha256": "d7bd93732059dc64918c17317ac0beba01203d5cb8ec3a2eb35198bb6136f3d9",
+    "bytes": 7150
+  },
+  "source": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-wall-D-stream.cpp",
+    "sha256": "6d316f88a34a5e5942065b9f57ee154cb38a858c01b5472deaef0c66566f7c8f",
+    "bytes": 7424
+  },
+  "included_source": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-wall-star-stream.cpp",
+    "sha256": "3080002288aa77b4dcc5a4fdd54c836f9d63913a8e3b2da797fc852c5c26958e",
+    "bytes": 12939
+  },
+  "binary": {
+    "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-wall-D-stream-6d316f88a34a-3080002288aa",
+    "sha256": "e7d7cd5256b1816c7e7653450db1fddac996815b2f59b1c50ef9681a77e0ca1a",
+    "bytes": 80096
+  }
+}

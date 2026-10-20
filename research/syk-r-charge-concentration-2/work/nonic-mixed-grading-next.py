@@ -1,0 +1,146 @@
+"""Literal partner and common-transport plan; no matrix or rank computation."""
+
+import importlib.util
+import json
+from pathlib import Path
+
+
+DIRECTORY = Path(__file__).resolve().parent
+spec = importlib.util.spec_from_file_location("mixed_census", DIRECTORY / "nonic-mixed-grading-census.py")
+census = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(census)
+star = json.loads((DIRECTORY / "nonic-mixed-grading-star.json").read_text())
+orbits = {(r["full_type"], r["nonzero_partial_count"]): r for r in star["record"]}
+
+I = list(range(8))
+T = [0, 3, 1, 2, 4, 7, 5, 6]
+U = [0, 2, 3, 1, 4, 6, 7, 5]
+MAPS = {"I": I, "T": T, "U": U}
+
+
+def parts(value):
+    return value & 7, value >> 3 & 7, value >> 6 & 3, value >> 8 & 3, value >> 10
+
+
+def encode(x):
+    return x[0] | x[1] << 3 | x[2] << 6 | x[3] << 8 | x[4] << 10
+
+
+def transform(value, first, second, swap):
+    x = list(parts(value))
+    x[0], x[1] = MAPS[first][x[0]], MAPS[second][x[1]]
+    if swap:
+        x[0], x[1] = x[1], x[0]
+    return encode(x)
+
+
+def coordinate_permutation(first, second, swap):
+    result = list(range(31))
+    for region, name in enumerate((first, second)):
+        target_region = 1 - region if swap else region
+        for label in range(1, 8):
+            result[7 * region + label - 1] = 7 * target_region + MAPS[name][label] - 1
+    return result
+
+
+# Priorities are planning priorities, not an instruction to launch production.
+# The two old characters always refer to one unchanged literal C0.
+jobs = [
+    (1, "00", 2, 320, 1353, "I", "I", False, "finish existing 020 production"),
+    (2, "OO", 1, 91, 1097, "T", "T", False, "new literal 210 block, shared with next two"),
+    (2, "11", 1, 91, 1088, "U", "U", False, "reuse the same new literal 210 block"),
+    (2, "1O", 1, 91, 1089, "T", "U", True, "reuse the same new literal 210 block"),
+    (3, "0O", 2, 344, 1353, "I", "T", False, "new literal 120 kernel; reuse 221 solve"),
+    (4, "1O", 2, 329, 1346, "U", "I", True, "reuse literal 220; construct actual 121 at1346"),
+    (5, "0O", 1, 88, 1097, "I", "T", False, "new literal 110 kernel; reuse retained 211 solve"),
+    (6, "01", 2, 344, 1345, "I", "U", False, "reuse literal 120; first and higher order"),
+    (6, "01", 1, 88, 1089, "I", "U", False, "reuse literal 110; first and higher order"),
+    (7, "OO", 0, 27, 1033, "T", "T", False, "new literal 200 block, shared with next two"),
+    (7, "11", 0, 27, 1024, "U", "U", False, "reuse the same new literal 200 block"),
+    (7, "1O", 0, 27, 1025, "T", "U", True, "reuse the same new literal 200 block"),
+    (8, "0O", 0, 24, 1033, "I", "T", False, "new literal 100 kernel; reuse 201 solve if needed"),
+    (8, "01", 0, 24, 1025, "I", "U", False, "reuse literal 100; retain a bounded defect if budget allows"),
+]
+known_literal_right_raw = {1353: 0, 1097: 0, 1088: 4, 1089: 312, 1345: 1128,
+                           1033: 0, 1024: 6, 1025: 714}
+records = []
+for priority, name, b, left, right, first, second, swap, purpose in jobs:
+    orbit = orbits[name, b]
+    relation = left ^ right
+    mapped_left = transform(left, first, second, swap)
+    mapped_right = transform(right, first, second, swap)
+    assert transform(relation, first, second, swap) == 1033
+    assert mapped_left == orbit["old_representative_character"]
+    assert mapped_right == orbit["old_mate_character"]
+    left_poly, right_poly = census.BASE[parts(left)], census.BASE[parts(right)]
+    assert left_poly[11] + right_poly[11] == orbit["source_dimension"]
+    assert left_poly[2] + right_poly[2] == orbit["incoming_degree_two_dimension"]
+    records.append({
+        "priority": priority,
+        "full_type": name,
+        "nonzero_partial_count": b,
+        "character_orbit_size": orbit["character_orbit_size"],
+        "currently_generic_h11_zero_certified": orbit["generic_h11_zero_certified"],
+        "current_generic_h11_upper_bound": orbit["generic_h11_upper_bound"],
+        "purpose": purpose,
+        "literal_left_character": left,
+        "literal_right_character": right,
+        "literal_left_parts": parts(left),
+        "literal_right_parts": parts(right),
+        "perturbation_character": relation,
+        "perturbation_parts": parts(relation),
+        "left_source_dimension": left_poly[11],
+        "right_source_dimension": right_poly[11],
+        "left_incoming_dimension": left_poly[2],
+        "right_incoming_dimension": right_poly[2],
+        "total_incoming_dimension": orbit["incoming_degree_two_dimension"],
+        "ordinary_h11_parity": orbit["ordinary_h11_parity"],
+        "minimum_raw_target_if_optimizing_this_orbit": orbit["incoming_degree_two_dimension"] + orbit["ordinary_h11_parity"],
+        "cost_of_two_extra_h11_dimensions": 2 * orbit["character_orbit_size"],
+        "known_literal_right_raw_nullity": known_literal_right_raw.get(right),
+        "whole_coordinate_transport": {
+            "first_full_label_map": first,
+            "second_full_label_map": second,
+            "exchange_full_regions_after_label_maps": swap,
+            "coordinate_image_zero_based": coordinate_permutation(first, second, swap),
+            "top_orientation_sign": -1 if swap else 1,
+            "mapped_left_character": mapped_left,
+            "mapped_right_character": mapped_right,
+            "mapped_perturbation_character": 1033,
+            "scope": "transport whole C0+gamma and both bases with exterior monomial signs",
+        },
+    })
+
+cut = []
+for b, old_right_raw, old_right_incoming in ((0, 714, 2), (1, 312, 0), (2, 1128, 0)):
+    rest = census.multiply(census.F[1], census.REST[(int(b > 0), int(b > 1), 0)])
+    raw_lower = 7 * rest[8] + rest[4] - rest[11] - 7 * rest[7]
+    old_left_incoming = census.BASE[(0, 3, int(b > 0), int(b > 1), 0)][2]
+    h_difference = (raw_lower - old_left_incoming) - (old_right_raw - old_right_incoming)
+    orbit = orbits["01", b]
+    cut.append({
+        "nonzero_partial_count": b,
+        "old_left_raw_lower_bound": raw_lower,
+        "old_left_incoming_dimension": old_left_incoming,
+        "old_right_stored_raw_nullity": old_right_raw,
+        "old_right_generic_h11_upper_bound": old_right_raw - old_right_incoming,
+        "minimum_h11_left_after_first_order_only": h_difference,
+        "minimum_weighted_h11_left_after_first_order_only": h_difference * orbit["character_orbit_size"],
+    })
+
+result = {
+    "status": "theoretical production order and literal transport; no ranks launched by this script",
+    "global_h11_target": 454,
+    "ordinary_global_h11_parity": 14,
+    "surplus_h11_budget_above_parity": 440,
+    "remaining_orbit_count_after_first_pilot": len(records),
+    "remaining_character_count_after_first_pilot": sum(r["character_orbit_size"] for r in records),
+    "current_remaining_orbit_count": sum(not r["currently_generic_h11_zero_certified"] for r in records),
+    "current_remaining_character_count": sum(r["character_orbit_size"] for r in records if not r["currently_generic_h11_zero_certified"]),
+    "label_map": MAPS,
+    "record": records,
+    "first_order_obstruction": cut,
+}
+assert result["remaining_character_count_after_first_pilot"] == 684
+Path(__file__).with_suffix(".json").write_text(json.dumps(result, indent=2) + "\n")
+print(json.dumps({k: v for k, v in result.items() if k not in ("record", "label_map")}, indent=2))

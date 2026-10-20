@@ -391,6 +391,8 @@ I=123,\qquad J=145,\qquad K=167,
 
 one has \(B=D=\varnothing\) and \(R=\{2,3\}\). The even-\(r\) return pairs \(R\cup x\) with \(R\cup(L\setminus x)\) for two-subsets of \(L=\{8,9,10,11\}\), giving six additional rank directions. The direct rounds have \(35,20,12\) pairs, and the exact rank is \(134+6=140\). In the third round, both \(2,3\) and \(4,5\) must be split between the two endpoints, leaving \(2\cdot2\binom42=24\) vertices.
 
+This example improves every ordinary ordering of its three available colors. Permuting the three private two-coordinate blocks \(23,45,67\), while fixing the common coordinate \(1\) and the spectators, realizes every permutation of \(I,J,K\). All six ordinary orders therefore have the same rank \(134\), whereas the actual rank is \(140\). This comparison is restricted to the specified three-color support; it makes no claim about orders using additional colors.
+
 ## Several replacement coefficients
 
 The shared quadratic coefficients can also be handled together in one exact family. Split \(V=A\oplus B_0\), with \(\dim A=q\) and \(\dim B_0=2p\), choose an oriented basis \(a_1,\ldots,a_q\) of \(A\), and set
@@ -444,4 +446,4 @@ Adding the initial pivot proves (27). Every \(A\)-degree at least two is in the 
 
 The hybrid procedure provides an actual principal-minor certificate and can act on intersecting survivor pairs. Its proof resolves the relevant sign cancellation and valuation collisions for one isolated three-color start.
 
-No efficient hybrid order at an uncovered RC parameter has been constructed. The examples are small, and their best ranks can also be obtained by other ordinary orders. The multi-replacement family supplies an exact calculation of colliding secondary coefficients, but is too special to meet the present wall targets. Multiple later Schur matchings, whose supports interact with existing pivots, require a further argument.
+No efficient hybrid order at an uncovered RC parameter has been constructed. The coincident-orientation example beats every ordinary order on its three-color support; the noncoincident example (23) only improves the specified order. The multi-replacement family supplies an exact calculation of colliding secondary coefficients, but is too special to meet the present wall targets. Multiple later Schur matchings, whose supports interact with existing pivots, require a further argument.

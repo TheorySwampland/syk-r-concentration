@@ -1,0 +1,137 @@
+{
+  "status": "one mixed coefficient and exact original wall bases prepared; no stream or rank yet",
+  "prime": 251,
+  "seed": 202610201033452442,
+  "perturbation_degree": 9,
+  "perturbation_old_character": 1033,
+  "perturbation_space_dimension": 8568,
+  "nonzero_perturbation_term_count": 8544,
+  "row_old_character": 64,
+  "column_old_character": 1097,
+  "row_case": "010",
+  "column_case": "211",
+  "rows": 39206,
+  "columns": 39124,
+  "row_old_wall_nullity": 452,
+  "column_old_wall_nullity": 0,
+  "target_second_order_rank": 442,
+  "pairing": "G(row,column)=top(row wedge gamma wedge column)",
+  "old_coefficient_preserved": true,
+  "old_coefficient_json": {
+    "path": "work/nonic-finite-star-coefficient.json",
+    "path_base": "research unit root",
+    "bytes": 717679,
+    "sha256": "87217418e8a895c4abc28af6c1f40543b0c7ac10d47bfddbf99fd66276d8b831"
+  },
+  "old_coefficient_binary": {
+    "path": "work/nonic-finite-star-coefficient.bin",
+    "path_base": "research unit root",
+    "bytes": 68910,
+    "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961"
+  },
+  "perturbation_json": {
+    "path": "work/nonic-mixed-second-order-coefficient.json",
+    "path_base": "research unit root",
+    "bytes": 539181,
+    "sha256": "c83ea7b22985f3f1e7d5ce29262388771fbe2f03f729f85f55be74011bdd5151"
+  },
+  "perturbation_binary": {
+    "path": "work/nonic-mixed-second-order-coefficient.bin",
+    "path_base": "research unit root",
+    "bytes": 51408,
+    "sha256": "12c60660d7188048b0a59c2b3d94bdf95dbb9379d8f74b0a8352e8483ac22579"
+  },
+  "row_basis": {
+    "case": "010",
+    "basis_order": "old coordinate-star W basis followed by old U basis",
+    "W_dimension": 14108,
+    "U_dimension": 25098,
+    "original_W": {
+      "path": "work/nonic-finite-case-010-row-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 56432,
+      "sha256": "b57b0fed9653e19af7a014990628c115ffa4ddcbed9358b2a85f7a3b7b810fd2"
+    },
+    "original_U": {
+      "path": "work/nonic-finite-case-010-column-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 100392,
+      "sha256": "d3c9bcb5311d5ef98033097e8ed97b932fd2e5d31b645019fd2a4675bea6f9cd"
+    },
+    "original_sorted_source": {
+      "path": "work/nonic-finite-case-010-source-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 156824,
+      "sha256": "0c278be2b7e0b3334a8f47bc0c38ad16e037c0fe206822c816217a7dfec36b59"
+    },
+    "combined_basis": {
+      "path": "work/nonic-mixed-second-order-row-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 156824,
+      "sha256": "07d9f85972e79f8aa32ae06eddd50615a549bb697cdc719b56dc1d8330c0c660"
+    }
+  },
+  "column_basis": {
+    "case": "211",
+    "basis_order": "old coordinate-star W basis followed by old U basis",
+    "W_dimension": 19562,
+    "U_dimension": 19562,
+    "original_W": {
+      "path": "work/nonic-finite-case-211-row-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 78248,
+      "sha256": "efd1ad395be63ab5427baf09e0ee8c0eeb21bc6a9124b54c5c287f0297535b0e"
+    },
+    "original_U": {
+      "path": "work/nonic-finite-case-211-column-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 78248,
+      "sha256": "f1179b10022bb0bf3d223ddcedc38a901f12b556af667eb39aba6a3455d7783b"
+    },
+    "original_sorted_source": {
+      "path": "work/nonic-finite-case-211-source-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 156496,
+      "sha256": "17108b36d7a10545140e3b1d72b651da65950f9f54996e85814ee8b957bf91cd"
+    },
+    "combined_basis": {
+      "path": "work/nonic-mixed-second-order-column-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 156496,
+      "sha256": "73ad18fe29f8e02a5d45a4c3c9d85d37693a0b560c1ea943559d57b318440fed"
+    }
+  },
+  "old_row_rank_certificate": {
+    "path": "work/nonic-finite-case-010-rank.json",
+    "path_base": "research unit root",
+    "bytes": 983270,
+    "sha256": "0df1ba235e793ffa3bb2be0d32cb2e61a24efcf48eca91c1d9c5bfc4cb605d3f"
+  },
+  "old_row_schur_certificate": {
+    "path": "work/nonic-finite-case-010-schur-rank.json",
+    "path_base": "research unit root",
+    "bytes": 368965,
+    "sha256": "36426ba69e92626343292909c57ca8cd8a6ec9591f23ca7a9324ef64c98bae47"
+  },
+  "old_column_rank_certificate": {
+    "path": "work/nonic-finite-case-211-rank.json",
+    "path_base": "research unit root",
+    "bytes": 694803,
+    "sha256": "c2deb2d97a815eb8f2a6102c6cbee593c8e31a9b802c30b34c6c622e88555955"
+  },
+  "basis_helper_source": {
+    "path": "work/nonic-finite-star-prepare.py",
+    "path_base": "research unit root",
+    "bytes": 5705,
+    "sha256": "aa1813d54ebb384ecad10a0509339929bdd1cd05c93fc0f36a0559723c4844dd"
+  },
+  "preparation_source": {
+    "path": "work/nonic-mixed-second-order-prepare-snapshot.py",
+    "path_base": "research unit root",
+    "bytes": 6688,
+    "sha256": "27841d60e5b1dfef0b6fe834c071708c46ddfd296e53a93d65b4423d27b8b61e"
+  },
+  "planned_sparse_stream": "tmp/nonic-mixed-second-order-cross-block.bin",
+  "stream_format": "packed little-endian uint32 row, uint32 column, uint16 residue",
+  "elapsed_seconds": 0.04879620799329132
+}
