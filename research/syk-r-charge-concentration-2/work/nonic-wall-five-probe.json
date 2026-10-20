@@ -1,0 +1,143 @@
+{
+  "status": "exact physical nonic wall block rank and kernel",
+  "prime": 32003,
+  "seed": 2026102131091635,
+  "local_type": [
+    "long",
+    "long",
+    "double_short",
+    "double_short"
+  ],
+  "spectator_type": "zero",
+  "weight": [
+    1,
+    -1,
+    1,
+    -1,
+    2,
+    0,
+    2,
+    0,
+    0
+  ],
+  "coefficient_record": "nonic-wall-coefficient.json",
+  "coefficient_record_sha256": "7a2907de196a2f5c45074281b2be97231a5defb5a80752a306e2c53d5932ae63",
+  "source_degree": 11,
+  "target_degree": 20,
+  "source_basis_mask": [
+    173312275,
+    173312402,
+    173328658,
+    175409426,
+    1247054098
+  ],
+  "opposite_degree_eleven_basis_mask": [
+    92997133,
+    92997260,
+    93013516,
+    95094284,
+    1166738956
+  ],
+  "target_basis_mask": [
+    2054486514,
+    2054486387,
+    2054470131,
+    2052389363,
+    980744691
+  ],
+  "source_basis_sha256": "4e2660167e35d7fb676c1a4f90098b53464fc662de2b7164c8c356c9539c0e1b",
+  "target_basis_sha256": "3f559c1f65347701795aecf9c5cc0e50e567a30c6ca36d402afa450a75d5882f",
+  "incoming_source_basis_mask": [],
+  "row_count": 5,
+  "column_count": 5,
+  "rank": 4,
+  "nullity": 1,
+  "incoming_rank": 0,
+  "cohomology_dimension": 1,
+  "actual_incoming_composition_zero": true,
+  "incoming_composition_test_column_count": 0,
+  "kernel_basis_encoding": "each vector is a list of [source-column index, field coefficient]",
+  "kernel_basis": [
+    [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        22907
+      ],
+      [
+        2,
+        3422
+      ],
+      [
+        3,
+        20971
+      ],
+      [
+        4,
+        19616
+      ]
+    ]
+  ],
+  "maximal_minor": {
+    "row_index": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "column_index": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "determinant_mod_prime": 23675
+  },
+  "nonzero_entry_count": 18,
+  "matrix_sha256": "5ef2a0d501166cc5b39b381ad2e15c17f25fb4c13e6847e1b9efb8240920c9fe",
+  "matrix_digest_encoding": "unique entries in column/coefficient order, little-endian <IIH>",
+  "matrix_row": [
+    [
+      0,
+      0,
+      18685,
+      1381,
+      25908
+    ],
+    [
+      0,
+      0,
+      16460,
+      26667,
+      19174
+    ],
+    [
+      13318,
+      16460,
+      0,
+      16604,
+      25744
+    ],
+    [
+      1381,
+      5336,
+      16604,
+      0,
+      1325
+    ],
+    [
+      6095,
+      19174,
+      6259,
+      1325,
+      0
+    ]
+  ],
+  "construction_seconds": 0.010557042027357966,
+  "rank_seconds": 0.0016909169498831034,
+  "script_sha256": "d9dcda36b3655e4f072ee7afe23bc7a1188bec95f72b07fde928a452ab63f77f",
+  "other_weight_blocks_tested": false
+}

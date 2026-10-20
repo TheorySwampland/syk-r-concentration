@@ -1,0 +1,32 @@
+{
+  "status": "exact physical cross-block generated; full-row-rank certificate completed",
+  "ambient_dimension": 31,
+  "basis_degree": 11,
+  "coefficient_degree": 9,
+  "prime": 251,
+  "coordinate": 0,
+  "rows": 15808,
+  "columns": 28756,
+  "coefficient_records": 11485,
+  "coefficient_coordinate_present": 3220,
+  "coefficient_zero_without_coordinate": 29,
+  "coefficient_used": 8236,
+  "nonzero_records": 1837256,
+  "matrix_bytes": 18372560,
+  "seconds": 0.143958,
+  "pairing": "top(row wedge coefficient wedge column)",
+  "basis_order": "input order within each coordinate partition",
+  "record_format": "little-endian packed <IIH>",
+  "triplet_file": {
+    "path": "../tmp/nonic-finite-star-cross-block.bin",
+    "sha256": "6dc34191f5094733a5acfb06deb0eb74a88e9b2cdf10f77da724ad09a4712441",
+    "bytes": 18372560,
+    "path_base": "directory containing this construction record"
+  },
+  "constructor_source": {
+    "path": "nonic-wall-star-stream.cpp",
+    "sha256": "3080002288aa77b4dcc5a4fdd54c836f9d63913a8e3b2da797fc852c5c26958e",
+    "bytes": 12939
+  },
+  "rank_record": "nonic-finite-star-rank.json"
+}

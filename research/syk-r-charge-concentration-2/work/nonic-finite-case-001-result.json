@@ -1,0 +1,28 @@
+{
+  "case": "001",
+  "canonical_character": 1024,
+  "character_orbit_size": 1,
+  "source_dimension": 37086,
+  "incoming_degree_two_dimension": 6,
+  "forced_cohomology_parity": 0,
+  "cross_block_rank": 18540,
+  "physical_wall_rank_certificate": 37080,
+  "raw_nullity_upper_bound_generic": 6,
+  "cohomology_upper_bound_generic": 0,
+  "weighted_raw_nullity_upper_bound": 6,
+  "weighted_cohomology_upper_bound": 0,
+  "matches_incoming_plus_parity": true,
+  "rank_record": "work/nonic-finite-case-001-rank.json",
+  "rank_record_sha256": "9461a7d5f095c0401ad78ed1ad1501896503469d0b5101377682867a3624e82d",
+  "schur_record": null,
+  "schur_record_sha256": null,
+  "status": "square cross block complete",
+  "stage_seconds": {
+    "prepare": 0.203051290998701,
+    "rank": 13.65456929197535
+  },
+  "peak_resident_bytes": 1777614848,
+  "expected_cross_block_nullity": 3,
+  "observed_cross_block_nullity": 3,
+  "physical_wall_determinant_mod_prime": 0
+}

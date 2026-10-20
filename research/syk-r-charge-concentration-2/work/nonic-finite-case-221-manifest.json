@@ -1,0 +1,108 @@
+{
+  "status": "physical square cross block has full rank 20192; full character wall rank 40384",
+  "case": "221",
+  "canonical_character": 1353,
+  "character_orbit_size": 441,
+  "source_dimension": 40384,
+  "incoming_degree_two_dimension": 0,
+  "coordinate": 28,
+  "row_count": 20192,
+  "column_count": 20192,
+  "residual_dimension_if_full_row_rank": 0,
+  "prime": 251,
+  "coefficient_seed": 202610213111485251,
+  "same_coefficient_as_historical_character_329": true,
+  "basis_order": "increasing unsigned 31-bit support mask within each piece",
+  "pairing": "top(row wedge coefficient wedge column)",
+  "dense_float_bytes": 1630867456,
+  "construction": {
+    "status": "exact physical cross-block generated",
+    "ambient_dimension": 31,
+    "basis_degree": 11,
+    "coefficient_degree": 9,
+    "prime": 251,
+    "coordinate": 28,
+    "rows": 20192,
+    "columns": 20192,
+    "coefficient_records": 11485,
+    "coefficient_coordinate_present": 2330,
+    "coefficient_zero_without_coordinate": 32,
+    "coefficient_used": 9123,
+    "nonzero_records": 1672304,
+    "matrix_bytes": 16723040,
+    "seconds": 0.120568,
+    "pairing": "top(row wedge coefficient wedge column)",
+    "basis_order": "input order within each coordinate partition",
+    "record_format": "little-endian packed <IIH>"
+  },
+  "file": {
+    "coefficient_binary": {
+      "path": "work/nonic-finite-star-coefficient.bin",
+      "path_base": "research unit root",
+      "bytes": 68910,
+      "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961"
+    },
+    "coefficient_json": {
+      "path": "work/nonic-finite-star-coefficient.json",
+      "path_base": "research unit root",
+      "bytes": 717679,
+      "sha256": "87217418e8a895c4abc28af6c1f40543b0c7ac10d47bfddbf99fd66276d8b831"
+    },
+    "source_mask": {
+      "path": "work/nonic-finite-case-221-source-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 161536,
+      "sha256": "558663c5e50ef659f2d7c144538b4d79b969a5adafb8b06c493e69c114d8e954"
+    },
+    "row_mask": {
+      "path": "work/nonic-finite-case-221-row-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 80768,
+      "sha256": "135b38e69d4df07f5b044301a059764b6c29194133fc203b6c7c78c71838eef4"
+    },
+    "column_mask": {
+      "path": "work/nonic-finite-case-221-column-mask.bin",
+      "path_base": "research unit root",
+      "bytes": 80768,
+      "sha256": "4cbe8fe324adef79ec1208006600f4f44222ff2b24a2a984e5c5bf82c31234f1"
+    },
+    "cross_block": {
+      "path": "tmp/nonic-finite-case-221-cross-block.bin",
+      "path_base": "research unit root",
+      "bytes": 16723040,
+      "sha256": "15bbd39fe59cdf1eca76a901d569926473580d65bdf60a7d93325d2dcdd2114a"
+    },
+    "constructor_source": {
+      "path": "work/nonic-wall-star-stream.cpp",
+      "path_base": "research unit root",
+      "bytes": 12939,
+      "sha256": "3080002288aa77b4dcc5a4fdd54c836f9d63913a8e3b2da797fc852c5c26958e"
+    },
+    "basis_helper_source": {
+      "path": "work/nonic-finite-star-prepare.py",
+      "path_base": "research unit root",
+      "bytes": 5705,
+      "sha256": "aa1813d54ebb384ecad10a0509339929bdd1cd05c93fc0f36a0559723c4844dd"
+    },
+    "preparation_source": {
+      "path": "work/nonic-finite-case-221-prepare-snapshot.py",
+      "path_base": "research unit root",
+      "bytes": 5693,
+      "sha256": "cac9fb0875074715e4270495c906a90ee3238d34ad2881880bdf174afa991af9",
+      "original_path": "work/nonic-finite-case-prepare.py"
+    },
+    "selection_census": {
+      "path": "work/nonic-finite-case-221-census-snapshot.json",
+      "path_base": "research unit root",
+      "bytes": 395672,
+      "sha256": "7b852b18b28c60d6999141dfb929c3f1f9a4dd23c172e44d1c34a25bed5b6e73",
+      "original_path": "work/nonic-finite-star-census.json"
+    }
+  },
+  "elapsed_seconds": 0.17034512502141297,
+  "rank_record": "nonic-finite-case-221-rank.json",
+  "certified_cross_block_rank": 20192,
+  "certified_wall_rank": 40384,
+  "certified_cohomology_dimension": 0,
+  "rank_record_sha256": "5d71324b2875956eac6256a81d8589ea0fd096c9495278d70343a5abce54e8ef"
+}

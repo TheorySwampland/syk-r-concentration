@@ -1,6 +1,44 @@
 # Exact rank engine for the nonic torus wall
 
-Date: 2026-10-20. Author: Lacia research team. Status: implementation plan and local backend inspection; no full wall matrix was allocated or ranked here.
+Date: 2026-10-20. Author: Lacia research team. Status: completed exact rank and Schur backend, followed by a stopped finite-character batch. The original torus planning sections are retained as historical estimates.
+
+Subsequent update: the full \(T^9\)-invariant family was excluded by the [character obstruction](nonic-wall-character-obstruction.md), and its larger wall probes were stopped. The native [rank engine](nonic-wall-rank-engine.cpp) and [build wrapper](nonic-wall-rank-engine.py) were completed for possible future coefficient families. The [small fixture record](nonic-wall-rank-engine-smoke.json) covers both fields, all three input formats, exact ordered-minor extraction, input hashes, and the allocation gate; the largest checked fixture is \(6\times6\). No full-wall benchmark was run. The proposed \(T^9\) continuation below is historical and must not be restarted without a new family passing the obstruction gate.
+
+## Implemented finite-group reduction
+
+The later finite \(\mathbf F_2^{11}\)-character family supplied an actual successful full-wall computation in character \(329\). Its fixed physical coefficient and literal basis are preserved in [the finite-star manifest](nonic-finite-star-manifest.json). The cross-block \(B\), of size \(15808\times28756\), attained full row rank over \(\mathbf F_{251}\). Native factor retention and [the exact solve](nonic-finite-star-solve.json) produced \(X=B_P^{-1}B_Q\) without a second factorization.
+
+The [partial batch ledger](nonic-finite-wall-certificate.md) now records twelve completed canonical character walls. Other characters revealed a [universal local-degree obstruction](nonic-finite-wall-obstruction.md), excluding this entire coefficient family. All remaining numerical work on it has stopped. The successful character certificates and reusable backend remain valid.
+
+The [Schur engine](nonic-wall-schur-engine.cpp) and [its wrapper](nonic-wall-schur-engine.py) use the actual sparse \(U\times U\) pairing \(D\), reordered by the saved column permutation, and compute
+
+\[
+Y=\tfrac12D_{PP}X-D_{PQ},\qquad
+S=D_{QQ}+X^TY-Y^TX.
+\]
+
+This uses one sparse–dense multiplication and one exact finite-field FFLAS multiplication. It never allocates dense \(D\). The code first verifies \(D^T=-D\), then verifies the final zero diagonal and skew symmetry. The same prime, coefficient, original \(U\) basis, factor hashes, and matrix construction hashes are linked by [the physical provenance record](nonic-finite-star-schur-provenance.json).
+
+The [actual exterior integration check](nonic-wall-schur-exterior-check.py), with [its result](nonic-wall-schur-exterior-check.json), uses a cubic on nine variables and the literal \(84\times84\) alternating wall pairing. It forces a nontrivial column permutation, verifies every reduced entry against direct \(N^TDN\), and obtains physical rank \(80=2\cdot28+24\).
+
+For the nonic character \(329\), the [full Schur certificate](nonic-finite-star-schur-rank.json) gives
+
+\[
+\operatorname{rank}S=12948,\qquad
+\operatorname{rank}Q_C=2(15808)+12948=44564.
+\]
+
+The original-order residual determinant is \(75\), and the selected cross-block determinant is \(202\), so the full physical wall determinant is
+
+\[
+202^2\cdot75\equiv108\pmod{251}.
+\]
+
+The solve took \(5.782\) seconds; the Schur build and rank took \(19.992\) seconds, including \(0.411\) seconds for the sparse product, \(11.656\) seconds for the exact dense multiplication, and \(4.998\) seconds for the residual rank. The peak resident size was \(2925166592\) bytes, about \(2.724\) GiB. Both \(X\) and the \(12948\times12948\) residual matrix were retained in the unit's temporary directory.
+
+The float sparse accumulation is exact: balanced residues have magnitude at most \(125\), and reduction occurs after at most \(1073\) products. The actual maximum \(D_{PP}\) row degree was only \(72\), so each unreduced accumulator has magnitude at most \(72\cdot125^2+125=1125125<2^{24}\). The dense multiplication uses field-aware FFLAS reduction, not a raw floating-point product.
+
+This proves this one physical character block at the recorded coefficient. It does not by itself establish the required kernel bound over every character. The full-wall runtime here is a measured reduction result; the older dense extrapolation below concerns a different, now excluded torus architecture.
 
 ## Decision
 
@@ -180,8 +218,8 @@ For any character block, a cohomology allowance \(b_\lambda\) and verified incom
 
 Track the character multiplicities and all allowances globally. For illustration, assigning the entire even allowance \(454\) to the \(31623\)-dimensional zero-character block with incoming rank \(23\) gives target rank \(31146\). This is conditional on every other block having the assigned smaller allowance, not an established budget. Reducing the scalar Krylov target from \(31600\) to \(31146\) saves only about \(1.4\%\) of its applications; structural dimension reduction and orbit reduction offer much larger potential gains.
 
-## Next action
+## Historical continuation
 
-Continue the authorized associated-graded probes, retain their actual shared coefficients and physical lifts, and count the full-wall character orbits under transformations preserving the coefficient family. For a finite collection of blocks, separate successful coefficient specializations establish separate nonempty rank opens; their intersection is nonempty in the same irreducible coefficient parameter space. The specializations therefore need not be identical across orbits, provided that they genuinely belong to that same family and the symmetry transport is proved.
+The original plan was to continue associated-graded probes, retain their actual shared coefficients and physical lifts, and count the full-wall character orbits under transformations preserving the coefficient family. The excluded torus and finite-character families require no more such calculations. For a future family, separate successful coefficient specializations can establish separate nonempty rank opens whose intersection is nonempty in the same irreducible coefficient parameter space. The specializations need not be identical across orbits, provided that they genuinely belong to that same family and the symmetry transport is proved.
 
-After these reductions, choose one of two concrete implementations: an in-place dense FFPACK factorization when the largest remaining block fits comfortably in memory, or a native shifted-Krylov generator with exact minimum-recurrence verification when its measured sparse application cost justifies the longer sequence. Do not launch both for the same block without evidence that the first has become unsuitable.
+A replacement family must first pass the structural obstruction gates. The completed in-place FFPACK and physical star/Schur implementations are then available when the largest block fits in memory. The shifted-Krylov discussion above remains a possible alternative when its measured sparse application cost justifies the longer sequence; it is not an active calculation.

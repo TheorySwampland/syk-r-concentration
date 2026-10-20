@@ -1,0 +1,408 @@
+{
+  "status": "exact character and universal support gate, not a wall rank certificate",
+  "character_group": "F2^11",
+  "local_character": {
+    "full": {
+      "0": [
+        1,
+        0,
+        0,
+        7,
+        7,
+        0,
+        0,
+        1
+      ],
+      "1": [
+        0,
+        1,
+        3,
+        4,
+        4,
+        3,
+        1,
+        0
+      ],
+      "2": [
+        0,
+        1,
+        3,
+        4,
+        4,
+        3,
+        1,
+        0
+      ],
+      "3": [
+        0,
+        1,
+        3,
+        4,
+        4,
+        3,
+        1,
+        0
+      ],
+      "4": [
+        0,
+        1,
+        3,
+        4,
+        4,
+        3,
+        1,
+        0
+      ],
+      "5": [
+        0,
+        1,
+        3,
+        4,
+        4,
+        3,
+        1,
+        0
+      ],
+      "6": [
+        0,
+        1,
+        3,
+        4,
+        4,
+        3,
+        1,
+        0
+      ],
+      "7": [
+        0,
+        1,
+        3,
+        4,
+        4,
+        3,
+        1,
+        0
+      ]
+    },
+    "partial": {
+      "0": [
+        1,
+        1,
+        3,
+        11,
+        11,
+        3,
+        1,
+        1
+      ],
+      "1": [
+        0,
+        2,
+        6,
+        8,
+        8,
+        6,
+        2,
+        0
+      ],
+      "2": [
+        0,
+        2,
+        6,
+        8,
+        8,
+        6,
+        2,
+        0
+      ],
+      "3": [
+        0,
+        2,
+        6,
+        8,
+        8,
+        6,
+        2,
+        0
+      ]
+    },
+    "spectator": {
+      "0": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "1": [
+        0,
+        2,
+        2,
+        0
+      ]
+    }
+  },
+  "canonical_case_count": 18,
+  "weight_count": 2048,
+  "invariant_nine_form_dimension": 11485,
+  "total": {
+    "E2": 465,
+    "E11": 84672315,
+    "dimension_after_incoming": 84671850,
+    "forced_h11_parity": 14
+  },
+  "maximum_source_dimension": 44564,
+  "minimum_source_dimension": 34720,
+  "uniform_raw_nullity_lower_bound_from_incoming_and_parity": 479,
+  "complement_support_gate": {
+    "available_degree": 20,
+    "coefficient_degree": 9,
+    "available_subset_count": 84672315,
+    "common_annihilator_monomial_count": 0,
+    "stage": [
+      {
+        "region_size": 7,
+        "local_profile_count": 10,
+        "combined_profile_count": 10
+      },
+      {
+        "region_size": 7,
+        "local_profile_count": 10,
+        "combined_profile_count": 43
+      },
+      {
+        "region_size": 7,
+        "local_profile_count": 20,
+        "combined_profile_count": 431
+      },
+      {
+        "region_size": 7,
+        "local_profile_count": 20,
+        "combined_profile_count": 730
+      },
+      {
+        "region_size": 3,
+        "local_profile_count": 6,
+        "combined_profile_count": 846
+      }
+    ],
+    "failing_profile": []
+  },
+  "record": [
+    {
+      "nonzero_full_block_count": 0,
+      "nonzero_partial_block_count": 0,
+      "spectator_weight": 0,
+      "orbit_weight_count": 1,
+      "E2": 10,
+      "E9": 11485,
+      "E11": 39162,
+      "E20": 39162,
+      "dimension_after_incoming": 39152,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 0,
+      "nonzero_partial_block_count": 0,
+      "spectator_weight": 1,
+      "orbit_weight_count": 1,
+      "E2": 6,
+      "E9": 8882,
+      "E11": 37086,
+      "E20": 37086,
+      "dimension_after_incoming": 37080,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 0,
+      "nonzero_partial_block_count": 1,
+      "spectator_weight": 0,
+      "orbit_weight_count": 6,
+      "E2": 10,
+      "E9": 11750,
+      "E11": 39206,
+      "E20": 39206,
+      "dimension_after_incoming": 39196,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 0,
+      "nonzero_partial_block_count": 1,
+      "spectator_weight": 1,
+      "orbit_weight_count": 6,
+      "E2": 4,
+      "E9": 9420,
+      "E11": 34720,
+      "E20": 34720,
+      "dimension_after_incoming": 34716,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 0,
+      "nonzero_partial_block_count": 2,
+      "spectator_weight": 0,
+      "orbit_weight_count": 9,
+      "E2": 4,
+      "E9": 11268,
+      "E11": 40440,
+      "E20": 40440,
+      "dimension_after_incoming": 40436,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 0,
+      "nonzero_partial_block_count": 2,
+      "spectator_weight": 1,
+      "orbit_weight_count": 9,
+      "E2": 0,
+      "E9": 9240,
+      "E11": 35112,
+      "E20": 35112,
+      "dimension_after_incoming": 35112,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 1,
+      "nonzero_partial_block_count": 0,
+      "spectator_weight": 0,
+      "orbit_weight_count": 14,
+      "E2": 6,
+      "E9": 11479,
+      "E11": 40365,
+      "E20": 40365,
+      "dimension_after_incoming": 40359,
+      "forced_h11_parity": 1
+    },
+    {
+      "nonzero_full_block_count": 1,
+      "nonzero_partial_block_count": 0,
+      "spectator_weight": 1,
+      "orbit_weight_count": 14,
+      "E2": 2,
+      "E9": 9116,
+      "E11": 35604,
+      "E20": 35604,
+      "dimension_after_incoming": 35602,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 1,
+      "nonzero_partial_block_count": 1,
+      "spectator_weight": 0,
+      "orbit_weight_count": 84,
+      "E2": 2,
+      "E9": 11208,
+      "E11": 41524,
+      "E20": 41524,
+      "dimension_after_incoming": 41522,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 1,
+      "nonzero_partial_block_count": 1,
+      "spectator_weight": 1,
+      "orbit_weight_count": 84,
+      "E2": 0,
+      "E9": 8812,
+      "E11": 36488,
+      "E20": 36488,
+      "dimension_after_incoming": 36488,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 1,
+      "nonzero_partial_block_count": 2,
+      "spectator_weight": 0,
+      "orbit_weight_count": 126,
+      "E2": 0,
+      "E9": 11148,
+      "E11": 42608,
+      "E20": 42608,
+      "dimension_after_incoming": 42608,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 1,
+      "nonzero_partial_block_count": 2,
+      "spectator_weight": 1,
+      "orbit_weight_count": 126,
+      "E2": 0,
+      "E9": 8384,
+      "E11": 37864,
+      "E20": 37864,
+      "dimension_after_incoming": 37864,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 2,
+      "nonzero_partial_block_count": 0,
+      "spectator_weight": 0,
+      "orbit_weight_count": 49,
+      "E2": 1,
+      "E9": 11238,
+      "E11": 42555,
+      "E20": 42555,
+      "dimension_after_incoming": 42554,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 2,
+      "nonzero_partial_block_count": 0,
+      "spectator_weight": 1,
+      "orbit_weight_count": 49,
+      "E2": 0,
+      "E9": 8568,
+      "E11": 37806,
+      "E20": 37806,
+      "dimension_after_incoming": 37806,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 2,
+      "nonzero_partial_block_count": 1,
+      "spectator_weight": 0,
+      "orbit_weight_count": 294,
+      "E2": 0,
+      "E9": 11268,
+      "E11": 43586,
+      "E20": 43586,
+      "dimension_after_incoming": 43586,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 2,
+      "nonzero_partial_block_count": 1,
+      "spectator_weight": 1,
+      "orbit_weight_count": 294,
+      "E2": 0,
+      "E9": 8324,
+      "E11": 39124,
+      "E20": 39124,
+      "dimension_after_incoming": 39124,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 2,
+      "nonzero_partial_block_count": 2,
+      "spectator_weight": 0,
+      "orbit_weight_count": 441,
+      "E2": 0,
+      "E9": 11388,
+      "E11": 44564,
+      "E20": 44564,
+      "dimension_after_incoming": 44564,
+      "forced_h11_parity": 0
+    },
+    {
+      "nonzero_full_block_count": 2,
+      "nonzero_partial_block_count": 2,
+      "spectator_weight": 1,
+      "orbit_weight_count": 441,
+      "E2": 0,
+      "E9": 8264,
+      "E11": 40384,
+      "E20": 40384,
+      "dimension_after_incoming": 40384,
+      "forced_h11_parity": 0
+    }
+  ]
+}

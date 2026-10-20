@@ -1,0 +1,2549 @@
+{
+  "status": "exact rational rank of an actual coefficient tuple",
+  "scope": "free coefficient quotient only; not the full exterior wall",
+  "chain_type_length_start_multiplicity": [
+    [
+      3,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      6
+    ],
+    [
+      1,
+      2,
+      20
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      3,
+      1
+    ]
+  ],
+  "coefficient": "b_i = product_{j != i} omega_j",
+  "source_dimension": 11051250,
+  "target_dimension": 11051250,
+  "rank": 1247946,
+  "kernel_dimension": 9803304,
+  "cokernel_dimension": 9803304,
+  "uniform_kernel_from_chain_dimension_mismatch": 2995750,
+  "socle_chain_multiplicity": 644960,
+  "uniform_kernel_for_every_homogeneous_quartic_tuple": 5575590,
+  "maximum_matrix_rows": 10,
+  "maximum_matrix_columns": 10,
+  "distinct_matrix_rank_calculations": 210,
+  "weighted_block_histogram": [
+    {
+      "source_dimension": 0,
+      "target_dimension": 1,
+      "rank": 0,
+      "multiplicity": 8002650
+    },
+    {
+      "source_dimension": 0,
+      "target_dimension": 2,
+      "rank": 0,
+      "multiplicity": 239310
+    },
+    {
+      "source_dimension": 0,
+      "target_dimension": 3,
+      "rank": 0,
+      "multiplicity": 6300
+    },
+    {
+      "source_dimension": 1,
+      "target_dimension": 0,
+      "rank": 0,
+      "multiplicity": 8002650
+    },
+    {
+      "source_dimension": 1,
+      "target_dimension": 1,
+      "rank": 0,
+      "multiplicity": 1002440
+    },
+    {
+      "source_dimension": 1,
+      "target_dimension": 1,
+      "rank": 1,
+      "multiplicity": 891240
+    },
+    {
+      "source_dimension": 1,
+      "target_dimension": 3,
+      "rank": 0,
+      "multiplicity": 7230
+    },
+    {
+      "source_dimension": 1,
+      "target_dimension": 3,
+      "rank": 1,
+      "multiplicity": 83880
+    },
+    {
+      "source_dimension": 2,
+      "target_dimension": 0,
+      "rank": 0,
+      "multiplicity": 239310
+    },
+    {
+      "source_dimension": 3,
+      "target_dimension": 0,
+      "rank": 0,
+      "multiplicity": 6300
+    },
+    {
+      "source_dimension": 3,
+      "target_dimension": 1,
+      "rank": 0,
+      "multiplicity": 7230
+    },
+    {
+      "source_dimension": 3,
+      "target_dimension": 1,
+      "rank": 1,
+      "multiplicity": 83880
+    },
+    {
+      "source_dimension": 3,
+      "target_dimension": 3,
+      "rank": 0,
+      "multiplicity": 4020
+    },
+    {
+      "source_dimension": 3,
+      "target_dimension": 3,
+      "rank": 2,
+      "multiplicity": 88350
+    },
+    {
+      "source_dimension": 3,
+      "target_dimension": 6,
+      "rank": 3,
+      "multiplicity": 1200
+    },
+    {
+      "source_dimension": 6,
+      "target_dimension": 3,
+      "rank": 3,
+      "multiplicity": 1200
+    },
+    {
+      "source_dimension": 6,
+      "target_dimension": 6,
+      "rank": 6,
+      "multiplicity": 840
+    },
+    {
+      "source_dimension": 10,
+      "target_dimension": 10,
+      "rank": 6,
+      "multiplicity": 1
+    }
+  ],
+  "chain_record": [
+    {
+      "chain_type_count": [
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "start_degree": 0,
+      "total_capacity": 10,
+      "multiplicity_including_factor_permutation": 1,
+      "source_dimension": 300,
+      "target_dimension": 300,
+      "rank": 186,
+      "kernel_dimension": 114,
+      "cokernel_dimension": 114,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        4,
+        1,
+        0,
+        0,
+        0
+      ],
+      "start_degree": 1,
+      "total_capacity": 9,
+      "multiplicity_including_factor_permutation": 30,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        4,
+        0,
+        1,
+        0,
+        0
+      ],
+      "start_degree": 2,
+      "total_capacity": 8,
+      "multiplicity_including_factor_permutation": 100,
+      "source_dimension": 100,
+      "target_dimension": 100,
+      "rank": 36,
+      "kernel_dimension": 64,
+      "cokernel_dimension": 64,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        4,
+        0,
+        0,
+        1,
+        0
+      ],
+      "start_degree": 1,
+      "total_capacity": 8,
+      "multiplicity_including_factor_permutation": 5,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        4,
+        0,
+        0,
+        0,
+        1
+      ],
+      "start_degree": 3,
+      "total_capacity": 8,
+      "multiplicity_including_factor_permutation": 5,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        3,
+        2,
+        0,
+        0,
+        0
+      ],
+      "start_degree": 2,
+      "total_capacity": 8,
+      "multiplicity_including_factor_permutation": 360,
+      "source_dimension": 130,
+      "target_dimension": 130,
+      "rank": 60,
+      "kernel_dimension": 70,
+      "cokernel_dimension": 70,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        3,
+        1,
+        1,
+        0,
+        0
+      ],
+      "start_degree": 3,
+      "total_capacity": 7,
+      "multiplicity_including_factor_permutation": 2400,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        3,
+        1,
+        0,
+        1,
+        0
+      ],
+      "start_degree": 2,
+      "total_capacity": 7,
+      "multiplicity_including_factor_permutation": 120,
+      "source_dimension": 90,
+      "target_dimension": 40,
+      "rank": 18,
+      "kernel_dimension": 72,
+      "cokernel_dimension": 22,
+      "uniform_kernel_from_dimension_mismatch": 50,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        3,
+        1,
+        0,
+        0,
+        1
+      ],
+      "start_degree": 4,
+      "total_capacity": 7,
+      "multiplicity_including_factor_permutation": 120,
+      "source_dimension": 40,
+      "target_dimension": 90,
+      "rank": 18,
+      "kernel_dimension": 22,
+      "cokernel_dimension": 72,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        3,
+        0,
+        2,
+        0,
+        0
+      ],
+      "start_degree": 4,
+      "total_capacity": 6,
+      "multiplicity_including_factor_permutation": 4000,
+      "source_dimension": 30,
+      "target_dimension": 30,
+      "rank": 0,
+      "kernel_dimension": 30,
+      "cokernel_dimension": 30,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        3,
+        0,
+        1,
+        1,
+        0
+      ],
+      "start_degree": 3,
+      "total_capacity": 6,
+      "multiplicity_including_factor_permutation": 400,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        3,
+        0,
+        1,
+        0,
+        1
+      ],
+      "start_degree": 5,
+      "total_capacity": 6,
+      "multiplicity_including_factor_permutation": 400,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        3,
+        0,
+        0,
+        2,
+        0
+      ],
+      "start_degree": 2,
+      "total_capacity": 6,
+      "multiplicity_including_factor_permutation": 10,
+      "source_dimension": 60,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 60,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 50,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      "start_degree": 4,
+      "total_capacity": 6,
+      "multiplicity_including_factor_permutation": 20,
+      "source_dimension": 30,
+      "target_dimension": 30,
+      "rank": 0,
+      "kernel_dimension": 30,
+      "cokernel_dimension": 30,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        3,
+        0,
+        0,
+        0,
+        2
+      ],
+      "start_degree": 6,
+      "total_capacity": 6,
+      "multiplicity_including_factor_permutation": 10,
+      "source_dimension": 10,
+      "target_dimension": 60,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 60,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        3,
+        0,
+        0,
+        0
+      ],
+      "start_degree": 3,
+      "total_capacity": 7,
+      "multiplicity_including_factor_permutation": 2160,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "start_degree": 4,
+      "total_capacity": 6,
+      "multiplicity_including_factor_permutation": 21600,
+      "source_dimension": 40,
+      "target_dimension": 40,
+      "rank": 12,
+      "kernel_dimension": 28,
+      "cokernel_dimension": 28,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        2,
+        0,
+        1,
+        0
+      ],
+      "start_degree": 3,
+      "total_capacity": 6,
+      "multiplicity_including_factor_permutation": 1080,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      "start_degree": 5,
+      "total_capacity": 6,
+      "multiplicity_including_factor_permutation": 1080,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        1,
+        2,
+        0,
+        0
+      ],
+      "start_degree": 5,
+      "total_capacity": 5,
+      "multiplicity_including_factor_permutation": 72000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "start_degree": 4,
+      "total_capacity": 5,
+      "multiplicity_including_factor_permutation": 7200,
+      "source_dimension": 30,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 30,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 20,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "start_degree": 6,
+      "total_capacity": 5,
+      "multiplicity_including_factor_permutation": 7200,
+      "source_dimension": 10,
+      "target_dimension": 30,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 30,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        1,
+        0,
+        2,
+        0
+      ],
+      "start_degree": 3,
+      "total_capacity": 5,
+      "multiplicity_including_factor_permutation": 180,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        1,
+        0,
+        1,
+        1
+      ],
+      "start_degree": 5,
+      "total_capacity": 5,
+      "multiplicity_including_factor_permutation": 360,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "start_degree": 7,
+      "total_capacity": 5,
+      "multiplicity_including_factor_permutation": 180,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        0,
+        3,
+        0,
+        0
+      ],
+      "start_degree": 6,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 80000,
+      "source_dimension": 10,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 4
+    },
+    {
+      "chain_type_count": [
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      "start_degree": 5,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 12000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        0,
+        2,
+        0,
+        1
+      ],
+      "start_degree": 7,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 12000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        0,
+        1,
+        2,
+        0
+      ],
+      "start_degree": 4,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 600,
+      "source_dimension": 20,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 20,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 20,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        0,
+        1,
+        1,
+        1
+      ],
+      "start_degree": 6,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 1200,
+      "source_dimension": 10,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 4
+    },
+    {
+      "chain_type_count": [
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "start_degree": 8,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 600,
+      "source_dimension": 0,
+      "target_dimension": 20,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 20,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        0,
+        0,
+        3,
+        0
+      ],
+      "start_degree": 3,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 10,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        0,
+        0,
+        2,
+        1
+      ],
+      "start_degree": 5,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 30,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      "start_degree": 7,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 30,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        2,
+        0,
+        0,
+        0,
+        3
+      ],
+      "start_degree": 9,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 10,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        4,
+        0,
+        0,
+        0
+      ],
+      "start_degree": 4,
+      "total_capacity": 6,
+      "multiplicity_including_factor_permutation": 6480,
+      "source_dimension": 50,
+      "target_dimension": 50,
+      "rank": 20,
+      "kernel_dimension": 30,
+      "cokernel_dimension": 30,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        3,
+        1,
+        0,
+        0
+      ],
+      "start_degree": 5,
+      "total_capacity": 5,
+      "multiplicity_including_factor_permutation": 86400,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        3,
+        0,
+        1,
+        0
+      ],
+      "start_degree": 4,
+      "total_capacity": 5,
+      "multiplicity_including_factor_permutation": 4320,
+      "source_dimension": 40,
+      "target_dimension": 10,
+      "rank": 6,
+      "kernel_dimension": 34,
+      "cokernel_dimension": 4,
+      "uniform_kernel_from_dimension_mismatch": 30,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      "start_degree": 6,
+      "total_capacity": 5,
+      "multiplicity_including_factor_permutation": 4320,
+      "source_dimension": 10,
+      "target_dimension": 40,
+      "rank": 6,
+      "kernel_dimension": 4,
+      "cokernel_dimension": 34,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "start_degree": 6,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 432000,
+      "source_dimension": 10,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 4
+    },
+    {
+      "chain_type_count": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "start_degree": 5,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 43200,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "start_degree": 7,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 43200,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "start_degree": 4,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 1080,
+      "source_dimension": 30,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 30,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 30,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "start_degree": 6,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 2160,
+      "source_dimension": 10,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 4
+    },
+    {
+      "chain_type_count": [
+        1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "start_degree": 8,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 1080,
+      "source_dimension": 0,
+      "target_dimension": 30,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 30,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        1,
+        3,
+        0,
+        0
+      ],
+      "start_degree": 7,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 960000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        1,
+        2,
+        1,
+        0
+      ],
+      "start_degree": 6,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 144000,
+      "source_dimension": 10,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 10,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "start_degree": 8,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 144000,
+      "source_dimension": 0,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "start_degree": 5,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 7200,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "start_degree": 7,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 14400,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "start_degree": 9,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 7200,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        1,
+        0,
+        3,
+        0
+      ],
+      "start_degree": 4,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 120,
+      "source_dimension": 20,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 20,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 20,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "start_degree": 6,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 360,
+      "source_dimension": 10,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 10,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        1,
+        0,
+        1,
+        2
+      ],
+      "start_degree": 8,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 360,
+      "source_dimension": 0,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        1,
+        0,
+        0,
+        3
+      ],
+      "start_degree": 10,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 120,
+      "source_dimension": 0,
+      "target_dimension": 20,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 20,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        4,
+        0,
+        0
+      ],
+      "start_degree": 8,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 800000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        3,
+        1,
+        0
+      ],
+      "start_degree": 7,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 160000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        3,
+        0,
+        1
+      ],
+      "start_degree": 9,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 160000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      "start_degree": 6,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 12000,
+      "source_dimension": 10,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 10,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "start_degree": 8,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 24000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        2,
+        0,
+        2
+      ],
+      "start_degree": 10,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 12000,
+      "source_dimension": 0,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        1,
+        3,
+        0
+      ],
+      "start_degree": 5,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 400,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "start_degree": 7,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 1200,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "start_degree": 9,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 1200,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        1,
+        0,
+        3
+      ],
+      "start_degree": 11,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 400,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        0,
+        4,
+        0
+      ],
+      "start_degree": 4,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 5,
+      "source_dimension": 10,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 10,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        0,
+        3,
+        1
+      ],
+      "start_degree": 6,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 20,
+      "source_dimension": 10,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 10,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      "start_degree": 8,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 30,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        0,
+        1,
+        3
+      ],
+      "start_degree": 10,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 20,
+      "source_dimension": 0,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        1,
+        0,
+        0,
+        0,
+        4
+      ],
+      "start_degree": 12,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 5,
+      "source_dimension": 0,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      "start_degree": 5,
+      "total_capacity": 5,
+      "multiplicity_including_factor_permutation": 7776,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        4,
+        1,
+        0,
+        0
+      ],
+      "start_degree": 6,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 129600,
+      "source_dimension": 10,
+      "target_dimension": 10,
+      "rank": 6,
+      "kernel_dimension": 4,
+      "cokernel_dimension": 4,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 4
+    },
+    {
+      "chain_type_count": [
+        0,
+        4,
+        0,
+        1,
+        0
+      ],
+      "start_degree": 5,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 6480,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        4,
+        0,
+        0,
+        1
+      ],
+      "start_degree": 7,
+      "total_capacity": 4,
+      "multiplicity_including_factor_permutation": 6480,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        3,
+        2,
+        0,
+        0
+      ],
+      "start_degree": 7,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 864000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        3,
+        1,
+        1,
+        0
+      ],
+      "start_degree": 6,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 86400,
+      "source_dimension": 10,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 10,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        3,
+        1,
+        0,
+        1
+      ],
+      "start_degree": 8,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 86400,
+      "source_dimension": 0,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        3,
+        0,
+        2,
+        0
+      ],
+      "start_degree": 5,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 2160,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        3,
+        0,
+        1,
+        1
+      ],
+      "start_degree": 7,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 4320,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        3,
+        0,
+        0,
+        2
+      ],
+      "start_degree": 9,
+      "total_capacity": 3,
+      "multiplicity_including_factor_permutation": 2160,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        2,
+        3,
+        0,
+        0
+      ],
+      "start_degree": 8,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 2880000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        2,
+        2,
+        1,
+        0
+      ],
+      "start_degree": 7,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 432000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        2,
+        2,
+        0,
+        1
+      ],
+      "start_degree": 9,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 432000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "start_degree": 6,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 21600,
+      "source_dimension": 10,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 10,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      "start_degree": 8,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 43200,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        2,
+        1,
+        0,
+        2
+      ],
+      "start_degree": 10,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 21600,
+      "source_dimension": 0,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        2,
+        0,
+        3,
+        0
+      ],
+      "start_degree": 5,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 360,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        2,
+        0,
+        2,
+        1
+      ],
+      "start_degree": 7,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 1080,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        2,
+        0,
+        1,
+        2
+      ],
+      "start_degree": 9,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 1080,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        2,
+        0,
+        0,
+        3
+      ],
+      "start_degree": 11,
+      "total_capacity": 2,
+      "multiplicity_including_factor_permutation": 360,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        4,
+        0,
+        0
+      ],
+      "start_degree": 9,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 4800000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        3,
+        1,
+        0
+      ],
+      "start_degree": 8,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 960000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        3,
+        0,
+        1
+      ],
+      "start_degree": 10,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 960000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "start_degree": 7,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 72000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        2,
+        1,
+        1
+      ],
+      "start_degree": 9,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 144000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        2,
+        0,
+        2
+      ],
+      "start_degree": 11,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 72000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        1,
+        3,
+        0
+      ],
+      "start_degree": 6,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 2400,
+      "source_dimension": 10,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 10,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "start_degree": 8,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 7200,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "start_degree": 10,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 7200,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        1,
+        0,
+        3
+      ],
+      "start_degree": 12,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 2400,
+      "source_dimension": 0,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        0,
+        4,
+        0
+      ],
+      "start_degree": 5,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 30,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        0,
+        3,
+        1
+      ],
+      "start_degree": 7,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 120,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        0,
+        2,
+        2
+      ],
+      "start_degree": 9,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 180,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        0,
+        1,
+        3
+      ],
+      "start_degree": 11,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 120,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        1,
+        0,
+        0,
+        4
+      ],
+      "start_degree": 13,
+      "total_capacity": 1,
+      "multiplicity_including_factor_permutation": 30,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "start_degree": 10,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 3200000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        4,
+        1,
+        0
+      ],
+      "start_degree": 9,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 800000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        4,
+        0,
+        1
+      ],
+      "start_degree": 11,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 800000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        3,
+        2,
+        0
+      ],
+      "start_degree": 8,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 80000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        3,
+        1,
+        1
+      ],
+      "start_degree": 10,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 160000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        3,
+        0,
+        2
+      ],
+      "start_degree": 12,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 80000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        2,
+        3,
+        0
+      ],
+      "start_degree": 7,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 4000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "start_degree": 9,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 12000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        2,
+        1,
+        2
+      ],
+      "start_degree": 11,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 12000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        2,
+        0,
+        3
+      ],
+      "start_degree": 13,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 4000,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        1,
+        4,
+        0
+      ],
+      "start_degree": 6,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 100,
+      "source_dimension": 10,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 10,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 10,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        1,
+        3,
+        1
+      ],
+      "start_degree": 8,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 400,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "start_degree": 10,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 600,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        1,
+        1,
+        3
+      ],
+      "start_degree": 12,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 400,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        1,
+        0,
+        4
+      ],
+      "start_degree": 14,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 100,
+      "source_dimension": 0,
+      "target_dimension": 10,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 10,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      "start_degree": 5,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 1,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        0,
+        4,
+        1
+      ],
+      "start_degree": 7,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 5,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        0,
+        3,
+        2
+      ],
+      "start_degree": 9,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 10,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        0,
+        2,
+        3
+      ],
+      "start_degree": 11,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 10,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        0,
+        1,
+        4
+      ],
+      "start_degree": 13,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 5,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    },
+    {
+      "chain_type_count": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "start_degree": 15,
+      "total_capacity": 0,
+      "multiplicity_including_factor_permutation": 1,
+      "source_dimension": 0,
+      "target_dimension": 0,
+      "rank": 0,
+      "kernel_dimension": 0,
+      "cokernel_dimension": 0,
+      "uniform_kernel_from_dimension_mismatch": 0,
+      "additional_uniform_kernel_from_socle": 0
+    }
+  ]
+}

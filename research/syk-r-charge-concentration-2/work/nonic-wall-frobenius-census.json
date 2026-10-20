@@ -1,0 +1,5011 @@
+{
+  "method": "Exterior-monomial character enumeration and polynomial arithmetic only; no rank experiment.",
+  "scope": "Selected cyclic Frobenius sectors only; nonlisted weight sectors can have further obstruction.",
+  "dimension": 31,
+  "form_degree": 9,
+  "source_degree": 11,
+  "spectator_dimension": 3,
+  "local_module": {
+    "full": [
+      {
+        "name": "zero",
+        "shift": 0,
+        "multiplicity": 1,
+        "effective_hilbert": [
+          1,
+          1,
+          3,
+          5,
+          5,
+          3,
+          1,
+          1
+        ],
+        "socle_degree": 7
+      },
+      {
+        "name": "long",
+        "shift": 2,
+        "multiplicity": 6,
+        "effective_hilbert": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "socle_degree": 3
+      },
+      {
+        "name": "double_short",
+        "shift": 3,
+        "multiplicity": 6,
+        "effective_hilbert": [
+          1,
+          1
+        ],
+        "socle_degree": 1
+      }
+    ],
+    "long_wall": [
+      {
+        "name": "zero",
+        "shift": 0,
+        "multiplicity": 1,
+        "effective_hilbert": [
+          1,
+          1,
+          5,
+          7,
+          7,
+          5,
+          1,
+          1
+        ],
+        "socle_degree": 7
+      },
+      {
+        "name": "extreme_4",
+        "shift": 3,
+        "multiplicity": 2,
+        "effective_hilbert": [
+          1,
+          1
+        ],
+        "socle_degree": 1
+      }
+    ],
+    "short_wall": [
+      {
+        "name": "zero",
+        "shift": 0,
+        "multiplicity": 1,
+        "effective_hilbert": [
+          1,
+          3,
+          7,
+          13,
+          13,
+          7,
+          3,
+          1
+        ],
+        "socle_degree": 7
+      },
+      {
+        "name": "extreme_2",
+        "shift": 2,
+        "multiplicity": 2,
+        "effective_hilbert": [
+          1,
+          3,
+          3,
+          1
+        ],
+        "socle_degree": 3
+      }
+    ],
+    "free": [
+      {
+        "name": "regular",
+        "shift": 0,
+        "multiplicity": 1,
+        "effective_hilbert": [
+          1,
+          7,
+          21,
+          35,
+          35,
+          21,
+          7,
+          1
+        ],
+        "socle_degree": 7
+      }
+    ]
+  },
+  "parity_formula": "[x^4+x^8+x^10] (1+6x^2+6x^3)^full (1+2x^3)^long_wall (1+2x^2)^short_wall",
+  "incoming_qualification": "Rank 465 holds on a nonempty open by the existing full-torus certificate. Upper semicontinuity of raw kernel dimension makes 465 plus the displayed unconditional cohomology bound a universal raw lower bound within each irreducible invariant coefficient family.",
+  "architecture": [
+    {
+      "architecture": [
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "torus_rank": 8,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        24,
+        24,
+        216,
+        432,
+        1080,
+        2592,
+        3888,
+        6048,
+        7776,
+        5184,
+        1296
+      ],
+      "forced_raw_parity_without_incoming": 11905,
+      "forced_genuine_h11": 11880,
+      "genuine_contribution_by_shift": {
+        "4": 216,
+        "8": 3888,
+        "10": 7776
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 12345,
+      "excluded_by_raw_target_920": true,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 62091,
+          "incoming_dimension": 33,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "long"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 11757,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "long",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 11757,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "long",
+            "long"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 2169,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 11757,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "long"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 2169,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "long",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 2169,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "double_short",
+            "double_short"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "double_short",
+            "long",
+            "double_short"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "double_short",
+            "double_short",
+            "long"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 11757,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "long"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 2169,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "long",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 2169,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "double_short",
+            "double_short"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "zero",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 2169,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "long",
+            "long"
+          ],
+          "shift": 8,
+          "multiplicity": 1296,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 63,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "double_short",
+            "double_short"
+          ],
+          "shift": 10,
+          "multiplicity": 1296,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 7,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "zero",
+            "double_short"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "long",
+            "double_short"
+          ],
+          "shift": 10,
+          "multiplicity": 1296,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 7,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "double_short",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "double_short",
+            "long"
+          ],
+          "shift": 10,
+          "multiplicity": 1296,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 7,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "zero",
+            "long",
+            "double_short"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "zero",
+            "double_short",
+            "long"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "zero",
+            "double_short"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "long",
+            "double_short"
+          ],
+          "shift": 10,
+          "multiplicity": 1296,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 7,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "double_short",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "double_short",
+            "long"
+          ],
+          "shift": 10,
+          "multiplicity": 1296,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 7,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "zero",
+            "long"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "long",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "long",
+            "long"
+          ],
+          "shift": 10,
+          "multiplicity": 1296,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 7,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "full",
+        "full",
+        "short_wall"
+      ],
+      "torus_rank": 7,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        20,
+        18,
+        144,
+        252,
+        540,
+        1080,
+        1296,
+        1512,
+        1296,
+        432
+      ],
+      "forced_raw_parity_without_incoming": 2757,
+      "forced_genuine_h11": 2736,
+      "genuine_contribution_by_shift": {
+        "4": 144,
+        "8": 1296,
+        "10": 1296
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 3201,
+      "excluded_by_raw_target_920": true,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 145947,
+          "incoming_dimension": 49,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 22791,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "long",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 27369,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "long",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 4137,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 27369,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 4137,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "long",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 4973,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "double_short",
+            "double_short",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 113,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 27369,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 4137,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "long",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 4973,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "zero",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 4973,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "long",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 432,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 111,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "double_short",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 129,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "double_short",
+            "extreme_2"
+          ],
+          "shift": 10,
+          "multiplicity": 432,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 9,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "zero",
+            "double_short",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 113,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "double_short",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 129,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "double_short",
+            "extreme_2"
+          ],
+          "shift": 10,
+          "multiplicity": 432,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 9,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 113,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "long",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 129,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "long",
+            "extreme_2"
+          ],
+          "shift": 10,
+          "multiplicity": 432,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 9,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "full",
+        "full",
+        "long_wall"
+      ],
+      "torus_rank": 7,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        18,
+        20,
+        108,
+        252,
+        360,
+        864,
+        1080,
+        864,
+        1296,
+        1296,
+        432
+      ],
+      "forced_raw_parity_without_incoming": 2503,
+      "forced_genuine_h11": 2484,
+      "genuine_contribution_by_shift": {
+        "4": 108,
+        "8": 1080,
+        "10": 1296
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 2949,
+      "excluded_by_raw_target_920": true,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 85605,
+          "incoming_dimension": 35,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "long",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 16095,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 16095,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "long",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 2937,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "double_short",
+            "extreme_4"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "double_short",
+            "long",
+            "extreme_4"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 16095,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "long",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 2937,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "double_short",
+            "extreme_4"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "zero",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 2937,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "double_short",
+            "extreme_4"
+          ],
+          "shift": 10,
+          "multiplicity": 432,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 7,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "zero",
+            "extreme_4"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "long",
+            "extreme_4"
+          ],
+          "shift": 10,
+          "multiplicity": 432,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 7,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "double_short",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 79,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "zero",
+            "long",
+            "extreme_4"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "zero",
+            "extreme_4"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "long",
+            "extreme_4"
+          ],
+          "shift": 10,
+          "multiplicity": 432,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 7,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "double_short",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 79,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "long",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 79,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "full",
+        "full",
+        "free"
+      ],
+      "torus_rank": 6,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        18,
+        18,
+        108,
+        216,
+        324,
+        648,
+        648,
+        216
+      ],
+      "forced_raw_parity_without_incoming": 775,
+      "forced_genuine_h11": 756,
+      "genuine_contribution_by_shift": {
+        "4": 108,
+        "8": 648
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 1221,
+      "excluded_by_raw_target_920": true,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 384201,
+          "incoming_dimension": 87,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "long",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 71607,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 71607,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "long",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 12885,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 71607,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "long",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 12885,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "zero",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 12885,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "double_short",
+            "regular"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 299,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "double_short",
+            "regular"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 299,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "long",
+            "regular"
+          ],
+          "shift": 8,
+          "multiplicity": 216,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 299,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "full",
+        "long_wall",
+        "short_wall"
+      ],
+      "torus_rank": 6,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        14,
+        14,
+        60,
+        124,
+        132,
+        264,
+        264,
+        216,
+        288,
+        144
+      ],
+      "forced_raw_parity_without_incoming": 627,
+      "forced_genuine_h11": 612,
+      "genuine_contribution_by_shift": {
+        "4": 60,
+        "8": 264,
+        "10": 288
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 1077,
+      "excluded_by_raw_target_920": true,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 200685,
+          "incoming_dimension": 51,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 31065,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 37315,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 5561,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "double_short",
+            "extreme_4",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 113,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 37315,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 5561,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "zero",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 6689,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "extreme_4",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 129,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "extreme_4",
+            "extreme_2"
+          ],
+          "shift": 10,
+          "multiplicity": 144,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 9,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "zero",
+            "extreme_4",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 113,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "extreme_4",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 129,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "extreme_4",
+            "extreme_2"
+          ],
+          "shift": 10,
+          "multiplicity": 144,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 9,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 131,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "full",
+        "short_wall",
+        "short_wall"
+      ],
+      "torus_rank": 6,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        16,
+        12,
+        88,
+        120,
+        228,
+        336,
+        288,
+        288,
+        144
+      ],
+      "forced_raw_parity_without_incoming": 537,
+      "forced_genuine_h11": 520,
+      "genuine_contribution_by_shift": {
+        "4": 88,
+        "8": 288,
+        "10": 144
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 985,
+      "excluded_by_raw_target_920": true,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 341811,
+          "incoming_dimension": 69,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 52743,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 52743,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 7833,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 63357,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 9393,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 9393,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 63357,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 9393,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 9393,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "zero",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 11297,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "extreme_2",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 144,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 187,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 209,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 209,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "extreme_2",
+            "extreme_2"
+          ],
+          "shift": 10,
+          "multiplicity": 144,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 11,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "full",
+        "long_wall",
+        "long_wall"
+      ],
+      "torus_rank": 6,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        12,
+        16,
+        36,
+        120,
+        88,
+        144,
+        336,
+        192,
+        144,
+        288,
+        144
+      ],
+      "forced_raw_parity_without_incoming": 529,
+      "forced_genuine_h11": 516,
+      "genuine_contribution_by_shift": {
+        "8": 336,
+        "4": 36,
+        "10": 144
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 981,
+      "excluded_by_raw_target_920": true,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 117795,
+          "incoming_dimension": 37,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 21969,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "extreme_4",
+            "extreme_4"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 21969,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "extreme_4",
+            "extreme_4"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 65,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "zero",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 3957,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "extreme_4",
+            "extreme_4"
+          ],
+          "shift": 10,
+          "multiplicity": 144,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 7,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "zero",
+            "extreme_4"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 79,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "extreme_4",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 79,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "zero",
+            "extreme_4"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 79,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "extreme_4",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 79,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "full",
+        "long_wall",
+        "free"
+      ],
+      "torus_rank": 5,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        12,
+        14,
+        36,
+        96,
+        60,
+        72,
+        144,
+        72
+      ],
+      "forced_raw_parity_without_incoming": 193,
+      "forced_genuine_h11": 180,
+      "genuine_contribution_by_shift": {
+        "4": 36,
+        "8": 144
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 645,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 527415,
+          "incoming_dimension": 89,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 97377,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 97377,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "zero",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 17253,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "double_short",
+            "extreme_4",
+            "regular"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 299,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "long",
+            "extreme_4",
+            "regular"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 299,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "long_wall",
+        "long_wall",
+        "short_wall"
+      ],
+      "torus_rank": 5,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        8,
+        10,
+        12,
+        44,
+        28,
+        48,
+        80,
+        24,
+        48,
+        48
+      ],
+      "forced_raw_parity_without_incoming": 149,
+      "forced_genuine_h11": 140,
+      "genuine_contribution_by_shift": {
+        "8": 80,
+        "4": 12,
+        "10": 48
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 605,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 275315,
+          "incoming_dimension": 53,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 42187,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_4",
+            "extreme_4",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 8,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 113,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 50693,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 7429,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "extreme_4",
+            "extreme_4",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 129,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "extreme_4",
+            "extreme_4",
+            "extreme_2"
+          ],
+          "shift": 10,
+          "multiplicity": 48,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 9,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "zero",
+            "extreme_4",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 131,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "extreme_4",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 131,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "full",
+        "short_wall",
+        "free"
+      ],
+      "torus_rank": 5,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        14,
+        12,
+        60,
+        96,
+        108,
+        144,
+        72
+      ],
+      "forced_raw_parity_without_incoming": 147,
+      "forced_genuine_h11": 132,
+      "genuine_contribution_by_shift": {
+        "4": 60,
+        "8": 72
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 597,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 897753,
+          "incoming_dimension": 115,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 137469,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 165171,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 24177,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 165171,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 24177,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "zero",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 29093,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "double_short",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 8,
+          "multiplicity": 72,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 455,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "long_wall",
+        "short_wall",
+        "short_wall"
+      ],
+      "torus_rank": 5,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        10,
+        8,
+        28,
+        44,
+        36,
+        80,
+        48,
+        48,
+        48
+      ],
+      "forced_raw_parity_without_incoming": 135,
+      "forced_genuine_h11": 124,
+      "genuine_contribution_by_shift": {
+        "4": 28,
+        "8": 48,
+        "10": 48
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 589,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 468525,
+          "incoming_dimension": 71,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 71529,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 71529,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 10433,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 85951,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 12517,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 12517,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "extreme_4",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 209,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "extreme_4",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 209,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "extreme_4",
+            "extreme_2",
+            "extreme_2"
+          ],
+          "shift": 10,
+          "multiplicity": 48,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 11,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "short_wall",
+        "short_wall",
+        "short_wall"
+      ],
+      "torus_rank": 5,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        12,
+        6,
+        48,
+        36,
+        80,
+        72,
+        48,
+        48
+      ],
+      "forced_raw_parity_without_incoming": 109,
+      "forced_genuine_h11": 96,
+      "genuine_contribution_by_shift": {
+        "4": 48,
+        "8": 48
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 561,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 797067,
+          "incoming_dimension": 93,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 121215,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 121215,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 17565,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 121215,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 17565,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 17565,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 145665,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 21073,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 21073,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "extreme_2",
+            "zero",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 21073,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "extreme_2",
+            "extreme_2",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 48,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 299,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "long_wall",
+        "long_wall",
+        "long_wall"
+      ],
+      "torus_rank": 5,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        6,
+        12,
+        0,
+        36,
+        48,
+        0,
+        72,
+        80,
+        0,
+        48,
+        48
+      ],
+      "forced_raw_parity_without_incoming": 79,
+      "forced_genuine_h11": 72,
+      "genuine_contribution_by_shift": {
+        "8": 72
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 537,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 161733,
+          "incoming_dimension": 39,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 29883,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "extreme_4",
+            "extreme_4"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 79,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "extreme_4",
+            "zero",
+            "extreme_4"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 79,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "extreme_4",
+            "extreme_4",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 79,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "short_wall",
+        "short_wall",
+        "short_wall",
+        "short_wall"
+      ],
+      "torus_rank": 4,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        8,
+        0,
+        24,
+        0,
+        32,
+        0,
+        16
+      ],
+      "forced_raw_parity_without_incoming": 49,
+      "forced_genuine_h11": 40,
+      "genuine_contribution_by_shift": {
+        "4": 24,
+        "8": 16
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 505,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 1848987,
+          "incoming_dimension": 121,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 276183,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 276183,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 38769,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 276183,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 38769,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 38769,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "extreme_2",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 276183,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "extreme_2",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 38769,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "extreme_2",
+            "zero",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 38769,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "extreme_2",
+            "extreme_2",
+            "zero",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 38769,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "extreme_2",
+            "extreme_2",
+            "extreme_2",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 16,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 455,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "full",
+        "free",
+        "free"
+      ],
+      "torus_rank": 4,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        12,
+        12,
+        36,
+        72,
+        36
+      ],
+      "forced_raw_parity_without_incoming": 49,
+      "forced_genuine_h11": 36,
+      "genuine_contribution_by_shift": {
+        "4": 36
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 501,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "regular",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 2354499,
+          "incoming_dimension": 177,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "long",
+            "regular",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 429609,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "regular",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 429609,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "long",
+            "regular",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 36,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 74613,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "long_wall",
+        "short_wall",
+        "free"
+      ],
+      "torus_rank": 4,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        8,
+        8,
+        12,
+        28,
+        12,
+        24,
+        24
+      ],
+      "forced_raw_parity_without_incoming": 45,
+      "forced_genuine_h11": 36,
+      "genuine_contribution_by_shift": {
+        "4": 12,
+        "8": 24
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 501,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 1228095,
+          "incoming_dimension": 117,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 185823,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 223357,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 32033,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "double_short",
+            "extreme_4",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 455,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "long_wall",
+        "long_wall",
+        "short_wall",
+        "short_wall"
+      ],
+      "torus_rank": 4,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        4,
+        4,
+        4,
+        16,
+        4,
+        16,
+        16,
+        0,
+        16
+      ],
+      "forced_raw_parity_without_incoming": 41,
+      "forced_genuine_h11": 36,
+      "genuine_contribution_by_shift": {
+        "4": 4,
+        "8": 16,
+        "10": 16
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 501,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 640427,
+          "incoming_dimension": 73,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 96563,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 96563,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 13781,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "extreme_4",
+            "extreme_4",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 8,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 209,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "extreme_4",
+            "extreme_4",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 8,
+          "multiplicity": 8,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 209,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "extreme_4",
+            "extreme_4",
+            "extreme_2",
+            "extreme_2"
+          ],
+          "shift": 10,
+          "multiplicity": 16,
+          "effective_socle": 11,
+          "source_degree": 1,
+          "source_dimension": 11,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "short_wall",
+        "short_wall",
+        "free"
+      ],
+      "torus_rank": 4,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        10,
+        6,
+        28,
+        24,
+        24,
+        24
+      ],
+      "forced_raw_parity_without_incoming": 39,
+      "forced_genuine_h11": 28,
+      "genuine_contribution_by_shift": {
+        "4": 28
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 493,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 2087721,
+          "incoming_dimension": 147,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 314517,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 314517,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 44829,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 378063,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 53805,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "long",
+            "extreme_2",
+            "zero",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 53805,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "long_wall",
+        "long_wall",
+        "free"
+      ],
+      "torus_rank": 4,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        6,
+        10,
+        0,
+        24,
+        28,
+        0,
+        24,
+        24
+      ],
+      "forced_raw_parity_without_incoming": 31,
+      "forced_genuine_h11": 24,
+      "genuine_contribution_by_shift": {
+        "8": 24
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 489,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 722169,
+          "incoming_dimension": 91,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 131883,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "extreme_4",
+            "extreme_4",
+            "regular"
+          ],
+          "shift": 8,
+          "multiplicity": 24,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 299,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "long_wall",
+        "long_wall",
+        "long_wall",
+        "short_wall"
+      ],
+      "torus_rank": 4,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        2,
+        6,
+        0,
+        12,
+        12,
+        0,
+        24,
+        8,
+        0,
+        16
+      ],
+      "forced_raw_parity_without_incoming": 27,
+      "forced_genuine_h11": 24,
+      "genuine_contribution_by_shift": {
+        "8": 24
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 489,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 376701,
+          "incoming_dimension": 55,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 57045,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_4",
+            "extreme_4",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 8,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 131,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "extreme_4",
+            "zero",
+            "extreme_4",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 8,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 131,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "extreme_4",
+            "extreme_4",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 8,
+          "multiplicity": 8,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 131,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "long_wall",
+        "short_wall",
+        "short_wall",
+        "short_wall"
+      ],
+      "torus_rank": 4,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        6,
+        2,
+        12,
+        12,
+        8,
+        24,
+        0,
+        16
+      ],
+      "forced_raw_parity_without_incoming": 19,
+      "forced_genuine_h11": 12,
+      "genuine_contribution_by_shift": {
+        "4": 12
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 477,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 1088397,
+          "incoming_dimension": 95,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 163361,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 163361,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 23129,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "zero",
+            "zero"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 163361,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "zero",
+            "extreme_2"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 23129,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "extreme_2",
+            "zero"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 23129,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "long_wall",
+        "long_wall",
+        "long_wall",
+        "long_wall"
+      ],
+      "torus_rank": 4,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        24,
+        0,
+        0,
+        32,
+        0,
+        0,
+        16
+      ],
+      "forced_raw_parity_without_incoming": 1,
+      "forced_genuine_h11": 0,
+      "genuine_contribution_by_shift": {},
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 465,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "zero"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 221499,
+          "incoming_dimension": 41,
+          "forced_genuine": false
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "short_wall",
+        "free",
+        "free"
+      ],
+      "torus_rank": 3,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        8,
+        6,
+        12,
+        12
+      ],
+      "forced_raw_parity_without_incoming": 21,
+      "forced_genuine_h11": 12,
+      "genuine_contribution_by_shift": {
+        "4": 12
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 477,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "regular",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 5458683,
+          "incoming_dimension": 217,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "regular",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 813675,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "regular",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 978405,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "extreme_2",
+            "regular",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 12,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 136629,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "short_wall",
+        "short_wall",
+        "short_wall",
+        "free"
+      ],
+      "torus_rank": 3,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        6,
+        0,
+        12,
+        0,
+        8
+      ],
+      "forced_raw_parity_without_incoming": 19,
+      "forced_genuine_h11": 12,
+      "genuine_contribution_by_shift": {
+        "4": 12
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 477,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 4826817,
+          "incoming_dimension": 183,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 712557,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 712557,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 97869,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "extreme_2",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 712557,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "extreme_2",
+            "zero",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 97869,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        },
+        {
+          "sector": [
+            "extreme_2",
+            "extreme_2",
+            "zero",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 97869,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "long_wall",
+        "long_wall",
+        "short_wall",
+        "free"
+      ],
+      "torus_rank": 3,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        2,
+        4,
+        0,
+        8,
+        4,
+        0,
+        8
+      ],
+      "forced_raw_parity_without_incoming": 11,
+      "forced_genuine_h11": 8,
+      "genuine_contribution_by_shift": {
+        "8": 8
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 473,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 1674809,
+          "incoming_dimension": 119,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 249889,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "extreme_4",
+            "extreme_4",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 8,
+          "multiplicity": 8,
+          "effective_socle": 15,
+          "source_degree": 3,
+          "source_dimension": 455,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "long_wall",
+        "short_wall",
+        "short_wall",
+        "free"
+      ],
+      "torus_rank": 3,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        4,
+        2,
+        4,
+        8,
+        0,
+        8
+      ],
+      "forced_raw_parity_without_incoming": 9,
+      "forced_genuine_h11": 4,
+      "genuine_contribution_by_shift": {
+        "4": 4
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 469,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 2843847,
+          "incoming_dimension": 149,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 422127,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "zero",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 422127,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "extreme_2",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 58565,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "long_wall",
+        "free",
+        "free"
+      ],
+      "torus_rank": 3,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        6,
+        8,
+        0,
+        12,
+        12
+      ],
+      "forced_raw_parity_without_incoming": 7,
+      "forced_genuine_h11": 0,
+      "genuine_contribution_by_shift": {},
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 465,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "regular",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 3213717,
+          "incoming_dimension": 179,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "zero",
+            "regular",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 578835,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "long_wall",
+        "long_wall",
+        "long_wall",
+        "free"
+      ],
+      "torus_rank": 3,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        0,
+        6,
+        0,
+        0,
+        12,
+        0,
+        0,
+        8
+      ],
+      "forced_raw_parity_without_incoming": 1,
+      "forced_genuine_h11": 0,
+      "genuine_contribution_by_shift": {},
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 465,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "zero",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 985935,
+          "incoming_dimension": 93,
+          "forced_genuine": false
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "short_wall",
+        "short_wall",
+        "free",
+        "free"
+      ],
+      "torus_rank": 2,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        4,
+        0,
+        4
+      ],
+      "forced_raw_parity_without_incoming": 9,
+      "forced_genuine_h11": 4,
+      "genuine_contribution_by_shift": {
+        "4": 4
+      },
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 469,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "regular",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 12573387,
+          "incoming_dimension": 261,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "regular",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 1831467,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "extreme_2",
+            "zero",
+            "regular",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 1831467,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "extreme_2",
+            "extreme_2",
+            "regular",
+            "regular"
+          ],
+          "shift": 4,
+          "multiplicity": 4,
+          "effective_socle": 23,
+          "source_degree": 7,
+          "source_dimension": 245157,
+          "incoming_dimension": 0,
+          "forced_genuine": true
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "full",
+        "free",
+        "free",
+        "free"
+      ],
+      "torus_rank": 2,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        6,
+        6
+      ],
+      "forced_raw_parity_without_incoming": 7,
+      "forced_genuine_h11": 0,
+      "genuine_contribution_by_shift": {},
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 465,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "regular",
+            "regular",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 14244705,
+          "incoming_dimension": 303,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "long",
+            "regular",
+            "regular",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 6,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 2523675,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "long_wall",
+        "long_wall",
+        "free",
+        "free"
+      ],
+      "torus_rank": 2,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        0,
+        4,
+        0,
+        0,
+        4
+      ],
+      "forced_raw_parity_without_incoming": 1,
+      "forced_genuine_h11": 0,
+      "genuine_contribution_by_shift": {},
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 465,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "regular",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 4371387,
+          "incoming_dimension": 181,
+          "forced_genuine": false
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "long_wall",
+        "short_wall",
+        "free",
+        "free"
+      ],
+      "torus_rank": 2,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        2,
+        2,
+        0,
+        4
+      ],
+      "forced_raw_parity_without_incoming": 3,
+      "forced_genuine_h11": 0,
+      "genuine_contribution_by_shift": {},
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 465,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "zero",
+            "regular",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 7415493,
+          "incoming_dimension": 219,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "zero",
+            "extreme_2",
+            "regular",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 1086933,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "long_wall",
+        "free",
+        "free",
+        "free"
+      ],
+      "torus_rank": 1,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "forced_raw_parity_without_incoming": 1,
+      "forced_genuine_h11": 0,
+      "genuine_contribution_by_shift": {},
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 465,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "regular",
+            "regular",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 19292055,
+          "incoming_dimension": 305,
+          "forced_genuine": false
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "short_wall",
+        "free",
+        "free",
+        "free"
+      ],
+      "torus_rank": 1,
+      "shift_multiplicity_polynomial": [
+        1,
+        0,
+        2
+      ],
+      "forced_raw_parity_without_incoming": 3,
+      "forced_genuine_h11": 0,
+      "genuine_contribution_by_shift": {},
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 465,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "zero",
+            "regular",
+            "regular",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 32673225,
+          "incoming_dimension": 355,
+          "forced_genuine": false
+        },
+        {
+          "sector": [
+            "extreme_2",
+            "regular",
+            "regular",
+            "regular"
+          ],
+          "shift": 2,
+          "multiplicity": 2,
+          "effective_socle": 27,
+          "source_degree": 9,
+          "source_dimension": 4686825,
+          "incoming_dimension": 1,
+          "forced_genuine": false
+        }
+      ]
+    },
+    {
+      "architecture": [
+        "free",
+        "free",
+        "free",
+        "free"
+      ],
+      "torus_rank": 0,
+      "shift_multiplicity_polynomial": [
+        1
+      ],
+      "forced_raw_parity_without_incoming": 1,
+      "forced_genuine_h11": 0,
+      "genuine_contribution_by_shift": {},
+      "generic_incoming_rank": 465,
+      "universal_raw_lower_bound_using_genericity": 465,
+      "excluded_by_raw_target_920": false,
+      "forced_sector": [
+        {
+          "sector": [
+            "regular",
+            "regular",
+            "regular",
+            "regular"
+          ],
+          "shift": 0,
+          "multiplicity": 1,
+          "effective_socle": 31,
+          "source_degree": 11,
+          "source_dimension": 84672315,
+          "incoming_dimension": 465,
+          "forced_genuine": false
+        }
+      ]
+    }
+  ]
+}

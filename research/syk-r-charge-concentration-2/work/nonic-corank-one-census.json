@@ -1,0 +1,1268 @@
+{
+  "status": "exact finite weight census; no matrix or rank calculation",
+  "scope": "C=sum_i a_i b_i with fixed T9-invariant cubics a_i and b_i in (Lambda^6 V)^(ker delta)",
+  "dimension": 31,
+  "local_weight_support": [
+    {
+      "weight": [
+        -2,
+        -2
+      ],
+      "type": "double_short",
+      "degree_support": [
+        3,
+        4
+      ]
+    },
+    {
+      "weight": [
+        -2,
+        -1
+      ],
+      "type": "long",
+      "degree_support": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "weight": [
+        -2,
+        0
+      ],
+      "type": "double_short",
+      "degree_support": [
+        3,
+        4
+      ]
+    },
+    {
+      "weight": [
+        -1,
+        -2
+      ],
+      "type": "long",
+      "degree_support": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "weight": [
+        -1,
+        -1
+      ],
+      "type": "short",
+      "degree_support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "weight": [
+        -1,
+        0
+      ],
+      "type": "short",
+      "degree_support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "weight": [
+        -1,
+        1
+      ],
+      "type": "long",
+      "degree_support": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "weight": [
+        0,
+        -2
+      ],
+      "type": "double_short",
+      "degree_support": [
+        3,
+        4
+      ]
+    },
+    {
+      "weight": [
+        0,
+        -1
+      ],
+      "type": "short",
+      "degree_support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "weight": [
+        0,
+        0
+      ],
+      "type": "zero",
+      "degree_support": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "weight": [
+        0,
+        1
+      ],
+      "type": "short",
+      "degree_support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "weight": [
+        0,
+        2
+      ],
+      "type": "double_short",
+      "degree_support": [
+        3,
+        4
+      ]
+    },
+    {
+      "weight": [
+        1,
+        -1
+      ],
+      "type": "long",
+      "degree_support": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "weight": [
+        1,
+        0
+      ],
+      "type": "short",
+      "degree_support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "weight": [
+        1,
+        1
+      ],
+      "type": "short",
+      "degree_support": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "weight": [
+        1,
+        2
+      ],
+      "type": "long",
+      "degree_support": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "weight": [
+        2,
+        0
+      ],
+      "type": "double_short",
+      "degree_support": [
+        3,
+        4
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1
+      ],
+      "type": "long",
+      "degree_support": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "weight": [
+        2,
+        2
+      ],
+      "type": "double_short",
+      "degree_support": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nonzero_E6_weight_count": 69986,
+  "E6_weight_coordinate_gcd_count": {
+    "1": 69746,
+    "2": 240
+  },
+  "primitive_canonical_direction_count": 32,
+  "multiple_local_direction_count": 26,
+  "zero_or_one_local_direction_count": 6,
+  "old_bad_weight_count": 7776,
+  "minimum_isolated_multiple_local_weight_count": 2808,
+  "minimum_multiple_local_direction": [
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "short",
+        "short"
+      ],
+      "nonzero_local_count": 2,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "minimum_degree": 2,
+      "allowed_nonzero_step": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "isolated_bad_weight_count": 2808,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 2808
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "short",
+        "short"
+      ],
+      "nonzero_local_count": 2,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "minimum_degree": 3,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 2808,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 2808
+    }
+  ],
+  "universal_corank_one_cohomology_lower_bound": 648,
+  "generic_incoming_rank_from_separate_certificate": 465,
+  "uniform_raw_kernel_lower_bound": 1113,
+  "required_raw_kernel_upper_bound": 920,
+  "direction": [
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "zero",
+        "zero"
+      ],
+      "nonzero_local_count": 0,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "minimum_degree": 1,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 0,
+      "proof": "retained three-local-torus obstruction",
+      "cohomology_lower_bound": 648
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "zero",
+        "short"
+      ],
+      "nonzero_local_count": 1,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "minimum_degree": 1,
+      "allowed_nonzero_step": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "isolated_bad_weight_count": 0,
+      "proof": "retained three-local-torus obstruction",
+      "cohomology_lower_bound": 648
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "zero",
+        "short"
+      ],
+      "nonzero_local_count": 1,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "minimum_degree": 2,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 1296,
+      "proof": "retained three-local-torus obstruction",
+      "cohomology_lower_bound": 648
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "zero",
+        "long"
+      ],
+      "nonzero_local_count": 1,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "minimum_degree": 2,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 1296,
+      "proof": "retained three-local-torus obstruction",
+      "cohomology_lower_bound": 648
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "zero",
+        "long"
+      ],
+      "nonzero_local_count": 1,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        1
+      ],
+      "minimum_degree": 3,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 1296,
+      "proof": "retained three-local-torus obstruction",
+      "cohomology_lower_bound": 648
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "zero",
+        "double_short"
+      ],
+      "nonzero_local_count": 1,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "minimum_degree": 4,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 1296,
+      "proof": "retained three-local-torus obstruction",
+      "cohomology_lower_bound": 648
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "short",
+        "short"
+      ],
+      "nonzero_local_count": 2,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "minimum_degree": 2,
+      "allowed_nonzero_step": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "isolated_bad_weight_count": 2808,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 2808
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "short",
+        "short"
+      ],
+      "nonzero_local_count": 2,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "minimum_degree": 3,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 2808,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 2808
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "short",
+        "long"
+      ],
+      "nonzero_local_count": 2,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "minimum_degree": 3,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 4032,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 4032
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "short",
+        "long"
+      ],
+      "nonzero_local_count": 2,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        -1,
+        1
+      ],
+      "minimum_degree": 4,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 4320,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 4320
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "short",
+        "double_short"
+      ],
+      "nonzero_local_count": 2,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "minimum_degree": 4,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 3960,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 3960
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "short",
+        "double_short"
+      ],
+      "nonzero_local_count": 2,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "minimum_degree": 5,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 4536,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 4536
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "long",
+        "long"
+      ],
+      "nonzero_local_count": 2,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "minimum_degree": 4,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 5112,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 5112
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "long",
+        "long"
+      ],
+      "nonzero_local_count": 2,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "minimum_degree": 5,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 5112,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 5112
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "long",
+        "double_short"
+      ],
+      "nonzero_local_count": 2,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        2,
+        0,
+        0
+      ],
+      "minimum_degree": 5,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 5040,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 5040
+    },
+    {
+      "local_type": [
+        "zero",
+        "zero",
+        "long",
+        "double_short"
+      ],
+      "nonzero_local_count": 2,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        2,
+        0,
+        1
+      ],
+      "minimum_degree": 6,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 5040,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 5040
+    },
+    {
+      "local_type": [
+        "zero",
+        "short",
+        "short",
+        "short"
+      ],
+      "nonzero_local_count": 3,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "minimum_degree": 3,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 4752,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 4752
+    },
+    {
+      "local_type": [
+        "zero",
+        "short",
+        "short",
+        "short"
+      ],
+      "nonzero_local_count": 3,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "minimum_degree": 4,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 5040,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 5040
+    },
+    {
+      "local_type": [
+        "zero",
+        "short",
+        "short",
+        "long"
+      ],
+      "nonzero_local_count": 3,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "minimum_degree": 4,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 5628,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 5628
+    },
+    {
+      "local_type": [
+        "zero",
+        "short",
+        "short",
+        "long"
+      ],
+      "nonzero_local_count": 3,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        -1,
+        1
+      ],
+      "minimum_degree": 5,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 5628,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 5628
+    },
+    {
+      "local_type": [
+        "zero",
+        "short",
+        "short",
+        "double_short"
+      ],
+      "nonzero_local_count": 3,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "minimum_degree": 5,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 5640,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 5640
+    },
+    {
+      "local_type": [
+        "zero",
+        "short",
+        "short",
+        "double_short"
+      ],
+      "nonzero_local_count": 3,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "minimum_degree": 6,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 5640,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 5640
+    },
+    {
+      "local_type": [
+        "zero",
+        "short",
+        "long",
+        "long"
+      ],
+      "nonzero_local_count": 3,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "minimum_degree": 5,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 6252,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 6252
+    },
+    {
+      "local_type": [
+        "zero",
+        "short",
+        "long",
+        "long"
+      ],
+      "nonzero_local_count": 3,
+      "spectator": 1,
+      "delta": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "minimum_degree": 6,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 6252,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 6252
+    },
+    {
+      "local_type": [
+        "zero",
+        "short",
+        "long",
+        "double_short"
+      ],
+      "nonzero_local_count": 3,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        -1,
+        2,
+        0,
+        0
+      ],
+      "minimum_degree": 6,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 6180,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 6180
+    },
+    {
+      "local_type": [
+        "zero",
+        "long",
+        "long",
+        "long"
+      ],
+      "nonzero_local_count": 3,
+      "spectator": 0,
+      "delta": [
+        0,
+        0,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "minimum_degree": 6,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 6696,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 6696
+    },
+    {
+      "local_type": [
+        "short",
+        "short",
+        "short",
+        "short"
+      ],
+      "nonzero_local_count": 4,
+      "spectator": 0,
+      "delta": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "minimum_degree": 4,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 6048,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 6048
+    },
+    {
+      "local_type": [
+        "short",
+        "short",
+        "short",
+        "short"
+      ],
+      "nonzero_local_count": 4,
+      "spectator": 1,
+      "delta": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "minimum_degree": 5,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 6048,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 6048
+    },
+    {
+      "local_type": [
+        "short",
+        "short",
+        "short",
+        "long"
+      ],
+      "nonzero_local_count": 4,
+      "spectator": 0,
+      "delta": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "minimum_degree": 5,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 6552,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 6552
+    },
+    {
+      "local_type": [
+        "short",
+        "short",
+        "short",
+        "long"
+      ],
+      "nonzero_local_count": 4,
+      "spectator": 1,
+      "delta": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        -1,
+        1
+      ],
+      "minimum_degree": 6,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 6552,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 6552
+    },
+    {
+      "local_type": [
+        "short",
+        "short",
+        "short",
+        "double_short"
+      ],
+      "nonzero_local_count": 4,
+      "spectator": 0,
+      "delta": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "minimum_degree": 6,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 6480,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 6480
+    },
+    {
+      "local_type": [
+        "short",
+        "short",
+        "long",
+        "long"
+      ],
+      "nonzero_local_count": 4,
+      "spectator": 0,
+      "delta": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        -1,
+        1,
+        -1,
+        0
+      ],
+      "minimum_degree": 6,
+      "allowed_nonzero_step": [
+        -1,
+        1
+      ],
+      "isolated_bad_weight_count": 6910,
+      "proof": "isolated old weight",
+      "cohomology_lower_bound": 6910
+    }
+  ]
+}

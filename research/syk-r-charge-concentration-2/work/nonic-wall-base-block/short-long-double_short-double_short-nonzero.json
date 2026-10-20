@@ -1,0 +1,140 @@
+{
+  "status": "exact physical nonic wall block rank and kernel",
+  "prime": 32003,
+  "seed": 2026102131091635,
+  "local_type": [
+    "short",
+    "long",
+    "double_short",
+    "double_short"
+  ],
+  "spectator_type": "nonzero",
+  "weight": [
+    1,
+    0,
+    1,
+    -1,
+    2,
+    0,
+    2,
+    0,
+    1
+  ],
+  "coefficient_record": "nonic-wall-coefficient.json",
+  "coefficient_record_sha256": "7a2907de196a2f5c45074281b2be97231a5defb5a80752a306e2c53d5932ae63",
+  "source_degree": 11,
+  "target_degree": 20,
+  "source_basis_mask": [
+    441747715,
+    441747792,
+    441747842,
+    441764098,
+    443844866,
+    1515489538
+  ],
+  "opposite_degree_eleven_basis_mask": [
+    629868037,
+    629868072,
+    629868164,
+    629884420,
+    631965188,
+    1703609860
+  ],
+  "target_basis_mask": [
+    1517615610,
+    1517615575,
+    1517615483,
+    1517599227,
+    1515518459,
+    443873787
+  ],
+  "source_basis_sha256": "2a79ce7684f63eaad90f68f2c8358553f4954a1a8da674b974e4a660a76ff3ad",
+  "target_basis_sha256": "996bae0bfda4cfc9d8e5449a9331535e55674ecdd4392f4cf6ddf77e3e3d9c43",
+  "incoming_source_basis_mask": [],
+  "row_count": 6,
+  "column_count": 6,
+  "rank": 6,
+  "nullity": 0,
+  "incoming_rank": 0,
+  "cohomology_dimension": 0,
+  "actual_incoming_composition_zero": true,
+  "incoming_composition_test_column_count": 0,
+  "kernel_basis_encoding": "each vector is a list of [source-column index, field coefficient]",
+  "kernel_basis": [],
+  "maximal_minor": {
+    "row_index": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "column_index": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "determinant_mod_prime": 15918
+  },
+  "nonzero_entry_count": 29,
+  "matrix_sha256": "33993c155e9b8353c8793576f9cb1bb83d9a06871e44819c5bbf9beaec1cb8d1",
+  "matrix_digest_encoding": "unique entries in column/coefficient order, little-endian <IIH>",
+  "matrix_row": [
+    [
+      0,
+      8175,
+      0,
+      2241,
+      9674,
+      31687
+    ],
+    [
+      22119,
+      29883,
+      11259,
+      31916,
+      21850,
+      24351
+    ],
+    [
+      0,
+      11259,
+      0,
+      14196,
+      5414,
+      30521
+    ],
+    [
+      29762,
+      29249,
+      14196,
+      0,
+      17187,
+      18643
+    ],
+    [
+      9674,
+      30173,
+      26589,
+      17187,
+      0,
+      19464
+    ],
+    [
+      316,
+      12596,
+      30521,
+      13360,
+      19464,
+      0
+    ]
+  ],
+  "construction_seconds": 0.010321583016775548,
+  "rank_seconds": 9.834009688347578e-06,
+  "script_sha256": "d9dcda36b3655e4f072ee7afe23bc7a1188bec95f72b07fde928a452ab63f77f",
+  "other_weight_blocks_tested": false
+}

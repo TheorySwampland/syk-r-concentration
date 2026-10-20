@@ -1,0 +1,53 @@
+{
+  "status": "exact physical residual pairing generated; no dense Schur calculation launched",
+  "ambient_dimension": 31,
+  "basis_degree": 11,
+  "coefficient_degree": 9,
+  "prime": 251,
+  "coordinate": 0,
+  "rows": 28756,
+  "columns": 28756,
+  "coefficient_records": 11485,
+  "coefficient_coordinate_absent": 8265,
+  "coefficient_zero_with_coordinate": 14,
+  "coefficient_used": 3206,
+  "nonzero_records": 905096,
+  "minimum_row_degree": 0,
+  "maximum_row_degree": 188,
+  "matrix_bytes": 9050960,
+  "seconds": 0.0611978,
+  "pairing": "top(row wedge coefficient wedge column)",
+  "basis_order": "same original U input basis for row and column",
+  "record_format": "little-endian packed <IIH>",
+  "both_skew_entries_emitted": true,
+  "triplet_file": {
+    "path": "tmp/nonic-finite-star-D.bin",
+    "path_base": "research unit root",
+    "bytes": 9050960,
+    "sha256": "85e4f6476f0cff401b2002e532cbc311c63a9512c15283f1353d21ce40643b28"
+  },
+  "constructor_source": {
+    "path": "work/nonic-wall-D-stream.cpp",
+    "path_base": "research unit root",
+    "bytes": 7424,
+    "sha256": "6d316f88a34a5e5942065b9f57ee154cb38a858c01b5472deaef0c66566f7c8f"
+  },
+  "included_constructor_source": {
+    "path": "work/nonic-wall-star-stream.cpp",
+    "path_base": "research unit root",
+    "bytes": 12939,
+    "sha256": "3080002288aa77b4dcc5a4fdd54c836f9d63913a8e3b2da797fc852c5c26958e"
+  },
+  "basis": {
+    "path": "work/nonic-finite-star-column-mask.bin",
+    "path_base": "research unit root",
+    "bytes": 115024,
+    "sha256": "b493dd069237ca5f284bb9d6bf83d7633c854debb4c85ff38eff72914fe6066f"
+  },
+  "coefficient": {
+    "path": "work/nonic-finite-star-coefficient.bin",
+    "path_base": "research unit root",
+    "bytes": 68910,
+    "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961"
+  }
+}

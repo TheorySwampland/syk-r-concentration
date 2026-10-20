@@ -1,0 +1,251 @@
+{
+  "status": "tiny_fixture_check_passed_no_wall_rank",
+  "engine_source_sha256": "c29d3ac672cae3e3f8ad47dc742e67fcc65e0df19ae0b5ab70b9c32254c6b745",
+  "wrapper_sha256": "52e4e5763f0079eb981b69614c388e3564800f0861a2f0978cd6581a8d6385de",
+  "maximum_fixture_dimension": 6,
+  "case_count": 18,
+  "rank_and_ordered_minor_checked_against_known_rank_and_Leibniz_determinant": true,
+  "all_three_formats_and_both_fields_checked": true,
+  "duplicate_triplets_checked_by_cancelling_pair": true,
+  "binary_and_text_sha256_checked": true,
+  "oversize_rejected_before_output_change": true,
+  "record": [
+    {
+      "case": "rank_two-251-triplet-u32-u32-u16",
+      "rank": 2,
+      "minor_determinant": 15,
+      "rank_seconds": 0.002225333,
+      "peak_resident_bytes": 7356416
+    },
+    {
+      "case": "rank_two-251-dense-u16",
+      "rank": 2,
+      "minor_determinant": 15,
+      "rank_seconds": 5.6167e-05,
+      "peak_resident_bytes": 6815744
+    },
+    {
+      "case": "rank_two-251-text-triplet",
+      "rank": 2,
+      "minor_determinant": 15,
+      "rank_seconds": 4.8084e-05,
+      "peak_resident_bytes": 6668288
+    },
+    {
+      "case": "permuted_rank_four-251-triplet-u32-u32-u16",
+      "rank": 4,
+      "minor_determinant": 151,
+      "rank_seconds": 4.3708e-05,
+      "peak_resident_bytes": 7323648
+    },
+    {
+      "case": "permuted_rank_four-251-dense-u16",
+      "rank": 4,
+      "minor_determinant": 151,
+      "rank_seconds": 4.4833e-05,
+      "peak_resident_bytes": 6815744
+    },
+    {
+      "case": "permuted_rank_four-251-text-triplet",
+      "rank": 4,
+      "minor_determinant": 151,
+      "rank_seconds": 4.4958e-05,
+      "peak_resident_bytes": 6651904
+    },
+    {
+      "case": "zero-251-triplet-u32-u32-u16",
+      "rank": 0,
+      "minor_determinant": 1,
+      "rank_seconds": 1.5416e-05,
+      "peak_resident_bytes": 7241728
+    },
+    {
+      "case": "zero-251-dense-u16",
+      "rank": 0,
+      "minor_determinant": 1,
+      "rank_seconds": 2.1e-05,
+      "peak_resident_bytes": 6750208
+    },
+    {
+      "case": "zero-251-text-triplet",
+      "rank": 0,
+      "minor_determinant": 1,
+      "rank_seconds": 1.6791e-05,
+      "peak_resident_bytes": 6553600
+    },
+    {
+      "case": "rank_two-32003-triplet-u32-u32-u16",
+      "rank": 2,
+      "minor_determinant": 15,
+      "rank_seconds": 0.000323709,
+      "peak_resident_bytes": 7356416
+    },
+    {
+      "case": "rank_two-32003-dense-u16",
+      "rank": 2,
+      "minor_determinant": 15,
+      "rank_seconds": 5.8583e-05,
+      "peak_resident_bytes": 6799360
+    },
+    {
+      "case": "rank_two-32003-text-triplet",
+      "rank": 2,
+      "minor_determinant": 15,
+      "rank_seconds": 4.8042e-05,
+      "peak_resident_bytes": 6668288
+    },
+    {
+      "case": "permuted_rank_four-32003-triplet-u32-u32-u16",
+      "rank": 4,
+      "minor_determinant": 1155,
+      "rank_seconds": 5.025e-05,
+      "peak_resident_bytes": 7323648
+    },
+    {
+      "case": "permuted_rank_four-32003-dense-u16",
+      "rank": 4,
+      "minor_determinant": 1155,
+      "rank_seconds": 0.000104917,
+      "peak_resident_bytes": 6815744
+    },
+    {
+      "case": "permuted_rank_four-32003-text-triplet",
+      "rank": 4,
+      "minor_determinant": 1155,
+      "rank_seconds": 5.2375e-05,
+      "peak_resident_bytes": 6651904
+    },
+    {
+      "case": "zero-32003-triplet-u32-u32-u16",
+      "rank": 0,
+      "minor_determinant": 1,
+      "rank_seconds": 3.6041e-05,
+      "peak_resident_bytes": 7274496
+    },
+    {
+      "case": "zero-32003-dense-u16",
+      "rank": 0,
+      "minor_determinant": 1,
+      "rank_seconds": 1.8625e-05,
+      "peak_resident_bytes": 6701056
+    },
+    {
+      "case": "zero-32003-text-triplet",
+      "rank": 0,
+      "minor_determinant": 1,
+      "rank_seconds": 2.3708e-05,
+      "peak_resident_bytes": 6619136
+    }
+  ],
+  "fixture": [
+    {
+      "name": "rank_two",
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0,
+          7
+        ],
+        [
+          0,
+          3,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          6,
+          5,
+          8,
+          7
+        ]
+      ],
+      "rank": 2,
+      "reason": "Two nonzero independent rows; fourth row equals second plus twice third."
+    },
+    {
+      "name": "permuted_rank_four",
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 4,
+      "reason": "Four nonzero entries occupy distinct rows and columns."
+    },
+    {
+      "name": "zero",
+      "matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "rank": 0,
+      "reason": "Zero matrix."
+    }
+  ],
+  "duplicate_triplet_fixture": "At (0,0), append +7 and -7 (canonical residues for the binary format).",
+  "minor_check": "Reconstruct the matrix selected by the reported ordered row and column lists; compare the sum over signed permutations with the reported determinant modulo p."
+}

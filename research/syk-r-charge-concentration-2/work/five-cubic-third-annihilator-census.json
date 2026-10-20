@@ -1,0 +1,109 @@
+{
+  "status": "exact layer count; analytic bridge uses the prior local certificate",
+  "script_sha256": "2282f33030d6cf1045b610419fbc17a283ed2eeb791fe1d5e09907310769bbaf",
+  "input_census_sha256": "3de7ef07563cded6efe862860d6314fd291d1d1bed8367c3b67106e74449c208",
+  "S3_dimension": 165722960,
+  "S3_layer": [
+    {
+      "ideal_degree": 0,
+      "homology_count": 3,
+      "dimension": 122821920
+    },
+    {
+      "ideal_degree": 0,
+      "homology_count": 4,
+      "dimension": 2657205
+    },
+    {
+      "ideal_degree": 1,
+      "homology_count": 2,
+      "dimension": 36894690
+    },
+    {
+      "ideal_degree": 1,
+      "homology_count": 3,
+      "dimension": 393660
+    },
+    {
+      "ideal_degree": 2,
+      "homology_count": 1,
+      "dimension": 2869020
+    },
+    {
+      "ideal_degree": 2,
+      "homology_count": 2,
+      "dimension": 21870
+    },
+    {
+      "ideal_degree": 3,
+      "homology_count": 0,
+      "dimension": 64050
+    },
+    {
+      "ideal_degree": 3,
+      "homology_count": 1,
+      "dimension": 540
+    },
+    {
+      "ideal_degree": 4,
+      "homology_count": 0,
+      "dimension": 5
+    }
+  ],
+  "S3_intersection_with_ideal_power": {
+    "0": 165722960,
+    "1": 40243835,
+    "2": 2955485,
+    "3": 64595,
+    "4": 5,
+    "5": 0
+  },
+  "C_S3_target": {
+    "space": "(J intersect Ann(J^2))^23",
+    "dimension": 820445065,
+    "dimension_deficit": 0
+  },
+  "S2_dimension": 3073280,
+  "R2_equals_S2_intersect_J_dimension": 416075,
+  "R3_equals_S3_intersect_J2_dimension": 2955485,
+  "S2_intersect_J2_dimension": 22415,
+  "R2_plus_R3_dimension": 3349145,
+  "p1_h3_bridge_source_dimension": 393660,
+  "p1_h3_active_pair_count": 10,
+  "p1_h3_source_per_pair": 39366,
+  "U_equals_S2_plus_R3_dimension": 6006350,
+  "W_equals_S2_plus_J2_dimension": 17057600,
+  "W_over_U_dimension": 11051250,
+  "S3_over_U_dimension": 159716610,
+  "S3_over_U_associated_piece": [
+    {
+      "ideal_degree": 0,
+      "homology_count": 3,
+      "dimension": 122821920
+    },
+    {
+      "ideal_degree": 1,
+      "homology_count": 2,
+      "dimension": 36894690
+    }
+  ],
+  "incoming_intersection_generic_dimension": {
+    "Ann(J^2)^12": 0,
+    "Ann(J^3)^12": 0,
+    "Ann(J^4)^12": 0,
+    "Ann(J^5)^12": 35
+  },
+  "incoming_separation_quotient_coefficient": [
+    "beta_1 = tau_1 tau_2",
+    "beta_2 = tau_3 tau_4",
+    "beta_3 = beta_4 = beta_5 = 0"
+  ],
+  "reused_free_quotient_certificate": {
+    "path": "five-cubic-quadratic-koszul.json",
+    "sha256": "574fe960864071fa931c14481c91311285ad6a56960ec162afe807a9aca77e2d",
+    "kernel_upper_bound_on_generic_W": 9803304,
+    "rank_lower_bound_on_generic_W": 7254296,
+    "full_wall_rank_bound_claimed": false
+  },
+  "new_rank_computation_performed": false
+}

@@ -1,0 +1,88 @@
+{
+  "status": "literal coefficient and source bases preserved; full row rank 15808 certified",
+  "prime": 251,
+  "seed": 202610213111485251,
+  "coordinate_charges": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    128,
+    192,
+    0,
+    64,
+    128,
+    192,
+    256,
+    512,
+    768,
+    0,
+    256,
+    512,
+    768,
+    1024,
+    1024,
+    0
+  ],
+  "source_degree": 11,
+  "source_character": 329,
+  "coefficient_degree": 9,
+  "coefficient_character": 0,
+  "source_dimension": 44564,
+  "incoming_dimension": 0,
+  "coefficient_space_dimension": 11485,
+  "nonzero_coefficient_count": 11442,
+  "star_coordinate": 0,
+  "row_count": 15808,
+  "column_count": 28756,
+  "residual_dimension_if_full_row_rank": 12948,
+  "basis_order": "increasing unsigned 31-bit support mask within each piece",
+  "mask_binary_format": "little-endian uint32, no header",
+  "coefficient_binary_format": "packed little-endian uint32 mask then uint16 residue, no header",
+  "matrix_pairing": "Q(row,column)=top(row wedge C wedge column)",
+  "dense_float_bytes": 1818299392,
+  "preparation_script_sha256": "aa1813d54ebb384ecad10a0509339929bdd1cd05c93fc0f36a0559723c4844dd",
+  "elapsed_seconds": 0.04146654199576005,
+  "file": {
+    "coefficient_json": {
+      "path": "nonic-finite-star-coefficient.json",
+      "sha256": "87217418e8a895c4abc28af6c1f40543b0c7ac10d47bfddbf99fd66276d8b831",
+      "bytes": 717679
+    },
+    "coefficient_binary": {
+      "path": "nonic-finite-star-coefficient.bin",
+      "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961",
+      "bytes": 68910
+    },
+    "source_mask": {
+      "path": "nonic-finite-star-source-mask.bin",
+      "sha256": "603e8e890413459f2d7c8d569fcfac1d7ff8f4dbe0829a02b7170c813aacfc7a",
+      "bytes": 178256
+    },
+    "row_mask": {
+      "path": "nonic-finite-star-row-mask.bin",
+      "sha256": "51a32df0e4608c6d5690405f75d238bb7baaf6b6a8a9dcdc4f7a7721e6008d27",
+      "bytes": 63232
+    },
+    "column_mask": {
+      "path": "nonic-finite-star-column-mask.bin",
+      "sha256": "b493dd069237ca5f284bb9d6bf83d7633c854debb4c85ff38eff72914fe6066f",
+      "bytes": 115024
+    }
+  },
+  "construction_record": "nonic-finite-star-construction.json",
+  "rank_record": "nonic-finite-star-rank.json",
+  "certified_cross_block_rank": 15808,
+  "certified_wall_rank_lower_bound": 31616
+}

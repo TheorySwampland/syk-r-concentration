@@ -1,0 +1,287 @@
+{
+  "status": "exact coefficient census; no full wall rank claim",
+  "script_sha256": "3de7ef07563cded6efe862860d6314fd291d1d1bed8367c3b67106e74449c208",
+  "physical_dimension": 35,
+  "coefficient_degree": 11,
+  "source_degree": 12,
+  "target_degree": 23,
+  "local_free_hilbert": [
+    1,
+    7,
+    21,
+    7,
+    1
+  ],
+  "local_homology_hilbert": [
+    0,
+    0,
+    0,
+    27,
+    27
+  ],
+  "degree_12_source_dimension": 834451800,
+  "degree_11_coefficient_ideal_dimension": 97072570,
+  "degree_12_layer_by_homology_count": {
+    "0": {
+      "0": 8008080,
+      "1": 120319155,
+      "2": 313397100,
+      "3": 122821920,
+      "4": 2657205
+    },
+    "1": {
+      "0": 68019175,
+      "1": 147934080,
+      "2": 36894690,
+      "3": 393660
+    },
+    "2": {
+      "0": 11051250,
+      "1": 2869020,
+      "2": 21870
+    },
+    "3": {
+      "0": 64050,
+      "1": 540
+    },
+    "4": {
+      "0": 5
+    }
+  },
+  "degree_12_ideal_power_dimension": {
+    "1": 267248340,
+    "2": 14006735,
+    "3": 64595,
+    "4": 5,
+    "5": 0
+  },
+  "degree_12_annihilator_power_dimension": {
+    "1": 0,
+    "2": 3073280,
+    "3": 165722960,
+    "4": 638105390,
+    "5": 826443720
+  },
+  "T_equals_J3_plus_J2_intersect_AnnJ2": {
+    "J3_dimension": 64595,
+    "J2_intersect_AnnJ2_dimension": 22415,
+    "intersection_dimension": 545,
+    "T_dimension": 86465,
+    "uniform_evaluation_rank_lower_bound": 125970,
+    "projective_incidence_margin": 39506
+  },
+  "one_homology_diagonal": {
+    "degree_3": {
+      "single_H_basis_source_dimension": 18984,
+      "multiplication_rank_lower_bound_by_initial_pattern": {
+        "3": 15921,
+        "2+1": 12330,
+        "1+1+1": 16371
+      },
+      "uniform_multiplication_rank_lower_bound": 12330,
+      "uniform_coefficient_evaluation_rank_lower_bound": 24660,
+      "all_five_positions_and_27_H_basis_dimension": 2562840
+    },
+    "degree_4": {
+      "single_H_basis_source_dimension": 2268,
+      "multiplication_rank_lower_bound_by_initial_pattern": {
+        "2": 42990,
+        "1+1": 57084
+      },
+      "uniform_multiplication_rank_lower_bound": 42990,
+      "uniform_coefficient_evaluation_rank_lower_bound": 85980,
+      "all_five_positions_and_27_H_basis_dimension": 306180
+    }
+  },
+  "remaining_free_diagonal": {
+    "source": "Lambda^2(C^5) tensor (F^tensor5)^6",
+    "target": "Lambda^3(C^5) tensor (F^tensor5)^14",
+    "source_multiplicity_dimension": 1105125,
+    "target_multiplicity_dimension": 1105125,
+    "row_count": 11051250,
+    "column_count": 11051250,
+    "rank_computed": false
+  },
+  "ideal_annihilator_grid": [
+    {
+      "ideal_power": 0,
+      "annihilator_power": 1,
+      "source_dimension": 0,
+      "target_dimension": 0
+    },
+    {
+      "ideal_power": 0,
+      "annihilator_power": 2,
+      "source_dimension": 3073280,
+      "target_dimension": 567203460
+    },
+    {
+      "ideal_power": 0,
+      "annihilator_power": 3,
+      "source_dimension": 165722960,
+      "target_dimension": 820445065
+    },
+    {
+      "ideal_power": 0,
+      "annihilator_power": 4,
+      "source_dimension": 638105390,
+      "target_dimension": 834387205
+    },
+    {
+      "ideal_power": 0,
+      "annihilator_power": 5,
+      "source_dimension": 826443720,
+      "target_dimension": 834451795
+    },
+    {
+      "ideal_power": 0,
+      "annihilator_power": 6,
+      "source_dimension": 834451800,
+      "target_dimension": 834451800
+    },
+    {
+      "ideal_power": 1,
+      "annihilator_power": 1,
+      "source_dimension": 0,
+      "target_dimension": 0
+    },
+    {
+      "ideal_power": 1,
+      "annihilator_power": 2,
+      "source_dimension": 416075,
+      "target_dimension": 564546255
+    },
+    {
+      "ideal_power": 1,
+      "annihilator_power": 3,
+      "source_dimension": 40243835,
+      "target_dimension": 817394200
+    },
+    {
+      "ideal_power": 1,
+      "annihilator_power": 4,
+      "source_dimension": 199229165,
+      "target_dimension": 831314470
+    },
+    {
+      "ideal_power": 1,
+      "annihilator_power": 5,
+      "source_dimension": 267248340,
+      "target_dimension": 831378520
+    },
+    {
+      "ideal_power": 1,
+      "annihilator_power": 6,
+      "source_dimension": 267248340,
+      "target_dimension": 831378520
+    },
+    {
+      "ideal_power": 2,
+      "annihilator_power": 1,
+      "source_dimension": 0,
+      "target_dimension": 0
+    },
+    {
+      "ideal_power": 2,
+      "annihilator_power": 2,
+      "source_dimension": 22415,
+      "target_dimension": 441724335
+    },
+    {
+      "ideal_power": 2,
+      "annihilator_power": 3,
+      "source_dimension": 2955485,
+      "target_dimension": 657677590
+    },
+    {
+      "ideal_power": 2,
+      "annihilator_power": 4,
+      "source_dimension": 14006735,
+      "target_dimension": 668728840
+    },
+    {
+      "ideal_power": 2,
+      "annihilator_power": 5,
+      "source_dimension": 14006735,
+      "target_dimension": 668728840
+    },
+    {
+      "ideal_power": 2,
+      "annihilator_power": 6,
+      "source_dimension": 14006735,
+      "target_dimension": 668728840
+    },
+    {
+      "ideal_power": 3,
+      "annihilator_power": 1,
+      "source_dimension": 0,
+      "target_dimension": 0
+    },
+    {
+      "ideal_power": 3,
+      "annihilator_power": 2,
+      "source_dimension": 545,
+      "target_dimension": 128327235
+    },
+    {
+      "ideal_power": 3,
+      "annihilator_power": 3,
+      "source_dimension": 64595,
+      "target_dimension": 196346410
+    },
+    {
+      "ideal_power": 3,
+      "annihilator_power": 4,
+      "source_dimension": 64595,
+      "target_dimension": 196346410
+    },
+    {
+      "ideal_power": 3,
+      "annihilator_power": 5,
+      "source_dimension": 64595,
+      "target_dimension": 196346410
+    },
+    {
+      "ideal_power": 3,
+      "annihilator_power": 6,
+      "source_dimension": 64595,
+      "target_dimension": 196346410
+    },
+    {
+      "ideal_power": 4,
+      "annihilator_power": 1,
+      "source_dimension": 0,
+      "target_dimension": 0
+    },
+    {
+      "ideal_power": 4,
+      "annihilator_power": 2,
+      "source_dimension": 5,
+      "target_dimension": 8008080
+    },
+    {
+      "ideal_power": 4,
+      "annihilator_power": 3,
+      "source_dimension": 5,
+      "target_dimension": 8008080
+    },
+    {
+      "ideal_power": 4,
+      "annihilator_power": 4,
+      "source_dimension": 5,
+      "target_dimension": 8008080
+    },
+    {
+      "ideal_power": 4,
+      "annihilator_power": 5,
+      "source_dimension": 5,
+      "target_dimension": 8008080
+    },
+    {
+      "ideal_power": 4,
+      "annihilator_power": 6,
+      "source_dimension": 5,
+      "target_dimension": 8008080
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "status": "exact physical nonic wall block rank and kernel",
+  "prime": 32003,
+  "seed": 2026102131091635,
+  "local_type": [
+    "short",
+    "double_short",
+    "double_short",
+    "double_short"
+  ],
+  "spectator_type": "nonzero",
+  "weight": [
+    1,
+    0,
+    2,
+    0,
+    2,
+    0,
+    2,
+    0,
+    1
+  ],
+  "coefficient_record": "nonic-wall-coefficient.json",
+  "coefficient_record_sha256": "7a2907de196a2f5c45074281b2be97231a5defb5a80752a306e2c53d5932ae63",
+  "source_degree": 11,
+  "target_degree": 20,
+  "source_basis_mask": [
+    441755906
+  ],
+  "opposite_degree_eleven_basis_mask": [
+    629872132
+  ],
+  "target_basis_mask": [
+    1517611515
+  ],
+  "source_basis_sha256": "7a30dff56b786ce6a6b514e0bea1a993ddd70da78e1f52f11bc2eba26298bee0",
+  "target_basis_sha256": "3084ddaaa0aed167fcf621d9d13471ea00cd87017b8bc38d87e450cc12c4338c",
+  "incoming_source_basis_mask": [],
+  "row_count": 1,
+  "column_count": 1,
+  "rank": 1,
+  "nullity": 0,
+  "incoming_rank": 0,
+  "cohomology_dimension": 0,
+  "actual_incoming_composition_zero": true,
+  "incoming_composition_test_column_count": 0,
+  "kernel_basis_encoding": "each vector is a list of [source-column index, field coefficient]",
+  "kernel_basis": [],
+  "maximal_minor": {
+    "row_index": [
+      0
+    ],
+    "column_index": [
+      0
+    ],
+    "determinant_mod_prime": 82
+  },
+  "nonzero_entry_count": 1,
+  "matrix_sha256": "49b4445136414aa58795db2d154bdc2fac76d971f8f11b7753951fa44c812696",
+  "matrix_digest_encoding": "unique entries in column/coefficient order, little-endian <IIH>",
+  "matrix_row": [
+    [
+      82
+    ]
+  ],
+  "construction_seconds": 0.009024291997775435,
+  "rank_seconds": 7.958966307342052e-06,
+  "script_sha256": "d9dcda36b3655e4f072ee7afe23bc7a1188bec95f72b07fde928a452ab63f77f",
+  "other_weight_blocks_tested": false
+}

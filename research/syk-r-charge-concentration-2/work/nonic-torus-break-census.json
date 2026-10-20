@@ -1,0 +1,1871 @@
+{
+  "status": "necessary isolated-weight census; no multiplication matrix",
+  "full_T9_degree_11_support_count": 376707,
+  "original_obstruction_weight_count": 19440,
+  "cohomology_budget_after_parity": 454,
+  "candidate": [
+    {
+      "name": "disjoint_short_pair",
+      "relation_rank": 2,
+      "retained_torus_rank": 7,
+      "relation": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            -1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 1008,
+        "one_double_three_long": 1152,
+        "four_long": 64
+      },
+      "forced_isolated_kernel": 2224,
+      "excluded_by_cohomology_budget_454": true,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "three_block_short_chain",
+      "relation_rank": 2,
+      "retained_torus_rank": 7,
+      "relation": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 1080,
+        "one_double_three_long": 1152,
+        "four_long": 96
+      },
+      "forced_isolated_kernel": 2328,
+      "excluded_by_cohomology_budget_454": true,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "full_pair_diagonal",
+      "relation_rank": 2,
+      "retained_torus_rank": 7,
+      "relation": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 432,
+        "one_double_three_long": 864,
+        "four_long": 0
+      },
+      "forced_isolated_kernel": 1296,
+      "excluded_by_cohomology_budget_454": true,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "full_pair_sheared",
+      "relation_rank": 2,
+      "retained_torus_rank": 7,
+      "relation": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 1008,
+        "one_double_three_long": 864,
+        "four_long": 0
+      },
+      "forced_isolated_kernel": 1872,
+      "excluded_by_cohomology_budget_454": true,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "full_pair_dilated",
+      "relation_rank": 2,
+      "retained_torus_rank": 7,
+      "relation": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -2
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 1008,
+        "one_double_three_long": 1152,
+        "four_long": 72
+      },
+      "forced_isolated_kernel": 2232,
+      "excluded_by_cohomology_budget_454": true,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "full_pair_diagonal_with_spectator",
+      "relation_rank": 2,
+      "retained_torus_rank": 7,
+      "relation": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 432,
+        "one_double_three_long": 1584,
+        "four_long": 0
+      },
+      "forced_isolated_kernel": 2016,
+      "excluded_by_cohomology_budget_454": true,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "two_short_pair_with_spectator",
+      "relation_rank": 2,
+      "retained_torus_rank": 7,
+      "relation": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            -1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            4,
+            -1
+          ],
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 1008,
+        "one_double_three_long": 3840,
+        "four_long": 64
+      },
+      "forced_isolated_kernel": 4912,
+      "excluded_by_cohomology_budget_454": true,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "three_block_one_full_projection",
+      "relation_rank": 2,
+      "retained_torus_rank": 7,
+      "relation": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 972,
+        "one_double_three_long": 1152,
+        "four_long": 48
+      },
+      "forced_isolated_kernel": 2172,
+      "excluded_by_cohomology_budget_454": true,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "four_block_full_diagonal",
+      "relation_rank": 2,
+      "retained_torus_rank": 7,
+      "relation": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 3888,
+        "one_double_three_long": 4416,
+        "four_long": 330
+      },
+      "forced_isolated_kernel": 8634,
+      "excluded_by_cohomology_budget_454": true,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "four_block_rotated_diagonal",
+      "relation_rank": 2,
+      "retained_torus_rank": 7,
+      "relation": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 3888,
+        "one_double_three_long": 4416,
+        "four_long": 330
+      },
+      "forced_isolated_kernel": 8634,
+      "excluded_by_cohomology_budget_454": true,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "overlapping_three_block_full_projection",
+      "relation_rank": 2,
+      "retained_torus_rank": 7,
+      "relation": [
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            -1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            -1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 2598,
+        "one_double_three_long": 2624,
+        "four_long": 192
+      },
+      "forced_isolated_kernel": 5414,
+      "excluded_by_cohomology_budget_454": true,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "full_one_block_and_short_second",
+      "relation_rank": 3,
+      "retained_torus_rank": 6,
+      "relation": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 0,
+        "one_double_three_long": 0,
+        "four_long": 0
+      },
+      "forced_isolated_kernel": 0,
+      "excluded_by_cohomology_budget_454": false,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "full_pair_diagonal_and_spectator",
+      "relation_rank": 3,
+      "retained_torus_rank": 6,
+      "relation": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            0,
+            -1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            -1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 0,
+        "one_double_three_long": 0,
+        "four_long": 0
+      },
+      "forced_isolated_kernel": 0,
+      "excluded_by_cohomology_budget_454": false,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    },
+    {
+      "name": "full_one_block_and_short_coupled_pair",
+      "relation_rank": 3,
+      "retained_torus_rank": 6,
+      "relation": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "quotient_functional": [
+        [
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            3,
+            1
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ]
+        ],
+        [
+          [
+            4,
+            -1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        [
+          [
+            7,
+            1
+          ]
+        ],
+        [
+          [
+            8,
+            1
+          ]
+        ]
+      ],
+      "forced_isolated_kernel_by_kind": {
+        "two_double_two_long": 0,
+        "one_double_three_long": 0,
+        "four_long": 0
+      },
+      "forced_isolated_kernel": 0,
+      "excluded_by_cohomology_budget_454": false,
+      "passing_this_necessary_gate_is_not_a_rank_certificate": true
+    }
+  ],
+  "full_one_block_and_short_second_resource_gate": {
+    "retained_torus_rank": 6,
+    "physical_invariant_six_form_dimension": 15171,
+    "weight_type_case_count": 60,
+    "largest_source_dimension": 461553,
+    "all_type_dimension": [
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "zero",
+          "zero"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 461553
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "zero",
+          "zero"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 304476
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "zero",
+          "short"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 269055
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "zero",
+          "zero"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 218100
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "zero",
+          "short"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 177132
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "short",
+          "short"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 155968
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "zero",
+          "zero"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 143214
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "zero",
+          "short"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 125628
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "short",
+          "short"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 102426
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "zero",
+          "long"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 86085
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "zero",
+          "short"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 82272
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "short",
+          "short"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 71789
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "zero",
+          "zero"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 71607
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "zero",
+          "long"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 56502
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "short",
+          "long"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 49488
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "short",
+          "short"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 46842
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "zero",
+          "short"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 41136
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "zero",
+          "long"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 39543
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "zero",
+          "double"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 39543
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "zero",
+          "zero"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 32931
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "short",
+          "long"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 32378
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "zero",
+          "long"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 25770
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "zero",
+          "double"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 25770
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "short",
+          "short"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 23421
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "short",
+          "long"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 22301
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "short",
+          "double"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 22301
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "zero",
+          "short"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 18531
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "zero",
+          "double"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 17565
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "long",
+          "long"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 15509
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "short",
+          "long"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 14464
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "short",
+          "double"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 14464
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "zero",
+          "long"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 12885
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "zero",
+          "double"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 11292
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "short",
+          "short"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 10288
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "long",
+          "long"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 10096
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "short",
+          "double"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 9574
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "short",
+          "long"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 7232
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "long",
+          "long"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 6792
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "long",
+          "double"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 6792
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "short",
+          "double"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 6112
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "zero",
+          "long"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 5646
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "zero",
+          "double"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 5646
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "long",
+          "long"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 4368
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "long",
+          "double"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 4368
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "short",
+          "long"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 3056
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "short",
+          "double"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 3056
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "long",
+          "double"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 2782
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "double",
+          "double"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 2782
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "zero",
+          "double"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 2340
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "long",
+          "long"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 2184
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "long",
+          "double"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 1744
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "double",
+          "double"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 1744
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "short",
+          "double"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 1171
+      },
+      {
+        "partial_block_absolute_charge": 0,
+        "remaining_local_type": [
+          "double",
+          "double"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 1028
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "long",
+          "long"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 872
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "long",
+          "double"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 872
+      },
+      {
+        "partial_block_absolute_charge": 1,
+        "remaining_local_type": [
+          "double",
+          "double"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 598
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "long",
+          "double"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 299
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "double",
+          "double"
+        ],
+        "spectator_absolute_weight": 0,
+        "source_dimension": 299
+      },
+      {
+        "partial_block_absolute_charge": 2,
+        "remaining_local_type": [
+          "double",
+          "double"
+        ],
+        "spectator_absolute_weight": 1,
+        "source_dimension": 78
+      }
+    ],
+    "matrix_allocated": false,
+    "known_long_double_frobenius_parity_lower_bound": 396
+  }
+}

@@ -2,7 +2,7 @@
 
 Updated 2026-10-20. The exact [Physics Atlas #39 proposition](../input/39-syk-r-charge-concentration.md) is **neither proved nor refuted**. The universal quantifiers over odd $q\ge3$, all $N\ge q$, and the full complex coefficient spaces remain the objective.
 
-This unit has read [ENTRY.md](../ENTRY.md) in full and integrated the specified prior research. The main new theorem reconstructs exterior corrections directly from compatibility on a large coefficient subspace, in every star parity. It yields full binomial coefficient-action bounds, including the new even-star wall bound $3876$ at $q=13$. The most concrete upper-bound progress is a nonic family whose actual multiplication is generically injective on its entire $912966$-dimensional second ideal layer. For the eleven-form coupled-cubic family, the second-layer kernel is now at most $576389$. Neither statement yet controls the complete wall kernel. Complete proofs and finite certificates are linked below. These are exploratory results awaiting review; the eleven-form Jordan calculation and its filtration transfer received focused checks, not a review of the whole dependency chain.
+This unit has read [ENTRY.md](../ENTRY.md) in full and integrated the specified prior research. The coefficient-action theorem reconstructs exterior corrections in every star parity and gives a sufficient raw wall-kernel target of $919$ for the first uncovered nonic case, $N=32$. Two proposed nonic symmetry constructions are now excluded: the continuous $T^9$ family forces at least $29208$ genuine classes, and even one independent full Fano sign factor forces at least $239782$. Exact finite-field calculations certify several large physical character blocks, but the other blocks expose a universal obstruction to that family. A separate ordered-color matching theorem gives actual exterior minors with shared coefficients; its present examples do not reach a new RC parameter. New five-cubic results also prove injection on a $6006350$-dimensional canonical subspace at the eleven-form wall. Complete proofs, exact calculations, and remaining gaps are linked below. These are exploratory results awaiting review; no review of the whole dependency chain is claimed.
 
 ## Inherited boundary
 
@@ -107,7 +107,66 @@ A separate [even-multiplication certificate](../work/even-multiplication-route.m
 
 The same injection open forces the actual incoming map $C:E^2\to E^{11}$ to be injective, of rank $465$: a hypothetical incoming-kernel vector can be multiplied by two cubic generators and a suitable three-form to produce a nonzero second-layer kernel vector. Thus this conclusion uses no separate genericity assumption.
 
-The complete wall source has dimension $84672315$. Its first ideal layer and quotient outside the second layer remain uncontrolled. The [rank-engine assessment](../work/nonic-rank-engine-plan.md) identifies a 31623-dimensional zero-character wall block and an exact incoming-radical removal, with in-place finite-field backends available locally. No full wall matrix has been allocated or ranked. A character census and further physical reduction should precede that computation.
+The complete wall source has dimension $84672315$. The [full character census](../work/nonic-wall-character-census.md) has 70 canonical types, of which 67 are nonempty, and a largest block of dimension $31623$. Passing the second-layer test does not control the other source layers. In fact, the [cyclic Frobenius obstruction](../work/nonic-wall-character-obstruction.md) proves
+
+\[
+\dim H_C^{11}\ge29208
+\]
+
+for every $T^9$-invariant nine-form, including forms outside the coupled ideal. Combining the nonempty incoming-injection open with semicontinuity gives a universal raw kernel lower bound $29673$, far above $919$. Thus this entire invariant family is excluded as a full-wall witness. The earlier second-layer injection remains valid.
+
+The obstruction retains the actual local invariant multiplication. Selected exact weight modules are shifted cyclic Frobenius algebras; their reduced middle pairing is alternating of odd dimension. Their weights have no incoming degree-two component. The [small physical probe](../work/nonic-wall-base-probe.md) ranks 29 canonical blocks of one actual coupled form, all of size at most $127$, and attains the forced bound on each tested block. Their transported generic contribution is exactly $28944$; the structural lower bound supplies another $264$ from larger untested blocks. No full $T^9$ wall block was ranked.
+
+The [product-torus reduction](../work/nonic-wall-reduction.md) also excludes every architecture of rank at least six in the stated menu of full local tori, long-root circles, short-root circles, and free blocks, with unrestricted spectators. If their counts are $p,l,s$, the genuine-cohomology lower bound is
+
+\[
+\bigl([x^4]+[x^8]+[x^{10}]\bigr)
+(1+6x^2+6x^3)^p(1+2x^3)^l(1+2x^2)^s.
+\]
+
+The closest rank-six case, two full tori and two long-root circles, forces $516$ classes and raw kernel at least $981$. This is an exclusion of the specified product menu, not all possible subtori. The [codimension-one argument](../work/nonic-corank-one-route.md) separately excludes every connected codimension-one subtorus of the original $T^9$ for the coupled family, forcing at least $648$ genuine classes. Other [symmetry-breaking counts](../work/nonic-torus-symmetry-break.md) document compatible but much larger unresolved blocks.
+
+## Finite-character nonic obstruction
+
+The [finite-character construction](../work/nonic-finite-character-census.md) replaces continuous symmetry by $G=(\mathbb Z/2)^{11}$ and uses the **full** invariant nine-form space. Two seven-dimensional coordinate blocks carry the seven nonzero charges of $\mathbb F_2^3$, two carry their projection to $\mathbb F_2^2$, and the three spectator charges are $(1,1,0)$ in one further factor. These are complex sign representations; the coefficient field has characteristic different from two. This family is now excluded.
+
+The coefficient space has dimension $11485$. Its 2048 wall characters fall into eighteen normalizer orbits, with block sizes $34720$–$44564$. An [explicit product of three Fano cubics](../work/nonic-finite-character-incoming.md) proves incoming rank $465$. The elementary character quotient parity forces only fourteen genuine classes, hence raw kernel at least $479$. There is also no common degree-eleven annihilator: every twenty-coordinate subset contains a charge-zero nine-subset, as shown by an exact local-profile calculation covering all $84672315$ source monomials. These necessary conditions fail to detect a large coefficient-dependent kernel.
+
+The [universal degree cut](../work/nonic-finite-wall-obstruction.md) explains the failed calculation. The zero-character algebra of a full Fano block has Hilbert polynomial $1+7t^3+7t^4+t^7$. Its local-degree-three and local-degree-seven source components can pair only with the degree-zero and degree-four components. In two spectator-nonzero character types, this forces cross-block nullities $156$ and $564$, exactly attained by the stored coefficient. Their orbit-weighted contribution already gives $h_C^{11}\ge168336$.
+
+Removing spectator symmetry does not repair the construction. The same degree cut in that larger coefficient space proves, for every coefficient,
+
+\[
+h_C^{11}\ge515256,\qquad
+\dim\ker C_{11}\ge515721.
+\]
+
+More broadly, [one full Fano sign factor alone](../work/nonic-single-fano-obstruction.md), acting on seven coordinates and trivially on the other twenty-four, forces
+
+\[
+h_C^{11}\ge239782,\qquad
+\dim\ker C_{11}\ge240247.
+\]
+
+Here the zero-character isotropic source has dimension $5158923$, while its possible pairing partners have dimension $4918872$. Subtracting at most $276$ incoming dimensions gives $239775$ genuine classes; seven nonzero-character parity defects add seven more. The proof allows arbitrary coefficients on the other twenty-four coordinates. Thus any continuation using finite gradings must remove every independent full Fano factor. The earlier [1199 one-row refinements](../work/nonic-finite-cross-refinement-route.md) are all excluded as subfamilies, including the 475 cases left unresolved by the preliminary screen.
+
+The stopped [physical rank ledger](../work/nonic-finite-wall-certificate.md) retains twelve complete canonical wall certificates and one additional cross-block certificate, all from the same stored coefficient over $\mathbb F_{251}$. In particular, the largest block has full rank $44564$: a $15808\times28756$ coordinate-star cross block has rank $15808$ and pivot determinant $202$, and its $12948$-dimensional Schur residual has determinant $75$, giving wall determinant $108$. A second block has full rank $40384$. The exact [rank backend](../work/nonic-wall-rank-engine.py) and [Schur backend](../work/nonic-wall-schur-engine.py) preserve physical exterior signs and reuse saved factors; the largest recorded process peak was $2.724$ GiB.
+
+Normalizer transport and intersection of nonempty rank opens give a raw-kernel upper bound $181084$ on the twelve completed type orbits, covering 1472 characters. This is only a partial bound, and it does not assert that the stored tuple attains every transported rank. The universal obstruction made further block calculations unnecessary; no full-wall upper bound or new RC coverage is claimed.
+
+## Ordered coefficient matching
+
+The [ordered matching theorem](../work/colored-matching-route.md) gives a separate upper-bound mechanism. For a sum of symmetric or alternating matrices whose individual coefficient supports are matchings, process whole colors in an arbitrary order, removing every currently available pair. The principal minor on all removed vertices is a nonzero polynomial in the actual shared coefficients.
+
+The proof substitutes $c_i=t^{1-2^{-i}}$. Original coefficient valuations remain below one, whereas every Schur return has valuation at least one. Thus the selected signed two-by-two pivots remain nonsingular. A rectangular version applies when each coefficient matrix is a partial signed permutation. No independent-entry replacement is used.
+
+For exterior multiplication on $n=2p+q$ variables, one $q$-subset color pairs each $p$-subset of its complement with the complementary $p$-subset. A remainder of $u$ vertices therefore proves an actual generic raw kernel bound $u$. Exact certificates give $u=12$ at $(q,p,n)=(3,4,11)$ and $u=24$ at $(5,6,17)$. A completed bounded septic order gives $u=9378$ at $(7,8,23)$, far above the sufficient target $78$. A large remainder only limits that order; it is not a lower bound for the physical kernel.
+
+At the genuine nonic target $(9,11,31)$, processing three disjoint colors leaves exactly $465$ permanently isolated vertices, indexed by the incoming degree-two monomials. Every remaining core vertex has a disjoint core partner. A continuation leaving at most $454$ additional vertices would meet the raw target $919$. No such continuation is known. General random-edge matching results do not justify the needed random-color estimate; the [probability assessment](../work/color-order-probability.md) records the dependency obstruction.
+
+The [second-order extension](../work/second-order-colored-matching.md) retains the exact quadratic Schur term $c_Jc_K/c_I$ after the first color. It proves two explicit three-color patterns with additional isolated matchings, including pairs of intersecting source subsets. Exterior signs determine whether coincident paths cancel or reinforce. Scales $1,s,s^2$, followed by new colors at exponents $4-2^{-i}$, permit ordinary matching to continue after this extra step. A cubic example improves the specified order's rank from $142$ to $154$; another ordinary order already attains $154$, so no improvement over the best ordinary order is established.
+
+The same note calculates all quadratic collisions for a family replacing one coordinate of a fixed $q$-volume. If the replacement vectors span $r>0$ dimensions in a $2p$-dimensional complementary space, its exact rank is $2\binom{2p}{p}-2\binom{2p-r}{p}$. This supplies an explicit secondary-rank mechanism, but the family is too restricted for the present wall targets. Iterating interacting secondary matchings remains unproved.
 
 ## Coupled-cubic candidate
 
@@ -142,6 +201,48 @@ The combined bound holds on a nonempty **joint local-cubic and multiplier open**
 Several complementary arguments remain useful. The [action-stratum theorem](../work/coupled-cubic-action-stratum.md) eliminates every rank-one cubic-action cycle, including noncoordinate proportional actions. Its exact projective dimension is $177192$, while the rank-two and rank-three strata have dimensions $1744417$ and $4709378$. The [geometric shadow argument](../work/coupled-shadow-route.md) proves the relevant third-ideal images contain no decomposable form. Its [subspace continuation](../work/coupled-shadow-subspace-note.md) gives stronger low-dimensional shadow bounds but also exhibits why those bounds alone cannot close the million-dimensional incidence gap. A [local quadratic obstruction](../work/coupled-cubic-local-quadratic-obstruction.md) forces at least 444 free-quotient cycles for any construction using only one quadratic per block; those quotient cycles need not lift to actual wall cycles.
 
 The complete source $E^{12}$ has dimension $834451800$. The remaining source layers and the full residual nullity target $112$ are unresolved. No full wall matrix was allocated.
+
+## Five-cubic alternative
+
+The [five-cubic architecture](../work/five-cubic-wall-route.md) instead splits the 35 variables into five seven-dimensional stable-cubic blocks and takes $C=\sum_{i=1}^5a_ib_i$, with unrestricted $b_i\in E^8$. The common annihilator starts in degree fifteen, so it gives no degree-twelve kernel. The full product $T^{10}$-invariant specialization is nevertheless excluded: [explicit cyclic sectors](../work/five-cubic-torus-obstruction.md) force at least $64800$ actual wall classes, above the raw target $595$.
+
+For unrestricted multipliers, the [ideal-layer proof](../work/five-cubic-layer-reduction.md) establishes generic injection on
+
+\[
+T=(J^3)^{12}+(J^2\cap\operatorname{Ann}(J^2))^{12},
+\qquad \dim T=86465.
+\]
+
+It also eliminates the one-local-cohomology part of the second layer, so the actual kernel on $(J^2)^{12}$ injects into the shared-coefficient Koszul kernel
+
+\[
+\Lambda^2\mathbb C^5\otimes D^6
+\ \xrightarrow{\ \sum_i e_i\wedge(\beta_i\cdot)\ }\
+\Lambda^3\mathbb C^5\otimes D^{14},
+\qquad \dim=11051250.
+\]
+
+Here $D$ is the tensor product of the five local cubic quotients and $\beta_i$ is the class of the same physical multiplier $b_i$.
+
+The separate [annihilator theorem](../work/five-cubic-layer-annihilator-proof.md) proves generic actual injection on
+
+\[
+S=\operatorname{Ann}(J^2)^{12},\qquad \dim S=3073280.
+\]
+
+An explicit quotient pairing uses a $729\times729$ integer tensor matrix with determinant $12$ modulo $101$. Its radical inside $S$ is the fixed subspace $R=S\cap J$, of dimension $416075$. A $G_2^5$ highest-weight degeneration gives every nonzero vector of $R$ actual multiplier-action rank at least $681333>\dim\mathbb P(R)$, so incidence clears the radical. The proof treats arbitrary tensors and separates their irreducible summands before degenerating. Injection on $S$ and on $T$ holds on intersecting coefficient opens, but is not added to claim injection on $S+T$.
+
+An [exact small-block specialization](../work/five-cubic-quadratic-koszul.md) gives the free Koszul map rank $1247946$, leaving kernel $9803304$. Combined with the layer injection, it gives the same upper bound on the actual second-layer kernel. All 210 distinct matrices have size at most ten. Conversely, quartic coefficients in only one fixed quadratic per local block force a free-map kernel of at least $5575590$. Those leading cycles need not lift to physical wall cycles. The unrestricted five-cubic family remains possible, but neither the free map nor the lower ideal layers have a bound approaching the full target $595$.
+
+The [third-annihilator continuation](../work/five-cubic-third-annihilator-reduction.md) now proves injection on the larger canonical subspace
+
+\[
+U=\operatorname{Ann}(J^2)^{12}
++(J^2\cap\operatorname{Ann}(J^3))^{12},
+\qquad \dim U=6006350.
+\]
+
+On $W=\operatorname{Ann}(J^2)^{12}+(J^2)^{12}$, of dimension $17057600$, the actual kernel equals the kernel on $(J^2)^{12}$. This follows from a new leading-layer injection and the already constructed pairing; it does not add separate source ranks. Thus the same free-map kernel bound $9803304$ controls all of $W$. Incoming boundaries are generically disjoint even from $\operatorname{Ann}(J^4)^{12}$, whereas $\operatorname{Ann}(J^5)^{12}$ universally contains them. The [full third-annihilator pairing](../work/five-cubic-third-annihilator-pairing.md) has precisely the stated common radical, but its remaining $159322950$-dimensional Schur pairing is unresolved. No new multiplication rank computation was needed for this continuation.
 
 ## Graph obstruction
 
@@ -198,8 +299,8 @@ The [quintic recurrence assessment](../work/quintic-recurrence-route.md) separat
 
 ## Continuation
 
-The leading concrete direction is the nonic $T^9$ family. The entire second ideal layer and the incoming map now have a common actual injection open. The next task is to control the remaining physical wall pairing, using its character decomposition and the certified layer before any full dense rank calculation. A total raw kernel at most $919$ would establish nonic $N=32$; that bound is still missing.
+The nonic target remains an actual raw wall kernel at most $919$, sufficient for $N=32$. Both the continuous $T^9$ construction and the finite sign-group construction are excluded. A replacement grading must avoid every independent full Fano factor and must pass local isotropic-dimension cuts as well as incoming, parity, and common-support tests before a new rank batch. No replacement family has yet supplied the missing upper bound. The saved physical rank and Schur machinery is reusable.
 
-The eleven-form coupled family supplies a much smaller second-layer kernel, but its full wall target remains $595$. The graded decomposition, explicit free-map certificate, and action-rank strata identify concrete remaining directions. More severe symmetry and linear-factor ansatzes are now excluded. A mixed graph endpoint remains possible only with an absolute bound on both its reduced endpoint and critical kernels.
+The ordered-color theorem supplies a different route to actual upper bounds, with an explicit combinatorial target and no matrix allocation. Current orders are insufficient; controlling the residual core or its higher Schur terms remains open. At eleven-form order, both four- and five-cubic families have positive ideal-layer results, but their full wall target remains $595$. A mixed graph endpoint also remains possible only with an absolute bound on both its reduced endpoint and critical kernels.
 
 The auxiliary correction reconstruction is now uniform in star parity and correction degree. Further enlargement of individual coefficient-action ranks alone will not provide the missing physical upper bound. The universal finite-$N$ RC objective remains active and unresolved. Source inputs and the older research unit were left unchanged.
