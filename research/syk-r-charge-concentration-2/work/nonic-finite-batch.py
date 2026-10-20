@@ -336,6 +336,11 @@ def main():
             "spectator": case["spectator_character"],
         } for case in remaining], indent=2))
         return
+    if REPORT.exists() and read(REPORT).get("validation_hold", {}).get("active"):
+        raise SystemExit(
+            "The finite rank batch is on backend-validation hold. Its numerical "
+            "reports are historical/provisional; do not overwrite or restart it."
+        )
     if REPORT.exists() or LOG.exists():
         raise SystemExit("batch already started; inspect its existing handle and report, never restart")
     if digest(WORK / "nonic-finite-star-coefficient.json") != COEFFICIENT_JSON_DIGEST:

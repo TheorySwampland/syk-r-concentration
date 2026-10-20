@@ -1,0 +1,448 @@
+{
+  "scope": "Projected monomial-support orbit counts only; no adjacency, flow, or rank.",
+  "n": 35,
+  "coefficient_degree": 11,
+  "source_degree": 12,
+  "quotient_vector_blocks": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "local_action": "GL(3,2) fixing 1 in 0/1 regions; fixing 1 and 2 in O regions.",
+  "block_action": "Independent arbitrary block permutations within each 0/1/O region.",
+  "half_action": "The two old-character halves are counted separately; no global swap.",
+  "local_orbit_source": "undecic-five-fano-local-support-orbit.json",
+  "local_orbit_count_by_degree": {
+    "zero": [
+      1,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      1
+    ],
+    "one": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "other": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      0
+    ],
+    "other_mate": [
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      1,
+      0
+    ]
+  },
+  "case_count": 12,
+  "maximum_merged_projected_orbit_count": 616,
+  "total_merged_projected_orbit_count_across_representatives": 3197,
+  "case": [
+    {
+      "type": [
+        0,
+        5,
+        0
+      ],
+      "half": [
+        {
+          "mate_bit": 0,
+          "local_character_by_region": [
+            0,
+            1,
+            2
+          ],
+          "projected_orbit_count": 11,
+          "monomial_count": 26150
+        },
+        {
+          "mate_bit": 1,
+          "local_character_by_region": [
+            1,
+            0,
+            3
+          ],
+          "projected_orbit_count": 9,
+          "monomial_count": 15435
+        }
+      ],
+      "merged_projected_orbit_count": 20,
+      "merged_monomial_count": 41585,
+      "existing_region_degree_cell_count": 13
+    },
+    {
+      "type": [
+        1,
+        4,
+        0
+      ],
+      "half": [
+        {
+          "mate_bit": 0,
+          "local_character_by_region": [
+            0,
+            1,
+            2
+          ],
+          "projected_orbit_count": 34,
+          "monomial_count": 25001
+        },
+        {
+          "mate_bit": 1,
+          "local_character_by_region": [
+            1,
+            0,
+            3
+          ],
+          "projected_orbit_count": 31,
+          "monomial_count": 25534
+        }
+      ],
+      "merged_projected_orbit_count": 65,
+      "merged_monomial_count": 50535,
+      "existing_region_degree_cell_count": 32
+    },
+    {
+      "type": [
+        2,
+        3,
+        0
+      ],
+      "half": [
+        {
+          "mate_bit": 0,
+          "local_character_by_region": [
+            0,
+            1,
+            2
+          ],
+          "projected_orbit_count": 50,
+          "monomial_count": 24015
+        },
+        {
+          "mate_bit": 1,
+          "local_character_by_region": [
+            1,
+            0,
+            3
+          ],
+          "projected_orbit_count": 48,
+          "monomial_count": 23533
+        }
+      ],
+      "merged_projected_orbit_count": 98,
+      "merged_monomial_count": 47548,
+      "existing_region_degree_cell_count": 43
+    },
+    {
+      "type": [
+        0,
+        4,
+        1
+      ],
+      "half": [
+        {
+          "mate_bit": 0,
+          "local_character_by_region": [
+            0,
+            1,
+            2
+          ],
+          "projected_orbit_count": 55,
+          "monomial_count": 26150
+        },
+        {
+          "mate_bit": 1,
+          "local_character_by_region": [
+            1,
+            0,
+            3
+          ],
+          "projected_orbit_count": 51,
+          "monomial_count": 25534
+        }
+      ],
+      "merged_projected_orbit_count": 106,
+      "merged_monomial_count": 51684,
+      "existing_region_degree_cell_count": 42
+    },
+    {
+      "type": [
+        1,
+        3,
+        1
+      ],
+      "half": [
+        {
+          "mate_bit": 0,
+          "local_character_by_region": [
+            0,
+            1,
+            2
+          ],
+          "projected_orbit_count": 142,
+          "monomial_count": 25001
+        },
+        {
+          "mate_bit": 1,
+          "local_character_by_region": [
+            1,
+            0,
+            3
+          ],
+          "projected_orbit_count": 130,
+          "monomial_count": 23533
+        }
+      ],
+      "merged_projected_orbit_count": 272,
+      "merged_monomial_count": 48534,
+      "existing_region_degree_cell_count": 89
+    },
+    {
+      "type": [
+        2,
+        2,
+        1
+      ],
+      "half": [
+        {
+          "mate_bit": 0,
+          "local_character_by_region": [
+            0,
+            1,
+            2
+          ],
+          "projected_orbit_count": 181,
+          "monomial_count": 24015
+        },
+        {
+          "mate_bit": 1,
+          "local_character_by_region": [
+            1,
+            0,
+            3
+          ],
+          "projected_orbit_count": 181,
+          "monomial_count": 24015
+        }
+      ],
+      "merged_projected_orbit_count": 362,
+      "merged_monomial_count": 48030,
+      "existing_region_degree_cell_count": 112
+    },
+    {
+      "type": [
+        0,
+        3,
+        2
+      ],
+      "half": [
+        {
+          "mate_bit": 0,
+          "local_character_by_region": [
+            0,
+            1,
+            2
+          ],
+          "projected_orbit_count": 127,
+          "monomial_count": 26150
+        },
+        {
+          "mate_bit": 1,
+          "local_character_by_region": [
+            1,
+            0,
+            3
+          ],
+          "projected_orbit_count": 119,
+          "monomial_count": 23533
+        }
+      ],
+      "merged_projected_orbit_count": 246,
+      "merged_monomial_count": 49683,
+      "existing_region_degree_cell_count": 68
+    },
+    {
+      "type": [
+        1,
+        2,
+        2
+      ],
+      "half": [
+        {
+          "mate_bit": 0,
+          "local_character_by_region": [
+            0,
+            1,
+            2
+          ],
+          "projected_orbit_count": 278,
+          "monomial_count": 25001
+        },
+        {
+          "mate_bit": 1,
+          "local_character_by_region": [
+            1,
+            0,
+            3
+          ],
+          "projected_orbit_count": 275,
+          "monomial_count": 24015
+        }
+      ],
+      "merged_projected_orbit_count": 553,
+      "merged_monomial_count": 49016,
+      "existing_region_degree_cell_count": 133
+    },
+    {
+      "type": [
+        0,
+        2,
+        3
+      ],
+      "half": [
+        {
+          "mate_bit": 0,
+          "local_character_by_region": [
+            0,
+            1,
+            2
+          ],
+          "projected_orbit_count": 181,
+          "monomial_count": 26150
+        },
+        {
+          "mate_bit": 1,
+          "local_character_by_region": [
+            1,
+            0,
+            3
+          ],
+          "projected_orbit_count": 184,
+          "monomial_count": 24015
+        }
+      ],
+      "merged_projected_orbit_count": 365,
+      "merged_monomial_count": 50165,
+      "existing_region_degree_cell_count": 75
+    },
+    {
+      "type": [
+        1,
+        1,
+        3
+      ],
+      "half": [
+        {
+          "mate_bit": 0,
+          "local_character_by_region": [
+            0,
+            1,
+            2
+          ],
+          "projected_orbit_count": 308,
+          "monomial_count": 25001
+        },
+        {
+          "mate_bit": 1,
+          "local_character_by_region": [
+            1,
+            0,
+            3
+          ],
+          "projected_orbit_count": 308,
+          "monomial_count": 25001
+        }
+      ],
+      "merged_projected_orbit_count": 616,
+      "merged_monomial_count": 50002,
+      "existing_region_degree_cell_count": 118
+    },
+    {
+      "type": [
+        0,
+        1,
+        4
+      ],
+      "half": [
+        {
+          "mate_bit": 0,
+          "local_character_by_region": [
+            0,
+            1,
+            2
+          ],
+          "projected_orbit_count": 165,
+          "monomial_count": 26150
+        },
+        {
+          "mate_bit": 1,
+          "local_character_by_region": [
+            1,
+            0,
+            3
+          ],
+          "projected_orbit_count": 171,
+          "monomial_count": 25001
+        }
+      ],
+      "merged_projected_orbit_count": 336,
+      "merged_monomial_count": 51151,
+      "existing_region_degree_cell_count": 56
+    },
+    {
+      "type": [
+        0,
+        0,
+        5
+      ],
+      "half": [
+        {
+          "mate_bit": 0,
+          "local_character_by_region": [
+            0,
+            1,
+            2
+          ],
+          "projected_orbit_count": 79,
+          "monomial_count": 26150
+        },
+        {
+          "mate_bit": 1,
+          "local_character_by_region": [
+            1,
+            0,
+            3
+          ],
+          "projected_orbit_count": 79,
+          "monomial_count": 26150
+        }
+      ],
+      "merged_projected_orbit_count": 158,
+      "merged_monomial_count": 52300,
+      "existing_region_degree_cell_count": 22
+    }
+  ]
+}

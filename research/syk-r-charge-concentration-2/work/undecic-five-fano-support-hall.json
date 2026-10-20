@@ -1,0 +1,2814 @@
+{
+  "q": 11,
+  "n": 35,
+  "p": 12,
+  "pairing": "symmetric",
+  "scope": "Exact Hall gate for region-degree cells, not physical matrix rank.",
+  "permutation_compression": "Average over permutations preserving the 0/1/O positions.",
+  "case": [
+    {
+      "pattern_n0_n1_nO": [
+        0,
+        0,
+        5
+      ],
+      "old_character_halves": [
+        0,
+        1
+      ],
+      "permutation_cell_count": 22,
+      "source_dimension": 52300,
+      "support_edge_count": 188,
+      "maximum_support_rank": 52300,
+      "forced_raw_nullity": 0
+    },
+    {
+      "pattern_n0_n1_nO": [
+        0,
+        1,
+        4
+      ],
+      "old_character_halves": [
+        0,
+        1
+      ],
+      "permutation_cell_count": 56,
+      "source_dimension": 51151,
+      "support_edge_count": 753,
+      "maximum_support_rank": 51151,
+      "forced_raw_nullity": 0
+    },
+    {
+      "pattern_n0_n1_nO": [
+        0,
+        2,
+        3
+      ],
+      "old_character_halves": [
+        0,
+        1
+      ],
+      "permutation_cell_count": 75,
+      "source_dimension": 50165,
+      "support_edge_count": 1083,
+      "maximum_support_rank": 50165,
+      "forced_raw_nullity": 0
+    },
+    {
+      "pattern_n0_n1_nO": [
+        0,
+        3,
+        2
+      ],
+      "old_character_halves": [
+        0,
+        1
+      ],
+      "permutation_cell_count": 68,
+      "source_dimension": 49683,
+      "support_edge_count": 814,
+      "maximum_support_rank": 49683,
+      "forced_raw_nullity": 0
+    },
+    {
+      "pattern_n0_n1_nO": [
+        0,
+        4,
+        1
+      ],
+      "old_character_halves": [
+        0,
+        1
+      ],
+      "permutation_cell_count": 42,
+      "source_dimension": 51684,
+      "support_edge_count": 321,
+      "maximum_support_rank": 51684,
+      "forced_raw_nullity": 0
+    },
+    {
+      "pattern_n0_n1_nO": [
+        0,
+        5,
+        0
+      ],
+      "old_character_halves": [
+        0,
+        1
+      ],
+      "permutation_cell_count": 13,
+      "source_dimension": 41585,
+      "support_edge_count": 63,
+      "maximum_support_rank": 41585,
+      "forced_raw_nullity": 0
+    },
+    {
+      "pattern_n0_n1_nO": [
+        1,
+        1,
+        3
+      ],
+      "old_character_halves": [
+        0,
+        1
+      ],
+      "permutation_cell_count": 118,
+      "source_dimension": 50002,
+      "support_edge_count": 2292,
+      "maximum_support_rank": 50002,
+      "forced_raw_nullity": 0
+    },
+    {
+      "pattern_n0_n1_nO": [
+        1,
+        2,
+        2
+      ],
+      "old_character_halves": [
+        0,
+        1
+      ],
+      "permutation_cell_count": 133,
+      "source_dimension": 49016,
+      "support_edge_count": 2491,
+      "maximum_support_rank": 49016,
+      "forced_raw_nullity": 0
+    },
+    {
+      "pattern_n0_n1_nO": [
+        1,
+        3,
+        1
+      ],
+      "old_character_halves": [
+        0,
+        1
+      ],
+      "permutation_cell_count": 89,
+      "source_dimension": 48534,
+      "support_edge_count": 1192,
+      "maximum_support_rank": 48534,
+      "forced_raw_nullity": 0
+    },
+    {
+      "pattern_n0_n1_nO": [
+        1,
+        4,
+        0
+      ],
+      "old_character_halves": [
+        0,
+        1
+      ],
+      "permutation_cell_count": 32,
+      "source_dimension": 50535,
+      "support_edge_count": 250,
+      "maximum_support_rank": 50535,
+      "forced_raw_nullity": 0
+    },
+    {
+      "pattern_n0_n1_nO": [
+        2,
+        2,
+        1
+      ],
+      "old_character_halves": [
+        0,
+        1
+      ],
+      "permutation_cell_count": 112,
+      "source_dimension": 48030,
+      "support_edge_count": 1868,
+      "maximum_support_rank": 48030,
+      "forced_raw_nullity": 0
+    },
+    {
+      "pattern_n0_n1_nO": [
+        2,
+        3,
+        0
+      ],
+      "old_character_halves": [
+        0,
+        1
+      ],
+      "permutation_cell_count": 43,
+      "source_dimension": 47548,
+      "support_edge_count": 449,
+      "maximum_support_rank": 47548,
+      "forced_raw_nullity": 0
+    }
+  ],
+  "unmixed_old_G15_case": [
+    {
+      "pattern_n0_n1_nO": [
+        5,
+        0,
+        0
+      ],
+      "old_character_halves": [
+        0
+      ],
+      "permutation_cell_count": 2,
+      "source_dimension": 15435,
+      "support_edge_count": 2,
+      "maximum_support_rank": 6860,
+      "forced_raw_nullity": 8575,
+      "cut_source_dimension": 12005,
+      "cut_neighbor_dimension": 3430,
+      "cut_source_cell": [
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 12005
+        }
+      ],
+      "cut_neighbor_cell": [
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 3430
+        }
+      ]
+    },
+    {
+      "pattern_n0_n1_nO": [
+        4,
+        1,
+        0
+      ],
+      "old_character_halves": [
+        0
+      ],
+      "permutation_cell_count": 9,
+      "source_dimension": 25534,
+      "support_edge_count": 30,
+      "maximum_support_rank": 25128,
+      "forced_raw_nullity": 406,
+      "cut_source_dimension": 5782,
+      "cut_neighbor_dimension": 5376,
+      "cut_source_cell": [
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 5488
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 294
+        }
+      ],
+      "cut_neighbor_cell": [
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 4116
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 84
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 1176
+        }
+      ]
+    },
+    {
+      "pattern_n0_n1_nO": [
+        3,
+        2,
+        0
+      ],
+      "old_character_halves": [
+        0
+      ],
+      "permutation_cell_count": 18,
+      "source_dimension": 23533,
+      "support_edge_count": 68,
+      "maximum_support_rank": 21510,
+      "forced_raw_nullity": 2023,
+      "cut_source_dimension": 12778,
+      "cut_neighbor_dimension": 10755,
+      "cut_source_cell": [
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 1323
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 1176
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 7056
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 2352
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 72
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 504
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 126
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 168
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 1
+        }
+      ],
+      "cut_neighbor_cell": [
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 1029
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 2058
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 42
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 2352
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 3528
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 882
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 24
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 336
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 504
+        }
+      ]
+    },
+    {
+      "pattern_n0_n1_nO": [
+        2,
+        3,
+        0
+      ],
+      "old_character_halves": [
+        0
+      ],
+      "permutation_cell_count": 25,
+      "source_dimension": 24015,
+      "support_edge_count": 113,
+      "maximum_support_rank": 22082,
+      "forced_raw_nullity": 1933,
+      "cut_source_dimension": 7811,
+      "cut_neighbor_dimension": 5878,
+      "cut_source_cell": [
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 1323
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 3528
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 2016
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 896
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 48
+        }
+      ],
+      "cut_neighbor_cell": [
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 441
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 588
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 1512
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 1344
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 756
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 42
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 672
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 64
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 288
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 81
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 72
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 18
+        }
+      ]
+    },
+    {
+      "pattern_n0_n1_nO": [
+        1,
+        4,
+        0
+      ],
+      "old_character_halves": [
+        0
+      ],
+      "permutation_cell_count": 23,
+      "source_dimension": 25001,
+      "support_edge_count": 80,
+      "maximum_support_rank": 17708,
+      "forced_raw_nullity": 7293,
+      "cut_source_dimension": 16147,
+      "cut_neighbor_dimension": 8854,
+      "cut_source_cell": [
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 567
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 3024
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 672
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 3024
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 4032
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 256
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 2304
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 1296
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 108
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              2,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 576
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 288
+        }
+      ],
+      "cut_neighbor_cell": [
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 12
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 1008
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 84
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 3024
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 1344
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 756
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 28
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 864
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 768
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 864
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 54
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 48
+        }
+      ]
+    },
+    {
+      "pattern_n0_n1_nO": [
+        0,
+        5,
+        0
+      ],
+      "old_character_halves": [
+        0
+      ],
+      "permutation_cell_count": 11,
+      "source_dimension": 26150,
+      "support_edge_count": 25,
+      "maximum_support_rank": 19670,
+      "forced_raw_nullity": 6480,
+      "cut_source_dimension": 8160,
+      "cut_neighbor_dimension": 1680,
+      "cut_source_cell": [
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 4320
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 3840
+        }
+      ],
+      "cut_neighbor_cell": [
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 1440
+        },
+        {
+          "half": 0,
+          "degree_histogram": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "weight": 240
+        }
+      ]
+    }
+  ]
+}

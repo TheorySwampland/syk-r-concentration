@@ -1,5 +1,7 @@
 # Mixed second-order certificate
 
+**Validation hold.** Numerical rank conclusions in this record are provisional following the [exact factorization inconsistency](nonic-mixed-101-minor-diagnostic-result.md) in the shared backend. The historical values are preserved; the [current ledger](nonic-mixed-grading-ledger.json) suspends their acceptance pending diagnosis and repair. This does not assert that every reported value is false.
+
 The mixed orbit \((00,b=1)\) has generically \(H^{11}=0\). This is one new orbit of six characters in the rank-ten quotient by \(v=(1,1,0,0,1)\), encoded \(1033\). The certificate is an actual coefficient deformation, not a matrix with independently chosen entries. The complete mixed family remains unresolved; this new result is pending independent review.
 
 The [production certificate](nonic-mixed-second-order-coupling.json) gives

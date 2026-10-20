@@ -1,5 +1,7 @@
 # Literal old character 91 result
 
+**Validation hold.** Numerical rank conclusions in this record are provisional following the [exact factorization inconsistency](nonic-mixed-101-minor-diagnostic-result.md) in the shared backend. The historical values are preserved; the [current ledger](nonic-mixed-grading-ledger.json) suspends their acceptance pending diagnosis and repair. This does not assert that every reported value is false.
+
 The physical degree-eleven wall at old character \(91=(3,3,1,0,0)\) is invertible at the unchanged stored coefficient \(C_0\) modulo \(251\). Its [Schur certificate](nonic-mixed-chi91-schur.json) gives
 
 $$

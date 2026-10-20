@@ -57,8 +57,25 @@ def star_dimension(character, charge):
 def run():
     started = time.monotonic()
     batch = json.loads((DIRECTORY / "nonic-finite-batch.json").read_text())
+    current_path = Path(__file__).with_suffix(".json")
+    current = json.loads(current_path.read_text()) if current_path.exists() else {}
+    if any(record.get("validation_hold", {}).get("active") for record in (batch, current)):
+        raise SystemExit(
+            "Numerical evidence is on validation hold. Preserve historical reports; "
+            "do not regenerate accepted upper bounds before the affected backend "
+            "scope and supporting evidence are restored."
+        )
     old = {record["case"]: record for record in batch["case"]}
     partial = {record["case"]: record for record in batch.get("partial_case", [])}
+    # The current literal 101 minor diagnosis is unresolved. Retain its stored
+    # values as history without allowing them to become a new mixed upper bound.
+    old["101"] = {
+        "status": "historical stored kernel; literal 101 minor diagnosis pending",
+        "raw_nullity_upper_bound_generic": None,
+        "cohomology_upper_bound_generic": None,
+        "historical_stored_raw_nullity": 714,
+        "historical_stored_h11_upper_bound": 712,
+    }
     new_020_path = DIRECTORY / "nonic-mixed-second-order-020-schur.json"
     if new_020_path.exists():
         new_020 = json.loads(new_020_path.read_text())
@@ -97,6 +114,27 @@ def run():
             "source_record": new_110_path.name,
             "literal_old_character": 88,
         }
+    new_200_path = DIRECTORY / "nonic-mixed-chi27-schur.json"
+    if new_200_path.exists():
+        new_200 = json.loads(new_200_path.read_text())
+        old["200"] = {
+            "status": f"new literal character 27 certificate {new_200_path.name}",
+            "raw_nullity_upper_bound_generic": new_200["residual_nullity"],
+            "cohomology_upper_bound_generic": new_200["residual_nullity"] - 1,
+            "source_record": new_200_path.name,
+            "incoming_record": "nonic-mixed-incoming-27.json",
+            "literal_old_character": 27,
+        }
+    new_100_path = DIRECTORY / "nonic-mixed-chi24-schur.json"
+    if new_100_path.exists():
+        new_100 = json.loads(new_100_path.read_text())
+        old["100"] = {
+            "status": f"new literal character 24 certificate {new_100_path.name}",
+            "raw_nullity_upper_bound_generic": new_100["residual_nullity"],
+            "cohomology_upper_bound_generic": new_100["residual_nullity"] - 6,
+            "source_record": new_100_path.name,
+            "literal_old_character": 24,
+        }
     mixed_paths = {
         ("00", 1): DIRECTORY / "nonic-mixed-second-order-coupling.json",
         ("00", 2): DIRECTORY / "nonic-mixed-second-order-020-coupling.json",
@@ -106,6 +144,7 @@ def run():
         ("1O", 2): DIRECTORY / "nonic-mixed-second-order-1346-coupling.json",
         ("0O", 1): DIRECTORY / "nonic-mixed-second-order-88-coupling.json",
         ("01", 1): DIRECTORY / "nonic-mixed-two-kernel-88-coupling.json",
+        ("0O", 0): DIRECTORY / "nonic-mixed-second-order-24-coupling.json",
     }
     records = []
     for full_type, first, second, full_weight in (
@@ -162,7 +201,10 @@ def run():
                     "evidence_status": evidence.get("status", "uncomputed"),
                     "raw_nullity_upper_bound_generic": raw_upper,
                     "h11_upper_bound_generic": evidence.get("cohomology_upper_bound_generic"),
-                    **{key: evidence[key] for key in ("source_record", "literal_old_character") if key in evidence},
+                    **{key: evidence[key] for key in (
+                        "source_record", "incoming_record", "literal_old_character",
+                        "historical_stored_raw_nullity", "historical_stored_h11_upper_bound",
+                    ) if key in evidence},
                 })
             both_zero = all(r["h11_upper_bound_generic"] == 0 for r in inheritance)
             pilot_path = mixed_paths.get((full_type, b))
@@ -191,8 +233,8 @@ def run():
                     "record": pilot_path.name,
                     "method": "first-order kernel pairing and second-order residual form" if first_order is not None else "second-order kernel form",
                     "old_character_pair": [character, character ^ RELATION_INTEGER],
-                    "literal_old_character_pair": {("1O", 1): [91, 1089], ("0O", 2): [344, 1353], ("01", 2): [344, 1345], ("1O", 2): [329, 1346], ("0O", 1): [88, 1097], ("01", 1): [88, 1089]}.get((full_type, b), [character, character ^ RELATION_INTEGER]),
-                    "perturbation_old_character": {("1O", 1): 1050, ("0O", 2): 1041, ("01", 2): 1049, ("1O", 2): 1035, ("0O", 1): 1041, ("01", 1): 1049}.get((full_type, b), 1033),
+                    "literal_old_character_pair": {("1O", 1): [91, 1089], ("0O", 2): [344, 1353], ("01", 2): [344, 1345], ("1O", 2): [329, 1346], ("0O", 1): [88, 1097], ("01", 1): [88, 1089], ("0O", 0): [24, 1033]}.get((full_type, b), [character, character ^ RELATION_INTEGER]),
+                    "perturbation_old_character": {("1O", 1): 1050, ("0O", 2): 1041, ("01", 2): 1049, ("1O", 2): 1035, ("0O", 1): 1041, ("01", 1): 1049, ("0O", 0): 1041}.get((full_type, b), 1033),
                     "transported_perturbation_old_character": 1033,
                     "old_kernel_dimension": old_kernel_dimension,
                     "second_order_rank": pilot["rank"],
@@ -243,6 +285,7 @@ def run():
                 "generic_raw_nullity_upper_bound": pair_raw_upper,
                 "generic_h11_upper_bound": pair_h_upper,
                 "generic_h11_zero_certified": pair_h_upper == 0,
+                "generic_h11_bound_certified": pair_h_upper is not None,
                 "old_evidence": inheritance,
                 "selected": selected,
                 "coordinate": coordinates,
@@ -263,10 +306,13 @@ def run():
         "inherited_h11_zero_character_count": sum(r["character_orbit_size"] for r in records if r["inherited_generic_h11_zero"]),
         "generic_h11_zero_orbit_count": sum(r["generic_h11_zero_certified"] for r in records),
         "generic_h11_zero_character_count": sum(r["character_orbit_size"] for r in records if r["generic_h11_zero_certified"]),
-        "remaining_orbit_count": sum(not r["generic_h11_zero_certified"] for r in records),
+        "remaining_orbit_count": sum(r["generic_h11_upper_bound"] is None for r in records),
+        "remaining_character_count": sum(r["character_orbit_size"] for r in records if r["generic_h11_upper_bound"] is None),
+        "remaining_orbit_count_definition": "orbits without a current certified cohomology upper bound",
         "global_target_h11_upper_bound": 454,
         "global_target_raw_nullity_upper_bound": 919,
         "orbit_count_with_some_certified_upper_bound": sum(r["generic_h11_upper_bound"] is not None for r in records),
+        "character_count_with_some_certified_upper_bound": sum(r["character_orbit_size"] for r in records if r["generic_h11_upper_bound"] is not None),
         "weighted_h11_upper_bound_in_covered_sectors": sum(
             r["character_orbit_size"] * r["generic_h11_upper_bound"]
             for r in records if r["generic_h11_upper_bound"] is not None
@@ -293,6 +339,8 @@ def run():
         "generic_incoming_dimension": 465,
         "closed_h11_zero_orbit_count": result["generic_h11_zero_orbit_count"],
         "closed_h11_zero_character_count": result["generic_h11_zero_character_count"],
+        "bounded_h11_orbit_count": result["orbit_count_with_some_certified_upper_bound"],
+        "bounded_h11_character_count": result["character_count_with_some_certified_upper_bound"],
         "weighted_h11_upper_bound_in_covered_sectors": result["weighted_h11_upper_bound_in_covered_sectors"],
         "global_h11_upper_bound": result["global_h11_upper_bound"],
         "unbounded_orbit_count": sum(r["generic_h11_upper_bound"] is None for r in records),
@@ -301,7 +349,8 @@ def run():
                 "full_type", "nonzero_partial_count", "character_orbit_size",
                 "source_dimension", "incoming_degree_two_dimension", "ordinary_h11_parity",
                 "generic_raw_nullity_upper_bound", "generic_h11_upper_bound",
-                "generic_h11_zero_certified", "old_case_pair", "mixed_certificate", "old_evidence",
+                "generic_h11_zero_certified", "generic_h11_bound_certified",
+                "old_case_pair", "mixed_certificate", "old_evidence",
             )
         } for r in records],
     }

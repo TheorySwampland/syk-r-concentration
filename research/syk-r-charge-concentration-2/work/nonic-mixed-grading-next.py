@@ -6,10 +6,16 @@ from pathlib import Path
 
 
 DIRECTORY = Path(__file__).resolve().parent
+star = json.loads((DIRECTORY / "nonic-mixed-grading-star.json").read_text())
+if star.get("validation_hold", {}).get("active"):
+    raise SystemExit(
+        "Numerical evidence is on validation hold. Keep the historical continuation "
+        "record and its analytic transports; accepted rank-bound regeneration "
+        "requires evidence restoration first."
+    )
 spec = importlib.util.spec_from_file_location("mixed_census", DIRECTORY / "nonic-mixed-grading-census.py")
 census = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(census)
-star = json.loads((DIRECTORY / "nonic-mixed-grading-star.json").read_text())
 orbits = {(r["full_type"], r["nonzero_partial_count"]): r for r in star["record"]}
 chi91_path = DIRECTORY / "nonic-mixed-chi91-schur.json"
 chi91 = json.loads(chi91_path.read_text()) if chi91_path.exists() else None
@@ -19,6 +25,10 @@ chi1346_path = DIRECTORY / "nonic-mixed-second-order-1346-kernel.json"
 chi1346 = json.loads(chi1346_path.read_text()) if chi1346_path.exists() else None
 chi88_path = DIRECTORY / "nonic-mixed-chi88-schur.json"
 chi88 = json.loads(chi88_path.read_text()) if chi88_path.exists() else None
+chi27_path = DIRECTORY / "nonic-mixed-chi27-schur.json"
+chi27 = json.loads(chi27_path.read_text()) if chi27_path.exists() else None
+chi24_path = DIRECTORY / "nonic-mixed-chi24-schur.json"
+chi24 = json.loads(chi24_path.read_text()) if chi24_path.exists() else None
 
 I = list(range(8))
 T = [0, 3, 1, 2, 4, 7, 5, 6]
@@ -63,14 +73,14 @@ jobs = [
     (5, "0O", 1, 88, 1097, "I", "T", False, "completed literal110 kernel second-order coupling against211"),
     (6, "01", 2, 344, 1345, "I", "U", False, "reuse literal 120; first and higher order"),
     (6, "01", 1, 88, 1089, "I", "U", False, "completed literal110/111 first-order pairing and second-order residual"),
-    (7, "OO", 0, 27, 1033, "T", "T", False, "new literal 200 block, shared with next two"),
-    (7, "11", 0, 27, 1024, "U", "U", False, "reuse the same new literal 200 block"),
-    (7, "1O", 0, 27, 1025, "T", "U", True, "reuse the same new literal 200 block"),
-    (8, "0O", 0, 24, 1033, "I", "T", False, "new literal 100 kernel; reuse 201 solve if needed"),
+    (7, "OO", 0, 27, 1033, "T", "T", False, "completed literal200 and old201 generic open intersection"),
+    (7, "11", 0, 27, 1024, "U", "U", False, "completed literal200 and old001 generic open intersection"),
+    (7, "1O", 0, 27, 1025, "T", "U", True, "literal200 complete; compatible101 calculation pending"),
+    (8, "0O", 0, 24, 1033, "I", "T", False, "completed literal100 second-order bound H<=1 against201"),
     (8, "01", 0, 24, 1025, "I", "U", False, "reuse literal 100; retain a bounded defect if budget allows"),
 ]
 known_literal_right_raw = {1353: 0, 1097: 0, 1088: 4, 1089: 312, 1345: 1128,
-                           1033: 0, 1024: 6, 1025: 714}
+                           1033: 0, 1024: 6}
 if chi1346 is not None:
     known_literal_right_raw[1346] = chi1346["kernel_dimension"]
 records = []
@@ -91,6 +101,7 @@ for priority, name, b, left, right, first, second, swap, purpose in jobs:
         "nonzero_partial_count": b,
         "character_orbit_size": orbit["character_orbit_size"],
         "currently_generic_h11_zero_certified": orbit["generic_h11_zero_certified"],
+        "currently_generic_h11_bound_certified": orbit["generic_h11_upper_bound"] is not None,
         "current_generic_h11_upper_bound": orbit["generic_h11_upper_bound"],
         "current_mixed_certificate": orbit["mixed_certificate"],
         "purpose": purpose,
@@ -109,18 +120,26 @@ for priority, name, b, left, right, first, second, swap, purpose in jobs:
         "minimum_raw_target_if_optimizing_this_orbit": orbit["incoming_degree_two_dimension"] + orbit["ordinary_h11_parity"],
         "cost_of_two_extra_h11_dimensions": 2 * orbit["character_orbit_size"],
         "known_literal_right_raw_nullity": known_literal_right_raw.get(right),
+        **({
+            "historical_stored_right_raw_nullity": 714,
+            "right_literal_evidence_status": "literal 101 minor diagnosis pending; no current upper bound",
+        } if right == 1025 else {}),
         "literal_right_new_evidence": (
             chi1346_path.name if right == 1346 and chi1346 is not None else None
         ),
         "known_literal_left_raw_nullity": (
             chi91["residual_nullity"] if left == 91 and chi91 is not None
             else chi344["residual_nullity"] if left == 344 and chi344 is not None
-            else chi88["residual_nullity"] if left == 88 and chi88 is not None else None
+            else chi88["residual_nullity"] if left == 88 and chi88 is not None
+            else chi27["residual_nullity"] if left == 27 and chi27 is not None
+            else chi24["residual_nullity"] if left == 24 and chi24 is not None else None
         ),
         "literal_left_new_evidence": (
             chi91_path.name if left == 91 and chi91 is not None
             else chi344_path.name if left == 344 and chi344 is not None
-            else chi88_path.name if left == 88 and chi88 is not None else None
+            else chi88_path.name if left == 88 and chi88 is not None
+            else chi27_path.name if left == 27 and chi27 is not None
+            else chi24_path.name if left == 24 and chi24 is not None else None
         ),
         "whole_coordinate_transport": {
             "first_full_label_map": first,
@@ -150,6 +169,9 @@ for b, old_right_raw, old_right_incoming in ((0, 714, 2), (1, 312, 0), (2, 1128,
         "old_right_generic_h11_upper_bound": old_right_raw - old_right_incoming,
         "minimum_h11_left_after_first_order_only": h_difference,
         "minimum_weighted_h11_left_after_first_order_only": h_difference * orbit["character_orbit_size"],
+        **({
+            "scope": "historical conditional estimate; old101 literal minor diagnosis pending; not used in current ledger",
+        } if b == 0 else {}),
     })
 
 result = {
@@ -159,8 +181,11 @@ result = {
     "surplus_h11_budget_above_parity": 440,
     "remaining_orbit_count_after_first_pilot": len(records),
     "remaining_character_count_after_first_pilot": sum(r["character_orbit_size"] for r in records),
-    "current_remaining_orbit_count": sum(not r["currently_generic_h11_zero_certified"] for r in records),
-    "current_remaining_character_count": sum(r["character_orbit_size"] for r in records if not r["currently_generic_h11_zero_certified"]),
+    "current_remaining_orbit_count": sum(r["current_generic_h11_upper_bound"] is None for r in records),
+    "current_remaining_character_count": sum(r["character_orbit_size"] for r in records if r["current_generic_h11_upper_bound"] is None),
+    "current_remaining_count_definition": "orbits without a current certified cohomology upper bound",
+    "current_total_bounded_orbit_count": star["orbit_count_with_some_certified_upper_bound"],
+    "current_total_bounded_character_count": star["character_count_with_some_certified_upper_bound"],
     "label_map": MAPS,
     "record": records,
     "first_order_obstruction": cut,

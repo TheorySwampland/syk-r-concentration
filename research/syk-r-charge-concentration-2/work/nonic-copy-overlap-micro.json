@@ -1,0 +1,139 @@
+{
+  "status": "targeted_overlap_copy_fixture_passed",
+  "native": {
+    "fixture_count": 1,
+    "no_factorization_or_rank_called": true,
+    "shape": {
+      "M": 1024,
+      "N": 1024,
+      "M2": 512,
+      "N2": 512,
+      "R1": 500,
+      "R2": 12,
+      "R3": 8,
+      "R4": 256,
+      "width": 1,
+      "lda": 1024
+    },
+    "overlapping_move": {
+      "source_offset": 524,
+      "destination_offset": 520,
+      "length": 256,
+      "source_increment": 1,
+      "destination_increment": 1
+    },
+    "case": [
+      {
+        "storage": "f32",
+        "mismatch_count": 0,
+        "exact_block_permutation_matches": true,
+        "first_mismatch": []
+      },
+      {
+        "storage": "f64",
+        "mismatch_count": 0,
+        "exact_block_permutation_matches": true,
+        "first_mismatch": []
+      }
+    ]
+  },
+  "source": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-copy-overlap-micro.cpp",
+    "bytes": 3750,
+    "sha256": "915898528c8c5fb1439815edde0336ae5600e664499dfba797f12e782847353c"
+  },
+  "binary": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-micro/copy-overlap-micro",
+    "bytes": 42048,
+    "sha256": "ef22cbda37abccc2002adfffa347ef4e94edbd0c4bb45ceabb8e5adb56086ad7"
+  },
+  "compile_command": [
+    "clang++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-Wno-deprecated-declarations",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-copy-overlap-micro.cpp",
+    "-o",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-micro/copy-overlap-micro",
+    "-I/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include",
+    "-Xpreprocessor",
+    "-fopenmp",
+    "-I/opt/homebrew/opt/libomp/include",
+    "-L/opt/homebrew/opt/libomp/lib",
+    "-lomp",
+    "-DFFLAS_COMPILED",
+    "-DFFPACK_COMPILED",
+    "-I/opt/homebrew/Cellar/givaro/4.2.2/include",
+    "-I/opt/homebrew/opt/gmp/include",
+    "-Xpreprocessor",
+    "-fopenmp",
+    "-I/opt/homebrew/opt/libomp/include",
+    "-L/opt/homebrew/opt/libomp/lib",
+    "-lomp",
+    "-L/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib",
+    "-lfflas",
+    "-lffpack",
+    "-L/opt/homebrew/Cellar/givaro/4.2.2/lib",
+    "-lgivaro",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "-lgmpxx",
+    "-lgmp",
+    "-framework",
+    "Accelerate"
+  ],
+  "run_command": [
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-micro/copy-overlap-micro",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-micro"
+  ],
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "4"
+  },
+  "native_seconds": 0.5239427499473095,
+  "stderr": "",
+  "artifact": [
+    {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-micro/actual.f32",
+      "bytes": 4096,
+      "sha256": "f19922ecfa15a18a1bd7ee82aa3493a74f671c6302512577c35e3de51c63663e"
+    },
+    {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-micro/actual.f64",
+      "bytes": 8192,
+      "sha256": "bc6e0b19ea9445ee0c542554197b752e1fdb0935f521f5efd46ee378aec2038c"
+    },
+    {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-micro/expected.f32",
+      "bytes": 4096,
+      "sha256": "f19922ecfa15a18a1bd7ee82aa3493a74f671c6302512577c35e3de51c63663e"
+    },
+    {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-micro/expected.f64",
+      "bytes": 8192,
+      "sha256": "bc6e0b19ea9445ee0c542554197b752e1fdb0935f521f5efd46ee378aec2038c"
+    },
+    {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-micro/input.f32",
+      "bytes": 4096,
+      "sha256": "b78ae8c1d0d47b84d342e3e118779760abedd0bff3c72e51b57c8045d27459b8"
+    },
+    {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-micro/input.f64",
+      "bytes": 8192,
+      "sha256": "864eed2513454e695df2920639c4830728ff1d25becbf6463926b7f8fd150f49"
+    }
+  ],
+  "installed_source": [
+    {
+      "path": "/opt/homebrew/opt/fflas-ffpack/include/fflas-ffpack/ffpack/ffpack_permutation.inl",
+      "bytes": 31594,
+      "sha256": "22aa80ae3222325bd600f49f4deeef16fc1a4e12c3a3969cc00609a469252759"
+    },
+    {
+      "path": "/opt/homebrew/opt/fflas-ffpack/include/fflas-ffpack/fflas/fflas_fassign.inl",
+      "bytes": 5601,
+      "sha256": "aad1861cb6359c4257e76e129b54be2ef3f1b0bb79e2f17da4828cd81156229c"
+    }
+  ]
+}

@@ -1,0 +1,1085 @@
+{
+  "status": "exact integer polynomial convolution; no matrix or rank job",
+  "dimension": 35,
+  "coefficient_degree": 11,
+  "source_degree": 12,
+  "target_degree": 23,
+  "old_character_rank": 15,
+  "quotient_character_rank": 14,
+  "quotient_vector_blocks": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "quotient_vector_encoded": 4681,
+  "local_zero_hilbert": [
+    1,
+    0,
+    0,
+    7,
+    7,
+    0,
+    0,
+    1
+  ],
+  "local_nonzero_hilbert": [
+    0,
+    1,
+    3,
+    4,
+    4,
+    3,
+    1,
+    0
+  ],
+  "old_source_dimension_by_zero_count": {
+    "0": 26150,
+    "1": 25001,
+    "2": 24015,
+    "3": 23533,
+    "4": 25534,
+    "5": 15435
+  },
+  "coefficient_dimension_old_zero": 10430,
+  "coefficient_dimension_old_v": 12890,
+  "coefficient_dimension_total": 23320,
+  "coefficient_pattern_old_zero": [
+    {
+      "local_degree": [
+        0,
+        0,
+        0,
+        4,
+        7
+      ],
+      "permutation_count": 20,
+      "fixed_order_dimension": 7,
+      "dimension": 140
+    },
+    {
+      "local_degree": [
+        0,
+        0,
+        3,
+        4,
+        4
+      ],
+      "permutation_count": 30,
+      "fixed_order_dimension": 343,
+      "dimension": 10290
+    }
+  ],
+  "coefficient_pattern_old_v": [
+    {
+      "local_degree": [
+        1,
+        1,
+        1,
+        2,
+        6
+      ],
+      "permutation_count": 20,
+      "fixed_order_dimension": 3,
+      "dimension": 60
+    },
+    {
+      "local_degree": [
+        1,
+        1,
+        1,
+        3,
+        5
+      ],
+      "permutation_count": 20,
+      "fixed_order_dimension": 12,
+      "dimension": 240
+    },
+    {
+      "local_degree": [
+        1,
+        1,
+        1,
+        4,
+        4
+      ],
+      "permutation_count": 10,
+      "fixed_order_dimension": 16,
+      "dimension": 160
+    },
+    {
+      "local_degree": [
+        1,
+        1,
+        2,
+        2,
+        5
+      ],
+      "permutation_count": 30,
+      "fixed_order_dimension": 27,
+      "dimension": 810
+    },
+    {
+      "local_degree": [
+        1,
+        1,
+        2,
+        3,
+        4
+      ],
+      "permutation_count": 60,
+      "fixed_order_dimension": 48,
+      "dimension": 2880
+    },
+    {
+      "local_degree": [
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "permutation_count": 10,
+      "fixed_order_dimension": 64,
+      "dimension": 640
+    },
+    {
+      "local_degree": [
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "permutation_count": 20,
+      "fixed_order_dimension": 108,
+      "dimension": 2160
+    },
+    {
+      "local_degree": [
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "permutation_count": 30,
+      "fixed_order_dimension": 144,
+      "dimension": 4320
+    },
+    {
+      "local_degree": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "permutation_count": 5,
+      "fixed_order_dimension": 324,
+      "dimension": 1620
+    }
+  ],
+  "old_orbit": [
+    {
+      "nonzero_block_count": 0,
+      "multiplicity": 1,
+      "representative_old_character": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "representative_encoded": 0,
+      "source_dimension": 15435,
+      "coordinate_star_category": [
+        {
+          "coordinate_block_zero_based": 0,
+          "coordinate_local_charge": 1,
+          "coordinate_index_zero_based": 0,
+          "row_dimension": 5292,
+          "column_dimension": 10143,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 214707024,
+          "float32_gib": 0.19996149837970734,
+          "type": "zero_character_block",
+          "coordinate_count": 35
+        }
+      ],
+      "minimum_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 1,
+        "coordinate_index_zero_based": 0,
+        "row_dimension": 5292,
+        "column_dimension": 10143,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 214707024,
+        "float32_gib": 0.19996149837970734,
+        "type": "zero_character_block",
+        "coordinate_count": 35
+      },
+      "single_zero_region_isotropic_source_dimension": 9604,
+      "single_zero_region_isotropic_raw_nullity_lower_bound": 3773
+    },
+    {
+      "nonzero_block_count": 1,
+      "multiplicity": 35,
+      "representative_old_character": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "representative_encoded": 4096,
+      "source_dimension": 25534,
+      "coordinate_star_category": [
+        {
+          "coordinate_block_zero_based": 0,
+          "coordinate_local_charge": 1,
+          "coordinate_index_zero_based": 0,
+          "row_dimension": 8757,
+          "column_dimension": 16777,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 587664756,
+          "float32_gib": 0.547305453568697,
+          "type": "zero_character_block",
+          "coordinate_count": 28
+        },
+        {
+          "coordinate_block_zero_based": 4,
+          "coordinate_local_charge": 1,
+          "coordinate_index_zero_based": 28,
+          "row_dimension": 7152,
+          "column_dimension": 18382,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 525872256,
+          "float32_gib": 0.48975670337677,
+          "type": "nonzero_character_matching_coordinate",
+          "coordinate_count": 1
+        },
+        {
+          "coordinate_block_zero_based": 4,
+          "coordinate_local_charge": 2,
+          "coordinate_index_zero_based": 29,
+          "row_dimension": 9010,
+          "column_dimension": 16524,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 595524960,
+          "float32_gib": 0.5546258389949799,
+          "type": "nonzero_character_other_coordinate",
+          "coordinate_count": 6
+        }
+      ],
+      "minimum_star": {
+        "coordinate_block_zero_based": 4,
+        "coordinate_local_charge": 1,
+        "coordinate_index_zero_based": 28,
+        "row_dimension": 7152,
+        "column_dimension": 18382,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 525872256,
+        "float32_gib": 0.48975670337677,
+        "type": "nonzero_character_matching_coordinate",
+        "coordinate_count": 1
+      },
+      "single_zero_region_isotropic_source_dimension": 12057,
+      "single_zero_region_isotropic_raw_nullity_lower_bound": 0
+    },
+    {
+      "nonzero_block_count": 2,
+      "multiplicity": 490,
+      "representative_old_character": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "representative_encoded": 4608,
+      "source_dimension": 23533,
+      "coordinate_star_category": [
+        {
+          "coordinate_block_zero_based": 0,
+          "coordinate_local_charge": 1,
+          "coordinate_index_zero_based": 0,
+          "row_dimension": 7724,
+          "column_dimension": 15809,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 488434864,
+          "float32_gib": 0.4548904150724411,
+          "type": "zero_character_block",
+          "coordinate_count": 21
+        },
+        {
+          "coordinate_block_zero_based": 3,
+          "coordinate_local_charge": 1,
+          "coordinate_index_zero_based": 21,
+          "row_dimension": 8802,
+          "column_dimension": 14731,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 518649048,
+          "float32_gib": 0.4830295667052269,
+          "type": "nonzero_character_matching_coordinate",
+          "coordinate_count": 2
+        },
+        {
+          "coordinate_block_zero_based": 3,
+          "coordinate_local_charge": 2,
+          "coordinate_index_zero_based": 22,
+          "row_dimension": 8549,
+          "column_dimension": 14984,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 512392864,
+          "float32_gib": 0.47720304131507874,
+          "type": "nonzero_character_other_coordinate",
+          "coordinate_count": 12
+        }
+      ],
+      "minimum_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 1,
+        "coordinate_index_zero_based": 0,
+        "row_dimension": 7724,
+        "column_dimension": 15809,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 488434864,
+        "float32_gib": 0.4548904150724411,
+        "type": "zero_character_block",
+        "coordinate_count": 21
+      },
+      "single_zero_region_isotropic_source_dimension": 10672,
+      "single_zero_region_isotropic_raw_nullity_lower_bound": 0
+    },
+    {
+      "nonzero_block_count": 3,
+      "multiplicity": 3430,
+      "representative_old_character": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "representative_encoded": 4672,
+      "source_dimension": 24015,
+      "coordinate_star_category": [
+        {
+          "coordinate_block_zero_based": 0,
+          "coordinate_local_charge": 1,
+          "coordinate_index_zero_based": 0,
+          "row_dimension": 7866,
+          "column_dimension": 16149,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 508112136,
+          "float32_gib": 0.47321630269289017,
+          "type": "zero_character_block",
+          "coordinate_count": 14
+        },
+        {
+          "coordinate_block_zero_based": 2,
+          "coordinate_local_charge": 1,
+          "coordinate_index_zero_based": 14,
+          "row_dimension": 9186,
+          "column_dimension": 14829,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 544876776,
+          "float32_gib": 0.5074560418725014,
+          "type": "nonzero_character_matching_coordinate",
+          "coordinate_count": 3
+        },
+        {
+          "coordinate_block_zero_based": 2,
+          "coordinate_local_charge": 2,
+          "coordinate_index_zero_based": 15,
+          "row_dimension": 8361,
+          "column_dimension": 15654,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 523532376,
+          "float32_gib": 0.48757752031087875,
+          "type": "nonzero_character_other_coordinate",
+          "coordinate_count": 18
+        }
+      ],
+      "minimum_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 1,
+        "coordinate_index_zero_based": 0,
+        "row_dimension": 7866,
+        "column_dimension": 16149,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 508112136,
+        "float32_gib": 0.47321630269289017,
+        "type": "zero_character_block",
+        "coordinate_count": 14
+      },
+      "single_zero_region_isotropic_source_dimension": 11386,
+      "single_zero_region_isotropic_raw_nullity_lower_bound": 0
+    },
+    {
+      "nonzero_block_count": 4,
+      "multiplicity": 12005,
+      "representative_old_character": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "representative_encoded": 4680,
+      "source_dimension": 25001,
+      "coordinate_star_category": [
+        {
+          "coordinate_block_zero_based": 0,
+          "coordinate_local_charge": 1,
+          "coordinate_index_zero_based": 0,
+          "row_dimension": 8304,
+          "column_dimension": 16697,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 554607552,
+          "float32_gib": 0.5165185332298279,
+          "type": "zero_character_block",
+          "coordinate_count": 7
+        },
+        {
+          "coordinate_block_zero_based": 1,
+          "coordinate_local_charge": 1,
+          "coordinate_index_zero_based": 7,
+          "row_dimension": 9063,
+          "column_dimension": 15938,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 577784376,
+          "float32_gib": 0.5381036326289177,
+          "type": "nonzero_character_matching_coordinate",
+          "coordinate_count": 4
+        },
+        {
+          "coordinate_block_zero_based": 1,
+          "coordinate_local_charge": 2,
+          "coordinate_index_zero_based": 8,
+          "row_dimension": 8568,
+          "column_dimension": 16433,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 563191776,
+          "float32_gib": 0.5245132148265839,
+          "type": "nonzero_character_other_coordinate",
+          "coordinate_count": 24
+        }
+      ],
+      "minimum_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 1,
+        "coordinate_index_zero_based": 0,
+        "row_dimension": 8304,
+        "column_dimension": 16697,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 554607552,
+        "float32_gib": 0.5165185332298279,
+        "type": "zero_character_block",
+        "coordinate_count": 7
+      },
+      "single_zero_region_isotropic_source_dimension": 12220,
+      "single_zero_region_isotropic_raw_nullity_lower_bound": 0
+    },
+    {
+      "nonzero_block_count": 5,
+      "multiplicity": 16807,
+      "representative_old_character": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "representative_encoded": 4681,
+      "source_dimension": 26150,
+      "coordinate_star_category": [
+        {
+          "coordinate_block_zero_based": 0,
+          "coordinate_local_charge": 1,
+          "coordinate_index_zero_based": 0,
+          "row_dimension": 9192,
+          "column_dimension": 16958,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 623511744,
+          "float32_gib": 0.5806905627250671,
+          "type": "nonzero_character_matching_coordinate",
+          "coordinate_count": 5
+        },
+        {
+          "coordinate_block_zero_based": 0,
+          "coordinate_local_charge": 2,
+          "coordinate_index_zero_based": 1,
+          "row_dimension": 8928,
+          "column_dimension": 17222,
+          "row_dimension_at_most_column": true,
+          "float32_bytes": 615032064,
+          "float32_gib": 0.5727932453155518,
+          "type": "nonzero_character_other_coordinate",
+          "coordinate_count": 30
+        }
+      ],
+      "minimum_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 2,
+        "coordinate_index_zero_based": 1,
+        "row_dimension": 8928,
+        "column_dimension": 17222,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 615032064,
+        "float32_gib": 0.5727932453155518,
+        "type": "nonzero_character_other_coordinate",
+        "coordinate_count": 30
+      },
+      "single_zero_region_isotropic_source_dimension": null,
+      "single_zero_region_isotropic_raw_nullity_lower_bound": 0
+    }
+  ],
+  "single_zero_region_isotropic_formula": "U_k = 7*[t^9] A^(4-k) M^k + [t^5] A^(4-k) M^k, 0<=k<=4",
+  "maximum_old_minimum_star_float32_bytes": 615032064,
+  "maximum_merged_minimum_star_float32_bytes": 2460128256,
+  "orbit_count": 12,
+  "character_count": 16384,
+  "source_dimension_sum": 834451800,
+  "expected_source_dimension": 834451800,
+  "maximum_merged_source_dimension": 52300,
+  "maximum_orbit_type": [
+    [
+      0,
+      0,
+      5
+    ]
+  ],
+  "orbit": [
+    {
+      "type": [
+        0,
+        5,
+        0
+      ],
+      "multiplicity": 1,
+      "representative_old_character": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "partner_old_character": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "representative_encoded": 4681,
+      "partner_encoded": 0,
+      "old_source_dimensions": [
+        26150,
+        15435
+      ],
+      "old_nonzero_block_counts": [
+        5,
+        0
+      ],
+      "merged_source_dimension": 41585,
+      "target_dimension": 41585,
+      "minimum_coordinate_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 2,
+        "coordinate_index_zero_based": 1,
+        "row_dimension": 14220,
+        "column_dimension": 27365,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 1556521200,
+        "float32_gib": 1.4496233314275742
+      }
+    },
+    {
+      "type": [
+        1,
+        4,
+        0
+      ],
+      "multiplicity": 5,
+      "representative_old_character": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "partner_old_character": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "representative_encoded": 4680,
+      "partner_encoded": 1,
+      "old_source_dimensions": [
+        25001,
+        25534
+      ],
+      "old_nonzero_block_counts": [
+        4,
+        1
+      ],
+      "merged_source_dimension": 50535,
+      "target_dimension": 50535,
+      "minimum_coordinate_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 1,
+        "coordinate_index_zero_based": 0,
+        "row_dimension": 15456,
+        "column_dimension": 35079,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 2168724096,
+        "float32_gib": 2.019781708717346
+      }
+    },
+    {
+      "type": [
+        2,
+        3,
+        0
+      ],
+      "multiplicity": 10,
+      "representative_old_character": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "partner_old_character": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "representative_encoded": 4672,
+      "partner_encoded": 9,
+      "old_source_dimensions": [
+        24015,
+        23533
+      ],
+      "old_nonzero_block_counts": [
+        3,
+        2
+      ],
+      "merged_source_dimension": 47548,
+      "target_dimension": 47548,
+      "minimum_coordinate_star": {
+        "coordinate_block_zero_based": 2,
+        "coordinate_local_charge": 2,
+        "coordinate_index_zero_based": 15,
+        "row_dimension": 16085,
+        "column_dimension": 31463,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 2024329420,
+        "float32_gib": 1.8853036873042583
+      }
+    },
+    {
+      "type": [
+        0,
+        4,
+        1
+      ],
+      "multiplicity": 30,
+      "representative_old_character": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "partner_old_character": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "representative_encoded": 8777,
+      "partner_encoded": 12288,
+      "old_source_dimensions": [
+        26150,
+        25534
+      ],
+      "old_nonzero_block_counts": [
+        5,
+        1
+      ],
+      "merged_source_dimension": 51684,
+      "target_dimension": 51684,
+      "minimum_coordinate_star": {
+        "coordinate_block_zero_based": 4,
+        "coordinate_local_charge": 3,
+        "coordinate_index_zero_based": 30,
+        "row_dimension": 16080,
+        "column_dimension": 35604,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 2290049280,
+        "float32_gib": 2.132774591445923
+      }
+    },
+    {
+      "type": [
+        1,
+        3,
+        1
+      ],
+      "multiplicity": 120,
+      "representative_old_character": [
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "partner_old_character": [
+        1,
+        0,
+        0,
+        0,
+        3
+      ],
+      "representative_encoded": 8776,
+      "partner_encoded": 12289,
+      "old_source_dimensions": [
+        25001,
+        23533
+      ],
+      "old_nonzero_block_counts": [
+        4,
+        2
+      ],
+      "merged_source_dimension": 48534,
+      "target_dimension": 48534,
+      "minimum_coordinate_star": {
+        "coordinate_block_zero_based": 1,
+        "coordinate_local_charge": 2,
+        "coordinate_index_zero_based": 8,
+        "row_dimension": 16292,
+        "column_dimension": 32242,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 2101146656,
+        "float32_gib": 1.9568453133106232
+      }
+    },
+    {
+      "type": [
+        2,
+        2,
+        1
+      ],
+      "multiplicity": 90,
+      "representative_old_character": [
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "partner_old_character": [
+        1,
+        1,
+        0,
+        0,
+        3
+      ],
+      "representative_encoded": 8768,
+      "partner_encoded": 12297,
+      "old_source_dimensions": [
+        24015,
+        24015
+      ],
+      "old_nonzero_block_counts": [
+        3,
+        3
+      ],
+      "merged_source_dimension": 48030,
+      "target_dimension": 48030,
+      "minimum_coordinate_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 2,
+        "coordinate_index_zero_based": 1,
+        "row_dimension": 16227,
+        "column_dimension": 31803,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 2064269124,
+        "float32_gib": 1.9225004352629185
+      }
+    },
+    {
+      "type": [
+        0,
+        3,
+        2
+      ],
+      "multiplicity": 360,
+      "representative_old_character": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "partner_old_character": [
+        0,
+        0,
+        0,
+        3,
+        3
+      ],
+      "representative_encoded": 9289,
+      "partner_encoded": 13824,
+      "old_source_dimensions": [
+        26150,
+        23533
+      ],
+      "old_nonzero_block_counts": [
+        5,
+        2
+      ],
+      "merged_source_dimension": 49683,
+      "target_dimension": 49683,
+      "minimum_coordinate_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 2,
+        "coordinate_index_zero_based": 1,
+        "row_dimension": 16652,
+        "column_dimension": 33031,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 2200128848,
+        "float32_gib": 2.049029663205147
+      }
+    },
+    {
+      "type": [
+        1,
+        2,
+        2
+      ],
+      "multiplicity": 1080,
+      "representative_old_character": [
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "partner_old_character": [
+        1,
+        0,
+        0,
+        3,
+        3
+      ],
+      "representative_encoded": 9288,
+      "partner_encoded": 13825,
+      "old_source_dimensions": [
+        25001,
+        24015
+      ],
+      "old_nonzero_block_counts": [
+        4,
+        3
+      ],
+      "merged_source_dimension": 49016,
+      "target_dimension": 49016,
+      "minimum_coordinate_star": {
+        "coordinate_block_zero_based": 1,
+        "coordinate_local_charge": 2,
+        "coordinate_index_zero_based": 8,
+        "row_dimension": 16434,
+        "column_dimension": 32582,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 2141810352,
+        "float32_gib": 1.9947163313627243
+      }
+    },
+    {
+      "type": [
+        0,
+        2,
+        3
+      ],
+      "multiplicity": 2160,
+      "representative_old_character": [
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "partner_old_character": [
+        0,
+        0,
+        3,
+        3,
+        3
+      ],
+      "representative_encoded": 9353,
+      "partner_encoded": 14016,
+      "old_source_dimensions": [
+        26150,
+        24015
+      ],
+      "old_nonzero_block_counts": [
+        5,
+        3
+      ],
+      "merged_source_dimension": 50165,
+      "target_dimension": 50165,
+      "minimum_coordinate_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 2,
+        "coordinate_index_zero_based": 1,
+        "row_dimension": 16794,
+        "column_dimension": 33371,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 2241730296,
+        "float32_gib": 2.0877740308642387
+      }
+    },
+    {
+      "type": [
+        1,
+        1,
+        3
+      ],
+      "multiplicity": 2160,
+      "representative_old_character": [
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "partner_old_character": [
+        1,
+        0,
+        3,
+        3,
+        3
+      ],
+      "representative_encoded": 9352,
+      "partner_encoded": 14017,
+      "old_source_dimensions": [
+        25001,
+        25001
+      ],
+      "old_nonzero_block_counts": [
+        4,
+        4
+      ],
+      "merged_source_dimension": 50002,
+      "target_dimension": 50002,
+      "minimum_coordinate_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 2,
+        "coordinate_index_zero_based": 1,
+        "row_dimension": 16872,
+        "column_dimension": 33130,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 2235877440,
+        "float32_gib": 2.082323133945465
+      }
+    },
+    {
+      "type": [
+        0,
+        1,
+        4
+      ],
+      "multiplicity": 6480,
+      "representative_old_character": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "partner_old_character": [
+        0,
+        3,
+        3,
+        3,
+        3
+      ],
+      "representative_encoded": 9361,
+      "partner_encoded": 14040,
+      "old_source_dimensions": [
+        26150,
+        25001
+      ],
+      "old_nonzero_block_counts": [
+        5,
+        4
+      ],
+      "merged_source_dimension": 51151,
+      "target_dimension": 51151,
+      "minimum_coordinate_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 2,
+        "coordinate_index_zero_based": 1,
+        "row_dimension": 17232,
+        "column_dimension": 33919,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 2337968832,
+        "float32_gib": 2.177403151988983
+      }
+    },
+    {
+      "type": [
+        0,
+        0,
+        5
+      ],
+      "multiplicity": 3888,
+      "representative_old_character": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "partner_old_character": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "representative_encoded": 9362,
+      "partner_encoded": 14043,
+      "old_source_dimensions": [
+        26150,
+        26150
+      ],
+      "old_nonzero_block_counts": [
+        5,
+        5
+      ],
+      "merged_source_dimension": 52300,
+      "target_dimension": 52300,
+      "minimum_coordinate_star": {
+        "coordinate_block_zero_based": 0,
+        "coordinate_local_charge": 1,
+        "coordinate_index_zero_based": 0,
+        "row_dimension": 17856,
+        "column_dimension": 34444,
+        "row_dimension_at_most_column": true,
+        "float32_bytes": 2460128256,
+        "float32_gib": 2.291172981262207
+      }
+    }
+  ]
+}

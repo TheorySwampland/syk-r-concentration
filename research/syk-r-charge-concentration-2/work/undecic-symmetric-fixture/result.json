@@ -1,0 +1,150 @@
+{
+  "status": "one G2 physical fixture and one high-bit physical block passed",
+  "prime": 251,
+  "G2": {
+    "ambient": 7,
+    "coefficient_degree": 3,
+    "source_degree": 2,
+    "wall_dimension": 21,
+    "wall_rank": 21,
+    "wall_determinant_mod_prime": 128,
+    "B_shape": [
+      6,
+      15
+    ],
+    "B_rank": 6,
+    "B_ordered_pivot_determinant_mod_prime": 1,
+    "nontrivial_factor_order": true,
+    "residual_dimension": 9,
+    "residual_rank": 9,
+    "residual_determinant_mod_prime": 128,
+    "residual_nonzero_diagonal_count": 6,
+    "saved_factor_kernel_relation_verified": true,
+    "ordered_physical_minor_determinant_verified": true
+  },
+  "high_bit": {
+    "ambient": 35,
+    "coefficient_degree": 3,
+    "source_degree": 16,
+    "source_mask": [
+      8590000126,
+      8589606912
+    ],
+    "coefficient_mask": 17180131329,
+    "coefficient_value": 7,
+    "physical_principal_matrix": [
+      [
+        0,
+        244
+      ],
+      [
+        244,
+        0
+      ]
+    ],
+    "rank_job_launched": false,
+    "constructor_certificate": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/high-bit-pair.json"
+  },
+  "closed_q9_source_unchanged": {
+    "nonic-wall-rank-engine.cpp": true,
+    "nonic-wall-rank-engine.py": true,
+    "nonic-wall-schur-engine.cpp": true,
+    "nonic-wall-schur-engine.py": true,
+    "nonic-wall-star-stream.cpp": true,
+    "nonic-wall-D-stream.cpp": true,
+    "nonic-finite-star-prepare.py": true
+  },
+  "source_sha256": {
+    "undecic-wall-rank-engine.cpp": "f4aca808be1a2cee63e7c10a7bfd8b0336b6b29035ecb57e1eaf55d4e6c19129",
+    "undecic-wall-rank-engine.py": "464049137cc9da1df90eecc93fc880829de06e192774796002e6d3706fce78a4",
+    "undecic-wall-schur-engine.cpp": "351ea7606c4467287f1081b8e78bb06841fe1e6634cfdcae0cbba2d761b34a93",
+    "undecic-wall-schur-engine.py": "40fc222bb482e61d18821618f5a5fc728edb3693c0dc4c142bc9e2ec3e6b3494",
+    "undecic-wall-stream.cpp": "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+    "undecic-wall-stream.py": "23d25b36994aa491286489ef4816e36b5969127443e2437d2f861217147d09a9",
+    "undecic-star-prepare.py": "2519cad7ad4fb82ab46abe8dd525ae0de65a4fb74631eece8fd3087fc589ca07",
+    "undecic-symmetric-fixture.py": "f7dcbf682ae4c40efd3116bea17d7c88294f1634cb877b744719312dbecb5988"
+  },
+  "artifact": {
+    "B.bin": {
+      "sha256": "5a3abe77f7fbec5e40212df9df056d473726b083d0bc50b81e7ec0b90723e697",
+      "bytes": 120
+    },
+    "B.json": {
+      "sha256": "701fc8904aeef1c76f12606a99c00039077dfc0ba6a4cb0d6aee7fdc026a1806",
+      "bytes": 5969
+    },
+    "D.bin": {
+      "sha256": "c69552988e01c53b210a74487579fb028fb08df3bdd5b070e852e36e628726b4",
+      "bytes": 180
+    },
+    "D.json": {
+      "sha256": "57db0a09f6800b66df826d43795285ecf5bb5834475dd6a7fd5899ca75a9b1bf",
+      "bytes": 5975
+    },
+    "S.f32": {
+      "sha256": "d98cc3dcaeb9d187e16122813580e9e17659c1a81ce5879aba2f3abcbfbf7f04",
+      "bytes": 324
+    },
+    "X.f32": {
+      "sha256": "1a3a88120c5e13fa88354b49234d92adb0d37875629ec82919ea7edcb0938b2c",
+      "bytes": 216
+    },
+    "coefficient.bin": {
+      "sha256": "7bed40cdda7062deac36c93185171795d53a37365de10681a14f0ab691be42cf",
+      "bytes": 70
+    },
+    "column-mask.bin": {
+      "sha256": "c89b7aadc9d6350c788fb55aa9793edca5c2f41c190563711dee95b18495b061",
+      "bytes": 120
+    },
+    "factor.f32": {
+      "sha256": "7880ece69e0078edd08522f9e32ed6d5368864ebbfef7c3020afd16f810f64bd",
+      "bytes": 360
+    },
+    "full-wall.bin": {
+      "sha256": "75c70fd417894ce7233e5f0abba56f6a04ff6291850760de8fc1531e9dc0b2fa",
+      "bytes": 420
+    },
+    "full-wall.json": {
+      "sha256": "02467dcb86b28fae3083fb51404927b47b62794a8560e3ba103c95503c3bfd8a",
+      "bytes": 6009
+    },
+    "high-bit-coefficient.bin": {
+      "sha256": "96ad768ad155a9159edee6e20543d327887e20ae781c8c79672e388b405a12cf",
+      "bytes": 10
+    },
+    "high-bit-pair.bin": {
+      "sha256": "5f0496541e9d174052886099754ec593a985cbc71b8cdc673333957258d77168",
+      "bytes": 20
+    },
+    "high-bit-pair.json": {
+      "sha256": "e3707bc9cc785cea3a603d8565709e359624abb98ce8f4c01c20b93fd4608292",
+      "bytes": 6069
+    },
+    "high-bit-source-mask.bin": {
+      "sha256": "b305db76ae1853c929b095f701a2a10305622898c97dd1aefb731961f078db72",
+      "bytes": 16
+    },
+    "rank.json": {
+      "sha256": "84dd7e4ec168188c472c1bace3e70f099a037f518b35dd610bedfb79a9ac8a95",
+      "bytes": 4650
+    },
+    "row-mask.bin": {
+      "sha256": "b35a02fd40a12a068349d70bf510151e82077608bbf5d9a25d8a3224fe32acc5",
+      "bytes": 48
+    },
+    "schur.json": {
+      "sha256": "5d5d94d96859ef07467664c7528264e1fc4a8a6fb3d7530f7b193af2eb4672e2",
+      "bytes": 5695
+    },
+    "solve.json": {
+      "sha256": "06b91d84cbde8543958aeecd14ac025c98ac8b35f0c660730663075b8f0eccae",
+      "bytes": 5277
+    },
+    "source-mask.bin": {
+      "sha256": "783a87e1423ad4782200f1715b0a7ded77a0b181924763ac6e53f1a971cec61e",
+      "bytes": 168
+    }
+  },
+  "production_launched": false
+}

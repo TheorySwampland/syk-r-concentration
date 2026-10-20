@@ -1,0 +1,111 @@
+{
+  "status": "exact_pivot_solve",
+  "method": "FFLAS_ftrsm_in_place",
+  "rows": 6,
+  "cols": 15,
+  "prime": 251,
+  "rank": 6,
+  "kernel_dimension": 9,
+  "matrix_bytes": 360,
+  "matrix_byte_cap": 3221225472,
+  "factor_input": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/factor.f32",
+  "factor_sha256": "7880ece69e0078edd08522f9e32ed6d5368864ebbfef7c3020afd16f810f64bd",
+  "kernel_coefficient": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/X.f32",
+    "rows": 6,
+    "cols": 9,
+    "byte_count": 216,
+    "format": "float32-le-row-major",
+    "sha256": "1a3a88120c5e13fa88354b49234d92adb0d37875629ec82919ea7edcb0938b2c",
+    "meaning": "X=U11^-1 U12; kernel basis in factor column order is [-X;I]"
+  },
+  "load_seconds": 5.0416e-05,
+  "solve_seconds": 5.125e-05,
+  "write_seconds": 0.000536959,
+  "peak_resident_bytes": 6766592,
+  "metadata": {
+    "coefficient_seed": "G2-integral-unit-form",
+    "coefficient_sha256": "7bed40cdda7062deac36c93185171795d53a37365de10681a14f0ab691be42cf",
+    "column_basis_sha256": "c89b7aadc9d6350c788fb55aa9793edca5c2f41c190563711dee95b18495b061",
+    "constructor_sha256": "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+    "engine_source_sha256": "f4aca808be1a2cee63e7c10a7bfd8b0336b6b29035ecb57e1eaf55d4e6c19129",
+    "factor_certificate_sha256": "84dd7e4ec168188c472c1bace3e70f099a037f518b35dd610bedfb79a9ac8a95",
+    "origin_engine_source_sha256": "a636de0de438e201b12bc4be7905e4affa1d5ebdad2d58d409ddc7a1e86f1d07",
+    "origin_wrapper_sha256": "9ed40a6d6b3649a806afc2a49f171f5c5de9f5cb4d506a8761c6bcddf832e1cb",
+    "row_basis_sha256": "b35a02fd40a12a068349d70bf510151e82077608bbf5d9a25d8a3224fe32acc5",
+    "wrapper_sha256": "464049137cc9da1df90eecc93fc880829de06e192774796002e6d3706fce78a4"
+  },
+  "working_directory": "/Users/Reiko/Project/Research/syk-r-concentration",
+  "source_provenance": {
+    "engine_source": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-wall-rank-engine.cpp",
+      "sha256": "f4aca808be1a2cee63e7c10a7bfd8b0336b6b29035ecb57e1eaf55d4e6c19129"
+    },
+    "wrapper": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-wall-rank-engine.py",
+      "sha256": "464049137cc9da1df90eecc93fc880829de06e192774796002e6d3706fce78a4"
+    },
+    "origin_engine_source": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-wall-rank-engine.cpp",
+      "sha256": "a636de0de438e201b12bc4be7905e4affa1d5ebdad2d58d409ddc7a1e86f1d07"
+    },
+    "origin_wrapper": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-wall-rank-engine.py",
+      "sha256": "9ed40a6d6b3649a806afc2a49f171f5c5de9f5cb4d506a8761c6bcddf832e1cb"
+    }
+  },
+  "compile_cache_key": "25ce6121638742320c4e14674a10ae5e6eeea06d0435f4cfff6f50b2bca6e537",
+  "wrapper_sha256": "464049137cc9da1df90eecc93fc880829de06e192774796002e6d3706fce78a4",
+  "engine_source_sha256": "f4aca808be1a2cee63e7c10a7bfd8b0336b6b29035ecb57e1eaf55d4e6c19129",
+  "returncode": 0,
+  "monitored_peak_resident_bytes": 638976,
+  "elapsed_seconds": 0.1167742499965243,
+  "process_limit_seconds": 300,
+  "process_peak_byte_cap": 8589934592,
+  "rss_monitor": "ps -o rss= -p PID; KiB converted to bytes",
+  "rss_sample_interval_seconds": 0.1,
+  "rss_sample_count": 2,
+  "rss_monitor_scope": "native process; entire process group killed on stop",
+  "rss_monitor_limit": "sampled observation may miss transient RSS peaks",
+  "native_peak_resident_bytes": 6766592,
+  "native_peak_source": "getrusage(RUSAGE_SELF).ru_maxrss; macOS bytes",
+  "factor_certificate": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/rank.json",
+  "factor_certificate_sha256": "84dd7e4ec168188c472c1bace3e70f099a037f518b35dd610bedfb79a9ac8a95",
+  "coefficient_provenance": {
+    "coefficient_seed": "G2-integral-unit-form",
+    "coefficient_sha256": "7bed40cdda7062deac36c93185171795d53a37365de10681a14f0ab691be42cf",
+    "column_basis_sha256": "c89b7aadc9d6350c788fb55aa9793edca5c2f41c190563711dee95b18495b061",
+    "constructor_sha256": "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+    "engine_source_sha256": "f4aca808be1a2cee63e7c10a7bfd8b0336b6b29035ecb57e1eaf55d4e6c19129",
+    "origin_engine_source_sha256": "a636de0de438e201b12bc4be7905e4affa1d5ebdad2d58d409ddc7a1e86f1d07",
+    "origin_wrapper_sha256": "9ed40a6d6b3649a806afc2a49f171f5c5de9f5cb4d506a8761c6bcddf832e1cb",
+    "row_basis_sha256": "b35a02fd40a12a068349d70bf510151e82077608bbf5d9a25d8a3224fe32acc5",
+    "wrapper_sha256": "464049137cc9da1df90eecc93fc880829de06e192774796002e6d3706fce78a4"
+  },
+  "physical_input_sha256": "5a3abe77f7fbec5e40212df9df056d473726b083d0bc50b81e7ec0b90723e697",
+  "kernel_column_order": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    0,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "pivot_row_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

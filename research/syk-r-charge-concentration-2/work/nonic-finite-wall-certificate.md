@@ -1,6 +1,10 @@
 # Nonic finite wall certificate
 
-Status: the batch stopped after twelve complete canonical physical wall certificates and one further cross-block certificate. A [universal degree obstruction](nonic-finite-wall-obstruction.md) now excludes this coefficient family, forcing \(h_C^{11}\ge515256\), even after removing spectator symmetry. No new RC coverage follows. The successful physical block certificates and exact reduction remain valid.
+**Erratum and validation hold.** The [old-101 diagnostic](nonic-mixed-101-minor-diagnostic-result.md) gives an exact nonzero null vector for the historical selected \(17445\times17445\) minor, disproving its claimed determinant \(113\pmod{251}\). Extending that vector gives exact sparse \(Bv=0\), while the retained full float factor gives \(Ux\ne0\) on \(3949\) rows under the stated column permutation. The full-\(B\) rank \(17445\) remains unresolved; the cause and the shared backend's affected-path scope are not isolated.
+
+All numerical rank, determinant, kernel, and derived upper-bound claims from this batch are therefore retained below as **historical reported / provisional**, not current accepted evidence. The [batch ledger](nonic-finite-batch.json) keeps the original reports in `historical_reported`, sets current accepted numerical summaries to `null`, and marks certification as withheld. The original `nonic-finite-case-101-rank.json` and its hash are unchanged. This hold does not assert that every reported rank is mathematically false; its scope may be narrowed after the affected path is isolated and the supporting evidence is restored.
+
+Historically, the batch stopped after twelve reported complete canonical wall cases and one further cross-block case. The independent [universal degree obstruction](nonic-finite-wall-obstruction.md) still excludes this coefficient family, forcing \(h_C^{11}\ge515256\), even after removing spectator symmetry. The analytic character/support/parity results, separately established incoming injection, exact reduction identities, and conditional modular-minor lifting argument are unaffected by this backend hold. No new RC coverage follows.
 
 ## Parameter
 
@@ -31,11 +35,13 @@ $$
 
 The weighted sum of these elementary lower bounds is \(479\): \(465\) incoming dimensions and \(14\) parity dimensions. The desired parity-effective raw upper bound was \(919\), leaving \(440\) dimensions above this preliminary lower bound. The later local degree obstruction is much stronger; the elementary lower bound was not an attainable-rank prediction.
 
-## Rank ledger
+## Historical rank ledger
 
 The case label \((a,b,e)\) records the number of nonzero characters among the two full regions, the number among the two projected regions, and the spectator character. The orbit size includes all independent local character automorphisms and permutations of equal region types.
 
-| Case | Character | Orbit size | Wall dimension | Incoming dimension | Certified wall rank | Raw nullity upper bound |
+Every numerical rank and upper bound in this table is a preserved report under validation hold. Dimensions, orbit sizes, and incoming dimensions are separate analytic inputs.
+
+| Case | Character | Orbit size | Wall dimension | Incoming dimension | Reported wall rank, held | Reported raw bound, held |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 000 | 0 | 1 | 39162 | 10 | 39152 | 10 |
 | 001 | 1024 | 1 | 37086 | 6 | 37080 | 6 |
@@ -56,9 +62,9 @@ The case label \((a,b,e)\) records the number of nonzero characters among the tw
 | 220 | 329 | 441 | 44564 | 0 | 44564 | 0 |
 | 221 | 1353 | 441 | 40384 | 0 | 40384 | 0 |
 
-The [partial aggregate](nonic-finite-batch.json) retains the twelve completed cases, covering \(1472\) characters and \(59987142\) source dimensions. Their weighted rank lower bound is \(59806058\), hence raw-nullity upper bound \(181084\), with \(128\) incoming dimensions and cohomology upper bound \(180956\). These are upper bounds on the covered characters only. The separate partial case \(020\) has a full-row-rank cross block of rank \(14752\), giving the displayed physical rank lower bound \(29504\); its solve and Schur calculation were not performed.
+The historical [partial aggregate](nonic-finite-batch.json) reported twelve completed cases, covering \(1472\) characters and \(59987142\) source dimensions. It reported weighted rank \(59806058\), raw bound \(181084\), and cohomology bound \(180956\), subtracting \(128\) incoming dimensions. These values are now provisional and supply no current accepted partial upper bound. The separate partial case \(020\) reported cross rank \(14752\) and physical rank lower bound \(29504\); that numerical implication is also held. Its solve and Schur calculation were not performed in this old batch.
 
-The observed square-block nullities \(156\) and \(564\) for cases \(111\) and \(121\) are explained exactly by the [universal degree cut](nonic-finite-wall-obstruction.md). The much larger generic lower bound from that proof excludes the family, so completing the remaining blocks cannot reach the desired target.
+The reported square-block nullities \(156\) and \(564\) for cases \(111\) and \(121\) matched the [universal degree cut](nonic-finite-wall-obstruction.md). The analytic lower bounds remain available; equality with the historical reported nullities requires restored numerical evidence. The much larger generic lower bound from that proof excludes the family independently of the rank batch.
 
 ## Physical reduction
 
@@ -87,11 +93,13 @@ A=\begin{pmatrix}0&B\\-B^{\mathsf T}&0\end{pmatrix},
 \qquad \operatorname{rank}A=2\operatorname{rank}B.
 $$
 
-All nine such cases therefore require only a square-\(B\) rank. Incoming dimensions \(6,4,2\) force respective \(B\)-nullities at least \(3,2,1\); the last of these is far from sufficient to describe the actual defect in case \(101\).
+All nine such cases therefore require only a square-\(B\) rank. Incoming dimensions \(6,4,2\) force respective \(B\)-nullities at least \(3,2,1\). These analytic lower bounds do not determine the actual nullity in case \(101\), whose full-rank evidence remains unresolved.
 
 The [partition census](nonic-finite-star-census.md) records all coordinate choices and the preferred route for every case. Actual incoming dimensions are retained throughout; the expected incoming defects are not counted as genuine cohomology.
 
-## Completed certificate
+## Historical certificate report
+
+The following determinant values and timings are preserved production reports. The determinant assertions are provisional under the validation hold and are not being reapplied as nonzero-minor premises.
 
 For case \(220\), the rectangular block has size \(15808\times28756\), full row rank \(15808\), and selected maximal-minor determinant \(202\). The residual has dimension \(12948\), full rank, and determinant \(75\). Thus the complete physical wall block has
 
@@ -111,16 +119,16 @@ See the [rank record](nonic-finite-case-221-rank.json) and [case report](nonic-f
 
 Persistent records retain the coefficient tuple, physical bases, matrix digests, selected nonzero minors, executable provenance, and reduction identities. Bulk sparse streams, native float arrays, and reusable factors reside in the research unit's temporary directory.
 
-The native arrays store exact balanced residues modulo \(251\). The [rank-engine account](nonic-rank-engine-plan.md) explains the field-aware FFLAS arithmetic and the sparse accumulation bound: reduction after at most \(1073\) products keeps every integer accumulator below the exact-integer limit \(2^{24}\) of the float representation. Thus these are finite-field rank computations, not numerical rank estimates.
+The intended native representation stores balanced residues modulo \(251\). The [rank-engine account](nonic-rank-engine-plan.md) records the intended field-aware arithmetic and the sparse accumulation bound: reduction after at most \(1073\) products keeps those explicit integer accumulators below \(2^{24}\). That representation-level argument does not resolve the observed full-factor inconsistency and must not be used to certify the backend's rank or permutation contract.
 
-## Characteristic-zero implication
+## Conditional characteristic-zero implication
 
-Every exterior matrix entry is an integer linear expression in the stored physical coefficient tuple. A nonzero minor modulo \(251\) is therefore a nonzero integer minor at the corresponding characteristic-zero coefficient. The factor solves and Schur expressions use only pivot minors already certified nonzero modulo \(251\), so their denominators are invertible at that prime. The resulting rank certificates consequently imply nonempty Zariski-open rank conditions in \(\mathcal C\).
+Every exterior matrix entry is an integer linear expression in the stored physical coefficient tuple. A valid nonzero minor modulo \(251\) is therefore a nonzero integer minor at the corresponding characteristic-zero coefficient. Factor solves and Schur expressions additionally require valid nonzero pivot minors, so their denominators are invertible at that prime. Under those premises, rank certificates imply nonempty Zariski-open rank conditions in \(\mathcal C\). The logical implication is unchanged; the held numerical reports do not presently establish its premises.
 
 The character automorphisms are realized by coordinate permutations: \(\mathrm{GL}_3(\mathbb F_2)\) permutes the seven nonzero labels in a full Fano region, and \(\mathrm{GL}_2(\mathbb F_2)\) permutes the three nonzero two-coordinate charge fibers in a projected region. Equal region types may also be exchanged. These operations preserve the full invariant coefficient space and act transitively on each tabulated character orbit.
 
-Transporting a certified nonempty open by these operations supplies a nonempty open for every character in that orbit. Their finite intersection is taken inside the common irreducible space \(\mathcal C\), together with the incoming-injection open. At a point in that intersection, the weight blocks do not mix, so the certified raw nullity bounds add with the tabulated orbit multiplicities. This justifies the stated partial aggregation.
+Transporting a valid certified nonempty open by these operations would supply a nonempty open for every character in that orbit. Their finite intersection is taken inside the common irreducible space \(\mathcal C\), together with the incoming-injection open. At a point in that intersection, the weight blocks do not mix, so valid raw nullity bounds add with the tabulated orbit multiplicities. This is the conditional aggregation argument; restoring the numerical premises is necessary before reactivating the historical partial aggregate.
 
-This is a generic existence argument. A single coefficient tuple certified on the twelve completed representatives is not automatically claimed to have those ranks on every untested character.
+This is a generic existence argument. Even after restoring evidence on the reported representatives, a single coefficient tuple would not automatically be claimed to have those ranks on every untested character.
 
 No full-wall upper bound is asserted from this incomplete ledger. The separate universal obstruction proves that the chosen coefficient family cannot supply the desired witness.

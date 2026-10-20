@@ -1,0 +1,137 @@
+{
+  "status": "exact physical pairing generated",
+  "stage": "physical construction",
+  "mode": "pair",
+  "ambient_dimension": 7,
+  "ambient": 7,
+  "source_degree": 2,
+  "coefficient_degree": 3,
+  "coordinate": 0,
+  "prime": 251,
+  "working_directory": "/Users/Reiko/Project/Research/syk-r-concentration",
+  "command": [
+    "/tmp/undecic-wall-stream-8244523810bdeec61d39fc50",
+    "--mode",
+    "pair",
+    "--ambient",
+    "7",
+    "--source-degree",
+    "2",
+    "--coefficient-degree",
+    "3",
+    "--coordinate",
+    "0",
+    "--prime",
+    "251",
+    "--row-basis",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/source-mask.bin",
+    "--column-basis",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/source-mask.bin",
+    "--coeff",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/coefficient.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/full-wall.bin"
+  ],
+  "source_sha256": {
+    "undecic-wall-stream.cpp": "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+    "undecic-wall-stream.py": "23d25b36994aa491286489ef4816e36b5969127443e2437d2f861217147d09a9",
+    "undecic-star-prepare.py": "2519cad7ad4fb82ab46abe8dd525ae0de65a4fb74631eece8fd3087fc589ca07"
+  },
+  "original_nonic_source_sha256": {
+    "nonic-wall-star-stream.cpp": "3080002288aa77b4dcc5a4fdd54c836f9d63913a8e3b2da797fc852c5c26958e",
+    "nonic-wall-D-stream.cpp": "6d316f88a34a5e5942065b9f57ee154cb38a858c01b5472deaef0c66566f7c8f"
+  },
+  "build": {
+    "source_sha256": {
+      "undecic-wall-stream.cpp": "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+      "undecic-wall-stream.py": "23d25b36994aa491286489ef4816e36b5969127443e2437d2f861217147d09a9",
+      "undecic-star-prepare.py": "2519cad7ad4fb82ab46abe8dd525ae0de65a4fb74631eece8fd3087fc589ca07"
+    },
+    "original_nonic_source_sha256": {
+      "nonic-wall-star-stream.cpp": "3080002288aa77b4dcc5a4fdd54c836f9d63913a8e3b2da797fc852c5c26958e",
+      "nonic-wall-D-stream.cpp": "6d316f88a34a5e5942065b9f57ee154cb38a858c01b5472deaef0c66566f7c8f"
+    },
+    "compiler": "/usr/bin/clang++",
+    "compiler_version": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG"
+    ],
+    "cache_key_sha256": "8244523810bdeec61d39fc504a58752157cd2c2dc5f3057e5480fd32e2de8246",
+    "executable": {
+      "path": "/private/tmp/undecic-wall-stream-8244523810bdeec61d39fc50",
+      "sha256": "3f492d3fe5f613bfaa3ec3fce2b3f009969dad72a31fc7acb069683ef9e47179",
+      "bytes": 61768
+    }
+  },
+  "input": {
+    "row_basis": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/source-mask.bin",
+      "sha256": "783a87e1423ad4782200f1715b0a7ded77a0b181924763ac6e53f1a971cec61e",
+      "bytes": 168,
+      "record_format": "<Q>"
+    },
+    "column_basis": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/source-mask.bin",
+      "sha256": "783a87e1423ad4782200f1715b0a7ded77a0b181924763ac6e53f1a971cec61e",
+      "bytes": 168,
+      "record_format": "<Q>"
+    },
+    "coefficient": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/coefficient.bin",
+      "sha256": "7bed40cdda7062deac36c93185171795d53a37365de10681a14f0ab691be42cf",
+      "bytes": 70,
+      "record_format": "<QH>"
+    }
+  },
+  "coefficient_sha256": "7bed40cdda7062deac36c93185171795d53a37365de10681a14f0ab691be42cf",
+  "row_basis_sha256": "783a87e1423ad4782200f1715b0a7ded77a0b181924763ac6e53f1a971cec61e",
+  "column_basis_sha256": "783a87e1423ad4782200f1715b0a7ded77a0b181924763ac6e53f1a971cec61e",
+  "constructor_cpp_sha256": "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+  "constructor_wrapper_sha256": "23d25b36994aa491286489ef4816e36b5969127443e2437d2f861217147d09a9",
+  "preparation_script_sha256": "2519cad7ad4fb82ab46abe8dd525ae0de65a4fb74631eece8fd3087fc589ca07",
+  "preparation": null,
+  "process": {
+    "returncode": 0,
+    "stderr": "",
+    "stop_reason": null,
+    "elapsed_seconds": 0.9915703750448301,
+    "observed_peak_rss_bytes": 32768,
+    "rss_sample_count": 16,
+    "rss_sampling_seconds": 0.05,
+    "process_limit_seconds": 300,
+    "process_peak_budget_bytes": 8589934592,
+    "rss_budget_is_sampled_and_may_briefly_overshoot": true
+  },
+  "basis_degree": 2,
+  "rows": 21,
+  "columns": 21,
+  "coefficient_records": 7,
+  "coefficient_coordinate_filtered": 0,
+  "coefficient_selected_zero": 0,
+  "coefficient_used": 7,
+  "outside_row_basis": 0,
+  "nonzero_records": 42,
+  "minimum_row_degree": 2,
+  "maximum_row_degree": 2,
+  "matrix_bytes": 420,
+  "seconds": 0.00103746,
+  "pairing": "top(row wedge coefficient wedge column)",
+  "symmetry": "symmetric (source degree even)",
+  "both_symmetric_entries_emitted": true,
+  "basis_order": "literal input order",
+  "basis_record_format": "little-endian packed <Q>",
+  "coefficient_record_format": "little-endian packed <QH>",
+  "record_format": "little-endian packed <IIH>",
+  "output": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/full-wall.bin",
+    "sha256": "75c70fd417894ce7233e5f0abba56f6a04ff6291850760de8fc1531e9dc0b2fa",
+    "bytes": 420,
+    "record_format": "<IIH>"
+  },
+  "row_count": 21,
+  "column_count": 21,
+  "output_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture/full-wall.bin",
+  "output_sha256": "75c70fd417894ce7233e5f0abba56f6a04ff6291850760de8fc1531e9dc0b2fa"
+}

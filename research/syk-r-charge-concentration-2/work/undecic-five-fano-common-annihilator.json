@@ -1,0 +1,22 @@
+{
+  "q": 11,
+  "n": 35,
+  "p": 12,
+  "coefficient_old_character": [
+    "0",
+    "(1,1,1,1,1)"
+  ],
+  "local_type_count": 22,
+  "stage_state_count": [
+    22,
+    175,
+    642,
+    351,
+    26
+  ],
+  "total_source_monomial_count": 834451800,
+  "common_annihilator_dimension": 0,
+  "old_zero_only_common_annihilator_dimension": 3073280,
+  "bad_degree_bitset_type": [],
+  "method": "Exact subset enumeration locally, then Boolean degree convolution."
+}

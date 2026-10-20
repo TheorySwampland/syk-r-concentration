@@ -1,0 +1,330 @@
+{
+  "status": "exact_actual_incoming_rank_certified",
+  "prime": 251,
+  "ambient_dimension": 31,
+  "coordinate_charges": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    128,
+    192,
+    0,
+    64,
+    128,
+    192,
+    256,
+    512,
+    768,
+    0,
+    256,
+    512,
+    768,
+    1024,
+    1024,
+    0
+  ],
+  "character": 24,
+  "coefficient_degree": 9,
+  "coefficient_character": 0,
+  "incoming_degree": 2,
+  "source_degree": 11,
+  "source_dimension": 40365,
+  "incoming_dimension": 6,
+  "incoming_degree_two_dimension": 6,
+  "incoming_rank": 6,
+  "incoming_nullity": 0,
+  "rank": 6,
+  "full_column_rank": true,
+  "incoming_support_mask": [
+    384,
+    131584,
+    16777728,
+    1073742336,
+    9216,
+    6144
+  ],
+  "incoming_support_coordinate": [
+    [
+      7,
+      8
+    ],
+    [
+      9,
+      17
+    ],
+    [
+      9,
+      24
+    ],
+    [
+      9,
+      30
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      11,
+      12
+    ]
+  ],
+  "incoming_support_order": "lexicographic coordinate pairs (i,j), i<j",
+  "physical_row_order": "exact order of supplied basis; no sorting or transport",
+  "matrix_identity": "V[:,j] is C0 wedge e_incoming_support_mask[j] in the supplied basis",
+  "basis_wedge_output_closure_verified": true,
+  "coefficient_manifest_hash_verified": true,
+  "coefficient_record_count": 11485,
+  "coefficient_nonzero_count": 11442,
+  "nonzero_entry_count": 35555,
+  "nonzero_row_count": 26850,
+  "kernel_identity": {
+    "identity": "C0 wedge V = C0 wedge C0 wedge Lambda^2 = 0",
+    "justification": "C0 has odd degree nine and 2 is invertible in F_251",
+    "verification": "structural exterior-algebra identity; no wall or kernel product executed"
+  },
+  "rank_method": "exact incremental row elimination over F_251 on the thin sparse matrix",
+  "rank_certificate": {
+    "rank": 6,
+    "nonzero_rows_eliminated": 6190,
+    "all_nonzero_rows_eliminated": false,
+    "upper_bound_reason": "full column rank equals the number of incoming columns",
+    "minor": {
+      "size": 6,
+      "row_index": [
+        13,
+        14,
+        16,
+        42,
+        1062,
+        9862
+      ],
+      "column_index": [
+        0,
+        5,
+        4,
+        1,
+        2,
+        3
+      ],
+      "order": "row discovery order and corresponding pivot column order",
+      "entry_mod_prime": [
+        [
+          100,
+          217,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          170,
+          71,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          140,
+          0,
+          217,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          78,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          78,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          78
+        ]
+      ],
+      "upper_diagonal_mod_prime": [
+        100,
+        179,
+        217,
+        78,
+        78,
+        78
+      ],
+      "determinant_mod_prime": 102,
+      "empty_minor_determinant_convention": 1,
+      "row_support_mask": [
+        121735,
+        121753,
+        124807,
+        249479,
+        16895623,
+        1073860231
+      ],
+      "column_support_mask": [
+        384,
+        6144,
+        9216,
+        131584,
+        16777728,
+        1073742336
+      ]
+    }
+  },
+  "minor": {
+    "size": 6,
+    "row_index": [
+      13,
+      14,
+      16,
+      42,
+      1062,
+      9862
+    ],
+    "column_index": [
+      0,
+      5,
+      4,
+      1,
+      2,
+      3
+    ],
+    "order": "row discovery order and corresponding pivot column order",
+    "entry_mod_prime": [
+      [
+        100,
+        217,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        170,
+        71,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        140,
+        0,
+        217,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        78,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        78,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        78
+      ]
+    ],
+    "upper_diagonal_mod_prime": [
+      100,
+      179,
+      217,
+      78,
+      78,
+      78
+    ],
+    "determinant_mod_prime": 102,
+    "empty_minor_determinant_convention": 1,
+    "row_support_mask": [
+      121735,
+      121753,
+      124807,
+      249479,
+      16895623,
+      1073860231
+    ],
+    "column_support_mask": [
+      384,
+      6144,
+      9216,
+      131584,
+      16777728,
+      1073742336
+    ]
+  },
+  "basis": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-second-order-24-row-mask.bin",
+    "sha256": "d53a60496c75593f784b793e05c39ae0fe4b181a71d505ce18191446252c7b80",
+    "bytes": 161460
+  },
+  "coefficient": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-star-coefficient.bin",
+    "sha256": "df746488c9986775810838124fcd1e12f62af8c24367385db81d797b13c94961",
+    "bytes": 68910
+  },
+  "charges_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-star-manifest.json",
+    "sha256": "473a48c578276e5cdf0d893ba9562b23bec42ba7010ed3ef0560c0e75c2def91",
+    "bytes": 2402
+  },
+  "matrix": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-incoming-24.bin",
+    "sha256": "f12f437d960b266669490929bfab43c11673b28adf981edb2feb1ccdc0c7a581",
+    "bytes": 355550,
+    "rows": 40365,
+    "cols": 6,
+    "format": "packed little-endian uint32 row, uint32 column, uint16 residue; no header",
+    "entry_order": "increasing physical row index then incoming column index",
+    "indices": "zero-based"
+  },
+  "source": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-incoming-certificate.py",
+    "sha256": "e29100c00a59d0d599292011e7148114b17328235f5a2dd682d81fcc5972f1f6",
+    "bytes": 11675
+  },
+  "native_invocation_count": 0,
+  "expected_count": 6,
+  "elapsed_seconds": 0.10880983300739899
+}

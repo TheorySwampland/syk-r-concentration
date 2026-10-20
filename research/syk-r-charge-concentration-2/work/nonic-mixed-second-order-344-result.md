@@ -1,5 +1,7 @@
 # Mixed second-order result for literal character 344
 
+**Validation hold.** Numerical rank conclusions in this record are provisional following the [exact factorization inconsistency](nonic-mixed-101-minor-diagnostic-result.md) in the shared backend. The historical values are preserved; the [current ledger](nonic-mixed-grading-ledger.json) suspends their acceptance pending diagnosis and repair. This does not assert that every reported value is false.
+
 The mixed orbit \((0O,b=2)\), of weight \(108\), has generically \(H^{11}=0\). The [production certificate](nonic-mixed-second-order-344-coupling.json) gives
 \[
 \operatorname{rank}_{\mathbb F_{251}}H_2=1824,\qquad

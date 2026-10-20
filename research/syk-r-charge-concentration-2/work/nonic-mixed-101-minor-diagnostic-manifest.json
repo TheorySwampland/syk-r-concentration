@@ -1,0 +1,48 @@
+{
+  "status": "selected_minor_diagnostic_prepared",
+  "prime": 251,
+  "size": 17802,
+  "minor_size": 17445,
+  "known_minor_determinant_mod_prime": 113,
+  "rank_certificate": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-finite-case-101-rank.json",
+    "sha256": "36642f54041141e98bec08ff6068cc7cf6ff8917b9334fb828d46745d39df5ce",
+    "bytes": 617502
+  },
+  "original_input": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-101-cross-block.bin",
+    "sha256": "8b1523a2526853f02175fbca041f19c97f7436fa680913424841554b43ea2ab0",
+    "bytes": 16497120,
+    "record_count": 1649712
+  },
+  "minor_input": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-101-minor-diagnostic-minor.bin",
+    "sha256": "b7b7c49d3b19bc8c004401f740bd524136393079ac226375f27c3f6ac0c8deed",
+    "bytes": 16137730,
+    "record_count": 1613773
+  },
+  "pivot_rows": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-101-minor-diagnostic-original-row.u32",
+    "sha256": "81154442d2d9b71f7ffee96d1fe2c368ae21728e22bbba26d01ce8c7da099c76",
+    "bytes": 69780
+  },
+  "pivot_columns": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-101-minor-diagnostic-original-column.u32",
+    "sha256": "b226c36323d32e62912a139b696c924c26035551d1909344f0fe288d9f35ba46",
+    "bytes": 69780
+  },
+  "extraction_identity": "M[i,j]=B[original_R[i],original_C[j]]",
+  "record_order_and_duplicate_records_preserved": true,
+  "duplicate_triplet_rule": "addition_mod_prime",
+  "frozen_source_sha256": {
+    "nonic-wall-rank-engine.cpp": "a636de0de438e201b12bc4be7905e4affa1d5ebdad2d58d409ddc7a1e86f1d07",
+    "nonic-wall-rank-engine.py": "9ed40a6d6b3649a806afc2a49f171f5c5de9f5cb4d506a8761c6bcddf832e1cb"
+  },
+  "wrapper_sha256": "14f59ba21972b2e7d89829703ffbfbc06536a6d041359548607341f03f22f0d3",
+  "factor_array_bytes": 1217312100,
+  "single_array_byte_cap": 2147483648,
+  "measured_resident_byte_cap": 6442450944,
+  "process_limit_seconds": 300,
+  "full_B_rank_recomputed": false,
+  "wall_seconds": 0.37748091702815145
+}

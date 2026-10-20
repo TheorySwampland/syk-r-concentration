@@ -1,5 +1,7 @@
 # Mixed result for literal character 88
 
+**Validation hold.** Numerical rank conclusions in this record are provisional following the [exact factorization inconsistency](nonic-mixed-101-minor-diagnostic-result.md) in the shared backend. The historical values are preserved; the [current ledger](nonic-mixed-grading-ledger.json) suspends their acceptance pending diagnosis and repair. This does not assert that every reported value is false.
+
 Both mixed orbits using the new literal χ88 kernel have generically \(H^{11}=0\):
 
 | Orbit | Weight | First-order cross rank | Second-order rank | Generic raw nullity | Incoming rank |

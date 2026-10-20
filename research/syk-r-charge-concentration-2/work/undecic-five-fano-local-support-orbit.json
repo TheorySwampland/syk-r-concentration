@@ -1,0 +1,590 @@
+{
+  "task": "FiveFano q=11,n=35 projected support orbit count; local subsets only",
+  "method": "Enumerate the 128 subsets of nonzero F_2^3, using binary labels 1..7 and invertible linear maps fixing specified vectors. No physical matrices, flow, or rank.",
+  "point_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "group_sizes": {
+    "Stab(1)": 24,
+    "Stab(1,2)": 4
+  },
+  "fiber": [
+    {
+      "category": "zero",
+      "xor": 0,
+      "group_order": 24,
+      "orbit": [
+        {
+          "representative_mask": 0,
+          "degree": 0,
+          "size": 1,
+          "representative_subset": [],
+          "members_mask": [
+            0
+          ]
+        },
+        {
+          "representative_mask": 7,
+          "degree": 3,
+          "size": 3,
+          "representative_subset": [
+            1,
+            2,
+            3
+          ],
+          "members_mask": [
+            7,
+            25,
+            97
+          ]
+        },
+        {
+          "representative_mask": 42,
+          "degree": 3,
+          "size": 4,
+          "representative_subset": [
+            2,
+            4,
+            6
+          ],
+          "members_mask": [
+            42,
+            52,
+            76,
+            82
+          ]
+        },
+        {
+          "representative_mask": 30,
+          "degree": 4,
+          "size": 3,
+          "representative_subset": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "members_mask": [
+            30,
+            102,
+            120
+          ]
+        },
+        {
+          "representative_mask": 45,
+          "degree": 4,
+          "size": 4,
+          "representative_subset": [
+            1,
+            3,
+            4,
+            6
+          ],
+          "members_mask": [
+            45,
+            51,
+            75,
+            85
+          ]
+        },
+        {
+          "representative_mask": 127,
+          "degree": 7,
+          "size": 1,
+          "representative_subset": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "members_mask": [
+            127
+          ]
+        }
+      ],
+      "orbit_count_by_degree": [
+        1,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      "subset_count_by_degree": [
+        1,
+        0,
+        0,
+        7,
+        7,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "category": "one",
+      "xor": 1,
+      "group_order": 24,
+      "orbit": [
+        {
+          "representative_mask": 1,
+          "degree": 1,
+          "size": 1,
+          "representative_subset": [
+            1
+          ],
+          "members_mask": [
+            1
+          ]
+        },
+        {
+          "representative_mask": 6,
+          "degree": 2,
+          "size": 3,
+          "representative_subset": [
+            2,
+            3
+          ],
+          "members_mask": [
+            6,
+            24,
+            96
+          ]
+        },
+        {
+          "representative_mask": 44,
+          "degree": 3,
+          "size": 4,
+          "representative_subset": [
+            3,
+            4,
+            6
+          ],
+          "members_mask": [
+            44,
+            50,
+            74,
+            84
+          ]
+        },
+        {
+          "representative_mask": 43,
+          "degree": 4,
+          "size": 4,
+          "representative_subset": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "members_mask": [
+            43,
+            53,
+            77,
+            83
+          ]
+        },
+        {
+          "representative_mask": 31,
+          "degree": 5,
+          "size": 3,
+          "representative_subset": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "members_mask": [
+            31,
+            103,
+            121
+          ]
+        },
+        {
+          "representative_mask": 126,
+          "degree": 6,
+          "size": 1,
+          "representative_subset": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "members_mask": [
+            126
+          ]
+        }
+      ],
+      "orbit_count_by_degree": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "subset_count_by_degree": [
+        0,
+        1,
+        3,
+        4,
+        4,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "other",
+      "xor": 2,
+      "group_order": 4,
+      "orbit": [
+        {
+          "representative_mask": 2,
+          "degree": 1,
+          "size": 1,
+          "representative_subset": [
+            2
+          ],
+          "members_mask": [
+            2
+          ]
+        },
+        {
+          "representative_mask": 5,
+          "degree": 2,
+          "size": 1,
+          "representative_subset": [
+            1,
+            3
+          ],
+          "members_mask": [
+            5
+          ]
+        },
+        {
+          "representative_mask": 40,
+          "degree": 2,
+          "size": 2,
+          "representative_subset": [
+            4,
+            6
+          ],
+          "members_mask": [
+            40,
+            80
+          ]
+        },
+        {
+          "representative_mask": 28,
+          "degree": 3,
+          "size": 2,
+          "representative_subset": [
+            3,
+            4,
+            5
+          ],
+          "members_mask": [
+            28,
+            100
+          ]
+        },
+        {
+          "representative_mask": 49,
+          "degree": 3,
+          "size": 2,
+          "representative_subset": [
+            1,
+            5,
+            6
+          ],
+          "members_mask": [
+            49,
+            73
+          ]
+        },
+        {
+          "representative_mask": 27,
+          "degree": 4,
+          "size": 2,
+          "representative_subset": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "members_mask": [
+            27,
+            99
+          ]
+        },
+        {
+          "representative_mask": 54,
+          "degree": 4,
+          "size": 2,
+          "representative_subset": [
+            2,
+            3,
+            5,
+            6
+          ],
+          "members_mask": [
+            54,
+            78
+          ]
+        },
+        {
+          "representative_mask": 47,
+          "degree": 5,
+          "size": 2,
+          "representative_subset": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "members_mask": [
+            47,
+            87
+          ]
+        },
+        {
+          "representative_mask": 122,
+          "degree": 5,
+          "size": 1,
+          "representative_subset": [
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "members_mask": [
+            122
+          ]
+        },
+        {
+          "representative_mask": 125,
+          "degree": 6,
+          "size": 1,
+          "representative_subset": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "members_mask": [
+            125
+          ]
+        }
+      ],
+      "orbit_count_by_degree": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "subset_count_by_degree": [
+        0,
+        1,
+        3,
+        4,
+        4,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "category": "other_mate",
+      "xor": 3,
+      "group_order": 4,
+      "orbit": [
+        {
+          "representative_mask": 4,
+          "degree": 1,
+          "size": 1,
+          "representative_subset": [
+            3
+          ],
+          "members_mask": [
+            4
+          ]
+        },
+        {
+          "representative_mask": 3,
+          "degree": 2,
+          "size": 1,
+          "representative_subset": [
+            1,
+            2
+          ],
+          "members_mask": [
+            3
+          ]
+        },
+        {
+          "representative_mask": 48,
+          "degree": 2,
+          "size": 2,
+          "representative_subset": [
+            5,
+            6
+          ],
+          "members_mask": [
+            48,
+            72
+          ]
+        },
+        {
+          "representative_mask": 26,
+          "degree": 3,
+          "size": 2,
+          "representative_subset": [
+            2,
+            4,
+            5
+          ],
+          "members_mask": [
+            26,
+            98
+          ]
+        },
+        {
+          "representative_mask": 41,
+          "degree": 3,
+          "size": 2,
+          "representative_subset": [
+            1,
+            4,
+            6
+          ],
+          "members_mask": [
+            41,
+            81
+          ]
+        },
+        {
+          "representative_mask": 29,
+          "degree": 4,
+          "size": 2,
+          "representative_subset": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "members_mask": [
+            29,
+            101
+          ]
+        },
+        {
+          "representative_mask": 46,
+          "degree": 4,
+          "size": 2,
+          "representative_subset": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "members_mask": [
+            46,
+            86
+          ]
+        },
+        {
+          "representative_mask": 55,
+          "degree": 5,
+          "size": 2,
+          "representative_subset": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "members_mask": [
+            55,
+            79
+          ]
+        },
+        {
+          "representative_mask": 124,
+          "degree": 5,
+          "size": 1,
+          "representative_subset": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "members_mask": [
+            124
+          ]
+        },
+        {
+          "representative_mask": 123,
+          "degree": 6,
+          "size": 1,
+          "representative_subset": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "members_mask": [
+            123
+          ]
+        }
+      ],
+      "orbit_count_by_degree": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "subset_count_by_degree": [
+        0,
+        1,
+        3,
+        4,
+        4,
+        3,
+        1,
+        0
+      ]
+    }
+  ]
+}

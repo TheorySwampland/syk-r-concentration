@@ -4,6 +4,8 @@ Date: 2026-10-20. Author: Lacia research team.
 
 Status: conditional consequence of accepted results in this unit and the inherited coverage table. This note neither supplies the missing full-wall certificate nor rechecks those inputs.
 
+The numerical mixed-wall ledger is now on a [backend-validation hold](nonic-mixed-101-minor-diagnostic-result.md). Its historical reported bounds do not currently establish the premise below; the conditional action-theorem implication is unchanged.
+
 If the selected family supplies a generic degree-eleven cohomology bound \(h^{11}(31)\le454\), the strictly new full RC parameter is \((q,N)=(9,32)\). The resulting one-spectator case \(N=33\) is already covered by the inherited theorem. The accepted propagation does not automatically give any larger even dimension.
 
 ## Wall implication

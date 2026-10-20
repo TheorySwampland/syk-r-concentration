@@ -1,5 +1,7 @@
 # Two-kernel result for literal character 344
 
+**Validation hold.** Numerical rank conclusions in this record are provisional following the [exact factorization inconsistency](nonic-mixed-101-minor-diagnostic-result.md) in the shared backend. The historical values are preserved; the [current ledger](nonic-mixed-grading-ledger.json) suspends their acceptance pending diagnosis and repair. This does not assert that every reported value is false.
+
 The mixed orbit \((01,b=2)\), of weight 18 characters, has generically \(H^{11}=0\). The [first-order certificate](nonic-mixed-two-kernel-344-residual.json) and [second-order certificate](nonic-mixed-two-kernel-344-coupling.json) establish over \(\mathbb F_{251}\)
 \[
 T\in\mathbb F_{251}^{1824\times1128},

@@ -1,8 +1,10 @@
 # Remaining mixed orbit plan
 
-Status: thirteen orbits and \(961\) characters currently have generic \(H^{11}=0\). The newest shared character-\(88\) kernel closes \(0O,b=1\) by second order and \(01,b=1\) by first and second order. This note retains the fourteen-orbit plan made after the first pilot, with nine planned rows now marked complete. Five orbits and \(63\) characters remain, all with \(b=0\); this note launches no rank computation.
+**Validation hold.** The [old-101 diagnostic](nonic-mixed-101-minor-diagnostic-result.md) disproves the historical selected minor and records a same-input inconsistency between exact sparse \(Bv=0\) and \(3949\) nonzero rows of \(Ux\) from the retained full float factor. The affected backend path has not been isolated. Every numerical closure, kernel size, and upper bound in this continuation record is now **historical reported / provisional**, pending evidence restoration.
 
-## Global ledger
+The pre-hold totals were sixteen reported bounded orbits and \(1010\) characters, including fifteen reported zero orbits and \(998\) characters, with partial weighted upper sum \(12\). Those totals remain only in `historical_reported`; current accepted summaries are `null`, and no orbit has an active certified flag. This does not say the reported mathematical bounds are false. The hold may be narrowed if a specific affected path is isolated and its evidence is restored. The analytic transport, dimension, parity, and incoming information remains available.
+
+## Conditional target and historical ledger
 
 The objective is the weighted bound
 
@@ -14,9 +16,15 @@ $$
 
 on a common generic open. Optimal rank in each orbit is unnecessary. Each finite orbit certificate gives a nonempty open in the selected coefficient family; their intersection is nonempty. The witnesses and their perturbation charges can differ before their whole-family transports.
 
-The [machine-readable ledger](nonic-mixed-grading-ledger.json) records an actual generic upper bound only when an existing certificate supports it. Missing bounds are `null`; an uncomputed old block is not assumed to attain its incoming or parity minimum. The [star record](nonic-mixed-grading-star.json) gives the supporting old and new evidence.
+The [machine-readable ledger](nonic-mixed-grading-ledger.json) now separates the preserved historical reports from accepted evidence. All current numerical upper bounds and accepted aggregate counts are `null` while the shared-backend scope is investigated. Its false certification flags mean “acceptance withheld,” not “mathematically disproved.” The [star record](nonic-mixed-grading-star.json) retains the same distinction.
 
-The completed old-\(020\), character-\(91\), old-\(111\), and \(0O,b=2\) stages retain their earlier conclusions. The actual character-\(344\) and character-\(1345\) kernels close \(01,b=2\): the [first-order pairing](nonic-mixed-two-kernel-344-residual.json) has rank \(1128\), leaving dimension \(696\), and the [second-order residual form](nonic-mixed-two-kernel-344-coupling.json) has rank \(696\). The full physical rank lower bound is \(40784+36736+2256+696=80472\). The [character-\(1346\) coupling](nonic-mixed-second-order-1346-coupling.json) has second-order rank \(1128/1128\), giving full merged rank \(82428\) for \(1O,b=2\). The new [character-\(88\) one-sided coupling](nonic-mixed-second-order-88-coupling.json) has rank \(1398/1400\), leaving the two actual incoming dimensions in \(0O,b=1\). Its [two-kernel pairing](nonic-mixed-two-kernel-88-residual.json) with old \(111\) has rank \(312\), and the [residual form](nonic-mixed-two-kernel-88-coupling.json) has rank \(1086/1088\), again leaving exactly two incoming dimensions in \(01,b=1\). All thirteen bounded orbits now have upper bound zero and cover \(961\) characters. Five orbit bounds are still missing, so no global upper bound is recorded.
+The following numerical narrative is the pre-hold report. It is retained to make the computation sequence and proposed reuse traceable; none of its closure language currently asserts acceptance.
+
+The completed old-\(020\), character-\(91\), old-\(111\), and \(0O,b=2\) stages retain their earlier conclusions. The actual character-\(344\) and character-\(1345\) kernels close \(01,b=2\): the [first-order pairing](nonic-mixed-two-kernel-344-residual.json) has rank \(1128\), leaving dimension \(696\), and the [second-order residual form](nonic-mixed-two-kernel-344-coupling.json) has rank \(696\). The full physical rank lower bound is \(40784+36736+2256+696=80472\). The [character-\(1346\) coupling](nonic-mixed-second-order-1346-coupling.json) has second-order rank \(1128/1128\), giving full merged rank \(82428\) for \(1O,b=2\). The [character-\(88\) one-sided coupling](nonic-mixed-second-order-88-coupling.json) has rank \(1398/1400\), leaving the two actual incoming dimensions in \(0O,b=1\). Its [two-kernel pairing](nonic-mixed-two-kernel-88-residual.json) with old \(111\) has rank \(312\), and the [residual form](nonic-mixed-two-kernel-88-coupling.json) has rank \(1086/1088\), again leaving exactly two incoming dimensions in \(01,b=1\). The [character-\(27\) result](nonic-mixed-chi27-result.md) has raw kernel one and actual incoming rank one; generic open intersection with old \(201\) and \(001\) closes another \(37\) characters.
+
+The [character-\(24\) coupling](nonic-mixed-second-order-24-coupling.json) reported second-order rank \(872/879\), formal raw nullity at most seven, and actual incoming rank six. It consequently reported \(H^{11}\le1\) and weighted contribution at most \(12\) for \(0O,b=0\). The historical bounded count was sixteen orbits and \(1010\) characters. The partial sum \(12\) was never a global upper bound and is now provisional even as a partial upper bound.
+
+The old-\(101\) selected-minor claim is specifically disproved, while the full-\(B\) rank and backend cause remain unresolved. Its historical raw-nullity value \(714\) supplies no current kernel or mixed upper bound. The broader hold also suspends the other shared-backend numerical inputs; it is not limited to that fallback.
 
 Ordinary parity forces only fourteen total cohomology dimensions, leaving \(440\) dimensions of weighted allowance above that floor. Every increase above an orbit's parity minimum is even. Thus two extra cohomology dimensions cost \(2|\mathcal O|\), not two globally. Examples of valid stopping budgets, conditional on the other orbits attaining their stated bounds, are:
 
@@ -24,21 +32,21 @@ Ordinary parity forces only fourteen total cohomology dimensions, leaving \(440\
 * The original plan allowed \(h=2\) on each of \(0O,b=2\) and \(1O,b=2\), costing \(432\). Both are now closed, so that reservation is unnecessary.
 * Leaving \(h=77\) on \(01,b=0\) costs \(152\) above its parity floor. The original plan reserved the remaining \(288\) for \(h=2\) on each of \(0O,b=1\) and \(1O,b=1\); both are now closed, so that reservation is unnecessary.
 
-These are budget examples, not established ranks. After every production result, insert the actual remaining upper bound into the ledger before deciding whether another order or another orbit needs work.
+These are historical conditional budget examples, not accepted ranks. Restoring the affected numerical evidence precedes any new accepted weighted aggregation.
 
-For the last \(01,b=0\) stage, write \(k_A\) for the actually measured raw kernel of literal character \(24\), and \(T\) for its first-order pairing rank with the old \(101\) kernel of raw dimension \(714\). The latter contains two incoming directions, so \(T\le712\); full column rank is not a valid target. If every other orbit has \(H=0\) except \(0O,b=0\) with \(H=1\), the first-order certificate gives the conditional global upper bound
+For the last \(01,b=0\) stage, the following algebraic budget remains conditional on restoring every supporting numerical premise, including a valid actual \(714\)-dimensional old-\(101\) kernel. Write \(k_A\) for a valid raw-kernel bound at literal character \(24\), and \(T\) for a valid first-order pairing rank with that old-\(101\) kernel. Its two incoming directions would give \(T\le712\); full column rank would not be a valid target. If every other orbit has \(H=0\) except \(0O,b=0\) with \(H=1\), the conditional global upper bound is
 
 $$
 12+2(k_A+714-2T-8)=2k_A+1424-4T.
 $$
 
-Thus \(T\ge\lceil(k_A+485)/2\rceil\) suffices for the target \(454\). If the future actual value is \(k_A=795\), rank \(640\) suffices; rank \(712\) gives total upper bound \(166\). None of these unmeasured values is entered into the current ledger.
+Thus \(T\ge\lceil(k_A+485)/2\rceil\) suffices for the target \(454\), once those premises are established. Substituting the provisional reported value \(k_A=879\) gives the conditional threshold \(682\); rank \(712\) would give total upper bound \(334\). These substitutions are historical planning arithmetic and do not enter the current accepted ledger.
 
-## Literal pair
+## Historical literal pair
 
 All character integers below refer to the unchanged original coordinate basis and the same stored physical \(C_0\). The perturbation has old charge \(\eta=\chi_A+\chi_D\). Each \(\eta\) has nonzero components in both full Fano regions and spectator component one, so one common coordinate permutation transports the entire construction into the selected \(1033\) family.
 
-The last column is the orbit's incoming-plus-parity minimum, included for orientation. It is not a mandatory per-orbit target.
+The last column is the analytic incoming-plus-parity minimum, included for orientation. It is not a mandatory per-orbit target. “Complete” and “bounded” in the first column describe historical reports only; every numerical row is presently on validation hold.
 
 | Priority | Mixed orbit | Weight | Literal \(\chi_A\) | Literal \(\chi_D\) | \(\eta\) | Incoming | Minimum raw |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -51,19 +59,19 @@ The last column is the orbit's incoming-plus-parity minimum, included for orient
 | Complete | \(0O,b=1\) | 72 | 88, old \(110\) | 1097, old \(211\) | 1041 | 2 | 2 |
 | Complete | \(01,b=2\) | 18 | 344, old \(120\) | 1345, old \(121\) | 1049 | 0 | 0 |
 | Complete | \(01,b=1\) | 12 | 88, old \(110\) | 1089, old \(111\) | 1049 | 2 | 2 |
-| 7 | \(OO,b=0\) | 36 | 27, old \(200\) | 1033, old \(201\) | 1042 | 1 | 1 |
-| 7 | \(11,b=0\) | 1 | 27, old \(200\) | 1024, old \(001\) | 1051 | 7 | 7 |
+| Complete | \(OO,b=0\) | 36 | 27, old \(200\) | 1033, old \(201\) | 1042 | 1 | 1 |
+| Complete | \(11,b=0\) | 1 | 27, old \(200\) | 1024, old \(001\) | 1051 | 7 | 7 |
 | 7 | \(1O,b=0\) | 12 | 27, old \(200\) | 1025, old \(101\) | 1050 | 3 | 3 |
-| 8 | \(0O,b=0\) | 12 | 24, old \(100\) | 1033, old \(201\) | 1041 | 6 | 7 |
+| Bounded \(H\le1\) | \(0O,b=0\) | 12 | 24, old \(100\) | 1033, old \(201\) | 1041 | 6 | 7 |
 | 8 | \(01,b=0\) | 2 | 24, old \(100\) | 1025, old \(101\) | 1049 | 8 | 9 |
 
 The [exact partner record](nonic-mixed-grading-next.json) includes source dimensions, component characters, all thirty-one coordinate images of the common transport, its top-orientation sign, and the resulting canonical \(1033\) pair. The [executable](nonic-mixed-grading-next.py) performs only character and dimension arithmetic.
 
-The raw nullities of the saved canonical spectator-one partners are \(6,4,0,714,312,1128,0,0,0\) for \(001,011,021,101,111,121,201,211,221\), respectively. These are facts about their literal stored coefficients. The new character \(1346\) in the \(1O,b=2\) row is distinct from the saved old \(121\) representative \(1345\); its separately certified cross rank \(18368\) gives actual wall rank \(36736\) and a new literal \(1128\)-dimensional kernel. The completed coupling uses that new basis and factor.
+The historical raw-nullity records of the canonical spectator-one partners are \(6,4,0,714,312,1128,0,0,0\) for \(001,011,021,101,111,121,201,211,221\), respectively. All these numerical values are currently withheld from accepted upper-bound propagation. Character \(1346\) is distinct from the saved old \(121\) representative \(1345\); its report used its own literal factor and kernel, a provenance distinction that remains relevant during restoration.
 
-## Shared old block
+## Historical shared old block
 
-The shared old block selected after \(00,b=2\) is now complete:
+The shared old block selected after \(00,b=2\) was reported complete with:
 
 $$
 \chi_A=91=(3,3,1,0,0),
@@ -82,15 +90,15 @@ The coordinate stays fixed when the full-region character labels are changed, so
 
 Its raw nullity zero closes \(OO,b=1\) with the full old \(211\) partner, and closes \(11,b=1\) with old \(011\), whose raw nullity four equals the new incoming dimension. The completed \(1O,b=1\) coupling uses a second-order form on the literal old \(111\) kernel, of dimension \(312\), against this invertible \(210\) block. The general old star/Schur inverse gives rank \(312/312\), so all \(294\) characters served by this shared block are now closed. Its actual charge-\(1050\) perturbation and the entire witness are transported back to the selected family with the common permutation recorded below.
 
-The subsequent reuse groups are:
+The subsequent historical reuse groups were as follows. Their numerical values and completion statements remain provisional under the shared-backend hold.
 
 * Literal \(120\) at \(344\) has rank \(40784\) and kernel dimension \(1824\). Its \(0O,b=2\) coupling is complete, and its \(01,b=2\) two-kernel stage is now complete with first-order rank \(1128\) and residual second-order rank \(696\). Both served orbits are closed.
 * The completed \(1O,b=2\) stage reuses the actual full old \(220\) block at \(329\) and the new literal old \(121\) kernel at \(1346\). The general old star/Schur inverse gives second-order rank \(1128\), closing all \(108\) served characters.
 * Literal \(110\) at \(88\) now has physical rank \(40124\) and kernel dimension \(1400\). It closes \(0O,b=1\) with the retained \(211\) solve factor and closes \(01,b=1\) with old \(111\); both served orbits are complete.
-* Construct literal \(200\) at \(27\) once when the remaining global allowance requires it. It serves \(49\) characters. If its raw nullity equals incoming dimension one, \(OO,b=0\) and \(11,b=0\) close without perturbation; \(1O,b=0\) still needs coupling through its regular part.
-* Construct literal \(100\) at \(24\) last among these groups. It serves only fourteen characters, and \(01,b=0\) may be allowed to retain a substantial certified defect.
+* Literal \(200\) at \(27\) now has physical rank \(42554/42555\), raw nullity one, and actual incoming rank one. It closes the \(37\) characters in \(OO,b=0\) and \(11,b=0\) by generic open intersection. Its remaining \(1O,b=0\) compatible calculation is pending; no bound for those twelve characters is inferred from the historical old-\(101\) kernel.
+* Literal \(100\) at \(24\) now has rank \(39486/40365\) and kernel dimension \(879\). Its \(0O,b=0\) coupling has certified \(H\le1\). The remaining two-character \(01,b=0\) orbit may retain a substantial certified defect within the stated global budget.
 
-The old-type preferred float32 B sizes for \(100,110,120,200,210\) are \(1509627744,1605606912,1697762560,1681082000,1769094496\) bytes. These old stars fit the existing per-array cap. Literal \(210\) is certified full rank, while literal \(120\) and \(110\) have actual kernel dimensions \(1824\) and \(1400\). Full row rank and a small kernel remain unproved for the other two proposed literal blocks until their production results exist. Each memory decision must use the observed kernel size.
+The old-type preferred float32 B sizes for \(100,110,120,200,210\) are \(1509627744,1605606912,1697762560,1681082000,1769094496\) bytes. These analytic storage sizes fit the existing per-array cap. The reports gave a full-rank \(210\) block and kernel dimensions \(1824,1400,879,1\) for \(120,110,100,200\), respectively; those numerical claims now await evidence restoration.
 
 ## One common transport
 
@@ -114,7 +122,7 @@ Both are even coordinate permutations. The remaining seventeen coordinates are f
 
 Every listed map sends its perturbation charge to \(1033\). It must be applied to the **whole** \(C_0+\gamma\), both physical bases, and all exterior monomial signs. The full-region exchange has top-orientation sign \(-1\); this is harmless for rank but must be accounted for in any literal matrix identity. Separate transports chosen independently for the two old blocks are invalid.
 
-## First-order limitation
+## Analytic first-order limitation and historical substitution
 
 Write \(r_{1b0}\) for an actual old spectator-zero raw kernel dimension. For the zero-character full Fano region, let
 
@@ -130,7 +138,7 @@ $$
 r_{1b0}\ge7[t^8]R_b+[t^4]R_b-[t^{11}]R_b-7[t^7]R_b.
 $$
 
-The resulting new counts are:
+The raw lower bounds below come from the analytic local degree cut and are retained. The saved-partner nullities and the residual estimates that use them are historical numerical substitutions on validation hold:
 
 | \(b\) | Old \(1b0\) raw lower bound | Its incoming dimension | Saved old \(1b1\) raw nullity | Its incoming dimension | Best possible generic \(H\) remaining after first order alone |
 | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -138,12 +146,12 @@ The resulting new counts are:
 | 1 | 1396 | 2 | 312 | 0 | At least 1082 |
 | 2 | 1824 | 0 | 1128 | 0 | At least 696 |
 
-The literal character-\(344\) block attains the listed \(b=2\) raw lower bound \(1824\). Its now-completed first-order pairing with the old \(121\) kernel has rank \(1128\) and leaves exactly the listed \(696\) dimensions. The full-rank second-order residual form removes those \(696\) dimensions, so the table describes the first-order limitation rather than a remaining defect.
+The pre-hold character-\(344\) report attained the listed \(b=2\) raw lower bound \(1824\), with first-order rank \(1128\), residual dimension \(696\), and second-order rank \(696\). These numerical statements remain provisional; the analytic degree-cut inequality does not certify them.
 
-For \(b=1\), the actual character-\(88\) raw kernel has dimension \(1400\). Its first-order rank \(312\) leaves raw dimension \(1088\); the completed second-order rank \(1086\) removes all but the two actual incoming dimensions. Thus this row also records a limitation of first order alone, not a current cohomology defect.
+For \(b=1\), the report gave character-\(88\) raw kernel dimension \(1400\), first-order rank \(312\), residual dimension \(1088\), and second-order rank \(1086\). Their upper-bound implication is likewise held.
 
-Indeed, on the incoming-injection open, let \(h_A,h_D\) be the two old cohomology dimensions. The first induced pairing has rank at most \(\min(h_A,h_D)\), leaving at least \(|h_A-h_D|\). The \(101\) number \(712=714-2\) is a generic upper bound supplied by the stored specialization, not a proved exact generic cohomology dimension. Literal use of the first row requires checking the actual incoming ranks at the chosen \(C_0\). The \(b=1,2\) first-order residual lower bounds contribute at least \(12984\) and \(12528\) after orbit weighting. Thus higher-order reduction is essential for those two \(01\) orbits with these old-kernel inputs.
+Indeed, on the incoming-injection open, let \(h_A,h_D\) be the two old cohomology dimensions. The first induced pairing has rank at most \(\min(h_A,h_D)\), leaving at least \(|h_A-h_D|\). This algebraic inequality is unaffected. The historical old-partner upper bounds, including \(712=714-2\) for \(101\), are not currently accepted; therefore numerical residual conclusions using them remain conditional historical estimates, not current ledger bounds.
 
-First-order cohomology coupling can occur in \(01,b=0,1,2\), and conditionally in \(1O,b=0\) if the proposed \(200\) block has excess cohomology. The new \(210\) block is full, and \(1O,b=1\) has now been closed by its second-order step. The \(0O\) route has an invertible spectator-one partner, so its first-order kernel pairing is zero and the second-order form is the first useful one. The same holds for \(OO\) with its invertible partner. The \(11,b=0,1\) opposite kernels are incoming-only on the relevant open.
+The historical production sequence used first-order cohomology pairings in the \(01\) orbits and compatible higher-order forms in other orbits. Its claims that particular old partners are invertible or incoming-only depend on numerical rank evidence now on hold. The conditional reduction mechanisms remain available once their premises are restored.
 
-After the actual first-order rank is known, use the compatible regular-part solves and higher-order kernel certificate developed in the structural route. A first-order rank shortfall is not a failed mixed family. Conversely, a higher-order remainder should be charged to the global ledger before deciding whether further elimination is needed. In particular, a certified \(h=77\) on the two-character \(01,b=0\) orbit can be retained when the other bounds leave the required allowance.
+After evidence restoration, a valid first-order rank and compatible regular-part solves can support the higher-order mechanism developed in the structural route. A rank shortfall would not by itself refute the mixed family. Any accepted remainder must be charged to the global ledger; no current historical remainder is promoted to an accepted bound here.
