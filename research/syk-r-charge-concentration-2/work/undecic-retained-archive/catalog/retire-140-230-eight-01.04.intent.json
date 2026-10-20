@@ -1,0 +1,92 @@
+{
+  "member": {
+    "admission": {
+      "bytes": 11420,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-230-admission.json",
+      "sha256": "c65601cac58b5b87e53f3880bd9f61c1714dfa05f21f18cfac149c5179fa1bb5"
+    },
+    "artifact": {
+      "accepted_certificate": {
+        "bytes": 18651,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-230-certificate.json",
+        "sha256": "d5aa2b9f280cb04d10b6e9304309eb978565421259775f809a11cb524898cfb3"
+      },
+      "accepted_identity": {
+        "bytes": 3775,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-230-B-factor-identity.json",
+        "sha256": "bf79d2b82ca6fbdb88509fa0cd965c7d77daee8be3dc9ac405d7999f5817be83"
+      },
+      "artifact": "230-B-factor",
+      "closed_case": "230",
+      "identity_field": {
+        "bytes": "factor_mapped_bytes",
+        "path": "factor_input",
+        "sha256": "factor_sha256"
+      },
+      "logical_alias": [
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-230-B-factor.f32"
+      ],
+      "original": {
+        "bytes": 2024329420,
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-230-B-factor.f32",
+        "sha256": "d0927fad6d4b5c14b88732acf71b573e054c826e9c0b64684e864268f70c0e55"
+      }
+    },
+    "compressed_object": {
+      "bytes": 375822157,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/retained-archive/object/d0927fad6d4b5c14b88732acf71b573e054c826e9c0b64684e864268f70c0e55.zst",
+      "sha256": "1191fe90d255f1a00c4ae605b0f905fba250e44355695e6494e65c0e94a4597e"
+    },
+    "copy_receipt": {
+      "bytes": 6402,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-230-b-factor-01.verified.json",
+      "sha256": "c032c71479596d91bcdec3bd3ab3385339afe732b682a5b1fb9713c37e1e682f"
+    },
+    "current_object_hash": {
+      "bytes": 375822157,
+      "sha256": "1191fe90d255f1a00c4ae605b0f905fba250e44355695e6494e65c0e94a4597e"
+    },
+    "object_holder_check": {
+      "other_holder_count": 0,
+      "own_pid_ignored": 11960,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/retained-archive/object/d0927fad6d4b5c14b88732acf71b573e054c826e9c0b64684e864268f70c0e55.zst"
+    },
+    "object_stat": {
+      "allocated_bytes": 386826240,
+      "bytes": 375822157,
+      "ctime_ns": 1792496817839557140,
+      "device": 16777232,
+      "inode": 169817817,
+      "mode": 384,
+      "mtime_ns": 1792496815790230749
+    },
+    "original_stat": {
+      "allocated_bytes": 2024517632,
+      "bytes": 2024329420,
+      "ctime_ns": 1792496188710183234,
+      "device": 16777232,
+      "inode": 169816206,
+      "mode": 420,
+      "mtime_ns": 1792496188708756940
+    },
+    "raw_holder_check": {
+      "other_holder_count": 0,
+      "own_pid_ignored": 11960,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-230-B-factor.f32"
+    },
+    "raw_link_count_before": 1
+  },
+  "operation_id": "retire-140-230-eight-01",
+  "preflight_receipt": {
+    "bytes": 28922,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/retire-140-230-eight-01.preflight.json",
+    "sha256": "c2c088cd2453ced0463977a1052bad1842e054bfce79b41febeb415ed0607d13"
+  },
+  "root_go": {
+    "bytes": 8971,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-140-230-root-go.json",
+    "sha256": "ddf638d04f9d5987e7df73ec6d0d46b9f76884e41b13ee8e44d33f27f9319cae"
+  },
+  "schema_version": 2,
+  "status": "intent_to_unlink_exact_verified_raw_path"
+}

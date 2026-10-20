@@ -1,0 +1,144 @@
+{
+  "status": "launch_reserved_no_retry",
+  "created_utc": "2026-10-20T11:37:58.521051+00:00",
+  "pid": 96573,
+  "stage": "check-x",
+  "case": {
+    "label": "230",
+    "type": [
+      2,
+      3,
+      0
+    ],
+    "rows": 16085,
+    "cols": 31463,
+    "free_size": 15378,
+    "source_dimension": 47548,
+    "source_old_character": [
+      4672,
+      9
+    ],
+    "star_coordinate": 15,
+    "incoming_dimension": 0,
+    "incoming_coordinate": [],
+    "prime": 251,
+    "seed": 202610200351211251,
+    "coefficient_binary_sha256": "fb60c73694d36b7e4c0ce5dc2f006f72ce14844e87037bd70223ebc10d37e3f9",
+    "coefficient_json_sha256": "4725b0f551f7319f6ba0bc37acc74d9915d132dd0317188bb4a22c355832a93a",
+    "origin_manifest_sha256": "2ed9fb4190d52c3f24a50d27396cd73f1f1c9a9015ef0ee390d1479f616bfb06"
+  },
+  "build_receipt": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-campaign-build-v2.json",
+    "sha256": "c371bf703b0c6ca4ef7fe1002fc81aabc5163c7995cb694e1df93503926e9271",
+    "byte_count": 747088
+  },
+  "campaign_admission": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-230-campaign-admission.json",
+    "sha256": "3aac6414fa81074be823a859828561e63b2708da95691305b9f556609fb9789a",
+    "byte_count": 4434
+  },
+  "command": [
+    "/private/tmp/nonic-star-provenance-a9f659cd9a9ab71476069c20",
+    "--stage",
+    "x",
+    "--rows",
+    "16085",
+    "--cols",
+    "31463",
+    "--prime",
+    "251",
+    "--column-order",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-230-X-column-order.u32",
+    "--column-order-sha256",
+    "c577c752852fc93b533462bc3b2a85f2882203903696e8c37c752cd5d8732efb",
+    "--x-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-230-X.f32",
+    "--x-sha256",
+    "77bf0d59e7d64cddc6a5890e8f8044ac99f34e19e87bae6d507a83c8adfbc235",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-230-B.bin",
+    "--input-sha256",
+    "b47565195d70eb8f1e8489a306f0e002e419aa0ebc24b99f0b87bbb1f299cd99",
+    "--row-panel",
+    "256",
+    "--column-tile",
+    "1024",
+    "--residual-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-230-X-residual.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-230-X-identity.json"
+  ],
+  "data": {
+    "rows": 16085,
+    "cols": 31463,
+    "free_size": 15378,
+    "prime": 251,
+    "B": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-230-B.bin",
+      "sha256": "b47565195d70eb8f1e8489a306f0e002e419aa0ebc24b99f0b87bbb1f299cd99",
+      "byte_count": 15213030
+    },
+    "X": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-230-X.f32",
+      "sha256": "77bf0d59e7d64cddc6a5890e8f8044ac99f34e19e87bae6d507a83c8adfbc235",
+      "byte_count": 989420520
+    },
+    "column_order": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-230-X-column-order.u32",
+      "sha256": "c577c752852fc93b533462bc3b2a85f2882203903696e8c37c752cd5d8732efb",
+      "byte_count": 125852,
+      "format": "uint32-le"
+    },
+    "layout": {
+      "column_order_sha256": "c577c752852fc93b533462bc3b2a85f2882203903696e8c37c752cd5d8732efb"
+    },
+    "accepted_B": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-230-B-certificate.json",
+      "sha256": "64bdf945af2a15d687408900e217a79e1560bac8b35288774b398d42c8fb56f7",
+      "byte_count": 4437
+    },
+    "solve": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-230-solve.json",
+      "sha256": "d4db4103ea30617dcbf105addd2990fba11dce927fcc741b3e30ae804c50ac73",
+      "byte_count": 620269
+    }
+  },
+  "resource_plan": {
+    "array_bytes": {
+      "X_mapping": 989420520,
+      "S_mapping": 0,
+      "negative_X_uint16_tile": 32942080,
+      "sparse_product_int64_tile": 131768320,
+      "pivot_product_double_tile": 0,
+      "X_transpose_double_panel": 0,
+      "gemm_product_double_panel": 0,
+      "sparse_entry_capacity": 18255636,
+      "row_offset": 128688
+    },
+    "base_bytes": 1183946924,
+    "planned_peak_bytes": 2257688748,
+    "checked_entries": 247355130
+  },
+  "disk": {
+    "free_bytes": 33242791936,
+    "required_bytes": 21627231080,
+    "reserve_bytes": 17179869184,
+    "metadata_allowance_bytes": 67108864,
+    "stage_minimum_free_bytes": 19720655200,
+    "stage": {
+      "new_normal_bytes": 125852,
+      "failed_residual_bytes": 2473551300,
+      "cumulative_normal_bytes": 3030338812,
+      "minimum_free_bytes": 19720655200
+    },
+    "future_normal_raw_bytes": 1906701732,
+    "one_future_failed_residual_bytes": 2473551300,
+    "complete_normal_raw_bytes": 4936914692,
+    "initial_complete_raw_plus_one_failure_guard": 27244716290,
+    "no_existing_raw_artifact_subtracted": true
+  },
+  "time_limit_seconds": 300,
+  "resident_byte_cap": 8589934592,
+  "single_array_byte_cap": 3221225472,
+  "no_retry": true
+}

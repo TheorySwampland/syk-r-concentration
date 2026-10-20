@@ -1,0 +1,33 @@
+{
+  "action": "copy",
+  "all_archive_and_evidence_files_preserved": true,
+  "caller_attested_unit_idle": true,
+  "frozen_v1": {
+    "bytes": 33855,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive.py",
+    "sha256": "07bc8d450baa649fba317aac8dc7f650daf90b39a6774e6d9ba0b16af7708716"
+  },
+  "no_automatic_retry": true,
+  "operation_id": "copyonly-230-b-factor-01",
+  "resource": {
+    "deadline_seconds": 300,
+    "elapsed_seconds": 0.014974208024796098,
+    "free_reserve_bytes": 17179869184,
+    "minimum_observed_physical_free_bytes": 38416400384,
+    "peak_sampled_aggregate_resident_bytes": 33292288,
+    "physical_free_bytes_now": 38416400384,
+    "receipt_reserve_bytes": 1048576,
+    "resident_byte_cap": 8589934592,
+    "resident_limit_enforcement": "sample aggregate supervisor and descendant RSS; kill codec group on excess",
+    "rss_sample_interval_seconds": 0.2
+  },
+  "schema_version": 2,
+  "started_utc": "2026-10-20T11:46:49.865022+00:00",
+  "status": "started",
+  "supervisor": {
+    "bytes": 38295,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2.py",
+    "sha256": "90a2f34c9566837649f8aeb0513c9f37b9d58a7615fed6643ad705bea7e9bc34"
+  },
+  "unlinked_member": []
+}

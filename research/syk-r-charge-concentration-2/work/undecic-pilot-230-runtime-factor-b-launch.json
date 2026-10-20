@@ -1,0 +1,51 @@
+{
+  "schema": "undecic-outer-runtime-launch-v1",
+  "case": "230",
+  "stage": "factor-b",
+  "worklist": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-230-runtime-worklist.json",
+    "byte_count": 71761,
+    "sha256": "2b0580cfe378bb052f4276eaa0de219600d49c4135856a3786200730311dd642"
+  },
+  "argv": [
+    "uv",
+    "run",
+    "--no-project",
+    "python",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-campaign.py",
+    "--case",
+    "230",
+    "--stage",
+    "factor-b"
+  ],
+  "cwd": "/Users/Reiko/Project/Research/syk-r-concentration",
+  "started_utc": "2026-10-20T11:36:07.175885+00:00",
+  "fresh_disk": {
+    "utc": "2026-10-20T11:36:07.175755+00:00",
+    "argv": [
+      "/bin/df",
+      "-Pk",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2"
+    ],
+    "stdout": "Filesystem   1024-blocks      Used Available Capacity  Mounted on\n/dev/disk3s5   482797652 415450176  35417788    93%    /System/Volumes/Data\n",
+    "stderr": "",
+    "exit_code": 0,
+    "available_bytes": 36267814912
+  },
+  "resource_limit": {
+    "per_stage_time_limit_seconds": 300,
+    "resident_byte_cap": 8589934592,
+    "single_array_byte_cap": 3221225472,
+    "free_reserve_bytes": 17179869184,
+    "metadata_allowance_bytes": 67108864,
+    "maximum_single_array_bytes": 2024329420,
+    "schur_peak_with_workspace_reserve_bytes": 6230467024,
+    "complete_normal_raw_bytes": 4936914692,
+    "one_largest_failed_residual_bytes": 5060823550,
+    "initial_free_bytes": 27244716290,
+    "inherited_cumulative_raw_output_cap_bytes": 59055800320,
+    "cumulative_raw_storage_policy_enforced_by": "root campaign storage policy; not automatic archive admission"
+  },
+  "no_retry": true,
+  "sole_heavy_launcher": true
+}

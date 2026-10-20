@@ -1,0 +1,2259 @@
+{
+  "status": "exact_source_only_common_pair_support_gate_complete",
+  "source": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-common-pair-gate-source.json",
+    "bytes": 122169,
+    "sha256": "5a1f525a8982cc23eca45e7c34bf04f9046868cd77ed0f971ff95af8fe5e6cbe"
+  },
+  "manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-common-pair-gate-manifest.json",
+    "bytes": 1581,
+    "sha256": "fdc84631e7ca929527eaa2a71bfff2e7612831bedd32f46d2be01e3afe24bfc4"
+  },
+  "basis_count": 16,
+  "recorded_common_basis_vector_count": 2580,
+  "new_literal_support_pair_check_count": 259344,
+  "accepted_84_pair_not_retested": true,
+  "direction": [
+    {
+      "w": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "w_encoded": 584,
+      "pair_orbit_count": 36,
+      "nonzero_rectangle_orbit_count": 6,
+      "all_common_pairings_identically_zero": true,
+      "nonzero_literal_entry_orbit_count": 0,
+      "nonzero_literal_entry_pair_count": 0,
+      "orbit": [
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              3,
+              0,
+              0
+            ],
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "representative_right": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair_multiplicity": 1,
+          "orbit_number": 0,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              3,
+              0,
+              0
+            ],
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "representative_right": [
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "pair_multiplicity": 1,
+          "orbit_number": 1,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              3,
+              0,
+              0
+            ],
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          "representative_right": [
+            1,
+            0,
+            0,
+            0,
+            4
+          ],
+          "pair_multiplicity": 2,
+          "orbit_number": 2,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              2,
+              1,
+              0
+            ],
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "representative_right": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "pair_multiplicity": 3,
+          "orbit_number": 3,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              2,
+              1,
+              0
+            ],
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "representative_right": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "pair_multiplicity": 3,
+          "orbit_number": 4,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              2,
+              1,
+              0
+            ],
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            1,
+            4
+          ],
+          "representative_right": [
+            1,
+            0,
+            0,
+            1,
+            4
+          ],
+          "pair_multiplicity": 6,
+          "orbit_number": 5,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              2,
+              0,
+              1
+            ],
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "representative_right": [
+            1,
+            0,
+            0,
+            2,
+            0
+          ],
+          "pair_multiplicity": 18,
+          "orbit_number": 6,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              2,
+              0,
+              1
+            ],
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            2,
+            1
+          ],
+          "representative_right": [
+            1,
+            0,
+            0,
+            2,
+            1
+          ],
+          "pair_multiplicity": 18,
+          "orbit_number": 7,
+          "common_dimension": [
+            84,
+            144
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "all_literal_pairs_intersect",
+          "new_support_pair_checks": 12096,
+          "disjoint_support_pair_count": 0,
+          "first_nonzero_literal_entry": null
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              2,
+              0,
+              1
+            ],
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            2,
+            4
+          ],
+          "representative_right": [
+            1,
+            0,
+            0,
+            2,
+            4
+          ],
+          "pair_multiplicity": 36,
+          "orbit_number": 8,
+          "common_dimension": [
+            84,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              1,
+              1,
+              1
+            ],
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            0,
+            1,
+            2,
+            0
+          ],
+          "representative_right": [
+            1,
+            0,
+            1,
+            2,
+            0
+          ],
+          "pair_multiplicity": 18,
+          "orbit_number": 9,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              1,
+              1,
+              1
+            ],
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            0,
+            1,
+            2,
+            1
+          ],
+          "representative_right": [
+            1,
+            0,
+            1,
+            2,
+            1
+          ],
+          "pair_multiplicity": 18,
+          "orbit_number": 10,
+          "common_dimension": [
+            144,
+            144
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "all_literal_pairs_intersect",
+          "new_support_pair_checks": 20736,
+          "disjoint_support_pair_count": 0,
+          "first_nonzero_literal_entry": null
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              1,
+              1,
+              1
+            ],
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            0,
+            1,
+            2,
+            4
+          ],
+          "representative_right": [
+            1,
+            0,
+            1,
+            2,
+            4
+          ],
+          "pair_multiplicity": 36,
+          "orbit_number": 11,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              1,
+              0,
+              2
+            ],
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            0,
+            2,
+            2,
+            0
+          ],
+          "representative_right": [
+            1,
+            0,
+            2,
+            2,
+            0
+          ],
+          "pair_multiplicity": 108,
+          "orbit_number": 12,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              1,
+              0,
+              2
+            ],
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "representative_right": [
+            1,
+            0,
+            2,
+            2,
+            1
+          ],
+          "pair_multiplicity": 108,
+          "orbit_number": 13,
+          "common_dimension": [
+            288,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              1,
+              0,
+              2
+            ],
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            0,
+            2,
+            2,
+            4
+          ],
+          "representative_right": [
+            1,
+            0,
+            2,
+            2,
+            4
+          ],
+          "pair_multiplicity": 216,
+          "orbit_number": 14,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              0,
+              0,
+              3
+            ],
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            2,
+            2,
+            2,
+            0
+          ],
+          "representative_right": [
+            1,
+            2,
+            2,
+            2,
+            0
+          ],
+          "pair_multiplicity": 108,
+          "orbit_number": 15,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              0,
+              0,
+              3
+            ],
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            2,
+            2,
+            2,
+            1
+          ],
+          "representative_right": [
+            1,
+            2,
+            2,
+            2,
+            1
+          ],
+          "pair_multiplicity": 108,
+          "orbit_number": 16,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 0,
+            "remaining_full_count": [
+              0,
+              0,
+              3
+            ],
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            2,
+            2,
+            2,
+            4
+          ],
+          "representative_right": [
+            1,
+            2,
+            2,
+            2,
+            4
+          ],
+          "pair_multiplicity": 216,
+          "orbit_number": 17,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              3,
+              0,
+              0
+            ],
+            "partial_type": 0
+          },
+          "representative_left": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "representative_right": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "pair_multiplicity": 3,
+          "orbit_number": 18,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              3,
+              0,
+              0
+            ],
+            "partial_type": 1
+          },
+          "representative_left": [
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          "representative_right": [
+            3,
+            0,
+            0,
+            0,
+            1
+          ],
+          "pair_multiplicity": 3,
+          "orbit_number": 19,
+          "common_dimension": [
+            84,
+            84
+          ],
+          "inherited_closed_84_zero": true,
+          "status": "inherited_closed_structural_zero",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0,
+          "inherited_pair_count": 7056
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              3,
+              0,
+              0
+            ],
+            "partial_type": 4
+          },
+          "representative_left": [
+            2,
+            0,
+            0,
+            0,
+            4
+          ],
+          "representative_right": [
+            3,
+            0,
+            0,
+            0,
+            4
+          ],
+          "pair_multiplicity": 6,
+          "orbit_number": 20,
+          "common_dimension": [
+            84,
+            84
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "all_literal_pairs_intersect",
+          "new_support_pair_checks": 7056,
+          "disjoint_support_pair_count": 0,
+          "first_nonzero_literal_entry": null
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              2,
+              1,
+              0
+            ],
+            "partial_type": 0
+          },
+          "representative_left": [
+            2,
+            0,
+            0,
+            1,
+            0
+          ],
+          "representative_right": [
+            3,
+            0,
+            0,
+            1,
+            0
+          ],
+          "pair_multiplicity": 9,
+          "orbit_number": 21,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              2,
+              1,
+              0
+            ],
+            "partial_type": 1
+          },
+          "representative_left": [
+            2,
+            0,
+            0,
+            1,
+            1
+          ],
+          "representative_right": [
+            3,
+            0,
+            0,
+            1,
+            1
+          ],
+          "pair_multiplicity": 9,
+          "orbit_number": 22,
+          "common_dimension": [
+            144,
+            144
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "all_literal_pairs_intersect",
+          "new_support_pair_checks": 20736,
+          "disjoint_support_pair_count": 0,
+          "first_nonzero_literal_entry": null
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              2,
+              1,
+              0
+            ],
+            "partial_type": 4
+          },
+          "representative_left": [
+            2,
+            0,
+            0,
+            1,
+            4
+          ],
+          "representative_right": [
+            3,
+            0,
+            0,
+            1,
+            4
+          ],
+          "pair_multiplicity": 18,
+          "orbit_number": 23,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              2,
+              0,
+              1
+            ],
+            "partial_type": 0
+          },
+          "representative_left": [
+            2,
+            0,
+            0,
+            2,
+            0
+          ],
+          "representative_right": [
+            3,
+            0,
+            0,
+            2,
+            0
+          ],
+          "pair_multiplicity": 54,
+          "orbit_number": 24,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              2,
+              0,
+              1
+            ],
+            "partial_type": 1
+          },
+          "representative_left": [
+            2,
+            0,
+            0,
+            2,
+            1
+          ],
+          "representative_right": [
+            3,
+            0,
+            0,
+            2,
+            1
+          ],
+          "pair_multiplicity": 54,
+          "orbit_number": 25,
+          "common_dimension": [
+            288,
+            288
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "all_literal_pairs_intersect",
+          "new_support_pair_checks": 82944,
+          "disjoint_support_pair_count": 0,
+          "first_nonzero_literal_entry": null
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              2,
+              0,
+              1
+            ],
+            "partial_type": 4
+          },
+          "representative_left": [
+            2,
+            0,
+            0,
+            2,
+            4
+          ],
+          "representative_right": [
+            3,
+            0,
+            0,
+            2,
+            4
+          ],
+          "pair_multiplicity": 108,
+          "orbit_number": 26,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              1,
+              1,
+              1
+            ],
+            "partial_type": 0
+          },
+          "representative_left": [
+            2,
+            0,
+            1,
+            2,
+            0
+          ],
+          "representative_right": [
+            3,
+            0,
+            1,
+            2,
+            0
+          ],
+          "pair_multiplicity": 54,
+          "orbit_number": 27,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              1,
+              1,
+              1
+            ],
+            "partial_type": 1
+          },
+          "representative_left": [
+            2,
+            0,
+            1,
+            2,
+            1
+          ],
+          "representative_right": [
+            3,
+            0,
+            1,
+            2,
+            1
+          ],
+          "pair_multiplicity": 54,
+          "orbit_number": 28,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              1,
+              1,
+              1
+            ],
+            "partial_type": 4
+          },
+          "representative_left": [
+            2,
+            0,
+            1,
+            2,
+            4
+          ],
+          "representative_right": [
+            3,
+            0,
+            1,
+            2,
+            4
+          ],
+          "pair_multiplicity": 108,
+          "orbit_number": 29,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              1,
+              0,
+              2
+            ],
+            "partial_type": 0
+          },
+          "representative_left": [
+            2,
+            0,
+            2,
+            2,
+            0
+          ],
+          "representative_right": [
+            3,
+            0,
+            2,
+            2,
+            0
+          ],
+          "pair_multiplicity": 324,
+          "orbit_number": 30,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              1,
+              0,
+              2
+            ],
+            "partial_type": 1
+          },
+          "representative_left": [
+            2,
+            0,
+            2,
+            2,
+            1
+          ],
+          "representative_right": [
+            3,
+            0,
+            2,
+            2,
+            1
+          ],
+          "pair_multiplicity": 324,
+          "orbit_number": 31,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              1,
+              0,
+              2
+            ],
+            "partial_type": 4
+          },
+          "representative_left": [
+            2,
+            0,
+            2,
+            2,
+            4
+          ],
+          "representative_right": [
+            3,
+            0,
+            2,
+            2,
+            4
+          ],
+          "pair_multiplicity": 648,
+          "orbit_number": 32,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              0,
+              0,
+              3
+            ],
+            "partial_type": 0
+          },
+          "representative_left": [
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "representative_right": [
+            3,
+            2,
+            2,
+            2,
+            0
+          ],
+          "pair_multiplicity": 324,
+          "orbit_number": 33,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              0,
+              0,
+              3
+            ],
+            "partial_type": 1
+          },
+          "representative_left": [
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "representative_right": [
+            3,
+            2,
+            2,
+            2,
+            1
+          ],
+          "pair_multiplicity": 324,
+          "orbit_number": 34,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_quotient_type": 2,
+            "remaining_full_count": [
+              0,
+              0,
+              3
+            ],
+            "partial_type": 4
+          },
+          "representative_left": [
+            2,
+            2,
+            2,
+            2,
+            4
+          ],
+          "representative_right": [
+            3,
+            2,
+            2,
+            2,
+            4
+          ],
+          "pair_multiplicity": 648,
+          "orbit_number": 35,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        }
+      ]
+    },
+    {
+      "w": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "w_encoded": 576,
+      "pair_orbit_count": 30,
+      "nonzero_rectangle_orbit_count": 3,
+      "all_common_pairings_identically_zero": true,
+      "nonzero_literal_entry_orbit_count": 0,
+      "nonzero_literal_entry_pair_count": 0,
+      "orbit": [
+        {
+          "normalizer_type": {
+            "first_two_block_type": 0,
+            "second_two_block_type": 0,
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "representative_right": [
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "pair_multiplicity": 1,
+          "orbit_number": 0,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 0,
+            "second_two_block_type": 0,
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "representative_right": [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "pair_multiplicity": 1,
+          "orbit_number": 1,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 0,
+            "second_two_block_type": 0,
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          "representative_right": [
+            0,
+            0,
+            1,
+            1,
+            4
+          ],
+          "pair_multiplicity": 2,
+          "orbit_number": 2,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 0,
+            "second_two_block_type": 1,
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "representative_right": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "pair_multiplicity": 2,
+          "orbit_number": 3,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 0,
+            "second_two_block_type": 1,
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "representative_right": [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "pair_multiplicity": 2,
+          "orbit_number": 4,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 0,
+            "second_two_block_type": 1,
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            1,
+            4
+          ],
+          "representative_right": [
+            0,
+            0,
+            1,
+            0,
+            4
+          ],
+          "pair_multiplicity": 4,
+          "orbit_number": 5,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 0,
+            "second_two_block_type": 2,
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "representative_right": [
+            0,
+            0,
+            1,
+            3,
+            0
+          ],
+          "pair_multiplicity": 24,
+          "orbit_number": 6,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 0,
+            "second_two_block_type": 2,
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            2,
+            1
+          ],
+          "representative_right": [
+            0,
+            0,
+            1,
+            3,
+            1
+          ],
+          "pair_multiplicity": 24,
+          "orbit_number": 7,
+          "common_dimension": [
+            84,
+            144
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "all_literal_pairs_intersect",
+          "new_support_pair_checks": 12096,
+          "disjoint_support_pair_count": 0,
+          "first_nonzero_literal_entry": null
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 0,
+            "second_two_block_type": 2,
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            0,
+            0,
+            2,
+            4
+          ],
+          "representative_right": [
+            0,
+            0,
+            1,
+            3,
+            4
+          ],
+          "pair_multiplicity": 48,
+          "orbit_number": 8,
+          "common_dimension": [
+            84,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 0,
+            "second_two_block_type": 3,
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            0,
+            2,
+            2,
+            0
+          ],
+          "representative_right": [
+            0,
+            0,
+            3,
+            3,
+            0
+          ],
+          "pair_multiplicity": 36,
+          "orbit_number": 9,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 0,
+            "second_two_block_type": 3,
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            0,
+            2,
+            2,
+            1
+          ],
+          "representative_right": [
+            0,
+            0,
+            3,
+            3,
+            1
+          ],
+          "pair_multiplicity": 36,
+          "orbit_number": 10,
+          "common_dimension": [
+            288,
+            288
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "all_literal_pairs_intersect",
+          "new_support_pair_checks": 82944,
+          "disjoint_support_pair_count": 0,
+          "first_nonzero_literal_entry": null
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 0,
+            "second_two_block_type": 3,
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            0,
+            2,
+            2,
+            4
+          ],
+          "representative_right": [
+            0,
+            0,
+            3,
+            3,
+            4
+          ],
+          "pair_multiplicity": 72,
+          "orbit_number": 11,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 1,
+            "second_two_block_type": 1,
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "representative_right": [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "pair_multiplicity": 1,
+          "orbit_number": 12,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 1,
+            "second_two_block_type": 1,
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "representative_right": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "pair_multiplicity": 1,
+          "orbit_number": 13,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 1,
+            "second_two_block_type": 1,
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            1,
+            0,
+            1,
+            4
+          ],
+          "representative_right": [
+            0,
+            1,
+            1,
+            0,
+            4
+          ],
+          "pair_multiplicity": 2,
+          "orbit_number": 14,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 1,
+            "second_two_block_type": 2,
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          "representative_right": [
+            0,
+            1,
+            1,
+            3,
+            0
+          ],
+          "pair_multiplicity": 24,
+          "orbit_number": 15,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 1,
+            "second_two_block_type": 2,
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            1,
+            0,
+            2,
+            1
+          ],
+          "representative_right": [
+            0,
+            1,
+            1,
+            3,
+            1
+          ],
+          "pair_multiplicity": 24,
+          "orbit_number": 16,
+          "common_dimension": [
+            144,
+            144
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "all_literal_pairs_intersect",
+          "new_support_pair_checks": 20736,
+          "disjoint_support_pair_count": 0,
+          "first_nonzero_literal_entry": null
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 1,
+            "second_two_block_type": 2,
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            1,
+            0,
+            2,
+            4
+          ],
+          "representative_right": [
+            0,
+            1,
+            1,
+            3,
+            4
+          ],
+          "pair_multiplicity": 48,
+          "orbit_number": 17,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 1,
+            "second_two_block_type": 3,
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            1,
+            2,
+            2,
+            0
+          ],
+          "representative_right": [
+            0,
+            1,
+            3,
+            3,
+            0
+          ],
+          "pair_multiplicity": 36,
+          "orbit_number": 18,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 1,
+            "second_two_block_type": 3,
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "representative_right": [
+            0,
+            1,
+            3,
+            3,
+            1
+          ],
+          "pair_multiplicity": 36,
+          "orbit_number": 19,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 1,
+            "second_two_block_type": 3,
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            1,
+            2,
+            2,
+            4
+          ],
+          "representative_right": [
+            0,
+            1,
+            3,
+            3,
+            4
+          ],
+          "pair_multiplicity": 72,
+          "orbit_number": 20,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 2,
+            "second_two_block_type": 2,
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            2,
+            0,
+            2,
+            0
+          ],
+          "representative_right": [
+            0,
+            2,
+            1,
+            3,
+            0
+          ],
+          "pair_multiplicity": 144,
+          "orbit_number": 21,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 2,
+            "second_two_block_type": 2,
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            2,
+            0,
+            2,
+            1
+          ],
+          "representative_right": [
+            0,
+            2,
+            1,
+            3,
+            1
+          ],
+          "pair_multiplicity": 144,
+          "orbit_number": 22,
+          "common_dimension": [
+            288,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 2,
+            "second_two_block_type": 2,
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            2,
+            0,
+            2,
+            4
+          ],
+          "representative_right": [
+            0,
+            2,
+            1,
+            3,
+            4
+          ],
+          "pair_multiplicity": 288,
+          "orbit_number": 23,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 2,
+            "second_two_block_type": 3,
+            "partial_type": 0
+          },
+          "representative_left": [
+            0,
+            2,
+            2,
+            2,
+            0
+          ],
+          "representative_right": [
+            0,
+            2,
+            3,
+            3,
+            0
+          ],
+          "pair_multiplicity": 432,
+          "orbit_number": 24,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 2,
+            "second_two_block_type": 3,
+            "partial_type": 1
+          },
+          "representative_left": [
+            0,
+            2,
+            2,
+            2,
+            1
+          ],
+          "representative_right": [
+            0,
+            2,
+            3,
+            3,
+            1
+          ],
+          "pair_multiplicity": 432,
+          "orbit_number": 25,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 2,
+            "second_two_block_type": 3,
+            "partial_type": 4
+          },
+          "representative_left": [
+            0,
+            2,
+            2,
+            2,
+            4
+          ],
+          "representative_right": [
+            0,
+            2,
+            3,
+            3,
+            4
+          ],
+          "pair_multiplicity": 864,
+          "orbit_number": 26,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 3,
+            "second_two_block_type": 3,
+            "partial_type": 0
+          },
+          "representative_left": [
+            2,
+            2,
+            2,
+            2,
+            0
+          ],
+          "representative_right": [
+            2,
+            2,
+            3,
+            3,
+            0
+          ],
+          "pair_multiplicity": 324,
+          "orbit_number": 27,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 3,
+            "second_two_block_type": 3,
+            "partial_type": 1
+          },
+          "representative_left": [
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "representative_right": [
+            2,
+            2,
+            3,
+            3,
+            1
+          ],
+          "pair_multiplicity": 324,
+          "orbit_number": 28,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        },
+        {
+          "normalizer_type": {
+            "first_two_block_type": 3,
+            "second_two_block_type": 3,
+            "partial_type": 4
+          },
+          "representative_left": [
+            2,
+            2,
+            2,
+            2,
+            4
+          ],
+          "representative_right": [
+            2,
+            2,
+            3,
+            3,
+            4
+          ],
+          "pair_multiplicity": 648,
+          "orbit_number": 29,
+          "common_dimension": [
+            0,
+            0
+          ],
+          "inherited_closed_84_zero": false,
+          "status": "zero_by_empty_common_space",
+          "new_support_pair_checks": 0,
+          "disjoint_support_pair_count": 0
+        }
+      ]
+    }
+  ],
+  "no_coefficient_assignment": true,
+  "no_rank_or_old_factor": true,
+  "resource": {
+    "elapsed_seconds": 0.060447041993029416,
+    "peak_resident_bytes": 30212096,
+    "artifact_bytes": 140620
+  }
+}

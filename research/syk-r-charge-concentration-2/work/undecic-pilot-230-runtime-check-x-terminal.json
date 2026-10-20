@@ -1,0 +1,66 @@
+{
+  "schema": "undecic-outer-runtime-terminal-v1",
+  "case": "230",
+  "stage": "check-x",
+  "accepted": true,
+  "status": "accepted",
+  "worklist": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-230-runtime-worklist.json",
+    "byte_count": 71761,
+    "sha256": "2b0580cfe378bb052f4276eaa0de219600d49c4135856a3786200730311dd642"
+  },
+  "launch": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-230-runtime-check-x-launch.json",
+    "byte_count": 1872,
+    "sha256": "171511674a6979aeca97f5324d32bf39b29fff6bfebbe44e3552aa4c932139f2"
+  },
+  "exit_code": 0,
+  "failure": null,
+  "elapsed_seconds": 6.723768708005082,
+  "peak_sampled_aggregate_resident_bytes": 1251180544,
+  "rss_sample_interval_seconds": 0.1,
+  "sampled_descendant_pid": [
+    96571,
+    96573,
+    96648,
+    96649,
+    96657,
+    96660,
+    96686,
+    96707
+  ],
+  "minimum_sampled_physical_free_bytes": 33242845184,
+  "after_disk": {
+    "utc": "2026-10-20T11:38:04.183638+00:00",
+    "argv": [
+      "/bin/df",
+      "-Pk",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2"
+    ],
+    "stdout": "Filesystem   1024-blocks      Used Available Capacity  Mounted on\n/dev/disk3s5   482797652 418400340  32467624    93%    /System/Volumes/Data\n",
+    "stderr": "",
+    "exit_code": 0,
+    "available_bytes": 33246846976
+  },
+  "stdout": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-230-runtime-check-x.stdout",
+    "byte_count": 677,
+    "sha256": "083838afe262d68c79cd1a7457d44b1d2de5a3251fb2e41a45b62d8750710d1d"
+  },
+  "stderr": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-230-runtime-check-x.stderr",
+    "byte_count": 94,
+    "sha256": "cee0780e45a1feaed09cf6af3592b26de78443a2008b7333626e20f3f505b83d"
+  },
+  "completion": {
+    "runner_completion": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-230-check-x-stage.json",
+      "byte_count": 4734,
+      "sha256": "3228d14e13e32bcdee16a44657ff9a2a712a78fe074ec3130215b0ce8b3b4e82"
+    },
+    "exact_rank_certified": false,
+    "x_identity_verified": true
+  },
+  "finished_utc": "2026-10-20T11:38:04.183871+00:00",
+  "no_retry": true
+}

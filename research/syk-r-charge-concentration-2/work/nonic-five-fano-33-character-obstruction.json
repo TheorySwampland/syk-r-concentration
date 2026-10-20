@@ -1,0 +1,1762 @@
+{
+  "status": "complete bounded character obstruction",
+  "q": 9,
+  "wall_variable_count": 33,
+  "target_dimension": 34,
+  "wall_degree": 12,
+  "incoming_degree": 3,
+  "cohomology_target": 105,
+  "H2_generator": [
+    [
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3
+    ]
+  ],
+  "old_positive_common_character_count": 360,
+  "old_positive_common_character": [
+    4098,
+    4099,
+    4100,
+    4101,
+    4102,
+    4103,
+    4106,
+    4107,
+    4108,
+    4109,
+    4110,
+    4111,
+    4112,
+    4113,
+    4114,
+    4115,
+    4116,
+    4117,
+    4118,
+    4119,
+    4120,
+    4121,
+    4122,
+    4123,
+    4124,
+    4125,
+    4126,
+    4127,
+    4128,
+    4129,
+    4130,
+    4131,
+    4132,
+    4133,
+    4134,
+    4135,
+    4136,
+    4137,
+    4138,
+    4139,
+    4140,
+    4141,
+    4142,
+    4143,
+    4144,
+    4145,
+    4146,
+    4147,
+    4148,
+    4149,
+    4150,
+    4151,
+    4152,
+    4153,
+    4154,
+    4155,
+    4156,
+    4157,
+    4158,
+    4159,
+    4162,
+    4163,
+    4164,
+    4165,
+    4166,
+    4167,
+    4170,
+    4171,
+    4172,
+    4173,
+    4174,
+    4175,
+    4176,
+    4177,
+    4184,
+    4185,
+    4192,
+    4193,
+    4200,
+    4201,
+    4208,
+    4209,
+    4216,
+    4217,
+    4224,
+    4225,
+    4226,
+    4227,
+    4228,
+    4229,
+    4230,
+    4231,
+    4232,
+    4233,
+    4240,
+    4248,
+    4256,
+    4264,
+    4272,
+    4280,
+    4288,
+    4289,
+    4290,
+    4291,
+    4292,
+    4293,
+    4294,
+    4295,
+    4296,
+    4297,
+    4304,
+    4312,
+    4320,
+    4328,
+    4336,
+    4344,
+    4352,
+    4353,
+    4354,
+    4355,
+    4356,
+    4357,
+    4358,
+    4359,
+    4360,
+    4361,
+    4368,
+    4376,
+    4384,
+    4392,
+    4400,
+    4408,
+    4416,
+    4417,
+    4418,
+    4419,
+    4420,
+    4421,
+    4422,
+    4423,
+    4424,
+    4425,
+    4432,
+    4440,
+    4448,
+    4456,
+    4464,
+    4472,
+    4480,
+    4481,
+    4482,
+    4483,
+    4484,
+    4485,
+    4486,
+    4487,
+    4488,
+    4489,
+    4496,
+    4504,
+    4512,
+    4520,
+    4528,
+    4536,
+    4544,
+    4545,
+    4546,
+    4547,
+    4548,
+    4549,
+    4550,
+    4551,
+    4552,
+    4553,
+    4560,
+    4568,
+    4576,
+    4584,
+    4592,
+    4600,
+    5120,
+    5121,
+    5122,
+    5123,
+    5124,
+    5125,
+    5126,
+    5127,
+    5128,
+    5129,
+    5136,
+    5144,
+    5152,
+    5160,
+    5168,
+    5176,
+    5184,
+    5185,
+    5192,
+    5193,
+    5194,
+    5195,
+    5196,
+    5197,
+    5198,
+    5199,
+    5201,
+    5209,
+    5217,
+    5225,
+    5233,
+    5241,
+    5248,
+    5257,
+    5312,
+    5321,
+    5376,
+    5385,
+    5440,
+    5449,
+    5504,
+    5513,
+    5568,
+    5577,
+    6144,
+    6145,
+    6146,
+    6147,
+    6148,
+    6149,
+    6150,
+    6151,
+    6152,
+    6153,
+    6160,
+    6168,
+    6176,
+    6184,
+    6192,
+    6200,
+    6208,
+    6209,
+    6216,
+    6217,
+    6218,
+    6219,
+    6220,
+    6221,
+    6222,
+    6223,
+    6225,
+    6233,
+    6241,
+    6249,
+    6257,
+    6265,
+    6272,
+    6281,
+    6336,
+    6345,
+    6400,
+    6409,
+    6464,
+    6473,
+    6528,
+    6537,
+    6592,
+    6601,
+    7168,
+    7169,
+    7170,
+    7171,
+    7172,
+    7173,
+    7174,
+    7175,
+    7176,
+    7177,
+    7184,
+    7192,
+    7200,
+    7208,
+    7216,
+    7224,
+    7232,
+    7233,
+    7240,
+    7241,
+    7242,
+    7243,
+    7244,
+    7245,
+    7246,
+    7247,
+    7249,
+    7257,
+    7265,
+    7273,
+    7281,
+    7289,
+    7296,
+    7305,
+    7360,
+    7369,
+    7424,
+    7433,
+    7488,
+    7497,
+    7552,
+    7561,
+    7616,
+    7625,
+    16386,
+    16387,
+    16388,
+    16389,
+    16390,
+    16391,
+    16400,
+    16408,
+    16416,
+    16424,
+    16432,
+    16440,
+    16512,
+    16576,
+    16640,
+    16704,
+    16768,
+    16832,
+    17408,
+    17481,
+    18432,
+    18505,
+    19456,
+    19529,
+    20482,
+    20483,
+    20484,
+    20485,
+    20486,
+    20487,
+    20496,
+    20504,
+    20512,
+    20520,
+    20528,
+    20536,
+    20608,
+    20672,
+    20736,
+    20800,
+    20864,
+    20928,
+    21504,
+    21577,
+    22528,
+    22601,
+    23552,
+    23625
+  ],
+  "incoming_dimension_on_old_positive_common_support": 480,
+  "positive_extension_count": 24,
+  "support_budget_excluded_count": 23,
+  "excluded_positive_extension_count": 24,
+  "positive_extension_not_excluded": [],
+  "zero_common_annihilator_cases_retained_without_new_computation": [
+    "w584",
+    "w576"
+  ],
+  "case": [
+    {
+      "case_id": "w1170",
+      "representative_encoded": 1170,
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "coefficient_dimension": 13060,
+      "normalizer_orbit_multiplicity": 648,
+      "retained_common_annihilator_dimension": 1344,
+      "possible_positive_H3_character_count": 354,
+      "incoming_budget_on_possible_common_support": 480,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 282
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 24
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 48
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 864,
+      "cohomology_lower_bound": 864,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w1169",
+      "representative_encoded": 1169,
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        0
+      ],
+      "coefficient_dimension": 13122,
+      "normalizer_orbit_multiplicity": 864,
+      "retained_common_annihilator_dimension": 1008,
+      "possible_positive_H3_character_count": 336,
+      "incoming_budget_on_possible_common_support": 492,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 264
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 24
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 42
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 6
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 516,
+      "cohomology_lower_bound": 516,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w1161",
+      "representative_encoded": 1161,
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        0
+      ],
+      "coefficient_dimension": 13260,
+      "normalizer_orbit_multiplicity": 216,
+      "retained_common_annihilator_dimension": 2160,
+      "possible_positive_H3_character_count": 314,
+      "incoming_budget_on_possible_common_support": 532,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 242
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 25
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 25
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 20
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 2
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 1628,
+      "cohomology_lower_bound": 1628,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w1097",
+      "representative_encoded": 1097,
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "coefficient_dimension": 13495,
+      "normalizer_orbit_multiplicity": 24,
+      "retained_common_annihilator_dimension": 336,
+      "possible_positive_H3_character_count": 276,
+      "incoming_budget_on_possible_common_support": 592,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 207
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 21
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 4
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 38
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 6
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 0,
+      "cohomology_lower_bound": 320,
+      "excludes_cohomology_target": true,
+      "bound_method": "exact new H3 characterwise common count minus incoming"
+    },
+    {
+      "case_id": "w1160",
+      "representative_encoded": 1160,
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      "coefficient_dimension": 13184,
+      "normalizer_orbit_multiplicity": 216,
+      "retained_common_annihilator_dimension": 672,
+      "possible_positive_H3_character_count": 324,
+      "incoming_budget_on_possible_common_support": 504,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 250
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 26
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 40
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 8
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 168,
+      "cohomology_lower_bound": 168,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w1096",
+      "representative_encoded": 1096,
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "coefficient_dimension": 13322,
+      "normalizer_orbit_multiplicity": 72,
+      "retained_common_annihilator_dimension": 1080,
+      "possible_positive_H3_character_count": 304,
+      "incoming_budget_on_possible_common_support": 564,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 228
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 27
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 25
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 20
+        },
+        {
+          "incoming_dimension": 12,
+          "character_count": 2
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 2
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 516,
+      "cohomology_lower_bound": 516,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w5266",
+      "representative_encoded": 5266,
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "coefficient_dimension": 9368,
+      "normalizer_orbit_multiplicity": 648,
+      "retained_common_annihilator_dimension": 5376,
+      "possible_positive_H3_character_count": 360,
+      "incoming_budget_on_possible_common_support": 716,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 144
+        },
+        {
+          "incoming_dimension": 1,
+          "character_count": 120
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 12
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 16
+        },
+        {
+          "incoming_dimension": 5,
+          "character_count": 8
+        },
+        {
+          "incoming_dimension": 7,
+          "character_count": 12
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 48
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 4660,
+      "cohomology_lower_bound": 4660,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w5265",
+      "representative_encoded": 5265,
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "coefficient_dimension": 9716,
+      "normalizer_orbit_multiplicity": 864,
+      "retained_common_annihilator_dimension": 5328,
+      "possible_positive_H3_character_count": 360,
+      "incoming_budget_on_possible_common_support": 1047,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 90
+        },
+        {
+          "incoming_dimension": 1,
+          "character_count": 120
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 33
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 6
+        },
+        {
+          "incoming_dimension": 5,
+          "character_count": 12
+        },
+        {
+          "incoming_dimension": 6,
+          "character_count": 3
+        },
+        {
+          "incoming_dimension": 7,
+          "character_count": 33
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 51
+        },
+        {
+          "incoming_dimension": 9,
+          "character_count": 3
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 6
+        },
+        {
+          "incoming_dimension": 11,
+          "character_count": 3
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 4281,
+      "cohomology_lower_bound": 4281,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w5257",
+      "representative_encoded": 5257,
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "coefficient_dimension": 10088,
+      "normalizer_orbit_multiplicity": 216,
+      "retained_common_annihilator_dimension": 5152,
+      "possible_positive_H3_character_count": 358,
+      "incoming_budget_on_possible_common_support": 1468,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 36
+        },
+        {
+          "incoming_dimension": 1,
+          "character_count": 132
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 40
+        },
+        {
+          "incoming_dimension": 5,
+          "character_count": 12
+        },
+        {
+          "incoming_dimension": 7,
+          "character_count": 48
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 42
+        },
+        {
+          "incoming_dimension": 9,
+          "character_count": 10
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 22
+        },
+        {
+          "incoming_dimension": 11,
+          "character_count": 8
+        },
+        {
+          "incoming_dimension": 12,
+          "character_count": 2
+        },
+        {
+          "incoming_dimension": 13,
+          "character_count": 2
+        },
+        {
+          "incoming_dimension": 14,
+          "character_count": 1
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 2
+        },
+        {
+          "incoming_dimension": 30,
+          "character_count": 1
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 3684,
+      "cohomology_lower_bound": 3684,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w5193",
+      "representative_encoded": 5193,
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "coefficient_dimension": 9868,
+      "normalizer_orbit_multiplicity": 24,
+      "retained_common_annihilator_dimension": 15384,
+      "possible_positive_H3_character_count": 356,
+      "incoming_budget_on_possible_common_support": 2058,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 1,
+          "character_count": 108
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 36
+        },
+        {
+          "incoming_dimension": 7,
+          "character_count": 90
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 30
+        },
+        {
+          "incoming_dimension": 9,
+          "character_count": 18
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 41
+        },
+        {
+          "incoming_dimension": 11,
+          "character_count": 18
+        },
+        {
+          "incoming_dimension": 13,
+          "character_count": 4
+        },
+        {
+          "incoming_dimension": 14,
+          "character_count": 4
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 6
+        },
+        {
+          "incoming_dimension": 34,
+          "character_count": 1
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 13326,
+      "cohomology_lower_bound": 13326,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w4681",
+      "representative_encoded": 4681,
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "coefficient_dimension": 11560,
+      "normalizer_orbit_multiplicity": 1,
+      "retained_common_annihilator_dimension": 4032,
+      "possible_positive_H3_character_count": 336,
+      "incoming_budget_on_possible_common_support": 2784,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 7,
+          "character_count": 216
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 72
+        },
+        {
+          "incoming_dimension": 13,
+          "character_count": 24
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 24
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 1248,
+      "cohomology_lower_bound": 1248,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w5256",
+      "representative_encoded": 5256,
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "coefficient_dimension": 10064,
+      "normalizer_orbit_multiplicity": 216,
+      "retained_common_annihilator_dimension": 5088,
+      "possible_positive_H3_character_count": 360,
+      "incoming_budget_on_possible_common_support": 1340,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 36
+        },
+        {
+          "incoming_dimension": 1,
+          "character_count": 132
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 48
+        },
+        {
+          "incoming_dimension": 5,
+          "character_count": 12
+        },
+        {
+          "incoming_dimension": 6,
+          "character_count": 8
+        },
+        {
+          "incoming_dimension": 7,
+          "character_count": 40
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 64
+        },
+        {
+          "incoming_dimension": 9,
+          "character_count": 4
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 10
+        },
+        {
+          "incoming_dimension": 12,
+          "character_count": 4
+        },
+        {
+          "incoming_dimension": 14,
+          "character_count": 2
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 3748,
+      "cohomology_lower_bound": 3748,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w5192",
+      "representative_encoded": 5192,
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "coefficient_dimension": 10436,
+      "normalizer_orbit_multiplicity": 72,
+      "retained_common_annihilator_dimension": 4688,
+      "possible_positive_H3_character_count": 360,
+      "incoming_budget_on_possible_common_support": 1778,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 1,
+          "character_count": 108
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 72
+        },
+        {
+          "incoming_dimension": 6,
+          "character_count": 12
+        },
+        {
+          "incoming_dimension": 7,
+          "character_count": 54
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 62
+        },
+        {
+          "incoming_dimension": 9,
+          "character_count": 10
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 23
+        },
+        {
+          "incoming_dimension": 11,
+          "character_count": 6
+        },
+        {
+          "incoming_dimension": 12,
+          "character_count": 6
+        },
+        {
+          "incoming_dimension": 14,
+          "character_count": 3
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 2
+        },
+        {
+          "incoming_dimension": 18,
+          "character_count": 1
+        },
+        {
+          "incoming_dimension": 30,
+          "character_count": 1
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 2910,
+      "cohomology_lower_bound": 2910,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w4680",
+      "representative_encoded": 4680,
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "coefficient_dimension": 10216,
+      "normalizer_orbit_multiplicity": 4,
+      "retained_common_annihilator_dimension": 12024,
+      "possible_positive_H3_character_count": 354,
+      "incoming_budget_on_possible_common_support": 2316,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 2,
+          "character_count": 108
+        },
+        {
+          "incoming_dimension": 7,
+          "character_count": 108
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 54
+        },
+        {
+          "incoming_dimension": 9,
+          "character_count": 18
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 36
+        },
+        {
+          "incoming_dimension": 12,
+          "character_count": 18
+        },
+        {
+          "incoming_dimension": 13,
+          "character_count": 6
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 6
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 9708,
+      "cohomology_lower_bound": 9708,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w4672",
+      "representative_encoded": 4672,
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "coefficient_dimension": 10808,
+      "normalizer_orbit_multiplicity": 3,
+      "retained_common_annihilator_dimension": 4032,
+      "possible_positive_H3_character_count": 360,
+      "incoming_budget_on_possible_common_support": 2160,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 2,
+          "character_count": 144
+        },
+        {
+          "incoming_dimension": 7,
+          "character_count": 72
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 48
+        },
+        {
+          "incoming_dimension": 9,
+          "character_count": 24
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 48
+        },
+        {
+          "incoming_dimension": 12,
+          "character_count": 24
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 1872,
+      "cohomology_lower_bound": 1872,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w17554",
+      "representative_encoded": 17554,
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "coefficient_dimension": 11124,
+      "normalizer_orbit_multiplicity": 1296,
+      "retained_common_annihilator_dimension": 3360,
+      "possible_positive_H3_character_count": 360,
+      "incoming_budget_on_possible_common_support": 512,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 276
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 12
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 24
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 40
+        },
+        {
+          "incoming_dimension": 9,
+          "character_count": 8
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 2848,
+      "cohomology_lower_bound": 2848,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w17553",
+      "representative_encoded": 17553,
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "coefficient_dimension": 11304,
+      "normalizer_orbit_multiplicity": 1728,
+      "retained_common_annihilator_dimension": 3168,
+      "possible_positive_H3_character_count": 357,
+      "incoming_budget_on_possible_common_support": 609,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 243
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 42
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 21
+        },
+        {
+          "incoming_dimension": 6,
+          "character_count": 3
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 30
+        },
+        {
+          "incoming_dimension": 9,
+          "character_count": 12
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 3
+        },
+        {
+          "incoming_dimension": 15,
+          "character_count": 3
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 2559,
+      "cohomology_lower_bound": 2559,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w17545",
+      "representative_encoded": 17545,
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "coefficient_dimension": 11584,
+      "normalizer_orbit_multiplicity": 432,
+      "retained_common_annihilator_dimension": 4680,
+      "possible_positive_H3_character_count": 348,
+      "incoming_budget_on_possible_common_support": 756,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 208
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 67
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 13
+        },
+        {
+          "incoming_dimension": 6,
+          "character_count": 10
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 24
+        },
+        {
+          "incoming_dimension": 9,
+          "character_count": 12
+        },
+        {
+          "incoming_dimension": 12,
+          "character_count": 2
+        },
+        {
+          "incoming_dimension": 15,
+          "character_count": 8
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 2
+        },
+        {
+          "incoming_dimension": 17,
+          "character_count": 2
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 3924,
+      "cohomology_lower_bound": 3924,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w17481",
+      "representative_encoded": 17481,
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "coefficient_dimension": 11764,
+      "normalizer_orbit_multiplicity": 48,
+      "retained_common_annihilator_dimension": 4944,
+      "possible_positive_H3_character_count": 338,
+      "incoming_budget_on_possible_common_support": 1012,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 144
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 120
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 3
+        },
+        {
+          "incoming_dimension": 6,
+          "character_count": 19
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 21
+        },
+        {
+          "incoming_dimension": 12,
+          "character_count": 7
+        },
+        {
+          "incoming_dimension": 15,
+          "character_count": 18
+        },
+        {
+          "incoming_dimension": 17,
+          "character_count": 4
+        },
+        {
+          "incoming_dimension": 18,
+          "character_count": 1
+        },
+        {
+          "incoming_dimension": 38,
+          "character_count": 1
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 3932,
+      "cohomology_lower_bound": 3932,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w16969",
+      "representative_encoded": 16969,
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "coefficient_dimension": 11254,
+      "normalizer_orbit_multiplicity": 2,
+      "retained_common_annihilator_dimension": 2016,
+      "possible_positive_H3_character_count": 336,
+      "incoming_budget_on_possible_common_support": 1272,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 2,
+          "character_count": 288
+        },
+        {
+          "incoming_dimension": 12,
+          "character_count": 24
+        },
+        {
+          "incoming_dimension": 17,
+          "character_count": 24
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 744,
+      "cohomology_lower_bound": 744,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w17544",
+      "representative_encoded": 17544,
+      "representative": [
+        0,
+        1,
+        2,
+        2,
+        4
+      ],
+      "coefficient_dimension": 11484,
+      "normalizer_orbit_multiplicity": 432,
+      "retained_common_annihilator_dimension": 2880,
+      "possible_positive_H3_character_count": 356,
+      "incoming_budget_on_possible_common_support": 700,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 216
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 64
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 22
+        },
+        {
+          "incoming_dimension": 6,
+          "character_count": 4
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 26
+        },
+        {
+          "incoming_dimension": 9,
+          "character_count": 12
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 8
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 4
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 2180,
+      "cohomology_lower_bound": 2180,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w17480",
+      "representative_encoded": 17480,
+      "representative": [
+        0,
+        1,
+        1,
+        2,
+        4
+      ],
+      "coefficient_dimension": 11764,
+      "normalizer_orbit_multiplicity": 144,
+      "retained_common_annihilator_dimension": 3396,
+      "possible_positive_H3_character_count": 350,
+      "incoming_budget_on_possible_common_support": 856,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 180
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 93
+        },
+        {
+          "incoming_dimension": 4,
+          "character_count": 14
+        },
+        {
+          "incoming_dimension": 6,
+          "character_count": 10
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 27
+        },
+        {
+          "incoming_dimension": 10,
+          "character_count": 12
+        },
+        {
+          "incoming_dimension": 12,
+          "character_count": 2
+        },
+        {
+          "incoming_dimension": 15,
+          "character_count": 6
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 4
+        },
+        {
+          "incoming_dimension": 18,
+          "character_count": 1
+        },
+        {
+          "incoming_dimension": 22,
+          "character_count": 1
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 2540,
+      "cohomology_lower_bound": 2540,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w16968",
+      "representative_encoded": 16968,
+      "representative": [
+        0,
+        1,
+        1,
+        1,
+        4
+      ],
+      "coefficient_dimension": 11944,
+      "normalizer_orbit_multiplicity": 8,
+      "retained_common_annihilator_dimension": 4608,
+      "possible_positive_H3_character_count": 336,
+      "incoming_budget_on_possible_common_support": 1038,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 108
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 162
+        },
+        {
+          "incoming_dimension": 6,
+          "character_count": 18
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 18
+        },
+        {
+          "incoming_dimension": 12,
+          "character_count": 6
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 18
+        },
+        {
+          "incoming_dimension": 17,
+          "character_count": 6
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 3570,
+      "cohomology_lower_bound": 3570,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    },
+    {
+      "case_id": "w16960",
+      "representative_encoded": 16960,
+      "representative": [
+        0,
+        0,
+        1,
+        1,
+        4
+      ],
+      "coefficient_dimension": 12044,
+      "normalizer_orbit_multiplicity": 6,
+      "retained_common_annihilator_dimension": 2016,
+      "possible_positive_H3_character_count": 336,
+      "incoming_budget_on_possible_common_support": 960,
+      "incoming_budget_histogram": [
+        {
+          "incoming_dimension": 0,
+          "character_count": 144
+        },
+        {
+          "incoming_dimension": 2,
+          "character_count": 120
+        },
+        {
+          "incoming_dimension": 6,
+          "character_count": 24
+        },
+        {
+          "incoming_dimension": 8,
+          "character_count": 24
+        },
+        {
+          "incoming_dimension": 16,
+          "character_count": 24
+        }
+      ],
+      "support_budget_cohomology_lower_bound": 1056,
+      "cohomology_lower_bound": 1056,
+      "excludes_cohomology_target": true,
+      "bound_method": "retained common total minus incoming on projected old support"
+    }
+  ],
+  "refinement": {
+    "status": "complete exact character refinement",
+    "case_id": "w1097",
+    "representative": [
+      1,
+      1,
+      1,
+      2,
+      0
+    ],
+    "equivalent_extra_charge_after_adding_a": [
+      0,
+      0,
+      0,
+      3,
+      0
+    ],
+    "method": "Charge-filtered local complements: targets0/1 on the first three full blocks, targets{0,3}/{1,2} on the fourth, and independent targets{0,3} on the partial block. Preserve the two epsilon branches.",
+    "old_H2_characters_evaluated": 360,
+    "literal_old_characters_evaluated": 1440,
+    "local_signature_equivalence_count": 32,
+    "maximum_dynamic_state_count": 160,
+    "dynamic_state_update_count": 16440,
+    "common_annihilator_dimension": 336,
+    "positive_H3_character_count": 2,
+    "incoming_on_actual_positive_common_support": 16,
+    "characterwise_cohomology_lower_bound": 320,
+    "positive_H3_character": [
+      {
+        "character_encoded": 6144,
+        "character_representative": [
+          0,
+          0,
+          0,
+          4,
+          1
+        ],
+        "common_annihilator_dimension": 168,
+        "incoming_dimension_upper_bound": 8,
+        "cohomology_lower_bound": 160
+      },
+      {
+        "character_encoded": 6217,
+        "character_representative": [
+          1,
+          1,
+          1,
+          4,
+          1
+        ],
+        "common_annihilator_dimension": 168,
+        "incoming_dimension_upper_bound": 8,
+        "cohomology_lower_bound": 160
+      }
+    ],
+    "positive_old_H2_character": [
+      {
+        "character_encoded": 6144,
+        "common_annihilator_dimension": 84
+      },
+      {
+        "character_encoded": 6217,
+        "common_annihilator_dimension": 84
+      },
+      {
+        "character_encoded": 7168,
+        "common_annihilator_dimension": 84
+      },
+      {
+        "character_encoded": 7241,
+        "common_annihilator_dimension": 84
+      }
+    ],
+    "elapsed_seconds": 0.028301540995016694,
+    "peak_resident_bytes": 28065792
+  },
+  "proof": {
+    "grading": "G/H3; coefficient characters are neutral in this quotient",
+    "cohomology_bound": "h^12(C)>=sum_chi max(dim A_H3,chi-dim(Lambda^3 V)_chi,0)",
+    "support_inclusion": "A_H3 subset A_H2, so new quotient support lies in the projection of the360 old positive characters",
+    "support_budget_bound": "h^12(C)>=dim A_H3-sum_chi_in_projected_support dim(Lambda^3 V)_chi",
+    "incoming_rank_assumption": "None; source dimension is only an upper bound on incoming image dimension"
+  },
+  "source": {
+    "adapter": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-character-obstruction.py",
+      "bytes": 16811,
+      "sha256": "26b45c3ce2fa2422337a55857314e62323988497c67cf63117ce9f9018c3616e"
+    },
+    "retained_H2_census": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-h2-kernel-census.json",
+      "bytes": 169585,
+      "sha256": "50fee4de221fd29d50e24087d5c943488eeaa1bf0893ed20a42388ac411e5283"
+    },
+    "retained_extension_census": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-eight-charge-gate.json",
+      "bytes": 47485,
+      "sha256": "aa50f976263d1070aa3f7fd17013a412e7d93a2b2ea4d9b9064645f67d6f1902"
+    }
+  },
+  "resource": {
+    "time_limit_seconds_per_light_stage": 30,
+    "resident_limit_bytes_per_light_stage": 268435456,
+    "worker_cpu_limit_seconds": 25,
+    "worker_elapsed_guard_seconds": 28,
+    "worker_parent_timeout_seconds": 29,
+    "worker_resident_guard_bytes": 251658240,
+    "artifact_byte_cap": 10485760,
+    "support_budget_stage_seconds": 0.022756083984859288,
+    "total_elapsed_seconds": 0.08933383401017636,
+    "parent_peak_resident_bytes": 28065792
+  },
+  "unchanged_coarse_DP_rerun": false,
+  "physical_wall_basis_enumerated": false,
+  "common_support_basis_enumerated": false,
+  "physical_matrix_constructed": false,
+  "numerical_rank_computed": false,
+  "random_coefficient_generated": false,
+  "scope": "The26 prescribed extensions of the fixed H2 only. Exclusion means no coefficient in that family meets h12<=105. Neither retained zero-common family is asserted to have an actual successful wall."
+}

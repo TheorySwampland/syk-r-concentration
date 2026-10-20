@@ -1,0 +1,92 @@
+{
+  "worklist": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-122-runtime-worklist.json",
+    "byte_count": 36075,
+    "sha256": "c4c253fd072da7cbef35baf4d1b3c53c851c1b69ce106d8c3f317254d3b15884"
+  },
+  "actual_terminal_copy_receipt": [
+    {
+      "operation_id": "copyonly-140-b-factor-01",
+      "receipt": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-140-b-factor-01.verified.json",
+        "byte_count": 6401,
+        "sha256": "ec78818d6741954fa81099f04b3ed0ad4a77f57272242c2063205aa421d0d140"
+      },
+      "completed_utc": "2026-10-20T11:44:15.965409+00:00"
+    },
+    {
+      "operation_id": "copyonly-140-x-01",
+      "receipt": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-140-x-01.verified.json",
+        "byte_count": 6346,
+        "sha256": "bcb08fa86b189c2dd202165f6c8efc1537ca00b88277334fcee8a34b12563d7a"
+      },
+      "completed_utc": "2026-10-20T11:44:23.060742+00:00"
+    },
+    {
+      "operation_id": "copyonly-140-s-01",
+      "receipt": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-140-s-01.verified.json",
+        "byte_count": 6363,
+        "sha256": "4a5a2ca35a872c5b87676e7dec24a8578c58f0dcd37cb8d3f0dea068911e53da"
+      },
+      "completed_utc": "2026-10-20T11:44:29.712941+00:00"
+    },
+    {
+      "operation_id": "copyonly-140-s-factor-01",
+      "receipt": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-140-s-factor-01.verified.json",
+        "byte_count": 6417,
+        "sha256": "41f8b99cead4aa3b81e58dac0160a795f41f0fd984e5c916645af40d5168ec58"
+      },
+      "completed_utc": "2026-10-20T11:44:36.369058+00:00"
+    },
+    {
+      "operation_id": "copyonly-230-b-factor-01",
+      "receipt": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-230-b-factor-01.verified.json",
+        "byte_count": 6402,
+        "sha256": "c032c71479596d91bcdec3bd3ab3385339afe732b682a5b1fb9713c37e1e682f"
+      },
+      "completed_utc": "2026-10-20T11:46:57.852284+00:00"
+    },
+    {
+      "operation_id": "copyonly-230-x-01",
+      "receipt": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-230-x-01.verified.json",
+        "byte_count": 6336,
+        "sha256": "90aed5809a09c3bed1a1fab48676abe21ebaafb622d3c25aeefa62f053adc4a2"
+      },
+      "completed_utc": "2026-10-20T11:47:03.891731+00:00"
+    },
+    {
+      "operation_id": "copyonly-230-s-01",
+      "receipt": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-230-s-01.verified.json",
+        "byte_count": 6354,
+        "sha256": "b3a7357023515b88c222ebdb055a1aa4d85cbc0590d8b66ab71f1d8b3e0e72b1"
+      },
+      "completed_utc": "2026-10-20T11:47:10.042622+00:00"
+    },
+    {
+      "operation_id": "copyonly-230-s-factor-01",
+      "receipt": {
+        "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive/catalog/copyonly-230-s-factor-01.verified.json",
+        "byte_count": 6408,
+        "sha256": "1979ae9326b2073ba15bedf299f4abf1b32eb473cf842b1d8b697ba33b70ce41"
+      },
+      "completed_utc": "2026-10-20T11:47:16.196420+00:00"
+    }
+  ],
+  "additional_root_ordering": "all four230 copies precede122 launch",
+  "utc": "2026-10-20T11:48:56.342681+00:00",
+  "argv": [
+    "/bin/df",
+    "-Pk",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2"
+  ],
+  "stdout": "Filesystem   1024-blocks      Used Available Capacity  Mounted on\n/dev/disk3s5   482797652 414748312  36119652    92%    /System/Volumes/Data\n",
+  "stderr": "",
+  "exit_code": 0,
+  "available_bytes": 36986523648
+}
