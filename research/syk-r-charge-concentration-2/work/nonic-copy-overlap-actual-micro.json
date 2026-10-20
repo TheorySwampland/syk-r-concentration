@@ -1,0 +1,112 @@
+{
+  "fixture_count": 1,
+  "storage": "float32",
+  "no_factorization_or_rank_called": true,
+  "operator": "FFPACK::MatrixApplyT",
+  "input_rule": "distinct exact float position labels; copy only",
+  "shape": {
+    "active_columns": 8901,
+    "N2": 4450,
+    "R1": 3664,
+    "R2": 722,
+    "R3": 722,
+    "R4": 2878,
+    "width": 1,
+    "lda": 17802
+  },
+  "overlapping_move": {
+    "source_offset": 5172,
+    "destination_offset": 5108,
+    "length": 2878,
+    "left_shift": 64
+  },
+  "mismatch_count": 0,
+  "padding_mismatch_count": 0,
+  "first_mismatch": [],
+  "status": "exact_copy_fixture_completed",
+  "source": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-copy-overlap-actual-micro.cpp",
+    "sha256": "c70ea3e76cbc67e4ad2984868022581c8887991823e42671ed6c25a918f8c931",
+    "bytes": 3630
+  },
+  "binary": {
+    "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-copy-overlap-actual-micro-e7b0ed166ea310c9af5f",
+    "sha256": "ee192b0db544aa610f40db20b352b0d538d8015c6cad368d274c96ad78d6c079",
+    "bytes": 41096
+  },
+  "header": {
+    "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_permutation.inl",
+    "sha256": "22aa80ae3222325bd600f49f4deeef16fc1a4e12c3a3969cc00609a469252759",
+    "bytes": 31594
+  },
+  "build_command": [
+    "clang++",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-copy-overlap-actual-micro.cpp",
+    "-o",
+    "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-copy-overlap-actual-micro-e7b0ed166ea310c9af5f",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-Wno-deprecated-declarations",
+    "-I/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include",
+    "-Xpreprocessor",
+    "-fopenmp",
+    "-I/opt/homebrew/opt/libomp/include",
+    "-L/opt/homebrew/opt/libomp/lib",
+    "-lomp",
+    "-DFFLAS_COMPILED",
+    "-DFFPACK_COMPILED",
+    "-I/opt/homebrew/Cellar/givaro/4.2.2/include",
+    "-I/opt/homebrew/opt/gmp/include",
+    "-Xpreprocessor",
+    "-fopenmp",
+    "-I/opt/homebrew/opt/libomp/include",
+    "-L/opt/homebrew/opt/libomp/lib",
+    "-lomp",
+    "-L/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib",
+    "-lfflas",
+    "-lffpack",
+    "-L/opt/homebrew/Cellar/givaro/4.2.2/lib",
+    "-lgivaro",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "-lgmpxx",
+    "-lgmp",
+    "-framework",
+    "Accelerate"
+  ],
+  "build_key_sha256": "e7b0ed166ea310c9af5f72ad78e92bfaff160311bf102ebe329d546f8b89c63e",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "original_recursive_trace": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-trace-v2.json",
+    "sha256": "eaaa41ee8c4fa5fcbf2dcc9467615e12bcfb78417999d8626d6de79284aa73b2",
+    "bytes": 15584
+  },
+  "parameter_derivation": "R1..R4 inferred from saved decoded pivot quadrant counts under intended recursive assembly; active dimensions and stride taken from exact failing call",
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "4"
+  },
+  "artifact": {
+    "input": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-actual-micro/input.f32",
+      "sha256": "7852fa47af085876e51ea0bf2ae2e8177cce2fc36dcce1955acb242411597541",
+      "bytes": 71208
+    },
+    "expected": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-actual-micro/expected.f32",
+      "sha256": "fc70543ce5d74fd426eb3822828ceb23458b924746e85d7352344b8bb87c6602",
+      "bytes": 71208
+    },
+    "actual": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-copy-overlap-actual-micro/actual.f32",
+      "sha256": "fc70543ce5d74fd426eb3822828ceb23458b924746e85d7352344b8bb87c6602",
+      "bytes": 71208
+    }
+  },
+  "wall_seconds": 0.5592832089751028,
+  "stderr": "",
+  "allocation_function": "FFLAS::fflas_new",
+  "runtime_base_pointer_mod64": null,
+  "runtime_alignment_recorded": false,
+  "interpretation": "This single-row negative observation does not exclude alignment-dependent overlap behavior across rows of the original matrix; no extra shapes, labels, or alignments were scanned."
+}

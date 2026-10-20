@@ -1,0 +1,2333 @@
+{
+  "status": "fixed_child_safe_factor_and_exact_check_prepared",
+  "prime": 251,
+  "rows": 8901,
+  "cols": 8901,
+  "leading_dimension": 17802,
+  "original_input": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-101-cross-block.bin",
+    "sha256": "8b1523a2526853f02175fbca041f19c97f7436fa680913424841554b43ea2ab0",
+    "bytes": 16497120
+  },
+  "active_input": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-trace-v2-call000001-input.f32",
+    "sha256": "386c9e2ef360ccdf1c6707aefea1d6d387a06b24c7498436281078097ed7392b",
+    "bytes": 316911204
+  },
+  "operator_trace": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-trace.json",
+    "sha256": "6dd903a267f6bc3c6a659dedaaecd0005871072b7f7e381b05bff7321e972e1f",
+    "bytes": 26030
+  },
+  "actual_row_micro": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-copy-actual-row-micro.json",
+    "sha256": "4f51e5fe7e9678fa2475545bab5f2fe1973c26be789dfcc827f362611d87ccd6",
+    "bytes": 16767
+  },
+  "code": {
+    "factor": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-safe-st-engine.cpp",
+      "sha256": "403d486f40374d59b37bc1965f1b7ca95743f25a2e07da684bae5ab220ff30cc",
+      "bytes": 20211
+    },
+    "residual": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-safe-st-residual-engine.cpp",
+      "sha256": "1a046677a18d4a3951535406c78408653b336467d62c54a87fd82259a6731380",
+      "bytes": 22768
+    },
+    "local_pluq": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-safe-st.inl",
+      "sha256": "0e9617bc6875a50d4711b235ecda47a8243f72b402640b90a624cead7afb3c31",
+      "bytes": 15095
+    },
+    "wrapper": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-safe-child.py",
+      "sha256": "ff182b3fc43d18328d8374aa1dfa2a93464fe9f753b6b8689dfc6c1790ab3954",
+      "bytes": 11269
+    }
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)\nTarget: arm64-apple-darwin25.5.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "compiler_flags": [
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "-Wno-deprecated-declarations",
+    "-I/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include",
+    "-Xpreprocessor",
+    "-fopenmp",
+    "-I/opt/homebrew/opt/libomp/include",
+    "-L/opt/homebrew/opt/libomp/lib",
+    "-lomp",
+    "-DFFLAS_COMPILED",
+    "-DFFPACK_COMPILED",
+    "-I/opt/homebrew/Cellar/givaro/4.2.2/include",
+    "-I/opt/homebrew/opt/gmp/include",
+    "-Xpreprocessor",
+    "-fopenmp",
+    "-I/opt/homebrew/opt/libomp/include",
+    "-L/opt/homebrew/opt/libomp/lib",
+    "-lomp",
+    "-L/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib",
+    "-lfflas",
+    "-lffpack",
+    "-L/opt/homebrew/Cellar/givaro/4.2.2/lib",
+    "-lgivaro",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "-lgmpxx",
+    "-lgmp",
+    "-framework",
+    "Accelerate"
+  ],
+  "library_provenance": {
+    "fflas-ffpack": {
+      "installation": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2",
+      "header": [
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/checkers/checker_charpoly.inl",
+          "sha256": "42601fb13c4366c10524b64ec50b402346ad3cbf3d1d61fed937596c5e963750",
+          "bytes": 5874
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/checkers/checker_det.inl",
+          "sha256": "7311e13b6d02ffec7652dbce647247d3abbaa3cc67db98b40fd41e1c20e32e35",
+          "bytes": 5776
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/checkers/checker_empty.h",
+          "sha256": "cc9f528551cfc08d26923940f6bd5a5013576b67da7c683c104179114b2e9a35",
+          "bytes": 1512
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/checkers/checker_fgemm.inl",
+          "sha256": "f416cbdf5f9bafb5e3ee3e539e3a0d657ad8fdbe992908b5586b0f1f1fe6b819",
+          "bytes": 4139
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/checkers/checker_ftrsm.inl",
+          "sha256": "0ffe3f82bdb100d8fad326081b4e7d52eb18cd3b3f5778508f8fc772ca100c1a",
+          "bytes": 4471
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/checkers/checker_invert.inl",
+          "sha256": "78ce274046d7bbc687dc6a3910174856e7ddcf7dca4198afcd1e5c542cc1058a",
+          "bytes": 3128
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/checkers/checker_pluq.inl",
+          "sha256": "1972ed9f4409c830897ce54ceeef397287eed9f920f2baa887f6044fd0076f0d",
+          "bytes": 5173
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/checkers/checkers_fflas.h",
+          "sha256": "cd704c3a0b752ad4776730f7839b4dad5783c621104dbb4de7ab23029134fd3f",
+          "bytes": 2433
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/checkers/checkers_fflas.inl",
+          "sha256": "3665686221ae8ef9c48ccc84f047b451209b9576784557d91a79e76f864d5d04",
+          "bytes": 1471
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/checkers/checkers_ffpack.h",
+          "sha256": "8d6dc43baf47761126996bd171531c52623ef659fd3d09b16944556d766f4f89",
+          "bytes": 3101
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/checkers/checkers_ffpack.inl",
+          "sha256": "966c10b0a7fee52ce6639447bbe3d7ee94b3a06bd1f65050cdc84ef57b215445",
+          "bytes": 1724
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/config-blas.h",
+          "sha256": "bdd3415ada626c6cc269bc54e1d060905b947f49574642cf10fae2889de9b957",
+          "bytes": 25131
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/config.h",
+          "sha256": "dbf52aebc9dd4ff6eb8ac136a47f708e002e8bd40123bca76d622c39f8d8de9a",
+          "bytes": 6668
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas.h",
+          "sha256": "c9a53ac6263e5f2b37874fcae1b61bccb64bca042fb5071b327676f4e8b99684",
+          "bytes": 5159
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_bounds.inl",
+          "sha256": "3439d4acebab2213b713f0b0470e54145d6878f2bb8a47eddf72eb26247e54dc",
+          "bytes": 7770
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_enum.h",
+          "sha256": "b26f75a24b8a27753ddf49617aab0faf80c4610dc1afd9d784fd6e915a92bf37",
+          "bytes": 3866
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fadd.h",
+          "sha256": "db485b158a3d46962d32a787c17912aa24ed4ae16ad811fef96c9552a9076d1e",
+          "bytes": 11618
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fadd.inl",
+          "sha256": "e023b3ce7c448b67470e3f613bf11313ddeed4dc67f09a4c66f3d0edb2a2bd97",
+          "bytes": 14594
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fassign.h",
+          "sha256": "71530573a386b46e3acb22d652772156e659e73296024d6b2202c30b5b28a1ae",
+          "bytes": 1302
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fassign.inl",
+          "sha256": "aad1861cb6359c4257e76e129b54be2ef3f1b0bb79e2f17da4828cd81156229c",
+          "bytes": 5601
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_faxpy.inl",
+          "sha256": "ad0d3916122c4dc69595098a76230b4ef679832d08e4743d003d22bf607c1301",
+          "bytes": 10538
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fdot.inl",
+          "sha256": "0249878d2b25b941fdc1f83d9ddbeafb3c10332a80d95acad9a7c3ed84199d94",
+          "bytes": 6146
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fgemm/fgemm_classical.inl",
+          "sha256": "1bd799c36c8c4ca114c724d8a78a68a496bfedd4e6fa3d06ea97568b4556aafd",
+          "bytes": 14580
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fgemm/fgemm_classical_mp.inl",
+          "sha256": "c294f730d2adfd5135c789fe362bd0632e578aa9b07b34252d3498a18bd5f3cc",
+          "bytes": 31552
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fgemm/fgemm_winograd.inl",
+          "sha256": "b57df2b8e8af43e0945c06413b9e4f4351b7a75160130b484501b68f8b4a1bbe",
+          "bytes": 20973
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fgemm/schedule_bini.inl",
+          "sha256": "46648ff5b52c3ca315c849fbc2886deef5e70884808bf601389f51b63ce7a7aa",
+          "bytes": 3434
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fgemm/schedule_winograd.inl",
+          "sha256": "d032e717f1e0e20f40a6bc8c80c7b387035eed1e78e3efc839abec82ae94396c",
+          "bytes": 25156
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fgemm/schedule_winograd_acc.inl",
+          "sha256": "f15e5cb5bdb22f711667392301fb150bca2b8825d186e8f49931eee541cda61b",
+          "bytes": 23420
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fgemm/schedule_winograd_acc_ip.inl",
+          "sha256": "d661487ba919c4824ab363cb6d385ffbcee190b1bc60375db75296d76d5520f9",
+          "bytes": 15970
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fgemm/schedule_winograd_ip.inl",
+          "sha256": "475008255b7b57521e6d55e1471432e9d83cd9723e3eadc648bfc68d6063763c",
+          "bytes": 13929
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fgemm.inl",
+          "sha256": "e5dda9353776f6d58e57c949dd62bc944c13f84605d9661dc9b5f10dc0dbbf63",
+          "bytes": 23127
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fgemv.inl",
+          "sha256": "2e7656b9e0405afacbc7d90089c7706d402d075fda66d4aa9765ceeadb7e4072",
+          "bytes": 19933
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fgemv_mp.inl",
+          "sha256": "6d15f54a9c9e9ee52ad71404c45624e07c9aab65db60417b59e0de4078f82d03",
+          "bytes": 7102
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fger.inl",
+          "sha256": "0325ebcf01931a2807a3ce0940bbd037acccb2b064b2edba8bd6a9a5da511253",
+          "bytes": 13894
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fger_mp.inl",
+          "sha256": "87397aa1fd3676a91483560ac8a48e5aff0fb931e11febf75831f54f4d303103",
+          "bytes": 3839
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_freduce.h",
+          "sha256": "78d855601dae575e0c2bca69741eb08912b6d7fd9624f2a2dd4a36c6f0a8ca0e",
+          "bytes": 7500
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_freduce.inl",
+          "sha256": "6fad8df6ed33741d3a6735a7a14eb6e6e4b3ce59b2ea3a6125b9d90d900985c1",
+          "bytes": 19716
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_freduce_mp.inl",
+          "sha256": "0da1ef020a8c8418ece712a6a4819649c3817e3986b2e622c00540d573881da3",
+          "bytes": 2310
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_freivalds.inl",
+          "sha256": "ca19e9569cbf8b2c62af17a8a71bd058299a5cae52b16b4640e6bde3d1ad4d4d",
+          "bytes": 4938
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fscal.h",
+          "sha256": "657a708bb9b7374b810fe8942dc7d0fcf1837560aef922cfcf6e0de31fc3b2a7",
+          "bytes": 1305
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fscal.inl",
+          "sha256": "658176c7049f7b8f1b81eb428c6d0ded89975b380e8ffdbab13c425ceb82fa8c",
+          "bytes": 15167
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fscal_mp.inl",
+          "sha256": "14ceb664c5daaf3b129ae1081f40286e098bd88913bfa4bf11a76c0532c5727c",
+          "bytes": 5192
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fsyr2k.inl",
+          "sha256": "b598ae3372ea912def7e0f0f28a957ffe70195e331bad2068f4f3846af96ea7f",
+          "bytes": 3932
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fsyrk.inl",
+          "sha256": "dee98a024d2fdcd7c538900f1a2d0e6edc9772aaf1b12385d6b9e872a866340d",
+          "bytes": 32745
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_fsyrk_strassen.inl",
+          "sha256": "3e39264f3c60d6f10a090ef291d95a44370cfa03ace4d617cdf862d8fe225ffa",
+          "bytes": 31280
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_ftrmm.inl",
+          "sha256": "5ab8ccfd10b486f72934f3bab5dff75ea3364ad4bd809e7ca9726faa1155006d",
+          "bytes": 21634
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_ftrmm_src.inl",
+          "sha256": "7a189929055bbbcb21bdefcfce621a61a9fd70c51e72be25733318dd069086f8",
+          "bytes": 14763
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_ftrsm.inl",
+          "sha256": "5921799b70ab99b2506cea0f01736e5ca6c934d179d34f98178fec0a2f8f8335",
+          "bytes": 20364
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_ftrsm_mp.inl",
+          "sha256": "5511fcb531d6d138aac30964875a53abe7269bfc498630fe814428ac287198f7",
+          "bytes": 9976
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_ftrsm_src.inl",
+          "sha256": "b4143493e2c416b06a0e91b27d51b4a2fee8dca5ca45ccec7f0afc78bbf92c25",
+          "bytes": 16811
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_ftrsv.inl",
+          "sha256": "9c9e2a5d2c7514d1ddcab7d65b48ec66b9adb4ce329e4ccf182c0a9de140f696",
+          "bytes": 3487
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_helpers.inl",
+          "sha256": "655a7690d8648c3f21afc5ba52a5802a03f3886f941e1baae6a058d039b07652",
+          "bytes": 17935
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_igemm/igemm.h",
+          "sha256": "ee57fbf02ec5636c3c80a0e5ea09de87b39331ed94b633dd0801b0ed8ae49a95",
+          "bytes": 3267
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_igemm/igemm.inl",
+          "sha256": "d3aff1a60633c0ddd78ed81c308e793b8ec5b277ffc539566a485498532e9757",
+          "bytes": 7150
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_igemm/igemm_kernels.h",
+          "sha256": "d814ce35f6d13e240acfa6178aa0588a3da182da76a6ac8dc6a02e6d7746dc7f",
+          "bytes": 3676
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_igemm/igemm_kernels.inl",
+          "sha256": "f095f067b6bda2de99fe56b42c68cebef91b0534ef60f8d3ed098e7acc90a2ab",
+          "bytes": 22672
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_igemm/igemm_tools.h",
+          "sha256": "2c98b79a37efedd5988bb0806576ce9f77b7f4b4969079d4b5186cb5c6a2a281",
+          "bytes": 2013
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_igemm/igemm_tools.inl",
+          "sha256": "cfa39cd253788f3e93054a1d31b67cf3cab87c8c900cce5a16d51f51afefe48b",
+          "bytes": 5052
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_level1.inl",
+          "sha256": "059fc8a98c85fb0e67fcbeb9c969e38abbdc4088255fc0ffd4b2501e016055f3",
+          "bytes": 14868
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_level2.inl",
+          "sha256": "2ef278461b5b16b2e1f9156ad05514809b1ff75008daf3220ccf8a06dfd3d91b",
+          "bytes": 21567
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_level3.inl",
+          "sha256": "2c5e05ab8c5db8c62afbc847b5f90b24fbd6c82cac7b4247c195a03a7d7f21c8",
+          "bytes": 28689
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_pfgemm.inl",
+          "sha256": "16b09feff1157314807a76e13618326254650c6e879bf776b609628180f4f27c",
+          "bytes": 3726
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_pftrsm.inl",
+          "sha256": "8404e91ee76f0d280ef77a79c2339c143f2523cd5c0bf16a5f6093a28f1f220a",
+          "bytes": 6880
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd128.inl",
+          "sha256": "c739e074164c8894cd0133cb32224de4a6c01c149b985387b7174c9927560711",
+          "bytes": 3892
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd128_double.inl",
+          "sha256": "6c3a29c172ac5476e7f92f2befd70615746e46f8b78fa13291b01f5cfd6c31a2",
+          "bytes": 19160
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd128_float.inl",
+          "sha256": "4621e6e55e298aa99557d3b58248a05c39ba5eea39c0ee9b6d3b74c887cc27b9",
+          "bytes": 21903
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd128_int16.inl",
+          "sha256": "3931bc564cf09db2e99fa3fd33df83025aecdc01ae940ff540c1f3fff16e26bd",
+          "bytes": 29934
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd128_int32.inl",
+          "sha256": "521cfa188f4aee8a19292b5e0ebf084f2a950c415b435f7eb23338dc0276e211",
+          "bytes": 31150
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd128_int64.inl",
+          "sha256": "75d3d25d7d312938bc7a75067b97660698b2def236ecdaa0d3689c9cd0d626c3",
+          "bytes": 32320
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd256.inl",
+          "sha256": "2ac9b8c2b164fb980b8e375f332dd149b9301c609814fa57f256e4003dab54a2",
+          "bytes": 5379
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd256_double.inl",
+          "sha256": "35c913cb9d5885eac9c4caa4203d136058bfc693d64fef567275fa02f8bdd2f7",
+          "bytes": 24699
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd256_float.inl",
+          "sha256": "4f369d1523bab8b59cd4689ba2296763aea87e49f596eb0574b2bd8872e2903a",
+          "bytes": 30303
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd256_int16.inl",
+          "sha256": "a2c6214bc1f17be73b974caa426e5d00cda1b23b6e8005a250f92813bb8e19e8",
+          "bytes": 39775
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd256_int32.inl",
+          "sha256": "96ca476eabb82454a99b36e0257cafeb0e58c77b4a9c36873a25aa3120e84003",
+          "bytes": 36594
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd256_int64.inl",
+          "sha256": "2df9b4f0a5cbf26c1b3a6e00e8d51aa9014d05e2a1463d57efc0fd74b920fc19",
+          "bytes": 34381
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd512.inl",
+          "sha256": "fa434e4cebea20425bbc4dc9de535bf30cb6249b683f8de31a4ea6287c800d4a",
+          "bytes": 3018
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd512_double.inl",
+          "sha256": "2cc0bff174104a8c06c9439d5936cf7fd9a90262e3013d1ad7284883008b5ff1",
+          "bytes": 28729
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd512_float.inl",
+          "sha256": "1a5e647830bb54e7a387d6999efca39cc9e9b703c147de711eb4eb3de535fd36",
+          "bytes": 36768
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd512_int32.inl",
+          "sha256": "7af74203363d5edee7b86dc77b1d9d5d886278d227faa596aeda84da55f24d41",
+          "bytes": 39771
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd512_int64.inl",
+          "sha256": "fd3ad46106a290b0a09cc819fd5a75e05bf61e3dfd1975348b307306a2cca75c",
+          "bytes": 38339
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd/simd_modular.inl",
+          "sha256": "a6bf31ef945de49f2e3d12ebf8000fd6c9cf4e7826cc882e82c770b4e0f61559",
+          "bytes": 6450
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_simd.h",
+          "sha256": "ba946bede421f13bb02ab817efaa79b6ed66607bc32145f820867e213bc6a685",
+          "bytes": 14689
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/coo/coo_spmm.inl",
+          "sha256": "bfb7d6ff5b94204563242adff1ce2760dc5b827d533c323d7e466babb4681eb8",
+          "bytes": 17981
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/coo/coo_spmv.inl",
+          "sha256": "b8724137807c53e4bb20440de699b5d8cbc85b869c00c5aa89056e12dc30ccea",
+          "bytes": 11045
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/coo/coo_utils.inl",
+          "sha256": "061b3eccb5108c832251c25f67174d5684b83c530da44bf590e2813bee8f820c",
+          "bytes": 3629
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/coo.h",
+          "sha256": "da654c2d6e0d4348bd3b314f058ba520c53ff5c97a6a94cd4906833d9a9bd742",
+          "bytes": 2942
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/csr/csr_pspmm.inl",
+          "sha256": "f6f8094922da0866ff9ec9b2d1255855829afa802091dd9511f9c754b9fe9767",
+          "bytes": 48444
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/csr/csr_pspmv.inl",
+          "sha256": "e40810e115e590b3afbfc00a1021f12c104e323f076dc60a7232d906bedc7d71",
+          "bytes": 22049
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/csr/csr_spmm.inl",
+          "sha256": "95c8f835d165dc4338d33aab7bd5a11ad30d0f1ea60db0c5d8a6b934860c89d9",
+          "bytes": 32945
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/csr/csr_spmv.inl",
+          "sha256": "409e8c0a262f0a1d2b39a158b04f9679d7a6dda9a838e42b8c3af0ee655a4d30",
+          "bytes": 15947
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/csr/csr_utils.inl",
+          "sha256": "e142259f96c7eeeb518c48bb20a017de27eeae4673773395fca3139b648d4fec",
+          "bytes": 9151
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/csr.h",
+          "sha256": "08431ec5e2fac35a588b3d68d861f8584e4a769c3462733461a0add02f12ef49",
+          "bytes": 3289
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/csr_hyb/csr_hyb_pspmm.inl",
+          "sha256": "f1cdd2afa23ca72db7832047d613e0ed815d5baa3935ff98b87291f5fc361006",
+          "bytes": 43965
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/csr_hyb/csr_hyb_pspmv.inl",
+          "sha256": "529d9f5494010862916689b81af771ce197186aa6c23e0d7a391a3b0a862257c",
+          "bytes": 10240
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/csr_hyb/csr_hyb_spmm.inl",
+          "sha256": "daa6539b681736128aa291eb8a6defb0ff928967cc790b1175145ec4fd21e147",
+          "bytes": 17481
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/csr_hyb/csr_hyb_spmv.inl",
+          "sha256": "8be9e8debe77f81a921ddd9a68897770ad4ac47b3b26923d7c12ac5d7dcfa040",
+          "bytes": 5663
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/csr_hyb/csr_hyb_utils.inl",
+          "sha256": "a02e3677a189bb609a9b501670e3bd2905552ad9e56efc53361147839df774f4",
+          "bytes": 7382
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/csr_hyb.h",
+          "sha256": "021b9cbc60517697f88707d91fa5b6aa7f6604d0347b04937f1606fc8812ea81",
+          "bytes": 2651
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/ell/ell_pspmm.inl",
+          "sha256": "ca0824f8abb810b1dca0f2b1602202551542df5221be4111ca6338a5eff3d82b",
+          "bytes": 41357
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/ell/ell_pspmv.inl",
+          "sha256": "d10c587faae0c70a0d7ced37f5773495f837a84f6b65aaa9b42ba74bf5d86aec",
+          "bytes": 19624
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/ell/ell_spmm.inl",
+          "sha256": "7b663da2a2f0ea632fec5895f5a521a3db08158c44e750a6894069b875a904ea",
+          "bytes": 32136
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/ell/ell_spmv.inl",
+          "sha256": "26e1ed8aa033894d19ec8dd44197d90766ad90cfc7628107de52e4bc31ddb2f8",
+          "bytes": 11540
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/ell/ell_utils.inl",
+          "sha256": "752b79c6a14c41d1737e6d0b5958676681b4fd9ac9b0e8401b327b798369ec96",
+          "bytes": 4192
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/ell.h",
+          "sha256": "9f49d43bccd7fb5fd8e3f03cdecbe68ed74f55c32ddf2ccc50751aab9632e28c",
+          "bytes": 3238
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/ell_simd/ell_simd_pspmv.inl",
+          "sha256": "c1263cd8b1c2e40e80a4adcffdd28b751de4e929a2f61f06f7d2fab0cb8db55e",
+          "bytes": 33775
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/ell_simd/ell_simd_spmv.inl",
+          "sha256": "a4c0eb72fb8a9afc87ee15f206e3d628473c7213a35e3deb5921561eb85c6713",
+          "bytes": 18347
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/ell_simd/ell_simd_utils.inl",
+          "sha256": "1047554ea753374f4752cac3d4ddf9a8bb05e7684aaa79744ea22a8fd14abbde",
+          "bytes": 6245
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/ell_simd.h",
+          "sha256": "842265b999ecb33414b9a9eaba34beb71aab12fb76c848e8265fc86ca2b6bd32",
+          "bytes": 3252
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/hyb_zo/hyb_zo_pspmm.inl",
+          "sha256": "59c7f609dfe53542aac95bc0dbefcfcf383ecf96cd7d7518d9a3c21d9ff24d2b",
+          "bytes": 7836
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/hyb_zo/hyb_zo_pspmv.inl",
+          "sha256": "a9e0d40c9addf0a8d81aabb4908115b60e7abf7e3025bd11bc2b3b4922a0ee4d",
+          "bytes": 3317
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/hyb_zo/hyb_zo_spmm.inl",
+          "sha256": "d049a0d3513edfc079680b69d71f6f7c60fa253ca8acff2ac2de7a6bdb704cbd",
+          "bytes": 7781
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/hyb_zo/hyb_zo_spmv.inl",
+          "sha256": "b89789aab80564d04c12e4723d57c2266aa5d7d41a2365e05cb32d22ad100c8b",
+          "bytes": 3299
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/hyb_zo/hyb_zo_utils.inl",
+          "sha256": "d6dd3d13f54335a5efd8985507bf1810075381eb1cd8a6f43119dd44cb365942",
+          "bytes": 4781
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/hyb_zo.h",
+          "sha256": "648ffd8464ad7b86b4b816994078e6245c781368a12a4f00f01174dcf23ad721",
+          "bytes": 2282
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/read_sparse.h",
+          "sha256": "2116d8fedbb88a424b662fc7ef72be53463884e35a03c2e3eb97632e2c02a0c8",
+          "bytes": 16887
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/sell/sell_pspmv.inl",
+          "sha256": "4a5d13c49f70b64e556c98d436de01d0e62f2f1fc753c2b1f02b53c4d86ca651",
+          "bytes": 36099
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/sell/sell_spmv.inl",
+          "sha256": "419adf13c3a4d0220a50aec658c7a47d68d404eae83666249e268243aaf5db99",
+          "bytes": 19984
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/sell/sell_utils.inl",
+          "sha256": "4fd0907c3a9b8bca30023ab059a22dc35d03eb2cb977abe7d2a3a7e8dce81e5f",
+          "bytes": 9761
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/sell.h",
+          "sha256": "41305cded6fd140d61815a93b24ddd17cde7eebd1981749292807691f8184a38",
+          "bytes": 2469
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/sparse_matrix_traits.h",
+          "sha256": "19233932d325604e52a928b0aa229363c87544a634f40244f8070bf319862792",
+          "bytes": 12720
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse/utils.h",
+          "sha256": "2e02a5b9bddfd2f02544ec12fdf7b1ad745a6664752cb4087ca0509098fdb7da",
+          "bytes": 4886
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse.h",
+          "sha256": "55b0b777c8312dd0f2301b96184806df3d74e448d87a356e7d9ee290bf4a75ac",
+          "bytes": 22235
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_sparse.inl",
+          "sha256": "2817fbc2bd300d2e0c4b0572e3dd187c8ee56a09aa5d4bcaa8b5a4da4cdc98fa",
+          "bytes": 49759
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas/fflas_transpose.h",
+          "sha256": "9a1e1e41e482cfc908d0df78d2b41f23571968d64db54dea06b371e51e2e0d75",
+          "bytes": 14985
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas-ffpack-config.h",
+          "sha256": "47081c0e6b311ca5ea29fe108892f33827ecf125d3e19be98c8031f840737f6c",
+          "bytes": 5047
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas-ffpack-default-thresholds.h",
+          "sha256": "2be0b9d2bcd25adf9207b4f60965fef108ea266ee06cebe0292ff95a3d63b41b",
+          "bytes": 1321
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas-ffpack-thresholds.h",
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "bytes": 1
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/fflas-ffpack.h",
+          "sha256": "0f26b4fea17ccb31e2fc7fc2dd73668065154272ad251472a0354730d6609f68",
+          "bytes": 1418
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack.h",
+          "sha256": "bb11fe029b65bd698842229ef6a01d7c32e563d7812293eba2a5923795b043af",
+          "bytes": 90766
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack.inl",
+          "sha256": "6ccbf231bd0733cf3622453f0a7185e367cb24f716b75534c2a7b89c1cf17164",
+          "bytes": 16231
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_bruhatgen.inl",
+          "sha256": "d820d940797794da04ffd12cee2b328d7f79e3f4bd8e098a4c0055456c11b883",
+          "bytes": 35185
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_charpoly.inl",
+          "sha256": "a68b8c9fea0c3887b40d43e5c09e8d4dab1dca25a2578af2e957bbbfd2e12156",
+          "bytes": 16243
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_charpoly_danilevski.inl",
+          "sha256": "3f447d6405117f202f08375215ffc2693e6d9a046fdea638d72e87dd3d9714b1",
+          "bytes": 3827
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_charpoly_kgfast.inl",
+          "sha256": "8029078e57ca51b7893dac399aa1351faa6836fed908b164825cb73136386776",
+          "bytes": 8711
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_charpoly_kgfastgeneralized.inl",
+          "sha256": "31613afe420a05c18dc4dbbef62dcf8411f650dc10967f14a4942e30fc4046b6",
+          "bytes": 27286
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_charpoly_kglu.inl",
+          "sha256": "895af9837d72d06fe38ba043e93254b5a62d9e1003af171084241bed101cf754",
+          "bytes": 10900
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_charpoly_mp.inl",
+          "sha256": "ddf5608259c23fe084d37cf20ec36eb1f17bf38caa43bd9a3acda1d67a201158",
+          "bytes": 4350
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_det_mp.inl",
+          "sha256": "ddc9a7a1a64aaeb8530402baa193d3561472f55b9453404b359f0ba9dc179c79",
+          "bytes": 3196
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_echelonforms.inl",
+          "sha256": "7e5c027a8226cc899d7372abe889fa26a693554fe314883e4770a948283b9259",
+          "bytes": 34232
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_fgesv.inl",
+          "sha256": "032591281b24d6c01576d2eeed81c6f31513a6ade2af92fc5b26fbdf2d2e7a27",
+          "bytes": 2776
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_fgetrs.inl",
+          "sha256": "a505954f6226183cb57c4041bb1eb2c7bba5ea1cc0651cd5e77b8dc0d83895f0",
+          "bytes": 9214
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_frobenius.inl",
+          "sha256": "cf47c02897e5a3a82e9ee626be73d9e9fefb3b668b9c55f9d4731dac75dcb2ce",
+          "bytes": 26927
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_fsytrf.inl",
+          "sha256": "f683ecc8745eef71d35b2de72adcb01b0391f3f4da7d2d0338661b3c71cfdf6c",
+          "bytes": 34323
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_ftrssyr2k.inl",
+          "sha256": "93dbf63f0462a3df82fcd82ad8e1f04515a26366ff2c3d6e0d2074fdcf733f66",
+          "bytes": 4002
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_ftrstr.inl",
+          "sha256": "4d5f3efad45d7b16e679f039ba083b5b2044508cc01ca27cedd44fd43d74a114",
+          "bytes": 4009
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_ftrtr.inl",
+          "sha256": "b47c23dd7cb6e00694dcbf3d065c6a8b041c3d8b2a1fa860223fe962ce9355c6",
+          "bytes": 7053
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_invert.inl",
+          "sha256": "bbfc01d0f4a854d6a163a0fe92dbe14bd245fb61570f1f8b1662adbc619728e3",
+          "bytes": 4476
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_krylovelim.inl",
+          "sha256": "0f4f232b91e6e286a0d72f999952d5ea027f6ad30f1745aab04976e28fe02099",
+          "bytes": 7759
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_ludivine.inl",
+          "sha256": "2dc05b89c6d3eee95c77661f0fa32be2ce328d7bf588d82887202429085044b4",
+          "bytes": 29678
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_ludivine_mp.inl",
+          "sha256": "f743b21e37e2a2d997a0aa9eb5415f19f5602dc826fc829277029148387a5d94",
+          "bytes": 4530
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_minpoly.inl",
+          "sha256": "f0637381cb86e3248cb0fc468a2f5896842820e31546243aabd4952ce47fd6c8",
+          "bytes": 6788
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_permutation.inl",
+          "sha256": "22aa80ae3222325bd600f49f4deeef16fc1a4e12c3a3969cc00609a469252759",
+          "bytes": 31594
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_pluq.inl",
+          "sha256": "c41eac9950277fdb23323fa6a7b9f30687869f14d51d149b29228bda5a401d62",
+          "bytes": 26664
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_pluq_mp.inl",
+          "sha256": "299574cd170785348195716792b4eeb7fca2861b35105f08ec5892c48d2d3aae",
+          "bytes": 4415
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_ppluq.inl",
+          "sha256": "65c26f8fe4de4f895a74fc340780458889932b1940aead46dacd7278d5dce68e",
+          "bytes": 20582
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/ffpack/ffpack_rankprofiles.inl",
+          "sha256": "741d0a48121107eddb3230aa5ff93db09f0966063b08cf77e2132f65e44c29c4",
+          "bytes": 12386
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/field/field-traits.h",
+          "sha256": "d8f96e6f6607451b9b81363f8c3a4bc074d2f82ffcede672a0cb7d72caa33406",
+          "bytes": 15509
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/field/rns-double-elt.h",
+          "sha256": "bce02d907aeabef57c297ab6817e80340113eda9e21ecb8d8166167e548b38e1",
+          "bytes": 7279
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/field/rns-double-recint.inl",
+          "sha256": "953833b544a2546928e76d11eebcfd197199fe6980e186c2ee913ad6e3676511",
+          "bytes": 16708
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/field/rns-double.h",
+          "sha256": "14964dbb11307a26a5aa0907cb009d2b6ab9b158cfa1976b625110030a702c24",
+          "bytes": 19388
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/field/rns-double.inl",
+          "sha256": "6ccc1e950d2c76bbfc0b99706044edfde632a638909cfea62d7f12a1f5e04c78",
+          "bytes": 28259
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/field/rns-integer-mod.h",
+          "sha256": "9f98e92638baff6d2177485da9a0116fa20f6a4ccec5cadd6a2e18f450b7ec16",
+          "bytes": 36142
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/field/rns-integer.h",
+          "sha256": "f337ea3aa1f97c967a47ed09da9032c8ab4fb7dc9c6fc59e34b011e71b79a25e",
+          "bytes": 6381
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/field/rns.h",
+          "sha256": "5ca4db89772cad682cbebf83d3a5d5c6a167a5157d21fa11113b8b18552df377",
+          "bytes": 1427
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/field/rns.inl",
+          "sha256": "693cd1bddf95d5e20b78f2d714ed5eed1773323dcb43da133f6c6a1f3a1588c9",
+          "bytes": 1286
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/interfaces/libs/fflas_L1_inst.h",
+          "sha256": "ba6becbad3a6110dbec5067304f94ed384646737810ef63ebd76ebdadadd095c",
+          "bytes": 2011
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/interfaces/libs/fflas_L1_inst_implem.inl",
+          "sha256": "17c6d536ac4621944da7ddd03b885c4ee3efeabebdbda5cc2615c97fc926d41a",
+          "bytes": 11278
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/interfaces/libs/fflas_L2_inst.h",
+          "sha256": "f140331de5ccbe4c3182f5a0b65d380a5e3824ca53993d58498e32666b2c0cec",
+          "bytes": 2011
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/interfaces/libs/fflas_L2_inst_implem.inl",
+          "sha256": "16686372697696cd4eaffeb1cda489d71c2d9946b9469cc52c67f3a5d6b3902e",
+          "bytes": 15093
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/interfaces/libs/fflas_L3_inst.h",
+          "sha256": "a7f7e1b6307d6fef8530a073097e0161700dfdec5b3c89263bb8b5278977248e",
+          "bytes": 2011
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/interfaces/libs/fflas_L3_inst_implem.inl",
+          "sha256": "cad65cf4d7a352a4c68aea812e2fe4720c639f1cd0472aa80ad3ec12e4c28043",
+          "bytes": 8142
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/interfaces/libs/fflas_c.h",
+          "sha256": "90da80fbe6103f6344a67bd2eb62501c2446005f3e013ecc34b549e31056ad4d",
+          "bytes": 16213
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/interfaces/libs/ffpack_c.h",
+          "sha256": "21f5fcfc05cca9331cb07855ad83cdd93ee5a109508a616c7772d95796ce4440",
+          "bytes": 28184
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/interfaces/libs/ffpack_inst.h",
+          "sha256": "f6c258db72ebc96102bbba78f75edee63e2cac44f65fe654a10247459d3a4292",
+          "bytes": 2105
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/interfaces/libs/ffpack_inst_implem.inl",
+          "sha256": "4e77b96828729175a7f52005aab90d8f775ae5db7087bed7cfb1efe89da4e8ae",
+          "bytes": 20653
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/paladin/blockcuts.inl",
+          "sha256": "580c8edb0a24b7382f750bcfad8ccc57b0d5ecd45b4baea33a54e7d09a41960e",
+          "bytes": 20157
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/paladin/fflas_plevel1.h",
+          "sha256": "8bc656dae9b81ef18266ae2c6424070411f6cc8a4657ab68aa810b5a872af3ad",
+          "bytes": 6065
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/paladin/kaapi_routines.inl",
+          "sha256": "8c881cc773b1762d157ddd8834763fdbb252ff9211e16c53c660720ca6b98022",
+          "bytes": 6867
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/paladin/parallel.h",
+          "sha256": "830a2e97f80f8f5105ecb4847e2a2031832004f66280e80f4ab8606961a07a59",
+          "bytes": 23350
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/paladin/pfgemm_variants.inl",
+          "sha256": "2b821401d0ea20459e356cef4e17f4c5e4fae952cab4ad7df01141177caa97d1",
+          "bytes": 25485
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/paladin/pfgemv.inl",
+          "sha256": "7ca07c091b6313ac2b72c3c9ab64ddbcf33a892eac44a6acb6023e2b09a86ab6",
+          "bytes": 5224
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/Matio.h",
+          "sha256": "faa441d5e77ac8556862a7d2b6e633a3aee2710ae9b91a2375aafebdca09c2c5",
+          "bytes": 4391
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/align-allocator.h",
+          "sha256": "c81aabffaa0dc047e5874321cf3fd4c351ff40a75c8f8b697b7f661b0139f5f7",
+          "bytes": 7104
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/args-parser.h",
+          "sha256": "f511f007eb28e5c03256d31458a4affc7359a5ccdacfafd70beb1be9ea435d17",
+          "bytes": 13638
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/bit_manipulation.h",
+          "sha256": "de01bcacbb1716e2b9b5a2558913777d4f59aaa0df23b6e645cc85f9e9ec40d2",
+          "bytes": 5510
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/cast.h",
+          "sha256": "ccc76fb747d0a9f9a9d6a45693b5a9b3add9841200500665821c11656daf50e1",
+          "bytes": 1370
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/debug.h",
+          "sha256": "c1a1ae809ba297bf03127e099213cbbb1bf4ab1641bd0210e1cfb0fbca545dd9",
+          "bytes": 5769
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/fflas_intrinsic.h",
+          "sha256": "1044848fef450320bc64eddffe38c22e114220d83446240a3cc47820e6d5728f",
+          "bytes": 2230
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/fflas_io.h",
+          "sha256": "d5b8c91501a3e3f9b0007ac591ab27e72df99ec3e158a6c299303108763c09c9",
+          "bytes": 12343
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/fflas_memory.h",
+          "sha256": "665eae846c828606e26130923763f582865712d416d57cb7ea9560838c1cb744",
+          "bytes": 17710
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/fflas_randommatrix.h",
+          "sha256": "73f804dca3ea7474282a8ac0e55c82380dabc288c870bd238ec9f10a2945bc44",
+          "bytes": 34131
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/flimits.h",
+          "sha256": "85354a14bb98b73bce509dda14d76153ce9d72ebf1fcf1911b28d0e90e29c30e",
+          "bytes": 7568
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/test-utils.h",
+          "sha256": "886aa294cddf28951a49a377802c412e06bbb757f962fc48660446b205f3e20c",
+          "bytes": 3719
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include/fflas-ffpack/utils/timer.h",
+          "sha256": "ff8c4e5fb963390e4366613d6003ae62e4dd08c31ed81e374f2711a1ca54a13a",
+          "bytes": 2196
+        }
+      ],
+      "library": [
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libfflas.1.dylib",
+          "sha256": "655f41aad53ca2468c8346d9928f564212af7f76cb7cea124dc0f047215da64c",
+          "bytes": 668112
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libfflas.1.dylib",
+          "sha256": "655f41aad53ca2468c8346d9928f564212af7f76cb7cea124dc0f047215da64c",
+          "bytes": 668112
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libfflas_c.1.dylib",
+          "sha256": "5cfbd9b8cccaa6be7af303172c2cc627fc1a5cff08c744eb9b3578ef874959c0",
+          "bytes": 73936
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libfflas_c.1.dylib",
+          "sha256": "5cfbd9b8cccaa6be7af303172c2cc627fc1a5cff08c744eb9b3578ef874959c0",
+          "bytes": 73936
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libffpack.1.dylib",
+          "sha256": "d782de1e104817eba7d890392f2d8794a6eb7b71a1f80e6f64bba5d01828d4e4",
+          "bytes": 997088
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libffpack.1.dylib",
+          "sha256": "d782de1e104817eba7d890392f2d8794a6eb7b71a1f80e6f64bba5d01828d4e4",
+          "bytes": 997088
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libffpack_c.1.dylib",
+          "sha256": "3c1be90b88dc5ef4dca2cb947cb25959136403f6e06a363e8f1e6be1d7495a5a",
+          "bytes": 722528
+        },
+        {
+          "path": "/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib/libffpack_c.1.dylib",
+          "sha256": "3c1be90b88dc5ef4dca2cb947cb25959136403f6e06a363e8f1e6be1d7495a5a",
+          "bytes": 722528
+        }
+      ]
+    },
+    "givaro": {
+      "installation": "/opt/homebrew/Cellar/givaro/4.2.2",
+      "header": [
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/StaticElement.h",
+          "sha256": "5c948634b9f7f2bfbf63c50305b76b43b06ed0ae739e462f773034062427ffa1",
+          "bytes": 6222
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/chineseremainder.h",
+          "sha256": "7ab0baca595433f3b04da74e04ff4542c22ab6d0f5bf1c791b7cf75fd0b7aa03",
+          "bytes": 2994
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/extension.h",
+          "sha256": "658cafd8b1debaa775f92265ab1bdbda1ec6d346ddc9cd518198e260135e017f",
+          "bytes": 18957
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/gf2.h",
+          "sha256": "4de0986ed3648555767567ead5db4a41d24694e9456041e4728faff86354f78f",
+          "bytes": 16891
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/gf2.inl",
+          "sha256": "8a6f264127b3b95e8acae0e4527ab3cc125337dceee260387db2ad21fd12fafd",
+          "bytes": 6358
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/gfq.h",
+          "sha256": "f1552f83e28958819dd6b1d209a091a8fb2c01f41a8a3cab7474b299c00d86a6",
+          "bytes": 13001
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/gfq.inl",
+          "sha256": "e31c59b5c8807bdcdb8d3a43249b8a7f495740ec3f4104c6329ad748506cf182",
+          "bytes": 39102
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/gfqext.h",
+          "sha256": "7217a882b82e131ba5aa98c9a38099c834558137df77a7d08d7708c5daf2568f",
+          "bytes": 9344
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/gfqkronecker.h",
+          "sha256": "27278964dadf88b4c84b246256e40e0dad814c383c9507f072b75d7951c37f21",
+          "bytes": 6205
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givarithmetics.h",
+          "sha256": "8c297fdf5613cb70ae1e79dd2c72f1f794a7be4649d1620ebf68cb452127a23c",
+          "bytes": 4636
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givaromm.h",
+          "sha256": "f61e7824dc9f63be906f2b7f617bbc366503ce6ad7c790a64fe014d06f2b026c",
+          "bytes": 13833
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givarray0.h",
+          "sha256": "01b0f756a3c01d4f8a95cc40dd4476c87ac8bae47aac29ede2ea79deda6e1cde",
+          "bytes": 4863
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givarray0.inl",
+          "sha256": "40079208ab0f38bad036aba2d928c4beb383817d7430baac19b8b72e7d645849",
+          "bytes": 8822
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givarrayallocator.h",
+          "sha256": "af5e1f412c573d719607475d9797c1f332ff2e9ff874dcd3b69ecce6a5f509d0",
+          "bytes": 1334
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givarrayfixed.h",
+          "sha256": "834b8aeddb33baca7a54884f2a54121b74b45b99391206a3f788fab04fd1140b",
+          "bytes": 4831
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givbasictype.h",
+          "sha256": "b771c20bdec969ae739ef7ef76226d6fdf9495a5d04b5a7c8cc181b07e0324bf",
+          "bytes": 1693
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givbits.h",
+          "sha256": "8eed0f3227c1c8bb33ee633ed859882535e351f1a1459a1c61289528538a8eea",
+          "bytes": 3508
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givbits.inl",
+          "sha256": "996d311c3544a8f65977887639c1bf468f5d7f525010ffbda9e497a5e61f35fe",
+          "bytes": 1278
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givcaster.h",
+          "sha256": "a92807ff29d79f74cdd92b4b34a302694bb0f199456d69f31dcc03583f2426f5",
+          "bytes": 1090
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givcategory.h",
+          "sha256": "401a4d3777babbb1c9091d733f9f1c684d5518cb5fd5a046c2dd53c347b02d0c",
+          "bytes": 2706
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givconfig.h",
+          "sha256": "3a4ed3f5023b4806d03f2009615f71c4efa24daed32d24cbc36843d59e89199f",
+          "bytes": 13959
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givdegree.h",
+          "sha256": "8ffe22edf1bdf0a37b08cbb2d4a44cf512e52e8f51948aea3a494e465529e348",
+          "bytes": 3771
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givelem.h",
+          "sha256": "b7827b4f16174d28c41fbcf2d45a97e281ef26af6d9147b35695e337b20b515c",
+          "bytes": 2818
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/giverror.h",
+          "sha256": "ee0035290a1dc9875232b544716fbc295dc5edd1032bafc6a312b621bfb9920c",
+          "bytes": 2097
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givfixedtrunc.h",
+          "sha256": "09117882177ca50f7b77d755e37ff0ed07cd5b6579f03f3523922fdfc366d03b",
+          "bytes": 8275
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givfractiondomain.h",
+          "sha256": "bac43d71628e093e95470f352c6b0205035fc50eaf8179c68b134568c4ee1b7b",
+          "bytes": 17108
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givgenarith.h",
+          "sha256": "6c521184bb71e11005a6657fa978c4464bd7639bcb96cf1d75774ca3b6037d32",
+          "bytes": 4702
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givhashtable.h",
+          "sha256": "b0109df8e2311c78da6dd20056e2e000786df3cda5d4e819333b13e75dfa0c17",
+          "bytes": 5193
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givhashtable.inl",
+          "sha256": "ec818673a10bd2d16964ded666ae0a5c7e3bf9ff5177f112a00167879ffe7d91",
+          "bytes": 5900
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givhighorder.h",
+          "sha256": "1ce2971d0c5f92bc388aac237b5f013fcd61228094b551c918a6241bef55d05e",
+          "bytes": 18898
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givindeter.h",
+          "sha256": "9970ef3e264385f8e110df9d4f2b45c4ca73daab463cd3e9aa384b46ccb5dd9b",
+          "bytes": 2661
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givinit.h",
+          "sha256": "759016a35277857bba8aedf908a799fc01a3126597a5e73110f6c3bfac3ab21b",
+          "bytes": 2210
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givinteger.h",
+          "sha256": "206fc79e93e97dc1e7096fcacb5b0ed5156aafacb9e00d42d9f122562d47e002",
+          "bytes": 13638
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givinterp.h",
+          "sha256": "e7c0efdfa339775831082f52ae3ad26e0f0db8de88ad71d39ad7ae4df95bcbfb",
+          "bytes": 2805
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givinterpgeom-multip.h",
+          "sha256": "02890b809f3cf2983d4043b90a4ac6116cb32c6ec2851027f46dffeaf9649211",
+          "bytes": 6907
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givinterpgeom.h",
+          "sha256": "b3c259d2a403a242ce422b4c52b0826dc81fcaab10691aa6b17a6d7ae098467d",
+          "bytes": 5637
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintfactor.h",
+          "sha256": "89ed7fa8c5568d3ee600e8bbaa66d5345e6f39ed00c327e31ea24a672ef76ebb",
+          "bytes": 6582
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintfactor.inl",
+          "sha256": "b3fc4880b53e54a67ba1ad826606be43e19606ad50015373e189fd41ffd4e1ce",
+          "bytes": 17961
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintnumtheo.h",
+          "sha256": "0ae1fdb2bd8ecebfefbb2f4da26e32ded7ff7f041a507825f567f698e9db13fd",
+          "bytes": 4704
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintnumtheo.inl",
+          "sha256": "4e79ae18fe456adc2ba672846b343a7eae1c84aa24e7025a83caca19c3e1ae4e",
+          "bytes": 22256
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintprime.h",
+          "sha256": "8dd7238c3946c3e27401aea48fd76f05e3918d9d9996a34db45630046000b210",
+          "bytes": 4717
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintprime.inl",
+          "sha256": "f64f7753bf629225f235211f5d85167d6cf720206a8ad37515bf750c0387981b",
+          "bytes": 2592
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintrns.h",
+          "sha256": "dd75a5172f34f49f004a9b53b5b22bcc4ca5de7dd878d9dc29241c85858357e1",
+          "bytes": 7840
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintrns_convert.inl",
+          "sha256": "0c254b8c50c57bc1e8e737d078a53482ebe958166c7e0b89df14bdaffb1d85f1",
+          "bytes": 4520
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintrns_cstor.inl",
+          "sha256": "8fab41433f79039b08e21aa318bbc8583f3cdaa72e5594c273c0f3bf36af636d",
+          "bytes": 5388
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintrsa.h",
+          "sha256": "dd8c25e911151db76607e753081efa826f3ac0d91a9b537ee9e353f4f4bfbf71",
+          "bytes": 6664
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintrsa.inl",
+          "sha256": "16de86de2bdbe095ee642cf30dcecaa9e658afb1bd947d42727bd38ff4ab847f",
+          "bytes": 9325
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintsqrootmod.h",
+          "sha256": "c2ee4c1e4725cfcfd08f74c475a66316f8f1300c687afa088cb626bb652db9a3",
+          "bytes": 5202
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givintsqrootmod.inl",
+          "sha256": "42775d1ff196c0156921ea575e3fd6b05014a3e4e83cd23ae9f29cfa8de8177a",
+          "bytes": 21998
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/giviterator.h",
+          "sha256": "6559d6ce61850e5fc06188453ead430254855de9d1f4d1a7a444f289e60c99e6",
+          "bytes": 3591
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givlist0.h",
+          "sha256": "01f7a857f4e1b8be131622c4d699b0747704bbdcf8f99b388d141d519d45a227",
+          "bytes": 3598
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givlist0.inl",
+          "sha256": "cc98d192dfa0eaef43e0e4b713b0f77f68155bd60900255ea9a1232045eeefa1",
+          "bytes": 4785
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givmatdense.h",
+          "sha256": "3b20f41f9a5bf1cedb95b8fb1d6fa6c413943beec53323a2c7a0a49a0f275e90",
+          "bytes": 6342
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givmatdenseops.inl",
+          "sha256": "c0d6c89c96b25abe2a7b1abb93e9eb581c740bc1e9eab472c3f3eb1a9ec8ee99",
+          "bytes": 17986
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givmatrix.h",
+          "sha256": "5e02b8798796a70b42b981a2ba8fb92282dbb353618244c60dd3313160065b51",
+          "bytes": 1620
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givmatsparse.h",
+          "sha256": "02ed00a01d8444663f625bcc1bef945f6363c578e1d7b61ec860fcec372ca5cb",
+          "bytes": 4693
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givmatsparseops.inl",
+          "sha256": "c8225d23e5208ddc5842de6cfa3bc796452c4a1dec17b83f0efa4a8d13225833",
+          "bytes": 9957
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givmatstorage.h",
+          "sha256": "fae9a3e1f741d3adee31c2fef3bd74a08a279a25cec063f4183c136052a30863",
+          "bytes": 1794
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givmatstoragedense.h",
+          "sha256": "5d7f76a5a8facb9cc6840a525379d5f780a0d30030d5ecb1234fd28028f39ecd",
+          "bytes": 2903
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givmatstoragesparse.h",
+          "sha256": "2c710952912e55c0c9994288e6b1e9d79e579944056c054a95753a5568d30702",
+          "bytes": 3495
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givmemorer.h",
+          "sha256": "645b593cffafba1c550e203a6f16f0ad3845ca7631a8ced16e2db59bdf886c32",
+          "bytes": 3008
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givmodule.h",
+          "sha256": "66de420705b790edcd9ddc15a1a03480ccb076367eb8750150236d9706e7edbc",
+          "bytes": 3458
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givomptimer.h",
+          "sha256": "7040f7c230c8937390fb99aa0a64b8e1a3cc53cbc1bbffe4a19e18e14e3e05d4",
+          "bytes": 1864
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givops.h",
+          "sha256": "7861f331b305e6f95bc7b7068c424734be1d1a9727518e5483a298d269138c4e",
+          "bytes": 6016
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givperf.h",
+          "sha256": "b3a4c6a830788bdfb80f049a36334deb9a3a52bcc19afc2249573d60d956d379",
+          "bytes": 3980
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpointer.h",
+          "sha256": "67d17ce4e867b96ea3ecfcc4dd01c70ba57611aff2370848c9a0340d9b92d100",
+          "bytes": 2058
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1.h",
+          "sha256": "26fef1d2d1e88595c52f6d1cfdf87c4d3823ed90214db715195be587c3b96fdb",
+          "bytes": 1658
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1addsub.inl",
+          "sha256": "2f22614675d5289d8538fbd0c59df84e8acd696c06f71fd01efd9d0853b1076b",
+          "bytes": 9155
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1axpy.inl",
+          "sha256": "4d6d2a4aad4debaa950c75d0245dcb420f6a503a8004d3d24562226768579098",
+          "bytes": 5745
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1crt.h",
+          "sha256": "aa03e7f159118864b4c18dfeec687207b8d40a0a166788b9edad606a1bb84d00",
+          "bytes": 3588
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1crtconvert.inl",
+          "sha256": "968b09c98069519b31cc88f416b8dfefe6e7a4518519dabf225960217143bbbc",
+          "bytes": 2899
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1crtcstor.inl",
+          "sha256": "0fa40fb2d510ce5499c1071e2090077bb2e4935070f657336df70a6071000c91",
+          "bytes": 3983
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1cstor.inl",
+          "sha256": "65e766b22fb8d834f03f9b27d718caa2e65d6e7d1e206c90e46f75b34ab43c16",
+          "bytes": 5480
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1cyclo.inl",
+          "sha256": "5fb8e4bbf813cf2e7c49803d0b7756f113e9393f0d58cacb877655a61b767741",
+          "bytes": 3424
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1dense.h",
+          "sha256": "036ec0ea137a4da4bfaccc5f8809b3c3be99888ca5443b2ed2a80d330ea3ffca",
+          "bytes": 19577
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1denseops.inl",
+          "sha256": "7d43e71b6f1639f26f67ad2928dae6b6f6a2b0c5197c5538c98b7a056982ba6e",
+          "bytes": 937
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1factor.h",
+          "sha256": "74c7d61f93aa14bacd357bd061ab013df8f57aab07e25572c4d1ed4b06480950",
+          "bytes": 10097
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1factor.inl",
+          "sha256": "0ff226743700338fd0a43eacee212ce438616658866961335bfe5445c3efba53",
+          "bytes": 11939
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1gcd.inl",
+          "sha256": "341da6d05f5356d39ff219bb4fad82a2bdff82e2df1f0bf7a1a0140315290242",
+          "bytes": 10652
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1io.inl",
+          "sha256": "f81c5e0a1dfd82fa1f0152dd66425250a32c14aec34e732c4a12cd69123febec",
+          "bytes": 3572
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1kara.inl",
+          "sha256": "f74d0b244a8b9550ebdce99555d337754df99db16a770b642fda865198b05688",
+          "bytes": 13069
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1midmul.inl",
+          "sha256": "7d2c599f3633795524cc0cc0a2ab4a49d0b4df057a6bd6924c14b8344f8b64da",
+          "bytes": 11325
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1misc.inl",
+          "sha256": "11982b7b94a9f2bd15fb43c5eb46b678c37ddc69a9340a618e0b4797148d6fd6",
+          "bytes": 11969
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1muldiv.inl",
+          "sha256": "e3bd223fe73675ceeeadbfe0d3f251e003a56b50ec02fd9be3734cd9cd0c3248",
+          "bytes": 17478
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1padic.h",
+          "sha256": "606c245991b3bd2f7c1e0c0876fc1cc7c0519170a970270f15e102c71b6a9880",
+          "bytes": 6499
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1proot.inl",
+          "sha256": "a2356414b906dc8f7368c57791c3e38a5cbb84f42786c8bf04078302bdf92f3c",
+          "bytes": 23162
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1ratrecon.inl",
+          "sha256": "67e0f58d5766c42b29a7e4248f87577b04d73bb3fecaf81f174b9e553523fe10",
+          "bytes": 4093
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpoly1sqrfree.inl",
+          "sha256": "6a9ac90e37c90c703e528688ae207a603134eda025fec82676160afa1cf892cb",
+          "bytes": 2557
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givpower.h",
+          "sha256": "f4c0c5b62ab67f6ba12e83676541bc039a5f10b46d3182e71c52b8aab3dc8d39",
+          "bytes": 3115
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givprimes16.h",
+          "sha256": "2b5c38fa430b66022cf9f48a0ad5cb6e0d7869ef0dbf1de314c7b3697b7a72e9",
+          "bytes": 1339
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givprint.h",
+          "sha256": "749dee8adcb97a20d4e0781183739b9026ae4c2cd19063b62d6528770eb4697d",
+          "bytes": 2236
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givquotientdomain.h",
+          "sha256": "6477380c8cc1fdaaba3cc1d441260a18a3052c2e836cb4506059a78e3e1af332",
+          "bytes": 6880
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givranditer.h",
+          "sha256": "d6fa1087fc95cdd54d8c442d667a52ee3ddb559fb0870077df3889eaa55c238d",
+          "bytes": 12006
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givrandom.h",
+          "sha256": "4b5418791b263fe9dc159fd75955b9dbc687d6559fd543e0fdd8d2e6b5531f84",
+          "bytes": 2478
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givrational.h",
+          "sha256": "86f066326b9384d5d9c2a37b5ffa3022422daa88fb9e475032c6be077b359ec0",
+          "bytes": 19590
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givrational.inl",
+          "sha256": "903db2508f5316d7f45f3cb3df1421da6202cda2a6c3e3fb99d54fe78a4126a5",
+          "bytes": 3648
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givref_count.h",
+          "sha256": "b462e7360963a7ec54b424c5aa21d906b47384ef88ebc5803cd40cb0c56fcd2e",
+          "bytes": 1697
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givrns.h",
+          "sha256": "80a03674ffc9af3876a800c4604d598df7f6597cabfb7afa41410aece2e939b3",
+          "bytes": 3352
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givrnsconvert.inl",
+          "sha256": "e8368eaef4726b61e99bf6c4497e6a16f87838d64733ad87811b47c903c0fa77",
+          "bytes": 4318
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givrnscstor.inl",
+          "sha256": "06f9c1cd0bcac68b11539717cf2e16f70592ea84fd9401193f181bf822b8e84c",
+          "bytes": 3076
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givrnsfixed.h",
+          "sha256": "a3b8a804bb038e88c29dc4684d19c8b1967fcb005bf82fa45b7ca6b00a1ca7e5",
+          "bytes": 2292
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givrnsfixed.inl",
+          "sha256": "787f99246bbee3669c5c2a22453f3f14e84780f49c35171e98dea250c6617773",
+          "bytes": 5174
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givspyinteger.h",
+          "sha256": "2cff11a560b956b13408a8d1ce74bed9f56f27cff10daab54d7b60f96f1acec5",
+          "bytes": 1529
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givstack.h",
+          "sha256": "5b9b40620dd849b227ee77ef918dd3045767894aea0c6fa7f9eb7a1ba9e33d41",
+          "bytes": 1348
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givstack.inl",
+          "sha256": "54b9d4e2c3ad47d36c53e2374557c697454a3985a87e24e04fa2d5be37df130b",
+          "bytes": 1669
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givstorage.h",
+          "sha256": "cbbdc69c2479745e2aba2b31d29d0498d26cb34e327492213f65ffde6c74cd86",
+          "bytes": 1785
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givstoragedense.h",
+          "sha256": "36db06f578f1dd9aabcff881e30d91401985e83e009b6a048fbed0327619f56b",
+          "bytes": 2446
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givstoragesparse.h",
+          "sha256": "7b8ebf2a64581e4f44e8a226fe9070a75af309551e3f26180406a27fe94fddb9",
+          "bytes": 3403
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givtablelimits.h",
+          "sha256": "cd251069e17486f567ece3c06992d781fd3db4f67aef9b6518485c18d8050c5f",
+          "bytes": 3124
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givtimer.h",
+          "sha256": "c552341f06b74fbcbbe24c7c0976783bca15e89188cb3d606901c0366025957e",
+          "bytes": 7073
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givtruncdomain.h",
+          "sha256": "657498fe5357f96846f8b625a95999f01909fd984f94e206f8afc1ff67b6e219",
+          "bytes": 14277
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givtruncdomain.inl",
+          "sha256": "62338b28585f2f11bb246ed35c9c9eeadc252183e25c897441b1dc459fc3d4ce",
+          "bytes": 16125
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givtypestring.h",
+          "sha256": "a829b07a1124e18826221eb43c55a7c70d9d6ccf532b47ff2839f7801b0e26b3",
+          "bytes": 2392
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givvectdenseops.inl",
+          "sha256": "f3d3fe3a97ef340e15db9601eee832e7de5c5e619b8ae383e0bf6fb912e52fde",
+          "bytes": 14548
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givvectdensespe.inl",
+          "sha256": "ee25649a63ba7078b6a2b47e8ef2822a06202fcbe4e9db21f8fd070ecb4ca81a",
+          "bytes": 939
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givvector.h",
+          "sha256": "4afe65617afe4f5f918be780ac36cf5bebac849b0c579c5285712e8f80306d19",
+          "bytes": 1818
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givvectordense.h",
+          "sha256": "f01f590d1ba2e2d01da87d0f721d2b39af93cd4abc8bc7591f50e9a561f785fe",
+          "bytes": 7873
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givvectordense.inl",
+          "sha256": "e60695b3fcd9af66ff6e1dded87a3d12c5d76083178517301f77c890e9fbd6ca",
+          "bytes": 742
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givvectorsparse.h",
+          "sha256": "da6a0992afcded5ced9122946e62eedc1cae0bfeeb071ff7b085754389074fcf",
+          "bytes": 5690
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givvectorsparse.inl",
+          "sha256": "05d1be9972356124532714e7cbeb5bb9ed01806f6fcab1f35b44cfa5a8b9bf26",
+          "bytes": 744
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/givvectsparseops.inl",
+          "sha256": "85ce8c73979340c9bb40923ead8ebba6e938775bd4333dc7ce7b731cc40a3aae",
+          "bytes": 13893
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-balanced-double.h",
+          "sha256": "dff6a0c1cd2cf7a80d7d51a7849b44a60e2eef0182d5562797c36457d62773fe",
+          "bytes": 7371
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-balanced-double.inl",
+          "sha256": "6473941d772d03b51926e44be6000294cc15175cd15d75d2229b573aa02d1f7a",
+          "bytes": 6848
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-balanced-float.h",
+          "sha256": "482cdbc7564d217ce4b14a34dc8f399dd2adf3c63c3e44947db5ecf882de10a0",
+          "bytes": 7509
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-balanced-float.inl",
+          "sha256": "6199eba50e92e2bb9e0ef93d80189407368245d71aa26ab4bbba0bc30ea912a9",
+          "bytes": 7256
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-balanced-int32.h",
+          "sha256": "e978a41562bd7320ce68dcb72d40c1baa308472281889997629a7a9e624c7a11",
+          "bytes": 7219
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-balanced-int32.inl",
+          "sha256": "a9be2cf9e79943c06e569edb4c1948ea40ae3eff4211fc032d2d158986470ab0",
+          "bytes": 7743
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-balanced-int64.h",
+          "sha256": "e0c16bd6d1f44d0840b545870db76a13cc9339293c68fe9ec724092649323f72",
+          "bytes": 7117
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-balanced-int64.inl",
+          "sha256": "effe629542e11516a2396a7256b381b799f00d51c333250969eb793b35d4ce41",
+          "bytes": 7270
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-balanced.h",
+          "sha256": "99d5a157c95842b9c2c8474c46894cff4e764fdd902398fd118a3c6a82674ff8",
+          "bytes": 1225
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-extended.h",
+          "sha256": "e6f5a9c7e4a781339156c2a09907ae68ec3cbfecde0bd271435610da2f3dbea6",
+          "bytes": 9610
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-extended.inl",
+          "sha256": "3cd65335a69ec91c40264fee9e775574a65bc4f71c9463545612618dc56548f3",
+          "bytes": 9271
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-floating.h",
+          "sha256": "e959ea9e67458af92d0691b1556d63bfb34fc7c5a9b03dd2fa5019d10fd6903f",
+          "bytes": 6026
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-floating.inl",
+          "sha256": "32ac6a654db5040eacb4c16bf08cf5fa2add404aaff3262d5d5f2e5090cf1d1d",
+          "bytes": 7054
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-general.h",
+          "sha256": "19e241f9c39abf0fef4153fc15dcf079c8f3a49ebc5fd3a8f78684f295061c97",
+          "bytes": 2553
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-general.inl",
+          "sha256": "12e707e9b5b65bc63f071ceacd565ff15830d8bba2d28ebd1eb144034ce6a0ec",
+          "bytes": 5739
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-implem.h",
+          "sha256": "75fddfd9a1afe86c61ddcc1de0d497bc0a86b31d7f18eb707f3fc98e8e058a63",
+          "bytes": 14079
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-integer.h",
+          "sha256": "8475ea6fbaf3da50786082e2877774ada7a75e99b8816cddeffd0d44921485e1",
+          "bytes": 5674
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-integer.inl",
+          "sha256": "6a1a4062662b836d76e5ec4393eebc7f2766279aceeee8c173cd0248ff1454db",
+          "bytes": 5418
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-integral.h",
+          "sha256": "d9cbc70806104f6c2b3467ce552606826a53a77fca1406e4b96a0ddc5776fb16",
+          "bytes": 8027
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-integral.inl",
+          "sha256": "65fb39229343f9efa47e7d2b1074851c55a31628b7336e2739a8453e3be8823f",
+          "bytes": 11157
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-inttype.h",
+          "sha256": "9ea96569142d70d9b5b55b0bbda9f9d1843262e35e31428b02f0adb9ef5c6c90",
+          "bytes": 4885
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-inttype.inl",
+          "sha256": "4cc08d49238202ff981c05e38f8847b9c3024c68e47e7d2454a82504dc0dfd75",
+          "bytes": 6719
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-log16.h",
+          "sha256": "b5b11c69d528bab91b6949fe1af3a405d825ddeab662232c8dfcb429ae6fb062",
+          "bytes": 8237
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-log16.inl",
+          "sha256": "0def8dc835980a39ee9397857cd6e16633183d2c0b79f54959124af4bfef6c04",
+          "bytes": 17193
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-mulprecomp.inl",
+          "sha256": "e29e7b304dd0bad16ecd355b43aeb0fd13937b2e875bd7fcf26a294204d07b00",
+          "bytes": 5717
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-ruint.h",
+          "sha256": "809a94e0cad2fac003ee16306dacc50e44f637f5f802417d6d39257302c32e53",
+          "bytes": 6281
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular-ruint.inl",
+          "sha256": "0f0563b3b96052429f281c741a91058c43f97832e5910cb8bc9da98823346e59",
+          "bytes": 7147
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/modular.h",
+          "sha256": "e8a2e1164c7092dfa167c63c2dc15ef3803c77ffe4cdf433500f6c555c0c3f18",
+          "bytes": 1102
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/montgomery-int32.h",
+          "sha256": "c8c5587da4c31447d59ad7d60d4b41fb2c28f0952e2e517cdd57c4db0d116878",
+          "bytes": 8652
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/montgomery-int32.inl",
+          "sha256": "03afa9d7c78fc38cef0fc58c51adeac342e3a4e0a555bf997cf6e5abdb6419e3",
+          "bytes": 9003
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/montgomery-ruint.h",
+          "sha256": "69b9b14ff1e0092b15319ec17724494aa0d70f3c0da069bb82842f3f61badc7d",
+          "bytes": 8358
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/montgomery-ruint.inl",
+          "sha256": "d490d401064e0d70a9d1d116262360475c548a0e693927c0f96cf219887b50b9",
+          "bytes": 7735
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/montgomery.h",
+          "sha256": "af824d644f87b1f2b899f7e7e8821a4f6a5de635c826ea79e05340b4f7624c51",
+          "bytes": 1211
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/qfield.h",
+          "sha256": "0a7c394ba37d4c66a1679c99ccdb4c3682a39c869d631061d92c1dd1768ac67d",
+          "bytes": 7840
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/random-integer.h",
+          "sha256": "78695cd31dfcdcfcf31e8b4cef1e3718302f48e6e098434fabc4fa1e26731454",
+          "bytes": 6070
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/ring-interface.h",
+          "sha256": "f8b6fd3596dfe13a8d61066a76f1e973fc9447bb4dc804ddea03863e005a33b0",
+          "bytes": 4683
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/udl.h",
+          "sha256": "8cd2deb0f42b10fb3a10733f9f8a94d41b873f97c8461c1f4e47c27c66faffcd",
+          "bytes": 1492
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/unparametric-operations.h",
+          "sha256": "a34947a4884995e16ba06c3f6e4b2630faec91b34b5e3fa058b0414d8a22b6e3",
+          "bytes": 9072
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro/zring.h",
+          "sha256": "81d91bd65ed7dc44e3316fe80ca7c3399a5272c7c5315e099b22e6e887cd8be0",
+          "bytes": 6114
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/givaro-config.h",
+          "sha256": "38f1a72c26b35a6de6a152d71777e82429191a380241cb6f836e4c3780654fc1",
+          "bytes": 5770
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/gmp++/gmp++.h",
+          "sha256": "f08dd9ed75918747313f38663b5ad78e3ac326ba89c2587c0b7187dd8a519b5e",
+          "bytes": 1606
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/gmp++/gmp++_int.h",
+          "sha256": "e71ba92dd6a696186abbd7e0ca913db5d9ac7c5ff454f921e4c10cdf45f4290e",
+          "bytes": 78057
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/gmp++/gmp++_int_rand.inl",
+          "sha256": "34d4b4d2156c60de5cc2d56826ac702b03835c425a457bedb5ef24c6691976aa",
+          "bytes": 11708
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/radd.h",
+          "sha256": "0ae0dda24cdb5db5a8da2390803eb7e9aad770500af1a9f9f322d8bb7e7f9ba0",
+          "bytes": 8054
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rcmp.h",
+          "sha256": "14c7180ff68a4783d6506b0e70b9dbd1de69b13e48955f488c39a1dc72ff26e7",
+          "bytes": 8148
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rconvert.h",
+          "sha256": "d1c3501c9653287bfeb362b4130ea20977fade116cd66d678c09e82afaeaf392",
+          "bytes": 3951
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rdisplay.h",
+          "sha256": "7607aafe7944781d134afe7f20d8e0df7bda9305a24b27556a665a025bddd180",
+          "bytes": 3318
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rdiv.h",
+          "sha256": "99e176fd0d580c181431554b3146d1747a235a8f8805b654b471c9689b236bfb",
+          "bytes": 8494
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/recdefine.h",
+          "sha256": "515350af479f5942d1368642e2c559ccde58bfcc8982681c249e49228f0feddc",
+          "bytes": 5615
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/recint.h",
+          "sha256": "f03a8f110336d51617a594c67ad2459c3377fb62222d519e8abb2c85171c84a8",
+          "bytes": 2343
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/reclonglong.h",
+          "sha256": "729e3b54166a94cf386de22dc0bb3f466e6f52d85d00c6533e080189ed7c9300",
+          "bytes": 22674
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rfiddling.h",
+          "sha256": "b06946a24ffd8750e2654f26c88d4e9f1bd2c444a9a99a0c11e31b3602f8af2d",
+          "bytes": 6720
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rint.h",
+          "sha256": "ca7c386e4d6f3f177d3e63c4e537891117ee1566546199ea18ca146d54e473ef",
+          "bytes": 2645
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmadd.h",
+          "sha256": "b10500d5d2a178c734bb16f0e71d2e5f42d832c303e1f021db73343598064cf2",
+          "bytes": 6127
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmbaddmul.h",
+          "sha256": "38aa87dc0122f67a77afc3579c6ce8eed99f872229c38300dcaa5bf3dc853816",
+          "bytes": 2983
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmbexp.h",
+          "sha256": "a153fbe3b0d40503c04c0870ed34343ff9247924e57c0ede5d3904a544833872",
+          "bytes": 2893
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmbinv.h",
+          "sha256": "3d97c7be54c89be16c40dad6c997172b126c9609e0c6cf224be86b49ec1ef098",
+          "bytes": 3268
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmbmodule.h",
+          "sha256": "ec796bbe5e195108c27e785ec09b763cc9e2e443c289623da2c90077180a1ec4",
+          "bytes": 2483
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmbmul.h",
+          "sha256": "4a56f503db191bf878995400415b368dc5f094b5c097d5841817b1aa5cdacfd3",
+          "bytes": 3144
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmbreduc.h",
+          "sha256": "9eb9c75a96f52bde74d829a43a54811f052f4b5b9c4261916c4eef4c7a77ab65",
+          "bytes": 4145
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmbrmint.h",
+          "sha256": "3e256757f6684ddd86dbb43fc509d48630b24b96a8169e29f262d34483fb3318",
+          "bytes": 4018
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmcmp.h",
+          "sha256": "761c306dfb51be09b1946e88be4624e8b899cb8eaab90ad0941d4b47e931d61f",
+          "bytes": 11482
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmconvert.h",
+          "sha256": "b997af8b4c86ae01b8aa3e156d4cd4ec1b561e29fc1126f72b4e52ad9a12e539",
+          "bytes": 3136
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmdefine.h",
+          "sha256": "ca8341ab37a396e7b1ce95ba61c6f27a74f0da4ee3fcd4ace709a7247e5e8b32",
+          "bytes": 2624
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmdisplay.h",
+          "sha256": "999270ba0dc1f31531258a5c7e2945b766bb8b1d2b5d6e5f5df8869e69d7e8b9",
+          "bytes": 3510
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmdiv.h",
+          "sha256": "b6b0e49045d2eee65d3f32cbd6d23ce6d26d5f7d87ee7c423443a0c8cb71c874",
+          "bytes": 7634
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmextra.h",
+          "sha256": "5bd9391abd4dc96110f01fb9ceb2daec7d56223fca4f113d45ac7dec546364a4",
+          "bytes": 5123
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmgaddmul.h",
+          "sha256": "97d2ebebcffb7ee1abc7149a8d032cf20df3a51800b1b77f68cb5ed019bab4a5",
+          "bytes": 2938
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmgexp.h",
+          "sha256": "766f0c29e82ff4891056adb4c293899bb03e811568ea50445c575fcb363a6a5a",
+          "bytes": 4206
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmginv.h",
+          "sha256": "141412c22fa27bb68a192f81d6889d03dbac7094bbc59dbfab6e769e28c1cf9c",
+          "bytes": 3509
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmgmodule.h",
+          "sha256": "62e594f44be63b7fafa10e466f5685a5d41dff772dd7e56307d431f3721a4030",
+          "bytes": 4749
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmgmul.h",
+          "sha256": "0b51fc685058a1b0e270d1258e0b9a2ed2e1fdf64d9f7193effdc20d8d382e78",
+          "bytes": 2985
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmgreduc.h",
+          "sha256": "4608dee5347193ccfcc889d3245aa8b93714e31ddc9f8bd3bc146ee32b2652d8",
+          "bytes": 5760
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmgrmint.h",
+          "sha256": "699df0396ed5a91de91307c8c3e0229e9d865c2dc178775ebbf83c5eed40d7d7",
+          "bytes": 4019
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmint.h",
+          "sha256": "e915a50e3ec07912a846dc254f0c477cffe9977028760eaa48fdfa9b6ccaeda0",
+          "bytes": 2637
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmintmg.h",
+          "sha256": "3a9fe1bcb01a1037d9bfb1c70718b3eb207300151e916d0438cd806b5ff25b3b",
+          "bytes": 2662
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmmanip.h",
+          "sha256": "e7e68a46d5099883a65f914b0d934c266e5621cad95ff6e58d090db503857897",
+          "bytes": 2792
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmmul.h",
+          "sha256": "3d3af882afb69b58484c15e41fb96fbee955350daf7d709daf10b1627cd2b17d",
+          "bytes": 5499
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmneg.h",
+          "sha256": "666b5769f17cdbe3c4f162904d22157a1ff3e36712f864a078ebcce0d45dee17",
+          "bytes": 3330
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmrandom.h",
+          "sha256": "61228bcd1c5780b01c1078857b570fcfbc9a2db067982e358a7af542a05109da",
+          "bytes": 2974
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmsub.h",
+          "sha256": "f0559b651f1fca0b05892bd3b58cb80eebabb67f9a20069245a31f6693baf627",
+          "bytes": 6115
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rmul.h",
+          "sha256": "487fdfcac33f95b785cc0f3f8352b7c0b7c327670fdc9e59ab4f02542f5a67c5",
+          "bytes": 6473
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rrandom.h",
+          "sha256": "350b8c8594b79b73876e16cf7a51ea51b10c2d3a749de3ce1335232ac59fde2f",
+          "bytes": 2279
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rrint.h",
+          "sha256": "c5cfb59ecf66e8260400f5ac632cc566ea8f4668a2a09d5bfcdc12fadfb812b7",
+          "bytes": 4027
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rsub.h",
+          "sha256": "3ddbcd3d13d71a2502fd4200d9469cf940013c7f87a110f524777bbf67856c2a",
+          "bytes": 8116
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/ruadd.h",
+          "sha256": "5a166bac85f781fca64cde1e11c715e6e581993dad20e64ab1fd1241b55f5aa4",
+          "bytes": 20625
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/ruaddmul.h",
+          "sha256": "c6385a2097a60541f0e4d6d48a72e437406e3e6aef2720158ca9c978cdab26bd",
+          "bytes": 9493
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rucmp.h",
+          "sha256": "d3742ae9b0af42199ca7db69eb4e273e6668e95537f9e6bed25ecdff972a5bb3",
+          "bytes": 8507
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/ruconvert.h",
+          "sha256": "e49b9a2f8862ddf0700b4611c706f1c8e7c1a4957bc5674221c7673bb16fc7be",
+          "bytes": 3728
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rudisplay.h",
+          "sha256": "374b1f16b45d82cdb22564a7f88e7b3b17ff8966d64191073bc24a346457cea1",
+          "bytes": 4619
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rudiv.h",
+          "sha256": "163f8b577c488b7b807c3c23fc88b2410d0e9a815016c039f6689eb885c3ed2e",
+          "bytes": 12326
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/ruexp.h",
+          "sha256": "fc674ae2cfb7e8b6869357de415a41e4719b35c9c2bd61cfa9d5af835ed2e068",
+          "bytes": 4046
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rufiddling.h",
+          "sha256": "fcf9d62dbfff92d70051648924ef110f01947479ab0348066f7c48ed027c20bb",
+          "bytes": 10375
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rugcd.h",
+          "sha256": "5735c5b99fcfc99aa719e6a048e6251f2e2567619662ba48bed457ae6d9de393",
+          "bytes": 3149
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/ruint.h",
+          "sha256": "5308a77bdd4a62a738e5b3bf589e124f6334729805226d0c88f419baa8030d4e",
+          "bytes": 2704
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/ruinvmod.h",
+          "sha256": "73700880b6ce56868908d270e8717a4fd1e101ebaebafb8cceb5f8c443a04960",
+          "bytes": 5158
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rumanip.h",
+          "sha256": "af49b7f5f03582aa2326632bc38a0a963a199a3cca9c69579e2c36573549a0f4",
+          "bytes": 8231
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rumul.h",
+          "sha256": "7ae5b9a8526fc91947a5a9355aeeb09f694a63538e8d9c72f71c7ea65a39d0fc",
+          "bytes": 14034
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rurandom.h",
+          "sha256": "60abefbcccf1e20e73017bbd5a750dbe70b06e2ecf525b9355e871fec88e72fb",
+          "bytes": 3004
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/ruruint.h",
+          "sha256": "8d5ffd7fd692f3309c892a223824682c35158a4ffc7f7a7a5403b97c764ae007",
+          "bytes": 11798
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rushift.h",
+          "sha256": "225cb06863b62b52d2e9c24ba1e16c1648dcf499b14c3ac5e697bb31785cb024",
+          "bytes": 9703
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rusub.h",
+          "sha256": "8d0ba883577736785ac90facc9efa4d28aec76510399c8489d38fc0c303196e4",
+          "bytes": 21280
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/include/recint/rutools.h",
+          "sha256": "579fb46599abd7adf8671bd870dc8989a35e47bdd347abaa450db3518074445c",
+          "bytes": 4310
+        }
+      ],
+      "library": [
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/lib/libgivaro.9.dylib",
+          "sha256": "8a050ffdbc25f58284bf3d15e117eadcc4cad42e8a454ff3aa6a3b4932b95045",
+          "bytes": 342944
+        },
+        {
+          "path": "/opt/homebrew/Cellar/givaro/4.2.2/lib/libgivaro.9.dylib",
+          "sha256": "8a050ffdbc25f58284bf3d15e117eadcc4cad42e8a454ff3aa6a3b4932b95045",
+          "bytes": 342944
+        }
+      ]
+    }
+  },
+  "padded_factor_matrix_bytes": 633822408,
+  "maximum_integer_dot_product": 556312500,
+  "single_array_byte_cap": 3221225472,
+  "measured_resident_byte_cap": 8589934592,
+  "combined_factor_and_check_limit_seconds": 300,
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "4"
+  },
+  "scope": "only the unchanged 8901-square input; no whole-B or orbit restoration claim",
+  "binary": {
+    "factor": {
+      "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-pluq-safe-child-factor-3408a2f80e337dffe7d8",
+      "sha256": "489c772cccd8c6733f12176bdc3f9d7e29120585d716f2b70c680aefe39b60e7",
+      "bytes": 103552,
+      "build_key_sha256": "3408a2f80e337dffe7d892c0e457d0556bd2747d986630abff445d28c842dd53"
+    },
+    "residual": {
+      "path": "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-pluq-safe-child-residual-b05169f0cfa9aa1a9e15",
+      "sha256": "72b59b2a6ab2e63d4231a4dd64a1a8771753c38c1a2ceb683ae759af1ab7b8c5",
+      "bytes": 80688,
+      "build_key_sha256": "b05169f0cfa9aa1a9e15d7dc450ad189b893fd886a23fd51f588603384812ae7"
+    }
+  },
+  "build_command": {
+    "factor": [
+      "clang++",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-safe-st-engine.cpp",
+      "-o",
+      "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-pluq-safe-child-factor-3408a2f80e337dffe7d8",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-Wno-deprecated-declarations",
+      "-I/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include",
+      "-Xpreprocessor",
+      "-fopenmp",
+      "-I/opt/homebrew/opt/libomp/include",
+      "-L/opt/homebrew/opt/libomp/lib",
+      "-lomp",
+      "-DFFLAS_COMPILED",
+      "-DFFPACK_COMPILED",
+      "-I/opt/homebrew/Cellar/givaro/4.2.2/include",
+      "-I/opt/homebrew/opt/gmp/include",
+      "-Xpreprocessor",
+      "-fopenmp",
+      "-I/opt/homebrew/opt/libomp/include",
+      "-L/opt/homebrew/opt/libomp/lib",
+      "-lomp",
+      "-L/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib",
+      "-lfflas",
+      "-lffpack",
+      "-L/opt/homebrew/Cellar/givaro/4.2.2/lib",
+      "-lgivaro",
+      "-L/opt/homebrew/opt/gmp/lib",
+      "-lgmpxx",
+      "-lgmp",
+      "-framework",
+      "Accelerate"
+    ],
+    "residual": [
+      "clang++",
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-safe-st-residual-engine.cpp",
+      "-o",
+      "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-pluq-safe-child-residual-b05169f0cfa9aa1a9e15",
+      "-std=c++17",
+      "-O3",
+      "-DNDEBUG",
+      "-Wno-deprecated-declarations",
+      "-I/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/include",
+      "-Xpreprocessor",
+      "-fopenmp",
+      "-I/opt/homebrew/opt/libomp/include",
+      "-L/opt/homebrew/opt/libomp/lib",
+      "-lomp",
+      "-DFFLAS_COMPILED",
+      "-DFFPACK_COMPILED",
+      "-I/opt/homebrew/Cellar/givaro/4.2.2/include",
+      "-I/opt/homebrew/opt/gmp/include",
+      "-Xpreprocessor",
+      "-fopenmp",
+      "-I/opt/homebrew/opt/libomp/include",
+      "-L/opt/homebrew/opt/libomp/lib",
+      "-lomp",
+      "-L/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/lib",
+      "-lfflas",
+      "-lffpack",
+      "-L/opt/homebrew/Cellar/givaro/4.2.2/lib",
+      "-lgivaro",
+      "-L/opt/homebrew/opt/gmp/lib",
+      "-lgmpxx",
+      "-lgmp",
+      "-framework",
+      "Accelerate"
+    ]
+  }
+}

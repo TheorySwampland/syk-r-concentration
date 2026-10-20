@@ -54,3 +54,29 @@ Homebrew 侧的具体来源为 `/opt/homebrew/Cellar/fflas-ffpack/2.5.0_2/INSTAL
 截至这次源码与链接调查，**没有把当前 mixed/native 数值 validation hold 扩张到 `nonic-torus-weight-probe` 这组 Sage 证书的具体失败证据**。本记录不复核或重新认证任何秩值，也不解除已经设置的 mixed/native hold。
 
 Sage 与 Homebrew 的共同 PLUQ 家族仍需计入诊断范围：如果根因位于共用算法路径，影响范围可能跨构建；如果根因限于数据复制、域表示、特定构建或 BLAS，范围可能更窄。哪种解释成立应由当前故障的 trace 定位，不由“库名相同”或“BLAS不同”单独推断。现存 probe JSON 没有完整的历史环境和链接快照，因此本机当前来源不能自动证明每次历史运行的环境均相同。
+
+## Copy audit
+
+2026-10-20 追加。此次只读检查当前安装的符号、有限地址区间的反汇编及已有 JSON 的维数元数据；没有调用数值运算、运行复制探针、重新计算证书或修改历史元数据。结论限定为：**当前 Sage bundle 的相关 `dcopy` 调用按源地址递增、先读后写，能排除已定位的 `doApplyT/S` 向低地址重叠搬移失效机制。** 这不是 BLAS 接口的一般重叠保证，也不回溯证明历史环境未变，不认证其余 FFLAS 算术。
+
+以下三个实际文件均位于 `SAGE_LOCAL/lib/`，地址均为 Mach-O 未加运行时 slide 的虚拟地址：
+
+| 文件 | SHA256 |
+| --- | --- |
+| `libopenblas_vortexp-r0.3.34.dylib` | `81a6630fcbd15cf3ff1655104c23d5476c016c805cbd43dc2696d9503a67007a` |
+| `libfflas.1.dylib` | `0af21016e450254d6b417c8687296d234df69dc5c94e3fa31c19e61668c2a763` |
+| `libffpack.1.dylib` | `94c87024254b4bdcaaf470cdba303ec2490f3e4120726cdf2724ecda8309fc04` |
+
+`nm -m` 将 Sage double 矩阵扩展、`libfflas` 与 `libffpack` 的 `_cblas_dcopy` 绑定到 `libopenblas`。`libffpack` 的 `LC_RPATH=@loader_path`、矩阵扩展的 `@loader_path/../../../..` 及现有 `libopenblas.0.dylib` 链接均指向上表实际库；其 UUID 为 `73E70057-0DD0-3316-97F0-3F557AB466DA`。
+
+最短的实际机器码链如下：
+
+1. OpenBLAS 的 `_cblas_dcopy` 位于 `0x15d58`，在 `0x15d94` 直接跳到 `0x1a6900`。该实现对长度小于 `10001` 的复制直接选择顺序路径；对更长的复制，在 `0x1a6934` 读取地址 `0xbfa780` 的线程数，等于一时也选择相同路径。
+2. 单位步长的顺序路径在 `0x1a69a0` 执行 `ldr q0,[x1],#16`，在 `0x1a69a4` 执行 `str q0,[x3],#16`，随后循环。奇数尾项在 `0x1a69b8` 读取、`0x1a69c0` 写入。这里没有对齐分支；每次先读取两个 double，再写入较低的目标地址并递增指针，因此不会覆盖尚未读取的源项。
+3. 实际 `libfflas` 的 `fassign<Modular<double>>` 矩阵版本位于 `0x1a600`。连续矩阵展平分支在 `0x1a640` 设置 `w0=1`，`0x1a644` 调用 `_openblas_set_num_threads`，随后 `0x1a66c` 跳到 `_cblas_dcopy`。逐行分支也在每次复制前执行同一设置（`0x1a678/0x1a67c`）。间接符号表确认 `0xe2224` 是 setter 桩、`0xe2128` 是 copy 桩。
+4. OpenBLAS setter `0x16ad08` 跳到 `0x16abd8`。参数一经 `0x16ac08–0x16ac18` 得到 `w23=1`，在 `0x16acdc` 以 `stlr` 写入上述同一地址 `0xbfa780`；初始化分支返回后也经过该写入。因此矩阵展平后的长复制仍进入顺序路径。
+5. 实际 `libffpack` 的 `Modular<double>` PLUQ 入口 `0x43204` 进入内部函数 `0xa9ccc`，后者在 `0xac1d0` 调用共享 `doApplyT` 机器码 `0x8712c–0x87298`。其五次复制各自先设置单线程；两个重叠搬移分别在 `0x871cc/0x871d0/0x871e8` 和 `0x8720c/0x87210/0x87228` 执行“参数一／setter／copy”。对应桩为 `0xc01e8`、`0xc0128`。
+
+安装源码的 `ffpack_permutation.inl:353` 将 S 的源行块移向较低地址；第 411、413 行对 T 做同方向的行内搬移。`fflas_fassign.inl:171–177` 在连续矩阵时展平，否则按行号递增复制。这与上述已编译路径相符。
+
+已有 `nonic-torus-weight-probe.json` 的 35 个非空记录分为 20、9、6 个，最大原矩阵为 `4916 × 2094`；脚本还使用其转置和选定的方阵，因此行内复制长度的统一上界为 `4916 < 10001`。**这个上界本身不足以处理 S：** 最高矩阵的 `M2=2458 > N=2094`，满列秩并不推出 `R1+R2=M2`；S 可以展平，粗维数上界为 `2458·2094=5147052` 个 double。长 S 的安全结论使用第 3–4 项已编译的单线程链，不使用“最大列数较小”或“满列秩所以没有 S 搬移”的推断。

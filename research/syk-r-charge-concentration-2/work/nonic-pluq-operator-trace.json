@@ -1,0 +1,972 @@
+{
+  "status": "exact_recursive_operator_failure_located",
+  "diagnostic_scope": "first_observed_failing_operator",
+  "first_failed_operator_stops_computation": true,
+  "failing_operator": {
+    "id": 28,
+    "operator": "PermApplyT+MatrixApplyT",
+    "passed": false,
+    "parameters": {
+      "m": 8901,
+      "n": 8901,
+      "lda": 17802,
+      "split": 4450,
+      "r1": 3664,
+      "r2": 722,
+      "r3": 722,
+      "r4": 2878,
+      "a": {
+        "address_uintptr": 25438453760,
+        "address_mod64": 0,
+        "root_byte_offset": 0
+      },
+      "p": {
+        "address_uintptr": 53259583488,
+        "address_mod64": 0,
+        "root_byte_offset": null
+      }
+    },
+    "mismatch_count": 4396,
+    "first_mismatch_packed_index": 559783
+  },
+  "artifacts": {
+    "matrix_before": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-operator-trace-op028-matrix_before.f32",
+      "sha256": "00889aa714d55a5c9b956a0ebda77d8a6e127425b5d273947ccc69a9c82a43ec",
+      "rows": 8901,
+      "cols": 8901,
+      "byte_count": 316911204,
+      "format": "float32-le-row-major"
+    },
+    "matrix_after": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-operator-trace-op028-matrix_after.f32",
+      "sha256": "72c2e9411f3dd8c0f63bbedbceb100bf5a53ad1cdb1af5b8ea958c28a3ce45fd",
+      "rows": 8901,
+      "cols": 8901,
+      "byte_count": 316911204,
+      "format": "float32-le-row-major"
+    },
+    "permutation_after": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-operator-trace-op028-permutation_after.u32",
+      "sha256": "b5e9d29ea187dc028b4a4c8f45bf34ec44dc688167349a9ddcf4cf6c8264acac",
+      "rows": 8901,
+      "cols": 1,
+      "byte_count": 35604,
+      "format": "uint32-le"
+    },
+    "permutation_before": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-operator-trace-op028-permutation_before.u32",
+      "sha256": "7a646ce26c522971a7b897da0695f1d09c634d98e189056a5f22f58b6c287abd",
+      "rows": 8901,
+      "cols": 1,
+      "byte_count": 35604,
+      "format": "uint32-le"
+    },
+    "permutation_expected": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-operator-trace-op028-permutation_expected.u32",
+      "sha256": "b5e9d29ea187dc028b4a4c8f45bf34ec44dc688167349a9ddcf4cf6c8264acac",
+      "rows": 8901,
+      "cols": 1,
+      "byte_count": 35604,
+      "format": "uint32-le"
+    },
+    "source_order": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-operator-trace-op028-source_order.u32",
+      "sha256": "a56a9f2ba94a53baacbbcc770b942b225e57b71d620eb006675576b112ffd776",
+      "rows": 8901,
+      "cols": 1,
+      "byte_count": 35604,
+      "format": "uint32-le"
+    }
+  },
+  "prime": 251,
+  "storage": "float32",
+  "scalar_storage": "float32",
+  "probe_count": 2,
+  "entry_function": "FFPACK::_PLUQ_nonic_operator",
+  "direct_unique_recursive_entry": true,
+  "recursive_overlay_active": true,
+  "root_rows": 8901,
+  "root_cols": 8901,
+  "input_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-101-cross-block.bin",
+  "input_sha256": "8b1523a2526853f02175fbca041f19c97f7436fa680913424841554b43ea2ab0",
+  "known_vector_path": "",
+  "known_vector_sha256": "",
+  "known_vector_certificate_sha256": "",
+  "historical_rank_certificate_sha256": "",
+  "root_known_vector_exact_input_annihilation_verified": false,
+  "source_sha256": {
+    "engine": "7d415d23fd7020a91d2cef70c1bdb91a14bdd176bb4edb3a2e9a3f7493f85b18",
+    "local_overlay": "fb4d199c559cef7a1e7777e349bd11523700013cdd2b59dc33a4c15c2d33e7a0",
+    "frozen_backend": "a636de0de438e201b12bc4be7905e4affa1d5ebdad2d58d409ddc7a1e86f1d07"
+  },
+  "probe_count_per_call": 2,
+  "recursive_factor_probe_rule": "splitmix64(seed+column_index) modulo251; if length>1 and constant, increment final entry modulo251",
+  "recursive_factor_probe_seed_uint64": [
+    7640891576956012809,
+    13503953896175478587
+  ],
+  "arithmetic_probe_rule": "advance splitmix64 state once per column, reduce output modulo251, then set entry0 to1; same two vectors for every arithmetic operator of that width",
+  "arithmetic_probe_seed_uint64": [
+    7957700465501483057,
+    7957700465501483058
+  ],
+  "passing_probes_are_not_factorization_or_rank_certificates": true,
+  "entered_call_count": 349,
+  "completed_call_count": 348,
+  "failed_call_count": 0,
+  "basecase_call_count": 262,
+  "maximum_depth": 6,
+  "cumulative_snapshotted_entries": 174231957,
+  "input_action_scalar_products": 348463914,
+  "factor_action_scalar_products": 143341904,
+  "active_snapshot_bytes_at_report": 316911204,
+  "maximum_active_snapshot_bytes": 422492844,
+  "root_matrix_bytes": 633822408,
+  "single_array_byte_cap": 3221225472,
+  "measured_resident_byte_cap": 8589934592,
+  "peak_resident_bytes": 2136866816,
+  "elapsed_seconds": 12.5418,
+  "isolation_rows": 8901,
+  "isolation_cols": 8901,
+  "original_lda": 17802,
+  "root_pointer": {
+    "address_uintptr": 25438453760,
+    "address_mod64": 0,
+    "root_byte_offset": 0
+  },
+  "failed_input_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-trace-v2-call000001-input.f32",
+  "failed_input_sha256": "386c9e2ef360ccdf1c6707aefea1d6d387a06b24c7498436281078097ed7392b",
+  "active_input_snapshot_sha256_verified": true,
+  "trace_certificate_sha256": "eaaa41ee8c4fa5fcbf2dcc9467615e12bcfb78417999d8626d6de79284aa73b2",
+  "arithmetic_header_sha256": "851efa42c0bbb9895157cdec18a3ae436e0f862e3100501af8fc7edfb3df9c3a",
+  "permutation_header_sha256": "88f32ddf90e94a46d60a562ceca06f40fdeff3e807c31cf1f7c705974ab6a61d",
+  "native_wrapper_header_sha256": "338341a1573afe2729f11704320fc7c4e030d47cd3e7f814795eadc5b191f9d0",
+  "operation_count": 29,
+  "operation_counts": {
+    "MathPerm2LAPACKPerm": 1,
+    "PermApplyS+MatrixApplyS": 1,
+    "PermApplyT+MatrixApplyT": 1,
+    "applyP": 10,
+    "composePermutationsLLM": 4,
+    "fassign": 1,
+    "fgemm": 6,
+    "ftrsm": 5
+  },
+  "child_ranks": [
+    3664,
+    722,
+    722,
+    2878
+  ],
+  "operator_event": [
+    {
+      "id": 0,
+      "operator": "applyP",
+      "passed": true,
+      "parameters": {
+        "side": 141,
+        "trans": 111,
+        "extent": 4451,
+        "ibeg": 0,
+        "iend": 4450,
+        "lda": 17802,
+        "a": {
+          "address_uintptr": 25438471560,
+          "address_mod64": 8,
+          "root_byte_offset": 17800
+        },
+        "p": {
+          "address_uintptr": 53259436032,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 1,
+      "operator": "applyP",
+      "passed": true,
+      "parameters": {
+        "side": 142,
+        "trans": 112,
+        "extent": 4451,
+        "ibeg": 0,
+        "iend": 4450,
+        "lda": 17802,
+        "a": {
+          "address_uintptr": 25755329360,
+          "address_mod64": 16,
+          "root_byte_offset": 316875600
+        },
+        "p": {
+          "address_uintptr": 53259485184,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 2,
+      "operator": "ftrsm",
+      "passed": true,
+      "parameters": {
+        "m": 3664,
+        "n": 4451,
+        "side": 141,
+        "uplo": 122,
+        "trans": 111,
+        "diag": 132,
+        "alpha": 1,
+        "lda": 17802,
+        "ldb": 17802,
+        "a": {
+          "address_uintptr": 25438453760,
+          "address_mod64": 0,
+          "root_byte_offset": 0
+        },
+        "b": {
+          "address_uintptr": 25438471560,
+          "address_mod64": 8,
+          "root_byte_offset": 17800
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 3,
+      "operator": "ftrsm",
+      "passed": true,
+      "parameters": {
+        "m": 4451,
+        "n": 3664,
+        "side": 142,
+        "uplo": 121,
+        "trans": 111,
+        "diag": 131,
+        "alpha": 1,
+        "lda": 17802,
+        "ldb": 17802,
+        "a": {
+          "address_uintptr": 25438453760,
+          "address_mod64": 0,
+          "root_byte_offset": 0
+        },
+        "b": {
+          "address_uintptr": 25755329360,
+          "address_mod64": 16,
+          "root_byte_offset": 316875600
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 4,
+      "operator": "fgemm",
+      "passed": true,
+      "parameters": {
+        "m": 786,
+        "n": 4451,
+        "k": 3664,
+        "ta": 111,
+        "tb": 111,
+        "alpha": -1,
+        "beta": 1,
+        "lda": 17802,
+        "ldb": 17802,
+        "ldc": 17802,
+        "a": {
+          "address_uintptr": 25699359872,
+          "address_mod64": 0,
+          "root_byte_offset": 260906112
+        },
+        "b": {
+          "address_uintptr": 25438471560,
+          "address_mod64": 8,
+          "root_byte_offset": 17800
+        },
+        "c": {
+          "address_uintptr": 25699377672,
+          "address_mod64": 8,
+          "root_byte_offset": 260923912
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 5,
+      "operator": "fgemm",
+      "passed": true,
+      "parameters": {
+        "m": 4451,
+        "n": 786,
+        "k": 3664,
+        "ta": 111,
+        "tb": 111,
+        "alpha": -1,
+        "beta": 1,
+        "lda": 17802,
+        "ldb": 17802,
+        "ldc": 17802,
+        "a": {
+          "address_uintptr": 25755329360,
+          "address_mod64": 16,
+          "root_byte_offset": 316875600
+        },
+        "b": {
+          "address_uintptr": 25438468416,
+          "address_mod64": 0,
+          "root_byte_offset": 14656
+        },
+        "c": {
+          "address_uintptr": 25755344016,
+          "address_mod64": 16,
+          "root_byte_offset": 316890256
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 6,
+      "operator": "fgemm",
+      "passed": true,
+      "parameters": {
+        "m": 4451,
+        "n": 4451,
+        "k": 3664,
+        "ta": 111,
+        "tb": 111,
+        "alpha": -1,
+        "beta": 1,
+        "lda": 17802,
+        "ldb": 17802,
+        "ldc": 17802,
+        "a": {
+          "address_uintptr": 25755329360,
+          "address_mod64": 16,
+          "root_byte_offset": 316875600
+        },
+        "b": {
+          "address_uintptr": 25438471560,
+          "address_mod64": 8,
+          "root_byte_offset": 17800
+        },
+        "c": {
+          "address_uintptr": 25755347160,
+          "address_mod64": 24,
+          "root_byte_offset": 316893400
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 7,
+      "operator": "applyP",
+      "passed": true,
+      "parameters": {
+        "side": 142,
+        "trans": 112,
+        "extent": 4451,
+        "ibeg": 0,
+        "iend": 4451,
+        "lda": 17802,
+        "a": {
+          "address_uintptr": 25755347160,
+          "address_mod64": 24,
+          "root_byte_offset": 316893400
+        },
+        "p": {
+          "address_uintptr": 53259534336,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 8,
+      "operator": "applyP",
+      "passed": true,
+      "parameters": {
+        "side": 141,
+        "trans": 111,
+        "extent": 4451,
+        "ibeg": 0,
+        "iend": 4451,
+        "lda": 17802,
+        "a": {
+          "address_uintptr": 25755347160,
+          "address_mod64": 24,
+          "root_byte_offset": 316893400
+        },
+        "p": {
+          "address_uintptr": 53259583488,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 9,
+      "operator": "applyP",
+      "passed": true,
+      "parameters": {
+        "side": 141,
+        "trans": 111,
+        "extent": 3664,
+        "ibeg": 0,
+        "iend": 4451,
+        "lda": 17802,
+        "a": {
+          "address_uintptr": 25755329360,
+          "address_mod64": 16,
+          "root_byte_offset": 316875600
+        },
+        "p": {
+          "address_uintptr": 53259583488,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 10,
+      "operator": "applyP",
+      "passed": true,
+      "parameters": {
+        "side": 141,
+        "trans": 111,
+        "extent": 3664,
+        "ibeg": 0,
+        "iend": 786,
+        "lda": 17802,
+        "a": {
+          "address_uintptr": 25699359872,
+          "address_mod64": 0,
+          "root_byte_offset": 260906112
+        },
+        "p": {
+          "address_uintptr": 53269905408,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 11,
+      "operator": "applyP",
+      "passed": true,
+      "parameters": {
+        "side": 142,
+        "trans": 112,
+        "extent": 3664,
+        "ibeg": 0,
+        "iend": 4451,
+        "lda": 17802,
+        "a": {
+          "address_uintptr": 25438471560,
+          "address_mod64": 8,
+          "root_byte_offset": 17800
+        },
+        "p": {
+          "address_uintptr": 53259534336,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 12,
+      "operator": "applyP",
+      "passed": true,
+      "parameters": {
+        "side": 142,
+        "trans": 112,
+        "extent": 3664,
+        "ibeg": 0,
+        "iend": 786,
+        "lda": 17802,
+        "a": {
+          "address_uintptr": 25438468416,
+          "address_mod64": 0,
+          "root_byte_offset": 14656
+        },
+        "p": {
+          "address_uintptr": 53269912576,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 13,
+      "operator": "ftrsm",
+      "passed": true,
+      "parameters": {
+        "m": 4451,
+        "n": 722,
+        "side": 142,
+        "uplo": 121,
+        "trans": 111,
+        "diag": 131,
+        "alpha": 1,
+        "lda": 17802,
+        "ldb": 17802,
+        "a": {
+          "address_uintptr": 25699377672,
+          "address_mod64": 8,
+          "root_byte_offset": 260923912
+        },
+        "b": {
+          "address_uintptr": 25755347160,
+          "address_mod64": 24,
+          "root_byte_offset": 316893400
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 14,
+      "operator": "fassign",
+      "passed": true,
+      "parameters": {
+        "m": 722,
+        "n": 722,
+        "lda": 17802,
+        "ldb": 722,
+        "a": {
+          "address_uintptr": 25755347160,
+          "address_mod64": 24,
+          "root_byte_offset": 316893400
+        },
+        "b": {
+          "address_uintptr": 53259632640,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        },
+        "destination_initialization": "output_only_new_temporary"
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 15,
+      "operator": "ftrsm",
+      "passed": true,
+      "parameters": {
+        "m": 722,
+        "n": 722,
+        "side": 141,
+        "uplo": 122,
+        "trans": 111,
+        "diag": 132,
+        "alpha": 1,
+        "lda": 17802,
+        "ldb": 722,
+        "a": {
+          "address_uintptr": 25755344016,
+          "address_mod64": 16,
+          "root_byte_offset": 316890256
+        },
+        "b": {
+          "address_uintptr": 53259632640,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 16,
+      "operator": "ftrsm",
+      "passed": true,
+      "parameters": {
+        "m": 722,
+        "n": 3729,
+        "side": 141,
+        "uplo": 122,
+        "trans": 111,
+        "diag": 132,
+        "alpha": 1,
+        "lda": 17802,
+        "ldb": 17802,
+        "a": {
+          "address_uintptr": 25755344016,
+          "address_mod64": 16,
+          "root_byte_offset": 316890256
+        },
+        "b": {
+          "address_uintptr": 25755350048,
+          "address_mod64": 32,
+          "root_byte_offset": 316896288
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 17,
+      "operator": "fgemm",
+      "passed": true,
+      "parameters": {
+        "m": 722,
+        "n": 3729,
+        "k": 722,
+        "ta": 111,
+        "tb": 111,
+        "alpha": -1,
+        "beta": 1,
+        "lda": 722,
+        "ldb": 17802,
+        "ldc": 17802,
+        "a": {
+          "address_uintptr": 53259632640,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        },
+        "b": {
+          "address_uintptr": 25699380560,
+          "address_mod64": 16,
+          "root_byte_offset": 260926800
+        },
+        "c": {
+          "address_uintptr": 25755350048,
+          "address_mod64": 32,
+          "root_byte_offset": 316896288
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 18,
+      "operator": "fgemm",
+      "passed": true,
+      "parameters": {
+        "m": 3729,
+        "n": 3729,
+        "k": 722,
+        "ta": 111,
+        "tb": 111,
+        "alpha": -1,
+        "beta": 1,
+        "lda": 17802,
+        "ldb": 17802,
+        "ldc": 17802,
+        "a": {
+          "address_uintptr": 25806759336,
+          "address_mod64": 40,
+          "root_byte_offset": 368305576
+        },
+        "b": {
+          "address_uintptr": 25699380560,
+          "address_mod64": 16,
+          "root_byte_offset": 260926800
+        },
+        "c": {
+          "address_uintptr": 25806762224,
+          "address_mod64": 48,
+          "root_byte_offset": 368308464
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 19,
+      "operator": "fgemm",
+      "passed": true,
+      "parameters": {
+        "m": 3729,
+        "n": 3729,
+        "k": 722,
+        "ta": 111,
+        "tb": 111,
+        "alpha": -1,
+        "beta": 1,
+        "lda": 17802,
+        "ldb": 17802,
+        "ldc": 17802,
+        "a": {
+          "address_uintptr": 25806756192,
+          "address_mod64": 32,
+          "root_byte_offset": 368302432
+        },
+        "b": {
+          "address_uintptr": 25755350048,
+          "address_mod64": 32,
+          "root_byte_offset": 316896288
+        },
+        "c": {
+          "address_uintptr": 25806762224,
+          "address_mod64": 48,
+          "root_byte_offset": 368308464
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 20,
+      "operator": "applyP",
+      "passed": true,
+      "parameters": {
+        "side": 141,
+        "trans": 111,
+        "extent": 5172,
+        "ibeg": 0,
+        "iend": 3729,
+        "lda": 17802,
+        "a": {
+          "address_uintptr": 25806741536,
+          "address_mod64": 32,
+          "root_byte_offset": 368287776
+        },
+        "p": {
+          "address_uintptr": 53270740992,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 21,
+      "operator": "applyP",
+      "passed": true,
+      "parameters": {
+        "side": 142,
+        "trans": 112,
+        "extent": 5172,
+        "ibeg": 0,
+        "iend": 3729,
+        "lda": 17802,
+        "a": {
+          "address_uintptr": 25438474448,
+          "address_mod64": 16,
+          "root_byte_offset": 20688
+        },
+        "p": {
+          "address_uintptr": 53270773760,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 22,
+      "operator": "composePermutationsLLM",
+      "passed": true,
+      "parameters": {
+        "r": 3664,
+        "n": 4450,
+        "a": {
+          "address_uintptr": 53259436032,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        },
+        "b": {
+          "address_uintptr": 53269905408,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        },
+        "out": {
+          "address_uintptr": 53259632640,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 23,
+      "operator": "composePermutationsLLM",
+      "passed": true,
+      "parameters": {
+        "r": 722,
+        "n": 4451,
+        "a": {
+          "address_uintptr": 53259583488,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        },
+        "b": {
+          "address_uintptr": 53270740992,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        },
+        "out": {
+          "address_uintptr": 53259668240,
+          "address_mod64": 16,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 24,
+      "operator": "PermApplyS+MatrixApplyS",
+      "passed": true,
+      "parameters": {
+        "m": 8901,
+        "n": 8901,
+        "lda": 17802,
+        "split": 4450,
+        "r1": 3664,
+        "r2": 722,
+        "r3": 722,
+        "r4": 2878,
+        "a": {
+          "address_uintptr": 25438453760,
+          "address_mod64": 0,
+          "root_byte_offset": 0
+        },
+        "p": {
+          "address_uintptr": 53259632640,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 25,
+      "operator": "MathPerm2LAPACKPerm",
+      "passed": true,
+      "parameters": {
+        "n": 8901,
+        "math": {
+          "address_uintptr": 53259632640,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        },
+        "out": {
+          "address_uintptr": 53259272192,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 26,
+      "operator": "composePermutationsLLM",
+      "passed": true,
+      "parameters": {
+        "r": 3664,
+        "n": 4450,
+        "a": {
+          "address_uintptr": 53259485184,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        },
+        "b": {
+          "address_uintptr": 53269912576,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        },
+        "out": {
+          "address_uintptr": 53259583488,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 27,
+      "operator": "composePermutationsLLM",
+      "passed": true,
+      "parameters": {
+        "r": 722,
+        "n": 4451,
+        "a": {
+          "address_uintptr": 53259534336,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        },
+        "b": {
+          "address_uintptr": 53270773760,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        },
+        "out": {
+          "address_uintptr": 53259619088,
+          "address_mod64": 16,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 0
+    },
+    {
+      "id": 28,
+      "operator": "PermApplyT+MatrixApplyT",
+      "passed": false,
+      "parameters": {
+        "m": 8901,
+        "n": 8901,
+        "lda": 17802,
+        "split": 4450,
+        "r1": 3664,
+        "r2": 722,
+        "r3": 722,
+        "r4": 2878,
+        "a": {
+          "address_uintptr": 25438453760,
+          "address_mod64": 0,
+          "root_byte_offset": 0
+        },
+        "p": {
+          "address_uintptr": 53259583488,
+          "address_mod64": 0,
+          "root_byte_offset": null
+        }
+      },
+      "mismatch_count": 4396,
+      "first_mismatch_packed_index": 559783
+    }
+  ],
+  "preparation_manifest": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-trace-manifest.json",
+    "sha256": "39b082a1ee1335462001dfac4395e72b8fdcb55a5e1d8b2adfb8eee8ed6efdea",
+    "bytes": 104750
+  },
+  "command": [
+    "/private/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-pluq-operator-trace-engine-488844f159bff1987661",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-101-cross-block.bin",
+    "--input-sha256",
+    "8b1523a2526853f02175fbca041f19c97f7436fa680913424841554b43ea2ab0",
+    "--failed-input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-trace-v2-call000001-input.f32",
+    "--failed-input-sha256",
+    "386c9e2ef360ccdf1c6707aefea1d6d387a06b24c7498436281078097ed7392b",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-trace.json",
+    "--artifact-prefix",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-operator-trace",
+    "--trace-certificate-sha256",
+    "eaaa41ee8c4fa5fcbf2dcc9467615e12bcfb78417999d8626d6de79284aa73b2",
+    "--source-sha256",
+    "7d415d23fd7020a91d2cef70c1bdb91a14bdd176bb4edb3a2e9a3f7493f85b18",
+    "--overlay-sha256",
+    "fb4d199c559cef7a1e7777e349bd11523700013cdd2b59dc33a4c15c2d33e7a0",
+    "--arithmetic-sha256",
+    "851efa42c0bbb9895157cdec18a3ae436e0f862e3100501af8fc7edfb3df9c3a",
+    "--permutation-sha256",
+    "88f32ddf90e94a46d60a562ceca06f40fdeff3e807c31cf1f7c705974ab6a61d",
+    "--backend-sha256",
+    "a636de0de438e201b12bc4be7905e4affa1d5ebdad2d58d409ddc7a1e86f1d07",
+    "--native-wrapper-sha256",
+    "338341a1573afe2729f11704320fc7c4e030d47cd3e7f814795eadc5b191f9d0"
+  ],
+  "wall_seconds": 13.120573625026736,
+  "process_limit_seconds": 300,
+  "stdout": "",
+  "stderr": "operator diagnostic stopped at first exact failure",
+  "wrapper_sha256": "811dedbd6c773019689f48ee8aee73becc1b40fcd6334cdd42d5be271b9332b3",
+  "scope": "only the fixed failing 8901-square child; exact probes can detect errors but passing probes do not certify arithmetic or rank"
+}
