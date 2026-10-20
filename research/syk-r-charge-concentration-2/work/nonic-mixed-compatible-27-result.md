@@ -4,13 +4,13 @@ The compatible \((1O,b=0)\) calculation is pending its projected-form certificat
 
 ## Compatible orbit
 
-The [compatible preparation](nonic-mixed-compatible-27-manifest.json) pairs old χ1025 (`101`) with literal χ27. Its historical `101` rank and kernel-dimension values were:
+The [compatible preparation](nonic-mixed-compatible-27-manifest.json) pairs old χ1025 (`101`) with literal χ27. The [repaired full-\(B\) certificate](nonic-pluq-safe-full-certificate.json), explained in the [full repair result](nonic-pluq-safe-full-result.md), now gives:
 \[
-\dim A_{101}=35604,\quad \operatorname{rank}A_{101}=34890,\quad
-\dim\ker A_{101}=714,\qquad
+\dim A_{101}=35604,\quad \operatorname{rank}A_{101}=34860,\quad
+\dim\ker A_{101}=744,\qquad
 \dim(A_{101}\oplus A_{27})=78159.
 \]
-The [selected-minor diagnostic](nonic-mixed-101-minor-diagnostic-result.md) has since disproved the `101` certificate's chosen determinant witness. The full-\(B\) rank remains unresolved; the displayed `101` rank and nullity therefore remain historical reported values pending replacement evidence. They must not be used to construct the compatible kernel or claim its projected-form rank.
+The [selected-minor diagnostic](nonic-mixed-101-minor-diagnostic-result.md) disproved the historical determinant witness. The later repaired full identity proves \(\operatorname{rank}B_{101}=17430\), superseding the historical \(17445\) report and the derived wall kernel dimension \(714\). The current dimension is \(744\); a physical kernel basis has not yet been recovered. Compatible coupling and projected-form rank remain pending.
 The [actual 101 incoming certificate](nonic-mixed-incoming-101.json) proves incoming rank two, with minor determinant \(131\pmod{251}\). Together with the χ27 boundary, the merged incoming rank is three.
 
 The perturbation \(\gamma_{1050}\) reuses exactly the coefficient files of the earlier `111` route. It is the signed inverse transport of the original charge-\(1033\) pilot under \((T,U)\), followed by exchange of the two full seven-coordinate regions. The top sign is \(-1\), the signed round trip is exact, and the literal probe preserves \(C_0\) without resampling. The forward map sends this witness to the transported old coefficient plus the original \(\gamma_{1033}\), within the original mixed family. The compatible projection and its actual second-order rank will be recorded here when the production certificate is complete.

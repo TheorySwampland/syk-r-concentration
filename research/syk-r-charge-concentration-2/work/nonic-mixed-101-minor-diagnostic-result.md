@@ -1,5 +1,7 @@
 # Old 101 selected-minor diagnostic
 
+The full-\(B\) rank question is now resolved for this fixed input over \(\mathbb F_{251}\): the [authoritative repaired certificate](nonic-pluq-safe-full-certificate.json) proves rank \(17430\), left and right nullity \(372\), and consequently graded-wall kernel dimension \(744\). The [full repair result](nonic-pluq-safe-full-result.md) gives the complete identity-and-structure proof. The historical rank \(17445\) is incorrect. Kernel recovery has not yet been completed, and compatible coupling remains on hold. The diagnostic failures below remain valid historical evidence; original certificates and factors are unchanged.
+
 The historical `101` certificate's selected \(17445\times17445\) minor is singular over \(\mathbb F_{251}\). A normalized nonzero vector has exact zero residual against the original sparse matrix, so the claimed determinant \(113\) for this selected minor is invalid. The same vector, extended by zero outside the selected columns, is also an exact full-\(B\) null vector. These findings establish dependence of the historical selected columns; they do **not** determine the rank of the full \(17802\times17802\) matrix \(B\).
 
 ## Evidence
@@ -54,13 +56,13 @@ A source audit identified potentially overlapping block moves in installed `doAp
 
 Exactly one [targeted `doApplyT` copy microcase](nonic-copy-overlap-micro.json) was run, in both float and double storage. Its length-\(256\) overlapping move from offset \(524\) to \(520\), with unit increments, produced zero mismatches in both formats. The source, complete inputs, expected outputs, actual outputs, and installed-header hashes are preserved. The case did not reproduce corruption; no header patch or bug claim followed from it. No factorization or rank computation was part of that microcase.
 
-## Limit
+## Historical limit
 
-The old determinant witness is disproved. The old full-\(B\) rank value \(17445\) remains unresolved: a different set of \(17445\) columns could still be independent. Neither the cause of the historical certificate failure nor a replacement full-\(B\) rank certificate is established by this diagnostic. The failed selected minor must not be used to construct the `101` kernel or close the pending \((1O,b=0)\) compatible calculation.
+The old determinant witness is disproved. At the end of this diagnostic batch, the full-\(B\) rank value \(17445\) was unresolved: selected-column dependence alone did not exclude a different independent set of that size. The later full-identity certificate linked above resolves the rank as \(17430\). The failed selected minor must not be used to construct the `101` kernel or close the pending \((1O,b=0)\) compatible calculation.
 
 The research lead has placed all \(16\) numerical results using the shared float backend in provisional status and withdrawn the previously stated partial numerical bound. This records the current evidentiary status; the diagnostic does not establish that every reported rank is false.
 
-Repair of the full-\(B\) rank and kernel evidence remains pending with the research lead. The completed captures recorded here comprise one selected-minor factorization and two full-\(B\) captures, one float-storage entry and one f64-storage entry with the conversion macro disabled in its caller, with no padding change, new coefficient sample, or overwrite of historical evidence. The cause remains unresolved. Its exact-null-vector and factor-inconsistency conclusions remain pending independent review.
+Full-\(B\) rank and kernel repair were pending when this diagnostic batch closed. The rank repair is now certified separately; physical kernel recovery remains pending. The completed captures recorded here comprise one selected-minor factorization and two full-\(B\) captures, one float-storage entry and one f64-storage entry with the conversion macro disabled in its caller, with no padding change, new coefficient sample, or overwrite of historical evidence. The cause was unresolved at this stage; subsequent localization and repair are linked from the new full result. The exact-null-vector and factor-inconsistency conclusions remain pending independent review.
 
 The completed factor captures and their fixed-factor checks form the recorded diagnostic batch. Subsequent residual-distribution, precision-routing, and source-trace investigations continue separately. The first trace attempt entered no instrumented calls and produced no probe evidence; its invalid trace result is preserved and supplies no local trace validation.
 
