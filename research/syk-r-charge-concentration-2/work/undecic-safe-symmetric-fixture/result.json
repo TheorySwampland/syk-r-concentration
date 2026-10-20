@@ -1,0 +1,413 @@
+{
+  "status": "existing G2 physical fixture passed through the unique safe PLUQ entry",
+  "prime": 251,
+  "G2": {
+    "ambient": 7,
+    "coefficient_degree": 3,
+    "source_degree": 2,
+    "wall_dimension": 21,
+    "wall_rank": 21,
+    "wall_determinant_mod_prime": 128,
+    "B_shape": [
+      6,
+      15
+    ],
+    "B_rank": 6,
+    "B_ordered_pivot_determinant_mod_prime": 1,
+    "nontrivial_factor_order": true,
+    "residual_dimension": 9,
+    "residual_rank": 9,
+    "residual_determinant_mod_prime": 128,
+    "residual_nonzero_diagonal_count": 6,
+    "saved_factor_kernel_relation_verified": true,
+    "ordered_physical_minor_determinant_verified": true
+  },
+  "high_bit": {
+    "ambient": 35,
+    "coefficient_degree": 3,
+    "source_degree": 16,
+    "source_mask": [
+      8590000126,
+      8589606912
+    ],
+    "coefficient_mask": 17180131329,
+    "coefficient_value": 7,
+    "physical_principal_matrix": [
+      [
+        0,
+        244
+      ],
+      [
+        244,
+        0
+      ]
+    ],
+    "rank_job_launched": false,
+    "constructor_certificate": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/high-bit-pair.json"
+  },
+  "closed_q9_source_unchanged": {
+    "nonic-wall-rank-engine.cpp": true,
+    "nonic-wall-rank-engine.py": true,
+    "nonic-wall-schur-engine.cpp": true,
+    "nonic-wall-schur-engine.py": true,
+    "nonic-wall-star-stream.cpp": true,
+    "nonic-wall-D-stream.cpp": true,
+    "nonic-finite-star-prepare.py": true
+  },
+  "source_sha256": {
+    "undecic-wall-rank-engine.cpp": "f4aca808be1a2cee63e7c10a7bfd8b0336b6b29035ecb57e1eaf55d4e6c19129",
+    "undecic-wall-rank-engine.py": "464049137cc9da1df90eecc93fc880829de06e192774796002e6d3706fce78a4",
+    "undecic-wall-schur-engine.cpp": "351ea7606c4467287f1081b8e78bb06841fe1e6634cfdcae0cbba2d761b34a93",
+    "undecic-wall-schur-engine.py": "40fc222bb482e61d18821618f5a5fc728edb3693c0dc4c142bc9e2ec3e6b3494",
+    "undecic-wall-stream.cpp": "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+    "undecic-wall-stream.py": "23d25b36994aa491286489ef4816e36b5969127443e2437d2f861217147d09a9",
+    "undecic-star-prepare.py": "2519cad7ad4fb82ab46abe8dd525ae0de65a4fb74631eece8fd3087fc589ca07",
+    "undecic-symmetric-fixture.py": "f7dcbf682ae4c40efd3116bea17d7c88294f1634cb877b744719312dbecb5988",
+    "undecic-pluq-safe-adapter.h": "b29bfe5d0261113433a92330e953b72b82e3f9c02a4d05e6e5df6b7a0789a565",
+    "undecic-wall-safe-rank-engine.cpp": "cf2e6bc64f2d9e558f5803a92867257c3a682835a33f4367c64179f05ce03bbe",
+    "undecic-wall-safe-rank-engine.py": "6acf850a6c95fe477a3703702f41d8a380cbe84317355c46a4fb5239fa3bd564",
+    "undecic-wall-safe-schur-engine.cpp": "ce954371030add739b57dc9102bdd466223be73570139dc91bb31a3534babf29",
+    "undecic-wall-safe-schur-engine.py": "eb2fcd3f49c39d02a2d7d95a73e8cd31faa1650096519e7074416b0f102396fc",
+    "undecic-safe-symmetric-fixture.py": "a1c6a429d6107008d7efa046cac326bf8401f7d843bf3c5681a06eac9c3e60cd",
+    "nonic-pluq-safe-st.inl": "0e9617bc6875a50d4711b235ecda47a8243f72b402640b90a624cead7afb3c31",
+    "undecic-safe-backend.py": "b512adfacac5dcf7634a460c52bcf5ad5fc51e3dfec32810a83d65045accb1e2"
+  },
+  "artifact": {
+    "B.bin": {
+      "sha256": "5a3abe77f7fbec5e40212df9df056d473726b083d0bc50b81e7ec0b90723e697",
+      "bytes": 120
+    },
+    "B.json": {
+      "sha256": "8f32b6183d5e6ec29141feeb4efe3077421b4d6c0826076a22018138bf7d9d5c",
+      "bytes": 6048
+    },
+    "D.bin": {
+      "sha256": "c69552988e01c53b210a74487579fb028fb08df3bdd5b070e852e36e628726b4",
+      "bytes": 180
+    },
+    "D.json": {
+      "sha256": "037cb334436e9b2f18c83fce4f253dd7d345359b4e2aca1fc8ca280b2bd6f32d",
+      "bytes": 6065
+    },
+    "S.f32": {
+      "sha256": "d98cc3dcaeb9d187e16122813580e9e17659c1a81ce5879aba2f3abcbfbf7f04",
+      "bytes": 324
+    },
+    "X.f32": {
+      "sha256": "1a3a88120c5e13fa88354b49234d92adb0d37875629ec82919ea7edcb0938b2c",
+      "bytes": 216
+    },
+    "coefficient.bin": {
+      "sha256": "7bed40cdda7062deac36c93185171795d53a37365de10681a14f0ab691be42cf",
+      "bytes": 70
+    },
+    "column-mask.bin": {
+      "sha256": "c89b7aadc9d6350c788fb55aa9793edca5c2f41c190563711dee95b18495b061",
+      "bytes": 120
+    },
+    "factor.f32": {
+      "sha256": "7880ece69e0078edd08522f9e32ed6d5368864ebbfef7c3020afd16f810f64bd",
+      "bytes": 360
+    },
+    "full-wall.bin": {
+      "sha256": "75c70fd417894ce7233e5f0abba56f6a04ff6291850760de8fc1531e9dc0b2fa",
+      "bytes": 420
+    },
+    "full-wall.json": {
+      "sha256": "b7f32383625bc77b66b18a8ee30f352264e535e6b3ca30715cc8dc7f8b14f612",
+      "bytes": 6089
+    },
+    "high-bit-coefficient.bin": {
+      "sha256": "96ad768ad155a9159edee6e20543d327887e20ae781c8c79672e388b405a12cf",
+      "bytes": 10
+    },
+    "high-bit-pair.bin": {
+      "sha256": "5f0496541e9d174052886099754ec593a985cbc71b8cdc673333957258d77168",
+      "bytes": 20
+    },
+    "high-bit-pair.json": {
+      "sha256": "f4936dffacc8961c44c73c47d04901ff5809f7798b84507271a86013e1d2c394",
+      "bytes": 6158
+    },
+    "high-bit-source-mask.bin": {
+      "sha256": "b305db76ae1853c929b095f701a2a10305622898c97dd1aefb731961f078db72",
+      "bytes": 16
+    },
+    "rank.json": {
+      "sha256": "289bd7c51f89269d9cbc1f69dc789ff58c15c33b96de03282ba867d20d81ee58",
+      "bytes": 119006
+    },
+    "rank.json.pluq.json": {
+      "sha256": "7aa0e913d9fef635242f57bf6176c0a3bd5bd5fffd38cf9a83ef960ca6f30b82",
+      "bytes": 551
+    },
+    "row-mask.bin": {
+      "sha256": "b35a02fd40a12a068349d70bf510151e82077608bbf5d9a25d8a3224fe32acc5",
+      "bytes": 48
+    },
+    "schur.json": {
+      "sha256": "4ae588ab959a8cc56fe925bded760e396ea62935d55a03856003f6f8f45a081c",
+      "bytes": 124904
+    },
+    "schur.json.pluq.json": {
+      "sha256": "d2753ff501d19a68518019aa9c3ba70d9ca6901fa8161ff0a3ee1e396dbac4f7",
+      "bytes": 549
+    },
+    "solve.json": {
+      "sha256": "bc4a5f15b6928ef0ca7a7d1d0fa6a7a50cdfcfa5e66e5d238ece07d6e335140e",
+      "bytes": 119627
+    },
+    "source-mask.bin": {
+      "sha256": "783a87e1423ad4782200f1715b0a7ded77a0b181924763ac6e53f1a971cec61e",
+      "bytes": 168
+    }
+  },
+  "production_launched": false,
+  "frozen_fixture": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-symmetric-fixture.py",
+    "sha256": "f7dcbf682ae4c40efd3116bea17d7c88294f1634cb877b744719312dbecb5988"
+  },
+  "frozen_undecic_source_unchanged": {
+    "undecic-wall-rank-engine.cpp": true,
+    "undecic-wall-rank-engine.py": true,
+    "undecic-wall-schur-engine.cpp": true,
+    "undecic-wall-schur-engine.py": true,
+    "undecic-wall-stream.cpp": true,
+    "undecic-wall-stream.py": true,
+    "undecic-star-prepare.py": true,
+    "undecic-symmetric-fixture.py": true
+  },
+  "safe_backend": {
+    "entry_function": "FFPACK::_PLUQ_nonic_safe_st",
+    "local_pluq_sha256": "0e9617bc6875a50d4711b235ecda47a8243f72b402640b90a624cead7afb3c31",
+    "rank_trace": {
+      "status": "unique_safe_pluq_completed",
+      "entry_function": "FFPACK::_PLUQ_nonic_safe_st",
+      "adapter_function": "FFPACK::PLUQ_undecic_safe_st",
+      "local_pluq_sha256": "0e9617bc6875a50d4711b235ecda47a8243f72b402640b90a624cead7afb3c31",
+      "prime": 251,
+      "entry_bytes": 4,
+      "compiled_fflas": true,
+      "compiled_ffpack": true,
+      "basecase_threshold": 256,
+      "rows": 6,
+      "cols": 15,
+      "leading_dimension": 15,
+      "rank": 6,
+      "counters": {
+        "entered_calls": 1,
+        "completed_calls": 1,
+        "basecase_calls": 1,
+        "safe_s_calls": 0,
+        "safe_t_calls": 0,
+        "s_assigned_entries": 0,
+        "t_assigned_entries": 0,
+        "depth": 0,
+        "maximum_depth": 1
+      }
+    },
+    "schur_trace": {
+      "status": "unique_safe_pluq_completed",
+      "entry_function": "FFPACK::_PLUQ_nonic_safe_st",
+      "adapter_function": "FFPACK::PLUQ_undecic_safe_st",
+      "local_pluq_sha256": "0e9617bc6875a50d4711b235ecda47a8243f72b402640b90a624cead7afb3c31",
+      "prime": 251,
+      "entry_bytes": 4,
+      "compiled_fflas": true,
+      "compiled_ffpack": true,
+      "basecase_threshold": 256,
+      "rows": 9,
+      "cols": 9,
+      "leading_dimension": 9,
+      "rank": 9,
+      "counters": {
+        "entered_calls": 1,
+        "completed_calls": 1,
+        "basecase_calls": 1,
+        "safe_s_calls": 0,
+        "safe_t_calls": 0,
+        "s_assigned_entries": 0,
+        "t_assigned_entries": 0,
+        "depth": 0,
+        "maximum_depth": 1
+      }
+    },
+    "unique_entry_reached_in_both_rank_stages": true,
+    "small_fixture_reaches_basecase_only": true,
+    "safe_s_t_move_exercised_by_this_fixture": false,
+    "previous_full_B_validation": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-safe-full-certificate.json",
+      "sha256": "8f30b0f2d40a89c47e7d75324f1a76bf8114763d96defdb42b728a97a9f0e476",
+      "recomputed_by_this_fixture": false
+    }
+  },
+  "authorized_stage_count": {
+    "constructor": 4,
+    "rank": 1,
+    "solve": 1,
+    "schur": 1
+  },
+  "launch": [
+    {
+      "script": "undecic-wall-stream.py",
+      "argument": [
+        "--mode",
+        "pair",
+        "--ambient",
+        "7",
+        "--source-degree",
+        "2",
+        "--coefficient-degree",
+        "3",
+        "--coordinate",
+        "0",
+        "--prime",
+        "251",
+        "--row-basis",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/source-mask.bin",
+        "--column-basis",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/source-mask.bin",
+        "--coeff",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/coefficient.bin",
+        "--output",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/full-wall.bin",
+        "--report",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/full-wall.json"
+      ]
+    },
+    {
+      "script": "undecic-wall-stream.py",
+      "argument": [
+        "--mode",
+        "B",
+        "--ambient",
+        "7",
+        "--source-degree",
+        "2",
+        "--coefficient-degree",
+        "3",
+        "--coordinate",
+        "0",
+        "--prime",
+        "251",
+        "--row-basis",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/row-mask.bin",
+        "--column-basis",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/column-mask.bin",
+        "--coeff",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/coefficient.bin",
+        "--output",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/B.bin",
+        "--report",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/B.json"
+      ]
+    },
+    {
+      "script": "undecic-wall-stream.py",
+      "argument": [
+        "--mode",
+        "D",
+        "--ambient",
+        "7",
+        "--source-degree",
+        "2",
+        "--coefficient-degree",
+        "3",
+        "--coordinate",
+        "0",
+        "--prime",
+        "251",
+        "--row-basis",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/column-mask.bin",
+        "--column-basis",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/column-mask.bin",
+        "--coeff",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/coefficient.bin",
+        "--output",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/D.bin",
+        "--report",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/D.json"
+      ]
+    },
+    {
+      "script": "undecic-wall-safe-rank-engine.py",
+      "argument": [
+        "--rows",
+        "6",
+        "--cols",
+        "15",
+        "--prime",
+        "251",
+        "--input",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/B.bin",
+        "--output",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/rank.json",
+        "--factor-output",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/factor.f32",
+        "--coefficient-sha256",
+        "7bed40cdda7062deac36c93185171795d53a37365de10681a14f0ab691be42cf",
+        "--row-basis-sha256",
+        "b35a02fd40a12a068349d70bf510151e82077608bbf5d9a25d8a3224fe32acc5",
+        "--column-basis-sha256",
+        "c89b7aadc9d6350c788fb55aa9793edca5c2f41c190563711dee95b18495b061",
+        "--source-sha256",
+        "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+        "--seed",
+        "G2-integral-unit-form"
+      ]
+    },
+    {
+      "script": "undecic-wall-safe-rank-engine.py",
+      "argument": [
+        "--solve-certificate",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/rank.json",
+        "--kernel-output",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/X.f32",
+        "--output",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/solve.json"
+      ]
+    },
+    {
+      "script": "undecic-wall-safe-schur-engine.py",
+      "argument": [
+        "--solve-certificate",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/solve.json",
+        "--d-input",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/D.bin",
+        "--d-certificate",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/D.json",
+        "--matrix-output",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/S.f32",
+        "--output",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/schur.json"
+      ]
+    },
+    {
+      "script": "undecic-wall-stream.py",
+      "argument": [
+        "--mode",
+        "pair",
+        "--ambient",
+        "35",
+        "--source-degree",
+        "16",
+        "--coefficient-degree",
+        "3",
+        "--coordinate",
+        "0",
+        "--prime",
+        "251",
+        "--row-basis",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/high-bit-source-mask.bin",
+        "--column-basis",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/high-bit-source-mask.bin",
+        "--coeff",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/high-bit-coefficient.bin",
+        "--output",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/high-bit-pair.bin",
+        "--report",
+        "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-safe-symmetric-fixture/high-bit-pair.json"
+      ]
+    }
+  ]
+}

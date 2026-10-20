@@ -1,8 +1,8 @@
 # Undecic symmetric-star implementation result
 
-**Production hold.** The large undecic calculation is paused pending repair of the [shared factorization backend](nonic-mixed-101-minor-diagnostic-result.md). The independently checked small fixture remains recorded below; it does not validate the failing large-matrix path.
+**Current status.** The separately named [safe adapter and its micro fixture](undecic-safe-backend-result.md) are accepted. Native traces confirm the unique overlap-safe PLUQ entry in both rank stages; production independent certificate gates remain pending. The original implementation and computation record below is preserved, while the safe wrappers supersede its production entry points.
 
-The separate backend and its single small physical fixture are complete. No \(q=11,n=35,p=12\) preparation, physical construction, or rank run was launched. The [accepted plan](undecic-star-implementation-plan.md) and [exact resource record](undecic-star-resource-plan.json) remain the production boundary: 3 GiB per dense array, sampled 8 GiB process RSS, 300 seconds per native stage, one heavy job, and the stated disk guard.
+No \(q=11,n=35,p=12\) preparation, physical construction, or rank run was launched. A single type `050` pilot remains subject to the sole heavy-job launcher's selection after the current nonic stages, with full B/LU, physical kernel, Schur identity, and residual-rank checks required before acceptance. The [accepted plan](undecic-star-implementation-plan.md) and [exact resource record](undecic-star-resource-plan.json) retain the 3-GiB array, sampled 8-GiB process RSS, 300-second stage, and one-heavy-job limits; the pilot's disk guard must include any newly retained certification artifact.
 
 ## Backend
 

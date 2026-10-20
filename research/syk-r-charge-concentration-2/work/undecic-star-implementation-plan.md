@@ -1,8 +1,8 @@
 # Undecic symmetric-star implementation plan
 
-**Production hold.** The large undecic calculation is paused pending repair of the [shared factorization backend](nonic-mixed-101-minor-diagnostic-result.md). The independently checked small fixture remains recorded below; it does not validate the failing large-matrix path.
+**Current status.** The [safe adapter micro fixture](undecic-safe-backend-result.md) is accepted: both rank stages reached the unique overlap-safe PLUQ entry, and the exact G2 symmetric contract passed. Production independent certificate gates remain pending: full physical B versus LU, saved X versus physical B, physical Schur identity, and residual rank certification. The historical implementation and computation record below is preserved.
 
-Status: the plan was accepted and the separate backend plus the one small G2/high-bit physical fixture are implemented. The [implementation result](undecic-star-implementation-result.md) records that fixture. No physical matrix, factorization, or rank of the \(q=11,n=35,p=12\) candidate has been constructed. Production remains under the sole heavy-job launcher and awaits authorization after the outstanding nonic rank-certificate issue is resolved. The [candidate route](undecic-five-fano-route.md) supplies the family and structural gates. Those gates do not establish a physical rank.
+The separate safe rank and Schur wrappers supersede the original production entry points. No physical matrix, factorization, or rank of the \(q=11,n=35,p=12\) candidate has been constructed. A single type `050` pilot awaits the sole heavy-job launcher's explicit selection after the current nonic stages; no bulk run is authorized. The [candidate route](undecic-five-fano-route.md) supplies the family and structural gates. Those gates do not establish a physical rank.
 
 The proposed native limits are **3 GiB per dense array, 8 GiB process peak budget, and 300 seconds per native stage**, with only one heavy stage running. Use the prime \(251\) and balanced float32 field storage. Double storage for prime \(32003\) would violate the array cap on the largest undecic stars and is not part of this production plan.
 

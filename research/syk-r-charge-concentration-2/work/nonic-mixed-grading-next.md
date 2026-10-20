@@ -1,6 +1,6 @@
 # Remaining mixed orbit plan
 
-**Validation hold.** The [old-101 diagnostic](nonic-mixed-101-minor-diagnostic-result.md) disproves the historical selected minor and records a same-input inconsistency between exact sparse \(Bv=0\) and \(3949\) nonzero rows of \(Ux\) from the retained full float factor. The affected backend path has not been isolated. Every numerical closure, kernel size, and upper bound in this continuation record is now **historical reported / provisional**, pending evidence restoration.
+**Validation hold.** The [old-101 diagnostic](nonic-mixed-101-minor-diagnostic-result.md) disproves the historical selected minor and records a same-input inconsistency between exact sparse \(Bv=0\) and \(3949\) nonzero rows of \(Ux\) from the retained full float factor. The [overlapping-copy failure](nonic-pluq-overlap-result.md) has since been isolated and repaired. The [complete original-block certificate](nonic-pluq-safe-full-result.md) proves old-\(101\) rank \(17430\) and wall nullity \(744\) over \(\mathbb F_{251}\). Other numerical closures and kernel sizes in this continuation record remain **historical reported / provisional**, pending evidence restoration.
 
 The pre-hold totals were sixteen reported bounded orbits and \(1010\) characters, including fifteen reported zero orbits and \(998\) characters, with partial weighted upper sum \(12\). Those totals remain only in `historical_reported`; current accepted summaries are `null`, and no orbit has an active certified flag. This does not say the reported mathematical bounds are false. The hold may be narrowed if a specific affected path is isolated and its evidence is restored. The analytic transport, dimension, parity, and incoming information remains available.
 
@@ -24,7 +24,7 @@ The completed old-\(020\), character-\(91\), old-\(111\), and \(0O,b=2\) stages 
 
 The [character-\(24\) coupling](nonic-mixed-second-order-24-coupling.json) reported second-order rank \(872/879\), formal raw nullity at most seven, and actual incoming rank six. It consequently reported \(H^{11}\le1\) and weighted contribution at most \(12\) for \(0O,b=0\). The historical bounded count was sixteen orbits and \(1010\) characters. The partial sum \(12\) was never a global upper bound and is now provisional even as a partial upper bound.
 
-The old-\(101\) selected-minor claim is specifically disproved, while the full-\(B\) rank and backend cause remain unresolved. Its historical raw-nullity value \(714\) supplies no current kernel or mixed upper bound. The broader hold also suspends the other shared-backend numerical inputs; it is not limited to that fallback.
+The old-\(101\) selected-minor claim and historical raw-nullity value \(714\) are superseded by the repaired exact rank. Its certified wall nullity is \(744\); the [physical kernel basis](nonic-mixed-compatible-27-row-kernel.json) has now passed [complete integer annihilation and coordinate-independence checks](nonic-mixed-101-certified-residual.json). This single-block certificate does not restore any mixed orbit bound. The broader hold also suspends the other shared-backend numerical inputs.
 
 Ordinary parity forces only fourteen total cohomology dimensions, leaving \(440\) dimensions of weighted allowance above that floor. Every increase above an orbit's parity minimum is even. Thus two extra cohomology dimensions cost \(2|\mathcal O|\), not two globally. Examples of valid stopping budgets, conditional on the other orbits attaining their stated bounds, are:
 
@@ -34,13 +34,13 @@ Ordinary parity forces only fourteen total cohomology dimensions, leaving \(440\
 
 These are historical conditional budget examples, not accepted ranks. Restoring the affected numerical evidence precedes any new accepted weighted aggregation.
 
-For the last \(01,b=0\) stage, the following algebraic budget remains conditional on restoring every supporting numerical premise, including a valid actual \(714\)-dimensional old-\(101\) kernel. Write \(k_A\) for a valid raw-kernel bound at literal character \(24\), and \(T\) for a valid first-order pairing rank with that old-\(101\) kernel. Its two incoming directions would give \(T\le712\); full column rank would not be a valid target. If every other orbit has \(H=0\) except \(0O,b=0\) with \(H=1\), the conditional global upper bound is
+For the last \(01,b=0\) stage, use the corrected \(744\)-dimensional old-\(101\) kernel. The following algebraic budget remains conditional on restoring every other supporting numerical premise. Write \(k_A\) for a valid raw-kernel bound at literal character \(24\), and \(T\) for a valid first-order pairing rank with that old-\(101\) kernel. Its two incoming directions give \(T\le742\); full column rank is not a valid target. If every other orbit has \(H=0\) except \(0O,b=0\) with \(H=1\), the conditional global upper bound is
 
 $$
-12+2(k_A+714-2T-8)=2k_A+1424-4T.
+12+2(k_A+744-2T-8)=2k_A+1484-4T.
 $$
 
-Thus \(T\ge\lceil(k_A+485)/2\rceil\) suffices for the target \(454\), once those premises are established. Substituting the provisional reported value \(k_A=879\) gives the conditional threshold \(682\); rank \(712\) would give total upper bound \(334\). These substitutions are historical planning arithmetic and do not enter the current accepted ledger.
+Thus \(T\ge\lceil(k_A+515)/2\rceil\) suffices for the target \(454\), once those premises are established. Substituting the provisional reported value \(k_A=879\) gives the conditional threshold \(697\); rank \(742\) would give total upper bound \(274\). The residual cohomology bound in this substitution is \(1615-2T\). These formulas replace the former \(714\)-dimensional planning values \(1585-2T\) and \(682\); no coupling rank or accepted ledger entry follows from the corrected arithmetic. Existing manifests and snapshots containing the old dimensions remain historical evidence and must not be consumed by the repaired run.
 
 ## Historical literal pair
 
