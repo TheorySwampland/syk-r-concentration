@@ -1,8 +1,8 @@
 # Restored mixed ledger
 
-This is the explanation of the [new live ledger](nonic-mixed-restored-ledger.json). The [historical ledger](nonic-mixed-grading-ledger.json) remains unchanged and suspended; its reported weighted bound 12 is **not an accepted bound in this ledger**.
+This is the explanation of the [new live ledger](nonic-mixed-restored-ledger.json). The [historical ledger](nonic-mixed-grading-ledger.json) remains unchanged and suspended. Accepted bounds below come from the newly closed certificate chains.
 
-Currently **three orbits, covering 50 characters**, have closed accepted bounds: \((OO,b=0)\) and \((1O,b=0)\) have generic \(h^{11}=0\), and \((01,b=0)\) has \(h^{11}\le131\). Their accepted weighted contribution is at most **262**. The other 15 orbits, covering 974 characters, have no bound entered here, so the global bound remains unset.
+Currently **four orbits, covering 62 characters**, have closed accepted bounds: \((OO,b=0)\) and \((1O,b=0)\) have generic \(h^{11}=0\), \((01,b=0)\) has \(h^{11}\le131\), and \((0O,b=0)\) has \(h^{11}\le1\). Their accepted weighted contribution is at most **274**. The other 14 orbits, covering 962 characters, have no bound entered here, so the global bound remains unset.
 
 ## Accepted closure
 
@@ -12,9 +12,11 @@ The new [closed first-pairing aggregate](nonic-exact-first-pairing-result.json) 
 
 The [closed compatible-form aggregate](nonic-mixed-compatible-27-restoration.json) supplies \((1O,b=0)\): second-order rank 742 gives generic wall rank at least 78156 in dimension 78159, raw nullity at most three, and incoming rank three. Hence \(h^{11}=0\), of weight 12. Its [closed result](nonic-mixed-compatible-27-certified-result.md) uses the new 744- and one-column physical kernels and the accepted full physical and factor residual gates.
 
+The [closed saved-product aggregate](nonic-mixed-saved-product-24-restoration.json) supplies \((0O,b=0)\): the actual source identities \(U=G^{\mathsf T}K\), \(BZ=U_W\), and \(H_2=U_U^{\mathsf T}Z-Z^{\mathsf T}U_U\), together with the certified 872-dimensional terminal minor, give generic wall rank at least 78164 in dimension 78171. Raw nullity is at most seven and the established incoming rank is six, so \(h^{11}\le1\); weight 12 gives contribution at most 12. The [closed result](nonic-mixed-saved-product-24-result.md) certifies a lower bound 872 for the second-order rank, without claiming its exact rank.
+
 ## Orbit status
 
-“Pending restoration” identifies one of the remaining 15 historical bounded rows; it is not an accepted upper bound.
+“Pending restoration” identifies one of the remaining 14 historical zero-bound rows; it is not an accepted upper bound.
 
 | Orbit | Weight | Accepted \(h^{11}\) upper bound | Status |
 | --- | ---: | ---: | --- |
@@ -24,7 +26,7 @@ The [closed compatible-form aggregate](nonic-mixed-compatible-27-restoration.jso
 | 01,b0 | 2 | 131 | Accepted new first-pairing bound |
 | 01,b1 | 12 | — | Pending restoration |
 | 01,b2 | 18 | — | Pending restoration |
-| 0O,b0 | 12 | — | U/Z/H2 source accepted; 872-minor pending |
+| 0O,b0 | 12 | 1 | Accepted restored bound |
 | 0O,b1 | 72 | — | Pending restoration |
 | 0O,b2 | 108 | — | Pending restoration |
 | 11,b0 | 1 | — | Partner 001 restoration pending |
@@ -37,7 +39,7 @@ The [closed compatible-form aggregate](nonic-mixed-compatible-27-restoration.jso
 | OO,b1 | 216 | — | Pending restoration |
 | OO,b2 | 324 | — | Pending restoration |
 
-The remaining 15 historical bounded rows have not been restored, so their old reported contribution 12 is not added to 262. In particular, the accepted U/Z/H2 source identities for \((0O,b=0)\) do not replace its still-pending 872-dimensional terminal minor. The number 274 remains conditional on restoring all of those historical bounds.
+The remaining 14 historical zero-bound rows have not been restored. The accepted contribution 274 includes the newly certified contribution 12 from \((0O,b=0)\); it does not assume any pending row vanishes. A global bound of 274 remains conditional on restoring all 14 remaining zero bounds.
 
 ## Update rule
 

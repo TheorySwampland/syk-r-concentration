@@ -1,0 +1,97 @@
+{
+  "status": "accepted",
+  "accepted": true,
+  "stage": "check-b",
+  "case": {
+    "label": "221",
+    "type": [
+      2,
+      2,
+      1
+    ],
+    "rows": 16227,
+    "cols": 31803,
+    "free_size": 15576,
+    "source_dimension": 48030,
+    "source_old_character": [
+      8768,
+      12297
+    ],
+    "prime": 251,
+    "seed": 202610200351211251,
+    "coefficient_binary_sha256": "fb60c73694d36b7e4c0ce5dc2f006f72ce14844e87037bd70223ebc10d37e3f9",
+    "coefficient_json_sha256": "4725b0f551f7319f6ba0bc37acc74d9915d132dd0317188bb4a22c355832a93a",
+    "origin_manifest_sha256": "2ed9fb4190d52c3f24a50d27396cd73f1f1c9a9015ef0ee390d1479f616bfb06"
+  },
+  "build_receipt": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-build.json",
+    "sha256": "41bcb754cf99ca3b36025965b4b3ae73a69f8b911dc26f5ae79cbc7129cd66b8",
+    "byte_count": 664349
+  },
+  "data": {
+    "rows": 16227,
+    "cols": 31803,
+    "rank": 16227,
+    "matrix": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-B.bin",
+      "sha256": "6726e319177d62b170069f31c8c848ea766d0a1e24eaabc8aefd7b392949fb2f",
+      "byte_count": 14604080
+    },
+    "factor": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-B-factor.f32",
+      "sha256": "7154288e2085682814b240ac05fcd8e5ba954310cc61e5cc6755984d499fc817",
+      "byte_count": 2064269124
+    },
+    "row_order": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-row-order.u32",
+      "sha256": "6dcb71b4b4b8de9fa52822e8fdc4690d1b0de6c07b240feb6955312a00b23ace",
+      "byte_count": 64908,
+      "format": "uint32-le"
+    },
+    "column_order": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-column-order.u32",
+      "sha256": "88b5f9a37d373dc875467c31054644a47470ebaa39981776ee47f25aac5ca096",
+      "byte_count": 127212,
+      "format": "uint32-le"
+    },
+    "minor_determinant": 90,
+    "dense_source": false,
+    "preparation": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-manifest.json",
+      "sha256": "3d41de386a998c04cd5f8bd7ca71cba7ed60ce3a06f564cafdba015e08e8b6f2",
+      "byte_count": 12444
+    },
+    "construction": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-B-construction.json",
+      "sha256": "76d1fc8f4e3ca2b22c6be2d8718c5e8b1c019b11c8063b684afd38e554318272",
+      "byte_count": 20083
+    },
+    "candidate": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-B-rank.json",
+      "sha256": "adaccfed449a7082aff67e6e96aaa995c854e90517598e6bdb4bd64e509ad335",
+      "byte_count": 1291738
+    }
+  },
+  "native_result": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-B-factor-identity.json",
+    "sha256": "81dd158e4dfe3fc7238225a74fc990b28d83df17bee879d97b8e696700d1f0d3",
+    "byte_count": 3772
+  },
+  "launch": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-check-b-launch.json",
+    "sha256": "97c5e19eb0d34573601e39624f31a407713186836dd3d66d924da2e20ef21a7b",
+    "byte_count": 5355
+  },
+  "stage_record": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-check-b-stage.json",
+    "sha256": "ecb747c7e54af3141ec17131883897e1957439bb34cf21e8112a2ab617ae1502",
+    "byte_count": 4810
+  },
+  "failure": null,
+  "no_retry": true,
+  "no_refactor": true,
+  "exact_rank_certified": true,
+  "certified_rank": 16227,
+  "full_row_rank": true,
+  "direct_star_stopped": false
+}

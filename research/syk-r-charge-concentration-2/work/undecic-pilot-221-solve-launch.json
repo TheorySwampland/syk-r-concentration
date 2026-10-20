@@ -1,0 +1,70 @@
+{
+  "status": "launch_reserved_no_retry",
+  "created_utc": "2026-10-20T10:30:05.891316+00:00",
+  "pid": 50333,
+  "stage": "solve",
+  "case": {
+    "label": "221",
+    "type": [
+      2,
+      2,
+      1
+    ],
+    "rows": 16227,
+    "cols": 31803,
+    "free_size": 15576,
+    "source_dimension": 48030,
+    "source_old_character": [
+      8768,
+      12297
+    ],
+    "prime": 251,
+    "seed": 202610200351211251,
+    "coefficient_binary_sha256": "fb60c73694d36b7e4c0ce5dc2f006f72ce14844e87037bd70223ebc10d37e3f9",
+    "coefficient_json_sha256": "4725b0f551f7319f6ba0bc37acc74d9915d132dd0317188bb4a22c355832a93a",
+    "origin_manifest_sha256": "2ed9fb4190d52c3f24a50d27396cd73f1f1c9a9015ef0ee390d1479f616bfb06"
+  },
+  "build_receipt": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-build.json",
+    "sha256": "41bcb754cf99ca3b36025965b4b3ae73a69f8b911dc26f5ae79cbc7129cd66b8",
+    "byte_count": 664349
+  },
+  "command": [
+    "/Users/Reiko/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-wall-safe-rank-engine.py",
+    "--solve-certificate",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-B-rank.json",
+    "--kernel-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-X.f32",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-solve.json"
+  ],
+  "data": {
+    "accepted_B": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-B-certificate.json",
+      "sha256": "54783821bf9ee14a5553427707dfc8355f3d4c69609a33fc52ba6a87e4bd3420",
+      "byte_count": 4066
+    },
+    "candidate": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-B-rank.json",
+      "sha256": "adaccfed449a7082aff67e6e96aaa995c854e90517598e6bdb4bd64e509ad335",
+      "byte_count": 1291738
+    }
+  },
+  "resource_plan": null,
+  "disk": {
+    "free_bytes": 58182144000,
+    "required_bytes": 22728781024,
+    "reserve_bytes": 17179869184,
+    "future_dense_raw_bytes": 2954285456,
+    "one_future_failed_residual_bytes": 2527517520,
+    "current_constructor_maximum_output_bytes": 0,
+    "complete_normal_raw_bytes": 5046433668,
+    "initial_complete_raw_plus_one_failure_guard": 27454084526,
+    "no_existing_raw_artifact_subtracted": true
+  },
+  "time_limit_seconds": 300,
+  "resident_byte_cap": 8589934592,
+  "single_array_byte_cap": 3221225472,
+  "no_retry": true
+}

@@ -1,0 +1,96 @@
+{
+  "status": "accepted",
+  "accepted": true,
+  "stage": "check-s-factor",
+  "case": {
+    "label": "221",
+    "type": [
+      2,
+      2,
+      1
+    ],
+    "rows": 16227,
+    "cols": 31803,
+    "free_size": 15576,
+    "source_dimension": 48030,
+    "source_old_character": [
+      8768,
+      12297
+    ],
+    "prime": 251,
+    "seed": 202610200351211251,
+    "coefficient_binary_sha256": "fb60c73694d36b7e4c0ce5dc2f006f72ce14844e87037bd70223ebc10d37e3f9",
+    "coefficient_json_sha256": "4725b0f551f7319f6ba0bc37acc74d9915d132dd0317188bb4a22c355832a93a",
+    "origin_manifest_sha256": "2ed9fb4190d52c3f24a50d27396cd73f1f1c9a9015ef0ee390d1479f616bfb06"
+  },
+  "build_receipt": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-build.json",
+    "sha256": "41bcb754cf99ca3b36025965b4b3ae73a69f8b911dc26f5ae79cbc7129cd66b8",
+    "byte_count": 664349
+  },
+  "data": {
+    "rows": 15576,
+    "cols": 15576,
+    "rank": 15576,
+    "matrix": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-S.f32",
+      "sha256": "49e099b3a19357ea2d1ea7b116f5bcc84f74d526d6467e334a4cfbbf55c7c04d",
+      "byte_count": 970447104
+    },
+    "factor": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-S-capture.factor.f32",
+      "sha256": "a10cf32a889ea85716c29d328d955f0f49d9f5d922ec688b3b7d1434453d07a8",
+      "byte_count": 970447104
+    },
+    "row_order": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-S-capture.row-order.u32",
+      "sha256": "88e460e5a542a9e1d4823bfebe0c8c249c4dea4c4930c5a4f734a5c9a34fd334",
+      "byte_count": 62304
+    },
+    "column_order": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-221-S-capture.column-order.u32",
+      "sha256": "f7c5a08e8553139da7930fb74729976256f68fc0ad4c3206f81893b5b632190e",
+      "byte_count": 62304
+    },
+    "minor_determinant": 51,
+    "dense_source": true,
+    "candidate": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-schur.json",
+      "sha256": "dc04a06a3f54afe313ae6929b2d0e02230236be7ee043e975c2809aa40751ff1",
+      "byte_count": 2676684
+    },
+    "physical_S_gate": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-S-schur-certificate.json",
+      "sha256": "a41abb509c5530e596df157f0ff5188f4d6e80c3b926881124f52feaa0e47d07",
+      "byte_count": 4903
+    }
+  },
+  "native_result": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-S-factor-identity.json",
+    "sha256": "e82f38653e51588939e3fb93ee55f6cfd6381616d70949aa667135eae649d498",
+    "byte_count": 5101
+  },
+  "launch": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-check-s-factor-launch.json",
+    "sha256": "586c6af4598ed1c86eda3391ac84c6213485374b08eea84a7d035a4fa1b070f1",
+    "byte_count": 5152
+  },
+  "stage_record": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-221-check-s-factor-stage.json",
+    "sha256": "16b366065d5876d7bb9d963c85ebd0cd26e6b89bb4aff1a0f5d1d54c36a371f0",
+    "byte_count": 5263
+  },
+  "failure": null,
+  "no_retry": true,
+  "no_refactor": true,
+  "exact_S_rank_certified": true,
+  "physical_S_identity_verified": true,
+  "certified_S_rank": 15576,
+  "physical_wall_rank": 48030,
+  "physical_wall_nullity": 0,
+  "certified_S_determinant_mod_prime": 51,
+  "physical_wall_determinant_mod_prime": 46,
+  "physical_wall_determinant_multiplier": 183,
+  "rank_identity": "rank([[0,B],[B^T,D]])=2*rank(B)+rank(S)",
+  "determinant_identity": "det(wall)=(-1)^m*det(B_pivot)^2*det(S)"
+}

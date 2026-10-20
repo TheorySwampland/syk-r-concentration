@@ -19,15 +19,15 @@
   "historical_ledger_unchanged": true,
   "historical_weighted_bound12_accepted": false,
   "summary": {
-    "accepted_bounded_orbit_count": 3,
-    "accepted_bounded_character_count": 50,
+    "accepted_bounded_orbit_count": 4,
+    "accepted_bounded_character_count": 62,
     "accepted_zero_orbit_count": 2,
     "accepted_zero_character_count": 48,
-    "weighted_h11_upper_bound_in_accepted_sectors": 262,
+    "weighted_h11_upper_bound_in_accepted_sectors": 274,
     "global_h11_upper_bound": null,
-    "missing_accepted_bound_orbit_count": 15,
-    "missing_accepted_bound_character_count": 974,
-    "historically_bounded_orbits_still_pending": 15
+    "missing_accepted_bound_orbit_count": 14,
+    "missing_accepted_bound_character_count": 962,
+    "historically_bounded_orbits_still_pending": 14
   },
   "record": [
     {
@@ -211,23 +211,86 @@
         "201"
       ],
       "orbit_id": "0O,b0",
-      "status": "historical_bound_pending_restoration",
-      "generic_raw_nullity_upper_bound": null,
-      "generic_h11_upper_bound": null,
-      "generic_h11_bound_accepted": false,
+      "status": "accepted_restored_bound",
+      "generic_raw_nullity_upper_bound": 7,
+      "generic_h11_upper_bound": 1,
+      "generic_h11_bound_accepted": true,
       "generic_h11_zero_accepted": false,
-      "weighted_h11_upper_bound": null,
+      "weighted_h11_upper_bound": 12,
       "historical_reported": {
         "generic_raw_nullity_upper_bound": 7,
         "generic_h11_upper_bound": 1,
         "accepted_by_this_ledger": false
       },
-      "closed_evidence": [],
-      "pending_announcement": {
-        "U_Z_H2_source_gate": "parent accepted complete source identities",
-        "terminal_minor_size": 872,
-        "terminal_minor_status": "pending",
-        "consumed_in_accepted_summary": false
+      "closed_evidence": [
+        {
+          "path": "work/nonic-mixed-saved-product-24-restoration.json",
+          "bytes": 13940,
+          "sha256": "a8112fedee386936ecfc2cac26d07bb51e1181476731150befc77c58c633f47d"
+        }
+      ],
+      "generic_wall_rank_lower_bound": 78164,
+      "closure": {
+        "method": "closed saved U/Z/H2 identities and specified terminal minor with existing reduction and transport",
+        "H2_rank_lower_bound": 872,
+        "exact_H2_rank_claimed": false,
+        "generic_incoming_rank_lower_bound": 6,
+        "proof": "work/nonic-mixed-saved-product-24-result.md",
+        "proof_rechecked_for_ledger": false,
+        "new_rank_computation": false
+      },
+      "accepted_checks": {
+        "u": {
+          "checked_entries": 33231474,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-24-u-report.json",
+            "bytes": 4322,
+            "sha256": "5bcf27890095900665d1d63c703fcedb9e83a28e7124d50455343488870cfa46"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-24-u-native.json",
+            "bytes": 2693,
+            "sha256": "f4912b2620ab8d520398878ef0649baee7535467037481119a0ac35edb8032fb"
+          }
+        },
+        "z": {
+          "checked_entries": 16615737,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-24-z-report.json",
+            "bytes": 4311,
+            "sha256": "2674c41fe9068fdb0c12db7ba23e65881cd4fd8d1b86ad5f48ef5fbb3e968d17"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-24-z-native.json",
+            "bytes": 2679,
+            "sha256": "7d3bb01601a6fd45c354dd166994aef585648f2bbac5472d35ed63cdb770fa40"
+          }
+        },
+        "h2": {
+          "checked_entries": 772641,
+          "nonzero_residual_count": 0,
+          "report": {
+            "path": "work/nonic-mixed-saved-product-24-h2-report.json",
+            "bytes": 4326,
+            "sha256": "4af8743ee3e761a8c8d30175e7bcb52c74c867e83f4308ac13d5bda99842dfaa"
+          },
+          "native": {
+            "path": "work/nonic-mixed-saved-product-24-h2-native.json",
+            "bytes": 2916,
+            "sha256": "d1169b031eef2c25157fc89ac3f583e898cbf0b8fb5953472acb45fe1a7bcb0c"
+          }
+        },
+        "H2_minor": {
+          "specified_minor_size": 872,
+          "checked_entries": 760384,
+          "nonzero_residual_count": 0,
+          "certified_minor_rank": 872,
+          "rank_H2_lower_bound": 872,
+          "exact_rank_H2_claimed": false,
+          "source": "closed aggregate H2_minor and source.H2_minor_report"
+        }
       }
     },
     {
