@@ -4,6 +4,8 @@ Date: 2026-10-20. Author: Lacia research team.
 
 Status: a new obstruction to a specified structured witness family, with exact finite certificates. It does not prove or refute RC. The argument has not received a separate independent mathematical review.
 
+The subsequent [symmetry-breaking construction](symmetry-breaking-route.md) lifts all 180 endpoint isolates in the actual quotient with an explicit nondegenerate pairing. It does not supply an absolute upper bound on the remaining kernel; the obstruction below still applies when both coefficients preserve the full group.
+
 ## Result
 
 Let \(G=K_2\mathbin{\mathrm{join}}C_5\), let \(U\) have the 32 oriented-edge coordinates of \(G\), and put \(W=U\oplus\mathbb Cz\). Retain the full residual double-star diagonalizable group

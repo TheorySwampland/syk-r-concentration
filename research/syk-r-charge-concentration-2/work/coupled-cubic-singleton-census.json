@@ -1,0 +1,112 @@
+{
+  "status": "exact integer coefficient count; no wall rank computation",
+  "block_dimension": [
+    7,
+    9,
+    9,
+    10
+  ],
+  "local_free_string_polynomial": [
+    [
+      1,
+      7,
+      21,
+      7,
+      1
+    ],
+    [
+      1,
+      9,
+      36,
+      80,
+      36,
+      9,
+      1
+    ],
+    [
+      1,
+      9,
+      36,
+      80,
+      36,
+      9,
+      1
+    ],
+    [
+      1,
+      10,
+      45,
+      119,
+      119,
+      45,
+      10,
+      1
+    ]
+  ],
+  "local_cohomology_polynomial": [
+    [
+      0,
+      0,
+      0,
+      27,
+      27,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      81,
+      81,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      81,
+      81,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      81,
+      162,
+      81,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "second_ideal_layer_dimension": 9010001,
+  "fixed_common_kernel_in_second_layer": 205,
+  "singleton_active_source_dimension": [
+    107414,
+    169694,
+    169694,
+    177398
+  ],
+  "singleton_active_reduced_dimension": [
+    107209,
+    169489,
+    169489,
+    177193
+  ],
+  "nonsimple_degree_15_action_rank_bound": 189618,
+  "additional_local_geometric_open_required": true,
+  "rational_local_sample_tested_for_geometric_open": false
+}

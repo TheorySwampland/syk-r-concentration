@@ -2,14 +2,14 @@
 
 Date: 2026-10-20. Author: Lacia research team.
 
-Status: new conditional deduction with a complete argument below, awaiting independent review. The abstract reconstruction permits arbitrarily many incoming layers for its auxiliary odd coefficients. Its physical application still assumes a lower cohomology gap and stays below the second incoming layer of the physical coefficient. No new unconditional RC parameter or universal concentration theorem is claimed.
+Status: new deduction with a complete argument below, awaiting independent review. The general theorem assumes a lower cohomology gap; inherited nonic concentration supplies that premise for the degree-11 action theorem on 31 or more variables. The abstract reconstruction permits arbitrarily many incoming layers for its auxiliary odd coefficients, while the physical application stays below the second incoming layer of the physical coefficient. No new unconditional RC parameter or universal concentration theorem is claimed.
 
 ## Result
 
 Let $q,r$ be odd, $r\ge3$, let $t\ge1$, and put $p=q+t$. Assume
 
 \[
-q\ge3r+1,\qquad 2r+t\le q-1,\qquad n\ge2p+q.
+q\ge3r,\qquad 2r+t\le q-1,\qquad n\ge2p+q.
 \tag{1}
 \]
 
@@ -57,6 +57,7 @@ Examples satisfying all displayed inequalities are:
 
 | $q$ | $t=p-q$ | $r$ | $p$ | Wall $n$ | Bound $R$ |
 | ---: | ---: | ---: | ---: | ---: | ---: |
+| 9 | 2 | 3 | 11 | 31 | 455 |
 | 11 | 2 | 3 | 13 | 37 | 680 |
 | 11 | 3 | 3 | 14 | 39 | 816 |
 | 11 | 4 | 3 | 15 | 41 | 969 |
@@ -65,14 +66,14 @@ Examples satisfying all displayed inequalities are:
 | 21 | 5 | 5 | 26 | 73 | 201,376 |
 | 27 | 10 | 5 | 37 | 101 | 962,598 |
 
-The rows with $t\ge r$ require the incoming Koszul ladder below: a single auxiliary odd coefficient does not act injectively on the correction degree. The lower-gap premise in (4) has not been proved at all these parameters. These are conditional action-rank statements, not additions to the unconditional RC coverage table.
+The rows with $t\ge r$ require the incoming Koszul ladder below: a single auxiliary odd coefficient does not act injectively on the correction degree. The lower-gap premise in (4) is known for the nonic row, so its action-rank bound is unconditional. That premise has not been proved at all the other displayed parameters. None of these action bounds alone adds a parameter to the unconditional RC coverage table.
 
 ## A uniform cubic-star range
 
 For $r=3$, all numerical conditions above hold throughout
 
 \[
-q\ge11\text{ odd},\qquad
+q\ge9\text{ odd},\qquad
 1\le t\le q-7,\qquad n\ge2(q+t)+q.
 \tag{5a}
 \]
@@ -98,21 +99,65 @@ M\left(1-\frac{R}{\binom u3}\right)
 \end{aligned}
 \]
 
-This gives the full-packing inequality in (3). For the final incidence, put $B=\binom{u-t-3}{3}$. The hockey-stick identity and $q-3\ge8$ give
+This gives the full-packing inequality in (3). For the final incidence, put $B=\binom{u-t-3}{3}$. The hockey-stick identity and $q-3\ge6$ give
 
 \[
 B-R\ge(q-3)\binom{u-p}{2}
-\ge8\binom{u-p}{2}>\binom u2
+\ge6\binom{u-p}{2}>\binom u2
 \ge\binom u{t\bmod3}.
 \]
 
-The strict inequality follows from $u-p\ge(u+4)/2$. Finally, (1) is $q\ge10$ and $t\le q-7$, which are already supplied. This proves (5a)–(5b) in every ambient dimension in the stated range. For $q=11$, it reaches $p=12,13,14,15$ conditionally, with respective wall bounds $560,680,816,969$. It does not provide the required lower-gap premise or a wall witness at the missing degrees.
+The strict inequality follows from $u-p\ge(u+4)/2$. Finally, (1) is $q\ge9$ and $t\le q-7$, which are already supplied. This proves (5a)–(5b) in every ambient dimension in the stated range. For $q=11$, it reaches $p=12,13,14,15$ conditionally, with respective wall bounds $560,680,816,969$. It does not provide the required lower-gap premise or a wall witness at the missing degrees.
+
+## An unconditional nonic action bound
+
+Take $q=9$, $r=3$, $t=2$, and $p=11$. The accepted nonic RC theorem on $30$ variables gives $H^j=0$ for every $j\le10$, since $2j-30<-9$ there. Spectators preserve this lower gap. Hence the premise of (4) is established for every $n\ge31$, and on a full coefficient open every nonboundary degree-11 form satisfies
+
+\[
+\operatorname{codim}
+\{\gamma\in\Lambda^8W:
+       \alpha\gamma\in\beta\Lambda^{10}W\}
+\ge\binom{n-16}{3}.
+\tag{5c}
+\]
+
+At $n=31$, the bound is $\binom{15}{3}=455$. For an explicit check of the newly admitted endpoint, $u=26$, $m=6$, $M=8$, and
+
+\[
+8(455-1)=3632<3\binom{26}{3}=7800,
+\qquad
+\binom{21}{3}-455=875>\binom{26}{2}=325.
+\]
+
+The generic incoming space in degree $11$ is the actual image $\beta\Lambda^2W$. Multiplication by $\beta$ in degree $2$ is injective on the established lower-gap open, so its dimension is exactly
+
+\[
+I_{11}(31)=\binom{31}{2}=465.
+\]
+
+It follows that any one actual nonic coefficient on $31$ variables with
+
+\[
+\dim\ker\bigl(\beta:\Lambda^{11}W\longrightarrow\Lambda^{20}W\bigr)
+\le465+455=920
+\tag{5d}
+\]
+
+would settle the first uncovered nonic dimension $N=32$. To see this, its rank condition defines a nonempty open that intersects the coefficient open of (5c) and the lower-gap open. On that intersection, removing the full incoming space gives $h_\beta^{11}\le455$. The actual one-variable cone for $C=\beta+x\gamma$ has $H_C^{11}$ equal to the kernel of the induced map
+
+\[
+\gamma:H_\beta^{11}\longrightarrow H_\beta^{19},
+\]
+
+because $H_\beta^{10}=0$. For each nonzero class, (5c) gives coefficient codimension at least $455$ for its annihilation. Incidence over the projective class space, of dimension at most $454$, therefore supplies a coefficient $\gamma$ making this map injective. Lower degrees vanish by the same cone and the established lower gap; top-wedge duality then gives the complete RC profile at $N=32$.
+
+No coefficient satisfying (5d) is supplied here. The unconditional result is the action-rank lower bound; $920$ is its sufficient raw-kernel target, including the incoming dimension $465$ exactly once.
 
 ## Source
 
 The [existing odd-star theorem](higher-star-route.md) treats the vector correction $t=1$. The present argument extends its reconstruction to exterior corrections and gives an explicit finite ladder that retains auxiliary incoming spaces. The support-division and global-lifting mechanism follows the actual incoming-quotient method of the pinned upstream [all-layer quotient Koszul theorem](https://github.com/chimingchang/syk-r-concentration/blob/f429890f86e15b07b2a4dec3ac01ee1cbb96920c/research/rc-universal-acacia-20261013/work/universal-structure/all-layer-quotient-koszul-and-fourth-band-star-rank.md), especially Sections 3, 5–7, and 10. The full source was read for this deduction.
 
-The pinned upstream [uniform line-quotient construction, Section 2](https://github.com/chimingchang/syk-r-concentration/blob/f429890f86e15b07b2a4dec3ac01ee1cbb96920c/research/rc-universal-acacia-20261013/work/universal-structure/uniform-line-quotient-gap-from-coupled-blocks.md) supplies a full coefficient open with injection through degree $s$ on every line quotient in dimension at least $q+2s+3$, for $s\le q-1$. Its fixed-quotient consequence gives injection through degree $s$ on $q+2s+2$ variables. These are the only coefficient-injection inputs used here.
+The pinned upstream [uniform line-quotient construction, Section 2](https://github.com/chimingchang/syk-r-concentration/blob/f429890f86e15b07b2a4dec3ac01ee1cbb96920c/research/rc-universal-acacia-20261013/work/universal-structure/uniform-line-quotient-gap-from-coupled-blocks.md) supplies a full coefficient open with injection through degree $s$ on every line quotient in dimension at least $q+2s+3$, for $s\le q-1$. For the separate general-support compatibility injection, the accepted [full RC theorem through $3q+2$](https://github.com/chimingchang/syk-r-concentration/blob/f429890f86e15b07b2a4dec3ac01ee1cbb96920c/research/rc-universal-acacia-20261013/work/universal-structure/degree-q-vanishing-full-rc-through-3q-plus-two.md) gives a smaller even-dimensional seed: degree-$j$ injection for $j<q$ on $q+2j+1$ variables. The latter removes one variable from the compatibility requirement and allows $q=3r$.
 
 ## An arbitrary large odd-form space supplies a tuple
 
@@ -296,13 +341,19 @@ F_A:K_A\longrightarrow\Lambda^{r+t}(W/A).
 
 The map $F_A$ is unique. If $\beta v$ is divisible by $a_A$, every-line injection forces $v$ to be divisible by $a_A$. But $t-1<k$, by (1), so $v=0$. In particular the star image has zero intersection with the full incoming space and forms a subbundle of the constant quotient in (15). This is a literal primitive obtained from the actual quotient, rather than an arbitrary local section.
 
-For a general $A$, impose injection of $\beta_A$ in degree $2r+t$. This defines another nonempty full coefficient open because $2r+t\le q-1$ and the quotient dimension obeys
+For a general $A$, impose injection of $\beta_A$ in degree $j=2r+t$. The accepted full RC range supplies this injection on the even seed dimension
 
 \[
-u\ge2q+2t+r+1\ge q+2(2r+t)+2.
+n_0=q+2j+1\le3q-1,\qquad 2j-n_0=-q-1.
 \]
 
-Here the last inequality is precisely $q\ge3r+1$. The quotient equation from (15) is
+Indeed $j<q$, so $H^j=0$ there means literal injection with no incoming space. The same coefficient is injective in every lower degree, and adding spectators preserves these injections. Consequently the desired compatibility injection defines a nonempty full coefficient open whenever
+
+\[
+u\ge2q+2t+r+1\ge q+2(2r+t)+1.
+\]
+
+The last inequality is precisely $q\ge3r$. Projection to a fixed support quotient is surjective on coefficient spaces, so the fixed-support injection open gives injection for a general $A$ before $\alpha$ is chosen. The quotient equation from (15) is
 
 \[
 \alpha_A\eta=(-1)^{k(p-q)}\beta_AF_A(\eta)
@@ -320,7 +371,7 @@ The imposed injection makes this literal compatibility. If $\rho<R$, conditions 
 
 ## Extension and the rank contradiction
 
-The bad supports contained entirely in the complement of $\mathcal G$ have codimension at least $k$ in $\operatorname{Gr}(k,W)$, by the independent-frame argument used in the odd-star note. Here $k\ge2r\ge6$. Hence every divisor has a generic point where (16) is regular.
+The bad supports contained entirely in the complement of $\mathcal G$ have codimension at least $k$ in $\operatorname{Gr}(k,W)$, by the independent-frame argument used in the odd-star note. Here $k\ge2r-1\ge5$. Hence every divisor has a generic point where (16) is regular.
 
 At that divisor's DVR, the saturated star-kernel sheaf and its quotient are free, and its special fiber $K_0$ has codimension at most $\rho$. A pole of $w_A$ would have a nonzero leading coefficient $w_0\in\Lambda^tQ_0$ annihilated by every $\eta\in K_0$. The elementary monomial rank bound gives
 

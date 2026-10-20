@@ -2,7 +2,7 @@
 
 Updated 2026-10-20. The exact [Physics Atlas #39 proposition](../input/39-syk-r-charge-concentration.md) is **neither proved nor refuted**. The universal quantifiers over odd $q\ge3$, all $N\ge q$, and the full complex coefficient spaces remain the objective.
 
-This unit has read [ENTRY.md](../ENTRY.md) in full and integrated the specified prior research. Its main new result is a higher-degree coefficient-action bound, now permitting odd star degree $r\le q/3$ at the next concentration wall. A finite incoming Koszul ladder extends the reconstruction conditionally to higher exterior degrees. Exact character and support obstructions exclude several proposed graph witness families. Complete derivations and executable records are linked below. The new results have been read for integration but have not received a separate independent mathematical review; they remain awaiting review.
+This unit has read [ENTRY.md](../ENTRY.md) in full and integrated the specified prior research. Its main new results are higher-degree coefficient-action bounds and partial upper bounds for an actual coupled-cubic wall construction. Odd star degree $r\le q/3$ is now available, including a degree-11 nonic action bound of $455$. Four disjoint cubic generators on $7+9+9+10$ variables give a candidate whose residual wall nullity must be at most $112$; actual coefficient incidence removes all extra cycles on its third ideal layer and on specified parts of its second layer. A separate explicit symmetry-breaking coefficient gives a nondegenerate $360$-dimensional endpoint pairing. None of these partial results supplies the full wall upper bound. Complete derivations and executable records are linked below. The new results have been read for integration but have not received a separate independent mathematical review; they remain awaiting review.
 
 ## Inherited boundary
 
@@ -80,11 +80,21 @@ Specifically, one actual coefficient on $3q+2$ variables with degree-$(q+1)$ mul
 
 Neither required witness has been constructed. The two-block coefficient is an auxiliary degree-$r$ reconstruction tool, not the degree-$q$ wall witness. A lower bound on the action of every individual class does not supply the missing upper bound on the number of classes.
 
+The [scaled extension](../work/scaled-star-propagation.md) carries the same linear range $q\ge3r$ to every $n\ge3q+2$. With
+
+\[
+\delta=\frac{\binom{q+r+2}{r}}{\binom{2q+r+3}{r}},
+\]
+
+the primary action rank is at least $\left\lceil\delta\binom{n-q+1+r}{r}\right\rceil$, and the degree-$\ell$ counterpart is at least $\left\lceil\delta\binom{n-\ell+r}{r}\right\rceil$. A random coordinate restriction supplies the auxiliary coefficient with its full lower cohomology gap, so spectators preserve the needed exactness. The note gives an explicit cumulative binomial formula propagating any future wall upper bound to larger dimensions.
+
+This propagation has not added a vanishing range. In fact the inherited degree-$q$ theorem already implies generic $H_C^{q+1}=0$ for every $N\ge4q+1$: combine its coefficient on $3q+1$ variables with a disjoint $q$-variable volume. The two complexes have bottom homology degrees at least $q+1$ and $1$, so their sum has bottom degree at least $q+2$. This low-degree statement does not establish full RC in larger dimensions.
+
 ## Higher exterior correction
 
 The [finite Koszul ladder](../work/higher-layer-route.md) treats corrections in $\Lambda^tW$, including $t\ge r$, where an auxiliary odd coefficient has a nonzero incoming space. It constructs a tuple of actual odd forms in every sufficiently large coefficient subspace. Exactness of successive quotient complexes reconstructs the correction while retaining their full generated ideal; a final multiplication incidence removes the residual term.
 
-One uniform consequence is the following conditional statement. Let $q\ge11$ be odd, $1\le t\le q-7$, $p=q+t$, and $n\ge2p+q$. **Assume** that a generic $q$-form on $n-1$ variables has $H^j=0$ for every $j<p$. Then, on a full coefficient open chosen before $\alpha$, every $\alpha\notin\beta\Lambda^tW$ satisfies
+One uniform consequence is the following conditional statement. Let $q\ge9$ be odd, $1\le t\le q-7$, $p=q+t$, and $n\ge2p+q$. **Assume** that a generic $q$-form on $n-1$ variables has $H^j=0$ for every $j<p$. Then, on a full coefficient open chosen before $\alpha$, every $\alpha\notin\beta\Lambda^tW$ satisfies
 
 \[
 \operatorname{codim}\{\gamma\in\Lambda^{q-1}W:
@@ -94,6 +104,28 @@ One uniform consequence is the following conditional statement. Let $q\ge11$ be 
 \]
 
 For $q=11$ and $p=13,14,15$, its respective wall bounds are $680,816,969$. The lower-gap premise is not established at all these parameters, and (5) supplies neither that premise nor a physical wall witness. The auxiliary ladder handles arbitrarily many of its own incoming layers; the stated physical application remains below the second incoming layer of $\beta$.
+
+For $q=9$, $p=11$, and $n=31$, the inherited RC theorem on 30 variables supplies the premise. Thus the action bound **455** is unconditional. The actual incoming space $\beta\Lambda^2W$ has dimension $\binom{31}{2}=465$. Any one actual nonic coefficient on 31 variables with degree-11 raw kernel dimension at most **920** would therefore prove full RC at the first missing nonic dimension, $N=32$, by the one-variable cone and coefficient incidence. No such witness is supplied.
+
+## Coupled-cubic candidate
+
+The [coupled-cubic construction](../work/coupled-cubic-ideal-route.md) addresses an actual upper-bound problem at $(q,n)=(11,35)$. Split the variable space into blocks of dimensions $7,9,9,10$, fix cubic forms $a_i$ with the certified local ranks, and set
+
+\[
+E=\Lambda V,\qquad J=(a_1,a_2,a_3,a_4),\qquad
+C=\sum_{i=1}^4a_i b_i,\quad b_i\in E^8.
+\]
+
+The common annihilator $R=\operatorname{Ann}(J)^{12}$ has dimension **448**. An exact partition census shows that this is the unique compatible partition among four disjoint cubic generators: every other partition forces at least $784$ common kernel vectors. On a nonempty coefficient open, the incoming space $CV$ has dimension $35$ and intersects $R$ trivially. Hence the fixed radical $R+CV$ has dimension $483$, leaving a sufficient residual nullity target of **112** under the raw target $595$.
+
+There are now two positive partial upper bounds for this family.
+
+* The third ideal layer $T=(J^3)^{12}$ has dimension $26,066$, with $\dim(T\cap R)=34$. For every class outside $R$, some nonzero fifteen-form $a_i\alpha$ gives actual multiplier rank at least $\binom{20}{8}=125,970$. Incidence over the $26,032$-dimensional quotient proves $\ker(C|_T)=T\cap R$ for generic actual $C\in J^{11}$.
+* The [second-layer continuation](../work/coupled-cubic-singleton-stratum.md) treats $L_i=(J^2)^{12}\cap\bigcap_{j\ne i}\ker a_j$. On a further nonempty local cubic open, every nonzero $a_i\alpha$ arising here is nondecomposable, improving its multiplier-rank bound to $189,618$. Since $\dim(L_i/(R\cap L_i))\le177,193$, the same incidence proves $\ker(C|_{L_i})=R\cap(J^2)^{12}$, of dimension **205**, simultaneously for all four $i$.
+
+These coefficient opens intersect each other and the incoming-separation open. The stored rational local cubic sample certifies the ranks used in the third-layer result. The additional geometric open for the second-layer statement is proved nonempty analytically; that specific sample has not been checked against it.
+
+The full second layer has dimension $9,010,001$, while $E^{12}$ has dimension $834,451,800$. The four $L_i$ do not exhaust the second layer, and injection on each does not establish injection on their sum. Cycles with several nonzero cubic actions, the remaining source layers, and the residual nullity-$112$ target remain unresolved. The [local rational certificate](../work/coupled-cubic-local-certificate.json), [partition and third-layer census](../work/coupled-cubic-ideal-census.json), and [second-layer census](../work/coupled-cubic-singleton-census.json) preserve the exact small computations; no full wall matrix was allocated.
 
 ## Graph obstruction
 
@@ -116,6 +148,10 @@ The [literal support obstruction](../work/graph-pairing-route.md) also excludes 
 
 On a critical injection locus, the contact construction has wall cohomology $2d+e$, where $e$ is the corank of its actual endpoint pairing. The sufficient condition is $2d+e\le560$. The parallel-edge family's contact reduction still leaves a zero-character matrix of size 95,142, requiring more than the available memory for a dense matrix. No such matrix was allocated or rank-tested. A further analytic decomposition or a different construction is needed.
 
+The subsequent [symmetry-breaking construction](../work/symmetry-breaking-route.md) acts on the actual cohomology quotient. With $\omega$ the edge-pair symplectic form and an explicitly specified twelve-coordinate vector $v$, the degree-nine form $\delta=\omega^4v/24$ pairs all 180 known endpoint isolates with 180 universal $\beta$-cycle partners. An integral diagonal minor gives a **360-dimensional nondegenerate restriction**, for every full-$H$-invariant $\beta$, also after adding any invariant degree-nine coefficient. A different coefficient preserving the connected subgroup $H^0$ gives a 160-dimensional nondegenerate restriction; its isolate-to-universal-partner rank $80$ is optimal within that mechanism.
+
+These are partial quotient ranks. A relative gain of $360$ for the whole endpoint map is proved only when the starting invariant coefficient has no $z$ term. That starting family has endpoint corank at least $980$ and raw wall corank at least $1344$, so the guaranteed gain alone is insufficient. Pure $\delta$ also has 180 independent kernel classes of its own. No absolute upper bound on the remaining endpoint kernel or the critical cohomology has been obtained.
+
 ## Other retained result
 
 The [structural route](../work/structural-route.md) gives an exact two-variable cone criterion and proves that the restricted ansatz $C+xyB$ always fails at the cubic parameter $(N,q)=(8,3)$. It also gives a reproducible quintic mixed-product certificate: an $1820\times1820$ matrix has rank 1804 over $\mathbb F_{32003}$. This supplies an alternative construction for the already covered pair $(18,5)$. Its sufficient mixed-annihilator condition is dimensionally impossible for $q\ge7$, so that condition cannot prove uniform RC.
@@ -124,10 +160,18 @@ The [obstruction route](../work/obstruction-route.md) finds no generic counterex
 
 The [critical-kernel route](../work/critical-kernel-route.md) derives an exact moving-kernel resolvent identity. Its cubic term restricts the tensor support to affinely collinear joint characters when the physical pencil is diagonalizable. It also proves a limitation: abstract tensor balance and even a closed semisimple pencil permit the sharp bound $\dim K=\dim A/3$, exponential at the exterior ambient dimension. Balanced irreducible Cartan examples provide another family with large regular kernels. Thus a sufficiently small upper bound must use additional exterior-algebra structure; semisimplicity alone would not finish the wall construction.
 
+The [two-variable induction](../work/induction-route.md) retains the exact secondary correction for $C+xA+yB+xyD$, including its duality sign and the resulting full cohomology polynomial. A small actual cubic example removes three classes entirely through this secondary term. Contraction coefficients are identified as shear directions and cannot be counted as independent primary actions. A complete character census excludes every single-bidegree tensor family at the current nonic and eleven-form odd-wall targets, forcing raw coranks at least $1,621,263$ and $9,398,688$, respectively.
+
+The [geometric route](../work/geometric-route.md) constructs full-support, factorless, semistable square-zero forms in every even degree $p\ge6$. They occur as actual nonboundary off-window cycles for special coefficients, disproving a proposed blanket instability mechanism. An incidence bound excludes each fixed such orbit from generic coefficients, so this is not a generic RC counterexample. The [sheaf comparison](../work/geometric-sheaf-note.md) identifies the outgoing maximal minor as the missing acyclicity input; incoming codimension alone does not supply it.
+
+The [quintic recurrence assessment](../work/quintic-recurrence-route.md) separates two different targets. The saved $46,795$-dimensional remainder has quintic input but septic output on 23 variables, already covered; it cannot establish quintic $N=42$. A genuine sufficient route to quintic $42$ is a strong quintic on 27 variables followed by the accepted fifteen-variable transfer. The simplest invariant seed on $\operatorname{Sym}^{26}\mathbb C^2$ fails: its degree-11 alternating pairing forces at least 177 genuine classes, or 2,942 under lower exactness. The unrestricted strong-27 seed remains open, and no large matrix calculation was launched.
+
 ## Continuation
 
-The most direct missing input remains an upper bound or actual witness matching (3). The full-root seven-vertex graph class and the jointly residual-invariant double-star construction are now excluded. The parallel-edge family remains dimensionally compatible, but both its critical cohomology and endpoint pairing need actual upper bounds. A useful next step is an analytic reduction of its shared-coefficient pairing, or a construction that breaks the obstructing symmetries without losing control of the incoming space.
+The most direct missing input remains an upper bound or actual witness matching (3), or the nonic raw target $920$. The coupled-cubic family now supplies partial upper bounds on fixed source subspaces; its next obstacle is the part of the second layer where several cubic actions are nonzero, followed by control of the full residual quotient. Stratifying these actual actions may permit stronger incidence estimates, but the shared multiplier coefficients and the incoming quotient must be retained.
 
-The auxiliary exact-coefficient problem now permits star degree proportional to $q$. Further numerical enlargement of that bound alone will not close the gap. The higher-layer ladder supplies a route to later action bounds once the lower gap is known, while retaining a separate unresolved requirement for relative tuple exactness through higher physical incoming layers.
+The symmetry-breaking graph coefficient provides another concrete direction, with an exact quotient pairing already established. Its remaining endpoint and critical kernels require absolute upper bounds. The parallel-edge family is also dimensionally compatible, but its large zero-character block still needs an analytic reduction. Jointly invariant double-star coefficients and full-root simple seven-vertex graph coefficients are excluded at the eleven-form target.
+
+The auxiliary exact-coefficient problem now permits star degree proportional to $q$ in all larger ambient dimensions. Further numerical enlargement of that bound alone will not close the gap. The higher-layer ladder supplies later action bounds once the lower gap is known, while retaining a separate unresolved requirement for relative tuple exactness through higher physical incoming layers.
 
 All source inputs and the older research unit were left unchanged. The full RC objective remains active and unresolved.

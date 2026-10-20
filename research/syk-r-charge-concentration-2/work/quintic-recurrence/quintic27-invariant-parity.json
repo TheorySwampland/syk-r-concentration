@@ -1,0 +1,23 @@
+{
+  "representation": "Sym^26 C^2",
+  "interaction_order": 5,
+  "quintic_invariant_dimension": 1,
+  "degree_11_source": 13037895,
+  "incoming_rank_under_lower_exactness": 295983,
+  "required_degree_11_rank": 12741912,
+  "critical_quotient": "Lambda^11 - Lambda^6 + Lambda^1",
+  "odd_multiplicity": [
+    [0, 317], [2, 1411], [3, 1859], [5, 2893], [7, 3849],
+    [8, 4377], [11, 5459], [13, 6079], [16, 6819], [17, 6897],
+    [18, 7081], [20, 7207], [22, 7197], [23, 7083], [24, 7065],
+    [26, 6827], [28, 6497], [35, 4835], [39, 3801], [40, 3585],
+    [42, 3093], [43, 2831], [44, 2635], [45, 2391], [50, 1493],
+    [51, 1321], [53, 1053], [55, 825], [56, 739], [57, 635],
+    [59, 481], [60, 425], [66, 161], [75, 23], [80, 7],
+    [85, 1], [86, 1], [88, 1]
+  ],
+  "forced_h11_under_lower_exactness": 2942,
+  "max_expected_multiplicity": [20, 7207],
+  "execution": "Exact integer character dynamic programming was run once inline; no exterior matrix was constructed. The saved source preserves that computation and includes dimension sanity assertions that were not separately rerun.",
+  "scope": "Every SL2-invariant quintic on Sym^26 fails strongness. Under lower exactness, the degree-11 quotient pairing is alternating while each irreducible integer-spin form is symmetric, forcing a radical in every odd multiplicity space listed. If lower exactness fails, strongness already fails. This does not exclude unrestricted quintics."
+}

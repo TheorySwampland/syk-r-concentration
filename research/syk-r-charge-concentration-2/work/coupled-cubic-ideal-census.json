@@ -1,0 +1,433 @@
+{
+  "parameters": {
+    "dimension": 35,
+    "coefficient_degree": 11,
+    "source_degree": 12,
+    "raw_corank_target": 595
+  },
+  "method": "elementary local kernel lower bound plus tensor intersection",
+  "cubic_nine_external_input": "Lundqvist\u2013Nicklasson, arXiv:1803.03563v1, Proposition 4.4",
+  "census": [
+    {
+      "block_count": 1,
+      "partition_count": 1,
+      "minimum": {
+        "block": [
+          35
+        ],
+        "forced_common_kernel": 28048800
+      },
+      "compatible_with_595": [],
+      "smallest_twelve": [
+        {
+          "block": [
+            35
+          ],
+          "forced_common_kernel": 28048800
+        }
+      ]
+    },
+    {
+      "block_count": 2,
+      "partition_count": 15,
+      "minimum": {
+        "block": [
+          17,
+          18
+        ],
+        "forced_common_kernel": 814425
+      },
+      "compatible_with_595": [],
+      "smallest_twelve": [
+        {
+          "block": [
+            17,
+            18
+          ],
+          "forced_common_kernel": 814425
+        },
+        {
+          "block": [
+            15,
+            20
+          ],
+          "forced_common_kernel": 995787
+        },
+        {
+          "block": [
+            16,
+            19
+          ],
+          "forced_common_kernel": 995787
+        },
+        {
+          "block": [
+            13,
+            22
+          ],
+          "forced_common_kernel": 1565865
+        },
+        {
+          "block": [
+            14,
+            21
+          ],
+          "forced_common_kernel": 1565865
+        },
+        {
+          "block": [
+            11,
+            24
+          ],
+          "forced_common_kernel": 2612385
+        },
+        {
+          "block": [
+            12,
+            23
+          ],
+          "forced_common_kernel": 2612385
+        },
+        {
+          "block": [
+            10,
+            25
+          ],
+          "forced_common_kernel": 4321701
+        },
+        {
+          "block": [
+            9,
+            26
+          ],
+          "forced_common_kernel": 4624542
+        },
+        {
+          "block": [
+            7,
+            28
+          ],
+          "forced_common_kernel": 7047270
+        },
+        {
+          "block": [
+            8,
+            27
+          ],
+          "forced_common_kernel": 7047270
+        },
+        {
+          "block": [
+            6,
+            29
+          ],
+          "forced_common_kernel": 11373570
+        }
+      ]
+    },
+    {
+      "block_count": 3,
+      "partition_count": 70,
+      "minimum": {
+        "block": [
+          11,
+          11,
+          13
+        ],
+        "forced_common_kernel": 13913
+      },
+      "compatible_with_595": [],
+      "smallest_twelve": [
+        {
+          "block": [
+            11,
+            11,
+            13
+          ],
+          "forced_common_kernel": 13913
+        },
+        {
+          "block": [
+            11,
+            12,
+            12
+          ],
+          "forced_common_kernel": 18233
+        },
+        {
+          "block": [
+            9,
+            13,
+            13
+          ],
+          "forced_common_kernel": 31211
+        },
+        {
+          "block": [
+            10,
+            11,
+            14
+          ],
+          "forced_common_kernel": 49445
+        },
+        {
+          "block": [
+            10,
+            12,
+            13
+          ],
+          "forced_common_kernel": 49445
+        },
+        {
+          "block": [
+            9,
+            11,
+            15
+          ],
+          "forced_common_kernel": 62747
+        },
+        {
+          "block": [
+            9,
+            12,
+            14
+          ],
+          "forced_common_kernel": 66311
+        },
+        {
+          "block": [
+            7,
+            13,
+            15
+          ],
+          "forced_common_kernel": 76391
+        },
+        {
+          "block": [
+            7,
+            14,
+            14
+          ],
+          "forced_common_kernel": 101339
+        },
+        {
+          "block": [
+            8,
+            13,
+            14
+          ],
+          "forced_common_kernel": 101339
+        },
+        {
+          "block": [
+            10,
+            10,
+            15
+          ],
+          "forced_common_kernel": 154646
+        },
+        {
+          "block": [
+            7,
+            11,
+            17
+          ],
+          "forced_common_kernel": 176291
+        }
+      ]
+    },
+    {
+      "block_count": 4,
+      "partition_count": 150,
+      "minimum": {
+        "block": [
+          7,
+          9,
+          9,
+          10
+        ],
+        "forced_common_kernel": 448
+      },
+      "compatible_with_595": [
+        {
+          "block": [
+            7,
+            9,
+            9,
+            10
+          ],
+          "forced_common_kernel": 448
+        }
+      ],
+      "smallest_twelve": [
+        {
+          "block": [
+            7,
+            9,
+            9,
+            10
+          ],
+          "forced_common_kernel": 448
+        },
+        {
+          "block": [
+            7,
+            7,
+            10,
+            11
+          ],
+          "forced_common_kernel": 784
+        },
+        {
+          "block": [
+            7,
+            8,
+            10,
+            10
+          ],
+          "forced_common_kernel": 784
+        },
+        {
+          "block": [
+            8,
+            9,
+            9,
+            9
+          ],
+          "forced_common_kernel": 1792
+        },
+        {
+          "block": [
+            7,
+            7,
+            9,
+            12
+          ],
+          "forced_common_kernel": 3136
+        },
+        {
+          "block": [
+            7,
+            8,
+            9,
+            11
+          ],
+          "forced_common_kernel": 3136
+        },
+        {
+          "block": [
+            8,
+            8,
+            9,
+            10
+          ],
+          "forced_common_kernel": 3136
+        },
+        {
+          "block": [
+            6,
+            7,
+            11,
+            11
+          ],
+          "forced_common_kernel": 4870
+        },
+        {
+          "block": [
+            3,
+            10,
+            11,
+            11
+          ],
+          "forced_common_kernel": 7291
+        },
+        {
+          "block": [
+            6,
+            9,
+            10,
+            10
+          ],
+          "forced_common_kernel": 7438
+        },
+        {
+          "block": [
+            6,
+            9,
+            9,
+            11
+          ],
+          "forced_common_kernel": 7936
+        },
+        {
+          "block": [
+            3,
+            9,
+            11,
+            12
+          ],
+          "forced_common_kernel": 13531
+        }
+      ]
+    }
+  ],
+  "compatible_four_block": {
+    "block": [
+      7,
+      9,
+      9,
+      10
+    ],
+    "exact_generic_degree_three_local_kernel": [
+      28,
+      4,
+      4,
+      1
+    ],
+    "common_kernel": 448,
+    "incoming_dimension_on_nonempty_open": 35,
+    "disjoint_forced_radical": 483,
+    "remaining_quotient_nullity_target": 112
+  },
+  "third_ideal_power": {
+    "local_free_rank_prefix": [
+      [
+        1,
+        7,
+        21,
+        7
+      ],
+      [
+        1,
+        9,
+        36,
+        80
+      ],
+      [
+        1,
+        9,
+        36,
+        80
+      ],
+      [
+        1,
+        10,
+        45,
+        119
+      ]
+    ],
+    "local_degree_three_homology": [
+      27,
+      3,
+      3,
+      0
+    ],
+    "degree_three_free_tensor": 6508,
+    "degree_twelve_dimension": 26066,
+    "common_annihilator_intersection": 34,
+    "reduced_dimension": 26032,
+    "uniform_coefficient_action_rank": 125970,
+    "projective_source_dimension": 26031,
+    "strict_incidence_inequality": true
+  }
+}
