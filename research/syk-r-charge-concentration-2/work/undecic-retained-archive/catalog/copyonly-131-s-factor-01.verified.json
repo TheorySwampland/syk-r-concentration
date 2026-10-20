@@ -1,0 +1,172 @@
+{
+  "action": "copy",
+  "active_holder_check": {
+    "executable": "/usr/sbin/lsof",
+    "open_holder_count": 0,
+    "returncode": 1,
+    "stderr": ""
+  },
+  "admission": {
+    "bytes": 11423,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2-131-admission.json",
+    "sha256": "7e5bd1306226f0970f992198ce35be6e2e77b1d26967d326462943bf9fef9a6b"
+  },
+  "all_archive_and_evidence_files_preserved": true,
+  "artifact": {
+    "accepted_certificate": {
+      "bytes": 19227,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-131-certificate.json",
+      "sha256": "2ffd4473a3d1ab82b848371e0a5f00e7dc5cf64915a707e395eef0a62e1b8d6b"
+    },
+    "accepted_identity": {
+      "bytes": 5104,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-131-S-factor-identity.json",
+      "sha256": "e4d0ed53afc5c3f23bdfd3e8b6ac5f996175e8afd97d207434ae955dd9825ab5"
+    },
+    "artifact": "131-S-factor",
+    "closed_case": "131",
+    "identity_field": {
+      "bytes": "factor_mapped_bytes",
+      "path": "factor_input",
+      "sha256": "factor_sha256"
+    },
+    "logical_alias": [
+      "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-131-S-capture.factor.f32"
+    ],
+    "original": {
+      "bytes": 1017610000,
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-131-S-capture.factor.f32",
+      "sha256": "e0a843a696c798f710314288d5c981377baba5e4eb690d8f5525f2e0e6a58a3b"
+    }
+  },
+  "caller_attested_unit_idle": true,
+  "capacity_admitted": false,
+  "codec": {
+    "bytes": 205776,
+    "compress_flag": [
+      "--single-thread",
+      "-3",
+      "--check",
+      "-c",
+      "--"
+    ],
+    "decompress_flag": [
+      "--single-thread",
+      "-d",
+      "--check",
+      "-c",
+      "--"
+    ],
+    "input": "supervised raw-byte stdin",
+    "path": "/opt/homebrew/Cellar/zstd/1.5.7_1/bin/zstd",
+    "sha256": "aff8169fb421bb925fb16c44a7e0143fa2c7a941dc45cce76b15062a2ce54917",
+    "version": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***"
+  },
+  "completed_utc": "2026-10-20T12:15:39.779962+00:00",
+  "compressed_object": {
+    "bytes": 373021423,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/retained-archive/object/e0a843a696c798f710314288d5c981377baba5e4eb690d8f5525f2e0e6a58a3b.zst",
+    "sha256": "c3adc8c6455618396f9de2382c5c40d7d92049bb071e067bfe2137559e754dae"
+  },
+  "compression": {
+    "argv": [
+      "/opt/homebrew/Cellar/zstd/1.5.7_1/bin/zstd",
+      "--single-thread",
+      "-3",
+      "--check",
+      "-c",
+      "--"
+    ],
+    "exit_code": 0,
+    "input": {
+      "bytes": 1017610000,
+      "sha256": "e0a843a696c798f710314288d5c981377baba5e4eb690d8f5525f2e0e6a58a3b"
+    },
+    "input_bytes": 1017610000,
+    "output": {
+      "bytes": 373021423,
+      "sha256": "c3adc8c6455618396f9de2382c5c40d7d92049bb071e067bfe2137559e754dae"
+    },
+    "output_bytes": 373021423,
+    "seconds": 5.188955416961107,
+    "stderr": "",
+    "stderr_total_bytes": 0
+  },
+  "frozen_v1": {
+    "bytes": 33855,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive.py",
+    "sha256": "07bc8d450baa649fba317aac8dc7f650daf90b39a6774e6d9ba0b16af7708716"
+  },
+  "independent_decompression": {
+    "argv": [
+      "/opt/homebrew/Cellar/zstd/1.5.7_1/bin/zstd",
+      "--single-thread",
+      "-d",
+      "--check",
+      "-c",
+      "--"
+    ],
+    "exit_code": 0,
+    "input": {
+      "bytes": 373021423,
+      "sha256": "c3adc8c6455618396f9de2382c5c40d7d92049bb071e067bfe2137559e754dae"
+    },
+    "input_bytes": 373021423,
+    "output": {
+      "bytes": 1017610000,
+      "sha256": "e0a843a696c798f710314288d5c981377baba5e4eb690d8f5525f2e0e6a58a3b"
+    },
+    "output_bytes": 1017610000,
+    "seconds": 1.4012873750180006,
+    "stderr": "",
+    "stderr_total_bytes": 0
+  },
+  "no_automatic_retry": true,
+  "object_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/retained-archive/object/e0a843a696c798f710314288d5c981377baba5e4eb690d8f5525f2e0e6a58a3b.zst",
+  "operation_id": "copyonly-131-s-factor-01",
+  "original_retained": true,
+  "original_stat_after": {
+    "allocated_bytes": 1017610240,
+    "bytes": 1017610000,
+    "ctime_ns": 1792497627135818965,
+    "device": 16777232,
+    "inode": 169819690,
+    "mode": 420,
+    "mtime_ns": 1792497627135818965
+  },
+  "original_stat_before": {
+    "allocated_bytes": 1017610240,
+    "bytes": 1017610000,
+    "ctime_ns": 1792497627135818965,
+    "device": 16777232,
+    "inode": 169819690,
+    "mode": 420,
+    "mtime_ns": 1792497627135818965
+  },
+  "output_quota_bytes": 1084718864,
+  "pending_alias_retained": true,
+  "pending_object_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/retained-archive/object/e0a843a696c798f710314288d5c981377baba5e4eb690d8f5525f2e0e6a58a3b.copyonly-131-s-factor-01.pending.zst",
+  "published_object_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/retained-archive/object/e0a843a696c798f710314288d5c981377baba5e4eb690d8f5525f2e0e6a58a3b.zst",
+  "resource": {
+    "deadline_seconds": 300,
+    "elapsed_seconds": 6.808678333007265,
+    "free_reserve_bytes": 17179869184,
+    "minimum_observed_physical_free_bytes": 28271800320,
+    "peak_sampled_aggregate_resident_bytes": 54296576,
+    "physical_free_bytes_now": 28271800320,
+    "receipt_reserve_bytes": 1048576,
+    "resident_byte_cap": 8589934592,
+    "resident_limit_enforcement": "sample aggregate supervisor and descendant RSS; kill codec group on excess",
+    "rss_sample_interval_seconds": 0.2
+  },
+  "retired_original": false,
+  "schema_version": 2,
+  "started_utc": "2026-10-20T12:15:32.971302+00:00",
+  "status": "verified_copy_original_retained",
+  "supervisor": {
+    "bytes": 38295,
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-retained-archive-v2.py",
+    "sha256": "90a2f34c9566837649f8aeb0513c9f37b9d58a7615fed6643ad705bea7e9bc34"
+  },
+  "unlinked_member": []
+}

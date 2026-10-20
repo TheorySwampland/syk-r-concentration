@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "status": "complete_small_capture_archive",
+  "case": "131",
+  "source_preserved": true,
+  "large_factor_copied": false,
+  "large_factor_rehashed": false,
+  "artifact": [
+    {
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-131-S-capture.capture.json",
+      "archived_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-131-S-capture/undecic-pilot-131-S-capture.capture.json",
+      "bytes": 1948,
+      "sha256": "aa2b2b5a8c2ecc93847d2fdb6331bf98d06312cd22a75e02e43445be5cd7e231",
+      "archived_sha256": "aa2b2b5a8c2ecc93847d2fdb6331bf98d06312cd22a75e02e43445be5cd7e231",
+      "byte_identical_copy": true
+    },
+    {
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-131-S-capture.row-lapack.u32",
+      "archived_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-131-S-capture/undecic-pilot-131-S-capture.row-lapack.u32",
+      "bytes": 63800,
+      "sha256": "52aa25d50673f64d7806a138e88c4a3af05d1fc24c4a7559e9d8f013dffe04d4",
+      "archived_sha256": "52aa25d50673f64d7806a138e88c4a3af05d1fc24c4a7559e9d8f013dffe04d4",
+      "byte_identical_copy": true
+    },
+    {
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-131-S-capture.column-lapack.u32",
+      "archived_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-131-S-capture/undecic-pilot-131-S-capture.column-lapack.u32",
+      "bytes": 63800,
+      "sha256": "4241244a8d8d33d6f6100dd18da01655f9eca554666453683a42bd10e65152b0",
+      "archived_sha256": "4241244a8d8d33d6f6100dd18da01655f9eca554666453683a42bd10e65152b0",
+      "byte_identical_copy": true
+    },
+    {
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-131-S-capture.row-order.u32",
+      "archived_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-131-S-capture/undecic-pilot-131-S-capture.row-order.u32",
+      "bytes": 63800,
+      "sha256": "a42be9804a2fb4658c053a1b9d94ec4c8c83a43928e7e18c4f34a3509f303ea2",
+      "archived_sha256": "a42be9804a2fb4658c053a1b9d94ec4c8c83a43928e7e18c4f34a3509f303ea2",
+      "byte_identical_copy": true
+    },
+    {
+      "original_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-131-S-capture.column-order.u32",
+      "archived_path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-131-S-capture/undecic-pilot-131-S-capture.column-order.u32",
+      "bytes": 63800,
+      "sha256": "9b907d449f93b0be6a2b9cd04a5b6a230b27eaf75ad630d5a2a4d00024cee557",
+      "archived_sha256": "9b907d449f93b0be6a2b9cd04a5b6a230b27eaf75ad630d5a2a4d00024cee557",
+      "byte_identical_copy": true
+    }
+  ]
+}

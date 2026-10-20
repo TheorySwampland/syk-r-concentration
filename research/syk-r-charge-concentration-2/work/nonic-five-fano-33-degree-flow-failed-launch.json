@@ -1,0 +1,31 @@
+{
+  "status": "failed launch, no result artifact written",
+  "command": [
+    "uv",
+    "run",
+    "--no-project",
+    "--no-config",
+    "--offline",
+    "python",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.py"
+  ],
+  "original_source": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.py",
+    "bytes": 20975,
+    "sha256": "bcce78f62d46671baf0b41d533aafe8b4859a4abb55c47479ee19906cc2a7f03",
+    "reconstruction": "In memory, reverse the explicit cache-key argument normalization and the post-serialization resource measurement added after this failed launch."
+  },
+  "observed_tool_wall_seconds": 0.1527,
+  "observed_exit_code": 1,
+  "exception": "RuntimeError: The polynomial cache exceeds 75 short polynomials",
+  "cause": "lru_cache kept separate keys for polynomial(a,b) and polynomial(a,b,-1), although they denote the same polynomial.",
+  "stop_point": "After both family records were calculated, before any result JSON write.",
+  "resource_cap_hit": false,
+  "result_json_written": false,
+  "corrected_source": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.py",
+    "bytes": 21166,
+    "sha256": "f210ada9439539d918c3c7537aa10fe5c2673690b250c9916ae56f2366730aa4"
+  },
+  "numeric_rerun_in_this_record_creation": false
+}

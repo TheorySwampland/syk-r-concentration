@@ -1,0 +1,107 @@
+{
+  "status": "launch_reserved_no_retry",
+  "created_utc": "2026-10-20T12:09:18.245822+00:00",
+  "pid": 22965,
+  "stage": "factor-b",
+  "case": {
+    "label": "032",
+    "type": [
+      0,
+      3,
+      2
+    ],
+    "rows": 16652,
+    "cols": 33031,
+    "free_size": 16379,
+    "source_dimension": 49683,
+    "source_old_character": [
+      9289,
+      13824
+    ],
+    "star_coordinate": 1,
+    "incoming_dimension": 0,
+    "incoming_coordinate": [],
+    "prime": 251,
+    "seed": 202610200351211251,
+    "coefficient_binary_sha256": "fb60c73694d36b7e4c0ce5dc2f006f72ce14844e87037bd70223ebc10d37e3f9",
+    "coefficient_json_sha256": "4725b0f551f7319f6ba0bc37acc74d9915d132dd0317188bb4a22c355832a93a",
+    "origin_manifest_sha256": "2ed9fb4190d52c3f24a50d27396cd73f1f1c9a9015ef0ee390d1479f616bfb06"
+  },
+  "build_receipt": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-campaign-build-v2.json",
+    "sha256": "c371bf703b0c6ca4ef7fe1002fc81aabc5163c7995cb694e1df93503926e9271",
+    "byte_count": 747088
+  },
+  "campaign_admission": {
+    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-032-campaign-admission.json",
+    "sha256": "3ee65ac807b83a0b9b726e86e7dbe7af6d97d8c4d1ab1369e4630d202d410f8c",
+    "byte_count": 4437
+  },
+  "command": [
+    "/Users/Reiko/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-wall-safe-rank-engine.py",
+    "--rows",
+    "16652",
+    "--cols",
+    "33031",
+    "--prime",
+    "251",
+    "--input",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-032-B.bin",
+    "--output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-032-B-rank.json",
+    "--factor-output",
+    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-032-B-factor.f32",
+    "--seed",
+    "202610200351211251",
+    "--source-sha256",
+    "9cce88f493547af162e02633c8899bb21cc6bed5073b58a5047f8565652ce76f",
+    "--coefficient-sha256",
+    "fb60c73694d36b7e4c0ce5dc2f006f72ce14844e87037bd70223ebc10d37e3f9",
+    "--row-basis-sha256",
+    "1c2ca52d96aa5aeb905242ef5d3a3bce004e97e740413302852ef9d762420d61",
+    "--column-basis-sha256",
+    "14ea78113b064c35a9134bf3ce14f8abcbf504c62dc98fc4aa5823eec825cca2"
+  ],
+  "data": {
+    "preparation": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-032-manifest.json",
+      "sha256": "64300ba631395c6fc39a1c3ce35215f4caf000ecdedf8712c86f71e8732f42bc",
+      "byte_count": 12856
+    },
+    "construction": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/undecic-pilot-032-B-construction.json",
+      "sha256": "d2b83e0ccf930f9345910864749a2aa7b1dd4706bf7f46564079a046b06ddc8d",
+      "byte_count": 20524
+    },
+    "B": {
+      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/undecic-pilot-032-B.bin",
+      "sha256": "4122869652bc1b94e6a58e82a350a9eb89ce3b47f4d456d743798e230135e719",
+      "byte_count": 13814990
+    },
+    "rank_certified": false
+  },
+  "resource_plan": null,
+  "disk": {
+    "free_bytes": 35276926976,
+    "required_bytes": 28199078016,
+    "reserve_bytes": 17179869184,
+    "metadata_allowance_bytes": 67108864,
+    "stage_minimum_free_bytes": 19447106896,
+    "stage": {
+      "new_normal_bytes": 2200128848,
+      "failed_residual_bytes": 0,
+      "cumulative_normal_bytes": 2215026776,
+      "minimum_free_bytes": 19447106896
+    },
+    "future_normal_raw_bytes": 5451777848,
+    "one_future_failed_residual_bytes": 5500322120,
+    "complete_normal_raw_bytes": 5466675776,
+    "initial_complete_raw_plus_one_failure_guard": 28213975944,
+    "no_existing_raw_artifact_subtracted": true
+  },
+  "time_limit_seconds": 300,
+  "resident_byte_cap": 8589934592,
+  "single_array_byte_cap": 3221225472,
+  "no_retry": true
+}
