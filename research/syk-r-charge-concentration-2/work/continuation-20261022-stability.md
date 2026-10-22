@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. This is the sixth general-theory batch on this date, following [the exceptional-quotient record](continuation-20261022-exceptional.md) and commit 7f7dca1. The [entry](../ENTRY.md) was reread in full. The exact RC proposition remains neither proved nor refuted, and its full quantifiers remain the objective. No finite-parameter enumeration or numerical multiplication-rank computation was performed. The new results below are general mathematical deductions awaiting review; the RC coverage table is unchanged.
 
+The subsequent [annihilator and quotient continuation](continuation-20261022-annihilator.md) closes the nonvanishing proportional quadratic branches for odd $q\ge7$, proves a common cubic-annihilator bound and a uniform quotient staircase, and sharpens the remaining carrier, secondary-map, and socle constraints.
+
 ## Exponential rank-stratum deficit
 
 The new route uses quantitative stability of the actual exterior partition tensor. Put

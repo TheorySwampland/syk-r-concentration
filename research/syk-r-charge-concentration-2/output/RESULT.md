@@ -24,6 +24,40 @@ The exact positive spectral gap for the two equal operator slots is $3q/(4q-2)>3
 
 Consequently the failure of degree-$(q-1)$ injection for $q$-forms on $3q-1$ variables has codimension at least $c\binom{2q}{q}+1$. For all sufficiently large odd $q$, this exceeds the moving four-plane cost $12q-4$. One full-coefficient open on $3q+3$ variables then has injection through degree $q-1$ on every four-plane quotient. In particular no degree-$(q+1)$ cycle lies in the square of any four-plane ideal. This removes the actual-cycle realization of the residual four-plane cubic-carrier branch discussed below. The FKN constants have not been numerically extracted, so no explicit first $q$ is claimed. This is an infinite-family quotient theorem, not a new full RC range.
 
+The [rectangular quotient staircase](../work/rectangular-quotient-staircase.md) gives explicit lower-degree counterparts. For every odd $q\ge51$, one full coefficient open works simultaneously for every $2\le r\le q-2$ and every subspace $S$ of dimension $2(q-r+1)$:
+
+$$
+(C\bmod S):\Lambda^r(V/S)\longrightarrow\Lambda^{q+r}(V/S)
+\quad\text{is injective}.
+$$
+
+The six-plane case, $r=q-2$, already holds for every odd $q\ge7$. Least carrier-degree filtration therefore excludes degree-$(q+1)$ cycles in $(S)^{j+1}$ for every $(2j+2)$-plane $S$, $2\le j\le q-2$, in the staircase range. At the fixed top degree $q-1$, however, [a determinant-bundle obstruction](../work/two-plane-normal-rank.md#the-uniform-gap-has-a-sharp-geometric-depth-limit) proves that injection on every five-plane quotient is impossible for any coefficient. Further progress must use more than increasing that quotient depth.
+
+## Annihilator exclusion
+
+The [one-quadratic-annihilator theorem](../work/zero-product-one-quadratic-annihilator.md) now controls the proportional coefficient columns left by the independent-pencil theorem. For odd $q\ge5$, set $n=3q+1$, $M=\binom nq$, $p=q-1$. Every nonzero $B\in\Lambda^2\mathbb C^n$ satisfies
+
+$$
+\dim\{(h,d):h\ne0,\ d\ne0,\ Bd=hd=0\}
+\le M-\epsilon_p\binom{2q+1}{q},
+\qquad
+\epsilon_p=\frac{p(p+2)}{2(2p+3)(4p+3)}>\frac1{18}.
+$$
+
+For every odd $q\ge7$, the deficit absorbs every moving quadratic coefficient and the choice of a member of the output pencil. The entire family has dimension strictly below $M-n$. The proof retains the correction form: its induced map from a leading kernel to a leading cokernel supplies the missing Schur rank, and a separate stratum estimate charges the full correction family against that rank. Nonvanishing of the annihilated output is essential.
+
+The [common-quadratic theorem](../work/zero-product-common-quadratic-annihilator.md) covers $Bh=Bd=hd=0$ for all odd $q\ge5$. Together with the independent-pencil theorem, these estimates exclude every nonvanishing quadratic-column branch for odd $q\ge7$. Evaluations where all top coefficients vanish still belong to the lower-input problem; the common-output comparison at $q=5$ is not settled here.
+
+The [common-cubic theorem](../work/zero-product-common-cubic-annihilator.md) also proves
+
+$$
+\dim\bigcup_{0\ne B\in\Lambda^3\mathbb C^n}
+\{(h,d):Bh=Bd=hd=0\}<M-n
+\qquad(q\ge7\text{ odd}).
+$$
+
+It retains all six leading forms, all six middle corrections, and both final coefficients after a three-plane degeneration. A cubic annihilator of only one output remains a separate case. The [exact cubic Schur analysis](../work/zero-product-one-cubic-schur-barrier.md) shows that leading coefficient rank at most two is already quadratic; at rank three, the current individual tensor inequalities admit a symbolic dimension excess. Reweighting those inequalities cannot finish that case. This is a limitation of the estimates, not an exterior counterexample.
+
 ## Exceptional quotient
 
 The latest [scalar reconstruction theorem](../work/exceptional-quotient-scalar-rank.md) applies to the exceptional quotients left by the two-plane reduction. For odd $q\ge11$, one nonempty open of full coefficients $C\in\Lambda^q\mathbb C^{3q+3}$ works simultaneously for every two-plane $U$. Put $\beta=C\bmod U$. For every nonzero $[h]\in H_\beta^q$ and every $1\le r\le\lfloor(q-1)/3\rfloor$,
@@ -63,7 +97,9 @@ $$
 2\binom{3q+1}{q-1}-2K_q-5(3q+1)+4.
 $$
 
-Relations outside that span and the interval between the scalar exclusion threshold and the quotient cap remain uncontrolled. The [linear triple bound](../work/zero-product-triple-linear-bound.md) also shows that every vector subspace of the pairwise zero-product triple variety on $n\ge3q$ variables has dimension at most $\binom nq$, but does not bound arbitrary nonlinear components.
+Relations outside that span and the interval between the scalar exclusion threshold and the quotient cap remain uncontrolled. The [two-plane syzygy filtration](../work/two-plane-syzygy-filtration.md) reduces their control to a collective degree-$(q-2)$ bound for the same three generators on one further quotient. Individual quotient injection does not supply this collective assertion. The [linear triple bound](../work/zero-product-triple-linear-bound.md) also shows that every vector subspace of the pairwise zero-product triple variety on $n\ge3q$ variables has dimension at most $\binom nq$, but does not bound arbitrary nonlinear components.
+
+On the four-plane generic open, [carrier rigidity](../work/two-plane-carrier-rigidity.md) proves that every nonzero class without a line-factor representative has at most one two-plane carrier. A linear cohomology family entirely covered by such carriers has either one common carrier or dimension at most $6q+3$. The hypothesis that every class is carried remains essential. The same argument rules out degree-one coefficient syzygies of $\langle\beta,h,u\rangle$, but not the degree-$(q-1)$ relations still at issue.
 
 The separate [base codimension reduction](../work/base-gap-conormal-degree-obstruction.md) shows that every potentially obstructing component of codimension at most $2(3q+1)$ generically has injection through degree $q-1$ on every line quotient, and all its degree-$q$ cycles are line-factor-free. To turn the lower-degree action bound into the needed conormal bound, the missing space is
 
@@ -71,7 +107,15 @@ $$
 \mathcal G_\beta=H_\beta^{q+2}/(V/U)H_\beta^{q+1}.
 $$
 
-Its dual is a degree-$(2q-1)$ socle of the principal quotient. The [all-line socle theorem](../work/all-line-socle-gap.md) proves that every lower socle degree vanishes, so the annihilator has minimal generators only in degrees $q,q+1,q+2$. If $g=\dim\mathcal G_\beta$ and $r_h$ is the conormal product rank of a cycle, the available comparison is $R_r\le(3q+1)r_h+g$. The stronger all-two-plane gap supplied above for sufficiently large $q$ gives $g\le(3q+1)(h_{\beta\bmod x}^q-h_\beta^q)$ for every line $x$. There is no sufficient bound on this kernel increase yet. The separate [line-quotient calculation](../work/line-quotient-normal-rank.md) gives the exact inequality $r_h\ge\rho_x(h)-(k_x-k)$, relating normal rank directly to lower action and the same raw kernel increase.
+Its dual is a degree-$(2q-1)$ socle of the principal quotient. The [all-line socle theorem](../work/all-line-socle-gap.md) proves that every lower socle degree vanishes, so the annihilator has minimal generators only in degrees $q,q+1,q+2$. If $g=\dim\mathcal G_\beta$ and $r_h$ is the conormal product rank of a cycle, the available comparison is $R_r\le(3q+1)r_h+g$. Under the stronger two-plane gap, the [residual primitive evaluation](../work/two-plane-socle-evaluation.md) sharpens the generator bound to
+
+$$
+g\le\min\{2q\rho,(2q-1)\rho+1\},
+\qquad \rho=\min_x(h_{\beta\bmod x}^q-h_\beta^q),
+\qquad \rho=1\Longrightarrow g\le1.
+$$
+
+The growth $\rho$ is still uncontrolled. The [two-plane normal calculation](../work/two-plane-normal-rank.md) separates its primary-pencil and rank-jump contributions from the actual secondary map $\sigma$, and improves the normal estimate to $r_h\ge R_{h,S}-\operatorname{rank}\sigma$. Here $R_{h,S}$ is source-degree-$(q-2)$ action on the same quotient. No sufficient upper bound for the secondary rank is known. A separate [Chern-class cap](../work/line-quotient-kernel-chern-cap.md) improves the raw line-kernel upper bound by $3q-1$ for odd $q\ge27$, but the remaining scale is still exponential.
 
 ## Effective component reduction
 
@@ -116,7 +160,7 @@ $$
 \dim\{(h,d)\in(\Lambda^q\mathbb C^n)^2:Bd=Ch,\ hd=0\}<M-n^2.
 $$
 
-Adding all coefficient-pair parameters still leaves dimension strictly below $M-n$. A degeneration to the unique Borel-fixed bivector pencil, followed by two weighted exterior-tensor bounds, retains every higher support-degree equation needed for the estimate, every translation, and every spectator direction. Proportional coefficient columns and lower-input presentations remain outside this exclusion.
+Adding all coefficient-pair parameters still leaves dimension strictly below $M-n$. A degeneration to the unique Borel-fixed bivector pencil, followed by two weighted exterior-tensor bounds, retains every higher support-degree equation needed for the estimate, every translation, and every spectator direction. The annihilator theorems above now handle the proportional columns for odd $q\ge7$; lower-input presentations remain.
 
 For pure cubic spaces, the [small-carrier theorem](../work/square-zero-cubic-small-carrier.md) excludes all coefficient spaces of dimension at least seven on a five-plane, and all self-annihilating spaces of dimension at least eight on a six-plane with no common linear annihilator. An elementary bivector-shadow lemma controls the latter's entire annihilator. The [sparse-triangle analysis](../work/square-zero-sparse-triangle.md) supplies further exact annihilator forms and uniform row-profile exclusions. It leaves an explicit four-plane Pfaffian equation among six even coefficients, as well as smaller rectangular and other carrier cases. All these dimension bounds absorb the original coefficient-base parameters. Merely lowering input degrees does not do so: an arbitrary coefficient base with only degree-one inputs can encode any fixed finite-dimensional square-zero family.
 
@@ -175,6 +219,17 @@ $$
 Its socle criterion retains vector descendants arising from higher coefficient layers. A specified Tor kernel measures the excess over ordinary physical descendants. Coefficient differentiation bounds each such descendant's physical $(q-1)$-form action by $\beta_1(Q)$, but this also holds for ordinary descendants whenever the upper torsion is nonzero. It therefore does not distinguish or eliminate the simultaneous correction obstruction. The required intersection and Tor-map injectivity remain open.
 
 ## General continuation
+
+The [four-variable cubic extension](../work/four-variable-cubic-extension.md) supplies a separate exact witness target. On $V=W\oplus U$, $\dim W=3q-1$, $\dim U=4$, choose $C=\beta+\sum_{i=1}^4\nu_iD_i$, with $\nu_i$ the complementary three-volumes of $U$ and $D_i$ even of degree $q-3$. The transfer terminates after its first term and gives
+
+$$
+H_C^{q+1}\cong
+\ker\bigl[H_\beta^{q+1}\xrightarrow{(D_i)}(H_\beta^{2q-2})^4\bigr]
+\oplus
+\ker\bigl[(H_\beta^q)^4\xrightarrow{\sum D_i}H_\beta^{2q-3}\bigr].
+$$
+
+The joint injections remain unproved. Replacing each $D_i$ by a symplectic power times a quadratic form preserves a transformed boundary-space constraint; ambient quadratic rank cannot discard it. Proper specialization of the generic cycle space gives a weaker sufficient witness criterion using square-zero cycles, with the same boundary constraint retained.
 
 The [BGG presentation theorem](../work/exterior-bgg-initial-torsion.md) identifies the entire unresolved module, for odd $q\ge5$ under the accepted lower gap, as
 
@@ -745,4 +800,4 @@ The ordered-color theorem supplies a different route to actual upper bounds, wit
 
 A separate [exterior-syzygy reduction](../work/exterior-syzygy-gap-route.md) identifies the first uniform missing group with $\beta^E_{2,2q+1}(E/(C))$. Its actual Cartan complex uses quotient spaces whose dimensions are already fixed by the lower gap, and its BGG formulation isolates a finite-degree module vanishing. Existing eventual-linearity results supply neither this vanishing nor the required control of irrelevant torsion. The [BGG line-fiber calculation](../work/exterior-bgg-line-fiber.md) identifies the relevant sheaf's fiber with $(H_{C\bmod L}^{q})^*$ at every line, using the known lower gap to justify base change. Thus its support is exactly the critical quotient locus on $3q+2$ variables. The [linear presentation](../work/exterior-bgg-initial-torsion.md) makes global-section vanishing equivalent to an empty critical locus. The [principal quadratic transfer](../work/principal-quadratic-bgg-transfer.md) now forces a quadratic partner for every remaining initial-torsion class; generic vanishing of that paired module, or control of its coefficient dependence, remains unproved.
 
-The auxiliary correction reconstruction is uniform in star parity and correction degree, with the further quantitative-radical extension recorded above. Further enlargement of individual coefficient-action ranks alone will not provide the missing physical upper bound. The universal finite-$N$ RC objective remains unresolved. The latest [stability and quotient continuation](../work/continuation-20261022-stability.md) records the exponential rank-stratum deficit and four-plane consequence, complete independent quadratic-pencil bound, uniform quotient cap, and remaining collective relation and kernel-growth obstacles. The preceding [exceptional-quotient continuation](../work/continuation-20261022-exceptional.md) records the uniform action bound on exceptional moving quotients, the conormal generator, earlier carrier exclusions, and supported-coefficient correction criterion. The [effective-component continuation](../work/continuation-20261022-effective.md) preserves the preceding star dimension bounds and principal hook extension problem. The [coefficient-saturation continuation](../work/continuation-20261022-saturation.md) preserves the regular transfer and actual polynomial-saturation obstruction. The [principal-transfer record](../work/continuation-20261022-principal.md) preserves the preceding quadratic partner and incidence constraints. The [earlier analytical record](../work/continuation-20261022.md) preserves the action and construction results, and the [2026-10-20 record](../work/continuation-20261020.md) preserves historical numerical targets and retained-artifact provenance. Source inputs and the older research unit were left unchanged.
+The auxiliary correction reconstruction is uniform in star parity and correction degree, with the further quantitative-radical extension recorded above. Further enlargement of individual coefficient-action ranks alone will not provide the missing physical upper bound. The universal finite-$N$ RC objective remains unresolved. The latest [annihilator and quotient continuation](../work/continuation-20261022-annihilator.md) records the completed quadratic-column exclusion, common cubic-annihilator bound, rectangular quotient staircase, and the remaining collective, secondary-map, socle, and exact witness conditions. The preceding [stability and quotient continuation](../work/continuation-20261022-stability.md) records the exponential rank-stratum deficit and four-plane consequence, independent quadratic-pencil bound, and uniform quotient cap. The [exceptional-quotient continuation](../work/continuation-20261022-exceptional.md) records the uniform action bound on exceptional moving quotients, the conormal generator, earlier carrier exclusions, and supported-coefficient correction criterion. The [effective-component continuation](../work/continuation-20261022-effective.md) preserves the preceding star dimension bounds and principal hook extension problem. The [coefficient-saturation continuation](../work/continuation-20261022-saturation.md) preserves the regular transfer and actual polynomial-saturation obstruction. The [principal-transfer record](../work/continuation-20261022-principal.md) preserves the preceding quadratic partner and incidence constraints. The [earlier analytical record](../work/continuation-20261022.md) preserves the action and construction results, and the [2026-10-20 record](../work/continuation-20261020.md) preserves historical numerical targets and retained-artifact provenance. Source inputs and the older research unit were left unchanged.

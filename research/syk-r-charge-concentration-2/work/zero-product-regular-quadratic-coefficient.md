@@ -6,6 +6,8 @@ This note gives quantitative exclusions for part of the remaining rank-one incid
 
 The subsequent [independent quadratic-pencil theorem](zero-product-quadratic-pencil.md) removes the rank hypothesis when the zero-product equation is retained. The rank-six theorem here remains a stronger bound for the linear relation space itself, without imposing that quadratic equation.
 
+The proportional-column alternatives are treated by the later [common quadratic-annihilator theorem](zero-product-common-quadratic-annihilator.md), for odd $q\ge5$, and [one-quadratic-annihilator theorem](zero-product-one-quadratic-annihilator.md), with its full moving-family conclusion for odd $q\ge7$.
+
 ## Setup
 
 Let $q\ge5$ be odd, let $V$ have dimension $n=3q+1$, and put
@@ -500,7 +502,7 @@ tE+t^2D^{\mathsf T}(J+tA)^{-1}D=0.
 
 The first two coefficients at $t=0$ give $E=0$ and $D^{\mathsf T}J^{-1}D=0$. Therefore $\operatorname{im}D$ is isotropic for the nondegenerate alternating form $J^{-1}$, so $\operatorname{rank}D\le r$. The common radical is $\ker B\cap\ker C=\ker D\subset T$, of dimension at least $n-3r$. Its annihilator is the joint support of the pencil, proving the claim. $\square$
 
-Thus each independent coefficient pencil left by the linear estimate has joint support of dimension at most six, since $r\le2$. This concerns the two-form coefficients only. The outputs $h,d$ can still use all spectator directions through the top inputs and residual terms; it does not place their joint support in a proper subspace. The subsequent zero-product theorem retains those spectator components and their cross equations. Proportional coefficient columns below the injectivity threshold still require their own output-fiber control.
+Thus each independent coefficient pencil left by the linear estimate has joint support of dimension at most six, since $r\le2$. This concerns the two-form coefficients only. The outputs $h,d$ can still use all spectator directions through the top inputs and residual terms; it does not place their joint support in a proper subspace. The subsequent zero-product theorem retains those spectator components and their cross equations. The separate annihilator theorems cited above supply the proportional-column output-fiber estimates in their stated ranges.
 
 For clarity, if $P$ is the span of the pure-bivector columns, the top-input family and the residual linear constraint are
 
@@ -526,4 +528,4 @@ h_X=\sum_{|I|=q}h_Ix_I,
 \qquad d_X=\sum_{|I|=q}d_Ix_I.
 \]
 
-Then $h_Xd_X=0$ over the coordinate ring of $X$, and evaluation on the standard basis recovers every pair in $X$. Thus an all-degree-$1$ presentation with an arbitrary ordinary base can already encode the full finite-dimensional pair variety one is trying to bound. The hierarchy needs additional control of that base or of the exceptional exterior syzygies. The proportional-column branch, the full $M-n$ incidence bound, and any new RC range remain unproved here.
+Then $h_Xd_X=0$ over the coordinate ring of $X$, and evaluation on the standard basis recovers every pair in $X$. Thus an all-degree-$1$ presentation with an arbitrary ordinary base can already encode the full finite-dimensional pair variety one is trying to bound. The hierarchy needs additional control of that base or of the exceptional exterior syzygies. The $q=5$ common-output proportional-column branch, the full $M-n$ incidence bound, and any new RC range remain unproved here.
