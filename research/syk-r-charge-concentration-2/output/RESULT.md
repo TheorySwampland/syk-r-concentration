@@ -1,8 +1,61 @@
 # Research result
 
-Updated 2026-10-20. The exact [Physics Atlas #39 proposition](../input/39-syk-r-charge-concentration.md) is **neither proved nor refuted**. The universal quantifiers over odd $q\ge3$, all $N\ge q$, and the full complex coefficient spaces remain the objective.
+Updated 2026-10-22. The exact [Physics Atlas #39 proposition](../input/39-syk-r-charge-concentration.md) is **neither proved nor refuted**. The universal quantifiers over odd $q\ge3$, all $N\ge q$, and the full complex coefficient spaces remain the objective. The current continuation follows the revised entry: general arguments, without further finite-instance enumeration or numerical rank certificates.
 
-This unit now proves a new finite case: generic R-charge concentration at $(q,N)=(9,32)$, with cohomology supported in degrees $12$ through $20$. The [complete proof](../work/nonic-restored-concentration.md) combines a certified raw wall-kernel bound $739$ on 31 variables with the uniform coefficient-action theorem. All eighteen coupled grading orbits are closed; their total degree-eleven cohomology is at most $274$. The numerical backend's overlapping-copy defect was repaired, and the affected evidence was restored using complete factor identities and physical exterior-product checks. Separate undecic pilots certify zero homology for eight physical block types, including the $50535$-dimensional type whose one-dimensional kernel equals its incoming image. The universal proposition remains unresolved. These are research results awaiting review; no independent review of the complete dependency chain is claimed.
+The established new finite case from the preceding batch is generic R-charge concentration at $(q,N)=(9,32)$, with cohomology supported in degrees $12$ through $20$. The [complete proof](../work/nonic-restored-concentration.md) combines a certified raw wall-kernel bound $739$ on 31 variables with the uniform coefficient-action theorem. All eighteen coupled grading orbits are closed; their total degree-eleven cohomology is at most $274$. The numerical backend's overlapping-copy defect was repaired, and the affected evidence was restored using complete factor identities and physical exterior-product checks. Separate undecic pilots certify zero homology for eight physical block types, including the $50535$-dimensional type whose one-dimensional kernel equals its incoming image. These are research results awaiting review; no independent review of the complete dependency chain is claimed. The new analytical deductions below also await review and do not change the RC coverage table.
+
+## General continuation
+
+The [BGG presentation theorem](../work/exterior-bgg-initial-torsion.md) identifies the entire unresolved module, for odd $q\ge5$ under the accepted lower gap, as
+
+$$
+M_C(2q+1)=\operatorname{coker}\left[
+S(-1)\otimes(H_C^{q+2})^*
+\longrightarrow S\otimes(H_C^{q+1})^*\right].
+$$
+
+The arrow is the transpose of actual degree-one exterior action. Its sheaf is globally generated, so vanishing of global sections at this initial twist is equivalent to an empty critical quotient locus. The separate remaining obstruction is degree-zero irrelevant torsion. Explicit abstract modules retain the Euler indices, perfect duality, contraction annihilation, and large higher-form action while having this torsion and zero sheaf. They are not claimed to arise from any actual coefficient. Actual principal quotients also have forced finite-length BGG homology in neighboring degrees; a blanket torsion-exclusion argument is therefore unavailable.
+
+The [several-variable transfer](../work/multivariable-incidence-transfer.md) extends the actual two-variable correction to
+
+$$
+F=\beta+\sum_{\varnothing\ne S\subseteq[k]}x_S\gamma_S,
+\qquad\deg\gamma_S=q-|S|,
+$$
+
+with coefficients of negative degree omitted. Under $H_\beta^j=0$ for $j<p$, its leading cohomology is the kernel of the finite operator $\pi\delta(1+b\delta)^{-1}i$, where $\delta=(F-\beta)\wedge-$ and $b$ contracts the actual $\beta$-complex. If every nonzero leading class has action rank at least $R_s$ in coefficient degree $q-s$, generic actual coefficients give
+
+$$
+h_F^p\le\max\left\{0,h_\beta^p-\sum_s\binom ksR_s\right\}.
+$$
+
+All higher corrections retain their shared coefficients. Nevertheless, at the first unresolved degree these binomial action estimates, even allowing a separate star degree up to $(q-3)/2$ at each extension level, supply at most $2^{q-1}\binom{2q+1}{(q-3)/2}$ before the known disjoint-volume transfer applies. Its exponential base $32/(3\sqrt3)$ is smaller than the inherited spectator estimate's base $27/4$. Adding all extension levels to this incidence estimate therefore still does not close the uniform gap.
+
+The [generic-cycle identity](../work/generic-cycle-rigidity.md) proves that every exterior form of degree at least $q$ annihilates polynomial universal cohomology. Generic cycles of degrees $p,r$ have literally zero product when $p+r\le N-q$. At $p=q+1$, $N=3p$, differentiation gives a further tangent-rank inequality. A full incidence calculation also shows that every nonzero generic cycle has balanced border-product strength greater than $\lfloor R/T\rfloor$, where
+
+$$
+R=\binom{2p}{p-1},\qquad
+T=\binom{3p}{a}+\binom{3p}{p-a}-1,
+$$
+
+and $a$ is the largest odd integer at most $p/2$. This lower bound grows exponentially, with logarithmic rate $\log(25\sqrt5/54)$. It excludes all bounded balanced-product families, including their degenerations, as generic cycle constructions. Incoming boundaries satisfy the same bound, so it does not distinguish an extra cycle from a boundary.
+
+Two uniform construction restrictions are now explicit. The [exterior-substitution theorem](../work/exterior-substitution-obstruction.md) treats arbitrary degree-$r$ exterior polynomials in disjoint odd degree-$s$ forms, with $q=sr$ and odd $r,s\ge3$. An invariant summand with only $r-1$ active local strings has identically zero differential. With arbitrary block dimensions this forces failure of the specified RC profile whenever $N>q+6$. A weighted-support version handles unequal odd local degrees with an explicit independent-set criterion. The [Cartan-form theorem](../work/cartan-cubic-casimir.md) proves $P_C(t)=3^m t^m(1+t)^r$ for every semisimple Cartan cubic, where $r$ is Lie rank and $m$ the number of positive roots. More generally every invariant odd $q$-form has at least $3^m\binom rk$ classes in degree $m+k$; rank $r>q$ excludes that invariant family. These results constrain structured witnesses and are not counterexamples in the full coefficient space.
+
+The [parabolic transfer](../work/top-primitive-parabolic-obstruction.md) embeds the cohomology of an invariant coefficient's Levi restriction, with the nilradical dimension as its degree shift. Combining it with the actual adjoint-covariant action proves the [full invariant-family obstruction](../work/top-invariant-adjoint-obstruction.md): every invariant homogeneous coefficient on $\mathfrak{sl}_n$ fails the specified RC profile for odd $7\le q\le2n-1$, including all decomposable invariant perturbations. The primitive degree-five and cubic families have the additional ranges stated in the source. This rules out the proposed higher-primitive invariant construction, while leaving symmetry-breaking coefficients untouched.
+
+The [line-factor-free curvature analysis](../work/line-factor-free-star-curvature.md) identifies the extra structure at $q=3r-1$ with even $r\ge4$: the physical middle kernel has no nonzero form with a linear factor. The new [quantitative radical theorem](../work/star-curvature-radical.md) closes the reconstruction step. If $K\subset\Lambda^rU$ has codimension $c$, the span of its line-factor subspaces has codimension at most $(\dim U)c/r$. Physical curvature vanishes on that span, and its triple identity then forces all curvature to vanish at the required threshold for every even $r\ge10$. Exact spanning is false even at small codimension; the quantitative bound is sufficient.
+
+Consequently the full primary and lower-coefficient binomial action bounds extend to the infinite additional family $q=3r-1$, even $r\ge10$, with the same full-coefficient generic quantifiers. At the two smallest corners the bound is $\binom{4r+1}{r}$. For every even $r\ge4$, the unconditional effective corner bound is
+
+$$
+\min\left\{\binom{4r+1}{r},\binom{6r-2}{r-1},
+\left\lceil\frac{r}{7r+1}\binom{5r}{r}\right\rceil\right\}.
+$$
+
+The same note also sharpens the original injection argument degree by degree: the sufficient conditions are $q\ge2r+3$ and $n-\ell+r\ge q+4r+3$, rather than imposing $q\ge3r$ at every coefficient degree. These are new uniform action estimates; they do not supply the missing upper bound on the number of physical wall classes.
+
+Finally, the [Lagrangian rank-locus family](../work/uniform-wall-lagrangian-rank-locus.md) gives actual coefficients $\beta_\sigma=v\omega^r+\sigma$, with $q=2r+1$ and $\sigma\in\Lambda^qL$ for a Lagrangian $L$, whose critical raw kernel always has dimension $\binom{3q-1}{q-1}$. They are concise and, for $\sigma\ne0$, have no linear annihilator, yet retain a lower-degree annihilator. The family disproves a proposed identification of the quadratic rank-locus cone with line-factor directions; the full lower-gap hypothesis excludes it. The global zero-product incidence bound remains unproved.
 
 ## Inherited boundary
 
@@ -463,6 +516,8 @@ The [quintic recurrence assessment](../work/quintic-recurrence-route.md) separat
 
 ## Continuation
 
+The active continuation prioritizes the general argument summarized above. The finite targets retained in this section describe unfinished historical constructions; no further finite-instance computation was launched in the current batch.
+
 The nonic target on 31 variables is achieved: all eighteen orbit bounds give raw kernel at most $739$, below the sufficient threshold $919$, and establish $(q,N)=(9,32)$. The [global certificate](../work/nonic-mixed-global-closure.md), [restored ledger](../work/nonic-mixed-restored-ledger.json), and [concentration proof](../work/nonic-restored-concentration.md) record the complete implication. The [restoration inventory](../work/nonic-rank-restoration-plan.md) and [dependency plan](../work/nonic-mixed-restoration-plan.md) retain the history of the corrected computation.
 
 The next uncovered nonic dimension is $34$. The [propagation calculation](../work/nonic-gap-propagation.md) gives a sufficient raw-kernel target $5561$ at $(n,p)=(33,12)$, using the new lower gap and action bound $105$. A spectator extension still has $96763896$ degree-twelve classes, so a new wall witness is needed. The [five-block support gate](../work/nonic-five-fano-33-route.md) excludes the first two-character family. Its [four-character extension census](../work/nonic-five-fano-33-four-charge-gate.md) excludes all thirty-two tested extension planes: their common degree-twelve annihilator has dimension at least $78624$. These are obstructions to the selected witness families, not counterexamples to RC. The subsequent [eight-character census](../work/nonic-five-fano-33-eight-charge-gate.md) finds two extensions with zero common annihilator. A new [character-supported obstruction](../work/nonic-five-fano-33-character-obstruction.md) excludes all other twenty-four extensions: an explicit charge-zero coefficient gives a diagonal unit minor for the incoming map, and the characterwise cohomology bound then forces raw kernel at least $5624>5561$ throughout each excluded family. Only the two directions $w584$ and $w576$ remain unexcluded within this census. Their [partial-sector decomposition](../work/nonic-five-fano-33-survivor-decomposition.md) proves universal cohomology lower bounds $88$ and $96$, leaving respectively $17$ and $9$ dimensions below the sufficient target $105$. The fixed [degree-flow census](../work/nonic-five-fano-33-degree-flow.json) has zero deficiency in all $2046$ graphs, so this support bound does not exclude either family. Their [characterwise kernel census](../work/nonic-five-fano-33-h2-kernel-census.md) localizes the old common kernel to 360 characters, with at most 288 dimensions per character, suggesting a bounded perturbative calculation. The first [84-dimensional common-space pairing](../work/nonic-five-fano-33-pairing-84-result.md) is structurally zero. The [complete common-space gate](../work/nonic-five-fano-33-common-pair-gate-result.md) now proves more: all $78624$ common-kernel dimensions have the same partial coordinate as a factor, so their mutual pairing vanishes for every degree-nine perturbation.
@@ -473,6 +528,6 @@ The next [merged-wall reduction](../work/nonic-five-fano-33-merged-wall-plan.md)
 
 The ordered-color theorem supplies a different route to actual upper bounds, with an explicit combinatorial target and no matrix allocation. Current orders are insufficient; controlling the residual core or its higher Schur terms remains open. At eleven-form order, both four- and five-cubic families have positive ideal-layer results, but their full wall target remains $595$ for $N=36$, or $1835$ for the two-variable extension to $N=37$. The accepted pilot blocks are not a full-wall certificate.
 
-A separate [exterior-syzygy reduction](../work/exterior-syzygy-gap-route.md) identifies the first uniform missing group with $\beta^E_{2,2q+1}(E/(C))$. Its actual Cartan complex uses quotient spaces whose dimensions are already fixed by the lower gap, and its BGG formulation isolates a finite-degree module vanishing. Existing eventual-linearity results supply neither this vanishing nor the required control of irrelevant torsion. The [BGG line-fiber calculation](../work/exterior-bgg-line-fiber.md) now proves that the relevant sheaf has fiber $(H_{C\bmod L}^{q})^*$ at every line, using the known lower gap to justify base change. Thus its support is exactly the critical quotient locus on $3q+2$ variables. This support identification still leaves the initial graded torsion and global-section obstruction open.
+A separate [exterior-syzygy reduction](../work/exterior-syzygy-gap-route.md) identifies the first uniform missing group with $\beta^E_{2,2q+1}(E/(C))$. Its actual Cartan complex uses quotient spaces whose dimensions are already fixed by the lower gap, and its BGG formulation isolates a finite-degree module vanishing. Existing eventual-linearity results supply neither this vanishing nor the required control of irrelevant torsion. The [BGG line-fiber calculation](../work/exterior-bgg-line-fiber.md) identifies the relevant sheaf's fiber with $(H_{C\bmod L}^{q})^*$ at every line, using the known lower gap to justify base change. Thus its support is exactly the critical quotient locus on $3q+2$ variables. The new [linear presentation](../work/exterior-bgg-initial-torsion.md) makes global-section vanishing equivalent to an empty critical locus; initial irrelevant torsion remains a separate, unresolved obstruction.
 
-The auxiliary correction reconstruction is uniform in star parity and correction degree. Further enlargement of individual coefficient-action ranks alone will not provide the missing physical upper bound. The universal finite-$N$ RC objective remains unresolved. The [continuation record](../work/continuation-20261020.md) preserves the closed batch, remaining numerical targets, theoretical gaps, and retained-artifact state for Owner's quota-triggered pause. Source inputs and the older research unit were left unchanged.
+The auxiliary correction reconstruction is uniform in star parity and correction degree, with the further quantitative-radical extension recorded above. Further enlargement of individual coefficient-action ranks alone will not provide the missing physical upper bound. The universal finite-$N$ RC objective remains unresolved. The current [analytical continuation record](../work/continuation-20261022.md) identifies the new theorem, the remaining actual-torsion and parameter-image gaps, and the general directions worth continuing. The [2026-10-20 record](../work/continuation-20261020.md) preserves historical numerical targets and retained-artifact provenance. Source inputs and the older research unit were left unchanged.

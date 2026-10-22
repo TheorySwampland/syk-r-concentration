@@ -381,3 +381,7 @@ T=4845,\quad R=2380.
 Here degree nine is below \(q\), so this \(h^9\) is exactly the raw kernel dimension. Any actual degree-eleven coefficient on \(29\) variables meeting this bound would therefore prove the stronger action bound \(2380\) at the next wall and the sufficient raw wall-corank threshold \(35+2380=2415\). The inevitable odd-dimensional skew kernel of dimension at least one is compatible with this condition.
 
 No such degree-nine corank witness is constructed here. The triple identity makes its required bound precise and removes the need for impossible literal degree-nine injection.
+
+## Subsequent extension
+
+The [quantitative star-radical theorem](star-curvature-radical.md), dated 2026-10-22, supplies a different replacement for the failed injection: it uses the absence of linear factors in the actual kernel and bounds the codimension of the span of line stars. It proves the full binomial bounds in the additional family $q=3r-1$, even $r\ge10$, and an effective unconditional corner bound for every even $r\ge4$. Its degree-adapted injection criterion also allows larger stars at lower coefficient degrees. These additions do not require a small-kernel witness and do not establish a new RC parameter.
