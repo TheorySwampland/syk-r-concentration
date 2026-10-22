@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. This is the second general-theory batch on this date, following [the earlier analytical continuation](continuation-20261022.md) and commit 44a9c47. The [root entry](../ENTRY.md) was reread in full. The exact Physics Atlas #39 proposition remains neither proved nor refuted, and the full research objective remains active. No finite-parameter enumeration or numerical rank computation was performed.
 
+The subsequent [coefficient-saturation continuation](continuation-20261022-saturation.md) makes the pairing regular on a large coefficient open and identifies an actual nonreflexive BGG module. It refines the coefficient gap described here without proving generic vanishing.
+
 ## Main advance
 
 The [principal quadratic BGG theorem](principal-quadratic-bgg-transfer.md) uses the actual origin of $H_C=\operatorname{Ann}(C)/(C)$ to impose a condition unavailable for an arbitrary exterior module. For odd $q\ge7$, at $N=3q+3$, assume the accepted lower gap $H_C^p=0$ for $p\le q$. Duality confines cohomology to $[q+1,2q+2]$.

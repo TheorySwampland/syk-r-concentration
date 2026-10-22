@@ -4,6 +4,42 @@ Updated 2026-10-22. The exact [Physics Atlas #39 proposition](../input/39-syk-r-
 
 The established new finite case from the preceding batch is generic R-charge concentration at $(q,N)=(9,32)$, with cohomology supported in degrees $12$ through $20$. The [complete proof](../work/nonic-restored-concentration.md) combines a certified raw wall-kernel bound $739$ on 31 variables with the uniform coefficient-action theorem. All eighteen coupled grading orbits are closed; their total degree-eleven cohomology is at most $274$. The numerical backend's overlapping-copy defect was repaired, and the affected evidence was restored using complete factor identities and physical exterior-product checks. Separate undecic pilots certify zero homology for eight physical block types, including the $50535$-dimensional type whose one-dimensional kernel equals its incoming image. These are research results awaiting review; no independent review of the complete dependency chain is claimed. The new analytical deductions below also await review and do not change the RC coverage table.
 
+## Coefficient extension
+
+The latest [coefficient extension theorem](../work/coefficient-hartogs-bgg-transfer.md) strengthens the principal quadratic transfer described below. For odd $q\ge7$, $N=3q+3$, let $R$ be the physical coefficient ring, and let $U$ be the open on which $H_C^j=0$ for every $j\le q$. Its complement has codimension at least $\binom{q+2}{q}$. The quadratic operation is regular on all of $U$, even where the surviving cohomology dimensions jump. With $\mathcal B^j_m$ denoting universal linear BGG homology in auxiliary degree $m$, it gives
+
+$$
+\mathcal H^{2q+2}|_U\cong\mathcal B^{q+4}_2|_U
+\quad\text{with coefficient degree }-1,
+\qquad
+(\mathcal B^{q+4}_2)^{**}
+\cong(\mathcal H^{q+1})^*\otimes\det V\,(1).
+$$
+
+Double duals here are over $R$. This removes divisorial poles from the proposed coefficient-degree descent. It does not supply polynomial representatives of every section of the reflexive hull.
+
+That distinction is forced by another module from the same actual universal differential. The central module $K=\mathcal B^{q+5}_2$ satisfies
+
+$$
+K^{**}\cong R(2)\otimes\det V,
+\qquad
+K/\operatorname{tors}_R K\cong I(2)\otimes\det V,
+\qquad
+0\ne I\subseteq\mathfrak m_c^{q+1},\quad V(I)\subseteq\operatorname{Spec}R\setminus U.
+$$
+
+Thus $K$ is genuinely nonreflexive: its hull has a generator in coefficient degree $-2$, whereas the actual polynomial module vanishes through degree $q-2$. All cohomology modules used as terms in this part of the BGG complex are reflexive. High-codimension exceptional support and reflexive terms therefore do not imply that their BGG homology is saturated. This does not prove that the paired target $\mathcal B^{q+4}_2$ always has the same failure.
+
+The [upper-torsion image theorem](../work/upper-torsion-image.md) identifies a second actual obstruction. On the larger coefficient open $U_2$ where multiplication is injective in exterior degrees one and two,
+
+$$
+V\otimes\mathcal H^{2q+2}\longrightarrow\mathcal H^{2q+3}
+$$
+
+is surjective. Its target remains nonzero on $U_2$, as a uniform disjoint-volume construction shows. Consequently the collective denominator ideal $\bigcap_z J(z)$ equals the annihilator of this upper module on $U_2$, and suitable homogeneous top cycles detect its full support. The obstruction occurs in the actual image of top-cycle multiplication, not just in an unrelated universal torsion module.
+
+The remaining representative question is simultaneous: a top cycle may be changed by a coefficient-torsion class without changing its generic class, but one correction must remove every product $e_i z$ together. The note gives an exact local criterion for the weaker aggregate torsion-image surjectivity and proves $\dim(V[\eta])\ge2q+3$ for every nonzero $[\eta]\in H_C^q$ on $U_2$. It explicitly retains the stronger tuple-image problem needed for simultaneous correction. Neither this criterion nor the regular hull pairing proves generic vanishing.
+
 ## General continuation
 
 The [BGG presentation theorem](../work/exterior-bgg-initial-torsion.md) identifies the entire unresolved module, for odd $q\ge5$ under the accepted lower gap, as
@@ -33,7 +69,7 @@ T_C(-2)\cong\mathcal B_C^{q+4},
 (H_C^{q+1})^*\cong\mathcal B_C^{q+4}{}_2.
 $$
 
-Thus every first-wall defect has a nonzero quadratic BGG partner for the same actual principal differential. The earlier abstract models violate the forced central residue-field module and are excluded. This supplies a principal-realizability restriction, but also a cancellation mechanism: a high module and its quadratic partner can cancel while the total perturbed complex retains its single Koszul class. The same transfer applies to every later potential strict lower-wall defect with $N=2a+q+1$, cohomology supported in $[a,a+q+1]$, and $a>q$; its initial piece always gives $(H_C^a)^*\cong\mathcal B_C^{a+3}{}_2$. Rational dependence on $C$ does not give coefficient-degree descent across rank-drop loci.
+Thus every first-wall defect has a nonzero quadratic BGG partner for the same actual principal differential. The earlier abstract models violate the forced central residue-field module and are excluded. This supplies a principal-realizability restriction, but also a cancellation mechanism: a high module and its quadratic partner can cancel while the total perturbed complex retains its single Koszul class. The same transfer applies to every later potential strict lower-wall defect with $N=2a+q+1$, cohomology supported in $[a,a+q+1]$, and $a>q$; its initial piece always gives $(H_C^a)^*\cong\mathcal B_C^{a+3}{}_2$. The coefficient extension above makes the operation regular off the lower-gap bad locus, while preserving the unresolved polynomial-saturation issue.
 
 The [generic divisibility theorem](../work/generic-defect-divisibility.md) uses the actual $GL_N$ action on universal cohomology. At any strict lower wall $N=2p+q+1$ it proves
 
@@ -88,6 +124,19 @@ The same note also sharpens the original injection argument degree by degree: th
 Finally, the [Lagrangian rank-locus family](../work/uniform-wall-lagrangian-rank-locus.md) gives actual coefficients $\beta_\sigma=v\omega^r+\sigma$, with $q=2r+1$ and $\sigma\in\Lambda^qL$ for a Lagrangian $L$, whose critical raw kernel always has dimension $\binom{3q-1}{q-1}$. They are concise and, for $\sigma\ne0$, have no linear annihilator, yet retain a lower-degree annihilator. The family disproves a proposed identification of the quadratic rank-locus cone with line-factor directions; the full lower-gap hypothesis excludes it. The global zero-product incidence bound remains unproved.
 
 The [incidence-component kernel theorem](../work/uniform-wall-component-kernel.md) restricts the actual components of $Z=\{(\alpha,\beta)\in(\Lambda^q\mathbb C^{3q})^2:\alpha\beta=0\}$. If $X$ is a component's projection, $K$ its generic critical kernel, and $H=T_\beta X$, then $K\subseteq H$, $K^3=0$, and $K^2\subseteq\beta H$. The last inclusion follows from the bracket identity $\beta[f,g]=-2fg$ for tangent kernel sections. With $M=\binom{3q}{q}$, $k=\dim K$, $t=\dim K^2$, and $c=\operatorname{codim}X$, this gives $t\le c\le M-k-t$ and $k\le\lfloor5M/9\rfloor$. It does not improve the global incidence bound $4M/3$ to the required $M+3q-1$. A sufficient remaining component estimate is $t\ge k-3q+1$, including control of the dominant square-zero kernel.
+
+The separate [contraction-rigidity theorem](../work/uniform-wall-contraction-centroid.md) proves that a concise coefficient on $\mathbb C^{3q}$ with injective multiplication below degree $q$ has scalar centroid, for odd $q\ge5$. Its first-contraction-space map is therefore immersive projectively. This distinguishes that moving space from the critical-kernel map, which is constant along a kernel leaf; it gives no stronger kernel or incidence dimension bound.
+
+The [square-zero component calculation](../work/square-zero-component-germ.md) treats even $p=q+1$ and forms $\alpha=xC\in\Lambda^p\mathbb C^{3p}$. Over a generic coefficient open for $C$ on $3p-1$ variables, the full scheme $\{\alpha^2=0\}$ is exactly the vector bundle with fiber $\ker(C:\Lambda^p\to\Lambda^{2p-1})$. The extra quadratic equations vanish identically by the generic cycle-product identity. Hence a unique smooth rational component contains the generic linear-factor locus, and its dimension exceeds that locus by exactly $h_C^p$. Smoothness is automatic even if the wall defect is nonzero. Proving that the linear-factor locus is itself this component still requires the unknown dimension bound.
+
+The subsequent [odd-product and component theorem](../work/square-zero-odd-strength.md) gives a positive result in a different quantifier order. For each fixed even $p$, every square-zero $p$-form has bounded odd-product strength independently of ambient dimension. Using the finite equivariant parametrization theorem of Bik–Draisma–Eggermont–Snowden, the note further proves, for fixed even $p\ge4$,
+
+$$
+\dim\{\alpha\in\Lambda^p\mathbb C^n:\alpha^2=0,\ \alpha\text{ has no linear factor}\}
+=\Theta_p(n^{p-2}).
+$$
+
+The exponent is sharp: the family $xyA+xzB+yzD$ has generically no linear factor and dimension $3\binom{n-3}{p-2}$. In contrast, the linear-factor locus has dimension $\binom{n-1}{p-1}+n-1$, so it is the unique largest reduced irreducible component for all sufficiently large $n$ at fixed $p$. The threshold $n_0(p)$ is ineffective. In particular, this theorem does not establish $n_0(p)\le3p$, the dimension needed for the wall argument, and gives no new RC coverage.
 
 ## Inherited boundary
 
@@ -562,4 +611,4 @@ The ordered-color theorem supplies a different route to actual upper bounds, wit
 
 A separate [exterior-syzygy reduction](../work/exterior-syzygy-gap-route.md) identifies the first uniform missing group with $\beta^E_{2,2q+1}(E/(C))$. Its actual Cartan complex uses quotient spaces whose dimensions are already fixed by the lower gap, and its BGG formulation isolates a finite-degree module vanishing. Existing eventual-linearity results supply neither this vanishing nor the required control of irrelevant torsion. The [BGG line-fiber calculation](../work/exterior-bgg-line-fiber.md) identifies the relevant sheaf's fiber with $(H_{C\bmod L}^{q})^*$ at every line, using the known lower gap to justify base change. Thus its support is exactly the critical quotient locus on $3q+2$ variables. The [linear presentation](../work/exterior-bgg-initial-torsion.md) makes global-section vanishing equivalent to an empty critical locus. The [principal quadratic transfer](../work/principal-quadratic-bgg-transfer.md) now forces a quadratic partner for every remaining initial-torsion class; generic vanishing of that paired module, or control of its coefficient dependence, remains unproved.
 
-The auxiliary correction reconstruction is uniform in star parity and correction degree, with the further quantitative-radical extension recorded above. Further enlargement of individual coefficient-action ranks alone will not provide the missing physical upper bound. The universal finite-$N$ RC objective remains unresolved. The latest [principal-transfer continuation](../work/continuation-20261022-principal.md) records the quadratic partner, actual incidence-component constraints, and remaining coefficient-torsion gap. The [earlier analytical record](../work/continuation-20261022.md) preserves the action and construction results, and the [2026-10-20 record](../work/continuation-20261020.md) preserves historical numerical targets and retained-artifact provenance. Source inputs and the older research unit were left unchanged.
+The auxiliary correction reconstruction is uniform in star parity and correction degree, with the further quantitative-radical extension recorded above. Further enlargement of individual coefficient-action ranks alone will not provide the missing physical upper bound. The universal finite-$N$ RC objective remains unresolved. The latest [coefficient-saturation continuation](../work/continuation-20261022-saturation.md) records the regular transfer, actual polynomial-saturation obstruction, and geometric component gap. The [principal-transfer record](../work/continuation-20261022-principal.md) preserves the preceding quadratic partner and incidence constraints. The [earlier analytical record](../work/continuation-20261022.md) preserves the action and construction results, and the [2026-10-20 record](../work/continuation-20261020.md) preserves historical numerical targets and retained-artifact provenance. Source inputs and the older research unit were left unchanged.
