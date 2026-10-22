@@ -14,7 +14,35 @@ S(-1)\otimes(H_C^{q+2})^*
 \longrightarrow S\otimes(H_C^{q+1})^*\right].
 $$
 
-The arrow is the transpose of actual degree-one exterior action. Its sheaf is globally generated, so vanishing of global sections at this initial twist is equivalent to an empty critical quotient locus. The separate remaining obstruction is degree-zero irrelevant torsion. Explicit abstract modules retain the Euler indices, perfect duality, contraction annihilation, and large higher-form action while having this torsion and zero sheaf. They are not claimed to arise from any actual coefficient. Actual principal quotients also have forced finite-length BGG homology in neighboring degrees; a blanket torsion-exclusion argument is therefore unavailable.
+The arrow is the transpose of actual degree-one exterior action. Its sheaf is globally generated, so vanishing of global sections at this initial twist is equivalent to an empty critical quotient locus. The separate remaining obstruction is degree-zero irrelevant torsion. Explicit abstract modules retain the Euler indices, perfect duality, contraction annihilation, and large higher-form action while having this torsion and zero sheaf. The new principal-transfer theorem below excludes those particular models as actual cohomology, but does not exclude every possible initial-torsion module. Actual principal quotients also have forced finite-length BGG homology in neighboring degrees; a blanket torsion-exclusion argument is therefore unavailable.
+
+The [principal quadratic transfer](../work/principal-quadratic-bgg-transfer.md) gives an additional condition imposed by the actual coefficient. For odd $q\ge7$, at $N=3q+3$ under the lower gap, let $\mathcal B_C^p$ be the homology of the forward linear BGG complex of $H_C$. The perturbed operator $\ell\wedge-+C\wedge-$ is explicitly conjugate to the ordinary Koszul differential. Transferring it to $H_C$ leaves only the linear action and a quadratic operation $-\pi\ell h\ell i$. Its second spectral differential gives
+
+$$
+\mathcal B_C^p(-2)\cong\mathcal B_C^{p-q+2}
+\quad(2q-1\le p\le2q+2),
+\qquad
+\mathcal B_C^{q+5}=\mathbb C(-2).
+$$
+
+Every remaining middle module is zero. In particular, with $T_C=M_C(2q+1)$,
+
+$$
+T_C(-2)\cong\mathcal B_C^{q+4},
+\qquad
+(H_C^{q+1})^*\cong\mathcal B_C^{q+4}{}_2.
+$$
+
+Thus every first-wall defect has a nonzero quadratic BGG partner for the same actual principal differential. The earlier abstract models violate the forced central residue-field module and are excluded. This supplies a principal-realizability restriction, but also a cancellation mechanism: a high module and its quadratic partner can cancel while the total perturbed complex retains its single Koszul class. The same transfer applies to every later potential strict lower-wall defect with $N=2a+q+1$, cohomology supported in $[a,a+q+1]$, and $a>q$; its initial piece always gives $(H_C^a)^*\cong\mathcal B_C^{a+3}{}_2$. Rational dependence on $C$ does not give coefficient-degree descent across rank-drop loci.
+
+The [generic divisibility theorem](../work/generic-defect-divisibility.md) uses the actual $GL_N$ action on universal cohomology. At any strict lower wall $N=2p+q+1$ it proves
+
+$$
+\prod_{\ell\mid\gcd(N,q)}\ell^{v_\ell(N)}
+\ \mid\ h_{\mathrm{gen}}^p(N,q),
+$$
+
+where the product is over primes. At the first wall this forces a multiple of three when $3\mid q$. A reflexive rank-one first-wall defect must also have coefficient degree at least $7(q+1)$ for $q\equiv1\pmod3$, or $8(q+1)$ for $q\equiv2\pmod3$, for odd $q\ge7$. These are necessary size and degree constraints; no corresponding upper bound proves vanishing.
 
 The [several-variable transfer](../work/multivariable-incidence-transfer.md) extends the actual two-variable correction to
 
@@ -44,6 +72,8 @@ Two uniform construction restrictions are now explicit. The [exterior-substituti
 
 The [parabolic transfer](../work/top-primitive-parabolic-obstruction.md) embeds the cohomology of an invariant coefficient's Levi restriction, with the nilradical dimension as its degree shift. Combining it with the actual adjoint-covariant action proves the [full invariant-family obstruction](../work/top-invariant-adjoint-obstruction.md): every invariant homogeneous coefficient on $\mathfrak{sl}_n$ fails the specified RC profile for odd $7\le q\le2n-1$, including all decomposable invariant perturbations. The primitive degree-five and cubic families have the additional ranges stated in the source. This rules out the proposed higher-primitive invariant construction, while leaving symmetry-breaking coefficients untouched.
 
+The [positive scalar recurrence obstruction](../work/local-band-positive-recurrence-obstruction.md) applies to any actual coefficient family with uniformly bounded charge width, for odd $q\ge5$. Its full cohomology polynomial cannot satisfy an eventual finite scalar recurrence with fixed nonnegative rational coefficients and fixed degree shifts. Positivity forces centered shifts, while the exact Euler evaluation would give a rational polynomial with both a unique positive root and several positive conjugate roots. An explicit positive matrix recurrence evades this obstruction, so a transfer with several actual boundary types remains a possible construction; its physical operators are still uncontrolled.
+
 The [line-factor-free curvature analysis](../work/line-factor-free-star-curvature.md) identifies the extra structure at $q=3r-1$ with even $r\ge4$: the physical middle kernel has no nonzero form with a linear factor. The new [quantitative radical theorem](../work/star-curvature-radical.md) closes the reconstruction step. If $K\subset\Lambda^rU$ has codimension $c$, the span of its line-factor subspaces has codimension at most $(\dim U)c/r$. Physical curvature vanishes on that span, and its triple identity then forces all curvature to vanish at the required threshold for every even $r\ge10$. Exact spanning is false even at small codimension; the quantitative bound is sufficient.
 
 Consequently the full primary and lower-coefficient binomial action bounds extend to the infinite additional family $q=3r-1$, even $r\ge10$, with the same full-coefficient generic quantifiers. At the two smallest corners the bound is $\binom{4r+1}{r}$. For every even $r\ge4$, the unconditional effective corner bound is
@@ -56,6 +86,8 @@ $$
 The same note also sharpens the original injection argument degree by degree: the sufficient conditions are $q\ge2r+3$ and $n-\ell+r\ge q+4r+3$, rather than imposing $q\ge3r$ at every coefficient degree. These are new uniform action estimates; they do not supply the missing upper bound on the number of physical wall classes.
 
 Finally, the [Lagrangian rank-locus family](../work/uniform-wall-lagrangian-rank-locus.md) gives actual coefficients $\beta_\sigma=v\omega^r+\sigma$, with $q=2r+1$ and $\sigma\in\Lambda^qL$ for a Lagrangian $L$, whose critical raw kernel always has dimension $\binom{3q-1}{q-1}$. They are concise and, for $\sigma\ne0$, have no linear annihilator, yet retain a lower-degree annihilator. The family disproves a proposed identification of the quadratic rank-locus cone with line-factor directions; the full lower-gap hypothesis excludes it. The global zero-product incidence bound remains unproved.
+
+The [incidence-component kernel theorem](../work/uniform-wall-component-kernel.md) restricts the actual components of $Z=\{(\alpha,\beta)\in(\Lambda^q\mathbb C^{3q})^2:\alpha\beta=0\}$. If $X$ is a component's projection, $K$ its generic critical kernel, and $H=T_\beta X$, then $K\subseteq H$, $K^3=0$, and $K^2\subseteq\beta H$. The last inclusion follows from the bracket identity $\beta[f,g]=-2fg$ for tangent kernel sections. With $M=\binom{3q}{q}$, $k=\dim K$, $t=\dim K^2$, and $c=\operatorname{codim}X$, this gives $t\le c\le M-k-t$ and $k\le\lfloor5M/9\rfloor$. It does not improve the global incidence bound $4M/3$ to the required $M+3q-1$. A sufficient remaining component estimate is $t\ge k-3q+1$, including control of the dominant square-zero kernel.
 
 ## Inherited boundary
 
@@ -528,6 +560,6 @@ The next [merged-wall reduction](../work/nonic-five-fano-33-merged-wall-plan.md)
 
 The ordered-color theorem supplies a different route to actual upper bounds, with an explicit combinatorial target and no matrix allocation. Current orders are insufficient; controlling the residual core or its higher Schur terms remains open. At eleven-form order, both four- and five-cubic families have positive ideal-layer results, but their full wall target remains $595$ for $N=36$, or $1835$ for the two-variable extension to $N=37$. The accepted pilot blocks are not a full-wall certificate.
 
-A separate [exterior-syzygy reduction](../work/exterior-syzygy-gap-route.md) identifies the first uniform missing group with $\beta^E_{2,2q+1}(E/(C))$. Its actual Cartan complex uses quotient spaces whose dimensions are already fixed by the lower gap, and its BGG formulation isolates a finite-degree module vanishing. Existing eventual-linearity results supply neither this vanishing nor the required control of irrelevant torsion. The [BGG line-fiber calculation](../work/exterior-bgg-line-fiber.md) identifies the relevant sheaf's fiber with $(H_{C\bmod L}^{q})^*$ at every line, using the known lower gap to justify base change. Thus its support is exactly the critical quotient locus on $3q+2$ variables. The new [linear presentation](../work/exterior-bgg-initial-torsion.md) makes global-section vanishing equivalent to an empty critical locus; initial irrelevant torsion remains a separate, unresolved obstruction.
+A separate [exterior-syzygy reduction](../work/exterior-syzygy-gap-route.md) identifies the first uniform missing group with $\beta^E_{2,2q+1}(E/(C))$. Its actual Cartan complex uses quotient spaces whose dimensions are already fixed by the lower gap, and its BGG formulation isolates a finite-degree module vanishing. Existing eventual-linearity results supply neither this vanishing nor the required control of irrelevant torsion. The [BGG line-fiber calculation](../work/exterior-bgg-line-fiber.md) identifies the relevant sheaf's fiber with $(H_{C\bmod L}^{q})^*$ at every line, using the known lower gap to justify base change. Thus its support is exactly the critical quotient locus on $3q+2$ variables. The [linear presentation](../work/exterior-bgg-initial-torsion.md) makes global-section vanishing equivalent to an empty critical locus. The [principal quadratic transfer](../work/principal-quadratic-bgg-transfer.md) now forces a quadratic partner for every remaining initial-torsion class; generic vanishing of that paired module, or control of its coefficient dependence, remains unproved.
 
-The auxiliary correction reconstruction is uniform in star parity and correction degree, with the further quantitative-radical extension recorded above. Further enlargement of individual coefficient-action ranks alone will not provide the missing physical upper bound. The universal finite-$N$ RC objective remains unresolved. The current [analytical continuation record](../work/continuation-20261022.md) identifies the new theorem, the remaining actual-torsion and parameter-image gaps, and the general directions worth continuing. The [2026-10-20 record](../work/continuation-20261020.md) preserves historical numerical targets and retained-artifact provenance. Source inputs and the older research unit were left unchanged.
+The auxiliary correction reconstruction is uniform in star parity and correction degree, with the further quantitative-radical extension recorded above. Further enlargement of individual coefficient-action ranks alone will not provide the missing physical upper bound. The universal finite-$N$ RC objective remains unresolved. The latest [principal-transfer continuation](../work/continuation-20261022-principal.md) records the quadratic partner, actual incidence-component constraints, and remaining coefficient-torsion gap. The [earlier analytical record](../work/continuation-20261022.md) preserves the action and construction results, and the [2026-10-20 record](../work/continuation-20261020.md) preserves historical numerical targets and retained-artifact provenance. Source inputs and the older research unit were left unchanged.

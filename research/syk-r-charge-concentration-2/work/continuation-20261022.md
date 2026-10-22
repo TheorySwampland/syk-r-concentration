@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. The exact Physics Atlas #39 proposition remains neither proved nor refuted. This continuation read `ENTRY.md` in full and follows its revised direction: general theory, without further finite-instance enumeration or numerical rank certificates. The preceding quota-triggered pause is historical; the current research goal is active.
 
+The subsequent [principal-transfer continuation](continuation-20261022-principal.md) records a second batch on the same date. It adds an actual quadratic BGG constraint that excludes the abstract torsion models described below, while retaining the unresolved possibility of paired initial torsion.
+
 ## Main advance
 
 The [star-curvature radical theorem](star-curvature-radical.md) closes a previously missing global reconstruction step. For $K\subset\Lambda^rU$ of codimension $c$, the span of all $K\cap x\Lambda^{r-1}U$ has codimension at most $(\dim U)c/r$. A coordinate-pivot proof gives this bound without degeneration. The actual curvature has that span in its radical; its triple identity then makes the entire span annihilate every curvature value. The elementary multiplication-rank bound forces curvature to vanish.
