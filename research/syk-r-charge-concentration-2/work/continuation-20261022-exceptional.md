@@ -2,6 +2,8 @@
 
 Date: 2026-10-22. This is the fifth general-theory batch on this date, following [the effective-component record](continuation-20261022-effective.md) and commit 7cf8e46. The [entry](../ENTRY.md) was reread in full. The complete RC proposition remains neither proved nor refuted; the objective and its full quantifiers stay active. Established RC parameter coverage is unchanged. No finite-parameter enumeration or numerical rank computation was performed.
 
+The subsequent [stability and quotient continuation](continuation-20261022-stability.md) proves an exponential rank-stratum deficit, closes every independent quadratic coefficient pencil, and caps every moving exceptional quotient. It supersedes the corresponding unresolved pencil branch below while retaining the complete RC objective.
+
 ## Uniform action on the exceptional quotient
 
 The strongest direct advance is [scalar reconstruction on every moving exceptional quotient](exceptional-quotient-scalar-rank.md). For odd $q\ge11$, one nonempty open of coefficients $C\in\Lambda^qV$, $\dim V=3q+3$, works for every two-plane $U\subset V$. Put $T=V/U$ and $\beta=C\bmod U$. For

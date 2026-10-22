@@ -2,7 +2,9 @@
 
 Date: 2026-10-22. Author: Lacia research team. Status: theoretical deduction, not independently reviewed. The unit entry was reread in full. No finite exterior-complex instance, numerical rank computation, or parameter enumeration was performed.
 
-This note gives quantitative exclusions for part of the remaining rank-one incidence in [square-zero-top-input.md](square-zero-top-input.md). A degree-$(q-2)$ input whose coefficient has a nonzero free even quadratic part forces the zero-product pair into a family of dimension strictly smaller than the required bound. In the residual pure-bivector case, the same conclusion holds whenever an evaluated coefficient pencil contains a member of rank at least $2q+2$. An exact generic-pencil formula also identifies its non-Koszul quotient. The matrix identities here differ from the pairwise square-zero bivector identities used for stars and triangles.
+This note gives quantitative exclusions for part of the remaining rank-one incidence in [square-zero-top-input.md](square-zero-top-input.md). A degree-$(q-2)$ input whose coefficient has a nonzero free even quadratic part forces the zero-product pair into a family of dimension strictly smaller than the required bound. In the residual pure-bivector case, the same conclusion holds whenever an evaluated coefficient pencil contains a member of rank at least six. An exact generic-pencil formula also identifies its non-Koszul quotient. The matrix identities here differ from the pairwise square-zero bivector identities used for stars and triangles.
+
+The subsequent [independent quadratic-pencil theorem](zero-product-quadratic-pencil.md) removes the rank hypothesis when the zero-product equation is retained. The rank-six theorem here remains a stronger bound for the linear relation space itself, without imposing that quadratic equation.
 
 ## Setup
 
@@ -386,9 +388,98 @@ For a pencil containing a member of that rank, apply the same $g\in\operatorname
 
 This includes all moving high-rank pencils and every residual translation. If a coefficient column has proportional entries and their span contains a form of rank at least $2q+2$, the same injectivity makes its outputs proportional, so it cannot occur among the independent pairs being studied. $\square$
 
+## Rank-six threshold
+
+A further degeneration lowers the preceding rank threshold to a constant.
+
+**Proposition.** Let $B,C\in\Lambda^2V$ be independent, and suppose their pencil contains a member of rank at least six. Then
+
+\[
+\dim\mathcal R_q(B,C)<M-n^2.
+\tag{22}
+\]
+
+The entire moving family of such relation spaces, including every residual translation, therefore has dimension strictly less than $M-n$.
+
+**Proof.** As before, a simultaneous change of basis of $(B,C)$ and $(h,d)$ permits us to assume $\operatorname{rank}B=2r\ge6$. Write $V=U\oplus Z$ with $B$ symplectic on $U$. The reductive stabilizer degeneration in (18) reduces $C$ modulo $B$ to a radical, mixed, or isotropic decomposable bivector. The full stabilizer of $B$ also contains every shear fixing $U$ and sending $z\in Z$ to $z+f(z)$ for a linear map $f:Z\to U$.
+
+For the mixed representative $u_1z_1$, choose an isotropic $u_2$ independent of $u_1$ and send $z_1$ to $z_1+t u_2$. Dividing the resulting coefficient by $t$ and taking $t\to\infty$ gives $u_1u_2$, while $B$ stays fixed. For $z_1z_2$, send $z_i$ to $z_i+t u_i$ for independent isotropic $u_1,u_2$ and divide by $t^2$. This has the same limit. Thus every independent pair with $\operatorname{rank}B\ge6$ degenerates, without decreasing the rank of the relevant map away from the limit, to a pair with $C=u_1u_2$.
+
+Choose a symplectic basis beginning with $u_1,v_1,u_2,v_2,u_3,v_3$. Scale both vectors in every symplectic pair beyond the first three by a parameter tending to zero. This keeps $C$ fixed and degenerates $B$ to
+
+\[
+B_0=u_1v_1+u_2v_2+u_3v_3,
+\qquad C_0=u_1u_2.
+\tag{23}
+\]
+
+All transformations used preserve the dimension of the image of $(h,d)\mapsto Bd-Ch$ before taking a limit; adding a multiple of $B$ to $C$ and rescaling $C$ preserve that image as well. Rank semicontinuity therefore reduces a lower bound for the original image to the ideal $(B_0,C_0)$.
+
+Let $S=\langle u_1,v_1,u_2,v_2,u_3,v_3\rangle$. The ideal in $\Lambda S$ has Hilbert polynomial
+
+\[
+I(t)=2t^2+10t^3+15t^4+6t^5+t^6.
+\tag{24}
+\]
+
+Here its degree-two part is the independent span of $B_0,C_0$. In degree three, $B_0S$ has dimension six and $C_0S$ has dimension four, with zero intersection. To verify the intersection, suppose $B_0a=C_0b$. Comparing the coefficients involving $u_3v_3$ first forces the components of $a$ along $u_1,v_1,u_2,v_2$ to vanish. The remaining coefficients force its $u_3,v_3$ components to vanish as well. In degree four, multiplication by the symplectic $B_0$ is an isomorphism $\Lambda^2S\to\Lambda^4S$; the ideal therefore contains every degree-four form and every higher-degree form. These structural identities prove (24) without any finite exterior-complex rank calculation.
+
+The spectator space has dimension $w=n-6=3q-5$. Tensoring with its full exterior algebra shows that the dimension of $(B_0,C_0)_{q+2}$ exceeds $M$ by
+
+\[
+\begin{aligned}
+\Delta_q
+={}&\binom wq+4\binom w{q-1}
+-14\binom w{q-3}-14\binom w{q-4}\\
+&-6\binom w{q-5}-\binom w{q-6}.
+\end{aligned}
+\tag{25}
+\]
+
+Indeed, this is the degree-$q$ coefficient of
+
+\[
+(1+t)^w\left(t^{-2}I(t)-(1+t)^6\right)
+=(1+t)^w(1+4t-14t^3-14t^4-6t^5-t^6).
+\]
+
+We now prove uniformly that $\Delta_q>n^2$. Put $T_q=\binom w{q-3}$. Exact binomial-ratio simplification gives
+
+\[
+\frac{\Delta_q}{T_q}-\frac{11}{8}-\frac{22}{q}
+=\frac{88q^3+7q^2+818q-448}
+{8q(q-2)(4q^2-1)}>0
+\qquad(q\ge5).
+\tag{26}
+\]
+
+Between indices $2$ and $q-3$, consecutive coefficients of $(1+t)^w$ grow by factors at least two, since $w=3q-5$. Also $2^{q-5}\ge q-4\ge(q-2)/3$. Thus
+
+\[
+T_q\ge2^{q-5}\binom w2
+\ge\frac{q-2}{3}\binom w2,
+\]
+
+and (26) yields
+
+\[
+\Delta_q>
+\frac{(11q+176)(q-2)^2(3q-5)}{16q}
+>(3q+1)^2=n^2.
+\tag{27}
+\]
+
+For the final inequality, multiply the difference by $16q$ and substitute $s=q-5\ge0$. The resulting polynomial is
+
+\[
+33s^4+857s^3+5169s^2+9311s+310>0.
+\]
+
+Hence the original map $(h,d)\mapsto Bd-Ch$ has rank at least $M+\Delta_q>M+n^2$. Its kernel has dimension less than $M-n^2$, proving (22). Adding the $2\binom n2$ ordered coefficient parameters gives a total strictly less than $M-n$, exactly as in the preceding proposition. In particular all spectator terms and all Koszul or non-Koszul translations are retained. $\square$
+
 ## Remaining scope
 
-The exact generic-pencil formula applies to the actual evaluated coefficient pair lying in $\mathcal U_q$. Genericity of an unrelated coefficient or of the original physical form does not imply that condition. The uniform proposition additionally excludes every coefficient pencil with any member of rank at least $2q+2$. The remaining evaluated coefficient pencils have every member of rank at most $2q$; their moving families cannot be replaced by finitely many fixed templates.
+The exact generic-pencil formula applies to the actual evaluated coefficient pair lying in $\mathcal U_q$. Genericity of an unrelated coefficient or of the original physical form does not imply that condition. The uniform rank-six proposition additionally excludes every independent coefficient pencil with any member of rank at least six. These linear-relation estimates leave independent evaluated pencils whose members have rank at most four. Their complete zero-product output fibers are now bounded, together with every other independent coefficient pencil, by the [independent quadratic-pencil theorem](zero-product-quadratic-pencil.md).
 
 **Coefficient-support lemma.** A bivector pencil of maximum rank $2r$ has joint support of dimension at most $3r$.
 
@@ -409,7 +500,7 @@ tE+t^2D^{\mathsf T}(J+tA)^{-1}D=0.
 
 The first two coefficients at $t=0$ give $E=0$ and $D^{\mathsf T}J^{-1}D=0$. Therefore $\operatorname{im}D$ is isotropic for the nondegenerate alternating form $J^{-1}$, so $\operatorname{rank}D\le r$. The common radical is $\ker B\cap\ker C=\ker D\subset T$, of dimension at least $n-3r$. Its annihilator is the joint support of the pencil, proving the claim. $\square$
 
-Thus each remaining coefficient pencil has proper joint support at $n=3q+1$, since $3r\le3q<n$. This concerns the two-form coefficients only. The outputs $h,d$ can still use all spectator directions through the top inputs and residual terms; it does not place their joint support in a proper subspace. The next unresolved target is the full zero-product family with these moving low-rank coefficient pencils, retaining those spectator terms.
+Thus each independent coefficient pencil left by the linear estimate has joint support of dimension at most six, since $r\le2$. This concerns the two-form coefficients only. The outputs $h,d$ can still use all spectator directions through the top inputs and residual terms; it does not place their joint support in a proper subspace. The subsequent zero-product theorem retains those spectator components and their cross equations. Proportional coefficient columns below the injectivity threshold still require their own output-fiber control.
 
 For clarity, if $P$ is the span of the pure-bivector columns, the top-input family and the residual linear constraint are
 
@@ -420,7 +511,7 @@ V_P&=\{(H,D)\in E_q^2:B_iD=C_iH\text{ for every }i\}.
 \end{aligned}
 \]
 
-The matrix identities imply $W_P\subset V_P$, every element of $W_P$ has zero product, and its polarization with every element of $V_P$ vanishes. Hence $HD$ descends to a quadratic map on $V_P/W_P$. Bounding an individual translate of $W_P$ does not bound the union over the zero locus of this descended map. Equations (15) and (16) avoid this issue on their respective strata by bounding all of $V_P$ through a single relation.
+The matrix identities imply $W_P\subset V_P$, every element of $W_P$ has zero product, and its polarization with every element of $V_P$ vanishes. Hence $HD$ descends to a quadratic map on $V_P/W_P$. Bounding an individual translate of $W_P$ does not bound the union over the zero locus of this descended map. Equations (15), (16), and (22) avoid this issue on their respective strata by bounding all of $V_P$ through a single relation.
 
 Finally, a hierarchy of universal covariants cannot by itself bound the remaining base parameters. For any affine finite-dimensional variety
 
@@ -435,4 +526,4 @@ h_X=\sum_{|I|=q}h_Ix_I,
 \qquad d_X=\sum_{|I|=q}d_Ix_I.
 \]
 
-Then $h_Xd_X=0$ over the coordinate ring of $X$, and evaluation on the standard basis recovers every pair in $X$. Thus an all-degree-$1$ presentation with an arbitrary ordinary base can already encode the full finite-dimensional pair variety one is trying to bound. The hierarchy needs additional control of that base or of the exceptional exterior syzygies. The general pure-bivector matrix case, the full $M-n$ incidence bound, and any new RC range remain unproved here.
+Then $h_Xd_X=0$ over the coordinate ring of $X$, and evaluation on the standard basis recovers every pair in $X$. Thus an all-degree-$1$ presentation with an arbitrary ordinary base can already encode the full finite-dimensional pair variety one is trying to bound. The hierarchy needs additional control of that base or of the exceptional exterior syzygies. The proportional-column branch, the full $M-n$ incidence bound, and any new RC range remain unproved here.
