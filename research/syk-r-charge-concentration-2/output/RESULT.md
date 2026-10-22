@@ -4,6 +4,41 @@ Updated 2026-10-22. The exact [Physics Atlas #39 proposition](../input/39-syk-r-
 
 The established new finite case from the preceding batch is generic R-charge concentration at $(q,N)=(9,32)$, with cohomology supported in degrees $12$ through $20$. The [complete proof](../work/nonic-restored-concentration.md) combines a certified raw wall-kernel bound $739$ on 31 variables with the uniform coefficient-action theorem. All eighteen coupled grading orbits are closed; their total degree-eleven cohomology is at most $274$. The numerical backend's overlapping-copy defect was repaired, and the affected evidence was restored using complete factor identities and physical exterior-product checks. Separate undecic pilots certify zero homology for eight physical block types, including the $50535$-dimensional type whose one-dimensional kernel equals its incoming image. These are research results awaiting review; no independent review of the complete dependency chain is claimed. The new analytical deductions below also await review and do not change the RC coverage table.
 
+## Effective component reduction
+
+The latest [top-input theorem](../work/square-zero-top-input.md) makes part of the square-zero component argument effective at the required ambient dimension. For even $p\ge6$, put $n=3p$ and $\ell_p=\dim L_p=\binom{3p-1}{p-1}+3p-1$, where $L_p$ is the linear-factor locus. In the finite covariant cover, the coefficients of degree-$(p-2)$ inputs form a pairwise square-zero bivector space, hence a triangle or a star. The triangle family has dimension below $\ell_p$. Every star with $r\ge2$ independent spokes satisfies the uniform bound
+
+$$
+\dim\mathcal S_r\le\ell_p-\frac{p(p+2)}2.
+$$
+
+The key estimate retains the entire residual zero-product incidence. On each wedge-rank stratum, the tangent space, kernel, and left kernel annihilate a balanced exterior tensor. Its three scalar Gram operators give a dimension bound strong enough to absorb every flag parameter. This removes all such stars regardless of the multiplicities in the original covariant cover. The rank-one case is reduced to independent zero-product pencils with no positive-degree common factor, no member having a linear factor, and every nonzero member supported on at least $2p-1$ variables. Its incidence dimension remains unbounded at the required threshold.
+
+The [moving-quotient theorem](../work/moving-quotient-star-exclusion.md) gives a distinct result for actual cycles at $N=3q+3$. One full-coefficient open excludes every degree-$(q+1)$ cycle in the square of any three-plane ideal for odd $q\ge15$. For odd $q\ge21$, it forces every higher-rank star cycle to have a linear factor. For all odd $q\ge5$, every two-plane quotient is simultaneously injective through degree $q-1$. Thus the remaining star
+
+$$
+\alpha=xyE+xh+yd,\qquad
+C=C_0+xA+yB+xyD
+$$
+
+has $C_0h=C_0d=0$, and its equation $C_0E=Bh-Ad$ determines $E$ uniquely. The subspace of cohomology admitting representatives in the ideal $(x,y)$ is exactly the kernel of
+
+$$
+\kappa_{C,U}:(H_{C_0}^q)^2\longrightarrow H_{C_0}^{2q-1},
+\qquad([h],[d])\longmapsto[Ad-Bh].
+$$
+
+The moving quotient may still have nonzero $H_{C_0}^q$. The extra relation $hd=0$ does not yet control all such compatibility kernels.
+
+At the next input degree, the [cubic-coefficient reduction](../work/square-zero-cubic-coefficient-reduction.md) excludes every branch containing an independent cubic input or a degree-one-times-degree-two term, uniformly for even $p\ge8$. Actual normal forms and explicit dimension inequalities again remove dependence on cover multiplicities. An additional annihilator criterion removes sufficiently dense triangle coefficient spaces. Pure exterior cubic coefficient spaces beyond that criterion remain, together with lower-input branches. The auxiliary [six-dimensional quotient theorem](../work/factorless-cubic-quotient-rank.md) proves the sharp bound
+
+$$
+\operatorname{rank}(H:\Lambda^d\mathbb C^n\to\Lambda^{d+3}\mathbb C^n)
+\ge\binom{n-3}{d}+3\binom{n-5}{d-1}
+$$
+
+for every cubic $H$ without a linear factor. Its two explicit six-dimensional cohomology-product models show that square-zero subspace bounds can change under a degeneration even when cohomology dimensions stay constant. Neither the cubic rank bound nor the component reductions decide RC or extend the coverage table.
+
 ## Coefficient extension
 
 The latest [coefficient extension theorem](../work/coefficient-hartogs-bgg-transfer.md) strengthens the principal quadratic transfer described below. For odd $q\ge7$, $N=3q+3$, let $R$ be the physical coefficient ring, and let $U$ be the open on which $H_C^j=0$ for every $j\le q$. Its complement has codimension at least $\binom{q+2}{q}$. The quadratic operation is regular on all of $U$, even where the surviving cohomology dimensions jump. With $\mathcal B^j_m$ denoting universal linear BGG homology in auxiliary degree $m$, it gives
@@ -39,6 +74,16 @@ $$
 is surjective. Its target remains nonzero on $U_2$, as a uniform disjoint-volume construction shows. Consequently the collective denominator ideal $\bigcap_z J(z)$ equals the annihilator of this upper module on $U_2$, and suitable homogeneous top cycles detect its full support. The obstruction occurs in the actual image of top-cycle multiplication, not just in an unrelated universal torsion module.
 
 The remaining representative question is simultaneous: a top cycle may be changed by a coefficient-torsion class without changing its generic class, but one correction must remove every product $e_i z$ together. The note gives an exact local criterion for the weaker aggregate torsion-image surjectivity and proves $\dim(V[\eta])\ge2q+3$ for every nonzero $[\eta]\in H_C^q$ on $U_2$. It explicitly retains the stronger tuple-image problem needed for simultaneous correction. Neither this criterion nor the regular hull pairing proves generic vanishing.
+
+The same note now factors that tuple obstruction through an actual principal hook module. On the lower-gap open through degree $q-1$, for odd $q\ge5$, let $K_j=\ker(V\otimes\Lambda^jV\to\Lambda^{j+1}V)$ and $E=H^{2q}(K_\bullet,C\wedge-)$. This module has a two-term free resolution. With $M$ the local top cohomology, $T$ its coefficient torsion, and $L=M/T$, the exact sequence of its dual gives
+
+$$
+\Psi(M)=\Psi(T)
+\quad\Longleftrightarrow\quad
+\operatorname{im}\bigl(E^*\to(H_{\mathrm{lo}})^*\bigr)=L.
+$$
+
+The map restricts along the explicit contraction inclusion of lower cohomology into $E$. Its required surjectivity remains unproved; the Euler contraction formula encodes the same simultaneous-primitive problem.
 
 ## General continuation
 
@@ -611,4 +656,4 @@ The ordered-color theorem supplies a different route to actual upper bounds, wit
 
 A separate [exterior-syzygy reduction](../work/exterior-syzygy-gap-route.md) identifies the first uniform missing group with $\beta^E_{2,2q+1}(E/(C))$. Its actual Cartan complex uses quotient spaces whose dimensions are already fixed by the lower gap, and its BGG formulation isolates a finite-degree module vanishing. Existing eventual-linearity results supply neither this vanishing nor the required control of irrelevant torsion. The [BGG line-fiber calculation](../work/exterior-bgg-line-fiber.md) identifies the relevant sheaf's fiber with $(H_{C\bmod L}^{q})^*$ at every line, using the known lower gap to justify base change. Thus its support is exactly the critical quotient locus on $3q+2$ variables. The [linear presentation](../work/exterior-bgg-initial-torsion.md) makes global-section vanishing equivalent to an empty critical locus. The [principal quadratic transfer](../work/principal-quadratic-bgg-transfer.md) now forces a quadratic partner for every remaining initial-torsion class; generic vanishing of that paired module, or control of its coefficient dependence, remains unproved.
 
-The auxiliary correction reconstruction is uniform in star parity and correction degree, with the further quantitative-radical extension recorded above. Further enlargement of individual coefficient-action ranks alone will not provide the missing physical upper bound. The universal finite-$N$ RC objective remains unresolved. The latest [coefficient-saturation continuation](../work/continuation-20261022-saturation.md) records the regular transfer, actual polynomial-saturation obstruction, and geometric component gap. The [principal-transfer record](../work/continuation-20261022-principal.md) preserves the preceding quadratic partner and incidence constraints. The [earlier analytical record](../work/continuation-20261022.md) preserves the action and construction results, and the [2026-10-20 record](../work/continuation-20261020.md) preserves historical numerical targets and retained-artifact provenance. Source inputs and the older research unit were left unchanged.
+The auxiliary correction reconstruction is uniform in star parity and correction degree, with the further quantitative-radical extension recorded above. Further enlargement of individual coefficient-action ranks alone will not provide the missing physical upper bound. The universal finite-$N$ RC objective remains unresolved. The latest [effective-component continuation](../work/continuation-20261022-effective.md) records the uniform star dimension bounds, moving-quotient compatibility kernel, cubic-coefficient reduction, and principal hook extension problem. The [coefficient-saturation continuation](../work/continuation-20261022-saturation.md) preserves the regular transfer and actual polynomial-saturation obstruction. The [principal-transfer record](../work/continuation-20261022-principal.md) preserves the preceding quadratic partner and incidence constraints. The [earlier analytical record](../work/continuation-20261022.md) preserves the action and construction results, and the [2026-10-20 record](../work/continuation-20261020.md) preserves historical numerical targets and retained-artifact provenance. Source inputs and the older research unit were left unchanged.

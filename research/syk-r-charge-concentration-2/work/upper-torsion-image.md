@@ -1,6 +1,6 @@
 # Top cycles generate the upper coefficient torsion
 
-Date: 2026-10-22. Status: proved image-specific obstruction and collective annihilator theorem for actual universal coefficients; no new RC vanishing. The root entry was reread in full. No finite-instance rank calculation or enumeration was performed.
+Date: 2026-10-22. Status: proved image-specific obstruction, collective annihilator theorem, and principal hook factorization for actual universal coefficients; no new RC vanishing. The root entry was reread in full. No finite-instance rank calculation or enumeration was performed.
 
 The denominator ideal \(J(z)\) in [the quadratic BGG transfer note](principal-quadratic-bgg-transfer.md) measures whether the products of a universal top cycle by vectors have polynomial principal primitives. The obstruction is genuinely present in the actual family. On the open set where multiplication by \(C\) is injective in degrees one and two, those products generate the entire upper torsion module. Consequently their common annihilator is exactly the annihilator of that module on this open set.
 
@@ -257,10 +257,124 @@ E_{\mathfrak p}\cap
 \]
 This is a necessary condition for (19). It is stronger than the condition in (16), which only prohibits an entire descendant space \(V[\eta]\) from lying in \(E_{\mathfrak p}\). Furthermore, (20) does not by itself prove (19): taking the image of the tuple map need not commute with residue-field base change, and a higher local-ideal filtration layer can remain invisible in the fiber. No such base-change or saturation hypothesis is supplied here.
 
+## Principal hook factorization
+
+The simultaneous obstruction has a more intrinsic description on the open where all specialized cohomology in degrees \(j<q\) vanishes. Assume \(q\ge5\), let \(\mathfrak p\) belong to this open, and retain \(A,M,T,L\) above. Write \(Q=\mathcal Q_{\mathfrak p}\) and \(H_{\mathrm{lo}}=\mathcal H^{q+1}_{\mathfrak p}\). A choice of volume form identifies the determinant factors in the dualities below with \(A\). The accepted universal vanishing \(\mathcal H^q=0\) is used here; specialized degree-\(q\) cohomology at \(\mathfrak p\) is allowed to be nonzero.
+
+Define the exterior hook module and its principal differential by
+\[
+K_j=\ker\bigl[V\otimes\Lambda^jV\longrightarrow\Lambda^{j+1}V\bigr],
+\qquad d_K=1\otimes(C\wedge-),
+\qquad E=H^{2q}(K_\bullet\otimes A,d_K).
+\tag{21}
+\]
+Oddness of \(q\) makes the wedge map anticommute with \(d_K\), so its kernel is a subcomplex. Thus \(E\) is cohomology of an actual principal exterior-module complex.
+
+There is a canonical exact sequence
+\[
+0\longrightarrow H_{\mathrm{lo}}
+\xrightarrow{\ h_C\ }E
+\longrightarrow V\otimes P_0
+\longrightarrow P_1\longrightarrow0,
+\qquad
+P_0=\mathcal H^{2q}_{\mathfrak p},\quad
+P_1=\mathcal H^{2q+1}_{\mathfrak p},
+\tag{22}
+\]
+and \(E\) has projective dimension at most one over \(A\). Dualizing the underlying two-term free complexes gives
+\[
+\begin{split}
+0\longrightarrow P_1^*
+\longrightarrow V^*\otimes P_0^*
+\longrightarrow E^*
+\longrightarrow M
+\xrightarrow{\ \Psi\ }V^*\otimes Q
+\longrightarrow\operatorname{Ext}_A^1(E,A)
+\longrightarrow0.
+\end{split}
+\tag{23}
+\]
+Consequently the precise simultaneous adjustment criterion becomes
+\[
+\boxed{
+\Psi(M)=\Psi(T)
+\quad\Longleftrightarrow\quad
+\operatorname{im}\bigl[h_C^*:E^*\longrightarrow H_{\mathrm{lo}}^*\bigr]=L.
+}
+\tag{24}
+\]
+This is an extension problem for the specified principal hook module, with no arbitrary replacement complex.
+
+Here is a construction of the free complexes in (22)–(23). Localize the \(F_j\) from above at \(\mathfrak p\), and put
+\[
+U_0=F_q/AC,\qquad U_1=F_{q+1}/CV,
+\qquad
+Z_0=\ker D_{2q},\qquad Z_1=\ker D_{2q+1}.
+\tag{25}
+\]
+These four modules are free. The first two assertions use injectivity of \(D_0,D_1\); the last two use surjectivity of \(D_{2q},D_{2q+1}\), dual to injectivity of \(D_3,D_2\). The reduced principal maps are
+\[
+A_0:U_0\longrightarrow Z_0,
+\qquad
+A_1:U_1\longrightarrow Z_1.
+\]
+The first is injective by universal degree-\(q\) vanishing, while the second has kernel \(H_{\mathrm{lo}}\). Their cokernels are \(P_0,P_1\). Duality gives \(Q=\operatorname{Ext}_A^1(P_0,A)\) and \(M=\operatorname{coker}A_1^*\).
+
+Vector multiplication gives a termwise surjective map
+\[
+V\otimes[U_0\xrightarrow{A_0}Z_0]
+\longrightarrow[U_1\xrightarrow{A_1}Z_1],
+\tag{26}
+\]
+with the sign on its second component chosen to make it a chain map. Surjectivity in the \(U\)-term follows directly from exterior multiplication. For the \(Z\)-term, its fiber dual is
+\[
+\Lambda^{q+2}V/(C\Lambda^2V)
+\longrightarrow
+V^*\otimes\bigl(\Lambda^{q+3}V/(C\Lambda^3V)\bigr),
+\quad [\eta]\longmapsto(v\mapsto[v\eta]).
+\tag{27}
+\]
+This map is injective because \(D_3,D_4\) are injective. Indeed, if \(v\eta=Cw_v\), the primitives \(w_v\in\Lambda^3V\) are unique and satisfy \(v w_u+u w_v=0\). The elementary exterior Koszul identity then gives \(w_v=v a\) for one \(a\in\Lambda^2V\), and hence \(\eta=-Ca\). One direct proof of that identity is to sum contractions in the displayed relation, giving
+\[
+w_v=v a,\qquad
+a=\frac{1}{N-2}\sum_i\iota_i w_{e_i}.
+\]
+The coherent cokernel in (26) therefore vanishes by Nakayama's lemma.
+
+The kernel of (26) is a two-term complex of free modules \(B_-\to B_+\). Its first term identifies canonically with \(K_q\otimes A\): the vector boundary submodule \(V\otimes AC\) maps isomorphically onto \(CV\subset F_{q+1}\), so each class in the kernel has a unique lift with wedge sum zero. Its second term is
+\[
+B_+=\ker\bigl[d_K:K_{2q}\otimes A\longrightarrow K_{3q}\otimes A\bigr].
+\]
+The map \(B_-\to B_+\) is injective because \(A_0\) is. Its cokernel is \(E\), proving the claimed projective-dimension bound. The cohomology sequence of (26) is (22), and the cohomology sequence of its dual is (23).
+
+The inclusion in (22) also has a choice-free contraction formula. For \(C\eta=0\), set
+\[
+h_C([\eta])
+=\left[\frac1{q+1}\sum_i e_i\otimes(\iota_i C)\eta\right].
+\tag{28}
+\]
+Indeed, the Euler splitting \(s(\eta)=(q+1)^{-1}\sum_i e_i\otimes\iota_i\eta\) satisfies \(\sum_i e_i\iota_i\eta=(q+1)\eta\), and
+\[
+C\iota_i\eta=(\iota_iC)\eta
+\]
+follows by contracting \(C\eta=0\). The wedge sum in (28) is \(qC\eta=0\). If \(\eta=Cv\), the expression is the \(d_K\)-boundary of \(s(Cv)+v\otimes C\in K_q\otimes A\). Thus (28) is the connecting map on actual cohomology.
+
+By (23), \(\operatorname{im}(E^*\to M)=\ker\Psi\). Its composite with \(M\to H_{\mathrm{lo}}^*\) is restriction along \(h_C\). Since the image of \(M\to H_{\mathrm{lo}}^*\) is \(L=M/T\), condition (24) is exactly \(M=T+\ker\Psi\).
+
+The Euler formula does not itself produce the required extension. If a representative \(z\) already has simultaneous primitives \(Cw_i=e_i z\), contractions give
+\[
+(q+1)z
+=\sum_i(\iota_i C)w_i-C\sum_i\iota_iw_i.
+\tag{29}
+\]
+The functional \(\alpha_z((t_i))=\sum_i t_iw_i\) on \(B_+\subset V\otimes F_{2q}\) vanishes on \(d_K(K_q\otimes A)\) and therefore belongs to \(E^*\); equation (29) gives \(\alpha_z(h_C\eta)=\eta z\). Conversely, an element of \(E^*\) extends from the free direct summand \(B_+\subset V\otimes F_{2q}\), producing a tuple \(w_i\); vanishing on \(d_K(K_q\otimes A)\) says that \((Cw_i)_i\) lies in the dual wedge image \((e_i z)_i\). Its representative \(z\) is a principal cycle, since every \(e_iCz\) vanishes and \(\deg(Cz)=N-1\). Thus the contraction formula encodes the same simultaneous-primitive condition.
+
+At a minimal support prime of \(Q\), \(Q\) has finite length, and (23) identifies \((V^*\otimes Q)/\Psi(M)\) with \(\operatorname{Ext}_A^1(E,A)\). Neither the length-one resolution of \(E\) nor the assumed lower exactness has yet proved the restriction surjectivity in (24). In particular, no vanishing of this obstruction or new RC range follows from the factorization alone.
+
 ## Consequence and limit
 
 The accepted lower-gap support estimate puts \(\operatorname{Supp}\mathcal Q\) in coefficient codimension at least \(\binom{q+2}{q}\). Thus these obstruction ideals are units at every height-one point. Equations (7), (12), and (13) show why that does not make them the unit ideal globally: the obstruction is genuine higher-codimension saturation, and actual top cycles detect it. The complementary [coefficient Hartogs analysis](coefficient-hartogs-bgg-transfer.md) constructs the regular quadratic pairing on the smaller full lower-gap open and tracks its reflexive hull; it separately exhibits nonreflexivity of the forced central module. The source open \(U_2\) here is larger, and the present argument concerns the actual image on the intervening rank-drop locus.
 
 For a cycle \(z\) and a homogeneous \(f\in J(z)\), polynomial primitives for \(f e_i z\) have coefficient degree \(\deg_c z+\deg_c f-1\). The theorem rules out a blanket argument that all these products already have polynomial primitives, even on \(U_2\). It gives no positive lower bound on \(\deg_c f\) for every generic-defect representative.
 
-That last qualification is essential. The source \(\mathcal T\) can contain coefficient torsion, and (6) can be nonzero on it. Two polynomial top cycles representing the same class after coefficient localization can therefore have different obstruction ideals. The local criterion (16) and sufficient bound (18) constrain the aggregate torsion-source question, but the required local hypotheses have not been proved at every minimal upper-support prime. The stronger simultaneous adjustment problem remains (19), with the necessary fiber restriction (20). No generic first-defect class is constructed or excluded here.
+That last qualification is essential. The source \(\mathcal T\) can contain coefficient torsion, and (6) can be nonzero on it. Two polynomial top cycles representing the same class after coefficient localization can therefore have different obstruction ideals. The local criterion (16) and sufficient bound (18) constrain the aggregate torsion-source question, but the required local hypotheses have not been proved at every minimal upper-support prime. The stronger simultaneous adjustment problem remains (19), with the necessary fiber restriction (20); on the lower-gap open through degree \(q-1\), (24) identifies it with restriction from the actual principal hook module. No generic first-defect class is constructed or excluded here.

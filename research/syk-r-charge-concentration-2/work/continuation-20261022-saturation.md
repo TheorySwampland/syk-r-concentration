@@ -99,3 +99,5 @@ All new claims are research derivations awaiting review. The entry prioritizes e
 The batch modifies research records within this unit. Input files, the older unit, repository instructions, and retained large artifacts were left unchanged. The original universal objective remains active.
 
 All delegated tasks reached a terminal state before this record was finalized. The two component notes and the three coefficient/centroid notes are preserved with their distinct scopes; none is used to claim new RC parameter coverage.
+
+The subsequent [effective-component continuation](continuation-20261022-effective.md) makes the leading square-zero input branches quantitative at dimension $3p$, adds moving-quotient cycle restrictions, and factors the simultaneous torsion question through a principal hook module. Its remaining rank-one and lower-input cases are explicit; the universal objective is still unresolved.
