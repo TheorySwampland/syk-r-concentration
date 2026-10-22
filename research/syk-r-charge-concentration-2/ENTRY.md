@@ -14,6 +14,10 @@ Physics Atlas #39：[Finite-N R-charge concentration in the standard N=2 SYK mod
 
 判定题面中的命题是否成立。
 
+**不推荐继续算例子。本机配置不支持。**
+
+算例子指有限 $(q,N)$ 的逐例计算、实例枚举和相应的数值秩证书；研究集中推进完整的一般命题。
+
 ### 资源权限
 
 * 本机配置：计算资源为 Apple M2（8 核 CPU）、24 GiB 内存和约 100 GiB 可用硬盘；计算工具有 Wolfram Language、SageMath 和 Python，不限于所列工具。
