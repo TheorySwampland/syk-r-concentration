@@ -266,3 +266,5 @@ For a generic full coefficient, literal square-zero of every degree-$p$ cycle al
 ## Scope
 
 The triangle carrier and every factorless higher-rank star are removed on one full-coefficient open in the stated uniform ranges. The rank-one branch loses its arbitrary highest-degree input by (17)–(19). Linear-factor cycles, the remaining rank-one critical-quotient pairs, and parametrization branches whose highest remaining input degree is at most $p-3$ are not removed. In particular no effective bound on all square-zero component dimensions at $N=3p$ follows, and there is no new RC vanishing result.
+
+The subsequent [exceptional-quotient scalar-rank theorem](exceptional-quotient-scalar-rank.md) controls the actual coefficient action on every moving exceptional $C_0$ for odd $q\ge11$. For $1\le s\le\lfloor(q-1)/3\rfloor$, its lower bound is $R_s=\binom{q+s+2}{s}$. The incidence in (18) consequently vanishes for every quotient with $\dim H_{C_0}^q\le\lfloor(R_s-6q-1)/2\rfloor$. This includes exceptional quotients and leaves an explicit high-cohomology stratum obstruction; it does not remove the entire two-plane branch.

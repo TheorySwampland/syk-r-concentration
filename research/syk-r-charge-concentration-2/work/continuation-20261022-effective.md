@@ -169,3 +169,5 @@ The first uniform missing group is still $H_C^{q+1}$ at $N=3q+3$; propagation to
 * The coefficient route needs restriction surjectivity for the principal hook module or a property forcing the paired BGG module to vanish. The earlier actual saturation obstruction remains valid.
 
 All claims are research deductions awaiting review. The entry prioritizes exploration; no independent review or replay of unchanged certificates was commissioned. The batch records four new mathematical notes and extends the existing upper-torsion note. All delegated work reached a terminal state. Input files, the older research unit, repository instructions, and retained large artifacts were left unchanged.
+
+The subsequent [exceptional-quotient continuation](continuation-20261022-exceptional.md) extends scalar action bounds uniformly to every moving exceptional two-plane quotient, narrows the remaining pencil and cubic carrier cases, and gives an exact supported-coefficient correction criterion. Its high-cohomology and higher-layer obstructions remain unresolved.
