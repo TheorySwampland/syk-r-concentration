@@ -6,6 +6,8 @@ Status: proved reduction to compatibility rank five with a nondegenerate relatio
 
 The unit [entry](../ENTRY.md) was reread in full. No finite exterior instance, enumeration, or numerical rank calculation was used.
 
+The subsequent [uniform zero-compatibility witness](paired-cube-zero-compatibility-witness.md) removes the rank-zero alternative on an intersecting nonempty parameter open, for every odd $q\ge5$. Combined with this note, every nonzero common-column class has compatibility rank five or six. The proof below retains the rank-zero alternative under its original hypotheses.
+
 ## Simultaneous setup
 
 Retain the [four-column setup](four-column-compatibility-net.md):
@@ -160,4 +162,4 @@ The five independent degree-zero classes in (9) satisfy exactly the constant rel
 
 Taking their degree-zero, degree-one, and degree-two components gives formal compatibility tensors satisfying both adjacent injectivity conditions in the question, with coefficient ranks five and six. Thus those conditions alone cannot imply a controlled polynomial annihilator or reduce compatibility to rank three.
 
-These are universal polynomial-module obstructions, not exterior counterexamples. They do not supply the actual primitive origin (1), the restricted symplectic-power source \(c=\omega^{s-1}a\), or the ambient injectivity (2). A further exclusion must use such additional structure. The remaining physical problem is now concentrated in the genuine nondegenerate relation (7), the relation-free rank-six case, and the separate rank-zero residual.
+These are universal polynomial-module obstructions, not exterior counterexamples. They do not supply the actual primitive origin (1), the restricted symplectic-power source \(c=\omega^{s-1}a\), or the ambient injectivity (2). A further exclusion must use such additional structure. After the subsequent zero-compatibility witness, the remaining physical column problem consists of the genuine nondegenerate relation (7) and the relation-free rank-six case.

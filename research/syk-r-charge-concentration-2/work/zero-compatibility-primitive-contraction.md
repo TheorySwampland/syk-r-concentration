@@ -4,6 +4,8 @@ Date: 2026-10-23. Author: Lacia research team. Status: uniform theoretical bound
 
 This note bounds the zero-compatibility part of the [four-column kernel](four-column-compatibility-net.md). The bound retains the actual image determined by the coefficient and its boundary correction. It does not replace that image by the full ambient joint annihilator, and it does not prove that the residual vanishes.
 
+The subsequent [uniform witness](paired-cube-zero-compatibility-witness.md) proves full generic elimination of this residual for every odd $q\ge5$. The estimate below remains a separate tensor bound on the original residual image.
+
 ## Statement
 
 Let
