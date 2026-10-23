@@ -8,6 +8,8 @@ The unit [entry](../ENTRY.md) was reread in full. No finite exterior instance, e
 
 The subsequent [uniform zero-compatibility witness](paired-cube-zero-compatibility-witness.md) removes the rank-zero alternative on an intersecting nonempty parameter open, for every odd $q\ge5$. Combined with this note, every nonzero common-column class has compatibility rank five or six. The proof below retains the rank-zero alternative under its original hypotheses.
 
+The later [full four-column theorem](paired-cube-column-reduction.md) excludes all common-column classes, including both high-rank alternatives, for every odd $q\ge5$. This note records the preceding intermediate reduction and its formal limitation.
+
 ## Simultaneous setup
 
 Retain the [four-column setup](four-column-compatibility-net.md):

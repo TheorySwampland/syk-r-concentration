@@ -6,6 +6,8 @@ Status: a proved generic ambient injection theorem for all nodal binary monomial
 
 The unit [entry](../ENTRY.md) was reread in full. The proof is uniform in every parameter. It uses a balanced degeneration, Lefschetz strings, and a general binomial determinant argument; no finite parameter instance, numerical multiplication rank, or enumeration was used.
 
+The subsequent [all-form theorem](binary-pencil-all-form-injection.md) proves the full binary assertion for every distinct-node configuration, closing the moving-root and derivative gaps recorded below. Its [principal extension](binary-pencil-principal-injection.md) also retains the actual boundary on one coefficient open for each fixed eligible pencil. The nodal proof here remains an independent restricted argument.
+
 ## Statement
 
 Let
