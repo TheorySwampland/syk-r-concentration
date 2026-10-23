@@ -2,7 +2,7 @@
 
 Date: 2026-10-23. Author: Lacia.
 
-Status: an exact conditional first-wall criterion, awaiting independent review. Neither the required odd-base pair row nor its collective column witness is proved here. No new RC vanishing is asserted.
+Status: an exact conditional first-wall criterion, awaiting independent review. Its two-class row specialization is now known to fail for every actual pair at $q=5$; the [three-term chain](five-variable-chain-criterion.md) gives a different carrier pencil that is not excluded by that obstruction. Neither the required principal row witness nor its collective odd-base column witness is proved. No new RC vanishing is asserted.
 
 The unit [entry](../ENTRY.md) governs this exploration. No finite exterior instance, enumeration, or numerical rank computation is used. The construction changes the base dimension of the [four-variable extension](four-variable-cubic-extension.md); it does not restrict its generic coefficient theorem to an unproved special slice.
 
@@ -174,4 +174,4 @@ Consequently the following two actual assertions suffice together:
 
 The coefficients and initial specializations in these two assertions need not agree. Their ambient dimensions, lower-gap locus, multiplier degrees, and final parameter space do agree. In contrast, the known four-column theorem on the even base of dimension $3q-1$ does not automatically supply assertion 2 on this odd base.
 
-This criterion leaves both assertions open. It isolates a rank-two product-restricted pair problem and a larger permissible number of columns on the same balanced odd base. It concerns the first wall only and does not imply the all-$N$ RC proposition without further work.
+The [pair-product obstruction](odd-pair-product-obstruction.md#symbolic-threshold) proves that assertion 1 in this two-class form is impossible at $q=5$, even for arbitrary actual quadratic multipliers. The [three-term carrier chain](five-variable-chain-criterion.md) replaces that row specialization by two consecutive equations in three classes, with sufficient target capacity for every odd $q\ge5$. Its principal injection remains open, as does assertion 2. These criteria concern the first wall only and do not imply the all-$N$ RC proposition without further work.
