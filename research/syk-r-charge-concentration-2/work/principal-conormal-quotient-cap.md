@@ -267,4 +267,24 @@ $$
 
 where the last inequality uses $t\ge1$. This proves (13), including the case $d=0$.
 
-These statements supply larger actual zero-product families when the raw kernel is large. On a balanced quotient, their first transverse lifts must obey all pairwise commutator equations simultaneously, as in the [balanced operator model](balanced-transverse-lift.md). An estimate converting this bounded product space into a useful bound on the common commutator kernel is still missing. In particular, (12) does not assert $KK=0$, and (13) does not establish the half-$D$ Schubert condition.
+Over $\mathbb C$, the sharp common-isotropy theorem strengthens (13) to
+
+$$
+\boxed{\qquad
+\beta\in W_0,\qquad W_0W_0=0,\qquad
+\dim W_0\ge1+\left\lfloor\frac{k+2}{4}\right\rfloor.
+\qquad}
+\tag{14}
+$$
+
+The theorem of Buhler–Gupta–Harris states that $d\ge2$ alternating forms on an $N$-dimensional space over an algebraically closed field of characteristic different from two always admit a common isotropic subspace of dimension $\lfloor(2N+d)/(d+2)\rfloor$. The formula and its generalization are given explicitly in [Chen–Xu–Ye, §1.1, equation (1) and Theorem 1.2](https://arxiv.org/html/2603.00715v2#S1.SS1).
+
+Here the actual product map descends to
+
+$$
+\Lambda^2(K/\mathbb C\beta)\longrightarrow KK
+$$
+
+because $\beta K=0$. Embed its target in $\mathbb C^6$, adding zero coordinate forms when necessary. Applying the theorem with $N=k-1$ and $d=6$, and then taking the inverse image in $K$, proves (14). The case $k=1$ is immediate. This use of a general alternating-form theorem enlarges an actual subspace of the original kernel; it does not replace its exterior products or transverse operators.
+
+These statements supply larger actual zero-product families when the raw kernel is large. On a balanced quotient, their first transverse lifts must obey all pairwise commutator equations simultaneously, as in the [balanced operator model](balanced-transverse-lift.md). An estimate converting this bounded product space into a useful bound on the common commutator kernel is still missing. In particular, (12) does not assert $KK=0$, and neither (13) nor (14) establishes the half-$D$ Schubert condition.
