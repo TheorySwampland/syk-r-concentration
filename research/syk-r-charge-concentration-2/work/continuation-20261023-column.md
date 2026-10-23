@@ -143,6 +143,31 @@ This row witness cannot itself solve the column condition. More generally, if al
 
 The two constructions therefore have complementary remaining conditions: the cubic extension has its columns settled and its collective row open; the quadratic extension has its primary row settled and its combined primary-secondary column open. Their special witnesses cannot be identified or combined without controlling the resulting transfer equations.
 
+The [fixed-core obstruction](odd-column-shear-obstruction.md) rules out one proposed hybrid uniformly: if the added cubic multipliers all restrict to the line of the original multiplier on one hyperplane, a linear change of variables puts all transverse coefficients in one two-plane ideal. Nonboundary wall classes then survive for every odd $q\ge5$. An additional alternating-form argument shows that such multipliers also fail the odd-base column condition itself on an infinite symbolic degree family. Independent changes of the symplectic core remain available.
+
+## Odd-base pair criterion
+
+The [five-variable extension](five-variable-cubic-extension.md) gives a further exact reduction. Take a balanced coefficient $\gamma$ on $R$ of dimension $3q-2$, put $A=H_\gamma^q$ and $B=H_\gamma^{q+1}$, and adjoin a five-space $T$. With ten even coefficients $F_I$ in the cubic $T$-layer, transfer has no higher terms and gives
+
+$$
+H_C^{q+1}\cong
+\ker[B\longrightarrow\Lambda^3T\otimes A^*]
+\oplus
+\ker[T\otimes A\longrightarrow\Lambda^4T\otimes B^*].
+$$
+
+For the row witness, choose
+
+$$
+\Delta=(D-E)t_1t_2t_3+D t_1t_4t_5+E t_2t_4t_5.
+$$
+
+If $D,E,D-E$ are individually injective on $A$, its row kernel is exactly $t_1[h_1]+t_2[h_2]$ with $D[h_2]=E[h_1]$. Under the all-binary memberwise injection, every nonzero such pair has rank two. Hence the weaker square-zero specialization needs only to exclude pairs satisfying the additional literal product $h_1h_2=0$.
+
+Absence of product-restricted rows is a projective-incidence open. A witness for this pair condition and an independent witness for at most ten odd-base columns therefore suffice together. Their special coefficients need not agree. Both witnesses remain open targets; the known even-base four-column theorem does not automatically descend to this odd base.
+
+The [collective binary residual](binary-pencil-collective-row-residual.md) explains the relevant capacity and boundary constraints. On the balanced odd base, $\dim B<3\dim A$, so every three-term row has actual relations despite memberwise injection. A two-term row is dimensionally impossible for odd $5\le q\le9$ and becomes possible for every odd $q\ge11$. This dimension obstruction does not itself force the product-restricted pairs. For an even line extension, the note retains the canonical lifted cycles, the actual linear residual in $H_\gamma^{2q-4}$, and all product constraints as common kernels of actual commutators. It also excludes the adjacent polynomial-syzygy module in the eligible even symplectic case. The remaining principal-boundary intersection is unproved; parity and a primitive ambiguity prevent copying the even cancellation arguments to the odd base.
+
 ## Every binary multiplier
 
 The [ambient binary theorem](binary-pencil-all-form-injection.md) proves the full statement left open by the nodal calculations. Let $V$ have dimension $2n$ and let $\langle\omega_0,\omega_1\rangle$ be any pencil whose nonzero members have corank at most two. For every nonzero binary form $f$ of degree $s$,
@@ -187,6 +212,6 @@ The separate [global radical-lift theorem](radical-direction-global-gluing.md), 
 
 ## Remaining target
 
-The present common-factor construction now has four-column injection and excludes every rank-one row tuple, on one common parameter open for every odd $q\ge5$. A sufficient remaining first-wall target is absence of actual pairwise zero-product row tuples of ranks two, three, and four. The ambient and principal binary theorems provide additional multiplier families, but do not transfer collective row injection automatically. The radical incidence and simultaneous-lift problems remain useful alternative approaches.
+The present common-factor construction now has four-column injection and excludes every rank-one row tuple, on one common parameter open for every odd $q\ge5$. A sufficient remaining first-wall target is absence of actual pairwise zero-product row tuples of ranks two, three, and four. The quadratic extension instead leaves its combined column condition. The five-variable extension reduces its row witness to a rank-two product-restricted pair, at the cost of a new odd-base column witness with at most ten multipliers. The ambient and principal binary theorems do not transfer these collective injections automatically. The radical incidence and simultaneous-lift problems remain useful alternative approaches.
 
 Even a complete first-wall witness would not alone establish the proposition for every $N$. The universal RC objective is still active; no new finite case or full theorem is asserted in this batch.
