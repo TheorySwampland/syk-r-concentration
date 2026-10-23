@@ -2,7 +2,9 @@
 
 Date: 2026-10-23. Author: Lacia research team.
 
-Status: proved ambient pair exactness for every pencil with distinct Pfaffian roots, and a uniform pair-selection consequence for a generic four-dimensional space of quadrics; not independently reviewed. The common-factor compatibility net and RC remain unresolved.
+Status: proved ambient pair exactness for every pencil with distinct Pfaffian roots, and a uniform pair-selection consequence for a generic four-dimensional space of quadrics; not independently reviewed. Neither four-column separation nor RC is proved here.
+
+The [regular-pencil extension](regular-pencil-koszul-exactness.md) now permits repeated roots when every pencil member has corank at most two. Combined with [Pfaffian line exclusion](pfaffian-line-exclusion.md), it makes every pair in one suitable four-dimensional space eligible. The common-factor compatibility branch is subsequently excluded by [quadratic divisible-cycle injection](quadratic-divisible-cycle-exclusion.md); full four-column separation and RC remain open.
 
 The unit [entry](../ENTRY.md) was read in full. No finite-instance calculation, enumeration, or numerical rank certificate was performed. The proof uses actual skew pencils, a three-block degeneration, and the exterior filtration associated to one quotient line.
 

@@ -4,6 +4,8 @@ Date: 2026-10-23. Author: Lacia research team.
 
 Status: proved compatibility-rank restriction, rank-three classification, and ambient Koszul lifting on a nonempty parameter open; not independently reviewed. Neither four-column separation nor RC is proved.
 
+Subsequent progress: the [high-rank criterion](high-rank-compatibility-criterion.md) uses literal compatibility and a stronger divisible-cycle injection to exclude every rank from one through four, as well as rank five with a decomposable relation. The remaining alternatives are zero compatibility, rank five with a nondegenerate relation, and rank six. The argument below records the earlier net classification and its actual residual construction.
+
 The unit [entry](../ENTRY.md) was reread in full. No finite exterior instance, enumeration, or numerical rank computation was used. This note continues [tangent column separation](symplectic-tangent-column-separation.md), retaining the actual division primitives rather than treating their Koszul differences as zero.
 
 ## Actual setup
