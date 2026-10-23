@@ -215,3 +215,56 @@ Thus $\alpha\le(8/27)x_*$, where $x_*$ is the unique positive solution of $x+2x^
 The corresponding two-plane restriction gives $x+2x^\rho\le3/4$ with $x=9\alpha/4$. The three-plane statement above suffices for the explicit bound and uses only the already established existence of one good quotient.
 
 The principal restriction mechanism rules out the abstract two-star extremizer quantitatively: too much of the actual degree-$(q+1)$ annihilator survives the same quotient on which the degree-$q$ annihilator remains injective. It still leaves a positive-density interval of possible kernels. Neither (1) nor (11) proves the required vanishing or the remaining collective-syzygy bound.
+
+## Small product and isotropic subspace
+
+There is another consequence of the same actual conormal bound. Retain $K=\operatorname{Ann}(\beta)^q$, $A=\operatorname{Ann}(\beta)^{q+1}$ and $c=\dim(KA)$. Since $TK\subset A$,
+
+$$
+T(KK)\subset KA.
+$$
+
+For every odd $q\ge17$,
+
+$$
+\boxed{\qquad
+c\le2n\quad\Longrightarrow\quad \dim(KK)\le6.
+\qquad}
+\tag{12}
+$$
+
+To prove this, suppose $KK$ contains a seven-dimensional subspace $P\subset\Lambda^{2q}T$. Take initial monomials of $P$ and complement their supports in the $n=3q+1$ coordinates. This gives seven $(q+1)$-sets. Every member of their lower $q$-shadow is the complement of the leading support of a product in $TP$.
+
+The exact Kruskal–Katona minimum for seven $(q+1)$-sets is
+
+$$
+7(q+1)-\binom72=7q-14.
+$$
+
+Indeed, since $q+2\ge7$, the first seven such sets in colex order lie in one $(q+2)$-set. Each pair shares exactly one $q$-subset, these pairwise intersections are distinct, and no $q$-subset is contained in three members. Thus
+
+$$
+c\ge\dim TP\ge7q-14>6q+2=2n
+$$
+
+for $q\ge17$, a contradiction. This applies the shadow theorem to the actual product space $KK$, and uses no factorization of its individual elements.
+
+Consequently $K$ contains a pairwise zero-product subspace $W_0$ through the coefficient line with
+
+$$
+\boxed{\qquad
+\beta\in W_0,\qquad W_0W_0=0,\qquad
+\dim W_0\ge\left\lceil\frac{k+6}{7}\right\rceil.
+\qquad}
+\tag{13}
+$$
+
+Here $\beta\ne0$, as in the quotient application. Put $d=\dim(KK)\le6$, and choose a maximal pairwise zero-product subspace $W_0\subset K$ containing $\beta$, with dimension $t$. Each of its $t-1$ other basis elements imposes at most $d$ linear conditions on a vector of $K$ required to annihilate $W_0$. The coefficient $\beta$ imposes none. Their common annihilator inside $K$ therefore has dimension at least $k-d(t-1)$. If that dimension exceeded $t$, adjoining another vector would preserve pairwise zero products; its square vanishes because $q$ is odd. Maximality gives
+
+$$
+k\le(d+1)t-d\le7t-6,
+$$
+
+where the last inequality uses $t\ge1$. This proves (13), including the case $d=0$.
+
+These statements supply larger actual zero-product families when the raw kernel is large. On a balanced quotient, their first transverse lifts must obey all pairwise commutator equations simultaneously, as in the [balanced operator model](balanced-transverse-lift.md). An estimate converting this bounded product space into a useful bound on the common commutator kernel is still missing. In particular, (12) does not assert $KK=0$, and (13) does not establish the half-$D$ Schubert condition.

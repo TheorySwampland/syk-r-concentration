@@ -143,3 +143,164 @@ Injectivity follows successively from the injectivity of $b$ in degrees $q-1,q-2
 The raw degree-$q$ cap controls the kernel in (13). The surface common kernel is instead the cokernel in (4), involving degree-$(q+1)$ annihilator generators and only first transverse coefficients. Even with the balanced inverse available, the raw cap cannot be substituted directly for a bound on $g_A$: the second-order coefficients $e_{jk}$ and the third-order coefficient $f$ still enter (10)–(13). These are coefficients of the same actual $\beta$, and the corresponding higher equations for $h,u$ must also hold.
 
 The exact maps (4) and (13) make the missing comparison explicit. No estimate connecting their dimensions strongly enough to establish the sufficient $g_A$ bound is proved here.
+
+## Balanced principal generation
+
+The balanced hypothesis gives a stronger structural description of the principal annihilator on $R$:
+
+$$
+\boxed{\qquad
+\operatorname{Ann}(b)=\bigl(H\bigr),
+\qquad H=\operatorname{Ann}(b)^q.
+\qquad}
+\tag{14}
+$$
+
+Thus all its minimal generators occur in degree $q$. This is the balanced specialization of the primitive method in the [all-line socle note](all-line-socle-gap.md#primitive-proof); here the lower gap of $b$ itself suffices.
+
+Write $\mathcal E=\Lambda R$ and $m=3q-2$. We first prove
+
+$$
+\operatorname{soc}(\mathcal E/(b))_d=0
+\qquad(d\le2q-3).
+\tag{15}
+$$
+
+For $d<q-1$, a socle representative $z\in\mathcal E_d$ satisfies $vz=0$ for every $v\in R$, because these products have degree below $q$. Since $d<m$, this forces $z=0$.
+
+For $q-1\le d\le2q-3$, put $s=d+1-q\le q-2$. There are unique primitives
+
+$$
+vz=ba_v,\qquad a_v\in\Lambda^sR.
+$$
+
+Uniqueness follows from the lower gap, and makes $v\mapsto a_v$ linear. Comparing the equations after multiplication by $w$ and $v$ gives
+
+$$
+b(wa_v+va_w)=0.
+$$
+
+The coefficient degree is $s+1\le q-1$, so
+
+$$
+wa_v+va_w=0.
+$$
+
+Choose a basis $e_i$ of $R$ with dual contractions $\iota_i$. Contracting and summing this identity gives
+
+$$
+(m-s+1)a_v
+=v\sum_i\iota_i a_{e_i}.
+$$
+
+Consequently $a_v=va$ for one $a\in\Lambda^{s-1}R$; at $s=0$ the contraction sum is zero and all primitives vanish. Since $q$ is odd, substitution gives $v(z+ba)=0$ for every $v$. The degree is below $m$, hence $z=-ba$. This proves (15).
+
+Exterior duality identifies
+
+$$
+\left(
+\frac{\operatorname{Ann}(b)^j}
+{R\operatorname{Ann}(b)^{j-1}}
+\right)^*
+\cong
+\operatorname{soc}(\mathcal E/(b))_{m-j}.
+$$
+
+For $j\ge q+1$, the socle degree is at most $2q-3$, so (15) eliminates these generators. For $j<q$, the annihilator vanishes by the lower gap. This proves (14).
+
+## Relative linear relation
+
+Principal generation makes the remaining common-annihilator generator quotient explicit. Put
+
+$$
+\theta:H\longrightarrow(\Lambda^{2q}R)^2,\qquad
+\theta(z)=(b_1z,b_2z),\qquad
+F=H/J^q,
+$$
+
+so $J^q=\ker\theta$. Let
+
+$$
+L_b=\ker\left(R\otimes H
+\longrightarrow\Lambda^{q+1}R\right)
+$$
+
+be the principal linear-relation space, and let $\overline L_b$ denote its image in $R\otimes F$. Then
+
+$$
+\boxed{\quad
+G\cong
+\frac{
+\ker\left[
+\nu:R\otimes F\longrightarrow(\Lambda^{2q+1}R)^2
+\right]}
+{\overline L_b},
+\qquad
+\nu(\ell\otimes[z])=(\ell b_1z,\ell b_2z).
+\quad}
+\tag{16}
+$$
+
+Indeed, (14) makes $R\otimes H\to\operatorname{Ann}(b)^{q+1}$ surjective. Quotienting its source by $R\otimes J^q$ and then by the image of $L_b$ gives
+
+$$
+\frac{R\otimes F}{\overline L_b}
+\cong
+\frac{\operatorname{Ann}(b)^{q+1}}{RJ^q}.
+$$
+
+The kernel of multiplication by both $b_1,b_2$ on the right is $J^{q+1}/RJ^q=G$. The corresponding map on the left is $\nu$, up to one common sign. This also shows directly that $\overline L_b\subset\ker\nu$.
+
+Thus $G$ measures linear relations in the pair-image module $\theta(H)$ that are not inherited from principal relations in $H$. The identities $W_R^2=0$ imply $W_R\subset J^q$, but do not prove that every relation in (16) is inherited.
+
+## Commutator presentation
+
+For every $z\in H$, extend the balanced operator notation by
+
+$$
+A_z=B^{-1}\circ(z\wedge):E\longrightarrow E.
+$$
+
+Given $v\in J^{q+1}$, use (14) to choose a presentation
+
+$$
+v=\sum_s\ell_s z_s,\qquad \ell_s\in R,\quad z_s\in H.
+$$
+
+A primitive of $c_jv$ is
+
+$$
+p=-\sum_s\ell_s A_{z_s}c_j,\qquad bp=c_jv.
+$$
+
+Substitution into (6) expresses the same dual surface map by
+
+$$
+\boxed{\quad
+P_j^*(v)=
+\left[
+\left(
+\sum_s\ell_s B[A_{z_s},A_1]c_j,\;
+\sum_s\ell_s B[A_{z_s},A_2]c_j
+\right)
+\right],
+\quad}
+\tag{17}
+$$
+
+where the quotient is by $\{(b_1t,b_2t):t\in H\}$. The identity behind this formula is
+
+$$
+c_{ij}z-b_iA_zc_j
+=B[A_z,A_i]c_j.
+$$
+
+The presentation retains the same actual operators and transverse vectors. Its independence of the chosen principal presentation follows also from the intrinsic formula (3); on the general constant-rank open, the map factors through $G$ as already proved there.
+
+The quantitative requirement is still that these three commutator-image spaces span at least
+
+$$
+\dim Z_{q-2}-\frac12\binom{3q-1}{q-2}
+$$
+
+dimensions in $Z_{q-2}^*$. Neither principal generation nor the relative presentation (16) establishes that rank. The [small-product consequence of the principal conormal bound](principal-conormal-quotient-cap.md#small-product-and-isotropic-subspace) supplies larger actual zero-product families. For such a family containing $b$, each first transverse coefficient column is determined by one $c\in E$ and must satisfy $[A_i,A_j]c=0$ for all generator pairs. Controlling the common kernel of this actual commutator space, with its higher lifting equations retained, remains the missing step.
