@@ -177,6 +177,8 @@ $$
 
 The three factors are actual linear factors of a cycle representative. This excludes entire linear families divisible by a fixed three-volume, not just their decomposable monomial members. It makes no assertion about arbitrary elements in the cube of a larger plane ideal.
 
+This factor threshold is sharp: the [two-factor theorem](two-factor-cycle-sharpness.md) proves that every balanced odd-base coefficient has nonboundary two-factor cycles. On the open (10a), their projective class locus has dimension at least $6q-8$, with a unique factor plane for each class.
+
 ## Consequence for the Kronecker chain
 
 Let $q\ge11$ be odd and put

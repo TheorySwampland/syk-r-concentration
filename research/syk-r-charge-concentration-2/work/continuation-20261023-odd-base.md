@@ -172,6 +172,8 @@ The [high-bidegree construction](high-bidegree-chain-obstruction.md) also gives 
 
 The [exterior border-rank bound](exterior-border-rank-cycle.md) gives another uniform restriction on any remaining actual cycle. Generic $\gamma$ has no nonzero degree-$q$ cycle of exterior border rank at most $\lfloor\binom{2q-2}{q}/(q(2q-2)+1)\rfloor$. The proof uses the Plücker secant dimension and a coordinate multiplication-rank minor. It applies after arbitrary boundary changes, but supplies no bound on the complexity of every ambient chain.
 
+The [two-factor sharpness theorem](two-factor-cycle-sharpness.md) establishes a necessary limit: every balanced odd-base coefficient has a nonboundary degree-$q$ cycle with two linear factors, and each prescribed line belongs to some such factor plane. For generic $\gamma$ and odd $q\ge7$, these classes form a locus of dimension at least $6q-8$; every class has a unique two-factor representative and factor plane, and none has three independent factors. A positive determinant line forces a singular two-plane quotient. When $q-1$ has no adjacent ones in binary, parity forces every two-plane quotient to be singular. The actual multiplier chain conditions remain essential.
+
 ## Remaining target
 
 The current five-variable strategy has two independent, still-open requirements: at most ten actual even multipliers jointly detecting $H_\gamma^{q+1}$, and a three-term principal chain with no nonzero pairwise zero-product tuple. Their witness coefficients need not agree, because the full parameter opens can be intersected.
