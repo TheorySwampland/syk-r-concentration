@@ -160,6 +160,18 @@ $$
 
 The actual two-block primitive tensor has slope below $2/3$. A five-by-five quadratic alternating matrix can have one submaximal Pfaffian equal to $L^2$, so its entire polynomial Pfaffian-image cycle family is absent on a nonempty joint open. This neither proves that the Pfaffian image exhausts the exterior kernel nor cancels a common factor from a principal row equation.
 
+## Ambient chain and sharper quotient range
+
+The [ambient Kronecker-chain theorem](odd-kronecker-ambient-chain-obstruction.md) shows why an ambient injection cannot replace the principal condition. In $R=U\oplus F$, with $\dim U=3s+4$ and $\dim F=3s+3$, the pure-$F$ sector has exact chain kernel dimension $\binom{3s+1}{s}$, and its longest pencil index is $q+1$. Every nonzero chain has rank three and all its products vanish. A nonzero pure-$U$ coefficient of $\gamma$ nevertheless removes this whole sector from the actual cycle space.
+
+Dimension forces further ambient kernel in $U$-degrees one through three. The original filtration argument removes these sectors simultaneously over moving pencils for $q\ge15$. The [exact quotient estimate](exact-staircase-threshold.md) strengthens that result to a growing filtration: for $q\ge11$, generic $\gamma$ has no nonzero degree-$q$ cycle in $(F)^{q-r_q}$ for any half-dimensional $F$, where $r_q=\lfloor(q-3)/4\rfloor$.
+
+The same exact estimate improves the entire physical-space quotient staircase from the former sufficient threshold $q\ge51$ to $q\ge13$, and proves its odd-base counterpart for $q\ge9$. It uses the identity $(1-\lambda_{q,r})R_{q,r}=\binom{q+r}{r+1}-\binom{2r+1}{r}$. For the specific odd-base three-plane step, $q\ge7$ already suffices; consequently no nonzero degree-$q$ cycle can have three independent linear factors on that open.
+
+The [high-bidegree construction](high-bidegree-chain-obstruction.md) also gives actual rank-three zero-product ambient chain spaces in every sector $4\le a\le q-2$ for odd $q\ge13$. Their dimension is $\binom{3s-a-4}{s-5}$, so ambient injection fails even in the balanced sector $a=4$. Every entry retains at least three fixed linear factors. The three-plane theorem therefore removes the entire constructed spaces from the actual cycle locus, uniformly under changes of basis. Unclassified ambient kernels and principal boundary primitives remain unresolved.
+
+The [exterior border-rank bound](exterior-border-rank-cycle.md) gives another uniform restriction on any remaining actual cycle. Generic $\gamma$ has no nonzero degree-$q$ cycle of exterior border rank at most $\lfloor\binom{2q-2}{q}/(q(2q-2)+1)\rfloor$. The proof uses the Plücker secant dimension and a coordinate multiplication-rank minor. It applies after arbitrary boundary changes, but supplies no bound on the complexity of every ambient chain.
+
 ## Remaining target
 
 The current five-variable strategy has two independent, still-open requirements: at most ten actual even multipliers jointly detecting $H_\gamma^{q+1}$, and a three-term principal chain with no nonzero pairwise zero-product tuple. Their witness coefficients need not agree, because the full parameter opens can be intersected.

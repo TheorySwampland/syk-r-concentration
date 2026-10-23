@@ -4,6 +4,8 @@ Date: 2026-10-22. Author: Lacia research team. Status: direct analytic deduction
 
 The [four-plane quotient theorem](exterior-rank-stratum-fkn-gap.md#uniform-four-plane-quotient-injection) treats a balanced alternating tensor and requires a stability gap. Lower coefficient degrees instead give an unequal-dimensional tensor with a strict gap already at the elementary projection inequality. One calculation supplies the full staircase below.
 
+Subsequent progress: keeping the exact deficit in this proof gives the [sharper threshold](exact-staircase-threshold.md) $q\ge13$ for the full physical-space staircase, and $q\ge9$ for its counterpart on dimension $3q-2$. The older sufficient estimate is retained below; the stronger threshold does not lower independent hypotheses in other incidence arguments.
+
 ## Statement
 
 Let $q\ge51$ be odd and let $V$ have dimension $3q+3$. There is a nonempty Zariski-open subset of $\Lambda^qV$ on which, simultaneously for every integer $2\le r\le q-2$ and every subspace

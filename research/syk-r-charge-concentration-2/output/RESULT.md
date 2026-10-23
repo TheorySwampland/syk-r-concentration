@@ -26,7 +26,7 @@ The exact positive spectral gap for the two equal operator slots is $3q/(4q-2)>3
 
 Consequently the failure of degree-$(q-1)$ injection for $q$-forms on $3q-1$ variables has codimension at least $c\binom{2q}{q}+1$. For all sufficiently large odd $q$, this exceeds the moving four-plane cost $12q-4$. One full-coefficient open on $3q+3$ variables then has injection through degree $q-1$ on every four-plane quotient. In particular no degree-$(q+1)$ cycle lies in the square of any four-plane ideal. This removes the actual-cycle realization of the residual four-plane cubic-carrier branch discussed below. The FKN constants have not been numerically extracted, so no explicit first $q$ is claimed. This is an infinite-family quotient theorem, not a new full RC range.
 
-The [rectangular quotient staircase](../work/rectangular-quotient-staircase.md) gives explicit lower-degree counterparts. For every odd $q\ge51$, one full coefficient open works simultaneously for every $2\le r\le q-2$ and every subspace $S$ of dimension $2(q-r+1)$:
+The [rectangular quotient staircase](../work/rectangular-quotient-staircase.md), sharpened by the [exact coefficient deficit](../work/exact-staircase-threshold.md), gives explicit lower-degree counterparts. For every odd $q\ge13$, one full coefficient open works simultaneously for every $2\le r\le q-2$ and every subspace $S$ of dimension $2(q-r+1)$:
 
 $$
 (C\bmod S):\Lambda^r(V/S)\longrightarrow\Lambda^{q+r}(V/S)
