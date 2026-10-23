@@ -2,7 +2,7 @@
 
 Date: 2026-10-22. Author: Lacia research team. Status: direct theoretical deduction, not independently reviewed. The unit's ENTRY.md was reread in full, and commit 44a9c47 and the earlier universal-coefficient results were inspected. No finite-parameter rank calculation or instance enumeration was performed.
 
-This note proves a prime-power divisibility condition on the actual generic cohomology dimensions. It applies without RC, without incoming saturation, and without a hypothesis that the universal module is reflexive. It provides a lower bound on the size of any nonzero generic defect, not an upper bound or a vanishing theorem.
+This note proves a prime-power divisibility condition on the actual generic cohomology dimensions. It applies without RC, without incoming saturation, and without a hypothesis that the universal module is reflexive. The final section, added on 2026-10-23, uses the rectangular representation associated with a determinant character to strengthen the first-wall rank-one coefficient bound to $19p$ or $20p$ for odd $q\ge13$. These are restrictions on a possible defect, not a generic vanishing theorem.
 
 ## Divisibility theorem
 
@@ -219,3 +219,182 @@ These identities are obtained by repeated differentiation of $C\alpha=0$. On a c
 Reflexivity does not repair that failure by itself. A hypothetical family of operators $\nabla_i$ descending to $\mathcal H^p$, lowering coefficient degree by one and satisfying the Euler normalization $\sum_i c_i\nabla_i=d$ on $\mathcal H_d^p$, would force vanishing whenever $\mathcal H_0^p=0$: a nonzero homogeneous class of least degree would be killed by every $\nabla_i$, contradicting the Euler identity. Constructing such operators is therefore a substantial missing theorem, not a consequence of (16). Flatness is not even needed for this implication.
 
 The scalar-weight argument avoids this nonexistent descent and proves the unconditional divisor (2). A generic physical upper bound smaller than that divisor would now imply vanishing in the corresponding degree. No such new upper bound has been established here, and RC remains unresolved.
+
+## Rectangular determinant obstruction
+
+Added 2026-10-23. The entry was reread in full. This section sharpens the rank-one restriction above using the actual universal coefficient complex and the already proved [matching-Laplacian inequality](../../syk-r-charge-concentration/msg/matching-laplacian-coefficient-vanishing.md). No finite-parameter calculation or representation enumeration is used.
+
+Let $q\ge3$ be odd, put $s=N-p$, and assume $s\ge2q+1$. Define
+
+\[
+M_s=\binom{s-2}{q-2},\qquad
+\gamma=\frac{M_s+1}{(q-2)(s-1)},\qquad
+\beta=\frac{\gamma qp}{N}-1.
+\tag{17}
+\]
+
+**Determinant-constituent theorem.** For $d\ge1$, the universal coefficient piece $\mathcal H_d^p$ contains no one-dimensional $GL_N$ representation if
+
+\[
+\boxed{\qquad
+\binom{s}{q}
+>\gamma\frac{sp(N+1)}{N}+\beta d.
+\qquad}
+\tag{18}
+\]
+
+The conclusion concerns determinant characters, rather than all irreducible constituents. The general criterion does not require $\beta>0$.
+
+Suppose a constituent is $(\det V)^k$. Its scalar weight from (3) gives $Nk=p-qd$. Under the [stable Veronese bridge](../../syk-r-charge-concentration/work/veronese-bridge.md), dualizing and tensoring by $\det V$ sends this constituent to
+
+\[
+(\det V)^{1-k}=\mathbf S_{(r^N)}V,
+\qquad
+r=1-k=\frac{qd+s}{N}.
+\tag{19}
+\]
+
+Consequently $r$ is a positive integer: integrality follows from the character, and positivity from $qd+s>0$. If this integer condition fails, there is already no determinant constituent. The transposed partition in matching homology is the rectangle
+
+\[
+\mu=(N^r)\vdash qd+s.
+\tag{20}
+\]
+
+The bridge identifies its multiplicity with the multiplicity of $[\mu]$ in $\widetilde H_{d-1}(\mathsf M_q(qd+s);\mathbb C)$. This uses the actual differential and its harmonic representatives, not just the character of a chain term.
+
+There is an exact Johnson-operator value on the entire $\mu$-isotypic chain component. In the notation of the matching-Laplacian source, the chain space is
+
+\[
+C_{d-1}
+\cong\operatorname{Ind}_{\mathfrak S_{qd}\times\mathfrak S_s}^{\mathfrak S_{qd+s}}
+(V_d\boxtimes\mathbf1),
+\]
+
+where $V_d$ is the oriented perfect-matching representation. If $[\alpha]$ is an occupied-support constituent contributing to $[\mu]$, Pieri's rule requires $\mu/\alpha$ to be a horizontal strip of size $s$. Rectangularity forces the unique predecessor
+
+\[
+\alpha=(N^{r-1},p).
+\tag{21}
+\]
+
+Indeed, interlacing forces the first $r-1$ rows to retain length $N$, and the last row has length $N-s=p$. For $r=1$, this means simply $\alpha=(p)$; a zero final part is omitted. Thus possible multiplicities of $[\alpha]$ inside $V_d$ do not introduce different Johnson eigenvalues.
+
+The exact occupied-support identity from the cited source is
+
+\[
+J_{\mathrm{glob}}
+=\Omega_{qd+s}-\Omega_{\mathrm{occ}}-\binom{s}{2}I.
+\]
+
+Writing $\kappa$ for the sum of box contents, the unique predecessor gives the scalar
+
+\[
+\begin{aligned}
+J_{\mathrm{glob}}\big|_{[\mu]}
+&=\kappa(\mu)-\kappa(\alpha)-\binom{s}{2}\\
+&=\sum_{j=p+1}^{N}(j-r)-\binom{s}{2}\\
+&=s(p+1-r)\\
+&=\frac{sp(N+1)}{N}-\frac{sq}{N}d.
+\end{aligned}
+\tag{22}
+\]
+
+For every cycle $v$, the established local inequality $K\le\gamma J+(q\gamma-1)I$, summed over all matching fibers, gives
+
+\[
+\langle v,\Delta v\rangle
+\ge\binom{s}{q}\|v\|^2
+-\gamma\langle v,J_{\mathrm{glob}}v\rangle
+-(q\gamma-1)d\|v\|^2.
+\tag{23}
+\]
+
+Apply (23) to a vector in the rectangular isotypic component and substitute (22). The result is
+
+\[
+\langle v,\Delta v\rangle
+\ge
+\left[\binom{s}{q}
+-\gamma\frac{sp(N+1)}{N}
+-\left(\frac{\gamma qp}{N}-1\right)d\right]\|v\|^2.
+\tag{24}
+\]
+
+If (18) holds, the right side is strictly positive for every nonzero such cycle. It therefore excludes a harmonic representative of $[\mu]$, proving the theorem.
+
+At the first wall, put $p=q+1$, $N=3p$, $s=2p$, and write
+
+\[
+M_0=\binom{2q}{q-2},\qquad
+\gamma=\frac{M_0+1}{(q-2)(2q+1)}.
+\]
+
+The margin in (24) becomes
+
+\[
+\mathcal L_q(d)
+=\binom{2p}{q}
+-\frac{2p(3p+1)}{3}\gamma
+-\left(\frac{q\gamma}{3}-1\right)d.
+\tag{25}
+\]
+
+For odd $q\ge13$, this margin is positive for every $d\le17p$. Here is a uniform analytic check. The local estimate already gives $\gamma\ge1$, so $q\gamma/3-1>0$ and it suffices to treat $d=17p$. Using
+
+\[
+\frac1p\binom{2q+2}{q}
+=\frac{2(2q+1)}{q(q-1)}M_0,
+\]
+
+direct simplification yields
+
+\[
+\begin{aligned}
+\frac{3(q-2)(2q+1)}p\,\mathcal L_q(17p)
+={}&
+\left[q-8-\frac{6(7q+2)}{q(q-1)}\right]M_0\\
+&+102q^2-176q-110.
+\end{aligned}
+\tag{26}
+\]
+
+Set $x=q-13\ge0$. The numerator of the bracket and the remaining polynomial satisfy
+
+\[
+\begin{aligned}
+q(q-1)(q-8)-6(7q+2)
+&=x^3+30x^2+239x+222>0,\\
+102q^2-176q-110
+&=102x^2+2476x+14840>0.
+\end{aligned}
+\tag{27}
+\]
+
+All factors cleared in (26) are positive, so (26) proves the claimed margin. The degree-zero universal group vanishes as well: a nonzero constant $p$-form can be detected by wedging a complementary $q$-monomial because $p+q\le N$. Therefore
+
+\[
+\boxed{\quad
+q\ge13\text{ odd},\quad p=q+1,
+\quad 0\le d\le17p
+\quad\Longrightarrow\quad
+\mathcal H_d^p\text{ has no determinant-character constituent}.
+\quad}
+\tag{28}
+\]
+
+In particular, if the reflexive first-wall module has rank one and generator degree $a$, its degree-$a$ piece is a determinant character. Equations (14) and (28) force $a=pt$ with $t\ge18$ and $qt\equiv1\pmod3$. Hence the earlier necessary bound (15) strengthens to
+
+\[
+\boxed{\qquad
+a\ge
+\begin{cases}
+19p,&q\equiv1\pmod3,\\
+20p,&q\equiv2\pmod3,
+\end{cases}
+\qquad q\ge13\text{ odd}.
+\qquad}
+\tag{29}
+\]
+
+Rank one remains impossible when $3\mid q$. The older bounds retain their stated range; (29) is the stronger conclusion in its range. This argument does not exclude higher-dimensional coefficient representations or determinant characters at arbitrarily large coefficient degree. The positive coefficient $q\gamma/3-1$ in (25) still imposes a finite cutoff, so the first-wall generic vanishing and universal RC remain unresolved.
