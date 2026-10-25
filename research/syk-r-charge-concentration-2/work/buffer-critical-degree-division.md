@@ -156,6 +156,8 @@ The two-term cycle equation now forces $d'_{A,L}=0$. All residual coefficients v
 
 ## Secondary consequence
 
+The subsequent [actual spectral theorem](critical-matching-spectral-bound.md) strengthens the coefficient range in this application to $m<D_q$, including all $m\le q+1$ for odd $q\ge9$. The following bounds remain valid and record the critical-buffer argument itself; the updated secondary bound is in the [spectral continuation](continuation-20261025-spectral.md#secondary-coefficient-consequence).
+
 Take $N=3q-3$, $r=1$, and $m=q-3$. For every odd $q\ge7$, the only new numerical condition is
 
 $$

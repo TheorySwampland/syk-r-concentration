@@ -2,7 +2,7 @@
 
 Date: 2026-10-25. Author: Lacia research team.
 
-Status: an exact multigraded and representation-theoretic reduction, with a coarse upper bound on the first nonzero coefficient degree, awaiting independent review. No vanishing beyond coefficient degree $q-3$ and no nonzero class in degree $q-2$ is proved.
+Status: an exact multigraded and representation-theoretic reduction, with a coarse upper bound on the first nonzero coefficient degree, awaiting independent review. This note itself proves no vanishing beyond coefficient degree $q-3$ and no nonzero class in degree $q-2$. The subsequent [actual spectral bound](critical-matching-spectral-bound.md) proves vanishing for $m<D_q$, in particular through $m=q+1$ for odd $q\ge9$; its lower bound supersedes the former first-open-degree discussion below.
 
 The [unit entry](../ENTRY.md) was reread in full. No finite exterior instance, enumeration, or numerical rank calculation is used. The reduction retains ordinary polynomial coefficients, their multiplicities, and the actual universal boundary map.
 

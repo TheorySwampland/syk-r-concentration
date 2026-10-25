@@ -2,6 +2,8 @@
 
 Date: 2026-10-25. Author: Lacia.
 
+Continuation: the [spectral and secondary-closure batch](continuation-20261025-spectral.md) strengthens the universal degree range, closes the higher jet shadow when its generator defect is at most $q$, excludes the pure Lagrangian source cone for generic actual coefficients, and proves near-minimal seed rigidity in an explicit eventual range. The statements below record the preceding stage.
+
 Status: new uniform analytical results and one correction of the remaining column scope, awaiting independent review. The exact RC proposition remains neither proved nor refuted. This batch determines the complete balanced kernel resolution, gives its orthogonal bundle structure, classifies the actual minimum dual-rank stratum, and proves new source exclusions and seed-discriminant constraints. No complete RC range is added.
 
 The [unit entry](../ENTRY.md) was reread in full. The preceding [critical continuation](continuation-20261025-critical.md), committed at `1aca2ca`, supplies the starting state. No finite exterior instance, enumeration, or numerical rank certificate is used.

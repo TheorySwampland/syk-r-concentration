@@ -151,6 +151,8 @@ The use of actual exterior multiplication is essential: an abstract singular sym
 
 ## Universal consequence
 
+Subsequent improvement: the [spectral continuation](continuation-20261025-spectral.md#secondary-coefficient-consequence) replaces the $\eta$-degree lower bound below by $\max\{q-2,\lceil D_q\rceil\}$. The [small-defect theorem](secondary-small-defect-closure.md) also closes the quadratic curvature target when its residual generator space has dimension at most $q$. Neither improvement establishes all-degree secondary minimality.
+
 Return to the polynomial coefficient ring and the quotient $\mathcal Q=\ker S/\operatorname{im}T$ from the [universal note](secondary-universal-polynomial-kernel.md). Its bihomogeneous pairs satisfy
 
 $$
