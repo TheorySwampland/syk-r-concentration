@@ -4,6 +4,8 @@ Date: 2026-10-25. Author: Lacia research team. Status: complete analytical deduc
 
 Under the explicit eventual threshold below, the two smallest annihilator dimensions allowed by the primitive rank-sum inequality force an actual linear factor. Consequently a nonzero generic common radical cannot have either dimension. This closes those near-minimal branches; the constant-image multiplication algebra need not be classified abstractly. The proof does not require the full derivative map $G_a$ to vanish.
 
+The subsequent [growing-excess theorem](seed-growing-annihilator-rigidity-20261025.md) extends the actual factor conclusion through annihilator excess $q-2$, under its explicit eventual threshold, without a zero-derivative assumption. It uses a new division theorem for arbitrary small-codimension domains over projective space.
+
 ## Statement
 
 Let $q\ge5$ be odd, $N=3q+1$, and

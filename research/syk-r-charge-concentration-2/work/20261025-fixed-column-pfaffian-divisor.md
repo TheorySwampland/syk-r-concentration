@@ -6,6 +6,8 @@ Status: exact bundle reduction and a conditional vanishing theorem, awaiting ind
 
 The [unit entry](../ENTRY.md) was reread in full. No finite exterior instance, enumeration, or numerical rank calculation is used.
 
+For a symplectic-power multiplier, the subsequent [infinity comparison](20261025-pfaffian-infinity-comparison.md) accounts for a large forced divisor on the support hyperplane and identifies $G_D^*$ exactly with radical-line sections. The affine degree gap therefore gives no contradiction. Under generic corank one, the remaining question is an actual homogeneous secondary-kernel generator of degree at most two; the [compatible quadratic-kernel description](20261025-quadratic-infinity-kernel.md) also applies without that corank hypothesis.
+
 ## Actual quotient bundle
 
 Let $q\ge5$ be odd, let $\dim R=n=3q-2$, and assume that $\gamma\in\Lambda^qR$ is balanced. Write

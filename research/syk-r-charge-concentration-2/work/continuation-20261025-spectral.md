@@ -6,6 +6,8 @@ Status: new uniform analytical results, awaiting independent review. The exact R
 
 The [unit entry](../ENTRY.md) was reread in full. The preceding [jet continuation](continuation-20261025-jet.md), committed at `1ed7628`, supplies the starting state. No finite exterior instance, enumeration, or numerical rank certificate is used.
 
+The subsequent [carrier and compatible-kernel continuation](continuation-20261025-carrier.md) extends ordinary support exclusion to proportional dimension, improves the sufficient endpoint nullity to two, and extends seed rigidity through excess $q-2$. It also replaces the proposed uniform mixed spectral gap with an exact Hilbert-growth target: actual quasimodes rule out that gap, while the Pfaffian degree difference is accounted for at infinity. The corresponding vanishing problems remain open.
+
 ## Universal spectral range
 
 For odd $q\ge7$, set $N=3q-3$, $r=2q-4$, and let $\eta$ be the universal degree-$q$ form on $W$ of dimension $N$. The [actual Fischer-Laplacian estimate](critical-matching-spectral-bound.md) proves
