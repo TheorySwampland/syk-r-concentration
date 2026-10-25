@@ -6,6 +6,8 @@ Status: new uniform analytical results, awaiting independent review. The exact R
 
 The [unit entry](../ENTRY.md) was reread in full. The preceding [gauge continuation](continuation-20261025-gauge.md), committed at `874c6a0`, supplies the starting state. No finite exterior instance, enumeration, or numerical rank certificate is used. Scalar polynomial and binomial comparisons establish the stated uniform thresholds.
 
+The subsequent [critical continuation](continuation-20261025-critical.md) extends the division range by one coefficient degree and excludes the entire $H$-linear prolongation. Its stronger bound for every extra universal class is $\deg_Hd\ge2$, $\deg_\eta d\ge q-2$, and total coefficient degree at least $q$. It also records actual column-incidence, dual Gram, and seed-radical bounds. The lower thresholds below describe the state of this preceding batch.
+
 ## Universal cycle division
 
 Let $S$ be the polynomial ring in the full coefficients of the universal odd $q$-form $\eta$ on an $N$-dimensional space $V$. The [cycle-division theorem](buffer-universal-cycle-division.md) proves that, for $0\le r<q$ and $m\ge1$,
