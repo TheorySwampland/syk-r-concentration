@@ -4,6 +4,8 @@ Date: 2026-10-25. Author: Lacia.
 
 Status: general analytical progress, awaiting independent review. The exact RC proposition remains neither proved nor refuted. This batch excludes the full literal common-line chain in the stated generic quotient family, proves the linear-primitive injection, and restricts the remaining secondary defect to factorless square-zero outputs. It also proves simultaneous codimension-ten support exclusion in a uniform large-$q$ range. Actual principal-boundary alignment and all-dimensional propagation remain unresolved.
 
+The subsequent [secondary continuation](continuation-20261025-secondary.md) excludes every three-plane square-ideal output, adds a second-variation constraint and lower-degree descent, and proves two shifted almost Lefschetz families. It also records the limitations of square-zero maximality and ordinary column Koszul compatibility.
+
 The [unit entry](../ENTRY.md) was reread in full after resumption. The authoritative worktree was clean at commit `8417cc1`; the earlier [odd-base continuation](continuation-20261023-odd-base.md) is the starting record. No finite exterior instance, enumeration, or numerical rank certificate is used.
 
 ## Robust source extension
@@ -41,7 +43,7 @@ gives a canonical injection
 
 $$
 \mathcal K/\{(Y^2v,-XYv,X^2v):v\in\Lambda^{q-5}W\}
-\hookrightarrow\mathsf H_{q+1}^{,2}.
+\hookrightarrow\mathsf H_{q+1}^{\oplus2}.
 $$
 
 The entire possible defect therefore has dimension at most $9q^2-21q+8$. Projection to the third component is injective. Its image differs from $X^2\Lambda^{q-5}W$ by at most this same number of dimensions.
@@ -49,7 +51,7 @@ The entire possible defect therefore has dimension at most $9q^2-21q+8$. Project
 The robust quartic theorem absorbs that defect. It also absorbs the full moving-line and quotient-pair parameter dimension $(3q-3)^2$. Consequently, for every odd $q\ge7$, one generic full coefficient $\gamma$ on $R$ works simultaneously for every line $x$ and every quotient pair $(X,Y)$ in the specified generic-pair open:
 
 $$
-(u_0,u_1,u_2)\in\mathcal K,qquad
+(u_0,u_1,u_2)\in\mathcal K,\qquad
 \gamma xu_i=0\ (i=0,1,2)
 \quad\Longrightarrow\quad u_0=u_1=u_2=0.
 $$
@@ -78,7 +80,7 @@ This is symmetric under exterior duality, contains $HW$ in its radical, and is u
 A kernel persisting on the generic constant-rank open in the full actual $(H,\eta)$ family supplies $d=H^{-1}\eta c$ with
 
 $$
-Hd=\eta c,qquad \eta d=0,qquad cd=0,qquad d^2=0.
+Hd=\eta c,\qquad \eta d=0,\qquad cd=0,\qquad d^2=0.
 $$
 
 These last two equations follow by differentiating the actual radical form, not by replacing its entries with independent variables. Incidence also excludes every decomposable $c$ for $q\ge7$, and every $c$ with $q-6$ independent linear factors for $q\ge11$.
@@ -110,7 +112,7 @@ Ten maximal-rank two-forms with independent support normals have their common am
 The principal equations still have independent primitives
 
 $$
-\gamma a=0,qquad \Omega_i^s a=\gamma b_i.
+\gamma a=0,\qquad \Omega_i^s a=\gamma b_i.
 $$
 
 Their alignment $b_i=\Omega_i^s v$ would reduce to the completed literal-cycle result. No argument establishes that alignment.
