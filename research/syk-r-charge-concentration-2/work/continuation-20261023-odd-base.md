@@ -6,6 +6,8 @@ Status: general analytical progress, awaiting independent review. The exact RC p
 
 The [unit entry](../ENTRY.md) was reread in full. No finite exterior instance, enumeration, or numerical rank certificate is used. The preceding [four-column continuation](continuation-20261023-column.md) remains the record of the completed theorem on dimension $3q-1$.
 
+The subsequent [25 October continuation](continuation-20261025-chain.md) resolves the literal common-line and linear-primitive steps without assuming quadratic Koszul exactness, restricts the remaining secondary output to a factorless locus, and proves a uniform moving-support cycle exclusion. It is the current record of those advances and their remaining principal gaps.
+
 ## Shifted column theorem
 
 Write $q=2s+3\ge5$. On an even space $W$ of dimension $3q-3$, the [shifted paired-cube theorem](shifted-paired-cube-column.md) proves that generic actual $\beta$ and four symplectic forms give an ambient injection
