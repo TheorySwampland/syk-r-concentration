@@ -4,6 +4,8 @@ Date: 2026-10-25. Author: Lacia.
 
 Status: new uniform analytical results, awaiting independent review. The exact RC proposition remains neither proved nor refuted. This batch excludes all three-plane square-ideal secondary outputs for odd $q\ge21$, obtains a second-variation constraint and a descent through lower odd degree, and proves almost Lefschetz injections on two further dimension families. It also gives a conditional all-dimensional extension theorem and identifies actual syzygy obstructions on the column side. No new full RC range is claimed.
 
+The subsequent [gauge continuation](continuation-20261025-gauge.md) extends the carrier exclusion to every degree-five gauge shift for odd $q\ge43$, excludes source-product outputs already for odd $q\ge9$, and proves that unrestricted lower-degree Fano maximality and pointwise Jacobian lower bounds cannot close the argument. It also strengthens primitive constraints on the column and middle-radical problems.
+
 The [unit entry](../ENTRY.md) was reread in full. The preceding [chain continuation](continuation-20261025-chain.md), committed at `950b970`, supplies the starting state. No finite exterior instance, enumeration, or numerical rank certificate is used. Elementary polynomial and binomial comparisons establish the uniform inequalities below.
 
 ## Three-plane output
