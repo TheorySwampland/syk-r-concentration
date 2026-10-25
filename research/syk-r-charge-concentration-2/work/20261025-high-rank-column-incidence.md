@@ -2,7 +2,7 @@
 
 Date: 2026-10-25. Author: Lacia.
 
-Status: proved partial rank-stratum bound and generic separation theorem, awaiting independent review. Ten generic actual multipliers separate a high-rank locus whenever the multiplier kernel contains a surjective actual column. A refined bound retains the actual defective-column strata. Neither the lower-rank locus nor kernels contained entirely in the defective-column locus are eliminated.
+Status: proved partial rank-stratum bound and generic separation theorem, awaiting independent review. Ten generic actual multipliers separate a high-rank locus whenever the multiplier kernel contains a surjective actual column. A refined bound retains the actual defective-column strata. The [surjective-column correction](20261025-surjective-column-kernel-reduction.md) shows that kernels avoiding the surjective-column open are automatically detected and strengthens this to global high-rank coverage. The remaining obligation is the lower-rank locus inside a fixed surjective column kernel.
 
 The [unit entry](../ENTRY.md) was reread in full. No finite exterior instance, enumeration, or numerical rank calculation is used. This is a rank-stratum statement rather than a further pointwise multiplier-rank bound. The complementary [multishadow note](20261025-multishadow-numerical-limit.md) records the limitation of iterating the available scalar shadow inequalities.
 
@@ -171,4 +171,4 @@ For $k=\alpha$, one has $c_\alpha=0$ and this recovers (2)–(3). No estimate su
 
 ## Remaining stratum
 
-The result eliminates an actual high-rank region by an incidence bound on the rank strata themselves; it does not establish the stronger pointwise conormal estimate $\kappa(b)\le10\rho(b)$. The surviving obligations are the lower multiplier ranks and the strata where $J_b$ lies wholly in the defective-column locus and (7) is not known. The full quadratic-kernel presentation retains extra structure on these loci, but no quantitative consequence sufficient to close either obligation is proved in this note.
+The result gives an actual high-rank incidence bound; it does not establish the stronger pointwise conormal estimate $\kappa(b)\le10\rho(b)$. The [surjective-column reduction](20261025-surjective-column-kernel-reduction.md) supplies global high-rank coverage and removes kernels avoiding the surjective-column open from the remaining generic problem. The unresolved locus has $\rho(b)<\lceil(\beta-\alpha)/9\rceil$ inside the kernel of a fixed surjective column. The full quadratic-kernel presentation retains extra structure there, but no quantitative consequence sufficient to settle that locus is proved in this note.

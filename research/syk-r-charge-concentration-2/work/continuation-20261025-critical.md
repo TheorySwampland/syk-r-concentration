@@ -6,6 +6,8 @@ Status: new uniform analytical deductions, awaiting independent review. The exac
 
 The [unit entry](../ENTRY.md) was reread in full. The preceding [division continuation](continuation-20261025-division.md), committed at `a55e634`, supplies the starting state. No finite exterior instance, enumeration, or numerical rank certificate is used. Scalar polynomial and binomial comparisons establish the stated uniform thresholds.
 
+The subsequent [jet continuation](continuation-20261025-jet.md) gives the complete balanced kernel resolution, exact jet quotient, orthogonal line geometry, minimum dual-rank classification, and seed-discriminant bounds. It also corrects the column scope below: kernels containing no surjective column are automatically detected by the first chosen surjective column, so the remaining generic-ten obligation concerns only lower ranks inside that column's kernel.
+
 ## Critical cycle division
 
 Let $S$ be the polynomial ring in the full coefficients of the universal odd $q$-form $\eta$ on an $N$-dimensional space. The [critical buffer theorem](buffer-critical-degree-division.md) proves that
@@ -155,7 +157,7 @@ $$
 9r\ge\beta-k-c_k
 $$
 
-is sufficient for generic ten-column detection. Lower ranks and kernels contained in inadequately controlled defective-column strata remain open.
+is sufficient for generic ten-column detection. The subsequent [surjective-column reduction](20261025-surjective-column-kernel-reduction.md) shows that wholly defective kernels are already detected by any surjective column. The remaining obligation is lower ranks inside a fixed surjective column's kernel; the displayed defective-stratum formulas remain valid but are not needed for automatic detection of those wholly defective kernels.
 
 The [full shadow tower](20261025-multishadow-numerical-limit.md) records all iterated scalar shadow inequalities. For $q\ge11$, those inequalities admit a numerical completion at the existing first-shadow cutoff even when the linear annihilator is zero. This does not construct an exterior module or a counterexample. The same note proves that the actual conormal tangent space $T_b$ satisfies $\rho(v)\le2\rho(b)$ for every $v\in T_b$. Bounding the dimension of these particular bounded-rank spaces remains a possible way to control the lower strata.
 
@@ -217,6 +219,6 @@ Thus the coupled rank $r_q(a)+s$ is at least $((2-\tau)/3-o(1))M$. The raw-radic
 
 ## Remaining direction
 
-The universal syzygy route now has a specific next generator quotient, rather than an unresolved linear prolongation. The Gram route must use the actual high-strength, product-annihilating source and output spaces; abstract positivity and uniform dual rank are insufficient. The column route has reduced its obligation to lower ranks and defective columns, while the seed route has an exact derivative-rank and cubic-product constraint. These are distinct remaining mechanisms and should not be identified with one another without a further argument.
+The universal syzygy route now has a specific next generator quotient, rather than an unresolved linear prolongation. The Gram route must use the actual high-strength, product-annihilating source and output spaces; abstract positivity and uniform dual rank are insufficient. With the subsequent correction, the column route's remaining obligation is lower ranks inside one fixed surjective column kernel, while the seed route has an exact derivative-rank and cubic-product constraint. These are distinct remaining mechanisms and should not be identified with one another without a further argument.
 
 The full objective is unchanged: a proof or generic counterexample for the stated all-$q$, all-$N$ RC proposition. The results in this batch constrain possible obstructions but do not decide that proposition.
