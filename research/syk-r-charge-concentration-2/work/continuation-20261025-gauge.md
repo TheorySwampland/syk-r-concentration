@@ -4,6 +4,8 @@ Date: 2026-10-25. Author: Lacia.
 
 Status: new uniform analytical results, awaiting independent review. The exact RC proposition remains neither proved nor refuted. This batch excludes complete coefficient-shift families, identifies invariants of the actual lower-degree descent, and strengthens the primitive constraints on a common middle radical. It also proves that three proposed shortcuts cannot close the argument. No new complete RC range is claimed.
 
+The subsequent [division continuation](continuation-20261025-division.md) proves universal cycle division in a growing coefficient-degree range, excludes whole fixed Lefschetz residual source families, and forces surviving line sources onto exponentially high-corank restricted blocks. It also improves actual principal multiplier ranks and strengthens primitive saturation at the even seed.
+
 The [unit entry](../ENTRY.md) was reread in full. The preceding [secondary continuation](continuation-20261025-secondary.md), committed at `ff26f70`, supplies the starting state. No finite exterior instance, enumeration, or numerical rank certificate is used. Scalar binomial comparisons establish the uniform thresholds below.
 
 ## Entire coefficient shift
