@@ -88,7 +88,7 @@ The existing reduction of arbitrary linear kernels to the forced family is prove
 
 ## Full even factor and diagonal restriction
 
-The independent [full even primitive theorem](20261027-full-even-primitive-injection.md) proves generic injection of
+The independent derivation in the [full even primitive note](20261027-full-even-primitive-injection.md) recovers the full-source injection already contained in the earlier corank-two row theorem:
 
 $$
 C_\alpha:E^{2s}/\mathbb CL^s\hookrightarrow P_L^{2s+4}

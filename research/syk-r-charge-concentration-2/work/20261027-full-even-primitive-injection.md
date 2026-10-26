@@ -182,6 +182,8 @@ The fixed-form coefficient codimension is uniform because all symplectic forms a
 
 ## Scope
 
+The earlier [corank-two row theorem](corank-two-row-injectivity.md#irreducible-coupling-and-rank) already contains this even factor as the first coefficient slot of its stronger coupled tensor. Its multiple complementary slices also give a larger rank floor when $s\ge2$. Thus the present argument is an independent, simpler proof and quantitative formulation of an existing unrestricted primitive-factor injection, not a new obstruction removed from the critical problem. The compact Hodge coefficient restriction in the [forced-branch theorem](20261027-hodge-coefficient-forced-injection.md) is the additional same-family input used in this batch.
+
 The theorem proves one-coefficient injection of the entire reduced even primitive factor, and its quantitative estimate controls moving symplectic forms. It supplies no claim that this full-space open meets a prescribed diagonal family; indeed the [binary-pencil obstruction](20261027-binary-lefschetz-pencil-kernel.md) still excludes every binary coefficient $F(L,A)$ of this degree.
 
 For a fixed $L$, the primitive coefficient space is preserved by compact conjugation, and its fixed real form is Zariski dense. Thus the injection open has compact-real witnesses. Additional orbit-annihilator or polynomial-kernel equations must still be imposed on that same family. In particular, a rank-open statement for the fixed primitive factor does not automatically promote a leading-term reduction proved only on diagonal coefficients. The raw linear-kernel and full RC targets remain separate.
