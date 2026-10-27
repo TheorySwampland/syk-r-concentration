@@ -1,0 +1,457 @@
+# Product height for a nested higher-symbol plane
+
+Date: 2026-10-27. Author: Lacia research team.
+
+Status: a uniform actual commutator formula, additional product height, and a denominator rank increase for nested symbols whose primitive degree can grow with \(m\). The plane has no quadratic direction. It remains a paired-symbol family, so the theorem does not remove the remaining generic high-complexity stratum.
+
+The unit entry was reread in full. No finite exterior instance, enumeration, numerical rank calculation, or repeated review is used.
+
+## Statement
+
+Let
+
+\[
+p=2m+1,\qquad 2\le r<m,\qquad k=m-r,\qquad t=k+1.
+\]
+
+Split the symplectic space of dimension \(6m+4\) as
+
+\[
+H=\left(\bigoplus_{i\in I}\langle e_i,f_i\rangle\right)
+\oplus\langle e_0,f_0\rangle\oplus W,
+\qquad |I|=r,
+\]
+
+and put
+
+\[
+z_i=e_if_i,\qquad Z_I=\prod_{i\in I}z_i,\qquad
+n=\dim W=6m+2-2r=4m+2+2k.
+\]
+
+Use the actual symbols and operators
+
+\[
+\boxed{
+a=Z_I\omega^{m-r},\qquad
+b=Z_Iz_0\omega^{m-r-1},\qquad
+J_c=(\omega^{m+1}\wedge-)^{-1}(\omega c\wedge-).
+}
+\tag{1}
+\]
+
+Write \(C=[J_a,J_b]\), \(K=\ker C\), and
+
+\[
+D=\dim P_W^p,\qquad
+u=\dim P_W^{p-1},\qquad
+g=\binom n{2k+1},
+\]
+
+\[
+\boxed{
+G_{m,r}
+=\left\lceil\min\left(D,\frac{2ug}{u+g}\right)\right\rceil.
+}
+\tag{2}
+\]
+
+Then
+
+\[
+\boxed{
+\kappa:=\operatorname{rank}C
+=2\left[\binom n{p-2}-\binom n{p-2r-2}\right],
+}
+\tag{3}
+\]
+
+and
+
+\[
+\boxed{
+\operatorname{codim}_{K}
+\{\beta\in K:\omega(J_a\beta)(J_b\beta)=0\}
+\ge G_{m,r}.
+}
+\tag{4}
+\]
+
+Consequently the full enhanced coefficient fiber has codimension at least \(\kappa+G_{m,r}\). Some actual invertible denominator \(\alpha\) also satisfies
+
+\[
+\boxed{
+\operatorname{rank}
+[J_a^{(\alpha)},J_b^{(\alpha)}]
+\ge\kappa+G_{m,r}.
+}
+\tag{5}
+\]
+
+These symbols lie respectively in \(Y_r\setminus Y_{r-1}\) and \(Y_{r+1}\setminus Y_r\). Their quotient plane has zero intersection with \(Y_{r-1}/\mathbb C\omega^m\), and therefore has no quadratic direction.
+
+For example, when \(r=\lfloor m/2\rfloor\),
+
+\[
+\boxed{
+G_{m,r}
+=\exp\left(m\log\frac{5^5}{4^4}+o(m)\right).
+}
+\tag{6}
+\]
+
+Thus the additional height remains exponential while the symbol level grows linearly with \(m\).
+
+## Compression to the complement of the common factor
+
+Let
+
+\[
+H_I=\langle e_0,f_0\rangle\oplus W,\qquad
+L=(z_0+\omega_W)\wedge-,
+\]
+
+and let \(\pi:\Lambda^pH\to\Lambda^pH_I\) be the component containing no factor from the common \(r\) planes. Multiplication by \(Z_I\) kills every other input component.
+
+The symplectic rank of \(H_I\) is \(p+t\), so
+
+\[
+L^t:\Lambda^pH_I\longrightarrow\Lambda^{2(p+t)-p}H_I
+\]
+
+is a Lefschetz isomorphism. Define the actual injective map
+
+\[
+T=(\omega^{m+1}\wedge-)^{-1}Z_I L^t
+\]
+
+and the actual quadratic operator on \(H_I\),
+
+\[
+B=(L^t)^{-1}L^{t-1}(z_0\wedge-).
+\]
+
+Then
+
+\[
+\boxed{J_a=T\pi,\qquad J_b=TB\pi.}
+\tag{7}
+\]
+
+Put \(F=\pi T\). The commutator factors as
+
+\[
+\boxed{C=T[F,B]\pi.}
+\tag{8}
+\]
+
+Since \(T\) is injective and \(\pi\) is surjective, the rank and kernel condition reduce exactly to \([F,B]\) on \(\Lambda^pH_I\).
+
+## Compression eigenvalue
+
+On the Lefschetz summand \(L^iP_{H_I}^{p-2i}\), the operator \(F\) is scalar, with
+
+\[
+\boxed{
+\lambda_i=
+\begin{cases}
+(-1)^i\displaystyle\binom{r-1}{i}
+\frac{(t+i)!}{(m+1+i)!},&0\le i<r,\\[6pt]
+0,&i\ge r.
+\end{cases}
+}
+\tag{9}
+\]
+
+In particular, the nonzero eigenvalues alternate in sign, so
+
+\[
+\lambda_j\ne\lambda_{j-1}
+\quad(1\le j\le r),
+\qquad
+\lambda_j=\lambda_{j-1}=0
+\quad(j\ge r+1).
+\tag{10}
+\]
+
+Here is a direct inverse calculation. Write \(M=m+1=t+r\), and let \(v\in P_{H_I}^{p-2i}\). For \(i\ge r\),
+
+\[
+T(L^iv)=Z_I L^{i-r}v,
+\tag{11}
+\]
+
+as follows immediately by applying \(\omega^{m+1}\). Its \(I\)-free component is zero.
+
+For \(i<r\), let \(E_j\) be the degree-\(j\) elementary squarefree polynomial in the \(z_i\), \(i\in I\). Equivariance and permutation symmetry give
+
+\[
+T(L^iv)=\sum_{j=0}^i c_jE_jL^{i-j}v.
+\]
+
+After applying \(\omega^{M}\), the coefficient at common-pair degree \(\ell\) is
+
+\[
+\ell!\sum_{j=0}^i\frac{c_j}{j!}\binom M{\ell-j}.
+\]
+
+All levels below \(\ell=r-i\) vanish by complementary Lefschetz degree. At levels \(r-i,\ldots,r-1\) this coefficient must be zero, and at level \(r\) it must be one. The binomial Toeplitz determinant
+
+\[
+\det_{0\le a,j\le i}\binom M{s+a-j}
+=
+\prod_{j=0}^i
+\frac{(M+j)!\,j!}{(s+j)!\,(M-s+j)!}
+\qquad(s=r-i)
+\]
+
+is nonzero. Its product formula follows by the binomial determinant condensation identity, starting from the one-entry determinant. Cramer's rule for \(c_0\) gives
+
+\[
+c_0=(-1)^i\binom{r-1}{i}\frac{(t+i)!}{(M+i)!},
+\]
+
+which is (9). This is a uniform symbolic inversion.
+
+## Exact kernel and commutator rank
+
+Decompose \(\Lambda^pH_I\) under the distinguished plane and \(\operatorname{Sp}(W)\). It contains
+
+\[
+P_W^p,\qquad e_0\Lambda^{p-1}W,\qquad
+f_0\Lambda^{p-1}W,
+\]
+
+and, for each \(1\le j\le m\), the two-copy block generated by
+
+\[
+w_1=L_W^jv,\qquad
+w_2=z_0L_W^{j-1}v,\qquad
+v\in P_W^{p-2j}.
+\]
+
+On the first summand, \(B=1/t\); on the two single-factor summands, \(B=0\). On the two-copy block,
+
+\[
+Bw_1=w_2,\qquad Bw_2=0.
+\]
+
+Its two \(H_I\)-Lefschetz eigenvectors for \(F\) are
+
+\[
+w_1+jw_2,\qquad -w_1+(t+j)w_2,
+\]
+
+with eigenvalues \(\lambda_j,\lambda_{j-1}\), respectively. Therefore
+
+\[
+[F,B]\big|_{\langle w_1,w_2\rangle}
+=
+\frac{\lambda_j-\lambda_{j-1}}{t+2j}
+\begin{pmatrix}1&0\\-t&-1\end{pmatrix}.
+\tag{12}
+\]
+
+It is invertible on precisely the blocks \(1\le j\le r\). The other displayed summands are in its kernel. Consequently every \(\beta\in K\) has
+
+\[
+\pi\beta=P_0+e_0u_1+f_0u_2+\eta_{\mathrm{high}},
+\tag{13}
+\]
+
+where \(P_0\in P_W^p\), \(u_1,u_2\in\Lambda^{p-1}W\), and \(\eta_{\mathrm{high}}\) is the sum of the two-copy blocks with \(j\ge r+1\). All these coordinates are independent.
+
+Equation (12) gives
+
+\[
+\operatorname{rank}C
+=2\sum_{j=1}^r\dim P_W^{p-2j}
+=2\left[\binom n{p-2}-\binom n{p-2r-2}\right],
+\]
+
+proving (3).
+
+The high part in (13), and its image under \(B\), have \(H_I\)-Lefschetz levels at least \(r\). By (11), their images under \(T\) are divisible by the full \(Z_I\). Thus, with \(\lambda=\lambda_0\ne0\), the graph images have the exact form
+
+\[
+\boxed{
+x:=J_a\beta=\lambda P_0+S+Z_IX,
+\qquad
+y:=J_b\beta=\frac{\lambda}{t}P_0+Z_IY,
+}
+\tag{14}
+\]
+
+where
+
+\[
+S=T(e_0u_1+f_0u_2).
+\]
+
+The forms \(X,Y\) are linear functions of the same high coefficient in (13). They have not been replaced by independent variables.
+
+## Retained product and one-pair projection
+
+Since \(P_0\) has odd degree, its square is zero. Equation (14) gives the full product
+
+\[
+\boxed{
+\omega xy
+=
+\frac{\lambda}{t}\,\omega S P_0
++\omega Z_I
+\left[(\lambda P_0+S)Y+\frac{\lambda}{t}XP_0\right].
+}
+\tag{15}
+\]
+
+Every cross term is retained here.
+
+The decisive distinction from the quadratic flag is \(r\ge2\). Project (15) to the component containing exactly one specified common pair \(z_i\), \(i\in I\), no other common-plane factor, and a single \(e_0\). Every term in the second part of (15) contains all \(r\) common pairs and therefore has zero projection. The same holds for the projection with \(f_0\).
+
+Define the actual linear operator
+
+\[
+A_r:\Lambda^{p-1}W\longrightarrow\Lambda^{p-1}W
+\]
+
+by taking the coefficient of \(z_ie_0\) in \(\omega T(e_0u)\). Permutation symmetry of the common planes makes it independent of the chosen \(i\). If \(u\in P_W^{p-1}\), then \(e_0u\) is primitive on \(H_I\), so
+
+\[
+T(e_0u)=\lambda e_0u,
+\qquad
+\boxed{A_r u=\lambda u\quad(u\in P_W^{p-1}).}
+\tag{16}
+\]
+
+Thus the two projected components of the full product equation impose
+
+\[
+\boxed{P_0A_r(u_1)=P_0A_r(u_2)=0.}
+\tag{17}
+\]
+
+No other component has been assumed zero. Equation (17) is a necessary subsystem extracted from the full retained expression (15). The terms of \(A_r\) on the lower primitive components of \(u_1,u_2\) remain present.
+
+For fixed \(P_0\), the linear map in each \(u_i\) has rank at least the rank of its restriction to \(P_W^{p-1}\). This restriction is the actual exterior multiplication map \(u\mapsto\lambda P_0u\), by (16). Hence lower primitive components cannot invalidate the rank bound through cancellation.
+
+## Balanced tensor and height
+
+Consider the actual tensor
+
+\[
+\mathcal T(P_0,u,\gamma)
+=\int_W P_0u\gamma,
+\]
+
+on
+
+\[
+P_W^p\otimes P_W^{p-1}\otimes\Lambda^{2k+1}W.
+\tag{18}
+\]
+
+The degrees add to \(n\), and its slot dimensions are \(D,u,g\) from (2). The first two slots are irreducible. Every primitive summand
+
+\[
+L_W^jP_W^{2k+1-2j},\qquad 0\le j\le k,
+\]
+
+in the last slot has nonzero coupling. To verify this, choose disjoint pair-index sets with sizes
+
+\[
+|A|=2m-k+j,\qquad
+|B|=k+1-j,\qquad
+|C|=k-j,
+\]
+
+and use \(e_Ae_B,f_Ae_C,f_Bf_C\). Their product fills all but \(j\) planes, which the actual factor \(L_W^j\) supplies.
+
+Invariant Hermitian metrics make the first two Gram operators scalar. The last slot is multiplicity free, with a positive Gram scalar on every primitive summand. Rescaling those summands equalizes their Gram scalars while preserving scalarity in the irreducible slots. Thus the complete actual tensor is balanced.
+
+On an affine rank-\(q\) stratum \(S_q\subset P_W^p\), the Gram projection inequality gives
+
+\[
+\dim S_q
+\le D\left(\frac1u+\frac1g\right)q.
+\tag{19}
+\]
+
+Write \(A=ug/(u+g)\). Over \(P_0\in S_q\), the independent coordinates \(u_1,u_2\) in (17) impose at least \(2q\) linear conditions. All remaining coefficient coordinates are unrestricted for this lower estimate. Therefore the codimension of this part of the zero set inside \(K\) is at least
+
+\[
+D-\dim S_q+2q
+\ge\min(D,2A),
+\]
+
+using \(\dim S_q\le D\) and (19). The \(P_0=0\) part has codimension \(D\). Taking the finite union of rank strata and rounding proves (4).
+
+## Actual denominator increase
+
+The product equation on \(K\) is the zero set of the actual restricted triple-operator pencil
+
+\[
+\beta\longmapsto
+\frac12\Omega\bigl(
+\beta,(J_aJ_cJ_b-J_bJ_cJ_a)\beta
+\bigr),
+\qquad c\in Y.
+\]
+
+A linear space of quadrics has common-zero height at most the maximum matrix rank of one member: at a maximum-rank member, differentiation makes every other member vanish on its kernel. Hence (4) supplies an actual \(c\) whose restricted symmetric matrix rank is at least \(G_{m,r}\).
+
+The [denominator-variation identity](symplectic-triple-pencil-transport.md) gives, for \(\alpha=\omega^m+\epsilon c\),
+
+\[
+F_\alpha
+=C-\epsilon(J_aJ_cJ_b-J_bJ_cJ_a)+O(\epsilon^2).
+\]
+
+Its Schur complement on the old kernel has first-order rank at least \(G_{m,r}\). The actual denominator is invertible for generic \(\epsilon\) near zero, and its commutator rank is at least \(\kappa+G_{m,r}\). This proves (5). A positive increase necessarily uses a direction outside \(\operatorname{span}(\omega^m,a,b)\).
+
+## Higher-symbol level and growth
+
+The paired monomials \(Z_I\) and \(Z_Iz_0\) have nonzero top primitive components of degrees \(2r\) and \(2r+2\). One elementary proof works inside the squarefree pair algebra. Its degree-\(j\) primitive part has dimension
+
+\[
+\binom{3m+2}{j}-\binom{3m+2}{j-1}>0
+\qquad(j\le m).
+\]
+
+The permutation group of pair planes acts transitively on its monomial basis and commutes with the primitive projection. If one monomial had zero primitive projection, all would, contradicting that positive dimension. This proves the asserted nonzero primitive components. Their distinct highest levels show that the quotient plane in (1) meets \(Y_{r-1}/\mathbb C\omega^m\) trivially.
+
+When \(r/m\to\alpha\in(0,1)\), the dimension \(g=\binom n{2k+1}\) has strictly smaller exponential rate than \(D\) and \(u\). Therefore
+
+\[
+G_{m,r}\sim2\binom{6m+2-2r}{2m-2r+1}.
+\tag{20}
+\]
+
+Stirling's formula at \(r=\lfloor m/2\rfloor\) gives (6). More generally the exponential rate in this regime is
+
+\[
+(6-2\alpha)
+H\!\left(\frac{1-\alpha}{3-\alpha}\right),
+\]
+
+where \(H(x)=-x\log x-(1-x)\log(1-x)\).
+
+At the upper end, let \(k=m-r\ge1\) remain fixed. The dimensions \(D,u\) are exponential, while \(g\) is polynomial, so
+
+\[
+\boxed{
+G_{m,m-k}\sim2\binom{4m+2+2k}{2k+1}
+=\Theta(m^{2k+1}).
+}
+\tag{21}
+\]
+
+In particular the gain remains cubic when \(r=m-1\). All these statements are consequences of symbolic dimension formulas; no finite rank calculation is used.
+
+## Scope
+
+This is a higher-symbol extension of the [quadratic flag calculation](symplectic-flag-plane-product-height.md): the common factor can grow with \(m\), the plane has no quadratic direction, and the product equation has positive height on its actual commutator kernel. The proof preserves the shared high coefficient and all its cross terms before taking a legitimate output component.
+
+The estimate concerns additional height relative to \(\ker C\). It does not prove independence modulo all old full scalar radical equations, or assert that its bound exceeds every separately available scalar-height estimate.
+
+Both symbols still belong to a common paired algebra. The [paired-symbol exclusion](symplectic-paired-symbol-secant-exclusion.md) removes this family from generic radicals in the range of that theorem. Thus (4)–(5) provide a uniform structural law and an actual denominator improvement for genuinely higher symbols, but do not yet treat the remaining planes of higher paired-border complexity or establish bounded endpoint corank.
