@@ -1,6 +1,6 @@
 # Detection of every lower critical Lefschetz component
 
-Date: 2026-10-28. Status: generic injection of one actual layer on the enlarged source below, and simultaneous injection for every member of a generic actual pencil, are proved. The remaining pencil kernel must have an independent highest-primitive critical pair. No injectivity of the full leading Cartan system or universal RC conclusion is claimed.
+Date: 2026-10-28. Status: this is an alternative three-block Gram derivation of the already accepted top-primitive injection theorem. The mathematical conclusion is not new: [pencil-top-primitive.md](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/pencil-top-primitive.md), theorem (3) and equation (30), already establish the same pointwise injection and independent highest-primitive critical pair. No injectivity of the full leading Cartan system or universal RC conclusion is claimed.
 
 The unit [entry](../ENTRY.md) was read in full. This note uses the accepted actual channel metrics and their exact primitive support. It contains no finite parameter enumeration or numerical exterior rank certificate.
 
@@ -36,7 +36,7 @@ P_{<\mathrm{top}}
 \tag{1}
 $$
 
-This strictly enlarges the noncritical source already eliminated in the inherited [ordered Gram theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/pencil-ordered-gram.md). All four actual coefficient slots and the same actual base remain present.
+This strictly enlarges the noncritical source in the inherited [ordered Gram theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/pencil-ordered-gram.md), and is exactly the enlarged source of the subsequently located accepted top-primitive theorem cited above. All four actual coefficient slots and the same actual base remain present. The argument below is retained as an alternative derivation, not an additional research milestone.
 
 **Theorem.** There is a nonempty Zariski-open set of actual base and first-layer triples $(\gamma,a,b)$ on which $C_\gamma$ is injective and, writing $\bar T=T/C_\gamma Z$,
 

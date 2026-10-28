@@ -2,11 +2,11 @@
 
 Updated 2026-10-28. **The exact generic all-$q$, all-$N$ RC proposition is neither proved nor refuted.** No new complete RC parameter range is claimed. The first uniform missing group remains $H_C^{q+1}$ at $N=3q+3$. New arguments have saved derivations and remain pending independent mathematical review.
 
-The new results close full coefficient-linear universal-response vanishing after the actual base quotient and reduce any first RC failure, in any dimension, to a three-degree generator obstruction. The response theorem excludes global sections when the generic pencil has at most one linear generator and excludes entirely zero coefficient action in arbitrary kernel dimension. The proper surviving subspace and the active quadratic obstruction remain open.
+The strongest current results are actual odd two-form matrix injection for every odd $q\ge7$, global-section vanishing for pencils with at most $2s$ linear generators in the response problem, and reduction of every possible first RC failure to an active quadratic obstruction in three adjacent generator degrees. Higher compounds, larger moving pencil kernels, and active quadratic vanishing remain open.
 
-The [specified proposition](../input/39-syk-r-charge-concentration.md), [provenance](../input/README.md), and [entry](../ENTRY.md) retain their original scope. The synthesis at commit ce71ed5 is preserved verbatim in [RESULT-5.md](RESULT-5.md), with preceding snapshots in [RESULT-4.md](RESULT-4.md), [RESULT-3.md](RESULT-3.md), and [RESULT-2.md](RESULT-2.md). Those records retain the earlier rank bounds, contraction results, and corrections. The present report emphasizes the strongest current results and the full remaining obligations.
+The [specified proposition](../input/39-syk-r-charge-concentration.md), [provenance](../input/README.md), and [entry](../ENTRY.md) retain their original scope. The synthesis at commit 75853a6 is preserved verbatim in [RESULT-6.md](RESULT-6.md), with preceding snapshots in [RESULT-5.md](RESULT-5.md), [RESULT-4.md](RESULT-4.md), [RESULT-3.md](RESULT-3.md), and [RESULT-2.md](RESULT-2.md). Those records retain the earlier rank bounds, contraction results, and corrections. The present report emphasizes the strongest current results and the full remaining obligations.
 
-## Actual even multiplication
+## Actual central multiplication
 
 The [central even-injection theorem](../work/central-even-injection.md) proves a single-multiplier statement on the central complex used in the normalized first-wall slice. For every odd $q\ge5$, $\dim W=2q+3$, and fixed maximal-rank two-form $\beta$, generic full $\eta\in\Lambda^qW$ satisfies
 
@@ -28,9 +28,21 @@ $$
 \beta^2:H_\eta^{q-1}(W)\hookrightarrow H_\eta^{q+3}(W).
 $$
 
-The two results have separate proofs; the square is not inferred by iterating injection through degree $q$. Both extend to the actual universal polynomial maps, allowing arbitrary dependence on the odd-form and two-form coefficients. The [simultaneous incidence theorem](../work/pfaffian-independent-incidence.md) now gives one generic $\eta$ open on which the respective statements hold for **every** maximal-rank $\beta$. It also excludes tensor-rank-one kernels of the independent-entry central matrix. The $q=5$ square and higher tensor-rank matrix kernels remain unresolved.
+The two results have separate proofs; the square is not inferred by iterating injection through degree $q$. Both extend to the actual universal polynomial maps, allowing arbitrary dependence on the odd-form and two-form coefficients. The [simultaneous incidence theorem](../work/pfaffian-independent-incidence.md) gives one generic $\eta$ open on which the respective statements hold for **every** maximal-rank $\beta$. The $q=5$ square remains unresolved.
 
-These theorems control actual maps and their incoming boundaries. They do not prove injection of the remaining odd-dimensional matrix of normal coefficients, or of the endpoint $(q-1)$-form action in dimension $3q+2$.
+The [spin matrix theorem](../work/pfaffian-spin-eta.md) and its [lower-range consequence](../work/pfaffian-matrix-lower-range.md) now prove injection of the entire odd matrix. If $\dim U=q$, $\dim W=2q+3$, and $\boldsymbol\beta=(\beta_{ij})$ is a skew matrix with independent generic two-form entries, then for every odd $q\ge7$ and full generic $\eta$,
+
+$$
+\boxed{
+\boldsymbol\beta:U\otimes H_\eta^b(W)
+\hookrightarrow U^*\otimes H_\eta^{b+2}(W)
+\qquad(0\le b\le q).
+}
+$$
+
+This also holds for the actual universal polynomial maps, with arbitrary dependence on every $\eta$ and matrix-entry coefficient. The proof constructs one three-direction spin witness, proves the all-channel body Tor gap and the exact boundary-preimage identity, and removes the remaining ambient Pfaffian kernel by generic $\eta$ multiplication. Rank openness and source torsionfreeness then give the independent-entry and polynomial statements. The lower-range extension uses the actual low socle theorem.
+
+The first compound is therefore controlled, including its incoming boundaries. The $q=5$ matrix, higher compounds $\Lambda^k\boldsymbol\beta$ for $k\ge2$, the full corrected normal differential, and the endpoint $(q-1)$-form action in dimension $3q+2$ remain separate open targets. Iterating the displayed map leaves its controlled physical-degree range and does not prove those higher compounds injective.
 
 ## Generic generator and actual induction
 
@@ -71,6 +83,8 @@ $$
 $$
 
 The defect detector is the image of the **active** socle $\Lambda^{q-1}V\,H_C^p$ in this quotient. Under the stated three-degree hypotheses, its vanishing is equivalent to $H_C^p=0$. At the first wall this recovers $p=q+1$ and socle degree $2q$; every later compatibility condition of that lift is already automatic. The entire socle need not vanish under RC. The [actual product limitation](../work/third-generator-product.md) shows why Jacobian annihilation, literal product factorization, and boundary status cannot replace the simultaneous $C$-cycle equations on both factors.
+
+The [all-dimension product-support theorem](../work/all-dimension-product-support-gap.md) now excludes every unequal-degree complementary actual cycle product supported inside a subspace of dimension $N-q+1$, for odd $q\ge5$ and even $N\ge3q+3$. Consequently every nonzero active $(p,p+2)$ product at a possible first failure has joint support at least $N-q+2$. The proof uses both cycle equations and the actual transverse coefficient family. Larger joint supports remain open. The [secondary-image complement](../work/secondary-latehead-complement.md) retains the exact remaining span condition; the support theorem does not establish it.
 
 The [common-variable extension](../work/mixed-induction.md)
 
@@ -118,7 +132,7 @@ $$
 \operatorname{Tor}_1^R\!\left(\operatorname{coker}(\Lambda^k\Omega),H_\eta\right)_{q+1+k};
 $$
 
-the ordinary scalar Pfaffian kernel contributes nothing there. Its vanishing and the remaining corrected differential are still unresolved. The [Darboux-family obstruction](../work/pfaffian-boolean-obstruction.md) proves that simultaneous Darboux entries fail first-wall exactness for every odd $q\ge13$, even with all higher Pfaffians and arbitrary $\eta$. The [two-direction obstruction](../work/pfaffian-pencil-obstruction.md) independently excludes every matrix whose entries span at most two two-forms, for every odd $q\ge7$ and arbitrary $\eta$. A family with genuinely more two-form directions remains a distinct possibility.
+the ordinary scalar Pfaffian kernel contributes nothing there. The new matrix theorem proves this Tor kernel vanishes for $k=1$ and odd $q\ge7$. Higher compounds and the remaining corrected differential are unresolved. The [Darboux-family obstruction](../work/pfaffian-boolean-obstruction.md) proves that simultaneous Darboux entries fail first-wall exactness for every odd $q\ge13$, even with all higher Pfaffians and arbitrary $\eta$. The [two-direction obstruction](../work/pfaffian-pencil-obstruction.md) independently excludes every matrix whose entries span at most two two-forms, for every odd $q\ge7$ and arbitrary $\eta$. The three-direction witness proves the first matrix theorem only; it has not been promoted to full first-wall exactness.
 
 For the actual universal cohomology, the [highest-vector division theorem](../work/matching-ray-threshold.md) gives exact stabilization along matching row-insertion rays. The [deficit theorem](../work/universal-deficit-threshold.md) now proves the stronger simultaneous first-wall restrictions
 
@@ -196,6 +210,8 @@ $$
 
 in every shifted degree. The actual projection is retained; an explicitly singular unprojected comparison shows that matching graded dimensions does not prove these blocks invertible. Their geometric or algebraic nondegeneracy remains open.
 
+The [Grassmannian operator](../work/gaudin-grassmannian-operator.md) realizes the exact map with its vertical Euler correction and both primitive projections, and proves its degree-zero and degree-one blocks invertible for every $p\ge2$. The [current operator](../work/gaudin-current-operator.md) gives a second exact realization on the local Weyl module, retaining the full primitive correction polynomial. Blocks in degree at least two are still unresolved. The [geometric sign obstruction](../work/gaudin-geometric-lefschetz.md) and [orientation calculation](../work/gaudin-weyl-bundle.md) explain why the proposed fixed positivity shortcuts do not establish them.
+
 ## Actual rectangle and response intersection
 
 The [bounded descent theorem](../work/descent-intersection.md) identifies full symmetric descent with one first collision jet in the actual box. The [complete remainder](../work/remainder-koszul.md) has an exact lower-parameter Wronskian form, with the extra generator and coefficient dependence retained. The [corrected row homotopy](../work/corrected-dunkl-homotopy.md), [paired normal operator](../work/paired-normal-operator.md), and [square-equation comparison](../work/square-equation-intersection.md) give full-source formulations, not an intersection-vanishing theorem.
@@ -217,9 +233,18 @@ This is the full coefficient-linear universal-response statement, with arbitrary
 
 Two complete derivations are saved. The [Grassmannian normal-gap proof](../work/grassmannian-normal-gap.md) proves the full projected rank gap for every nondecomposable remaining source, including the smallest allowed even degree, and closes actual two-carrier injection. It uses constant projected rank on the full decomposable Grassmannian and retains every normal class and actual quotient. The [principal-order proof](../work/principal-order-descent.md) instead removes every remaining operator order, two orders at a time, through small response carriers and an exact Lefschetz exclusion. These are separate derivations, not an independent review.
 
-The [global-section application](../work/global-section-closure.md) retains the full omitted-coefficient span and the actual affine first obstruction. It excludes generic global sections whenever the pencil's linear kernel $K_1$ has dimension zero or one. In the one-dimensional branch the exceptional omitted tuples have codimension at least $2s$, where $p=2s\ge4$ is the response degree. Thus a surviving generic obstruction must have $\dim K_1\ge2$.
+The [Cartan codimension theorem](../work/global-section-cartan-codimension.md) strengthens the earlier [rank-one application](../work/global-section-closure.md). With response degree $p=2s\ge4$ and $h=\dim K_1$, generic actual coefficients satisfy
 
-For higher-dimensional $K_1$, source generators can mix. The rank-one descent does not produce a universal coefficient-linear response there. The exact remaining alternatives are the stated affine incidence criterion or injectivity of the full second Cartan obstruction, including the shared source corrections. Full global-section vanishing and RC are still open.
+$$
+\boxed{
+\dim H^0(\mathbb P(U),\mathcal K(1))
+\le\max\{0,h-2s\}.
+}
+$$
+
+In particular, global sections vanish whenever $h\le2s$. The proof first closes the entire fixed invisible transport branch using [product factorization](../work/cartan-product-factorization.md), [critical product-derivation classification](../work/critical-product-derivation.md), and the actual derivation exclusion. It then proves codimension at least $2s$ for the omitted tuples killing each nonzero fixed quadratic Cartan potential. The conormal argument uses the exact common-vector multiplication twice; projective incidence retains every source simultaneously and the lower-degree correction terms.
+
+The first remaining size is $h=2s+1$, with first-obstruction rank $2s$ and a moving one-dimensional kernel. The [constant-first-kernel lemma](../work/global-section-two-generator.md) and the codimension theorem give the stronger bound $\max\{0,h-r-2s\}$ when the first-obstruction rank $r<2s$. No general argument yet controls the moving kernel when $r\ge2s$.
 
 The [coefficient-plane theorem](../work/global-section-pencil-bundle.md) supplies a further arbitrary-rank exclusion. The actual bad-pair codimension estimate permits a plane on which every line has injective common-column map. Endpoint descent then proves
 
@@ -228,7 +253,7 @@ K_1\ne0\ \Longrightarrow\ \text{some }D_\theta:Q_1\to Q_2\text{ is nonzero},
 \qquad \dim K_2\ge2\dim K_1+1.
 $$
 
-This excludes entirely zero coefficient action; it does not exclude a proper common invisible subspace. The [connection criterion](../work/global-section-connection-criterion.md) gives the exact mixed transport containment needed for such a subspace to descend. The actual Cartan condition has not been shown to imply it. Separately, the [complete polynomial reconstruction](../work/global-section-second-obstruction.md) shows that generic survival requires one common polynomial line value of degree at most $2(\dim K_1-1)$, satisfying both the first symbol and the second Cartan boundary. Its moving dependence cannot be replaced by a fixed source vector.
+This excludes entirely zero coefficient action. The [connection criterion](../work/global-section-connection-criterion.md) still gives a possible descent route for a proper invisible subspace; its arbitrary mixed preservation condition is unproved. Separately, the [complete polynomial reconstruction](../work/global-section-second-obstruction.md) shows that generic survival requires one common polynomial line value of degree at most $2(\dim K_1-1)$, satisfying both the first symbol and the second Cartan boundary. Its moving dependence cannot be replaced by a fixed source vector. The new central matrix theorem acts on a different actual cohomology module and has not been identified with this remaining pencil map.
 
 ## Obstruction and continuation
 
@@ -236,6 +261,6 @@ The [generic parity analysis](../work/generic-obstruction.md) shows that grading
 
 The [primary-literature comparison](../work/odd-principal-literature.md) gives the exact dictionary between RC and the generic odd-principal-ideal Hilbert series. Published lexicographic lower bounds and fixed-degree asymptotics do not establish the required moving degree cutoff. The commonly stated exact Hilbert-series question also fixes an odd-dimensional endpoint multiplicity that RC leaves free, so it is a stronger assertion.
 
-The decisive obligations remain the higher-dimensional compatible pencil kernel, actual endpoint or normal-matrix injection, full auxiliary determinant/rectangle closure, active quadratic Koszul vanishing, or a genuine generic cohomology counterexample. The universal coefficient-linear response obstruction has been closed; it is no longer listed as an open target. No claim from a special coefficient family, moving-kernel truncation, common-kernel test, or unsaved observation is promoted to RC.
+The decisive obligations remain the larger compatible pencil kernel, actual endpoint or higher-compound injection, full auxiliary determinant/rectangle closure, active quadratic Koszul vanishing, or a genuine generic cohomology counterexample. The universal coefficient-linear response obstruction, the fixed invisible Cartan branch, and the first-compound matrix for odd $q\ge7$ have been closed in their stated settings. No claim from a special coefficient family, moving-kernel truncation, common-kernel test, or unsaved observation is promoted to RC.
 
-The [current continuation record](../work/continuation-8.md) records the organization and full remaining targets; the preceding [bounded snapshot](../work/continuation-7.md) was synchronized in ce71ed5. Owner resumed the goal after the completed [quota handoff](../work/quota-handoff.md). Lacia reread the entry in full and confirmed the clean checkpoint and terminal agent status before reactivation. The 32-concurrent-agent limit and three-level hierarchy remain in force. No finite $(q,N)$ enumeration or numerical exterior rank certificate is used; unchanged completed checks are not rerun. The goal is active and remains to decide the exact universal RC proposition.
+The [current continuation record](../work/continuation-9.md) records the organization and full remaining targets; the preceding [bounded snapshot](../work/continuation-8.md) was synchronized in 75853a6. Owner resumed the goal after the completed [quota handoff](../work/quota-handoff.md). Lacia reread the entry in full and confirmed the clean checkpoint and terminal agent status before reactivation. The 32-concurrent-agent limit and three-level hierarchy remain in force. No finite $(q,N)$ enumeration or numerical exterior rank certificate is used; unchanged completed checks are not rerun. The goal is active and remains to decide the exact universal RC proposition.
