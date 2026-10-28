@@ -283,3 +283,5 @@ The scalar class of $\lambda$ in (11) is not a complete substitute: it may conce
 The exact excess-one obstruction is a coupled cubic/tail source with the fixed value (20) under the intrinsic trace functional. An additional actual-cycle identity forcing $\ell_\Phi(\mathcal E_z)=0$ would eliminate this case. Neither the product relation (3), the full component system (6), nor the complement changes have supplied that identity here.
 
 The calculation keeps every actual coefficient component and does not identify the projected coefficient with C. It proves a necessary non-removable tail tensor and its nonzero trace-source condition, while leaving the general excess-one case unresolved.
+
+The companion [all-tail trace law](product-support-excess-trace.md) retains arbitrary support excess for a decomposable active product and identifies the same normalized trace class without truncating the tails. The present note supplies its explicit first-excess cubic formula and the finer complement invariants involving F, pi, and lambda.
