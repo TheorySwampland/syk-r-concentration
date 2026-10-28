@@ -4,7 +4,7 @@ Updated 2026-10-28. **The exact generic all-$q$, all-$N$ RC proposition is neith
 
 The strongest current results are actual odd two-form matrix injection for every odd $q\ge7$, global-section vanishing for pencils with at most $2s+2$ linear generators in the response problem, and reduction of every possible first RC failure to an active quadratic obstruction in three adjacent generator degrees. Higher compounds, larger moving pencil kernels, and active quadratic vanishing remain open.
 
-The [specified proposition](../input/39-syk-r-charge-concentration.md), [provenance](../input/README.md), and [entry](../ENTRY.md) retain their original scope. The synthesis at commit f8e66d5 is preserved verbatim in [RESULT-8.md](RESULT-8.md), with preceding snapshots in [RESULT-7.md](RESULT-7.md), [RESULT-6.md](RESULT-6.md), [RESULT-5.md](RESULT-5.md), [RESULT-4.md](RESULT-4.md), [RESULT-3.md](RESULT-3.md), and [RESULT-2.md](RESULT-2.md). Those records retain the earlier rank bounds, contraction results, and corrections. The present report emphasizes the strongest current results and the full remaining obligations.
+The [specified proposition](../input/39-syk-r-charge-concentration.md), [provenance](../input/README.md), and [entry](../ENTRY.md) retain their original scope. The synthesis at commit 2969301 is preserved verbatim in [RESULT-9.md](RESULT-9.md), with preceding snapshots in [RESULT-8.md](RESULT-8.md), [RESULT-7.md](RESULT-7.md), [RESULT-6.md](RESULT-6.md), [RESULT-5.md](RESULT-5.md), [RESULT-4.md](RESULT-4.md), [RESULT-3.md](RESULT-3.md), and [RESULT-2.md](RESULT-2.md). Those records retain the earlier rank bounds, contraction results, and corrections. The present report emphasizes the strongest current results and the full remaining obligations.
 
 ## Actual central multiplication
 
@@ -150,7 +150,13 @@ $$
 
 for generic full $\eta$. Thus its remaining cohomological kernel is exactly the raw compound kernel intersected with the $\eta$ cycles. The [kernel-incidence theorem](../work/pfaffian-eta-kernel-incidence.md) would remove that raw kernel if its complete dimension were at most $\binom{q+4}{4}$. The [relative-module calculation](../work/spin-compound-relative-module.md) proves that noncanonical raw classes persist under every nonconformal relative identification; their existence alone does not imply surviving cohomology. The required complete upper bound remains unproved.
 
+The [canonical-image theorem](../work/pfaffian-canonical-second-eta.md) now removes the entire next canonical Pfaffian image for every odd $q\ge9$, for generic relative identifications and generic independent entries. Its independent-entry form is universally injective with arbitrary polynomial coefficient dependence. Combined with the [exact product reduction](../work/spin-compound-product-kernel.md), the remaining second-compound obstruction is the actual first-image/antisymmetry intersection with the next **noncanonical** first-matrix Tor kernel. The canonical part no longer requires the former coarse dimension estimate.
+
+The [all-factor inverse-system theorem](../work/spin-compound-factor-inverse.md) supplies an exact model for every scalar factor $M_i$: it is the image of the full cofactor-inverse matrix $\mathscr R_i$ acting on the ternary apolar algebra $A_h$. All primitive and trace components are retained. These images do not automatically commute with tensor or derived tensor; the [next-Tor comparison](../work/spin-compound-next-tor.md) retains the actual connecting maps and residual pairing. The identity alone gives no full body rank or second-compound injection.
+
 For the fully independent entry family, the [critical coefficient exclusion](../work/pfaffian-critical-coefficient-exclusion.md) separately rules out every universal second-compound kernel section of two-form coefficient degree $m\le(q-1)/2$, for odd $q\ge7$, with arbitrary $\eta$ coefficient dependence. It retains the actual multiplication and incoming primitives. Higher coefficient degrees remain open; no generation theorem reducing them to this range is asserted.
+
+The [all-degree auxiliary-type bound](../work/pfaffian-all-coefficient-type.md) and [coefficient-graph theorem](../work/pfaffian-all-coefficient-graph.md) impose further necessary restrictions, including exclusion of sections using at most two label functionals. General full-label dependence remains uncontrolled. Type, support, and saturation constraints alone do not establish critical-degree generation.
 
 For the actual universal cohomology, the [highest-vector division theorem](../work/matching-ray-threshold.md) gives exact stabilization along matching row-insertion rays. The [deficit theorem](../work/universal-deficit-threshold.md) now proves the stronger simultaneous first-wall restrictions
 
@@ -241,6 +247,8 @@ $$
 
 This transfers the inherited rectangle detection to an entire growing band of blocks; overlapping source counts are not added. The [finite screening projection](../work/gaudin-screening-projection.md) and [corrected affine interface](../work/gaudin-affine-transversality.md) retain the remaining operator. The next block, $d=p$, still requires the explicit admissibility scalar $\gamma_{p-1}=(T_{p-1}^{-1}e_p)[1]$ to be nonzero. Beyond that boundary, the bounded rectangle no longer spans the full test space.
 
+The [exact Jack cofactor](../work/gaudin-gamma-pairing.md), [functional identities](../work/gaudin-gamma-functional.md), and [boundary duality](../work/gaudin-boundary-duality.md) retain the actual endpoint scalar. It remains a signed sum or a Hermitian cross pairing, rather than a proved nonzero norm. The [full remainder recurrence](../work/gaudin-remainder-closure.md) keeps both unresolved finite closure terms. No nonvanishing conclusion is inferred from the individual positive weights or the operator's inertia.
+
 ## Actual rectangle and response intersection
 
 The [bounded descent theorem](../work/descent-intersection.md) identifies full symmetric descent with one first collision jet in the actual box. The [complete remainder](../work/remainder-koszul.md) has an exact lower-parameter Wronskian form, with the extra generator and coefficient dependence retained. The [corrected row homotopy](../work/corrected-dunkl-homotopy.md), [paired normal operator](../work/paired-normal-operator.md), and [square-equation comparison](../work/square-equation-intersection.md) give full-source formulations, not an intersection-vanishing theorem.
@@ -251,7 +259,20 @@ The [Cauchy complete-intersection theorem](../work/rectangle-koszul-descent.md) 
 
 The [derived conductor map](../work/rectangle-derived-conductor.md) now retains those restrictions through the actual normalization-defect Tor sequence, including every primitive ambiguity. The [normalization image theorem](../work/rectangle-image-conductor.md) identifies its top defect by an exact first-jet condition, and the [complete jet complex](../work/normalization-jet-complex.md) realizes every relevant defect degree and its actual multiplication. Faithfulness on the full descended all-multiplier source remains unproved.
 
-The [special-source interface](../work/descended-conductor-faithfulness.md) places the actual descended source in the quadratic symmetric-algebra saturation problem while retaining one correlated primitive for all multipliers. The [residue pairing](../work/descended-residue-pairing.md) excludes coherent resultants from its common radical, but not every source. On the ordinary Koszul side, the [bilinear complete intersection](../work/koszul-bilinear-ci.md) and [relative duality bound](../work/koszul-ci-degree-bound.md) isolate the higher-Ext obstruction. The additional Koszul relations remain essential, and the critical saturation equality is still open.
+The [special-source interface](../work/descended-conductor-faithfulness.md) places the actual descended source in the quadratic symmetric-algebra saturation problem while retaining one correlated primitive for all multipliers. The [residue pairing](../work/descended-residue-pairing.md) excludes coherent resultants from its common radical, but not every source. The [full ordinary current presentation](../work/koszul-current-presentation.md) and earlier complete-intersection comparisons retain all relations; their stronger model-faithfulness questions are not needed for the following new vanishing theorem.
+
+The [Bessel termination theorem](../work/koszul-bessel-termination.md) now proves the required ordinary critical-torsion statement. For the ordinary Koszul complex $K_n$ on $b_r=\sum_{i+j=r}a_i a_j$, $0\le r\le n$, with $n\ge2$,
+
+$$
+\boxed{
+(0:_{H_1(K_n)}a_n^\infty)_D=0
+\quad(D\ge n-2),
+\qquad
+H^0_{(a_0,\ldots,a_n)}(H_1(K_n))_{n+2}=0.
+}
+$$
+
+The proof constructs an actual degree-minus-one chain operator, computes its Euler-homotopy commutator, and gives a finite correction for every possible torsion numerator. It does not assume any unresolved current-model identification. An all-multiplier candidate is therefore an ordinary boundary with one fixed primitive. The remaining task is to place its correlated multiplier primitives in the actual normalization image, retaining the higher Koszul and Tor corrections. Full restricted-conductor faithfulness and the link back to the full row problem remain open.
 
 For the separate first-wall response problem, the previously open actual-base intersection is now proved to vanish:
 
@@ -294,6 +315,8 @@ $$
 
 This excludes entirely zero coefficient action. The [connection criterion](../work/global-section-connection-criterion.md) still gives a possible descent route for a proper invisible subspace; its arbitrary mixed preservation condition is unproved. Separately, the [complete polynomial reconstruction](../work/global-section-second-obstruction.md) shows that generic survival requires one common polynomial line value of degree at most $2(\dim K_1-1)$, satisfying both the first symbol and the second Cartan boundary. Its moving dependence cannot be replaced by a fixed source vector. The new central matrix theorem acts on a different actual cohomology module and has not been identified with this remaining pencil map.
 
+The [multirow response theorem](../work/global-section-response-dimension.md) gives a further uniform mechanism: for $r\le2p$, an actual conformal symplectic derivation family whose paired response factors through $r$ linear coefficient rows has dimension at most $r$. The [shadow bound](../work/global-section-response-shadow-gap.md) gives $\operatorname{rank}E_k\ge tp-\binom t2$ for each $1\le t\le\min\{\operatorname{rank}\Gamma_k,p+1\}$. Under the stated coupled-Grassmann-block hypothesis, the [higher-response application](../work/global-section-higher-response-application.md) derives the needed multirow Cartan factorization and excludes the whole actual stratum. General higher-response families have not been classified, so these results do not raise the unrestricted global threshold by themselves.
+
 ## Obstruction and continuation
 
 The [generic parity analysis](../work/generic-obstruction.md) shows that grading, nilpotence, duality, and scalar stabilizers permit an abstract RC complex for every admissible pair. The [actual hyperplane theorem](../work/exterior-bgg-support.md) gives exact exterior-module and support identities. The [endpoint BGG theorem](../work/exterior-bgg-endpoint.md) shows that the full stable morphism faithfully retains the action while every twisted physical pushforward erases positive even multiplication. Such tables cannot prove the required injection.
@@ -302,4 +325,4 @@ The [primary-literature comparison](../work/odd-principal-literature.md) gives t
 
 The decisive obligations remain the larger compatible pencil kernel, actual endpoint or higher-compound injection, full auxiliary determinant/rectangle closure, active quadratic Koszul vanishing, or a genuine generic cohomology counterexample. The universal coefficient-linear response obstruction, the fixed invisible Cartan branch, and the first-compound matrix for odd $q\ge7$ have been closed in their stated settings. No claim from a special coefficient family, moving-kernel truncation, common-kernel test, or unsaved observation is promoted to RC.
 
-The [current continuation record](../work/continuation-11.md) records the organization and full remaining targets; the preceding [bounded snapshot](../work/continuation-10.md) was synchronized in f8e66d5. Owner resumed the goal after the completed [quota handoff](../work/quota-handoff.md). Lacia reread the entry in full and checked the current worktree and authoritative agent status before new delegation. The 32-concurrent-agent limit and three-level hierarchy remain in force. No finite $(q,N)$ enumeration or numerical exterior rank certificate is used; unchanged completed checks are not rerun. The goal is active and remains to decide the exact universal RC proposition.
+The [current continuation record](../work/continuation-12.md) records the organization and full remaining targets; the preceding [bounded snapshot](../work/continuation-11.md) was synchronized in 2969301. Owner resumed the goal after the completed [quota handoff](../work/quota-handoff.md). Lacia reread the entry in full and checked the current worktree and authoritative agent status before new delegation. The 32-concurrent-agent limit and three-level hierarchy remain in force. No finite $(q,N)$ enumeration or numerical exterior rank certificate is used; unchanged completed checks are not rerun. The goal is active and remains to decide the exact universal RC proposition.
