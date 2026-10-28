@@ -2,9 +2,9 @@
 
 Updated 2026-10-28. **The exact generic all-$q$, all-$N$ RC proposition is neither proved nor refuted.** No new complete RC parameter range is claimed. The first uniform missing group remains $H_C^{q+1}$ at $N=3q+3$. New arguments have saved derivations and remain pending independent mathematical review.
 
-The strongest current results are actual odd two-form matrix injection for every odd $q\ge7$, global-section vanishing for pencils with at most $2s+1$ linear generators in the response problem, and reduction of every possible first RC failure to an active quadratic obstruction in three adjacent generator degrees. Higher compounds, larger moving pencil kernels, and active quadratic vanishing remain open.
+The strongest current results are actual odd two-form matrix injection for every odd $q\ge7$, global-section vanishing for pencils with at most $2s+2$ linear generators in the response problem, and reduction of every possible first RC failure to an active quadratic obstruction in three adjacent generator degrees. Higher compounds, larger moving pencil kernels, and active quadratic vanishing remain open.
 
-The [specified proposition](../input/39-syk-r-charge-concentration.md), [provenance](../input/README.md), and [entry](../ENTRY.md) retain their original scope. The synthesis at commit 34c0376 is preserved verbatim in [RESULT-7.md](RESULT-7.md), with preceding snapshots in [RESULT-6.md](RESULT-6.md), [RESULT-5.md](RESULT-5.md), [RESULT-4.md](RESULT-4.md), [RESULT-3.md](RESULT-3.md), and [RESULT-2.md](RESULT-2.md). Those records retain the earlier rank bounds, contraction results, and corrections. The present report emphasizes the strongest current results and the full remaining obligations.
+The [specified proposition](../input/39-syk-r-charge-concentration.md), [provenance](../input/README.md), and [entry](../ENTRY.md) retain their original scope. The synthesis at commit f8e66d5 is preserved verbatim in [RESULT-8.md](RESULT-8.md), with preceding snapshots in [RESULT-7.md](RESULT-7.md), [RESULT-6.md](RESULT-6.md), [RESULT-5.md](RESULT-5.md), [RESULT-4.md](RESULT-4.md), [RESULT-3.md](RESULT-3.md), and [RESULT-2.md](RESULT-2.md). Those records retain the earlier rank bounds, contraction results, and corrections. The present report emphasizes the strongest current results and the full remaining obligations.
 
 ## Actual central multiplication
 
@@ -43,6 +43,8 @@ $$
 This also holds for the actual universal polynomial maps, with arbitrary dependence on every $\eta$ and matrix-entry coefficient. The proof constructs one three-direction spin witness, proves the all-channel body Tor gap and the exact boundary-preimage identity, and removes the remaining ambient Pfaffian kernel by generic $\eta$ multiplication. Rank openness and source torsionfreeness then give the independent-entry and polynomial statements. The lower-range extension uses the actual low socle theorem.
 
 The first compound is therefore controlled, including its incoming boundaries. The $q=5$ matrix, higher compounds $\Lambda^k\boldsymbol\beta$ for $k\ge2$, the full corrected normal differential, and the endpoint $(q-1)$-form action in dimension $3q+2$ remain separate open targets. Iterating the displayed map leaves its controlled physical-degree range and does not prove those higher compounds injective.
+
+The [all-dimension matrix bridge](../work/all-dimension-spin-bridge.md) retains the exact primitive obstruction sequence when the body dimension grows to $2p+1$. Its raw kernel depends on parity, later even dimensions have an additional mixed $\eta$-repair channel, and incoming primitive boundaries eventually make the old unquotiented strong condition false. The [module interface](../work/odd-matrix-module-interface.md) gives conditional coefficient-degree and prolongation constraints using RC in smaller dimensions. Neither result transfers the central matrix theorem to all first-failure dimensions.
 
 ## Generic generator and actual induction
 
@@ -85,6 +87,8 @@ $$
 The defect detector is the image of the **active** socle $\Lambda^{q-1}V\,H_C^p$ in this quotient. Under the stated three-degree hypotheses, its vanishing is equivalent to $H_C^p=0$. At the first wall this recovers $p=q+1$ and socle degree $2q$; every later compatibility condition of that lift is already automatic. The entire socle need not vanish under RC. The [actual product limitation](../work/third-generator-product.md) shows why Jacobian annihilation, literal product factorization, and boundary status cannot replace the simultaneous $C$-cycle equations on both factors.
 
 The [all-dimension product-support theorem](../work/all-dimension-product-support-gap.md) now excludes every unequal-degree complementary actual cycle product supported inside a subspace of dimension $N-q+1$, for odd $q\ge5$ and even $N\ge3q+3$. Consequently every nonzero active $(p,p+2)$ product at a possible first failure has joint support at least $N-q+2$. The proof uses both cycle equations and the actual transverse coefficient family. Larger joint supports remain open. The [secondary-image complement](../work/secondary-latehead-complement.md) retains the exact remaining span condition; the support theorem does not establish it.
+
+The [all-tail trace formula](../work/product-support-excess-trace.md) and [excess-one calculation](../work/product-support-excess-one.md) retain the corrections from larger supports. A decomposable active product forces a fixed nonzero trace class from those tails; discarding them would erase the actual obstruction. The [secondary complement certificate](../work/secondary-jacobian-exactness.md) excludes coefficient-independent derivation representatives but retains a possible coefficient-dependent one. No full support-excess elimination or secondary-image span theorem follows.
 
 The [common-variable extension](../work/mixed-induction.md)
 
@@ -135,6 +139,18 @@ $$
 the ordinary scalar Pfaffian kernel contributes nothing there. The new matrix theorem proves this Tor kernel vanishes for $k=1$ and odd $q\ge7$. Higher compounds and the remaining corrected differential are unresolved. The [Darboux-family obstruction](../work/pfaffian-boolean-obstruction.md) proves that simultaneous Darboux entries fail first-wall exactness for every odd $q\ge13$, even with all higher Pfaffians and arbitrary $\eta$. The [two-direction obstruction](../work/pfaffian-pencil-obstruction.md) independently excludes every matrix whose entries span at most two two-forms, for every odd $q\ge7$ and arbitrary $\eta$. The three-direction witness proves the first matrix theorem only; it has not been promoted to full first-wall exactness.
 
 The [matched-spin resonance theorem](../work/pfaffian-spin-resonance.md) now proves that the isotropic spin/body identification fails full first-wall exactness for **every** $\eta$ along an explicit infinite Pell sequence, beginning in the stated range $q\ge169$. The proof retains all Pfaffian normals and excludes every incoming boundary. It concerns this fixed identification, not generic coefficients or every three-direction family. The [anisotropic repair](../work/spin-compound-anisotropy.md) makes that entire resonant channel invertible for every $q\ge7$ on a generic axial parameter open. The [second-compound cokernel](../work/spin-compound-cokernel.md) and [higher-factor complex](../work/spin-compound-factor.md) retain the other channels; their complete repair is still open.
+
+For odd $q\ge9$, the [second-compound primitive theorem](../work/pfaffian-second-primitive.md) proves, uniformly for matrices with entries in the fixed quaternionic body span, that
+
+$$
+(\Lambda^2\Omega)\alpha=\eta\gamma,
+\qquad\gamma\in\Lambda^2U^*\otimes\Lambda^3W
+\quad\Longrightarrow\quad\gamma=0
+$$
+
+for generic full $\eta$. Thus its remaining cohomological kernel is exactly the raw compound kernel intersected with the $\eta$ cycles. The [kernel-incidence theorem](../work/pfaffian-eta-kernel-incidence.md) would remove that raw kernel if its complete dimension were at most $\binom{q+4}{4}$. The [relative-module calculation](../work/spin-compound-relative-module.md) proves that noncanonical raw classes persist under every nonconformal relative identification; their existence alone does not imply surviving cohomology. The required complete upper bound remains unproved.
+
+For the fully independent entry family, the [critical coefficient exclusion](../work/pfaffian-critical-coefficient-exclusion.md) separately rules out every universal second-compound kernel section of two-form coefficient degree $m\le(q-1)/2$, for odd $q\ge7$, with arbitrary $\eta$ coefficient dependence. It retains the actual multiplication and incoming primitives. Higher coefficient degrees remain open; no generation theorem reducing them to this range is asserted.
 
 For the actual universal cohomology, the [highest-vector division theorem](../work/matching-ray-threshold.md) gives exact stabilization along matching row-insertion rays. The [deficit theorem](../work/universal-deficit-threshold.md) now proves the stronger simultaneous first-wall restrictions
 
@@ -216,6 +232,15 @@ The [Grassmannian operator](../work/gaudin-grassmannian-operator.md) realizes th
 
 The [full current straightening](../work/gaudin-current-straightening.md) retains the finite relations and every primitive correction. Its top-block calculation recovers the inherited endpoint detection; it is not an additional rank sector. The [hook coefficient formula](../work/gaudin-hook-coefficient.md) organizes a parameter deformation, while the [hook boundary theorem](../work/gaudin-hook-boundary.md) proves its proposed complete-function seed at $\tau=1$ singular for every $p\ge2$. This excludes that seed without deciding the actual $\tau=p+1$ multiplier.
 
+The [signed alternant pairing](../work/gaudin-alternant-pairing.md) now proves full constant-block isomorphisms
+
+$$
+K_{\,2p(p-1)-d}\text{ is invertible}
+\qquad(0\le d\le p-1).
+$$
+
+This transfers the inherited rectangle detection to an entire growing band of blocks; overlapping source counts are not added. The [finite screening projection](../work/gaudin-screening-projection.md) and [corrected affine interface](../work/gaudin-affine-transversality.md) retain the remaining operator. The next block, $d=p$, still requires the explicit admissibility scalar $\gamma_{p-1}=(T_{p-1}^{-1}e_p)[1]$ to be nonzero. Beyond that boundary, the bounded rectangle no longer spans the full test space.
+
 ## Actual rectangle and response intersection
 
 The [bounded descent theorem](../work/descent-intersection.md) identifies full symmetric descent with one first collision jet in the actual box. The [complete remainder](../work/remainder-koszul.md) has an exact lower-parameter Wronskian form, with the extra generator and coefficient dependence retained. The [corrected row homotopy](../work/corrected-dunkl-homotopy.md), [paired normal operator](../work/paired-normal-operator.md), and [square-equation comparison](../work/square-equation-intersection.md) give full-source formulations, not an intersection-vanishing theorem.
@@ -225,6 +250,8 @@ The [binary-power interface](../work/binary-form-theorem-bridge.md) preserves th
 The [Cauchy complete-intersection theorem](../work/rectangle-koszul-descent.md) proves an actual squarefree pairing and critical-degree vanishing. The [comparison calculation](../work/rectangle-ci-comparison.md) shows that its direct quotient kills the entire critical source. For $n\ge6$, ordinary cone exactness under every degree-$n$ multiplier is automatic for every cycle. Recovery therefore still requires off-cone corrections and placement of their primitive coefficients in the actual restricted square-power image; ordinary exactness supplies neither.
 
 The [derived conductor map](../work/rectangle-derived-conductor.md) now retains those restrictions through the actual normalization-defect Tor sequence, including every primitive ambiguity. The [normalization image theorem](../work/rectangle-image-conductor.md) identifies its top defect by an exact first-jet condition, and the [complete jet complex](../work/normalization-jet-complex.md) realizes every relevant defect degree and its actual multiplication. Faithfulness on the full descended all-multiplier source remains unproved.
+
+The [special-source interface](../work/descended-conductor-faithfulness.md) places the actual descended source in the quadratic symmetric-algebra saturation problem while retaining one correlated primitive for all multipliers. The [residue pairing](../work/descended-residue-pairing.md) excludes coherent resultants from its common radical, but not every source. On the ordinary Koszul side, the [bilinear complete intersection](../work/koszul-bilinear-ci.md) and [relative duality bound](../work/koszul-ci-degree-bound.md) isolate the higher-Ext obstruction. The additional Koszul relations remain essential, and the critical saturation equality is still open.
 
 For the separate first-wall response problem, the previously open actual-base intersection is now proved to vanish:
 
@@ -237,20 +264,24 @@ This is the full coefficient-linear universal-response statement, with arbitrary
 
 Two complete derivations are saved. The [Grassmannian normal-gap proof](../work/grassmannian-normal-gap.md) proves the full projected rank gap for every nondecomposable remaining source, including the smallest allowed even degree, and closes actual two-carrier injection. It uses constant projected rank on the full decomposable Grassmannian and retains every normal class and actual quotient. The [principal-order proof](../work/principal-order-descent.md) instead removes every remaining operator order, two orders at a time, through small response carriers and an exact Lefschetz exclusion. These are separate derivations, not an independent review.
 
-The [strengthened global theorem](../work/global-section-next-threshold.md), building on the [Cartan codimension theorem](../work/global-section-cartan-codimension.md), gives the following bound. With response degree $p=2s\ge4$ and $h=\dim K_1$, generic actual coefficients satisfy
+The [combined rank-stratum theorem](../work/global-section-rank-stratum-bound.md), building on the [Cartan codimension theorem](../work/global-section-cartan-codimension.md), gives the following bound. With response degree $p=2s\ge4$ and $h=\dim K_1$, generic actual coefficients satisfy
 
 $$
 \boxed{
 \dim H^0(\mathbb P(U),\mathcal K(1))
-\le\max\{0,h-2s-1\}.
+\le\max\{0,h-2s-2\}.
 }
 $$
 
-In particular, global sections vanish whenever $h\le2s+1$. The initial argument closes the entire fixed invisible transport branch using [product factorization](../work/cartan-product-factorization.md), [critical product-derivation classification](../work/critical-product-derivation.md), and the actual derivation exclusion. It proves codimension at least $2s$ for the omitted tuples killing each nonzero fixed quadratic Cartan potential. The conormal argument uses the exact common-vector multiplication twice; projective incidence retains every source simultaneously and the lower-degree correction terms.
+In particular, global sections vanish whenever $h\le2s+2$. The initial argument closes the entire fixed invisible transport branch using [product factorization](../work/cartan-product-factorization.md), [critical product-derivation classification](../work/critical-product-derivation.md), and the actual derivation exclusion. It proves codimension at least $2s$ for the omitted tuples killing each nonzero fixed quadratic Cartan potential. The conormal argument uses the exact common-vector multiplication twice; projective incidence retains every source simultaneously and the lower-degree correction terms.
 
 The [boundary classification](../work/global-section-boundary-response.md) reduces saturation of the earlier bound to a full $(p+1)$-dimensional beta response, with first obstruction a full odd skew matrix up to constant translation. The [actual Cartan response](../work/global-section-boundary-cartan.md) and [carrier gauge](../work/global-section-carrier-gauge.md) turn this moving-kernel possibility into an injective linear family of conformal symplectic derivations with one common rank-one defect. The [derivation-family theorem](../work/global-section-rank-one-derivation.md) excludes that entire family on one actual coefficient open, including nilpotent and resonant cases.
 
-The strengthened theorem applies this exclusion to a fixed $(p+1)$-dimensional source slice only after proving that saturation forces the full first-obstruction rank to be $p$ and every first-compatible vector to be global. It does not assume that an arbitrary source slice is closed under coefficient differentiation. This removes one further dimension uniformly. The first unresolved size is now $h=2s+2$. The conditional bound $\max\{0,h-r-2s\}$ remains available when the full first-obstruction rank $r<2s$.
+The preceding [threshold theorem](../work/global-section-next-threshold.md) applies this exclusion to a fixed $(p+1)$-dimensional source slice only after proving that saturation forces the full first-obstruction rank to be $p$ and every first-compatible vector to be global. It does not assume that an arbitrary source slice is closed under coefficient differentiation.
+
+The [fixed-space Cartan theorem](../work/cartan-fixed-subspace-incidence.md) further proves generic evaluated rank at least $\min\{\dim Z,p+1\}$ on every fixed invisible source space $Z$. It uses the exact sharp-conormal classification and simultaneous projective incidence with three actual coefficient hyperplanes. This gives the improved conditional global bound $\max\{0,h-r-p-1\}$ when $r<p$. Individual codimension-$p$ zero fibers are not all excluded; the theorem excludes their domination over the omitted coefficients by a large source family.
+
+The [rank-$p$ closure](../work/global-section-rank-p-closure.md) and [next-shadow exclusion](../work/global-section-next-shadow.md) then treat the two remaining first ranks on a fixed $(p+2)$-dimensional source. They retain the two-dimensional first kernel in the former case and the dense mixed and nonlinear hypersurface alternatives in the latter. Saturation of the preceding global bound forces exactly one of these two cases; a fixed source slice with one-dimensional global intersection contradicts the corresponding exclusion. Both slice arguments retain the actual coefficients without assuming raw derivative closure or binary-basis covariance. This proves the displayed uniform bound. The first unresolved size is now $h=2s+3$.
 
 The [principal-cycle bridge](../work/global-product-principal-lift-bridge.md) separately identifies the missing source cycle equation that prevents a direct application of the product-support theorem. The boundary exclusion above uses the actual carrier and derivation argument instead. The [two-level closure](../work/global-section-two-level-closure.md) retains a possible geometric description of the same boundary, but an Euler-bundle classification is not required for its exclusion.
 
@@ -271,4 +302,4 @@ The [primary-literature comparison](../work/odd-principal-literature.md) gives t
 
 The decisive obligations remain the larger compatible pencil kernel, actual endpoint or higher-compound injection, full auxiliary determinant/rectangle closure, active quadratic Koszul vanishing, or a genuine generic cohomology counterexample. The universal coefficient-linear response obstruction, the fixed invisible Cartan branch, and the first-compound matrix for odd $q\ge7$ have been closed in their stated settings. No claim from a special coefficient family, moving-kernel truncation, common-kernel test, or unsaved observation is promoted to RC.
 
-The [current continuation record](../work/continuation-10.md) records the organization and full remaining targets; the preceding [bounded snapshot](../work/continuation-9.md) was synchronized in 34c0376. Owner resumed the goal after the completed [quota handoff](../work/quota-handoff.md). Lacia reread the entry in full and checked the current worktree and authoritative agent status before new delegation. The 32-concurrent-agent limit and three-level hierarchy remain in force. No finite $(q,N)$ enumeration or numerical exterior rank certificate is used; unchanged completed checks are not rerun. The goal is active and remains to decide the exact universal RC proposition.
+The [current continuation record](../work/continuation-11.md) records the organization and full remaining targets; the preceding [bounded snapshot](../work/continuation-10.md) was synchronized in f8e66d5. Owner resumed the goal after the completed [quota handoff](../work/quota-handoff.md). Lacia reread the entry in full and checked the current worktree and authoritative agent status before new delegation. The 32-concurrent-agent limit and three-level hierarchy remain in force. No finite $(q,N)$ enumeration or numerical exterior rank certificate is used; unchanged completed checks are not rerun. The goal is active and remains to decide the exact universal RC proposition.
