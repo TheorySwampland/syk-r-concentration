@@ -198,3 +198,28 @@ The unresolved point is to control the ranks in (11) after quotienting by the co
 The forced degree-five kernel theorem does not itself supply (13), since it constrains higher polynomial degrees. It explains why a global extension test is a distinct route: short relations can be unavoidable after restriction, while their compatibility with independent omitted coefficients can still fail.
 
 No finite exterior instance, numerical rank certificate, or independent audit of the inherited theorem is used here. The new proved content is the transported formula (8), the necessary global-extension condition (9), and the sufficient actual-coefficient incidence criterion (13). The ranks needed to conclude levelness remain open.
+
+## Correction from maximal coefficient rank
+
+The subsequent [constant-rank and constrained-jet theorem](transverse-separation.md) changes the generic interpretation of the proposed test. On the maximal-rank open of the actual linear family $M_{(g_0,g_e,g_f)}$, every actual coefficient direction $\Delta$ satisfies
+
+$$
+\Delta(\ker M)\subseteq\operatorname{im}M.
+$$
+
+Both the free omitted-coefficient term $E_k$ and the retained term $B_k$ are such coefficient derivatives. Consequently **$E_k=B_k=\mathcal N(k)=0$ for every actual kernel vector on that open**. If the generic line kernel is nonzero, its whole projectivization is the compatible rank-zero stratum of (13); if it is zero, the stratum is empty. The formulas and necessary implication above remain correct, but the interpretation that this unrestricted normal could eliminate global extensions while retaining a nonzero generic line kernel is withdrawn.
+
+The vanishing identity can still be used as an algebraic restriction toward proving that the line kernel itself vanishes. It does not assert that a nonzero generic kernel exists.
+
+A genuine global extension test must retain the derivatives of one global source section. The new note proves their exact correlated form and replaces the independent correction quotient by that smaller image. For the omitted coefficients, the resulting map is
+
+$$
+\tau\longmapsto
+\left(v\longmapsto
+\left[\left(v\sum_g\tau_g u_{g,0},
+v\sum_g\tau_g u_{g,1}\right)\right]\right)
+\in\operatorname{Hom}\!\left(W,
+(\bar T\oplus\bar T)/\operatorname{im}(A,B)\right).
+$$
+
+It requires the same source preimage in both entries. Its actual rank and compatible rank-zero stratum remain unresolved. The source section is determined by its value and its first two transverse jets, as proved in the new note; arbitrary independently chosen normal corrections need not have those compatibility properties.
