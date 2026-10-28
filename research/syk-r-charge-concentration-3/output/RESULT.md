@@ -29,6 +29,8 @@ The [complete second-normal reduction](../work/collision-kernel-closure.md) reta
 
 The [termination analysis](../work/normal-recursion-termination.md) derives the exact determinant valuation at the current augmented base. It proves that the complete corrected recursion cannot eliminate every source through order $r$ for $r\ge11$; any successful detection depth is asymptotically at least $5r/4$. A finite actual state-space criterion retains all corrections, but its stable subspace remains unclassified. This rules out a low-order termination argument while preserving the completed rank gains.
 
+The [coupled-family repair](../work/coupled-moment-third-repair.md) proves that the entire new exponential graph family survives the third normal. Its subsequent intrinsic moment hierarchy has dimensions $2^{r-1}-1\to r-1\to1\to0$; these are compatibility targets, not additional normal-rank gains. The [Gaudin closure criterion](../work/gaudin-normal-closure.md) retains the actual commutator and the graph defect that must be absorbed before eventual-kernel invariance can be used.
+
 ## Shared moment hierarchy
 
 Put $F_a(w)=\sum_iw_i^a f_i$ on the Boolean algebra, and let $K_j^{(r)}(w)$ be the degree-$j$ common kernel of $F_0,\ldots,F_{r-1}$. The [higher-moment theorem](../work/higher-moment-direction.md) proves
@@ -97,6 +99,8 @@ $$
 
 The same note proves that a generic actual base removes every decomposable primitive dual test used in the preceding argument, so the theorem does not automatically pass to this intersection. The [derivation exclusion](../work/derivation-transport-exclusion.md), [universal coefficient analysis](../work/universal-coefficient-syzygy.md), and [constant-contraction exclusion](../work/contraction-syzygy-exclusion.md) nevertheless exclude specified operator families through the actual quotient; the last covers all constant-contraction coefficients for $s\ge6$. Arbitrary base-dependent maps and the full second obstruction remain open.
 
+The [coupled response analysis](../work/response-compression.md) strengthens the necessary rank bound and gives exact tests using $J\cap\operatorname{Ann}(\theta)$. [Polynomial response lifts](../work/base-response-lift.md) have no nonzero solution of base degree zero or one. Neither constraint bounds the degree or excludes the large-rank maps still allowed. The full actual two-carrier quotient criterion remains unproved.
+
 ## Gaudin algebra and full-width source
 
 The [Gaudin row theorem](../work/gaudin-row-closure.md) presents the entire reduced generic Bethe coordinate algebra by explicit relations and identifies its associated graded with
@@ -109,9 +113,17 @@ The actual first rows generate that algebra, and the adjoint multiplier injects 
 
 The [terminal moment theorem](../work/terminal-moment-line.md) proves, for every distinct configuration of $N=3p-1$ sites, that $K_p^{(p)}=\mathbb C R_p$, $F_pR_p=R_{p-1}\ne0$, and $K_p^{(p+1)}=0$. Its proof uses the stated rational-normal-curve normal bundle and an explicit Hankel secant equation. The actual multiplier detects this entire terminal line. Injection on the intermediate flag quotients still requires their corrected target maps.
 
+The [high-moment classification](../work/high-moment-rectangle.md) extends the source equality to every $\lceil p/2\rceil+1\le r\le p$: the full $K_p^{(r)}$ is the rational-Vandermonde rectangle of width $p-r$, of dimension $\binom{2p-r}{p}$. Normal-jet forcing and the stated Hankel determinantal theorem identify the entire kernel for every distinct site configuration. Combining this new equality with the inherited width-two injection proves that $M_h$ injects all of $K_p^{(p-2)}$ for $p\ge6$, of dimension $\binom{p+2}{2}$.
+
+The [width-three theorem](../work/rectangle-cubic-injection.md) further injects the complete separate-degree-three source for $p\ge7$, using a full binary-cubic highest basis and a uniform two-cluster triangle. Its actual evaluation transfer injects all of $K_p^{(p-3)}$ for $p\ge8$, of dimension $\binom{p+3}{3}$. These are nested source spaces; their ranks are not added. The [cluster limitation](../work/rectangle-cluster-boundary.md) shows why the same restricted tests cannot establish arbitrary width: squared secant ideals can be invisible to every such slice while their actual image is nonzero. Wider rectangles and the lower moment layers remain open.
+
 The [full-width Cartan continuation](../work/rectangle-descent.md) injects matching-power and centered-power factors multiplied by lower-width invariant spaces, with exact multiplicities and conservative overlap accounting. These are actual full-width source families. A global double-point-jet syzygy presentation and exact residue equation retain the entire remaining source.
 
 The [descent theorem](../work/descent-intersection.md) now proves that the single first collision-jet condition $F(x)\mid\mathscr VP$ forces full symmetric descent inside the actual bounded parabolic source. Its proof identifies the differential with the dual Wronskian Koszul differential and applies the cited zero-resonance vanishing theorem. Thus arbitrary rectangle injectivity is exactly injectivity of $P\mapsto\operatorname{rem}_{F(x)}\mathscr VP$ on the complete bounded row-syzygy module. The [Cartan formulation](../work/cartan-intersection.md) gives equivalent deletion and Rodrigues-adjoint systems and excludes a common positive Hermitian metric for the deletion projections. The unrestricted remainder-map kernel remains open.
+
+The [complete remainder calculation](../work/remainder-koszul.md) gives an exact cubic gauge that expresses the linear part through lower-parameter generators and weighted Wronskians. It retains the extra generator and the transformed coefficients' distinguished-root dependence; omitting either would create a false induction. The [Dunkl interface](../work/rectangle-theorem-bridge.md) and [binary-power interface](../work/binary-form-theorem-bridge.md) supply exact corrected identities and a minimal determinantal-equation reformulation. Their explicit width and projective-boundary obstructions prevent applying the external maximal-rank theorem directly. No full intersection has been eliminated.
+
+The [paired-normal identity](../work/paired-normal-operator.md) retains the complete corrections to the repeated-alphabet differential, and the [square-equation comparison](../work/square-equation-intersection.md) specifies the remaining conormal condition. A [uniform square-root equation](../work/rectangle-power-kernel-obstruction.md) proves that the extended rectangle kernel cannot simply be identified with the power-map kernel. The corrected intersection remains the required theorem.
 
 ## Uniform propagation and universal complex
 
@@ -125,7 +137,13 @@ has an exact first cohomology transfer: every higher perturbation term repeats $
 
 The [stable seed theorem](../work/cohomological-column.md) proves that every successful extension preserves generation in the bottom two degrees, including the singular $B$ branch. The volume-form seed has this property. This removes the separate generation obligation from the induction. The same proof gives actual coefficient-action rank bounds and a sufficient stratified incidence criterion for one $D$ to inject the entire radical $R_B$.
 
+The [lowest-degree factor theorem](../work/radical-action-stratum.md) identifies every linear-annihilator space with the corresponding quotient cohomology, assuming only the lower gap. It bounds a nonzero bottom class's linear annihilator by its degree. Under two-degree generation this raises the actual $D$-action floor outside the common $B$ radical to $q$, improving the sufficient repair criterion to $\dim R_B\le q$ and $\dim P_0\le1$. It does not establish those inequalities universally or exclude all large-radical strata.
+
+The [generation-width inequality](../work/generation-width-bound.md) gives a more direct structural target. For generic cohomology with bottom degree $p$ and largest minimal-generator degree $p+g$, inherited annihilation by $E^{\ge q}$ and top duality imply $N-2p\le q-1+g$. Thus generic generation in the bottom two degrees alone would prove RC. At the first wall, a hypothetical bottom class in degree $q+1$ requires a minimal generator in degree at least $q+3$. Universal two-degree generation remains unproved.
+
 The [Frobenius-radical theorem](../work/frobenius-radical.md) identifies the generic $B$ radical with the next odd-dimensional endpoint cohomology. Thus universal corank one would be a stronger endpoint-selector assertion; the published cubic endpoint exception already rules it out. At maximal actual $B$ rank, $R_BR_B=0$ literally, and symplectic-power $B$ reduces its radical to the actual quadratic form $CB^{-1}C$ on $E/(C,B)$. None yet proves the required single-$D$ repair, which is now the remaining induction obligation.
+
+The [product-shadow constraint](../work/radical-shadow-stratum.md) gives a necessary condition for this architecture: the common $B$ radical must fit inside the dual of $J/VA$ under one $D$. Its failure would obstruct the common-variable construction, without refuting full-space RC. [Adding several repair variables with the same common factor](../work/common-variable-width-limit.md) cannot bypass single-map injection: it forces a nonzero class below the new even-dimensional RC window.
 
 The [broader mixed transfer](../work/dual-koszul-transfer.md) has actual arbitrarily long correction chains. The [Veronese anchor transfer](../work/veronese-anchor-transfer.md) likewise has generically nonnilpotent perturbation transport. Fixed-order truncation is therefore invalid for those broader families; the special common-variable argument has its own exact reason to terminate.
 
@@ -150,12 +168,31 @@ The [Capelli theorem](../work/universal-capelli-threshold.md) supplies a complem
 
 The same mapping cone reduces every remaining deficit exactly to injectivity of the universal even $(q-1)$-form on the lower-dimensional endpoint universal module, retaining polynomial dependence on the even coefficients. Collective faithfulness and ambient symplectic injection do not supply this induced injection. The [universal continuation](../work/universal-threshold.md) states this full remaining obligation; no representation channel is discarded by the reduction.
 
+The [normalized-slice theorem](../work/universal-normal-slice.md) strengthens the first-wall row bound to $\ell(\lambda)\le m-3$ for all odd $q\ge3$. Cancelling a decomposable volume pivot gives an exact quadratic transferred differential. Its pure-W part admits division through coefficient degree three, so whole insertion rays of determinant depth at most three vanish. For $q\ge5$ the pure-W base has genuine central cohomology; the remaining normal terms must act on it. No extension of the pure-W exactness to all degrees is assumed.
+
+The [central even-injection theorem](../work/central-even-injection.md) now proves an actual single-multiplier result on that base. For every odd $q\ge5$, $\dim W=2q+3$, and fixed maximal-rank two-form $\beta$, generic full $\eta\in\Lambda^qW$ satisfies
+
+$$
+\beta:H_\eta^b(W)\hookrightarrow H_\eta^{b+2}(W)
+\qquad(0\le b\le q).
+$$
+
+A primitive-quotient incidence proof controls every possible incoming boundary preimage. Torsionfreeness then proves injection for the universal two-form with arbitrary polynomial dependence on both coefficient families. This goes beyond joint detection of fixed vectors. The remaining odd-dimensional matrix of coupled normal coefficients is still not proved injective, and this theorem is not the endpoint $(q-1)$-form action in dimension $3q+2$.
+
+The [multiple-pivot limitation](../work/universal-multi-pivot.md) proves that coefficient multiplication cannot reduce the tail threshold. It constructs positive-rank modules, including a free discriminant model, satisfying every fixed cutoff and all coordinate-pivot division conditions. Thus stronger finite exclusions and pivot compatibility alone cannot close the proof. The actual outgoing differential and saturation by every nonzero polynomial remain essential distinctions.
+
+The [discriminant-gradient calculation](../work/universal-discriminant-homotopy.md) supplies a canonical incoming splitting away from the discriminant and retains the complete higher-contraction anticommutator. Its one-body scalar and quotient trace do not establish invertibility; the higher terms remain part of the actual cycle equation.
+
 ## Obstruction boundary
 
 The [generic obstruction analysis](../work/generic-obstruction.md) and [duality construction](../work/generic-parity-obstruction.md) prove that grading, square-zero, top-wedge duality, and their induced parity constraints jointly admit an abstract RC complex for every admissible $(N,q)$. Scalar stabilizers add no obstruction, and a nonzero-index determinant belongs to a cohomology determinant line unless an additional trivialization is supplied. Any disproof must use further structure of the common exterior multiplier; no such generic counterexample has been obtained.
+
+The [actual hyperplane-module theorem](../work/exterior-bgg-support.md) retains the distinguished exterior action in the mapping-cone decomposition, identifies every graded even-multiplier Jordan string and its perturbation page, and proves equality of the rank varieties of $H_C$, $(C)$, and $E/(C)$. Set-theoretic support therefore adds no degree-location constraint. The derived BGG cone and the actual graded even action retain the unresolved information; their conditional nilpotence consequences are not promoted to new generic obstructions.
+
+The [endpoint BGG theorem](../work/exterior-bgg-endpoint.md) sharpens this boundary: in the stated generic bands the full stable BGG morphism faithfully retains the actual action, while every positive even action vanishes after all twisted physical pushforwards. Those cohomology tables cannot certify endpoint injection. The [actual endpoint tensor](../work/endpoint-even-determinantal.md) gives the surviving incidence problem and excludes a proposed three-volume seed for every even repair coefficient. This is a special-family limitation, not a generic counterexample.
 
 ## Continuation boundary
 
 The next decisive obligations are full coupled collision-kernel elimination, actual injectivity of the global second obstruction, finite-degree Gaudin row closure, unrestricted Cartan descent, and the common-variable propagation column. The higher-moment and contraction theorems constrain those problems but do not replace them.
 
-The root entry was reread in full during this continuation. The team retained Owner's three-level hierarchy and 32-concurrent-agent limit. Completed proof texts were preserved through model-capacity interruptions; no unsaved claim is used as a theorem. The [current continuation record](../work/continuation-4.md) records organization and live work. No finite $(q,N)$ enumeration or numerical exterior rank certificate was used. The universal RC goal remains active.
+The root entry was reread in full during this continuation. The team retained Owner's three-level hierarchy and 32-concurrent-agent limit. Completed proof texts were preserved through model-capacity interruptions; no unsaved claim is used as a theorem. The [current continuation record](../work/continuation-5.md) records organization and live work. No finite $(q,N)$ enumeration or numerical exterior rank certificate was used. The universal RC goal remains active.
