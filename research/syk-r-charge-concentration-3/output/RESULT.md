@@ -2,7 +2,9 @@
 
 Updated 2026-10-28. **The exact generic all-$q$, all-$N$ RC proposition is neither proved nor refuted.** No new complete RC parameter range is claimed. The first uniform missing group remains $H_C^{q+1}$ at $N=3q+3$. New arguments have saved derivations and remain pending independent mathematical review.
 
-The [specified proposition](../input/39-syk-r-charge-concentration.md), [provenance](../input/README.md), and [entry](../ENTRY.md) retain their original scope. The synthesis at commit f420eb1 is preserved verbatim in [RESULT-3.md](RESULT-3.md); the earlier detailed proof-status map is in [RESULT-2.md](RESULT-2.md). Those records retain the earlier rank bounds, contraction results, and corrections. The present report emphasizes the strongest current results and the full remaining obligations.
+The strongest new result is full coefficient-linear universal-response vanishing after the actual base quotient. Two complete derivations are saved. Its application excludes global sections when the generic pencil has at most one linear generator; the higher-dimensional pencil branch remains open.
+
+The [specified proposition](../input/39-syk-r-charge-concentration.md), [provenance](../input/README.md), and [entry](../ENTRY.md) retain their original scope. The synthesis at commit 28623f0 is preserved verbatim in [RESULT-4.md](RESULT-4.md), the preceding synthesis in [RESULT-3.md](RESULT-3.md), and the earlier detailed proof-status map in [RESULT-2.md](RESULT-2.md). Those records retain the earlier rank bounds, contraction results, and corrections. The present report emphasizes the strongest current results and the full remaining obligations.
 
 ## Actual even multiplication
 
@@ -52,6 +54,16 @@ The [exact generator-gap law](../work/generic-generator-gap.md) supplies the com
 
 A first-wall defect in degree $q+1$ has generator gap exactly two and requires a generator in degree $q+3$. That last degree is also permitted when the actual bottom is $q+2$, so its mere occurrence is not a counterexample. The [resolution](../work/generic-generator-resolution.md) and [full-derived formulation](../work/generic-generator-bgg.md) retain the actual principal coefficient and the remaining product block.
 
+The [complete critical Koszul lift](../work/third-generator-koszul.md) now identifies the entire degree-$2q$ socle with the explicit quotient
+
+$$
+\frac{\ker[\ell:S_2\otimes H_C^{q+2}\to S_3\otimes H_C^{q+3}]}
+{\ell(S_1\otimes H_C^{q+1})},
+\qquad S=\mathbb C[t_1,\ldots,t_N],\quad\ell=\sum_i t_i e_i.
+$$
+
+Every later compatibility condition of this lift is automatic. The defect detector is the image of the **active** socle $\Lambda^{q-1}V\,H_C^{q+1}$ in this quotient, whose vanishing is equivalent to first-wall vanishing. The entire socle need not vanish under RC. The [actual product limitation](../work/third-generator-product.md) shows why Jacobian annihilation, literal product factorization, and boundary status cannot replace the simultaneous $C$-cycle equations on both factors.
+
 The [common-variable extension](../work/mixed-induction.md)
 
 $$
@@ -80,6 +92,8 @@ This yields a growing generic linear-action floor. It does not control every mov
 
 The [Frobenius radical](../work/frobenius-radical.md) equals an allowed odd endpoint generically. A blanket corank-one bound would be a stronger, already false endpoint-selector assertion. [Product-shadow](../work/radical-shadow-stratum.md) and [compression](../work/radical-compression-refinement.md) constraints retain the whole actual residual. Their fixed-product and fixed-functional cases have different conclusions. Adding many repair variables with [one common factor](../work/common-variable-width-limit.md) creates a forced low-degree class and cannot replace single-map injection.
 
+The [full exterior-power repair theorem](../work/exterior-power-primitive-repair.md) treats an entire structured product family with one shared $D$. The [persistent-radical theorem](../work/persistent-radical-compression.md) replaces a moving common-annihilator radical by a fixed envelope and identifies the exact restricted-$D$ defect. [Primitive integrability](../work/primitive-integrability.md) and [proper-product shadows](../work/product-proper-shadow.md) retain the actual coefficient dependence. Neither the structured-family result nor the envelope theorem establishes the required unrestricted endpoint bound or column injection.
+
 ## Full normal family and representation range
 
 The [normalized slice](../work/universal-normal-slice.md) cancels a decomposable volume pivot by an exact quadratic transfer. The remaining differential includes all source U degrees, all linear normal terms, and their quadratic return. Its pure-W central cohomology is nonzero; it cannot be discarded by a blanket exactness assumption.
@@ -87,6 +101,14 @@ The [normalized slice](../work/universal-normal-slice.md) cancels a decomposable
 The [odd-normal base](../work/odd-normal-base.md) gives the complete actual base residual and the target quotients for additional columns. It also proves a uniform restriction: if only normal degrees $2,\ldots,J$ are retained, then $q>2J+3$ forces nonzero first-wall cohomology. A successful all-$q$ witness must therefore reach growing normal degree. Completing every mixed term with the same vector factor still leaves a nonzero mapping-cone cokernel.
 
 The [polynomial-kernel analysis](../work/normal-polynomial-kernel.md) preserves arbitrary dependence on the normal coefficients. It rules out proposed matrix amplifications using only vector-wedge entries under a fixed two-form, and also certain decomposable three-form entries. These are obstructions to restricted families, not generic counterexamples. The [Pfaffian family](../work/pfaffian-normal-family.md) retains all higher even normal degrees and has a scalar coefficient-ring homology theorem; specialization to actual exterior two-forms is nonflat and remains unresolved.
+
+The actual [second](../work/pfaffian-second-transfer.md) and [third](../work/pfaffian-third-transfer.md) transfers now retain every primitive correction and incoming cokernel. The [Gaussian residual formula](../work/pfaffian-third-residual.md) gives a polynomially equivalent full differential with the actual compound matrices $\Lambda^k\Omega$ on its antidiagonal. At the first-wall degree, each antidiagonal kernel is precisely
+
+$$
+\operatorname{Tor}_1^R\!\left(\operatorname{coker}(\Lambda^k\Omega),H_\eta\right)_{q+1+k};
+$$
+
+the ordinary scalar Pfaffian kernel contributes nothing there. Its vanishing and the remaining corrected differential are still unresolved. The [Darboux-family obstruction](../work/pfaffian-boolean-obstruction.md) proves that simultaneous Darboux entries fail first-wall exactness for every odd $q\ge13$, even with all higher Pfaffians and arbitrary $\eta$. Independent generic two-form entries remain a distinct possibility.
 
 For the actual universal cohomology, the [highest-vector division theorem](../work/matching-ray-threshold.md) gives exact stabilization along matching row-insertion rays. The [deficit theorem](../work/universal-deficit-threshold.md) now proves the stronger simultaneous first-wall restrictions
 
@@ -100,6 +122,15 @@ $$
 Here $m$ is coefficient degree and $\lambda$ is the actual matching partition. The row bound holds for all odd $q\ge3$. It combines the inherited buffer division theorem with the exact one-site mapping cone and excludes entire total isotypic components, including every coefficient channel.
 
 The [matching isolation theorem](../work/matching-specht-isolation.md) adds the exact width requirement $\lambda_1=3q+3$ for a first-wall candidate. Standard [divisor-saturated monomial homology constructions](../work/matching-nonvanishing.md) force width at least $4q+1$ and therefore cannot provide such a counterexample. No surviving constituent has been constructed; the full superposed representation and differential problem remains open.
+
+The [upper-support theorem](../work/matching-upper-nullcone.md) removes upper torsion eventually on each fixed determinant ray. The [determinant-hook theorem](../work/matching-superposed-isolation.md) then detects every hypothetical first-wall defect on the single explicit ray
+
+$$
+\lambda_k=(N^{ck},N-1),\qquad m_k=1+dk,
+\qquad c=q/\gcd(N,q),\quad d=N/\gcd(N,q).
+$$
+
+Nonzero generic first-wall homology is equivalent to nonzero homology on some member of this ray, and to nonzero homology on every sufficiently large member. All four chain channels occur eventually, but their leading Euler coefficient is negative. Counting therefore does not decide the actual middle differential.
 
 The remaining endpoint condition is still the universal even-action injection
 
@@ -140,27 +171,37 @@ The [mixed-pole theorem](../work/collision-resolvent-pole-obstruction.md) shows 
 
 The [full hierarchy calculation](../work/gaudin-hierarchy-determinant.md) retains the transverse corrections missing from the bare Bethe-path limit. The [Specht formulation](../work/gaudin-specht-resolution.md) identifies the actual full polynomial kernel as a simultaneous syzygy intersection. The [Dunkl calculation](../work/gaudin-dunkl-intersection.md) gives its exact polynomial defect: proving actual stability would eliminate the kernel in every degree, but ideal stability alone leaves a nonzero cross term. The [web-entry formula](../work/positive-web-determinant.md) and [sign theorem](../work/web-sign-structure.md) exclude diagonal gauges to a nonnegative literal web matrix on certain ordered-site regions; non-diagonal organization remains possible.
 
+The [exact separated-pair pencil](../work/collision-dunkl-pair.md) retains all four equations, including the $Gu$ term that is the local Dunkl defect. Its [leading-kernel reduction](../work/collision-pair-leading.md) leaves a specified primitive preimage and quotient condition. The [global current annihilator](../work/collision-current-annihilator.md) applies to the entire associated current module, and the [finite-memory recurrence](../work/collision-subprincipal-control.md) retains arbitrary old-kernel controls and downward feedback. These results do not eliminate the full controlled kernel.
+
+The [one-site chain theorem](../work/gaudin-one-site-chain.md) supplies an exact all-degree closure criterion. The [Vandermonde gauge](../work/gaudin-vandermonde-gauge.md) transports the same defect; [changing its scalar Dunkl parameter](../work/gaudin-gauge-kernel.md) does not preserve the required lattice. The [pole calculation](../work/gaudin-schur-coefficient.md) proves that the first normal is necessarily singular, and the [three-site Schur formula](../work/gaudin-three-site-schur.md) retains the nonzero inverse variation and every mixed correction. No determinant recurrence or proof that $c_p\ne0$ follows yet.
+
 ## Actual rectangle and response intersection
 
 The [bounded descent theorem](../work/descent-intersection.md) identifies full symmetric descent with one first collision jet in the actual box. The [complete remainder](../work/remainder-koszul.md) has an exact lower-parameter Wronskian form, with the extra generator and coefficient dependence retained. The [corrected row homotopy](../work/corrected-dunkl-homotopy.md), [paired normal operator](../work/paired-normal-operator.md), and [square-equation comparison](../work/square-equation-intersection.md) give full-source formulations, not an intersection-vanishing theorem.
 
 The [binary-power interface](../work/binary-form-theorem-bridge.md) preserves the precise external maximal-rank theorem and its actual applicability boundary. The canonical lift leaves its injective width; [direct kernel identification](../work/rectangle-power-kernel-obstruction.md) fails uniformly. [Fixed-cluster tests](../work/rectangle-cluster-boundary.md) can miss sources with nonzero actual image.
 
-For the separate first-wall response problem, [every coefficient-linear universal syzygy before actual base division vanishes](../work/global-obstruction-closure.md), with arbitrary non-equivariant maps and slot mixing. After division, the exact unproved condition is
+The [Cauchy complete-intersection theorem](../work/rectangle-koszul-descent.md) proves an actual squarefree pairing and critical-degree vanishing. The [comparison calculation](../work/rectangle-ci-comparison.md) shows that its direct quotient kills the entire critical source. For $n\ge6$, ordinary cone exactness under every degree-$n$ multiplier is automatic for every cycle. Recovery therefore still requires off-cone corrections and placement of their primitive coefficients in the actual restricted square-power image; ordinary exactness supplies neither.
+
+For the separate first-wall response problem, the previously open actual-base intersection is now proved to vanish:
 
 $$
 \operatorname{im}\Psi\cap
 \operatorname{Hom}(\operatorname{Sym}^2\mathcal A,C_\gamma Z)=0.
 $$
 
-The actual generic base removes every decomposable dual test used in the pre-division proof. [Coupled compression](../work/response-compression.md), [base-lift constraints](../work/base-response-lift.md), and the [two-carrier criterion](../work/coupled-carrier-response.md) preserve the remaining large-rank, all-degree problem. The [primitive projection spectra](../work/primitive-star-compression.md) distinguish containing and avoiding stars; the former estimate cannot be used for the actual latter orientation.
+This is the full coefficient-linear universal-response statement, with arbitrary non-equivariant maps, slot mixing, operator order, and dependence on the actual base. It strengthens the earlier [pre-division theorem](../work/global-obstruction-closure.md).
 
-The [exact base-extraction theorem](../work/base-extraction-rank.md) now determines the whole-source minimum coefficient-evaluation rank, including every Lefschetz level. Combined with [ordered source incidence](../work/carrier-source-incidence.md), it proves actual base injection after quotienting by **every one decomposable carrier simultaneously on one generic base open**. The [two-carrier analysis](../work/two-carrier-base.md) leaves a precise near-contained source stratum. Vanishing on decomposable diagonals and Grassmannian lines does not yet eliminate the full mixed response.
+Two complete derivations are saved. The [Grassmannian normal-gap proof](../work/grassmannian-normal-gap.md) proves the full projected rank gap for every nondecomposable remaining source, including the smallest allowed even degree, and closes actual two-carrier injection. It uses constant projected rank on the full decomposable Grassmannian and retains every normal class and actual quotient. The [principal-order proof](../work/principal-order-descent.md) instead removes every remaining operator order, two orders at a time, through small response carriers and an exact Lefschetz exclusion. These are separate derivations, not an independent review.
+
+The [global-section application](../work/global-section-closure.md) retains the full omitted-coefficient span and the actual affine first obstruction. It excludes generic global sections whenever the pencil's linear kernel $K_1$ has dimension zero or one. In the one-dimensional branch the exceptional omitted tuples have codimension at least $2s$, where $p=2s\ge4$ is the response degree. Thus a surviving generic obstruction must have $\dim K_1\ge2$.
+
+For higher-dimensional $K_1$, source generators can mix. The rank-one descent does not produce a universal coefficient-linear response there. The exact remaining alternatives are the stated affine incidence criterion or injectivity of the full second Cartan obstruction, including the shared source corrections. Full global-section vanishing and RC are still open.
 
 ## Obstruction and continuation
 
 The [generic parity analysis](../work/generic-obstruction.md) shows that grading, nilpotence, duality, and scalar stabilizers permit an abstract RC complex for every admissible pair. The [actual hyperplane theorem](../work/exterior-bgg-support.md) gives exact exterior-module and support identities. The [endpoint BGG theorem](../work/exterior-bgg-endpoint.md) shows that the full stable morphism faithfully retains the action while every twisted physical pushforward erases positive even multiplication. Such tables cannot prove the required injection.
 
-The decisive obligations remain actual endpoint or normal-matrix injection, full auxiliary determinant/rectangle closure, generic control of the extra generator, or a genuine generic cohomology counterexample. Whole-space web and matching-homology searches now complement the continuing algebraic branches. No claim from a special coefficient family, moving-kernel truncation, common-kernel test, or unsaved observation is promoted to RC.
+The decisive obligations remain the higher-dimensional compatible pencil kernel, actual endpoint or normal-matrix injection, full auxiliary determinant/rectangle closure, active quadratic Koszul vanishing, or a genuine generic cohomology counterexample. The universal coefficient-linear response obstruction has been closed; it is no longer listed as an open target. No claim from a special coefficient family, moving-kernel truncation, common-kernel test, or unsaved observation is promoted to RC.
 
-The [current continuation record](../work/continuation-6.md) records proof readiness and organization. Owner's 32-concurrent-agent limit and three-level hierarchy were retained. The entry was reread in full. No finite $(q,N)$ enumeration or numerical exterior rank certificate was used; unchanged completed checks were not rerun. Research stopped under Owner's instruction when the weekly meter reached 1% remaining; the [quota handoff](../work/quota-handoff.md) preserves the unresolved objective and resumption boundary.
+The [current continuation record](../work/continuation-7.md) records the resumed organization and full remaining targets. Owner resumed the goal after the completed [quota handoff](../work/quota-handoff.md). Lacia reread the entry in full and confirmed the clean checkpoint and terminal agent status before reactivation. The 32-concurrent-agent limit and three-level hierarchy remain in force. No finite $(q,N)$ enumeration or numerical exterior rank certificate is used; unchanged completed checks are not rerun. The goal is active and remains to decide the exact universal RC proposition.
