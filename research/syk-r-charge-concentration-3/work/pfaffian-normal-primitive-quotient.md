@@ -1,0 +1,333 @@
+# The primitive quotient of the normal-test blind source
+
+Date: 2026-10-28. Status: the actual standard-channel isomorphism, exact raw blind subspace, and polynomial bound on the eta-induced blind quotient below are proved. They do not remove the L-multiple source or prove that one evaluated normal compression is injective.
+
+The unit [entry](../ENTRY.md) was reread in full. This note strengthens the source information in [the frozen fourth-label normal calculation](pfaffian-fourth-label-normal.md). It uses the accepted standard body action from [the cubic-primitive theorem](pfaffian-second-primitive.md) and the full middle-socle annihilator from [the spin bridge](all-dimension-spin-bridge.md). It does not repeat the even conductor calculation.
+
+## Actual standard body block
+
+Write
+
+$$
+q=2h+1,\qquad r=h+1,\qquad
+\dim Z=4r=2q+2,\qquad W=Z\oplus\mathbb Cz.
+$$
+
+Let
+
+$$
+P0=P_r\subset\Lambda^{q+1}Z,\qquad
+P1^-=P_r^-\subset\Lambda^qZ,\qquad
+P1^+=P_r^+\subset\Lambda^{q+2}Z.
+$$
+
+The last two spaces are the bottom and top of the same standard body channel. With
+
+$$
+V=V_{(2^{r-1},1)}^{\operatorname{Sp}(E_0)},\qquad H=\mathbb C^2,
+$$
+
+they are V tensor H, with their distinct physical degree twists. The body operators act as the identity on V.
+
+Use the accepted normalized bases u_a,u_b at the bottom and v_a,v_b at the top. The actual wedge operators are
+
+$$
+\begin{array}{c|cc}
+&u_a&u_b\\ \hline
+B_+&0&v_a\\
+B_0&-\tfrac12v_a&\tfrac12v_b\\
+B_-&-v_b&0.
+\end{array}
+\tag{1}
+$$
+
+Thus, after identifying the two displayed H bases solely to write matrices, their actions are
+
+$$
+B_+\mapsto e,\qquad
+B_0\mapsto-\tfrac12 H_0,\qquad
+B_-\mapsto-f,
+\tag{2}
+$$
+
+where
+
+$$
+e=\begin{pmatrix}0&1\\0&0\end{pmatrix},\quad
+f=\begin{pmatrix}0&0\\1&0\end{pmatrix},\quad
+H_0=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+$$
+
+All constants and signs in (1) come from the actual exterior action. No independent operators are substituted for the three forms.
+
+## The matched spin matrix is invertible on this block
+
+Take the actual matched matrix from [the spin candidate](pfaffian-three-span.md),
+
+$$
+U=\operatorname{Sym}^{2h}H,\qquad
+\Omega_{\mathrm{sp}}
+=\rho_h\begin{pmatrix}B_0&B_+\\-B_-&-B_0\end{pmatrix}.
+\tag{3}
+$$
+
+Identify U with its dual by its invariant symmetric form. Write H_U,e_U,f_U for its standard sl2 operators. Equations (2)--(3) give the following operator on U tensor H, with the V multiplicity suppressed:
+
+$$
+\mathscr B
+=-\tfrac12H_U\otimes H_0
++e_U\otimes e+f_U\otimes f.
+\tag{4}
+$$
+
+Swap the two H basis vectors simultaneously in the domain and target. This conjugates H_0 to minus H_0 and exchanges e with f. Therefore (4) is conjugate to
+
+$$
+\mathscr B'
+=\tfrac12H_U\otimes H_0
++e_U\otimes f+f_U\otimes e.
+\tag{5}
+$$
+
+With Casimir normalization
+
+$$
+C=\tfrac12H_0^2+ef+fe,
+$$
+
+the operator in (5) is exactly
+
+$$
+\mathscr B'=\tfrac12(C_{\mathrm{tot}}-C_U-C_H).
+\tag{6}
+$$
+
+On the sl2 module of highest weight n, this Casimir acts by n(n+2)/2. The decomposition
+
+$$
+\operatorname{Sym}^{2h}H\otimes H
+=
+\operatorname{Sym}^{2h+1}H
+\oplus\operatorname{Sym}^{2h-1}H
+$$
+
+therefore gives the two actual eigenvalues
+
+$$
+\boxed{
+h\quad\text{and}\quad-(h+1),
+}
+\tag{7}
+$$
+
+with multiplicities 2h+2 and 2h, respectively. In particular the two-by-q standard block has determinant
+
+$$
+h^{2h+2}[-(h+1)]^{2h}\ne0
+\qquad(h\ge1).
+$$
+
+The V multiplicity raises this nonzero determinant to the power dim V. We have proved the actual isomorphism
+
+$$
+\boxed{
+\Omega_{\mathrm{sp}}:
+U\otimes P1^-\xrightarrow{\sim}U^*\otimes P1^+.
+}
+\tag{8}
+$$
+
+The eigenvalue computation concerns this one fixed standard channel. It does not assert that the full matrix on all body channels is invertible.
+
+For a general framed ternary net with entries in L, the corresponding standard block is still a linear combination of the same three actual maps (2), with arbitrary scalar skew auxiliary matrices. Its determinant is a polynomial in the net coefficients, and (8) shows that polynomial is not zero. Hence
+
+$$
+\boxed{
+\Omega_0:U\otimes P1^-\xrightarrow{\sim}U^*\otimes P1^+
+}
+\tag{9}
+$$
+
+holds on a nonempty actual generic-net open. That open may be intersected with all previously retained nonempty net opens in the same irreducible framed-net space. No assertion is made for every net or every relative identification.
+
+## The full raw annihilator is exactly the L-multiple source
+
+The accepted body identities give
+
+$$
+P1^+=ZP0,\qquad
+\operatorname{Ann}_{\Lambda Z}(P0)=(L).
+\tag{10}
+$$
+
+For clarity, the first identity is the next top channel in the middle-socle generation statement: degree q+2 of P0 times the exterior algebra is precisely the standard top channel.
+
+Let x have exterior degree q−1 in Z. If x kills P1^+, then every vector of Z kills x p for every p in P0. But x p has degree
+
+$$
+(q-1)+(q+1)=2q=\dim Z-2.
+$$
+
+A form below top degree annihilated by every vector is zero. Thus x p=0 for every p, and the second identity in (10) gives x in the ideal generated by L. The reverse implication follows because L kills P1^+. Therefore
+
+$$
+\boxed{
+\operatorname{Ann}_{\Lambda^{q-1}Z}(P1^+)
+=L\Lambda^{q-3}Z.
+}
+\tag{11}
+$$
+
+Let
+
+$$
+A_{\mathrm{raw}}=\Lambda^2U\otimes\Lambda^{q-1}Z,
+\qquad
+A_L=\Lambda^2U\otimes L\Lambda^{q-3}Z.
+$$
+
+For a in this raw source define the actual map
+
+$$
+T_a:U\otimes P1^-\longrightarrow
+U\otimes\Lambda^{2q+1}Z,
+\qquad
+T_a=(\text{multiplication by }a)\circ\Omega_0.
+\tag{12}
+$$
+
+In matrix notation it is the tuple of products (a Omega_0)r.
+
+On the generic-net open (9), the first map in (12) ranges over the whole of U dual tensor P1^+. Consequently (11) gives the exact equality
+
+$$
+\boxed{
+T_a=0\quad\Longleftrightarrow\quad a\in A_L.
+}
+\tag{13}
+$$
+
+Thus the full raw standard-channel test detects every source component modulo the actual L-multiple subspace. This equality is proved for the entire raw source, not merely for a chosen complement of a conductor quotient.
+
+## The loss caused by the actual eta condition
+
+Now assume q is odd and at least nine, and fix eta in the generic open of the cubic-primitive theorem. Set
+
+$$
+R_\eta=P1^-\cap\ker(\eta\wedge-).
+$$
+
+As in the fourth-label note, the map
+
+$$
+\rho_\eta:P1^-\longrightarrow\Lambda^{2q}W,
+\qquad r\longmapsto\eta r
+$$
+
+is onto. Hence
+
+$$
+c_\eta:=\dim(P1^-/R_\eta)
+=\binom{2q+3}{3}.
+\tag{14}
+$$
+
+Define the complete raw source blind to the retained cohomological test by
+
+$$
+B_{\mathrm{raw},\eta}
+=
+\{a\in A_{\mathrm{raw}}:
+T_a(U\otimes R_\eta)=0\}.
+\tag{15}
+$$
+
+It contains A_L. A vector in (15) induces a unique map
+
+$$
+\overline T_a:
+U\otimes(P1^-/R_\eta)
+\longrightarrow
+U\otimes\Lambda^{2q+1}Z.
+$$
+
+The kernel of a to this induced map is exactly A_L, by (13). Therefore there is an actual injective linear map
+
+$$
+\boxed{
+B_{\mathrm{raw},\eta}/A_L
+\hookrightarrow
+\operatorname{Hom}
+\left(
+U\otimes(P1^-/R_\eta),
+U\otimes\Lambda^{2q+1}Z
+\right).
+}
+\tag{16}
+$$
+
+In particular,
+
+$$
+\boxed{
+\dim(B_{\mathrm{raw},\eta}/A_L)
+\le
+q^2(2q+2)\binom{2q+3}{3}.
+}
+\tag{17}
+$$
+
+The dimension 2q+2 is the actual dimension of Lambda to the 2q+1 of Z. This bound is polynomial in q and retains the entire eta quotient P1^- modulo R_eta. It does not replace that quotient by zero.
+
+Equivalently, use the canonical quotient isomorphism supplied by rho_eta and view the right side of (16) as maps from U tensor Lambda to the 2q of W. The factorization then records exactly the eta-induced correction in the frozen normal calculation.
+
+## Restriction to the actual remaining even source
+
+Let K_0 be the actual cohomological source at the same net and eta:
+
+$$
+K_0=
+\{a\in A_{\mathrm{raw}}:\eta a=0,\ Q_0a=0\}.
+$$
+
+The strong primitive theorem and spectator closure justify this literal even-source description. Define
+
+$$
+B_{0,\eta}=K_0\cap B_{\mathrm{raw},\eta},
+\qquad
+K_{0,L}=K_0\cap A_L.
+$$
+
+The fourth-label note identifies B_{0,eta} with the common blind source of its retained standard-channel spectator-normal tests. Restricting (16) gives
+
+$$
+\boxed{
+B_{0,\eta}/K_{0,L}
+\hookrightarrow
+\operatorname{Hom}
+\left(
+U\otimes(P1^-/R_\eta),
+U\otimes\Lambda^{2q+1}Z
+\right),
+}
+\tag{18}
+$$
+
+and therefore
+
+$$
+\boxed{
+\dim B_{0,\eta}
+\le
+\dim K_{0,L}
++
+q^2(2q+2)\binom{2q+3}{3}.
+}
+\tag{19}
+$$
+
+This statement does not require a splitting of the raw kernel by its canonical-next subspace. The canonical source, the conductor trace condition, and the incoming body ambiguity remain as before; only actual eta-closed ordinary-compound representatives are intersected with (15).
+
+The common kernel of all actual normal compressions is contained in B_{0,eta}, since the latter uses only a valid subfamily of dual tests. Its quotient by its own intersection with A_L satisfies the same dimension bound. This does not assert that the larger family of normal tests is blind to every vector of K_{0,L}.
+
+The remaining limitations are explicit. The subspace K_{0,L} has not been removed. The polynomially bounded quotient in (18) has not been shown to vanish. Collective detection modulo these spaces does not prove that one fourth-label normal map, or one unrestricted normal tensor, is injective. The new gain is the exact raw equality (13) and the eta-retaining bound (18)--(19), which reduce the unidentified part of this particular normal test to the L-multiple source plus a controlled primitive quotient.
