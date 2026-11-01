@@ -1,10 +1,36 @@
 # Research progress
 
-Status: **the specified quartic strong subsystem ETH proposition remains unresolved**. Two exploration batches give complete partial arguments, identify the polynomial scale of a thermal contribution, and isolate coherent mixing inside a bath-energy window of width $N^{-1/2}$ as a concrete unresolved issue. The new derivations have not received independent review.
+Status: **the specified quartic strong subsystem ETH proposition remains unresolved**. Three exploration batches give a slowly growing-time annealed relaxation estimate, positive transport results for the actual independent quartic bath, and several exact reductions and obstructions. Exceptional coherent eigenstates remain uncontrolled. The new derivations have not received independent review.
 
 The complete [entry](../ENTRY.md), [input authority statement](../input/README.md), and [problem statement](../input/63-syk-strong-subsystem-eth.md) were read before starting. The task is to decide the stated probability-after-supremum assertion, with the exact normalization, positive-parity sector, subsequence $N=8k+2$, band $[-1,1]$, and fixed first $m$ modes. None of the weaker results below is being substituted for that goal.
 
 ## Current advance
+
+The third batch obtains actual relaxation and transport estimates, while keeping their averaging and resolution limits explicit.
+
+* **A positive time-average moment decays.** For a fixed even local Clifford observable $A$, let $A_T=T^{-1}\int_0^T e^{itH_N}Ae^{-itH_N}\,dt$. A complete rooted-moment argument gives, for a sufficiently small constant $c_s>0$ depending on its degree,
+
+    $$
+    \mathbb E\tau_+(A_{T_N}^2)
+    =O_s((\log\log N)^{-1/2}),
+    \qquad T_N=c_s\sqrt N\log\log N.
+    $$
+
+    The proof identifies the limiting local Liouvillian measure $\mu^{*s}$, derives its global Dyson equation $m_\mu(z)=-[z+16m_{\mu^{*3}}(z)]^{-1}$, bounds its interval masses by $C\sqrt\eta$, and propagates an explicit finite-$N$ moment error through a bounded analytic strip. It uses static Gaussian disorder. The resulting time scale is a slow asymptotic statement, not a practical finite-size rate. See [dynamical limit](../work/dynamical-limit.md) and its [source comparison](../work/dynamical-source.md).
+* **Positive spectral transition weight is controlled below the resonant scale.** The same estimate bounds $D^{-1}\sum_{ij}|A_{ij}|^2$ in the strip $|E_i-E_j|\le1/(\sqrt N\,t_N)$ by $O_s((\log\log N)^{-1/2})$ in disorder expectation, where $t_N=c_s\log\log N$. This is a positive average over source and target states; it is not a bound for an individual row or coherent vector. Although the second-moment estimate also bounds every higher even moment, its $2p$th root is ineffective at $p\asymp N/\log N$.
+* **The independent bath transports a macroscopic set of weakly coupled directions.** With $W=(i/2)[Q_x,Q_y]$, a fixed positive fraction of singular channels between its separated branches have amplitude at least $c/\sqrt N$, with probability tending to one. In addition, for every fixed interval $I$, the variance-one quartic bath $G$ on $L=N-2$ Majoranas obeys
+
+    $$
+    L\tau_\sigma([G,W]^\dagger\mathbf1_I(G)[G,W])
+    \xrightarrow{\Pr}96\int_I\rho_G(x)\,dx.
+    $$
+
+    Thus transport is present in the central band, rather than only outside it. These statements permit exceptional weak channels and do not resolve shrinking energy windows. See [resonant transport](../work/resonant-transport.md) and its [singular-channel proof](../work/cubic-dark-transport.md).
+* **Coarse spectral mixing has a different limit.** The joint fixed-moment law of the bath and two cubic couplings is a classical Gaussian variable commuting with two independent Clifford generators. In every fixed positive-mass bath window, the normalized coupling compression retains the half-zero, half-two limiting law. Thus uniform total strength of individual bath eigenvectors does not imply uniform strength of their coherent combinations, even after a coarse energy restriction. The [coarse joint law](../work/coarse-joint-law.md) explicitly excludes windows shrinking at scale $N^{-1/2}$.
+
+The new [resonant numerical probe](../work/resonant-probe.md) finds minimum normalized coupling $0.557$ at $N=18$ and $0.508$ at $N=26$ across the tested windows of width $N^{-1/2}$. These sizes have no singular gap separating the two cubic branches; that window width is only about one fifth of their exact ensemble RMS transfer scale. The calculation supports studying restricted coupling but does not determine the asymptotic window geometry.
+
+## Cavity result
 
 The second batch pursued the previously proposed positivity and one-mode covariance routes. It yields the following more specific picture.
 
@@ -13,7 +39,7 @@ The second batch pursued the previously proposed positivity and one-mode covaria
 * **The relevant energy scale is now explicit.** Removing one mode changes $H$ by $O_{\Pr}(N^{-1/2})$ in physical operator norm. The ratio of the averaged second energy-transfer moment to averaged total cubic coupling weight is $48/N+O(N^{-2})$. The exact self-energy identity shows that its smoothed block-mass signal vanishes when $\eta\sqrt N\to\infty$, including the supplied local law's resolution. A law at the resonant scale, followed by uniform control of the coupled eigenvectors, is needed; a scalar law above that scale cannot recover the block masses. See [cavity route](../work/cavity-route.md).
 * **Near-isometry plus state positivity is insufficient.** A correlated Gaussian quartic countermodel has the same asymptotic bilinear near-isometry, simple positive-parity spectrum, and an exactly polarized vacuum eigenstate at zero energy. It even has exact Wick factorization in that state. This is not the independent-coupling ensemble in the problem, but it rules out an implication using only the established near-isometry and pure-state constraints. See [positivity route](../work/positivity-route.md).
 
-The [time-moment route](../work/time-moment-route.md) also gives an explicit Gaussian nested-commutator bound for every moment and expansion order, and compares it with the stronger short-time Jacobian regularity in the supplied fast-mixing paper. Neither yields attenuation of the time average on times longer than $\sqrt N$. The [operator-growth source record](../work/operator-growth-source.md) distinguishes existing upper bounds on growth from the decay estimate actually needed here.
+The [time-moment route](../work/time-moment-route.md) gives an explicit Gaussian nested-commutator bound for every moment and expansion order, and compares it with the stronger short-time Jacobian regularity in the supplied fast-mixing paper. Those bounds alone do not give long-time attenuation; the third batch's rooted resummation supplies a separate second-moment result. The [operator-growth source record](../work/operator-growth-source.md) distinguishes existing upper bounds on growth from decay.
 
 ## Initial result
 
@@ -64,14 +90,14 @@ at $T=8\sqrt N$. This distinguishes the two samples before typical neighboring l
 
 ## Remaining obstacle
 
-The available weak bound costs $O(N^{-1})$ per deterministic eigenstate, while the band contains $D\asymp\exp((\log2)N/2)$ eigenstates. A union bound therefore fails. Rank-one delocalization concerns a different observable class, signed spectral traces allow cancellation, and the whole-band operator norm is exactly obstructed by dimension counting.
+The available weak diagonal bound costs $O(N^{-1})$ per deterministic eigenstate, while the band contains $D\asymp\exp((\log2)N/2)$ eigenstates. A union bound therefore fails. The new dynamical estimate controls a positive trace average, but not the moment-order dependence needed to absorb this exponential count. Rank-one delocalization concerns a different observable class, signed spectral traces allow cancellation, and the whole-band operator norm is exactly obstructed by dimension counting.
 
 The stationary equation couples degree two to degree six with no small coefficient after inversion. The second batch proves that even the full near-isometry statement together with state positivity cannot close this equation by itself. A norm-controlled elimination must retain additional information about the independent Gaussian coupling law. The cavity formulation exposes the same issue through coherent, nearly dark cubic-coupling directions selected jointly with the bath Hamiltonian.
 
 ## Continuation
 
-The most concrete next question is joint control of the quartic bath Hamiltonian and the cubic-generated fermionic mode within an energy strip of width $N^{-1/2}$. Uniform total strength in an independent bath basis is now proved; the missing information concerns coherent superpositions and their energy-resolved mixing. This could provide a route to the one-mode case, although resolving this scale alone would not yet prove the final eigenstate supremum. Covariance operator-norm or covering-number estimates remain possible outputs of such a mechanism rather than established consequences of projected coercivity.
+The first continuation is to strengthen positive-fraction bath transport into control of exceptional coherent directions inside an energy strip of width $N^{-1/2}$. Uniform total strength in an independent basis and nonzero central transport are proved; their conjunction still does not bound the components selected by the full eigenvalue equation. This could provide a route to the one-mode case, although resolving this scale alone would not yet prove the final eigenstate supremum.
 
-The alternative is to estimate positive high moments of time-averaged local observables on scales longer than $\sqrt N$, retaining the dependence on moment order and exploiting cancellations in the quenched evolution. Termwise absolute Wick bounds and existing operator-growth upper bounds do not supply that decay. Extending a one-resolvent law by summing coordinates or replacing signed averages with maxima would not address the missing estimate.
+The second continuation starts from the now-established two-point rooted expansion and seeks positive multi-time moments with useful dependence on $p\asymp N/\log N$. The present limiting measure and slow-time propagation do not control those high moments or the operator norm of the time average. Nonleading overlap graphs can no longer be discarded at that moment order. Extending a one-resolvent law by summing coordinates or replacing signed averages with maxima would not address this gap.
 
 All statements above keep the fixed quartic ensemble and the original supremum as the final target. No proof or counterexample for that target has been obtained.
