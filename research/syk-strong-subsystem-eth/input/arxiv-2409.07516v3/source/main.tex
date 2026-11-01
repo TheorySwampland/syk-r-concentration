@@ -1,0 +1,337 @@
+\documentclass[aps,10pt,prb,superscriptaddress,preprintnumbers,twocolumn,floatfix,nofootinbib]{revtex4-2}
+\pdfoutput=1
+\usepackage{mathtools}
+\usepackage{amsthm}
+\usepackage{amsfonts,amssymb }
+\usepackage{graphicx} 
+\usepackage{physics}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{dsfont}
+\usepackage{bm}
+\usepackage[hidelinks]{hyperref}
+
+
+%\setcitestyle{super}
+
+
+
+\begin{document}
+\newcommand{\E}[0]{\mathop{{}\mathbb{E}}}
+\newcommand{\Pro}[0]{\mathop{{}\mathbb{P}}}
+
+\title{Quantum thermalization must occur in translation-invariant systems \\ at high temperature}
+\author{Sa\'ul Pilatowsky-Cameo}
+\email{saulpila@mit.edu}
+\affiliation{Center for Theoretical Physics, Massachusetts Institute of Technology, Cambridge, MA 02139, USA}
+
+\author{Soonwon Choi}
+\email{soonwon@mit.edu}
+\affiliation{Center for Theoretical Physics, Massachusetts Institute of Technology, Cambridge, MA 02139, USA}
+
+
+ \newtheorem{theorem}{Theorem}
+    \newtheorem{corollary}{Corollary}
+    \newtheorem{lemma}{Lemma}
+    \newtheorem{prop}{Proposition}
+
+\theoremstyle{definition}
+  \newtheorem{definition}{Definition}
+
+
+
+
+\begin{abstract}
+ Quantum thermalization describes how closed quantum systems can effectively reach thermal equilibrium, resolving the apparent
+incongruity between the reversibility of Schr\"odinger's equation and the second law of thermodynamics.
+Despite its ubiquity and conceptual significance, the precise conditions that give rise to quantum thermalization are still not well understood. After nearly a century of efforts, we have yet to find a complete mathematical proof that an effective statistical description naturally emerges the underlying quantum dynamics in generic settings. Here, we prove that quantum thermalization must occur in any qubit system with local interactions under three conditions: (i)~high effective temperature, (ii)~translation invariance, and (iii)~no perfect resonances in the energy spectrum.
+Specifically, we show that a typical, low-complexity pure state drawn from any ensemble with large entropy and well-defined effective temperature becomes locally indistinguishable from a Gibbs state upon unitary evolution. In this setting, our rigorous results prove the widely anticipated notion that statistical physics should be understood as an emergent phenomenon, explicitly derived from the first principles of quantum mechanics.
+\end{abstract}
+\preprint{MIT-CTP/5758}
+\maketitle
+Establishing a rigorous mathematical foundation for quantum thermalization~\cite{Polkovnikov2011,Gogolin2016,Nandkishore2015,Abanin2019,Alhambra2023} is arguably the most important challenge in quantum statistical physics. Such a feat would position the foundational principle of statistical mechanics --- that a system evolves into a state with maximum entropy --- as a derived, provable statement.
+The significance extends beyond this fundamental theory, as quantum thermalization underpins key questions across many other branches of physics, including the equilibration of heavy-ion experiments described by quantum chromodynamics~\cite{Raju2021} and the formation of black holes in certain quantum-gravity theories~\cite{Harlow2016}.  It also relates to practical applications, such as the development of passive quantum memories for quantum computation~\cite{Brown2016}.
+
+The emergence of statistical mechanics in quantum systems is a century-old problem~\cite{vonNeumann2010} which has been attacked by a multitude of complementary approaches, including devising conjectures such as the eigenstate thermalization hypothesis (ETH)~\cite{Deutsch1991,Srednicki1994,Dymarsky2018} and performing numerical or quantum simulations~\cite{Jensen1985,Kinoshita2006,Rigol2008,Trotzky2012,Gring2012,Langen2015,Kaufman2016}. While these approaches provide useful insights and relevant conceptual understanding, they do not constitute the rigorous approach desired to tackle foundational questions. Recent developments in quantum information theory present us with a new avenue. By leveraging symmetries and information theory, a number of rigorous and precise statements about quantum dynamics have been formulated~\cite{Tasaki1998,Goldstein2006,Popescu2006, Reimann2008,Linden2009,Cramer2012,Keating2015,Muller2015,Reimann2016,Mori2016,Farrelly2017,Huang2019,Buca2023,Bertoni2025}, bringing us a step closer to a complete proof of quantum thermalization.
+
+Here, we adopt such a rigorous, information-theoretic approach to identify a broad set of physical conditions under which quantum thermalization must provably occur, without appealing to any unproven hypothesis. We prove that quantum thermalization must occur in any qubit system with local interactions under three conditions:  high effective temperature, translation invariance, and no perfect resonances in the energy spectrum. Unlike previous results, we prove this statement without breaking the locality of the Hamiltonian~\cite{Bertoni2025}, imposing any  assumptions on the energy distribution of the initial state~\cite{Muller2015,Farrelly2017},
+or relying on empirical postulates such as the ETH or the emergence of typicality in dynamics~\cite{Popescu2006}.
+
+\section*{Quantum thermalization}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=1\columnwidth]{fig1.pdf}
+    \caption{{\bf Main idea of quantum thermalization. }
+    The local indistinguishability between time-evolved quantum many-body states (left) and the thermal Gibbs states (right) establishes the bridge between quantum and statistical physics.\vspace{-1em}}
+    \label{fig:term}
+\end{figure}
+
+We begin by formulating the precise statement of quantum thermalization. In this work, we consider a large but limited class of quantum systems: $N$ qubits arranged on a periodic lattice in arbitrary spatial dimension $D$, with dynamics described by a local, translation-invariant time-independent Hamiltonian $H$. Once the system is initialized in a pure state $\ket{\psi}$ that is far from equilibrium, quantum thermalization dictates that upon  unitary time evolution, the state
+\begin{equation}
+    \ket{\psi(t)}=e^{-i H t/\hbar}\ket{\psi}
+\end{equation} 
+becomes locally indistinguishable  from a Gibbs state 
+\vspace{-0.5em}
+\begin{equation}
+    g_\beta = \frac{e^{-\beta H}}{\tr(e^{-\beta H})},
+\end{equation}
+at a corresponding inverse temperature $\beta = 1/(k_B T)$ determined by the conservation of global energy~$\expval{H}{\psi}=\tr(g_\beta H)$ (in the presence of further conservation laws, $g_\beta$ may be replaced by a generalized Gibbs state). 
+This process is depicted in Fig.~\ref{fig:term}. Hereafter, we work with units where the Boltzmann constant $k_B$ and the Planck constant~$\hbar$ equal~$1$. 
+
+Local indistinguishability means equality of local measurement outcomes. Specifically, for any geometrically local and finite region $A$ and for any typical late time $t$, we demand that the evolved state reproduces the thermal expectation values of any observable $O_A$ supported in $A$, 
+\begin{equation}
+\label{eq:flucs}
+   \expval{O_A}{\psi(t)}= \tr(g_\beta O_A) \pm \varepsilon(N),
+\end{equation}
+where $\varepsilon(N)$ accounts for finite-size corrections~\cite{Srednicki1996,Huang2024}, which must vanish in the thermodynamic limit $N\rightarrow \infty$. Equivalently, we write
+\begin{equation}
+\label{eq:localtracenormthrm}
+\norm{g_\beta-\psi(t)}_A\leq \varepsilon(N),\end{equation} where we introduced the {\it local trace norm} $\norm{\, \cdot \,}_A$, which measures the  distinguishability between $g_\beta$ and    $\psi(t)=\dyad{\psi(t)}$ to an optimal observable in region $A$, i.e.,
+$\norm{g_\beta - \psi(t)}_A\coloneqq \max_{O_A} \tfrac{1}{\norm{O_A}_\textrm{op}}\abs{\tr\!\big(\big(g_\beta-\psi(t)\big) O_A\big)}$. We say the state $\psi$ thermalizes under $H$ if Eq.~\eqref{eq:localtracenormthrm} holds. 
+
+To establish a rigorous and universal statement about quantum thermalization, one needs to take into account two important considerations. First, thermalization does not occur in all systems; many examples of non-thermalizing dynamics have been recognized over the past decades~\cite{Basko2006,Pai2019,Sala2020,Khemani2020,Serbyn2021},
+and the precise conditions that ensure thermalization or the lack thereof have not been completely identified.
+It turns out, as we show here, that only one extra condition on top of translation invariance  suffices to guarantee thermalization of typical states: the energy spectrum $\{E_0,E_1, E_2, \dots\}$  has nondegenerate gaps, meaning that  $E_i+E_j=E_k+E_l$ is exactly satisfied  only if $(i,j)=(k,l)$ or $(i,j)=(l,k)$.
+This condition is conjectured to hold for all but a fine-tuned (measure-zero) subset of Hamiltonians, as we further discuss later. 
+Violations of this condition imply that one can harvest (potentially hidden) pairs of noninteracting qubit degrees of freedom in the system (see Supplementary Material), which is not expected for ergodic systems. To the best of our knowledge, variants of nondegenerate gap condition have been relied on by all prior  works which rigorously prove quantum equilibration~\cite{Reimann2008,Linden2009,Muller2015,Huang2019}.
+
+The second consideration is that it is provably impossible to devise a  procedure (either formulated as a general theorem or computer algorithm) that determines whether a specific state thermalizes under a given translation-invariant Hamiltonian --- such a task has been shown to be computationally undecidable~\cite{Shiraishi2021}. Therefore, we focus on establishing a   probabilistic statement. We say an ensemble $\mathcal{E}$ consisting of pure states thermalizes if  
+\begin{equation}
+\label{eq:ensembletherm}
+    \E_{\psi}\,\E_t \left[\norm{g_\beta-\psi(t)}_A \right] 
+  \leq \varepsilon(N),
+\end{equation}
+where the average $\E_{\psi}$ is taken over initial states  $\psi$ sampled from the ensemble $\mathcal{E}$ and $\E_t[\,\cdot\,]\coloneq \lim_{T\to \infty} \frac{1}{T}\int_{0}^T \dd{t} [\,\cdot\,]$ denotes averaging over evolution times $t\geq 0$. The local trace norm being averaged  is nonnegative, and therefore Eq.~\eqref{eq:ensembletherm} implies quantum thermalization of all typical initial states $\psi \in\mathcal{E}$ and evolution times $t$.
+
+An important question is to identify for which classes of initial-state ensembles one can prove a meaningful statement about thermalization. 
+Generally, we wish to choose the ensemble as large as possible for a broad applicability, yet we note that for certain ensembles the statement of thermalization is less meaningful. For example, if $\mathcal{E}$  contains all states in the Hilbert space uniformly distributed, then thermalization follows trivially, simply because most states in the Hilbert space are already thermal~\cite{Popescu2006}. 
+Moreover, such random pure states are not physically realizable either in the laboratory or nature due to their exponentially large complexity~\cite{Poulin2011}.
+Instead, the interesting scenario is to consider out-of-equilibrium states that can be easily prepared.
+In this direction, a recent work has shown the thermalization of the ensemble of random product states in 1D~\cite{Huang2019}.
+While an important milestone, this result only concerns the infinite effective temperature regime $\beta=0$, wherein the ``thermal'' state is independent of the choice of Hamiltonian and energy conservation does not play an important role. 
+
+In order to draw a physically meaningful statement about quantum thermalization at finite temperature, we introduce a class of ensembles $\mathcal{E}_{\beta,\mathcal{C}}$ with two parameters $\beta$ and $\mathcal{C}$ satisfying the following three properties:
+\begin{enumerate}
+    \item[(P1)] {\it Shallow complexity} $\mathcal{C}$: any state in $\mathcal{E}_{\beta,\mathcal{C}}$ can be prepared from a product state by a quantum circuit of depth at most $\mathcal{C}$, where $\mathcal{C}(N)$ may grow at most subpolynomially in the system size $N$.
+
+    \item[(P2)] {\it Inverse temperature $\beta$}: the average global energy matches the thermal value $\E_{\psi} [\tr(\psi H)] = \tr(g_\beta H)$.
+
+    \item[(P3)]{\it Maximally entropic ensemble} (MEE):  the von Neumann entropy of the average state $\rho=\E_\psi[\psi]$ is maximal among all other ensembles with the same complexity (P1) and  temperature (P2).
+\end{enumerate}
+ 
+Property (P1) guarantees that any state in the ensemble is far from equilibrium and physically relevant, (P2) controls the effective temperature of  the ensemble, and (P3) implies that the ensemble is large, in a precise sense. Our main result establishes the quantum thermalization of any ensemble satisfying these three properties at high temperature: 
+\begin{theorem}[Quantum thermalization]
+\label{th:main}
+Consider any translation invariant, geometrically local Hamiltonian for $N$ qubits in $D$-dimensional lattice with nondegenerate spectral gaps. Below a certain threshold inverse temperature $\beta_{*}>0$ (independent of $N$), any ensemble satisfying properties (P1--3)
+ thermalizes \textup{[}i.e., satisfies Eq.~\eqref{eq:ensembletherm}\textup{]}, with  finite-size corrections $\varepsilon(N)\leq O\big(N^{-{1/2}+\delta}\big)$ for any $\delta>0$ and geometrically local region $A$ of constant size. 
+\end{theorem}
+
+In particular, if we consider an ensemble of trivial complexity $\mathcal{C}=0$, we establish a statement about thermalization of initial product states:
+\begin{corollary}
+Under the conditions of Theorem~1, any maximally entropic ensemble of pure product states at inverse temperature $\beta\leq \beta_*$ thermalizes.
+\end{corollary}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\columnwidth]{fig2.pdf}
+    \caption{{\bf Flowchart for our proof of quantum thermalization}. We summarize logical implications among our results (blue), previously-known results (green), and assumptions (orange).}
+    \label{fig:log-flow}
+\end{figure}
+
+The proof of Theorem 1 is enabled by synthesizing a number of previously-established and newly-developed technical results, summarized by the flowchart in Fig.~\ref{fig:log-flow}. Among them, three particular results are pivotal. First, 
+we introduce a notion that we call 
+\emph{energy dispersed Gibbs ensembles} (EDGEs) --- these are ensembles of pure states, wherein individual states are typically supported in many energy eigenstates (energy dispersed), while their collection averages to the Gibbs state (Gibbs ensemble).
+By adapting previous results (the weak ETH~\cite{Biroli2010,Mori2016,Brandao2019,Alhambra2020} and quantum equilibration theorems~\cite{Linden2009}), our EDGE Theorem shows that EDGEs thermalize under the nondegenerate spectral gaps condition, as long as the Gibbs state has finite correlation length, which provably occurs at high enough temperature~\cite{Kliesch2014} $|\beta| < \beta_*^{\textrm{(corr)}}$. Second, we note that any maximally entropic ensemble of shallow-complexity states at high temperature is a Gibbs ensemble. This follows from a recent result regarding the separability of Gibbs states~\cite{Bakshi2024}, which proves the existence of a Gibbs ensemble consisting of product states at sufficiently high temperature $ |\beta| < \beta_*^{(\mathrm{sep})}$. Finally, using the translation invariance, we show that any high-temperature Gibbs ensemble of shallow-complexity states must also be energy dispersed, and thus constitute an EDGE. We now give an overview of these  results, with full technical details available in the Supplementary Material. 
+
+\section*{EDGE Theorem}
+We begin by formally introducing EDGEs.
+\begin{definition}[Energy dispersed Gibbs ensemble] For any $N$-qubit Hamiltonian $H$ with Gibbs state $g_\beta$, an ensemble of states $\mathcal{E}_\beta$ is an EDGE if it satisfies the following two conditions:
+\label{def:EDGE}
+\begin{enumerate}
+    \item[(a)] [Gibbs ensemble] The average of the ensemble is close to $g_\beta$,
+    \begin{equation}
+        \Big\|\E_{\psi}[\psi]- g_\beta\Big \|\leq2^{-N}\varepsilon_{\mathrm{GE}}(N),
+    \end{equation} where $\norm{\,\cdot\,}$ is the usual trace norm.
+    \item[(b)][Energy dispersion] The average inverse participation ratio (IPR) in the energy eigenbasis $\{\ket{E_j}\}_j$ is upper bounded as
+    \begin{equation}
+         \E_{\psi}\Big[\sum_{j=1}^{2^N} \abs{\braket{E_j}{\psi}}^4\Big]\leq\varepsilon_{\mathrm{ED}}(N).
+    \end{equation}
+\end{enumerate}
+  The two functions $\varepsilon_{\mathrm{ED}}(N)$ and $\varepsilon_{\mathrm{GE}}(N)$ should be nonnegative and vanish in the thermodynamic limit $N\to \infty$, but otherwise can be arbitrary.  
+\end{definition}
+
+ The dispersion in the energy eigenbasis is measured by a small IPR $\sum_j\abs{\braket{E_j}{\psi}}^4$, which is the inverse of the so-called effective dimension or participation ratio, that estimates the number of eigenstates on which $\ket{\psi}$ is supported.
+
+Our next result shows that typical states in an EDGE thermalize as long as the Gibbs state has finite correlation length. Finite correlation length means that correlations between any pair of observables decay at least exponentially fast in their distance (up to a boundary-dependent factor). This condition holds below a certain constant inverse temperature $\beta_*^{\mathrm{(corr)}}$ for any local Hamiltonian in any geometry~\cite{Kliesch2014} (see Supplementary Material).
+
+
+\begin{theorem}[EDGE Theorem]
+\label{th:EDGE}
+Consider any translation invariant, geometrically local Hamiltonian for $N$ qubits in $D$-dimensional lattice with nondegenerate spectral gaps.
+    Let $\mathcal{E}_\beta$ be an EDGE and assume that the Gibbs state $g_\beta$ has finite correlation length.
+    Then, for any geometrically local  region $A$ with a constant number of qubits $N_A$,  \begin{align}
+    \nonumber
+        \E_{\psi}& \E_t \left[\norm{g_\beta-\psi(t)}_A \right] \leq\\& O(N^{-\gamma})+2\varepsilon_{\mathrm{GE}}(N)+{2^{N_A}} \varepsilon_{\mathrm{ED}}(N)^{1/2}, \label{eq:boundav}
+    \end{align}
+for any $\gamma<1/(D+1)$ at any temperature and for any $\gamma<1/2$ at sufficiently high temperature.
+\end{theorem}
+ Our proof of Theorem~\ref{th:EDGE} is inspired by Ref.~~\cite{Huang2019}. Below we present the key ideas, with the full  technical details available in the  Supplementary Material.  
+
+\begin{proof} Quantum thermalization, $\norm{\psi(t)-g_\beta}_A \to 0$, can be split into two fine-grained statements.
+First, we show equilibration, which dictates that pure quantum states at late times become locally indistinguishable from their time-averaged mixed state $\rho_\infty\coloneqq \E_\tau[\psi(\tau)]$, i.e., $\norm{\psi(t)-\rho_\infty}_A \to 0$.
+Second, we prove a property akin to ergodicity, the local equivalence between temporally and thermally averaged ensembles $\norm{\rho_\infty-g_\beta}_A \to 0$. Once these two statements are proven, one obtains the desired result via a triangle inequality.
+
+A sufficient condition for quantum equilibration is well known when assuming nondegenerate spectral gaps: the vanishing of the IPR~\cite{Linden2009}, leading to 
+\begin{equation}
+    \E_{\psi}\,\E_t \left[\norm{\psi(t)-\rho_\infty}_A \right] \leq {2^{N_A}} \E_{\psi}\Big[\sum_{j=1}^{2^N} \abs{\braket{E_j}{\psi}}^4\Big] ^{1/2}, 
+    \nonumber \label{eq:IPRBound}
+\end{equation} 
+which gives the last term in Eq.~\eqref{eq:boundav} upon using property~(b) of an EDGE. 
+
+To prove the equivalence of ensembles, we utilize a modified version of a seminal result, called the weak eigenstate thermalization hypothesis (weak ETH)~\cite{Biroli2010,Mori2016,Brandao2019,Alhambra2020}. 
+\begin{prop}[A corollary of the weak ETH]
+\label{prop:weaketh}
+     Consider any translation invariant, geometrically local Hamiltonian for $N$ qubits in a $D$\nobreakdash-dimensional periodic lattice, with eigenbasis $\{\ket{E_j}\}_j$ which is common to the translation operator. Assume that the Gibbs state $g_\beta$ has finite correlation length and consider a geometrically local region $A$ with a constant number of qubits.  Then, \begin{equation}
+        \sum_{j=1}^{2^N} \expval{g_\beta}{E_j} \big\|\dyad{E_j} - g_\beta\,\big \|_A\leq O(N^{-\gamma}),
+    \end{equation} 
+    for any $\gamma<1/(D+1)$ at any temperature and for any $\gamma<1/2$ at sufficiently high temperature.
+\end{prop}
+The proof of Proposition~\ref{prop:weaketh}, which leverages results from Refs.~\cite{Anshu2016,Alhambra2020,Kuwahara2020}, is available in the  Supplementary Material.
+By applying this result to $\rho=g_\beta$, we establish the equivalence between the thermal and temporal ensembles with bounded error:
+\begin{align}
+\E_\psi \norm{\rho_\infty-g_\beta}_A &= 
+\E_\psi \Big\| \sum_j \abs{\braket{E_j}{\psi}}^2 (\dyad{E_j} - g_\beta)  \Big\|_A
+\nonumber
+\\
+&\leq \sum_{j}\E_{\psi} \big[ \expval{\psi}{E_j}\big] \big\|\dyad{E_j} - g_\beta\big\|_A  \nonumber \\
+&\leq \sum_j p_j \big\| \dyad{E_j} - g_\beta\big\|_A + 2\varepsilon_{\mathrm{GE}}(N),
+\nonumber
+\end{align}
+where we used $\rho_\infty = \sum_j  \abs{\braket{E_j}{\psi}}^2  \dyad{E_j} $ for a given $\ket{\psi}$ (owing to the nondegenerate spectral gap condition) in the first line, the triangle inequality in the second line, and the substitution of $\E_\psi[\psi] \approx g_\beta$ up to a bounded error $2^{-N} \varepsilon_{\mathrm{GE}}(N)$ 
+in the third line.
+This completes the proof.
+\end{proof}
+In the Supplementary Material we present generalizations of the EDGE theorem to systems with additional conserved quantities, generalized Gibbs ensembles~\cite{Vidmar2016} and finite time~\cite{Short2012}.
+
+
+\section*{EDGEs of shallow complexity at finite temperature}
+While we have proven the thermalization of typical states in EDGEs, it remains to show explicit examples or at least the existence of these ensembles under physical conditions. 
+At infinite temperature, they can be easily constructed ---
+the random product-state ensemble
+constitutes an EDGE, regardless of the Hamiltonian. 
+At finite temperature, however, such ensembles necessarily depend on the details of the Hamiltonian. In what follows, we prove that EDGEs of shallow complexity always exist at high temperature.
+We establish this in two steps.
+First, we show that, at high enough temperature, any maximally entropic ensemble (P3) of any complexity $\mathcal{C}$ (including the most stringent case $\mathcal{C}=0$) are Gibbs ensembles.
+Second, we show that whenever $\mathcal{C}(N)$ is shallow (P1), such ensemble is energy dispersed.
+\begin{lemma}
+\label{lemm:HT-MEE-GE}
+For any geometrically local Hamiltonian and any choice of complexity $\mathcal{C}(N)$, there exists a constant threshold  $\beta_*^{(\mathcal{C})}\geq \beta_*^{(\mathrm{sep})}$ such that any maximally entropic ensemble  $\mathcal{E}_{\beta,\mathcal{C}}$ with complexity $\mathcal{C}$ and inverse temperature $|\beta|\leq \beta_*^{(\mathcal{C})}$ averages to the Gibbs state, $\E_{\psi}[\psi]=g_\beta$.
+Furthermore, the threshold temperature does not increase as the complexity increases: $\beta_*^{(\mathcal{C})} \geq \beta_*^{(\mathcal{C'})}$ if $\mathcal{C}\geq \mathcal{C'}$.
+\end{lemma}
+
+The statement follows directly from a recent result from quantum information theory. Reference~~\cite{Bakshi2024} proves that the Gibbs state of any local Hamiltonian below a threshold inverse temperature $\beta_*^{(\mathrm{sep})}>0$ is separable, by an explicit construction of a product-state Gibbs ensemble. Because the Gibbs state uniquely maximizes the von Neumann entropy, this ensemble is a maximally entropic ensemble with complexity $\mathcal{C}=0$ and thus any other maximally entropic ensemble at the same temperature also must average to same unique Gibbs state.
+As the complexity constraint is relaxed away from product states, the threshold temperature cannot increase. It is not clear if it strictly decreases, i.e., if the Gibbs state at lower temperatures can be unraveled into an ensemble of low complexity states. This question deserves future investigation. 
+ 
+Now we turn to show the energy dispersion, for which we leverage the translation invariance.
+\begin{theorem}[Bound on average IPR]
+\label{th:boundonIPR}
+     In a periodic lattice of $N$ qubits, consider an ensemble $\mathcal{E}$ of pure states with shallow complexity $\mathcal{C}$, whose average state $\rho=\E_{\psi\in \mathcal{E}}[\psi]$ satisfies (i)~translation invariance, (ii)~finite correlation length, and (iii)~exponentially small subsystem purity $[\tr(\rho_A^2)\leq e^{-\Omega(N_A)}]$. Then, the average IPR in an eigenbasis $\{\ket{j}\}_j$ of the translation operator is bounded,
+    \begin{equation}
+    \label{eq:boundofIPR}
+        \E_{\psi}\Big[\sum_{j=1}^{2^N} \abs{\braket{j}{\psi}}^4\Big]\leq O(N^{-1+\delta})
+    \end{equation} for any $\delta>0$.
+\end{theorem}
+
+We prove in the Supplementary Material that the three properties required on $\rho$ in Theorem~\ref{th:boundonIPR} are satisfied by the Gibbs state at high temperatures $|\beta|<\beta_*$, so taking $\ket{j}=\ket{E_j}$, and combining
+Theorem~\ref{th:boundonIPR},
+Lemma~\ref{lemm:HT-MEE-GE} and the EDGE Theorem we obtain our main result, Theorem~\ref{th:main}.  While the detailed proof of Theorem~\ref{th:boundonIPR} is presented in the Supplementary Material, below we illustrate the key intuition by proving a simplified version in 1D.
+\begin{prop} \label{prop:compbasis}The average IPR on any eigenbasis $\ket{j}$ of the translation operator over the uniform ensemble of computational basis states $\ket{b}$ with $b \in \{0,1\}^{N}$ is upper bounded
+    \begin{align}
+\label{eq:boundIPRcomstates}
+         \E_{b\in \{0,1\}^{N}}\Big[\sum_{j=1}^{2^N}\abs{\braket{j}{b}}^4\Big]\leq \frac{1}{N} + O(2^{-N/2}).
+     \end{align}
+\end{prop}
+
+Note that Proposition~\ref{prop:compbasis} combined with the EDGE Theorem already proves a novel result: that a random computational basis state will typically thermalize to infinite temperature for any translation-invariant Hamiltonian with nondegenerate spectral gaps in 1D.
+
+\begin{proof}
+          The central idea is to divide the bitstrings ${b\in\{0,1\}^{N}}$ that enumerate the states into two different groups and bound their contributions to the average IPR separately: periodic bitstrings, which are invariant under some nontrivial translation on the circle, and aperiodic ones, which are not equal to any of their nontrivial translations  (see Fig.~\ref{fig:periodicity}a).
+          The former group constitutes a vanishingly small fraction among all $2^N$ possibilities, hence their contribution becomes small. Specifically, since the period cannot be longer than $N/2$, there are at most $O(2^{N/2})$ distinct periodic bitstrings, leading to the second term in Eq.~\eqref{eq:boundIPRcomstates}.
+          The second, aperiodic group contains the majority of the bitstrings, but their overlaps with the translation operator eigenstates are necessarily small.
+          Specifically, for $N$ distinct bitstrings $b_1, b_2, \dots, b_N$ which are translations of each other, their overlaps with an translation operator eigenstate must be the same up to a global phase, resulting in a bound $\abs{\braket{j}{b}}^2\leq 1/N$. This leads to the first term in Eq.~\eqref{eq:boundIPRcomstates}, completing the proof.
+\end{proof}
+
+ Theorem~\ref{th:boundonIPR} is proven by extending the previous argument to arbitrary shallow-complexity states defined on 1D or higher-dimensional lattices.
+ This generalization involves solving two nontrivial complications.
+ First, unlike the bitstring case, one cannot sharply differentiate periodic versus aperiodic states because generic states have a nonzero overlap with their translations. This is overcome by introducing {\it approximately periodic states}, which are those states whose overlap with some translation is above a certain threshold (Fig.~\ref{fig:periodicity}b). 
+ Second, in general bounding the contribution to the IPR from approximately periodic states requires going beyond simple counting. For this we utilize property (ii), the finite correlation length of $\rho$. Intuitively, approximately periodic states cannot be weighted by high probabilities in the ensemble because otherwise they would induce long-range correlations in $\rho$ (see Fig.~\ref{fig:periodicity}). This argument implicitly requires  that the local regions $A$ and $B$ have a sufficient amount of entropy to support the correlation, hence property (iii).
+ 
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\columnwidth]{fig3.pdf}
+    \caption{{\bf Schematic illustrations of product states on 1D or 2D lattices.}
+    {\bf a} Periodic (left) and aperiodic (right) computational basis states in 1D.
+    {\bf b}~Approximately periodic product state in 2D: qubit configurations in regions A and B separated by a period are similar, giving rise to long-range  correlations. } 
+    \label{fig:periodicity}
+\end{figure}
+
+
+\section*{Generalized Gibbs state and finite-time thermalization}
+So far we have focused on thermalization to the canonical ensemble, where the Gibbs state is specified by only one conserved quantity: energy. In the Supplementary Material we present  generalizations of our results for thermalization to generalized Gibbs states $g_{\{\lambda_i\}}\propto \exp(-\sum_i \lambda_i Q_i)$ with a constant number of conserved quantities $[Q_i,H]=0$. An analogous statement to Theorem 1 holds if $\max_i|\lambda_i|\leq \lambda_*$ for a certain threshold $\lambda_*$ which is independent of the system size (a generalization of {\it high temperature}). Our result is applicable also to certain integrable systems~\cite{LevkovichMaslyuk2016}, as long as the initial state is drawn from a generalized maximally entropic ensemble in which only a finite number of generalized chemical potentials $\lambda_i$ are nonzero.
+
+Furthermore, while so far we have only discussed thermalization in the infinite-time limit, our work can be improved to provide finite-time statements leveraging the results from Ref.~\cite{Short2012}. In the Supplementary Material we present a bound on the thermalization time in terms of the inverse of the minimal {\it gap of gaps} which is expected to be exponentially small in the system size.
+Such exponential dependence might me unavoidable in our setting, as recent developments identify translation-invariant systems which can thermalize only after exponentially long timescales~\cite{Balasubramanian2024}.
+ It is an important question to identify what additional physical  conditions can guarantee a fast quantum thermalization in closed quantum systems.
+
+\section*{Discussion}
+It has been widely expected that statistical mechanics should be understood as an emergent phenomenon out of a microscopic quantum description~\cite{Gogolin2016,Wallace2021,Popescu2006}. Our rigorous results prove this expectation in a  large class of models.
+We stress that even at high temperature where the Gibbs state is separable, quantum thermalization necessitates a large amount of entanglement. The system is initialized in a low-entanglement state which eventually becomes locally indistinguishable from the volume-law entropic Gibbs state, implying that the entanglement entropy of any subsystem grows over time and saturates to a volume-law scaling.
+
+Our Theorem~\ref{th:main} establishes a  universal statement of quantum thermalization which is agnostic of the details of the Hamiltonian. In practice, however, one often has access to more fine-grained information, and our several other  technical results might be useful. For example, in 1D systems, the Gibbs state always has a finite correlation length, so the the EDGE theorem is applicable at any temperature.
+
+Our work leaves several other questions and generalizations open. First, in going beyond translation invariant systems, one open question is whether one can prove a version of the weak ETH in the presence of weak disorder. However, strongly disordered systems in 1D systems are largely discussed to exhibit many-body localization~\cite{Basko2006,Nandkishore2015,Abanin2019}, which, if exists, would constitute a robust violation of quantum thermalization.
+
+Second, it would be desirable to  prove that the nondegenerate gap condition is generically satisfied. Unlike the translation invariance and the high temperature conditions, the nondegenerate gap condition is hidden in the energy spectrum, and hence difficult to check. Nevertheless, it is expected to  generically hold true, in a precise sense.
+Violations of the nondegenerate spectral gap condition are proven to be zero-measure for arbitrary local Hamiltonians~\cite{Huang2021}, implying that those are rare, fine-tuned exceptions.
+For translation-invariant Hamiltonians, the same is conjectured to hold for every system size $N$~\cite{Huang2019}, but has not yet been rigorously proven. A breakdown of this conjuncture would have counterintuitive consequences: that for some values of $N$,  every translation-invariant Hamiltonian  necessarily has at least one gap degeneracy and consequently hidden noninteracting degrees of freedom. This seems unlikely, and has been already ruled out by explicit numerical tests for relatively small $N$~\cite{Muller2015}.
+
+Third, it is important to prove thermalization at lower temperatures.
+Away from critical points, even at low temperature, the thermal system may be described by (a mixture of a few) Gibbs state(s) with finite correlation length. A nontrivial task is to show whether or not such Gibbs states can be unraveled into an ensemble of pure shallow-complexity states.
+This structural question is very interesting on its own.
+
+
+More broadly, one should investigate the thermalization of more general physical systems beyond qubits on lattices, such as bosonic particles with unbounded local Hilbert-spaces, those possessing non-abelian symmetries (e.g., arising from spatial inversion), and quantum field theories; with the ultimate aim of 
+constructing a universal framework explaining the emergence of statistical mechanics in quantum systems.
+
+\begin{acknowledgments}
+We thank 
+A.~M.~Alhambra,
+A.~Anshu,
+A.~Bakshi,
+S.~Balasubramanian,
+F.~Brand\~ao,
+J.~Eisert,
+J.~Haferkamp,
+A.~Harrow,
+W.~W.~Ho,
+Y.~Huang,
+I.~H.~Kim,
+A.~Liu,
+Y.-J.~Liu,
+D.~Mark, 
+D. Ranard,
+and 
+P. Reimann
+for insightful conversations and feedback on earlier versions of this preprint. In particular, we acknowledge A.~M.~Alhambra for a detailed discussion at the initial stage of this work and Y.~Huang for a careful explanation of the techniques used in Ref.~~\cite{Huang2019}, some of which are also utilized in the present work. This work was supported by the Center for Ultracold Atoms (an
+NSF Physics Frontiers Center; PHY-2317134), NSF CAREER (DMR-2237244), and the Heising-Simons Foundation (grant \#2024-4851). S.C. also acknowledges support from the Sloan Foundation through
+a Sloan Research Fellowship.
+\end{acknowledgments}
+
+
+
+\bibliography{references}
+\bibliographystyle{naturemag}
+
+\end{document}
