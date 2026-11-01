@@ -8,12 +8,18 @@ The [problem](../input/39-syk-r-charge-concentration.md) and [input authority](.
 
 The current strongest cache result excludes every actual raw second-compound source whose full body quadratic shadow has dimension at most five, for odd $q\ge9$. For coefficient rank two, the remaining necessary pairs of auxiliary response dimension and body shadow dimension are $(6,6),(5,6),(5,7)$ for odd $q\ge11$. The first uniform missing RC group is still $H_C^{q+1}$ at $N=3q+3$. Completing the second compound alone would leave higher corrected transfer terms and the all-dimension induction.
 
+## Completed batch
+
+The [result](../output/RESULT.md) records the full new rank-two exclusion for odd $q\ge9$, the linear-cover obstruction, the exact quotient-pencil interface, the paired-volume Lefschetz model, and the sharp original-support matching obstruction. The first batch was committed and synchronized as `6ce93b9`; the following natural batch extends its scalar projection theorem to every positive even body label.
+
+No nonzero generic raw second-compound source now has coefficient rank at most two. The inherited three rank-two interfaces are closed by the combined actual-net theorem. This is not a complete second-compound or RC conclusion.
+
 ## Active direction
 
-* Actual rank-two source geometry: use the same alternating net, retain singular pencils, and investigate equivariant fixed tensors as an alternative to general pencil classification.
-* Body growth: use the critical quadratic isomorphism $\Delta=xz-y^2$ to constrain the next shadow stratum, with all body labels and multiplicities retained.
-* Uniform construction: seek a general witness or exact transfer mechanism that bypasses the current compound bottleneck.
-* Global obstruction: exploit the full hyperplane family or a new uniform matching mechanism to constrain a first failure in arbitrary dimension.
+* Higher coefficient rank: extend the actual highest-tensor argument to rank three or a bound growing with the auxiliary spin, retaining the same net and full body relations.
+* Body growth: classify the next small-shadow spaces using $\Delta=xz-y^2$, with all body labels and multiplicities retained.
+* Eta incidence: use the new minimum coefficient rank only together with a valid bound on the actual coefficient-span image; rank alone is insufficient.
+* Uniform construction and global obstruction: retain the explicit odd perturbation criterion, linear-cover exclusions, and actual quotient pencil for later synthesis. The common-kernel and higher-transfer conditions remain unproved.
 
 The team is assigned exploration rather than independent review. Each branch must distinguish a proved statement from a candidate mechanism and must preserve incoming boundaries and coefficient-dependent sources.
 
