@@ -1,6 +1,8 @@
 # Exceptional coherent direction
 
-Status: this batch controls larger families of coherent bath vectors and upgrades the cubic dark/bright decomposition to every individual independent bath eigenvector. A uniform lower bound throughout a resonant energy window remains unproved. The statements below use the actual independent Gaussian quartic/cubic model; no substitute ensemble is used in the positive results. The new derivations have not received independent review.
+Status: this batch controls larger families of coherent bath vectors and upgrades the cubic dark/bright decomposition to every individual independent bath eigenvector. The proposed uniform positive lower bound throughout all resonant energy windows has since been disproved by [the positive-filter construction](resonant-kernel-obstruction.md). The positive results below remain valid for the actual independent Gaussian quartic/cubic model. Their derivations have not received independent review.
+
+The subsequent [cubic coefficient identity](cubic-coefficient-norm.md) improves the restricted-isometry support size from order $\sqrt L$ to order $L$. This still permits the much larger coherent near-kernel spaces in resonant windows.
 
 ## Setup
 

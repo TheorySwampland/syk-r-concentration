@@ -1,6 +1,6 @@
 # Local-source spectral flow
 
-Status: the exact local diagonal is reduced to a source derivative, and the independent quartic law gives uniform near-evenness of the entire ordered source spectrum at scale $N^{-3/4}$. This controls finite source secants uniformly over all eigenvalue indices. It does not yet control the derivatives at zero; the precise missing quantity is an integrated microscopic curvature remainder. The derivation has not received independent review.
+Status: the exact local diagonal is reduced to a source derivative, and the independent quartic law gives uniform near-evenness of the entire ordered source spectrum at scale $N^{-1}$. The sharper scale uses the subsequent cubic-specific coefficient bound. It controls finite source secants uniformly over all eigenvalue indices, but does not yet control the derivatives at zero; the precise missing quantity is an integrated microscopic curvature remainder. The derivation has not received independent review.
 
 The [entry](../ENTRY.md) was reread in full. The [realized resonant-kernel obstruction](resonant-kernel-obstruction.md) is taken as established rather than revisited. Because that obstruction concerns coherent quasimodes, this route works directly with exact eigenvalues and their derivatives.
 
@@ -68,7 +68,7 @@ $$
 \Pr\!\left[
 \sup_{|t|\le h_0}\max_{j\le D}
 |\lambda_j(J,t)-\lambda_j(J,-t)|
->C N^{-3/4}
+>C N^{-1}
 \right]\le Ce^{-cN}.
 \quad}
 \tag{2}
@@ -78,19 +78,19 @@ The estimate includes all ordered eigenvalues, rather than only a typical index 
 
 ### Conditional Gaussian Lipschitz bound
 
-Let $M=\binom N4$. Factoring out $\gamma_r$, the difference between two realizations of $H_r$ is a cubic Clifford sum, up to a scalar phase and multiplication by a unitary. The deterministic odd-degree estimate from [cubic-frame-concentration.md](cubic-frame-concentration.md) gives
+Let $M=\binom N4$. Factoring out $\gamma_r$, the difference between two realizations of $H_r$ is a Hermitian cubic Clifford sum with real coefficients, up to a scalar phase and multiplication by a unitary. The sharper deterministic estimate from [cubic-coefficient-norm.md](cubic-coefficient-norm.md) gives
 
 $$
 \|H_r(g)-H_r(g')\|_{
 \mathrm{op}}
-\le\frac{C_3N^{3/4}}{\sqrt M}\|g-g'\|_2
-\le C N^{-5/4}\|g-g'\|_2.
+\le\frac{C_3\sqrt N}{\sqrt M}\|g-g'\|_2
+\le C N^{-3/2}\|g-g'\|_2.
 \tag{3}
 $$
 
 The cubic supports here omit $r$; restricting the coefficient family does not weaken that deterministic estimate. The fixed matrix $H_{\bar r}+tA$ is immaterial to the bound.
 
-Weyl's inequality makes every ordered eigenvalue $\sigma_N$-Lipschitz in $g$, where $\sigma_N\le CN^{-5/4}$. The odd response $F_j(g,t)$ is consequently $2\sigma_N$-Lipschitz. Its conditional mean is zero by (1). Gaussian concentration gives
+Weyl's inequality makes every ordered eigenvalue $\sigma_N$-Lipschitz in $g$, where $\sigma_N\le CN^{-3/2}$. The odd response $F_j(g,t)$ is consequently $2\sigma_N$-Lipschitz. Its conditional mean is zero by (1). Gaussian concentration gives
 
 $$
 \Pr_g\bigl(|F_j(g,t)|>u\mid H_{\bar r}\bigr)
@@ -98,7 +98,7 @@ $$
 \tag{4}
 $$
 
-Choose $u=K\sigma_N\sqrt N$ with a sufficiently large fixed $K$. The exponential index count $D=\exp((\log2)N/2+O(1))$ is absorbed by (4). To cover $|t|\le h_0$, use a grid of spacing proportional to $u$. Since $\|A\|=1$, each ordered eigenvalue is one-Lipschitz in $t$, and $F_j$ is two-Lipschitz. The grid has only $O_{h_0}(N^{3/4})$ points. Increasing the fixed constant absorbs this polynomial factor and interpolation error. The conditional bound is uniform in $H_{\bar r}$, so averaging it proves (2).
+Choose $u=K\sigma_N\sqrt N$ with a sufficiently large fixed $K$. The exponential index count $D=\exp((\log2)N/2+O(1))$ is absorbed by (4). To cover $|t|\le h_0$, use a grid of spacing proportional to $u$. Since $\|A\|=1$, each ordered eigenvalue is one-Lipschitz in $t$, and $F_j$ is two-Lipschitz. The grid has only $O_{h_0}(N)$ points. Increasing the fixed constant absorbs this polynomial factor and interpolation error. The conditional bound is uniform in $H_{\bar r}$, so averaging it proves (2).
 
 ### Uniform finite-source response
 
@@ -109,12 +109,12 @@ $$
 \max_j\left|
 \frac{\lambda_j(J,h_N)-\lambda_j(J,-h_N)}{2h_N}
 \right|
-=O_{\Pr}\!\left(\frac{N^{-3/4}}{h_N}\right).
+=O_{\Pr}\!\left(\frac{N^{-1}}{h_N}\right).
 \quad}
 \tag{5}
 $$
 
-In particular, the symmetric secant slopes vanish uniformly when $h_NN^{3/4}\to\infty$. At the natural source scale $h_N\asymp N^{-1/2}$ their maximum is $O_{\Pr}(N^{-1/4})$.
+In particular, the symmetric secant slopes vanish uniformly when $h_NN\to\infty$. At the natural source scale $h_N\asymp N^{-1/2}$ their maximum is $O_{\Pr}(N^{-1/2})$.
 
 This is an exact ordered-spectrum response estimate at a shrinking source scale. It is not a derivative estimate. Avoided crossings can redistribute the branch response within the source interval while preserving (5).
 
@@ -156,7 +156,7 @@ $$
 Combining the new iid estimate with (7), a sufficient additional condition is a source window $h_N\le h_0$ on which the relevant branches are simple and
 
 $$
-\frac{N^{-3/4}}{h_N}\longrightarrow0,
+\frac{N^{-1}}{h_N}\longrightarrow0,
 \qquad
 \max_{j:\,|\lambda_j(0)|\le1}
 \frac1{h_N}\int_{-h_N}^{h_N}(h_N-|t|)\chi_j(t)\,dt
@@ -170,12 +170,14 @@ For example, a uniform susceptibility bound $\chi_j(t)\le B_N$ would give
 
 $$
 \max_{j\text{ central}}|a_j(0)|
-\le C\frac{N^{-3/4}}{h_N}+h_NB_N
+\le C\frac{N^{-1}}{h_N}+h_NB_N
 $$
 
-on the common event. Choosing the source width optimally would require $B_N=o(N^{3/4})$, as well as an admissible simple-branch interval containing that width. This is a sufficient hypothesis, not an established property of SYK. Replacing $B_N$ by a reciprocal nearest-level spacing makes the requirement much stronger and exposes the microscopic gap cost rather than eliminating it.
+on the common event. Choosing the source width optimally would require $B_N=o(N)$, as well as an admissible simple-branch interval containing that width. This is a sufficient hypothesis, not an established property of SYK. Replacing $B_N$ by a reciprocal nearest-level spacing makes the requirement much stronger and exposes the microscopic gap cost rather than eliminating it.
 
 The punctured-resolvent identity in the curvature record gives a positive representation of $\chi_j$ with the eigenstate pole explicitly removed. No mesoscopic resolvent estimate is substituted for that identity near zero spectral resolution.
+
+Subsequent continuation: [source-regularization.md](source-regularization.md) proves that the positive triangular curvature cost cannot vanish at widths $h_N\asymp N^{-1/2}$ or larger, despite the small symmetric secants. It also quantifies the loss from random-source smoothing. The remaining positive-curvature option requires a smaller source width, while a signed-curvature approach must preserve its microscopic cancellation.
 
 ## Convexity and Gaussian symmetry do not finish the argument
 

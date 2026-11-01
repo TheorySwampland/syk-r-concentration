@@ -2,6 +2,8 @@
 
 Status: a uniform, interaction-dependent concentration statement is proved below. Every vector of an independent bath eigenbasis has asymptotically the same total cubic coupling strength, simultaneously over exponentially many basis vectors. This is a positive partial result for the cavity route, but it does not control coherent combinations of those vectors or energy-resolved coupling. The derivation has not received independent review.
 
+The cubic-specific [square identity](cubic-coefficient-norm.md) improves the coefficient-to-operator bound below to $O(\sqrt L)$ at degree three. It upgrades the independent-basis relative strength error to $O(L^{-1/2})$ and gives restricted isometry on $cL$ basis coordinates. The general-degree bounds and derivations in this record remain valid.
+
 ## Deterministic odd-degree coefficient estimate
 
 Let $L$ be an even number of bath Majoranas and let $\Gamma_S$ be Hermitian Clifford monomials with unit square. For every fixed integer $q\ge1$, including odd $q$, there is a constant $C_q$ such that

@@ -38,6 +38,8 @@ $$
 
 The center in these statements is common to the entire selected subspace. Neither (1) nor (2) says that the subspace contains an exact eigenvector. Its dimension is still a vanishing fraction of $D_N$, and its residual has no established microscopic-spacing bound.
 
+The subsequent quantitative improvement below gives, for every fixed $m$ and $0<c<1$, residual $O(N^{-1/2}(\log N)^{-c})$ and dimension at least $D_NN^{-1/2-o(1)}$. It uses the new bounded-product endpoint theorem in place of a nonquantitative diagonal choice. The slowly growing-subsystem statement above remains qualitative.
+
 ## Bath model
 
 Use the decomposition from [the subsystem quasimode construction](subsystem-quasimode.md). There are $L=N-2m$ bath Majoranas. Write $G_L$ for the variance-one pure quartic bath and
@@ -282,8 +284,106 @@ $$
 
 The upper bound $2(1-2^{-m})$ holds for every density matrix by convexity and its value on pure states. This proves (3), uniformly over the entire projected subspace, also for the slowly growing choice of $m_N$.
 
+## A quantitative logarithmic improvement
+
+The [bounded-product endpoint theorem](bounded-product-endpoint.md), based on [the impurity recursion](two-root-factorization.md), makes the preceding construction quantitative. For every fixed $m$, fixed $0<c<1$, and fixed central interval $J$ as above, there are deterministic $\zeta_N\downarrow0$ and a constant $C_{m,c,J}$ such that, with probability tending to one, a common-center pure-subsystem space satisfies
+
+$$
+\boxed{
+\dim\mathcal U_N\ge D_NN^{-1/2-\zeta_N},
+\qquad
+\|(H_N-e_N)|_{\mathcal U_N}\|
+\le\frac{C_{m,c,J}}{\sqrt N(\log N)^c},
+\qquad e_N\in J.
+}
+\tag{15}
+$$
+
+Its exact central-band projection has the same dimension and residual order. Uniformly over unit vectors in that image, the subsystem discrepancy differs from $2(1-2^{-m})$ by at most
+
+$$
+\frac{C_{m,c,J}}{N(\log N)^{2c}}.
+\tag{16}
+$$
+
+Here the exponent $c$ is any fixed number strictly below one. No endpoint assertion at $c=1$ or microscopic spectral resolution is made.
+
+### Choice of time and intensity error
+
+Choose constants $a,b$ and a fixed integer $p$ so that
+
+$$
+c<a<1,\qquad b>a+c,\qquad d:=a+\frac{b}{2p}<1.
+\tag{17}
+$$
+
+This is possible for every $c<1$: choose $a$ strictly between $c$ and one, then $b>a+c$, and finally choose $p$ sufficiently large. Put
+
+$$
+S_L=(\log L)^a,\qquad
+\epsilon_L=(\log L)^{-b},\qquad
+w_L=(\log L)^{-c}.
+$$
+
+The fixed-$p$ spectral moments of the finite-$L$ covariance kernel are bounded uniformly in $L$. Piecewise Taylor approximation of its feature curve therefore captures all but $O(\epsilon_L)$ of the time-kernel trace with at most
+
+$$
+M_L\le C_{m,p}\left(1+S_L\epsilon_L^{-1/(2p)}\right)
+=O_{m,p}((\log L)^d)=o(\log L)
+$$
+
+mode pairs. The retained kernel eigenvalues can be chosen at least a fixed multiple of $\epsilon_L/M_L$. The bounded-product argument has only polynomial losses in $M_L$ and this inverse threshold. Its scalar-CAR error is $L^{-1/2+o(1)}$, since $S_L=o(\log L)$. Multiplication by $2^{M_L}=L^{o(1)}$ and by those polynomial losses still gives an error smaller than any prescribed negative power of $\log L$.
+
+Consequently, the endpoint theorem supplies a subspace $\mathcal Q_L$ inside a fixed bath interval $J_0\Subset J$ such that
+
+$$
+\dim\mathcal Q_L\ge c_J2^{-M_L}d_L,
+\qquad
+Q_LV_{m,S_L}Q_L\le C_m\epsilon_L Q_L
+\tag{18}
+$$
+
+with probability tending to one. The trace of the positive discarded-kernel contribution is handled in that theorem with the same $2^{-M_L}$ factor. It is not bounded by its unconditioned trace divided by the small subspace fraction.
+
+### Energy filtering at shrinking width
+
+The filter inequality used in (8) is deterministic, so it also applies to these varying parameters. On the fixed high-probability bound $\|V_m\|\le M_m$,
+
+$$
+Q_L\Phi_{w_L}(V_m)Q_L
+\le\left[C_{m,h}w_LS_L\epsilon_L
++M_m r_h(w_LS_L)\right]Q_L.
+$$
+
+The first term is $o(w_L^2)$ by $b>a+c$. The Fourier tail $r_h(x)$ of the fixed smooth compactly supported filter decays faster than every inverse power. Since $w_LS_L=(\log L)^{a-c}\to\infty$, choosing a fixed tail power larger than $2c/(a-c)$ makes the second term $o(w_L^2)$ as well. Thus
+
+$$
+Q_L\Phi_{w_L}(V_m)Q_L=o(w_L^2)Q_L.
+\tag{19}
+$$
+
+Apply the trace counting argument (9)–(10) with spectral threshold $\eta_L=w_L^2$. It gives one bath window of half-width $w_L/\sqrt L$ whose small-intensity subspace has dimension at least
+
+$$
+c_{m,J,h}\frac{w_L2^{-M_L}d_L}{\sqrt L}
+=D_NN^{-1/2-o(1)}.
+\tag{20}
+$$
+
+All its vectors have summed cubic intensity at most $w_L^2$. The center and subspace still depend only on the bath and one-index cubic coefficient families.
+
+The independent remainder cutoff (12)–(13) discards at most half of this space, with failure $O_m(N^{-1/2})$, and gives remainder norm at most $N^{-3/4}$. Equation (14) then yields
+
+$$
+\|(H_N-e_N)|_{\mathcal U_N}\|
+\le C_m\frac{w_L}{\sqrt N}+N^{-3/4}
+\le\frac{C_{m,c,J}}{\sqrt N(\log N)^c}.
+$$
+
+Because $M_L=o(\log L)$ and $m$ is fixed, the logarithm of the additional loss in (20), beyond $N^{-1/2}$, is $o(\log N)$. Absorbing the fixed constants into a deterministic vanishing exponent proves the dimension statement in (15). The exact-band projection estimate already proved above gives (16).
+
 ## Consequence for the original target
 
-The obstruction to approximate-subsystem thermalization has the full exponential dimension rate of the Hilbert space: $\log\dim\mathcal U_N=(\log2)N/2-o(N)$. This remains compatible with exact strong diagonal ETH. A large subspace of a narrow spectral window can contain only coherent superpositions of its exact energy eigenvectors; a small residual and an exponential dimension lower bound do not force any individual eigenvector into that subspace.
+The obstruction to approximate-subsystem thermalization has the full exponential dimension rate of the Hilbert space; for fixed $m$, (15) gives the sharper fraction $N^{-1/2-o(1)}$ and an explicit logarithmic residual improvement. This remains compatible with exact strong diagonal ETH. A large subspace of a narrow spectral window can contain only coherent superpositions of its exact energy eigenvectors; a small residual and an exponential dimension lower bound do not force any individual eigenvector into that subspace.
 
 Accordingly, a method that attempts to suppress all strongly polarized vectors by an energy-residual lower bound of order $N^{-1/2}$ fails for every fixed subsystem, and even for a sufficiently slowly increasing subsystem. The exact spectral diagonal, or a substantially finer quantitative resolution, remains necessary.

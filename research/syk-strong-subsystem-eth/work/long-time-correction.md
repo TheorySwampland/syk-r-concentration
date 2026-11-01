@@ -1,6 +1,6 @@
 # A controlled pre-collision range and the missing kinetic closure
 
-Status: a logarithmic-physical-time off-flavor anticommutator bound is proved below as a consequence of the supplied Jacobian theorem. The same-flavor factorization needed for full scalar CAR remains uncontrolled at that time scale. Exact low-order corrections and a leading ladder candidate identify concrete restrictions on a kinetic argument; no dissipative collision gap or removal of the norm-edge states is claimed. New deductions await independent review.
+Status: a logarithmic-physical-time off-flavor anticommutator bound is proved below as a consequence of the supplied Jacobian theorem. The same-flavor factorization isolated here is now proved at that scale by [the dimension-decreasing impurity argument](two-root-factorization.md). Exact low-order corrections and a leading ladder candidate identify concrete restrictions on a kinetic argument; no dissipative collision gap or removal of the norm-edge states is claimed. New deductions await independent review.
 
 The full entry and the new [resonant-kernel obstruction](resonant-kernel-obstruction.md) were read before this continuation. The target remains exact strong subsystem ETH. The coherent near-kernel vectors and polarized quasimodes do not settle it.
 
