@@ -143,6 +143,8 @@ $$
 
 The equality $X_\Omega=X_{\rm can}$ is not proved. This explicit target could control all body parameters simultaneously, whereas removing any fixed number of initial layers leaves exponentially weighted channels.
 
+For every depth-zero label, the [explicit next-kernel product](../work/depth-zero-next-embedding.md) now exhausts the entire matched next kernel as one auxiliary spin representation. Its crossed pairing on $U\otimes U$ is multiplicity-free, reducing that all-label interface to scalar values at each total spin. Those scalar values and the original antisymmetric lift remain unevaluated; no all-label injection theorem follows yet.
+
 The [second-depth label-two spectrum](../work/second-depth-spectrum.md) preserves a partial next-channel result: all $M_{2,2}$ odd matched blocks are nonsingular, while an explicit even quartic and the structural boundary resonance $n=16,T=16$ retain the actual-normal obligation. Its [body model](../work/second-depth-body.md) is complete. The [reducible propagation criterion](../work/reducible-channel-propagation.md) gives an exact three-block alternative, but explicit polynomial kernels require the auxiliary seed spin $j>\max\{s,c\}$; a uniform seed-injection theorem remains unproved.
 
 ## Auxiliary and body geometry retained

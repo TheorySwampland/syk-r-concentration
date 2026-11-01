@@ -2,7 +2,7 @@
 
 Date: 2026-11-01. Status: the product embedding and its exhaustion of the matched next kernel have complete uniform derivations. The crossed pairing is specified below, but its scalar eigenvalues and the final antisymmetric lift condition have not been evaluated. Work was stopped at Owner's quota threshold; no all-label compound-injection theorem is claimed.
 
-The [entry](../ENTRY.md) was reread in full during this continuation. The complete homogeneous model is [depth-zero-body-model.md](depth-zero-body-model.md). The first-factor character argument is recorded separately in [depth-zero-first-factor.md](depth-zero-first-factor.md). All parameters remain symbolic; no finite physical-instance rank is used.
+The [entry](../ENTRY.md) was reread in full during this continuation. The complete homogeneous model is [depth-zero-body-model.md](depth-zero-body-model.md). The first-factor character argument is retained in the exhaustion proof below. All parameters remain symbolic; no finite physical-instance rank is used.
 
 ## Full physical channel
 
