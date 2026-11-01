@@ -199,3 +199,5 @@ Rescaling the Hamiltonian so that $\tau(H^2)=1$ preserves these facts. An auxili
 ## Remaining opportunity
 
 The promising interaction-specific input is the uniformly coercive random tensor map $L_{42}$, whose proof needs only $O(N^2)$ net entropy against $O(N^3)$ concentration. The unresolved step is to couple that input to state positivity or to a norm-controlled elimination of degree six and higher. Neither a coefficient-norm bound nor absence of a quadratic charge alone supplies that step.
+
+Second-batch update: [positivity-route.md](positivity-route.md) constructs a correlated quartic ensemble with this same near-isometry and an exact polarized central eigenstate, including almost-sure simplicity. Thus adding pure-state positivity or Wick representability to the near-isometry alone cannot close the hierarchy. Any successful continuation must retain more of the independent-coupling law than this projected quadratic block.

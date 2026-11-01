@@ -1,10 +1,21 @@
 # Research progress
 
-Status: **the specified quartic strong subsystem ETH proposition remains unresolved**. This first exploration batch produces several complete partial arguments, rules out two tempting proof shortcuts, identifies the correct polynomial scale of a thermal contribution, and supplies reproducible finite-size evidence. The new derivations have not received independent review.
+Status: **the specified quartic strong subsystem ETH proposition remains unresolved**. Two exploration batches give complete partial arguments, identify the polynomial scale of a thermal contribution, and isolate coherent mixing inside a bath-energy window of width $N^{-1/2}$ as a concrete unresolved issue. The new derivations have not received independent review.
 
 The complete [entry](../ENTRY.md), [input authority statement](../input/README.md), and [problem statement](../input/63-syk-strong-subsystem-eth.md) were read before starting. The task is to decide the stated probability-after-supremum assertion, with the exact normalization, positive-parity sector, subsequence $N=8k+2$, band $[-1,1]$, and fixed first $m$ modes. None of the weaker results below is being substituted for that goal.
 
-## Result
+## Current advance
+
+The second batch pursued the previously proposed positivity and one-mode covariance routes. It yields the following more specific picture.
+
+* **Uniform total coupling is established.** In any eigenbasis of the diagonal bath blocks, independent of the cubic coupling $B$, every basis vector has total coupling strength $\|B\phi_j\|^2=(8/N)(1+O_{\Pr}(N^{-1/4}))$, uniformly over the exponential number of bath eigenvectors. The precise mean is $8(N-4)/(N(N-1))$. The proof extends the supplied fermionic reduced-density-matrix estimate to odd degree three and uses Gaussian quadratic-form concentration strong enough for the union bound. This is a positive interaction-dependent estimate, but the bath components of the full eigenvectors depend on $B$ and need not be individual bath eigenvectors. See [cubic frame concentration](../work/cubic-frame-concentration.md).
+* **The coupling has coherent directions with almost zero strength.** For independent variance-one cubic operators $Q_x,Q_y$, the squared-singular-value measure of $Q_x+iQ_y$ tends to $\tfrac12\delta_0+\tfrac12\delta_4$. Its operator norm remains bounded in probability. This is consistent with the preceding entrywise result: the weakly coupled directions are coherent superpositions in an independent basis. The exact covariance channel preserves low-degree bath operators to leading order and is not a scalar trace map. See [cubic coupling](../work/cubic-coupling.md).
+* **The relevant energy scale is now explicit.** Removing one mode changes $H$ by $O_{\Pr}(N^{-1/2})$ in physical operator norm. The ratio of the averaged second energy-transfer moment to averaged total cubic coupling weight is $48/N+O(N^{-2})$. The exact self-energy identity shows that its smoothed block-mass signal vanishes when $\eta\sqrt N\to\infty$, including the supplied local law's resolution. A law at the resonant scale, followed by uniform control of the coupled eigenvectors, is needed; a scalar law above that scale cannot recover the block masses. See [cavity route](../work/cavity-route.md).
+* **Near-isometry plus state positivity is insufficient.** A correlated Gaussian quartic countermodel has the same asymptotic bilinear near-isometry, simple positive-parity spectrum, and an exactly polarized vacuum eigenstate at zero energy. It even has exact Wick factorization in that state. This is not the independent-coupling ensemble in the problem, but it rules out an implication using only the established near-isometry and pure-state constraints. See [positivity route](../work/positivity-route.md).
+
+The [time-moment route](../work/time-moment-route.md) also gives an explicit Gaussian nested-commutator bound for every moment and expansion order, and compares it with the stronger short-time Jacobian regularity in the supplied fast-mixing paper. Neither yields attenuation of the time average on times longer than $\sqrt N$. The [operator-growth source record](../work/operator-growth-source.md) distinguishes existing upper bounds on growth from the decay estimate actually needed here.
+
+## Initial result
 
 | Finding | Status and relevance | Record |
 | --- | --- | --- |
@@ -55,10 +66,12 @@ at $T=8\sqrt N$. This distinguishes the two samples before typical neighboring l
 
 The available weak bound costs $O(N^{-1})$ per deterministic eigenstate, while the band contains $D\asymp\exp((\log2)N/2)$ eigenstates. A union bound therefore fails. Rank-one delocalization concerns a different observable class, signed spectral traces allow cancellation, and the whole-band operator norm is exactly obstructed by dimension counting.
 
-The interaction-specific advance is quantitative coercivity of the quartic tensor's action on bilinears. Its stationary equation couples degree two to degree six with no small coefficient after inversion. State positivity, a norm-controlled elimination of the higher-degree hierarchy, or genuinely high moments of local time averages would be needed to turn that result into eigenstate concentration. Absence of quadratic conserved charges alone is insufficient, as the exact finite example demonstrates.
+The stationary equation couples degree two to degree six with no small coefficient after inversion. The second batch proves that even the full near-isometry statement together with state positivity cannot close this equation by itself. A norm-controlled elimination must retain additional information about the independent Gaussian coupling law. The cavity formulation exposes the same issue through coherent, nearly dark cubic-coupling directions selected jointly with the bath Hamiltonian.
 
 ## Continuation
 
-The most promising next question is whether the central-eigenstate covariance family admits a small operator-norm bound or a sufficiently small covering number under random Majorana rotations. This would resolve the one-mode case first. The next alternative is to estimate positive high moments of time-averaged local observables on scales longer than $\sqrt N$, retaining the dependence on moment order. Extending a one-resolvent law by summing coordinates or by replacing signed averages with maxima would not address the missing estimate.
+The most concrete next question is joint control of the quartic bath Hamiltonian and the cubic-generated fermionic mode within an energy strip of width $N^{-1/2}$. Uniform total strength in an independent bath basis is now proved; the missing information concerns coherent superpositions and their energy-resolved mixing. This could provide a route to the one-mode case, although resolving this scale alone would not yet prove the final eigenstate supremum. Covariance operator-norm or covering-number estimates remain possible outputs of such a mechanism rather than established consequences of projected coercivity.
 
-All statements above keep the fixed quartic ensemble and the original supremum as the final target. No proof or counterexample for that target has been obtained in this batch.
+The alternative is to estimate positive high moments of time-averaged local observables on scales longer than $\sqrt N$, retaining the dependence on moment order and exploiting cancellations in the quenched evolution. Termwise absolute Wick bounds and existing operator-growth upper bounds do not supply that decay. Extending a one-resolvent law by summing coordinates or replacing signed averages with maxima would not address the missing estimate.
+
+All statements above keep the fixed quartic ensemble and the original supremum as the final target. No proof or counterexample for that target has been obtained.
