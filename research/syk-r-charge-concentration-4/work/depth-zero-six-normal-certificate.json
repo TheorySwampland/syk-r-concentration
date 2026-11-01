@@ -1,0 +1,29 @@
+{
+  "normal_definition": "trace(adj(M) M_axial_prime), with the complete saved body pairing",
+  "casimir": "N=n(n+2)=4H; t=T(T+1)",
+  "physical_range": "n even, n>=10; stable odd 3<=T<=n-3, stable even 4<=T<=n-4",
+  "odd": {
+    "source": "depth-zero-six-odd-axial.json",
+    "actual_prefactor": "-302330880000*n**2*(T + 1)**3*(T + 2)*(T + 3)*(2*T + 3)*(2*T + 5)**2*(n - 4)*(n - 2)**2*(n + 2)**2*(n + 4)**2*(n + 6)/(T**4*(T - 2)*(T - 1)*(2*T - 1)**2*(2*T + 1)**2)",
+    "core_N_T": "N**2*(7*T + 47) + N*(10*T**4 + 6*T**3 - 38*T**2 + 50*T + 564) - 24*T**6 - 72*T**5 + 72*T**4 + 264*T**3 + 144*T**2",
+    "resonance_N_T": "N - 2*T*(T + 1) + 12",
+    "quotient_N_T": "N*(7*T + 47) + 10*T**4 + 20*T**3 + 70*T**2 + 60*T",
+    "remainder_N_T": "-4*T*(T - 5)*(T - 2)*(T + 1)*(T + 3)*(T + 6)"
+  },
+  "even": {
+    "source": "depth-zero-six-even-axial.json",
+    "actual_prefactor": "107495424000000*n**2*(T + 1)*(T + 2)**2*(2*T + 3)**3*(2*T + 5)*(2*T + 7)*(n - 4)*(n - 2)**2*(n + 2)**2*(n + 4)**2*(n + 6)/(T**2*(T - 1)**2*(2*T - 3)*(2*T - 1)*(2*T + 1)**4)",
+    "core_N_T": "N**3*(T + 6) + N**2*(-8*T**3 - 26*T**2 + 70*T + 528) + N*(-10*T**6 - 22*T**5 + 114*T**4 + 142*T**3 - 416*T**2 - 240*T + 1152) + 12*T**8 + 48*T**7 - 96*T**6 - 456*T**5 - 204*T**4 + 408*T**3 + 288*T**2",
+    "resonance_N_T": "N**2 + N*(-8*T*(T + 1) + 88) + 8*T**2*(T + 1)**2 - 112*T*(T + 1) + 192",
+    "quotient_N_T": "N*(T + 6) + 30*T**2 + 30*T",
+    "remainder_N_T": "-2*T*(T - 4)*(T - 3)*(T + 1)*(T + 4)*(T + 5)*(5*N - 6*T**2 - 6*T + 12)",
+    "reduced_normal_core": "5*N - 6*T*(T + 1) + 12",
+    "normal_resultant_N": "-4*(T - 6)*(T - 1)*(T + 2)*(T + 7)",
+    "only_even_candidate_T": 6,
+    "candidate_common_N_factor": "N - 48",
+    "physical_N_lower_bound": 120,
+    "root_discriminant_H": "2*H**2 - 16*H + 25",
+    "normal_at_quadratic_roots": "8H-30 minus/plus 6 sqrt(2H^2-16H+25)",
+    "normal_root_product_H": "-8*H*(H - 12)"
+  }
+}

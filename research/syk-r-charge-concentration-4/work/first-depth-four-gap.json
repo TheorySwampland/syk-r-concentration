@@ -1,0 +1,64 @@
+{
+  "cubic": "B**3 - B**2*(7*H + 12) + B*(14*H**2 + 54*H + 36) - 6*H**3 - 72*H**2 - 72*H",
+  "even_part": "-6*H**3 + 14*H**2*z - 72*H**2 - 7*H*z**2 + 26*H*z - 51*H + z**3 - 21*z + 36",
+  "odd_part": "14*H**2 - 14*H*z + 54*H + 3*z**2 - 20*z + 33",
+  "centered_resultant": "-8*(z - 21)*(z - 3)**2*(z**3 - 343*z**2 + 8591*z - 20633)",
+  "adjacent_resultant": "384*T**2*(T - 3)*(T + 3)**2*(T + 6)*(2*T + 3)**3*(T**6 + 9*T**5 - 307*T**4 - 1977*T**3 + 3554*T**2 + 19680*T + 2080)",
+  "factor": [
+    {
+      "polynomial": "T - 3",
+      "multiplicity": 1,
+      "rational_root": "3",
+      "positive_odd_candidate": true
+    },
+    {
+      "polynomial": "T + 6",
+      "multiplicity": 1,
+      "rational_root": "-6",
+      "positive_odd_candidate": false
+    },
+    {
+      "polynomial": "T",
+      "multiplicity": 2,
+      "rational_root": "0",
+      "positive_odd_candidate": false
+    },
+    {
+      "polynomial": "T + 3",
+      "multiplicity": 2,
+      "rational_root": "-3",
+      "positive_odd_candidate": false
+    },
+    {
+      "polynomial": "2*T + 3",
+      "multiplicity": 3,
+      "rational_root": "-3/2",
+      "positive_odd_candidate": false
+    },
+    {
+      "polynomial": "T**6 + 9*T**5 - 307*T**4 - 1977*T**3 + 3554*T**2 + 19680*T + 2080",
+      "multiplicity": 1,
+      "integer_root_exclusion": {
+        "prime": 19,
+        "reduced_factor": "T**6 + 9*T**5 - 3*T**4 - T**3 + T**2 - 4*T + 9",
+        "field_remainder": "T**6 + 9*T**5 - 3*T**4 - T**3 + T**2 - 4*T + 9",
+        "bezout_left": "T**18 + 8*T**17 - 7*T**16 + 5*T**15 + 8*T**14 - 8*T**13 - 2*T**12 - 8*T**11 + 7*T**9 - 2*T**8 - 3*T**7 - 5*T**6 + 4*T**5 - 5*T**4 + 3*T**3 - 8*T**2 + 3*T - 2",
+        "bezout_right": "-T**5 + 2*T**4 - 5*T**3 + 7*T**2 + 9*T - 3",
+        "frobenius_remainder": "T**5 - 2*T**4 + 9*T**3 - 8*T**2 - 1",
+        "compact_bezout_left": "T**4 + 6*T**3 + 5*T**2 + 7*T + 4",
+        "compact_bezout_right": "-T**5 + 2*T**4 - 5*T**3 + 7*T**2 + 9*T - 3"
+      }
+    }
+  ],
+  "common_candidate": [
+    {
+      "T": 3,
+      "common_H_polynomial": "6*(H - 6)"
+    }
+  ],
+  "spin_three": "-6*(H - 6)*(H**2 - 10*H + 12)",
+  "spin_three_shift": "u**3 + 44*u**2 + 632*u + 2968",
+  "boundary_neighbor_polynomial": "n**2*(n**4 - 78*n**3 + 1612*n**2 - 8488*n + 7296)/32",
+  "boundary_neighbor_mod_n_minus_24": "-259200",
+  "boundary_candidate_identity": "n*(n - 24)*(n - 6)*(n - 4)*(n + 2)**2/32"
+}

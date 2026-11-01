@@ -1,6 +1,6 @@
 # Research result
 
-Updated 2026-11-01. **The exact generic all-$q$, all-$N$ RC proposition remains unresolved.** For every odd $q\ge9$, the entire generic raw second-compound kernel now lies in the square of the three-generator body ideal. Every nonzero raw source has coefficient rank at least four, and every source of rank at most four has zero scalar projection. These conclusions retain all symplectic multiplicities. A general exterior-shadow theorem strengthens the eta threshold, and the first-failure analysis gives exact primary-secondary and pencil constraints. The derivations await independent review; no new complete RC parameter range is claimed.
+Updated 2026-11-01. **The exact generic all-$q$, all-$N$ RC proposition remains unresolved.** For every odd $q\ge9$, the entire generic raw second-compound kernel now lies in the cube of the three-generator body ideal. Every nonzero raw source has coefficient rank at least four, and every source of rank at most four has zero scalar projection. These conclusions retain all symplectic multiplicities. The all-label crossed polynomial now has an exact Casimir-compression model, and the actual axial and first-failure routes have further uniform constraints. The derivations await independent review; no new complete RC parameter range is claimed.
 
 The [entry](../ENTRY.md), [specified proposition](../input/39-syk-r-charge-concentration.md), and [input authority](../input/README.md) retain their original scope. The preceding unit and pinned cache result are used as starting points, without a new review campaign. The [continuation record](../work/continuation.md) tracks the active direction.
 
@@ -149,13 +149,50 @@ $$
 \chi_T=(-1)^T(c!)^2P_c^h(T(T+1)),
 $$
 
-where $P_c^h$ is an explicit monic polynomial of degree $c$, with all reduced weights specified by a finite Racah transform. The actual Frobenius crossing includes an essential partial transpose. Thus there are at most $c$ matched kernel spins in this full-product interface; interpreting them as ordinary second-compound sources still requires the original antisymmetric lift. Integer-spin zeros, that lift, and their generic deformation remain open, so no all-label injection theorem is claimed.
+where $P_c^h$ is an explicit monic polynomial of degree $c$, with all reduced weights specified by a finite Racah transform. The actual Frobenius crossing includes an essential partial transpose. The [compression theorem](../work/depth-zero-casimir-compression.md) now identifies this polynomial exactly with the determinant of the total auxiliary Casimir compressed to positive magnetic weights of sum $c+1$. All its roots are real and simple, strictly between $(c+1)(c+2)$ and $2h(2h+1)$. In particular an integer-spin root has $T\ge c+2$.
+
+The [normal-lift identity](../work/depth-zero-crossed-normal.md) equates the gauge-independent crossed normal to the actual full compound normal on antisymmetric lifts. It still retains the moving next-kernel correction: simplicity of $P_c^h$ alone does not prove a nonzero normal. The physical lift parity and normal nonvanishing remain unproved in general. The [failed recurrence](../work/depth-zero-recurrence-obstruction.md) records why these polynomials cannot be replaced by a simpler fixed-parameter three-term sequence.
 
 The [universal label-two operator](../work/primitive-kernel-equation.md) identifies the entire target quotient of every $M_{s,2}$ with $S_s\otimes\mathbb C^3$ through $\mathcal L=\Delta-2\nabla\operatorname{div}$. Consequently its complete actual raw equation is $\mathcal L(\Omega X\Omega^{\mathsf T})=0$ for skew auxiliary matrix-valued vector polynomials $X$. The same note retains an exact primitive crossed equation, unique Cartan correction, and inverse-free antisymmetry condition; their coupled rank remains unresolved.
 
-The [complete second-depth label-two theorem](../work/second-depth-injection.md) now proves generic injection on the whole $M_{2,2}$ channel for every $h\ge4$, restoring the full factor $V_{\operatorname{Sp}_{2h+2}}(2^{h-3},1^2)$. Its [actual normal](../work/second-depth-normal.md) has nonzero full-cokernel cofactor at every root of the even resonance quartic, by exact resultant and modular certificates. The [gap theorem](../work/second-depth-gap.md) separates every kernel spin by more than two, including the retained boundary $n=16,T=16$. One shared actual quadrupole deformation therefore removes the entire matched kernel. The pruned sum removes this full weighted term as well. The remaining relative-degree-two channels are $M_{1,4}$ and $M_{0,6}$ when physically present.
+The [uniform label-two next kernel](../work/uniform-label-two-next.md) extends the whole primitive embedding to every $h\ge\max\{2,s+1\}$:
+
+$$
+K_+(h,s)\cong S_{h+s}/Q^{s+1}S_{h-s-2},\qquad
+R\longmapsto\Phi_s^{-1}P_h(\partial)
+\bigl(Q\nabla R-2(s+1)xR\bigr).
+$$
+
+The parameter kernel and both degree boundaries are proved exactly. Its complete character is $R_{h+s}\oplus R_{h+s-2}\oplus\cdots\oplus R_{h-s}$. The [uniform crossed equation](../work/uniform-label-two-crossed.md) and [correction inverse](../work/uniform-label-two-correction.md) retain the scalar ideal restriction and actual antisymmetry; no mixed-radical rank bound is inferred. The [binary polarization](../work/primitive-binary-polarization.md) fixes every harmonic weight of the primitive parameter, while the [permutation obstruction](../work/primitive-crossed-differential.md) rules out replacing its crossed map by compressed three-factor exchanges alone.
+
+The [complete second-depth label-two theorem](../work/second-depth-injection.md) proves generic injection on the whole $M_{2,2}$ channel for every $h\ge4$, restoring the full factor $V_{\operatorname{Sp}_{2h+2}}(2^{h-3},1^2)$. Its [actual normal](../work/second-depth-normal.md) has nonzero full-cokernel cofactor at every root of the even resonance quartic, by exact resultant and modular certificates. The [gap theorem](../work/second-depth-gap.md) separates every kernel spin by more than two, including the retained boundary $n=16,T=16$. One shared actual quadrupole deformation therefore removes the entire matched kernel.
+
+The remaining relative-degree-two channels are now also closed: [full $M_{1,4}$ injection](../work/first-depth-four-injection.md) holds for $h\ge4$, and [full $M_{0,6}$ injection](../work/depth-zero-six-injection.md) holds for $h\ge5$. Both retain their source relations, all target relations, full multiplicities, every stable resonance, and the separate structural boundaries. The latter channel is physically absent at $h=4$.
+
+The [complete layer assembly](../work/raw-third-ideal-layer.md) therefore gives the stronger common-open theorem
+
+$$
+\boxed{\ker K_\Omega\subseteq
+\Lambda^2U\otimes(\mathcal I^3)^{q-1}
+=\Lambda^2U\otimes\bigl(\mathcal L^3\wedge\Lambda^{q-7}Z\bigr)
+\qquad(q\ge9\text{ odd}).}
+$$
+
+The exact remaining weighted index set is $a,c\ge0$, $a+2c\le h+1$, $a+c\le h-3$. The canonical Pfaffian term remains. This removes three complete source layers; it does not show that the remaining raw kernel vanishes.
 
 The [reducible propagation criterion](../work/reducible-channel-propagation.md) gives an exact three-block alternative, but explicit polynomial kernels require the auxiliary seed spin $j>\max\{s,c\}$; a uniform seed-injection theorem remains unproved.
+
+## Uniform axial body structure
+
+The [full axial star Schur reduction](../work/axial-star-schur.md) retains every source repair. Its leading map is controlled by the normalized critical multipliers $A=(y^2)^{-1}xy$, $B=(y^2)^{-1}yz$ and the complete middle Lefschetz primitive space. The [all-label rank theorem](../work/body-commutator-rank.md) proves $\operatorname{rank}[A,B]=2(s+1)$ for every $s\ge0,c\ge1$, with all higher Lefschetz spins in its kernel. The exceptional auxiliary weights are included; the full leading star rank is $(4h-3)(s+1)$.
+
+The [primitive cubic isomorphism](../work/primitive-cubic-map.md) gives the next intrinsic map, and the [repaired cubic normal](../work/axial-cubic-normal.md) has exact rank $4(s+1)$. The [middle two-variable module](../work/body-middle-quotient.md) retains the two generator families and their exact binary relation degrees. These results leave a higher-order moving kernel; they do not justify deleting its subsequent Schur corrections.
+
+The [complete quartic boundary](../work/axial-quartic-boundary.md), including its [ordered body calculation](../work/body-exceptional-quartic.md), now makes the entire remaining lowest-Lefschetz compression invertible. The [quartic layer theorem](../work/axial-quartic-layer.md) retains its coupling to the next Lefschetz layer and identifies the bulk image there. This is an actual formal elimination with a retained graph into higher components, not vanishing of the original source projection. The [general depth defect](../work/body-depth-defect.md) provides the analogous body identity at every depth; compatibility with the full successive Schur maps remains unproved.
+
+The [two-plane theorem](../work/body-middle-two-plane.md) excludes any nonzero coefficient of degree below $s+2c$ annihilated by two independent body linear forms. It follows that $A,B$ have no common eigenvector and their commutator words jointly detect the entire critical body for every positive label. The [label-two jet theorem](../work/label-two-higher-jet.md) gives the sharper word-length bound $s+1$ there, with [explicit boundary operators](../work/label-two-commutator.md). Realizing these separate observations as the actual full-net higher Schur equations remains necessary.
+
+The [block-arrow theorem](../work/arrow-compound-transfer.md) puts a dense open of the full actual-net family into an exact smaller Schur problem, retaining every moving source repair. Star-edge coefficients and certain internal shears are auxiliary gauge, so they cannot be counted as independent detector observations. The [graph-gauge obstruction](../work/auxiliary-edge-gauge.md) also rules out the proposed root-aligned odd-cycle witness by its incompatible body-torus weight. The [cycle transfer](../work/cycle-compound-transfer.md) remains an exact model for other permitted relative positions, without an injection theorem.
 
 ## Auxiliary and body geometry retained
 
@@ -287,6 +324,8 @@ The [canonical-response divisibility theorem](../work/pencil-canonical-divisibil
 The [full two-variable primitive propagation theorem](../work/primitive-two-variable.md) preserves more than concentration. If the concentrated predecessor has $P_0=0$ and the two actual even multipliers have common kernel of dimension at most $q-2$ for odd $q\ge5$, generic $E$ gives both concentration and $P_0^{\rm new}=0$. It imposes no bound on either individual multiplier radical. When the common kernel is zero, the same conclusion holds for every $E$ and all odd $q\ge3$. The required uniform bound on the common kernel is not proved; the propagation statement retains all primary and secondary terms.
 
 The [quotient-plane theorem](../work/all-dimension-plane.md) proves that the off-endpoint locus has codimension at least $2q$ and gives the exact two-term transfer on a general plane. It also retains the third correction invisible on every plane fiber. For $q=3$, a first failure requires nonzero actual predecessor triples satisfying $B_i a_j=B_j a_i$; their generic exclusion remains open.
+
+The [cubic endpoint bridge](../work/cubic-endpoint-action.md) now excludes the former low-image realizations: on the odd predecessor of dimension $2p+1$, every nonzero endpoint class in $H^{p-1}$ has actual quadratic-action rank at least $p+1$. For $p\ge7$ this improves to $p+4$, with the smaller-degree strata retained separately. The proof transfers an actual even-core linear-action bound through an injective hyperplane cone. Higher-rank moving cubic curl relations and an unrestricted endpoint-size bound remain open.
 
 ## Remaining objective
 

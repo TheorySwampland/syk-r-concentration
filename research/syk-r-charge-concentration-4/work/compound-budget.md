@@ -2,7 +2,7 @@
 
 Date: 2026-11-01. Status: the exact pruned sum, complete primitive-family reduction, and sufficient budget packages below have full derivations; independent review is pending. No required generic nullity bound is assumed, and no second-compound or RC conclusion is claimed.
 
-The [entry](../ENTRY.md) was reread in full. This note uses the accepted [weighted compound identity](compound-dimension.md), [full ideal-square containment](raw-second-ideal-layer.md), [whole scalar-depth-three injection](scalar-depth-three-injection.md), [whole second-depth label-two injection](second-depth-injection.md), [rank-four floor](rank-three-deformation-closure.md), and [improved eta shadow](eta-rank-four-shadow.md). No finite physical parameter matrix is formed or numerically ranked. The inequalities below compare symbolic dimension formulas and retain every symplectic multiplicity.
+The [entry](../ENTRY.md) was reread in full. This note uses the accepted [weighted compound identity](compound-dimension.md), the complete [ideal-cube containment](raw-third-ideal-layer.md), the [rank-four floor](rank-three-deformation-closure.md), and the [improved eta shadow](eta-rank-four-shadow.md). No finite physical parameter matrix is formed or numerically ranked. The inequalities below compare symbolic dimension formulas and retain every symplectic multiplicity.
 
 ## The full remaining sum
 
@@ -43,10 +43,10 @@ The complete $d=0,1$ source layer consists of five channels:
 | $1$ | $M_{1,2}$ | $(2^{h-2},1^2)$ |
 | $1$ | $M_{0,4}$ | $(2^{h-3},1^4)$ |
 
-All five whole-channel injections hold on one nonempty actual-net open by the [ideal-square theorem](raw-second-ideal-layer.md). The [scalar-depth-three theorem](scalar-depth-three-injection.md) also closes the entire $M_{3,0}$ channel for every $h\ge4$, including its full symplectic type $W_{h-2,0}$. The [second-depth label-two theorem](second-depth-injection.md) closes the entire $M_{2,2}$ channel in the same range, including $W_{h-3,1}$. Intersecting these nonempty opens is legitimate in the common irreducible actual-net space. Define
+All five whole-channel injections hold on one nonempty actual-net open by the [ideal-square theorem](raw-second-ideal-layer.md). The complete [relative-degree-two assembly](raw-third-ideal-layer.md) now also removes $M_{3,0},M_{2,2},M_{1,4},M_{0,6}$ whenever physically present. The last channel is absent at $h=4$; every present row is closed for all $h\ge4$. Intersecting these nonempty opens is legitimate in the common irreducible actual-net space. Define
 
 $$
-\mathscr I_h=\{(a,c):a,c\ge0,\ a+2c\le h+1,\ a+c\le h-2,\ (a,c)\notin\{(h-2,0),(h-3,1)\}\}.
+\mathscr I_h=\{(a,c):a,c\ge0,\ a+2c\le h+1,\ a+c\le h-3\}.
 $$
 
 Consequently the complete raw kernel satisfies exactly
@@ -61,15 +61,15 @@ $$
 
 The term $q$ is the entire incoming canonical Pfaffian image and remains separate. The invariant pair $(a,c)=(0,0)$ is included in the sum. For every other pair, its raw-channel kernel dimension is exactly $\kappa_{a,c}$.
 
-All surviving critical body components are generated in relative degree at least two. In the full exterior body this is precisely
+All surviving critical body components are generated in relative degree at least three. In the full exterior body this is precisely
 
 $$
 X_\Omega\subseteq
-\Lambda^2U\otimes (x,y,z)^2\Lambda^{q-5}Z,
+\Lambda^2U\otimes (x,y,z)^3\Lambda^{q-7}Z,
 \tag{4}
 $$
 
-with the ideal-square expression interpreted as actual multiplication by the invariant body quadratics. This is a containment of the complete kernel, not only a coefficient-rank restriction.
+with the ideal-cube expression interpreted as actual multiplication by the invariant body quadratics. This is a containment of the complete kernel, not only a coefficient-rank restriction.
 
 The source multiplicity dimension of any remaining channel follows from the full body presentation:
 
@@ -96,7 +96,7 @@ The relative-degree-two layer is therefore
 
 Only rows with nonnegative displayed exponent occur. A small source multiplicity is not a small physical channel: its entire symplectic factor in (3) remains.
 
-The first two rows are now fully closed by the scalar and second-depth label-two theorems; the other two rows remain full-channel tasks. Formula (3) already removes both closed rows.
+All four rows are now fully closed by their actual whole-channel theorems. Formula (3) removes every physically present row. The next relative-degree-three modules have source multiplicity dimensions $10,30,39,37,24$, respectively, for $M_{4,0},M_{3,2},M_{2,4},M_{1,6},M_{0,8}$; their weighted kernels are not removed here.
 
 ## The improved scalar budget and the invariant channel
 
