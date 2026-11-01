@@ -4,6 +4,21 @@ Status: **the specified strong subsystem ETH proposition remains unresolved**. T
 
 The full [entry](../ENTRY.md), [input authority statement](../input/README.md), and [problem statement](../input/63-syk-strong-subsystem-eth.md) define the unchanged target: probability of a nonthermal fixed subsystem after taking the supremum over every exact positive-parity eigenstate in $[-1,1]$, along $N=8k+2$. None of the averaged, finite-time, or restricted-family statements below replaces that target.
 
+## Uniform channel result
+
+The latest batch obtains a genuinely high-rank operator estimate at the resonant scale. Let $G$ be variance-one quartic SYK on $L$ bath Majoranas, let $\Sigma_3$ be conjugation averaged over all cubic Majorana monomials, and put $P_{E,w}=\mathbf1_{\{|G-E|\le w/\sqrt L\}}$. For every fixed $E_*<\infty$ and $w_0<\sqrt{48}$, there is a fixed $c>0$ such that, with probability tending to one,
+
+$$
+\boxed{\sup_{|E|\le E_*,\,0\le w\le w_0}
+\|\Sigma_3(P_{E,w})\|\le1-c.}
+$$
+
+This controls every coherent source vector, including vectors chosen after observing the bath, in both parity directions. The [operator-channel proof](../work/operator-channel-route.md) uses a Stinespring isometry, nonzero orthogonal variance, a short-time operator-norm remainder, and a positive cosine majorant. The constants are not optimized.
+
+Two new estimates provide its input. The [quartic-square calculation](../work/quartic-square-channel.md) proves $\|\mathsf P_4(G^2)\|=O(L^{-1/2})$ with exponentially small failure after choosing a fixed constant. It gives the cubic-channel second transfer moment $48/L+o(L^{-1})$ uniformly in every central eigenspace. The [fourth-moment argument](../work/channel-fourth-moment.md) reconstructs the relevant Majorana commutators from the supplied Jacobian theorem and proves a $C(w)/L^2$ operator bound on every resonant source window. Convergence of the fourth moment to $7680$ is still unproved; [the exact remainder](../work/channel-fourth-algebra.md) is retained for continuation.
+
+The channel is the conditional mean covariance of the independent cubic coupling. Its strict contraction does **not** imply a lower singular-value bound for a realized cubic matrix. That distinction remains the immediate gap between this result and eigenvector mass balance.
+
 ## Strongest dynamical result
 
 Let $A=i\gamma_1\gamma_2=-Z_1$, let $\Pi$ be the positive-parity projector onto the prescribed central band, and set
@@ -91,7 +106,18 @@ The exact energy-transfer variance is $48/N+O(N^{-2})$. The self-energy identity
 
 For a narrow bath projection $P$ and normalized cubic map $C$, the exact covariance is
 $\mathbb E[(P(C^\dagger C-I)P)^2]=P\Sigma_3^2(P)P$.
-No adequate high-rank lower bound has been obtained. The [correlated-Gaussian comparison analysis](../work/gaussian-compression-source.md) explains why small fixed-direction variances do not make the available singular-value theorem effective.
+The new channel theorem makes this covariance at most $(1-c)P$ for the stated pure-quartic bath windows. No adequate lower bound for the realized high-rank compression has been obtained. The [correlated-Gaussian comparison analysis](../work/gaussian-compression-source.md) explains why small fixed-direction variances do not make the available singular-value theorem effective. The new theorem is for the pure quartic bath; extending its full uniform conclusion to the actual mixed diagonal cavity blocks is also a separate step.
+
+## Exact diagonal constraint
+
+For every fixed ordered positive-parity eigenvalue index, the bilinear diagonal $a_j(J)=\langle\psi_j,i\gamma_1\gamma_2\psi_j\rangle$ has Gaussian Wiener-chaos rank at least $p=(N-2)/4$. For correlated Gaussian disorders $J_\rho=\rho J+\sqrt{1-\rho^2}J'$,
+
+$$
+0\le\mathbb E[a_j(J)a_j(J_\rho)]
+\le\rho^p\mathbb E a_j(J)^2.
+$$
+
+This is a microscopic statement about exact eigenstates, obtained from the antiunitary complementary-support sign character. It forces disorder sensitivity on Gaussian time scale $N^{-1}$, but does not bound the amplitude. The [dephasing record](../work/hyperpfaffian-dephasing.md) also computes the first allowed hyperpfaffian moment exactly and shows why polynomial cancellation and a small averaged diagonal square can still permit a unit diagonal spike. The actual random orthogonal-polynomial norm and the remaining dephasing tail are not replaced by a Hermite approximation.
 
 ## Supporting result
 
@@ -128,6 +154,8 @@ The band contains $D\asymp\exp((\log2)N/2)$ eigenstates. The weak diagonal bound
 Two substantive routes remain:
 
 * Control the exact energy-diagonal part, or reach genuinely longer times with estimates that retain the nonleading multi-time corrections. The finite-flavor CAR limit is now a quantified starting point and a limitation, rather than an assumed relaxation mechanism.
-* Establish the joint geometry of the independent bath projection and cubic coupling throughout an exponentially large resonant window. Sparse-superposition exclusion, sign-branch balance, and positive-fraction transport do not control the components selected by the full eigenvalue equation.
+* Convert the now-proved conditional channel contraction into information about the realized cubic map throughout an exponentially large resonant window, and then into mass balance for the full eigenvectors. Sparse-superposition exclusion, sign-branch balance, and positive-fraction transport do not close this step. Generic correlated-Gaussian singular-value comparison remains ineffective at the relevant rank.
 
 The iid exceptional-state exclusions rule out concrete low-complexity mechanisms, but a fixed local defect does not imply low quasiparticle complexity or many exactly pure modes. No proof or counterexample for the original probability-after-eigenstate-supremum assertion has been obtained.
+
+The [pause handoff](handoff.md) records the stopping point requested by Owner and the most concrete continuation questions.
