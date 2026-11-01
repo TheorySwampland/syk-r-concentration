@@ -1,6 +1,6 @@
 # Research result
 
-Updated 2026-11-01. The exact generic all-$q$, all-$N$ RC proposition remains unresolved. The strongest new result excludes every coefficient-rank-at-most-two raw second-compound source, for all odd $q\ge9$. Thus all three inherited rank-two interfaces are closed. The resulting eta evaluation threshold is now strictly stronger. Further results constrain rank-three sources, identify genuinely transverse spin-net deformations, and rule out several uniform witness families. These derivations await independent review; no new complete RC parameter range is claimed.
+Updated 2026-11-01. The exact generic all-$q$, all-$N$ RC proposition remains unresolved. For every odd $q\ge9$, all nonzero generic raw second-compound sources have coefficient rank at least three. A rank-three source has zero scalar projection, quadratic body shadow at least eight, and auxiliary response at most ten. The eta evaluation threshold is also strictly stronger. Further results identify actual transverse spin-net directions and exclude several uniform witness families. These derivations await independent review; no new complete RC parameter range is claimed.
 
 The [entry](../ENTRY.md), [specified proposition](../input/39-syk-r-charge-concentration.md), and [input authority](../input/README.md) retain their original scope. The preceding unit and pinned cache result are used as starting points, without a new review campaign. The [continuation record](../work/continuation.md) tracks active directions and duplicate routes avoided.
 
@@ -65,6 +65,18 @@ The [higher-label body theorem](../work/body-growth.md) and [label-two classific
 
 ## Improved eta threshold and the rank-three interface
 
+The [complete rank-three integration](../work/rank-three-shadow-closure.md) proves, on one common actual-net open,
+
+$$
+\boxed{0\ne a\in\ker K_\Omega,\quad t(a)=3
+\quad\Longrightarrow\quad
+\operatorname{pr}_{b=0}a=0,\quad \sigma(a)\ge8,\quad c(K)\le10.}
+$$
+
+The [scalar theorem](../work/scalar-three-chain.md) excludes every scalar rank-at-most-three source without a shadow condition, using the full harmonic quotient and all Borel raising types. The [label-two theorem](../work/label-two-small-shadow-closure.md) and [higher-label theorem](../work/higher-label-three-space.md) exclude rank at most three with shadow at most seven. All depths, symplectic multiplicities, and rank drops are retained. Intersecting their nonempty opens is legitimate in the same irreducible actual-net space.
+
+This is a rank-three shadow floor. The all-rank shadow floor for coefficient ranks at least four remains six. The next rank-three target is the response of the entire auxiliary three-space, $c(K)\le10$.
+
 The [three-space exterior-shadow theorem](../work/eta-rank-three-shadow.md) strengthens the evaluation rank for every remaining eta-closed coefficient span. After the accepted generic decomposable-coefficient pruning, it proves
 
 $$
@@ -81,7 +93,7 @@ $$
 
 A complete bound $\dim X_\Omega\le D_q$ on the actual raw kernel would now suffice for eta incidence after pruning. Such a dimension bound is not proved.
 
-For a rank-three source, the [actual response-plane theorem](../work/eta-higher-rank.md) gives $c(K)+\sigma\le18$, hence $c(K)\le12$. When $(c,\sigma)=(12,6)$, the restricted auxiliary response and the transpose body multiplication have canonically isomorphic cokernel sheaves over the coefficient projective plane. Their determinant is one correlated sextic, including multiplicity and singular loci. The balanced case $(11,7)$ necessarily contains an auxiliary two-plane of response at most ten, by a Chern-class obstruction. Strict excess response kernels remain in the exact comparison.
+Independently, the [actual response-plane theorem](../work/eta-higher-rank.md) identifies the response cokernel and the body multiplication cokernel, retaining a precise excess-kernel correction. When $(c,\sigma)=(12,6)$ the two square maps have one correlated sextic, including multiplicity and singular loci; the balanced case $(11,7)$ has a Chern obstruction. Those cases are now excluded on the common generic open by the stronger shadow-eight theorem. Their identities remain exact on exceptional nets and do not turn an auxiliary relation into a physical lower-rank source.
 
 The [scalar depth-three theorem](../work/scalar-determinant.md) supplies a more concrete restriction. Under the invariant-quadratic identification of source and target, write a body quadratic as a symmetric matrix $A$, with $t=\operatorname{tr}A$, $e_2$ its second elementary invariant, and $e_3=\det A$. Its full multiplication determinant is
 
@@ -90,7 +102,7 @@ $$
 \frac{(9t^3+12te_2-8e_3)(3t^3+12te_2+56e_3)}{84035}.
 $$
 
-Every coefficient three-space contains a nonzero traceless singular $A$, whose multiplication rank is at most four. Thus any nonzero scalar depth-three projection of an actual rank-three source forces a complementary auxiliary two-plane of response at most ten. In the response-twelve case, the actual sextic must retain the two displayed cubic factors. No exclusion of all such low-response planes is claimed.
+Every coefficient three-space contains a nonzero traceless singular $A$, whose multiplication rank is at most four. It gives a separate exact response-plane constraint and the two cubic factors in the correlated sextic. The complete scalar projection theorem already removes these candidate sources on the common generic open; the determinant formula is retained as body geometry, not as an outstanding generic scalar branch.
 
 ## Fixed-spin constraint and transverse direction
 
@@ -186,7 +198,7 @@ The simplest completion by one extra generator times a Lefschetz power has an ex
 
 ## Remaining objective
 
-The first uniform missing group remains $H_C^{q+1}$ at $N=3q+3$. The next raw-source problem is coefficient rank at least three and the actual coefficient-span-image dimension required by eta incidence. The quadratic body shadow does not replace the third-plus-fourth exterior evaluation rank. Even a complete second-compound theorem would leave the higher corrected differential and all-dimension propagation. The new rank bound and the independent construction and quotient results do not replace those obligations.
+The first uniform missing group remains $H_C^{q+1}$ at $N=3q+3$. In coefficient rank three, the remaining actual auxiliary response is at most ten, the body shadow is at least eight, and the scalar projection is zero. Coefficient ranks at least four remain in parallel. The actual coefficient-span-image dimension required by eta incidence is still missing; the quadratic body shadow does not replace the third-plus-fourth exterior evaluation rank. Even a complete second-compound theorem would leave the higher corrected differential and all-dimension propagation.
 
 The [rank-space obstruction](../work/eta-rank-space.md) proves that minimum coefficient rank alone cannot supply the missing incidence bound: its sharp fiber estimate gives a lower, rather than upper, bound on the span-image dimension. An explicit abstract subspace in the same exterior ambient space has constant rank three and survives every eta. It is not asserted to arise from an actual net; the actual compound equations must provide the additional constraint.
 
