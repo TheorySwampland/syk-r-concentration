@@ -182,10 +182,158 @@ Consequently a genuine first failure must satisfy the alternative
 \tag{15}
 \]
 
-This criterion handles arbitrarily large r when its nonconstant kernel indices skip degree one and the common radical is small. It is different from the [joint incidence threshold](all-dimension-secondary.md), which repairs every actual radical of dimension at most q under \(\dim P_0\le1\), without requiring \(\ell=0\).
+This criterion handles arbitrarily large r when its nonconstant kernel indices skip degree one and the common radical is small. It is different from the [joint incidence threshold](all-dimension-secondary.md), which repairs every actual radical of dimension at most q+1 under \(\dim P_0\le1\) for odd q at least five, without requiring \(\ell=0\). The earlier common-variable threshold was already q by [the accepted stronger action-rank theorem](../../syk-r-charge-concentration-3/work/radical-action-stratum.md#consequence-for-the-full-actual-radical); it is not claimed as new here.
+
+## The full secondary map gives a quantitative kernel budget
+
+The generic full secondary defect satisfies a useful sharper inequality in terms of the constant-kernel count k. Let
+
+\[
+h=\dim\ker(\delta_{B_0,B_1}+\overline E:K\to J^*)
+\]
+
+at generic E, so h is the actual new bottom cohomology dimension. For \(q\ge5\), the accepted [action-rank theorem](../../syk-r-charge-concentration-3/work/radical-action-stratum.md) gives
+
+\[
+\operatorname{rank}(\mathcal E\to J^*,\ E'\mapsto E'a)\ge q
+\qquad(a\notin P_0).
+\tag{16}
+\]
+
+This is stronger than the elementary q−1 shadow floor. It uses the actual lower-gap and two-degree-generation constraints to exclude the smallest decomposable-product equality case.
+
+Assume \(\dim P_0\le1\). The affine family \(\delta+\overline E\) is generically injective on \(P_0\), by the same leading-minor argument used after (13). Thus its generic kernel has no nonzero vector in \(P_0\). At a coefficient E where this map has its maximum rank \(\rho=k-h\), the actual tangent equation gives
+
+\[
+\mathcal E a\subseteq\operatorname{im}(\delta+\overline E)
+\quad\text{for every }a\in\ker(\delta+\overline E).
+\tag{17}
+\]
+
+Indeed differentiate a local kernel section along \(E+tE'\); this is an ordinary constant-source affine matrix family. If h is positive, choose a nonzero kernel class. Equations (16)–(17) force \(\rho\ge q\). Therefore
+
+\[
+\boxed{q\ge5,\quad\dim P_0\le1
+\quad\Longrightarrow\quad h\le\max\{0,k-q\}.}
+\tag{18}
+\]
+
+Together with (15), every genuine first failure under this common-radical hypothesis satisfies
+
+\[
+\boxed{k\ge h+q,\qquad\ell\ge1,\qquad r\ge h+q+1.}
+\tag{19}
+\]
+
+The quotient-divisor identity from [the global construction](global-obstruction.md) is
+
+\[
+D-\delta=r+2\sum_i a_i
+=k+3\ell+\sum_{a_i\ge2}(2a_i+1).
+\tag{20}
+\]
+
+Consequently
+
+\[
+\boxed{h\le\max\{0,D-\delta-q-3\},}
+\tag{21}
+\]
+
+and in particular \(D-\delta\le q+3\), together with \(\dim P_0\le1\), excludes a first failure. A positive defect requires \(D-\delta\ge q+4\). This is a bound on the full nonregular kernel-degree budget of the actual pencil, rather than a hypothesis bounding r alone. No bound on the divisor degree itself has been obtained.
+
+## The cubic budget retains its stronger predecessor input
+
+For q=3, the accepted [cubic action-stratum theorem](../../syk-r-charge-concentration-3/work/radical-annihilator-incidence.md#uniform-cubic-consequence) is stronger than (16). On its generic \(C_0\) open, with p at least four, every projective stratum of vector-action rank below p+5 has dimension strictly less than that rank. All other nonzero classes have vector-action rank at least p+5. The small-rank strata are retained for p=4,5; they are not silently replaced by the uniform floor valid later.
+
+These same strata are avoided by a generic **affine** secondary kernel. For fixed \([a]\in\mathbb P(K)\), the equation \(\delta(a)+Ea=0\) is empty or has E-coefficient codimension equal to its vector-action rank. The inherited strict dimension bounds therefore remove every small-rank stratum from the generic kernel, independently of the dimension of K. At a generic maximum-rank E, (17) then gives
+
+\[
+\boxed{q=3,\quad p\ge4
+\quad\Longrightarrow\quad h\le\max\{0,k-p-5\}.}
+\tag{22}
+\]
+
+No condition on \(P_0\) is needed for (22). If, in addition, \(\dim P_0\le p+5\), the same accepted stratum theorem makes the affine secondary map injective on \(P_0\). Equation (11) now excludes \(\ell=0\), so a positive defect requires
+
+\[
+\boxed{k\ge h+p+5,\qquad\ell\ge1,\qquad
+r\ge h+p+6,\qquad D-\delta\ge h+p+8.}
+\tag{23}
+\]
+
+Two concrete repair criteria follow:
+
+\[
+\boxed{q=3,\ p\ge4,\ \dim P_0\le p+5:
+\quad r\le p+6\ \text{or}\ D-\delta\le p+8
+\quad\Longrightarrow\quad h=0.}
+\tag{24}
+\]
+
+The r-threshold in (24) improves the saved one-multiplier source threshold p+5 by one. It uses the additional primary multiplier and the index-one tangent mechanism, while preserving the full primitive correction. The earlier p+5 result remains the stronger input on \(P_0\); collective faithfulness alone would not justify that larger primitive subspace.
+
+All inequalities concern the generic actual coefficient families on their common opens. Their use as vanishing criteria still requires the indicated endpoint data or common-radical bound. They do not furnish those unknown bounds uniformly.
+
+## A cubic bound on the primitive common radical
+
+There is also a direct necessary inequality for \(P_0\) itself. In the cubic predecessor put
+
+\[
+b=\dim P_0,\qquad G_1=J/(WU),\qquad g=\dim G_1.
+\]
+
+The accepted [linked primitive module](../../syk-r-charge-concentration-3/work/radical-primitive-defect.md) identifies \(W P_0\) with a subspace of the actual primitive target \(G_1^*\). Thus the vector action gives an injective linear embedding
+
+\[
+P_0\longrightarrow\operatorname{Hom}(W,G_1^*),
+\qquad a\longmapsto(v\mapsto va).
+\tag{25}
+\]
+
+Injectivity follows from the positive vector-action floor. For p at least six, every nonzero matrix in (25) has rank at least p+5. Projective determinantal avoidance therefore proves
+
+\[
+\boxed{p\ge6:\quad
+b>0\Longrightarrow
+\bigl[g\ge p+5\ \text{and}\ b\le(p-2)(g-p-4)\bigr].}
+\tag{26}
+\]
+
+Indeed \(\dim W=2p+2\), and the variety of matrices of rank at most p+4 has codimension
+
+\[
+\bigl((2p+2)-(p+4)\bigr)\bigl(g-(p+4)\bigr)
+=(p-2)(g-p-4)
+\]
+
+in the full matrix space. A projective linear space of dimension b−1 disjoint from this determinantal variety must have b at most that codimension. If g is smaller than p+5, no nonzero matrix of the required rank exists.
+
+The exceptional low-rank strata at p=4,5 can be retained to obtain a uniform small-target statement for every p at least four:
+
+\[
+\boxed{g\le p+5\quad\Longrightarrow\quad
+b\le g\quad\text{and}\quad b\le p+4.}
+\tag{27}
+\]
+
+Here are the details, without replacing those strata by an unavailable floor. The two accepted projective low-rank dimension bounds are
+
+\[
+d_0(p)=\frac{p(p+2)(5-p)}6\le4,
+\qquad
+d_2(p)=\frac{-p^3-3p^2+40p-18}{6}\le5
+\quad(p\ge4).
+\]
+
+The intermediate rank p+3 is absent. Hence the entire locus of rank below p+5 has dimension at most five. If \(g\le p+4\), all of \(\mathbb P(P_0)\) lies there, so \(b\le6\). A nonzero \(P_0\) also requires \(g\ge p+2\) by the unconditional lower-gap floor, giving \(b\le g\) and \(b\le p+4\).
+
+If \(g=p+5\), use the nonsurjective determinantal variety in (25), of codimension p−2. If the whole \(\mathbb P(P_0)\) is nonsurjective, again \(b\le6\). Otherwise its intersection with that variety has dimension at least \(b-1-(p-2)\), whenever nonempty, and dimension at most five by the accepted low-rank bounds. Thus \(b\le p+4\). If the intersection is empty, determinantal avoidance gives the stronger \(b\le p-2\). This proves (27).
+
+Consequently the cubic repair conditions (24) apply whenever \(g\le p+5\), without separately assuming a bound on b. This closes a small-target range of the primitive dimension inequality \(b\le g\); the unrestricted inequality and a uniform bound on g remain open.
 
 ## Exact remaining obstruction
 
-The new proved input is (5)–(8): coefficient variation forces every even response of the constant common kernel into the actual linear-kernel image. This can be used together with product-shadow lower bounds or with a geometric classification of low-dimensional product images. It does not prove that \(\ell=0\), that \(P_0\) is small, or that the omitted E map injects a higher-dimensional common radical.
+The new proved input is (5)–(8): coefficient variation forces every even response of the constant common kernel into the actual linear-kernel image. Combining it with the retained full secondary map yields the quantitative inequalities (18)–(24). It does not prove that \(\ell=0\), that \(P_0\) is small, or that the omitted E map injects an unrestricted higher-dimensional common radical.
 
 When \(\ell>0\), the literal product constraint (10) must still be combined with the actual secondary map in (13). When \(\dim P_0\ge2\), collective faithfulness alone does not imply generic injection on that whole subspace. Neither case is removed by the argument above. The all-dimension objective therefore remains open.

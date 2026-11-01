@@ -2,7 +2,7 @@
 
 Date: 2026-11-01. Status: the incidence rank formula and sufficient repair theorem below are proved by the displayed derivation; independent review is pending. They retain the full two-variable extension and its primitive correction. They do not give a uniform upper bound on the actual predecessor radical and do not prove RC.
 
-The unit entry was reread in full. The [cohomological column theorem](../../syk-r-charge-concentration-3/work/cohomological-column.md), [mixed induction](../../syk-r-charge-concentration-3/work/mixed-induction.md), and [secondary transfer](../../syk-r-charge-concentration-3/work/hyperplane-power-secondary.md) are accepted inputs. No finite parameter enumeration or exterior rank computation is used.
+The unit entry was reread in full. The [cohomological column theorem](../../syk-r-charge-concentration-3/work/cohomological-column.md), its stronger [actual action-rank floor](../../syk-r-charge-concentration-3/work/radical-action-stratum.md#an-improved-actual-coefficient-rank-floor), [mixed induction](../../syk-r-charge-concentration-3/work/mixed-induction.md), and [secondary transfer](../../syk-r-charge-concentration-3/work/hyperplane-power-secondary.md) are accepted inputs. No finite parameter enumeration or exterior rank computation is used.
 
 ## Actual coefficient and primitive
 
@@ -192,7 +192,7 @@ strictly below the coefficient dimension. There are finitely many strata. Their 
 
 This counts the same $a$ simultaneously against the independently varying $B_1$ and $E$. Choosing $B_1$ first and then discarding its source codimension would lose the $i$ term in (8).
 
-## A larger unconditional repair threshold
+## Joint repair threshold
 
 Let
 
@@ -201,31 +201,33 @@ P_0=\bigcap_{B\in\mathcal B}\ker(\overline B|_U)
 \subseteq R
 $$
 
-be the common radical of the entire even multiplication family. The accepted two-degree-generation theorem gives
+be the common radical of the entire even multiplication family. The accepted lower-gap support argument in [radical-action-stratum.md](../../syk-r-charge-concentration-3/work/radical-action-stratum.md#an-improved-actual-coefficient-rank-floor), together with two-degree generation, gives the stronger floor
 
 $$
 \begin{array}{ll}
-a\notin P_0:&r_0(a)\ge1,\quad r_1(a)\ge q-1,\\[2pt]
+a\notin P_0:&r_0(a)\ge1,\quad r_1(a)\ge q,\\[2pt]
 0\ne a\in P_0:&r_0(a)=0,\quad r_1(a)\ge1.
 \end{array}
 \tag{9}
 $$
 
-These ranks are actual cohomological multiplication ranks, not ranks of independent replacement matrices.
+These ranks are actual cohomological multiplication ranks, not ranks of independent replacement matrices. The stronger first line excludes the putative equality $r_1=q-1$: it would make the product-shadow space the contractions of one decomposable $(q-1)$-form, whose support is too small for the accepted lowest-degree factor theorem.
 
-**Repair theorem.** Under the setup above,
+**Repair theorem.** Under the setup above, for odd $q\ge5$,
 
 $$
-\boxed{\dim R\le q,\qquad\dim P_0\le1
+\boxed{\dim R\le q+1,\qquad\dim P_0\le1
 \quad\Longrightarrow\quad
 H_{C_0+xB_0+yB_1+xyE}^p=0
 \text{ for generic actual }(B_1,E).}
 \tag{10}
 $$
 
-Outside $\mathbb P(P_0)$, (7) and (9) give coefficient codimension at least $q$, while the entire source has dimension at most $q-1$. The possible projective point $\mathbb P(P_0)$ has codimension at least one by the second line of (9). Thus (8) applies. This proof makes no hypothesis about the value of the secondary rank $\kappa$.
+Outside $\mathbb P(P_0)$, (7) and (9) give coefficient codimension at least $q+1$, while the entire source has dimension at most $q$. The possible projective point $\mathbb P(P_0)$ has codimension at least one by the second line of (9). Thus (8) applies. This proof makes no hypothesis about the value of the secondary rank $\kappa$.
 
-The previously saved common-variable criterion allowed $\dim R\le q-1$ under the same $\dim P_0\le1$ assumption. The extra independently varying even multiplier in the full two-variable extension raises that sufficient threshold to $q$. If $P_0=0$, the second hypothesis is automatic. The theorem does not assert either hypothesis for every concentrated predecessor.
+The common-variable threshold $\dim R\le q$ under the same $\dim P_0\le1$ hypothesis was already proved in [radical-action-stratum.md, equation (13)](../../syk-r-charge-concentration-3/work/radical-action-stratum.md#consequence-for-the-full-actual-radical). It is not a new result of this unit. The extra independently varying even multiplier in the full two-variable extension raises that accepted threshold to $q+1$. If $P_0=0$, the second hypothesis is automatic. The theorem does not assert either hypothesis for every concentrated predecessor.
+
+The cubic case is kept separate. The exact codimension formula (7), the incidence criterion (8), and the cubic shear normal form remain valid there, but the preceding numerical theorem is not offered as a cubic improvement. The accepted [cubic annihilator-incidence corollary](../../syk-r-charge-concentration-3/work/radical-annihilator-incidence.md) already gives injection of one actual vector on every fixed subspace of dimension at most $p+5$, for $p\ge4$ on its stated generic lower-gap open, with no $P_0$ hypothesis. That stronger inherited criterion must be retained in any cubic comparison.
 
 At a first failure, killing the bottom degree in (10) also kills its dual upper degree. The filtration by the number of new exterior variables has first page $H_{C_0}\otimes\Lambda(x,y)$, supported in $[p,p+q+1]$. It is finite and therefore gives this same support bound for every coefficient in (2). Its two outside-window degrees are precisely $p$ and $p+q+1$. Thus a witness from (10) is concentrated, and its vanishing transfers by semicontinuity to a nonempty open of the full actual coefficient space, ruling out that first failure.
 
@@ -253,7 +255,7 @@ Write $\operatorname{KK}_{q-1}(t)$ for the numerical first lower-shadow bound fo
 $$
 \boxed{r_0(a)=t>0\quad\Longrightarrow\quad
 r_0(a)+r_1(a)+\kappa_{B_0}(a)
-\ge t+\operatorname{KK}_{q-1}(t)+\kappa_{B_0}(a).}
+\ge t+\max\{q,\operatorname{KK}_{q-1}(t)\}+\kappa_{B_0}(a).}
 \tag{12}
 $$
 
@@ -267,11 +269,12 @@ $$
 so the budget becomes
 
 $$
-\boxed{tq-\frac{t(t-1)}2+\kappa_{B_0}(a).}
+\boxed{\max\left\{t+q,\ tq-\frac{t(t-1)}2\right\}
++\kappa_{B_0}(a).}
 \tag{13}
 $$
 
-The first three budgets are $q$, $2q-1$, and $3q-3$, before any contribution from the primitive quotient. These are statements symbolic in $q$ and the product-space dimension; they are not physical-parameter rank checks.
+For odd $q\ge5$, the first three budgets are $q+1$, $2q-1$, and $3q-3$, before any contribution from the primitive quotient. These are statements symbolic in $q$ and the product-space dimension; they are not physical-parameter rank checks. The cubic family has the stronger inherited vector-action bounds just noted.
 
 Thus an actual classification showing that the low-$r_0$ source loci have small dimension would enlarge (10) substantially. The exact target is the dimension of their strata inside $\mathbb P(R)$, compared with (12), while preserving the quotient-secondary contribution (6). No such unrestricted classification is supplied here.
 

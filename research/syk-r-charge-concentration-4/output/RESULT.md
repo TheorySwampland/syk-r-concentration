@@ -1,6 +1,6 @@
 # Research result
 
-Updated 2026-11-01. **The exact generic all-$q$, all-$N$ RC proposition remains unresolved.** Every nonzero generic raw second-compound source has coefficient rank at least four, for every odd $q\ge9$. A further theorem now proves generic injection on the entire first positive-depth label-two body channel $M_{1,2}$, with all source ranks and symplectic multiplicities retained. A general exterior-shadow theorem strengthens the eta threshold, and the first-failure analysis gives new exact primary-secondary and pencil constraints. The derivations await independent review; no new complete RC parameter range is claimed.
+Updated 2026-11-01. **The exact generic all-$q$, all-$N$ RC proposition remains unresolved.** For every odd $q\ge9$, the entire generic raw second-compound kernel now lies in the square of the three-generator body ideal. Every nonzero raw source has coefficient rank at least four, and every source of rank at most four has zero scalar projection. These conclusions retain all symplectic multiplicities. A general exterior-shadow theorem strengthens the eta threshold, and the first-failure analysis gives exact primary-secondary and pencil constraints. The derivations await independent review; no new complete RC parameter range is claimed.
 
 The [entry](../ENTRY.md), [specified proposition](../input/39-syk-r-charge-concentration.md), and [input authority](../input/README.md) retain their original scope. The preceding unit and pinned cache result are used as starting points, without a new review campaign. The [continuation record](../work/continuation.md) tracks the active direction.
 
@@ -42,7 +42,7 @@ The [kernel-gap deformation criterion](../work/highest-kernel-deformation.md) th
 
 The [rank-two proof](../work/positive-label-rank-two.md), [shadow-seven integration](../work/rank-three-shadow-closure.md), and [nonresonant rank-four range](../work/generic-rank-four.md) remain precise intermediate inputs. Their former rank-three targets are now closed. The statement is a raw-source theorem, with no projection through eta and no removal of incoming boundaries or later corrected differentials.
 
-## Complete first-depth channel injection
+## Complete initial body layer
 
 The [full-channel theorem](../work/first-depth-axial.md) proves, for every auxiliary spin $h\ge3$, that a generic relative recombination of the actual irreducible spin net is injective on
 
@@ -63,7 +63,35 @@ $$
 
 Exact symbolic determinants retain all representation boundaries. The actual axial cofactor is nonzero on each remaining representation in the full cokernel. The [quadrupole theorem](../work/quadrupole-repair.md) then supplies a nonsingular relative spin-two normal for every occurring spin. Its genuine exceptional spin $T=3$ is absent for $h\ge3$. If both kernel families occur, their spins differ by more than two, so no normal cross term remains. One shared actual deformation removes the entire kernel.
 
-The [complete body operator](../work/first-depth-body-operator.md), exact matrix files, and symbolic implementations retain the actual quotient target. The depth-zero label-two channel and scalar depth two already have their separate accepted generic injections. The remaining relative-degree-one channel is $M_{0,4}$; its closure would force every raw source into the square of the body ideal. That closure is not yet asserted.
+The [complete body operator](../work/first-depth-body-operator.md), exact matrix files, and symbolic implementations retain the actual quotient target.
+
+The [depth-zero label-four theorem](../work/depth-zero-four-injection.md) also proves complete generic injection on $M_{0,4}$ for every $h\ge3$. Its eight-dimensional critical source retains its Cartan relations. The [full matched spectrum](../work/depth-zero-four-spectrum.md) has only one possible kernel representation, of even spin satisfying $T(T+1)=3h(h+1)+2$. Its actual axial reduced normal is nonzero, and quadrupole repair removes the whole representation, with every boundary retained.
+
+Together with the three inherited whole-channel injections, these results remove every physical source channel of relative degree zero or one. The [common-open ideal-square theorem](../work/raw-second-ideal-layer.md) consequently proves
+
+$$
+\boxed{\ker K_\Omega\subseteq
+\Lambda^2U\otimes(\mathcal I^2)^{q-1},
+\qquad
+(\mathcal I^2)^{q-1}=\mathcal L^2\wedge\Lambda^{q-5}Z,
+\qquad q\ge9,}
+$$
+
+where $\mathcal L$ is the actual three-space of invariant body two-forms and $\mathcal I=(\mathcal L)$. This is a complete raw-kernel containment, without a coefficient-rank hypothesis. The next relative-degree layer consists of $M_{3,0},M_{2,2},M_{1,4},M_{0,6}$ when physically present. The [general depth-zero body model](../work/depth-zero-body-model.md) gives an exact transfer realization for every label, without yet proving every channel injective.
+
+## Complete scalar rank-four projection
+
+The [scalar theorem](../work/scalar-rank-four.md) strengthens the earlier scalar rank-three result to
+
+$$
+\boxed{K_\Omega a=0,\quad t(a)\le4
+\quad\Longrightarrow\quad\operatorname{pr}_{b=0}a=0
+\qquad(q\ge9\text{ odd})}
+$$
+
+on one nonempty actual-net open, simultaneously over every scalar depth and full multiplicity. The [four-chain classification](../work/scalar-four-chain.md) and exact highest-block determinants retain every Borel raising type and all lower-rank degenerations. The [depth-three deformation](../work/scalar-polynomial-normal.md) retains the whole special kernel and its clean rank-four fiber, including ramified branches. Its nonzero normal is taken modulo rank-constrained repairs; the unrestricted first normal at that polynomial witness vanishes. Positive-label coefficient-rank-four sources remain, so no global rank-five floor is claimed.
+
+The separate [complete scalar-depth-three theorem](../work/scalar-depth-three-injection.md) now proves generic injection on the entire $M_{3,0}$ channel for every $h\ge4$, without a coefficient-rank restriction. The [exact matched spectrum](../work/scalar-depth-three-spectrum.md), [boundary](../work/scalar-depth-three-boundary.md), and [gap calculation](../work/scalar-depth-three-gap.md) retain every candidate kernel representation. For $h\ge5$, their spins are separated by more than two and each has a nonzero reduced quadrupole normal. The forced $h=4$ exception requires the full coupled kernel $R_3\oplus R_4\oplus R_5\oplus R_6\oplus R_7\oplus R_9$; the [joint normal](../work/scalar-depth-three-normal.md) repairs its two axial radical lines with exact biaxial Schur coefficient $500/289$. One actual relative deformation supplies a full-channel witness in every case.
 
 ## Improved eta threshold and the full kernel budget
 
@@ -103,6 +131,19 @@ It exceeds the [preceding rank-three threshold](../work/eta-rank-three-shadow.md
 The [full kernel identity](../work/compound-dimension.md), with its [actual resolution model](../work/compound-resolution.md), expresses the remaining problem as a weighted sum of nullities of explicit square Cartan maps. It retains every symplectic multiplicity and origin-Tor contribution. It does not replace the actual maps by generic matrices. The new $M_{1,2}$ theorem removes its entire weighted term, rather than bounding only a selected source stratum.
 
 The [rank-space obstruction](../work/eta-rank-space.md) explains why a minimum coefficient rank alone cannot provide the missing image-dimension bound. Its sharp fiber estimate gives the opposite inequality, and its abstract constant-rank construction survives every eta in the same exterior ambient space. That model is not asserted to be an actual net kernel.
+
+The [pruned budget](../work/compound-budget.md) records the exact remaining index set after whole-channel removal, including $M_{3,0}$. The full invariant source can be allowed within $E_q$; the obstruction comes from nontrivial symplectic factors. For $h\ge9$, every primitive label $c\ge3$ has symplectic dimension greater than $E_q$, so this coarse strategy requires complete injection on all those channels. The complete next first-factor kernel in a primitive channel has dimension $q(s+1)$, giving a valid but insufficient bound $\kappa_{0,c}\le q^2(h+2-2c)$.
+
+A sharper uniform target is to exclude the actual noncanonical-next intersection, including source antisymmetry. The accepted canonical-next subkernel already satisfies
+
+$$
+\dim X_{\rm can}\le q+3q\,h(2h+3)<E_q
+\qquad(h\ge4).
+$$
+
+The equality $X_\Omega=X_{\rm can}$ is not proved. This explicit target could control all body parameters simultaneously, whereas removing any fixed number of initial layers leaves exponentially weighted channels.
+
+The [second-depth label-two spectrum](../work/second-depth-spectrum.md) preserves a partial next-channel result: all $M_{2,2}$ odd matched blocks are nonsingular, while an explicit even quartic and the structural boundary resonance $n=16,T=16$ retain the actual-normal obligation. Its [body model](../work/second-depth-body.md) is complete. The [reducible propagation criterion](../work/reducible-channel-propagation.md) gives an exact three-block alternative, but explicit polynomial kernels require the auxiliary seed spin $j>\max\{s,c\}$; a uniform seed-injection theorem remains unproved.
 
 ## Auxiliary and body geometry retained
 
@@ -208,7 +249,7 @@ H_C^p\simeq\ker\bigl[\delta_{B_0,B_1}+\overline E:
 \ker\overline B_0\cap\ker\overline B_1\to(H_{C_0}^{p+1})^*\bigr].
 $$
 
-For a fixed nonzero bottom class, the exact coefficient codimension is $r_0+r_1+\kappa$, including the primary rank, the independent $E$ action, and the secondary image modulo that action. This repairs every actual endpoint radical of dimension at most $q$ when the full even common radical $P_0$ has dimension at most one. The stronger product-rank budget is $tq-t(t-1)/2+\kappa$ for $1\le t\le q$. For $q=3$, an exact shear absorbs $E$ into $B_1$ while preserving the full secondary map.
+For a fixed nonzero bottom class, the exact coefficient codimension is $r_0+r_1+\kappa$, including the primary rank, the independent $E$ action, and the secondary image modulo that action. Combined with the stronger accepted action-rank floor, this repairs every actual endpoint radical of dimension at most $q+1$ when $q\ge5$ and the full even common radical $P_0$ has dimension at most one. The earlier threshold $q$ was already proved in the preceding unit and is not claimed as new. The exterior product-rank budget $tq-t(t-1)/2+\kappa$ remains valid, with the accepted stronger floor also retained. For $q=3$, an exact shear absorbs $E$ into $B_1$ while preserving the full secondary map.
 
 The [coefficient-derivative theorem](../work/all-dimension-next.md) links the constant kernel $K$ to the pencil's index-one summands. If their number is $\ell$, then
 
@@ -223,6 +264,10 @@ $$
 
 In particular, $\ell=0$ implies $K=P_0$. Together with the retained secondary map, this rules out first failure whenever $\ell=0$ and $\dim P_0\le1$, without an endpoint-rank bound. A genuine first failure must therefore have an index-one summand or a common radical of dimension at least two. Neither alternative is yet excluded.
 
+Writing $\epsilon=\dim H_C^p$, the same note proves $\epsilon\le\max(0,\dim K-q)$ for $q\ge5$ under $\dim P_0\le1$, and hence the divisor-budget criterion $D-\delta\le q+3$. For $q=3$, the accepted stronger vector-action strata give the new criteria $r\le p+6$ or $D-\delta\le p+8$ under $\dim P_0\le p+5$. A proved small-primitive-target range supplies that latter hypothesis; an unrestricted primitive or endpoint bound remains open.
+
+The [product-shadow refinement](../work/pencil-product-shadow.md) gives $\ell(\dim K-\epsilon)\ge L$ for a shadow-saturated residual, where $L$ is the applicable actual support floor. Under bottom generation this yields the growing repair criterion $r\le\lceil2\sqrt L\rceil$. The [persistent-envelope theorem](../work/pencil-persistent-envelope.md) retains two independent actual hyperplane conditions when its exact-annihilator hypothesis holds. Both notes state their additional hypotheses explicitly; neither supplies them for every predecessor.
+
 The [quotient-plane theorem](../work/all-dimension-plane.md) proves that the off-endpoint locus has codimension at least $2q$ and gives the exact two-term transfer on a general plane. It also retains the third correction invisible on every plane fiber. For $q=3$, a first failure requires nonzero actual predecessor triples satisfying $B_i a_j=B_j a_i$; their generic exclusion remains open.
 
 ## Remaining objective
@@ -231,4 +276,4 @@ The first uniform missing group remains $H_C^{q+1}$ at $N=3q+3$. Every nonzero g
 
 The required upper bound on the actual coefficient-span image in eta incidence is still missing. The full eta action does not preserve the body projections used above. Incoming images, eta boundaries, spectator contributions, primitive repairs, higher compounds, and the later corrected differential all remain necessary. Even a complete first-wall result would leave all-dimension propagation.
 
-No finite $(q,N)$ enumeration or numerical exterior rank certificate was used. The symbolic neighboring-block identities include their structural representation boundaries. The research remains active.
+No finite $(q,N)$ enumeration or numerical exterior rank certificate was used. The symbolic block identities include their structural representation boundaries. This batch is being closed for Owner's requested quota pause; the exact RC objective remains unresolved. The [pause checkpoint](../work/pause-checkpoint-20261101.md) records the handoff and next obligation.
