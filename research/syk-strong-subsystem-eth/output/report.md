@@ -1,103 +1,133 @@
 # Research progress
 
-Status: **the specified quartic strong subsystem ETH proposition remains unresolved**. Three exploration batches give a slowly growing-time annealed relaxation estimate, positive transport results for the actual independent quartic bath, and several exact reductions and obstructions. Exceptional coherent eigenstates remain uncontrolled. The new derivations have not received independent review.
+Status: **the specified strong subsystem ETH proposition remains unresolved**. The exploration has established several positive results for the independent Gaussian quartic model and a sharp distinction between trace relaxation and operator-norm relaxation. All new derivations below have complete arguments in the linked records but await independent review.
 
-The complete [entry](../ENTRY.md), [input authority statement](../input/README.md), and [problem statement](../input/63-syk-strong-subsystem-eth.md) were read before starting. The task is to decide the stated probability-after-supremum assertion, with the exact normalization, positive-parity sector, subsequence $N=8k+2$, band $[-1,1]$, and fixed first $m$ modes. None of the weaker results below is being substituted for that goal.
+The full [entry](../ENTRY.md), [input authority statement](../input/README.md), and [problem statement](../input/63-syk-strong-subsystem-eth.md) define the unchanged target: probability of a nonthermal fixed subsystem after taking the supremum over every exact positive-parity eigenstate in $[-1,1]$, along $N=8k+2$. None of the averaged, finite-time, or restricted-family statements below replaces that target.
 
-## Current advance
+## Strongest dynamical result
 
-The third batch obtains actual relaxation and transport estimates, while keeping their averaging and resolution limits explicit.
+Let $A=i\gamma_1\gamma_2=-Z_1$, let $\Pi$ be the positive-parity projector onto the prescribed central band, and set
 
-* **A positive time-average moment decays.** For a fixed even local Clifford observable $A$, let $A_T=T^{-1}\int_0^T e^{itH_N}Ae^{-itH_N}\,dt$. A complete rooted-moment argument gives, for a sufficiently small constant $c_s>0$ depending on its degree,
+$$
+A_T=\frac1T\int_0^T e^{itH_N}Ae^{-itH_N}\,dt,
+\qquad T_N=a\sqrt N\log\log N
+$$
 
-    $$
-    \mathbb E\tau_+(A_{T_N}^2)
-    =O_s((\log\log N)^{-1/2}),
-    \qquad T_N=c_s\sqrt N\log\log N.
-    $$
+for a sufficiently small fixed $a>0$. The new arguments give the simultaneous conclusions
 
-    The proof identifies the limiting local Liouvillian measure $\mu^{*s}$, derives its global Dyson equation $m_\mu(z)=-[z+16m_{\mu^{*3}}(z)]^{-1}$, bounds its interval masses by $C\sqrt\eta$, and propagates an explicit finite-$N$ moment error through a bounded analytic strip. It uses static Gaussian disorder. The resulting time scale is a slow asymptotic statement, not a practical finite-size rate. See [dynamical limit](../work/dynamical-limit.md) and its [source comparison](../work/dynamical-source.md).
-* **Positive spectral transition weight is controlled below the resonant scale.** The same estimate bounds $D^{-1}\sum_{ij}|A_{ij}|^2$ in the strip $|E_i-E_j|\le1/(\sqrt N\,t_N)$ by $O_s((\log\log N)^{-1/2})$ in disorder expectation, where $t_N=c_s\log\log N$. This is a positive average over source and target states; it is not a bound for an individual row or coherent vector. Although the second-moment estimate also bounds every higher even moment, its $2p$th root is ineffective at $p\asymp N/\log N$.
-* **The independent bath transports a macroscopic set of weakly coupled directions.** With $W=(i/2)[Q_x,Q_y]$, a fixed positive fraction of singular channels between its separated branches have amplitude at least $c/\sqrt N$, with probability tending to one. In addition, for every fixed interval $I$, the variance-one quartic bath $G$ on $L=N-2$ Majoranas obeys
+$$
+\boxed{
+\mathbb E\tau_+(A_{T_N}^2)
+=O((\log\log N)^{-1/2})\longrightarrow0,
+\qquad
+\|\Pi A_{T_N}\Pi\|\xrightarrow{\Pr}1.
+}
+$$
 
-    $$
-    L\tau_\sigma([G,W]^\dagger\mathbf1_I(G)[G,W])
-    \xrightarrow{\Pr}96\int_I\rho_G(x)\,dx.
-    $$
+The first statement is genuine annealed relaxation of a positive time-average moment for static Gaussian disorder. The second states that nearly fully polarized coherent vectors survive inside the central band at those same times. They are superpositions of energy eigenstates, so this is **not** a counterexample to strong diagonal ETH.
 
-    Thus transport is present in the central band, rather than only outside it. These statements permit exceptional weak channels and do not resolve shrinking energy windows. See [resonant transport](../work/resonant-transport.md) and its [singular-channel proof](../work/cubic-dark-transport.md).
-* **Coarse spectral mixing has a different limit.** The joint fixed-moment law of the bath and two cubic couplings is a classical Gaussian variable commuting with two independent Clifford generators. In every fixed positive-mass bath window, the normalized coupling compression retains the half-zero, half-two limiting law. Thus uniform total strength of individual bath eigenvectors does not imply uniform strength of their coherent combinations, even after a coarse energy restriction. The [coarse joint law](../work/coarse-joint-law.md) explicitly excludes windows shrinking at scale $N^{-1/2}$.
+The [two-point dynamical proof](../work/dynamical-limit.md) derives the local Liouvillian limit $\mu^{*s}$ for a fixed degree-$s$ Clifford observable. Its single-root measure satisfies
 
-The new [resonant numerical probe](../work/resonant-probe.md) finds minimum normalized coupling $0.557$ at $N=18$ and $0.508$ at $N=26$ across the tested windows of width $N^{-1/2}$. These sizes have no singular gap separating the two cubic branches; that window width is only about one fifth of their exact ensemble RMS transfer scale. The calculation supports studying restricted coupling but does not determine the asymptotic window geometry.
+$$
+m_\mu(z)=-\frac1{z+16m_{\mu^{*3}}(z)},
+\qquad
+\sup_x\mu^{*s}([x-\eta,x+\eta])\le(20/16)^{1/4}\sqrt\eta.
+$$
+
+An explicit rooted-moment error and analytic propagation give the slowly growing-time estimate. A positive averaged transition-weight bound follows in $|E_i-E_j|\le1/(\sqrt N\log\log N)$. This averages over both source and target eigenstates. The [source comparison](../work/dynamical-source.md) distinguishes the derived convergence argument from previously formal large-$N$ equations.
+
+The [multi-time proof](../work/multitime-route.md) establishes scalar CAR in annealed Hilbert–Schmidt norm, with error
+$\delta_N(t)\le C\exp[-c\log N\,e^{-Ct}]$.
+The resulting $2p$th time-average moment has error at most $3(4p-1)!!\delta_N(t)$ relative to a weighted Rademacher law $\sum_j\lambda_j(t)\varepsilon_j$, where $\lambda_j\ge0$ and $\sum_j\lambda_j=1$. Its variance decays while its support reaches both $-1$ and $1$. A smooth central-energy cutoff and trace concentration transfer that norm conclusion to the exact band and parity sector.
+
+Consequently, the positive finite-time moment criterion cannot prove strong ETH at these times, regardless of the chosen moment order: its trace includes the nearly polarized coherent vectors. Longer times or a genuinely energy-diagonal mechanism are required. The available increasing-word control remains far below the $p\asymp N/\log N$ range originally sought.
+
+## Exclusion of a concrete exceptional-state mechanism
+
+The full independent quartic law supplies a restriction absent from the correlated countermodel. With probability at least $1-\exp(-cN^2\log N)$, uniformly over every disorder-dependent Bogoliubov frame and every normalized state in its vacuum-plus-two-excitation sector,
+
+$$
+\inf_{E\in\mathbb R}\|(H_N-E)\psi\|^2
+\ge1-C\sqrt{\frac{\log N}{N}}.
+$$
+
+For Gaussian vacua alone, the error improves to $C\sqrt{\log N}/N$. Thus none of these optimized states can be an exact eigenvector or an $o(1)$-residual quasimode in the variance-one normalization.
+
+A second result permits an arbitrary entangled bath. If $k^3\ge CN\log N$, then uniformly over states with $k$ exactly pure optimized fermionic modes,
+
+$$
+\inf_E\|(H_N-E)\psi\|^2
+\ge\frac{8\binom k4}{\binom N4}
+$$
+
+with failure probability at most $\exp(-ck^4)$. The [complete exclusion proof](../work/exceptional-state-route.md) uses independent four-creation coefficients and nets over fermionic frames, without a bath-state net.
+
+These are actual iid-ensemble results. They do not exclude a state with only a fixed nonzero local polarization and an exponentially large excitation-space support.
 
 ## Cavity result
 
-The second batch pursued the previously proposed positivity and one-mode covariance routes. It yields the following more specific picture.
+The one-mode block decomposition is
 
-* **Uniform total coupling is established.** In any eigenbasis of the diagonal bath blocks, independent of the cubic coupling $B$, every basis vector has total coupling strength $\|B\phi_j\|^2=(8/N)(1+O_{\Pr}(N^{-1/4}))$, uniformly over the exponential number of bath eigenvectors. The precise mean is $8(N-4)/(N(N-1))$. The proof extends the supplied fermionic reduced-density-matrix estimate to odd degree three and uses Gaussian quadratic-form concentration strong enough for the union bound. This is a positive interaction-dependent estimate, but the bath components of the full eigenvectors depend on $B$ and need not be individual bath eigenvectors. See [cubic frame concentration](../work/cubic-frame-concentration.md).
-* **The coupling has coherent directions with almost zero strength.** For independent variance-one cubic operators $Q_x,Q_y$, the squared-singular-value measure of $Q_x+iQ_y$ tends to $\tfrac12\delta_0+\tfrac12\delta_4$. Its operator norm remains bounded in probability. This is consistent with the preceding entrywise result: the weakly coupled directions are coherent superpositions in an independent basis. The exact covariance channel preserves low-degree bath operators to leading order and is not a scalar trace map. See [cubic coupling](../work/cubic-coupling.md).
-* **The relevant energy scale is now explicit.** Removing one mode changes $H$ by $O_{\Pr}(N^{-1/2})$ in physical operator norm. The ratio of the averaged second energy-transfer moment to averaged total cubic coupling weight is $48/N+O(N^{-2})$. The exact self-energy identity shows that its smoothed block-mass signal vanishes when $\eta\sqrt N\to\infty$, including the supplied local law's resolution. A law at the resonant scale, followed by uniform control of the coupled eigenvectors, is needed; a scalar law above that scale cannot recover the block masses. See [cavity route](../work/cavity-route.md).
-* **Near-isometry plus state positivity is insufficient.** A correlated Gaussian quartic countermodel has the same asymptotic bilinear near-isometry, simple positive-parity spectrum, and an exactly polarized vacuum eigenstate at zero energy. It even has exact Wick factorization in that state. This is not the independent-coupling ensemble in the problem, but it rules out an implication using only the established near-isometry and pure-state constraints. See [positivity route](../work/positivity-route.md).
+$$
+H_+=\begin{pmatrix}A_{\rm b}&B\\B^\dagger&D_{\rm b}\end{pmatrix},
+\qquad
+A_{\rm b}=(H_0+K)_+,\quad D_{\rm b}=(H_0-K)_-.
+$$
 
-The [time-moment route](../work/time-moment-route.md) gives an explicit Gaussian nested-commutator bound for every moment and expansion order, and compares it with the stronger short-time Jacobian regularity in the supplied fast-mixing paper. Those bounds alone do not give long-time attenuation; the third batch's rooted resummation supplies a separate second-moment result. The [operator-growth source record](../work/operator-growth-source.md) distinguishes existing upper bounds on growth from decay.
+Here the quartic bath $H_0$, quadratic $K$, and two cubic coefficient families in $B$ are independent. For a full eigenvector $(u,v)$, the one-mode defect is $|\|u\|^2-\|v\|^2|$.
 
-## Initial result
-
-| Finding | Status and relevance | Record |
+| Result | Scope | Record |
 | --- | --- | --- |
-| Almost-sure simplicity of the selected parity block | Complete elementary discriminant argument. Accidental degeneracy is not an obstruction on the specified subsequence. | [Obstruction route](../work/obstruction-route.md) |
-| Quantitative weak subsystem ETH | For every deterministic eigenvalue index, the expected squared subsystem defect is $O_m(N^{-1})$. The fraction of bad central-band states tends to zero in probability. This still allows exponentially many exceptions. | [Literature route](../work/literature-route.md) |
-| Smoothed microcanonical local thermalization | A high-rank signed resolvent observable obeys a Gaussian tail with exponent of order $\binom N4\eta^4t^2$. Combined with the supplied local law, this controls local marginals of spectral mixtures at mesoscopic resolution. | [Literature route](../work/literature-route.md) |
-| Leading local quartic spectral signal | For a fixed admissible spectral test $f$, including a fixed interval indicator, $\sqrt{\binom N4}\,\tau_+(\Gamma_Af(H))-J_A\int xf(x)\rho_G(x)\,dx\to0$ in disorder $L^2$. It implies $\Delta_{N,m}\ne o_{\Pr}(N^{-2})$ for $m\ge2$. This is a rate obstruction, not a counterexample to convergence. | [Spectral coefficient](../work/spectral-coefficient.md) |
-| Exact low-moment cancellation for bilinears | More generally, if $s\equiv2\pmod4$, then $\tau_+(\Gamma_SH^r)=0$ for $4r<N-s$. A norm bound converts this to exponentially small signed mesoscopic resolvent coefficients. It still allows cancellation among eigenstates. | [Spectral coefficient](../work/spectral-coefficient.md) |
-| Broad-band compression is maximally nonthermal | With probability tending to one, $\|\Pi_{[-1,1]}Z_1\Pi_{[-1,1]}\|=1$ exactly: the band has more than half the sector dimension. Polarized quasimodes extend the obstruction to suitable windows of width much greater than $N^{-1/2}$. These vectors are superpositions of energy eigenstates. | [Obstruction route](../work/obstruction-route.md), [time-average route](../work/time-average-route.md) |
-| Sharp quadratic control | For the separately defined $q=2$ ensemble, the worst central-band one-mode defect tends to $1/2$ in probability. Rotation invariance and fixed-direction delocalization therefore cannot supply the missing quartic mechanism. | [Obstruction route](../work/obstruction-route.md) |
-| Coercivity on quadratic observables | The coefficient-space operator $P_2[H,[H,\cdot]]P_2$ equals $\lambda_2(I+O_{\Pr}(N^{-1/2}))$, where $\lambda_2=32(N-4)/(N(N-1))$, with exponentially small failure in $N^2$. In particular, no nonzero quadratic observable is conserved with high probability. | [Analytic route](../work/analytic-route.md) |
-| Higher-degree leakage prevents a one-step commutator proof | For a fixed bilinear, the degree-six remainder has normalized mean squared size asymptotic to $(5/2)\lambda_2^2$. Replacing the entire double commutator by its disorder mean is invalid. An exact conditioned quartic example has a polarized central eigenstate despite no quadratic conserved charge. | [Double commutator](../work/double-commutator.md), [analytic route](../work/analytic-route.md) |
-| Exact sufficient criteria for the strong target | A finite family of even local Clifford observables suffices. Finite-time moments of order comparable to $N/\log N$, or an appropriately strong positive two-resolvent estimate, would control the exponential eigenstate count. Neither estimate has been proved. | [Moment interface](../work/moment-interface.md) |
-| A weaker geometric route for one mode | A subexponential covering number of the eigenstate covariance family in operator norm suffices. Uniform covariance Frobenius norm $o(\sqrt N)$ alone does not: an explicit spin-invariant nonquartic countermodel fails strong ETH despite bounded Frobenius norms. | [Orientation criterion](../work/orientation-criterion.md) |
+| One-mode removal is $O_{\Pr}(N^{-1/2})$ in physical operator norm. | This is much larger than microscopic spacings and gives no eigenvector perturbation bound. | [Cavity route](../work/cavity-route.md) |
+| The normalized complex cubic coupling has squared-singular-value law $\frac12\delta_0+\frac12\delta_2$ and bounded operator norm. | Its covariance channel preserves low Clifford degrees; it cannot be replaced by an independent-entry matrix. | [Cubic coupling](../work/cubic-coupling.md) |
+| Every independent bath eigenbasis vector has total physical coupling strength $v_N(1+O_{\Pr}(N^{-1/4}))$, simultaneously, where $v_N=8(N-4)/(N(N-1))$. | The full eigenvector components depend on the coupling and are not independent test vectors. | [Frame concentration](../work/cubic-frame-concentration.md) |
+| Restricted isometry holds for every coherent combination of up to $c\sqrt N$ bath eigenvectors, with distortion at most $1/2$. | Nearly dark vectors retain fixed mass outside every such approximation; resonant windows are exponentially larger. | [Exceptional coherent direction](../work/resonant-exception.md) |
+| Every eigenvector of both actual diagonal bath blocks has mass $\frac12+O_{\Pr}((\log N/N)^{1/4})$ in each exact cubic sign branch. | This uses growing-moment defect-rank bounds and the supplied random-spin delocalization argument; it does not extend to all coherent window vectors. | [Spectral flattening](../work/cubic-spectral-flattening.md) |
+| A fixed positive fraction of dark-to-bright bath singular channels have amplitude at least $c/\sqrt N$, with high probability. | Exceptional weak directions are still allowed. | [Transport proof](../work/cubic-dark-transport.md) |
+| For every fixed interval $I$, $L\tau_\sigma([G,W]^\dagger\mathbf1_I(G)[G,W])\to96\int_I\rho_G$ in probability. | This places positive trace-weighted transport in central energies, but does not control each eigenstate or shrinking windows. | [Central transport](../work/resonant-transport.md) |
+| Every fixed positive-mass bath window retains a half-zero, half-two normalized coupling compression law. | Coarse energy restriction does not eliminate coherent weak-coupling directions. | [Coarse joint law](../work/coarse-joint-law.md) |
 
-The supplied global law already makes the empty-band failure probability tend to zero. The unresolved issue is the maximum over individual eigenstates, rather than the existence of a populated central band or a choice of eigenbasis.
+The exact energy-transfer variance is $48/N+O(N^{-2})$. The self-energy identity shows that smoothing at $\eta\sqrt N\to\infty$ loses the block-mass signal, including at the supplied scalar local law's resolution.
 
-The spectral-coefficient theorem gives a particularly concrete restriction on any eventual upper bound. For a fixed interval $I\subset[1/2,1]$, write $\mu_I=\mathbb E[Z\mid Z\in I]>0$ for a standard Gaussian $Z$. For every $m\ge2$ and every $t>0$,
+For a narrow bath projection $P$ and normalized cubic map $C$, the exact covariance is
+$\mathbb E[(P(C^\dagger C-I)P)^2]=P\Sigma_3^2(P)P$.
+No adequate high-rank lower bound has been obtained. The [correlated-Gaussian comparison analysis](../work/gaussian-compression-source.md) explains why small fixed-direction variances do not make the available singular-value theorem effective.
 
-$$
-\liminf_{N\to\infty}\Pr\!\left[\sqrt{\binom N4}\,\Delta_{N,m}>t\right]
-\ge\Pr(|\mu_IZ|>t).
-$$
+## Supporting result
 
-Thus a uniform exponentially small full defect would be the wrong target. An exponentially small fluctuating component could only be sought after retaining the polynomial energy- and disorder-dependent contribution. The symmetric whole-band spectral average cancels this leading contribution, which is another reason that thermalization of that mixture alone does not decide strong ETH.
+| Finding | Consequence and limit | Record |
+| --- | --- | --- |
+| The selected parity block has simple spectrum almost surely. | Accidental degeneracy is not the obstacle. The supplied global law also makes the empty-band probability vanish. | [Obstruction route](../work/obstruction-route.md) |
+| Each deterministic eigenvalue index has expected squared fixed-subsystem defect $O_m(N^{-1})$. | The fraction of bad band eigenstates vanishes, but their number may remain exponential. | [Weak subsystem theorem](../work/literature-route.md) |
+| For a fixed local quartic $\Gamma_S$ and fixed admissible spectral test $f$, $\sqrt{\binom N4}\tau_+(\Gamma_Sf(H))-J_S\int xf(x)\rho_G(x)\,dx\to0$ in $L^2$. | An asymmetric subwindow gives $\Delta_{N,m}\ne o_{\Pr}(N^{-2})$ for $m\ge2$, compatible with the target convergence. | [Spectral coefficient](../work/spectral-coefficient.md) |
+| Degree-$2\bmod4$ spectral coefficients have exact low-moment cancellation. | Signed mesoscopic averages can be extremely small without controlling individual diagonals. | [Spectral coefficient](../work/spectral-coefficient.md) |
+| The quadratic control satisfies $\Delta^{(2)}_{N,1}\to1/2$ in probability. | Rotation invariance and rank-one delocalization alone cannot prove the quartic claim. | [Quadratic control](../work/obstruction-route.md) |
+| The projected bilinear Liouvillian square is $\lambda_2(I+O_{\Pr}(N^{-1/2}))$. | A correlated quartic ensemble has the same near-isometry and a polarized central Gaussian eigenstate; positivity alone does not close the hierarchy. | [Analytic route](../work/analytic-route.md), [countermodel](../work/positivity-route.md) |
+| The degree-six double-commutator remainder remains order one relative to its mean. | A one-step replacement by the Gaussian mean is invalid. | [Double commutator](../work/double-commutator.md) |
+| Exact finite-observable, high-moment, positive-resolvent, and covariance-covering criteria are available. | Their sufficient estimates have not been proved at the required scale. | [Moment interface](../work/moment-interface.md), [orientation criterion](../work/orientation-criterion.md) |
+
+The [entropy source constraint](../work/entanglement-rate-obstruction.md), [uniform commutator bound](../work/time-moment-route.md), and [operator-growth source assessment](../work/operator-growth-source.md) record additional useful limits. None is being promoted to an all-eigenstate theorem.
 
 ## Numerical evidence
 
-Exact diagonalization used the positive-parity block and checked the Jordan–Wigner implementation, Hermiticity, normalization, and the observable convention. The [numerical record](../work/numerical-route.md) specifies the checks actually applied to each data batch, including the limitation of the $N=26$ batch. The code, seed, library version, and machine-readable output are retained in the unit.
+Exact diagonalization followed the specified normalization, positive parity, central band, and trace norm without a factor $1/2$.
 
-| Quartic size | Disorder sample count | Worst one-mode distance | Worst two-mode distance | Largest central-eigenstate covariance norm |
+| Quartic size | Disorder sample count | Worst one-mode defect | Worst two-mode defect | Largest central-eigenstate covariance norm |
 | --- | --- | --- | --- | --- |
 | $N=18$ | 10 | Mean $0.1920$, range $0.1552$–$0.2404$ | Mean $0.2862$, range $0.2570$–$0.3005$ | Mean $0.5466$ |
 | $N=26$ | 1 | $0.0652819$ | $0.0886394$ | $0.2003217$ |
 
-The $N=26$ sample contains $2579$ central-band states in a sector of dimension $4096$. These results support the target and suggest suppression of the full covariance norm as a stronger route to the $m=1$ case. One sample at the largest size cannot support a rate or a rare-disorder conclusion. The exceptional $N=10$ covariance norm of one has a separate five-mode kinematic explanation in the numerical record.
+The [numerical record](../work/numerical-route.md) specifies implementation checks, seeds, data, and limitations, including the exceptional five-mode covariance geometry at $N=10$. A [time-average probe](../work/time-average-route.md) separates the quartic and quadratic samples at $N=18$; it cannot establish a large-$N$ decay rate.
 
-A targeted finite-time calculation at $N=18$ gives
+The [resonant-window probe](../work/resonant-probe.md) finds minimum normalized coupling $0.557$ at $N=18$ and $0.508$ at $N=26$ across the tested windows of width $N^{-1/2}$. At these sizes there is no singular gap separating the two cubic halves, and that window width is only about one fifth of the exact ensemble RMS transfer scale. The data do not determine the asymptotic window geometry or rare-disorder behavior.
 
-$$
-\left\|\Pi\left(\frac1T\int_0^T e^{itH}Z_1e^{-itH}\,dt\right)\Pi\right\|
-=0.4806\quad(q=4),\qquad 0.7931\quad(q=2)
-$$
+## Remaining target
 
-at $T=8\sqrt N$. This distinguishes the two samples before typical neighboring levels are resolved. It does not establish a polynomial relaxation scale in the large-$N$ limit. The [time-average record](../work/time-average-route.md) retains the full comparison and high moments.
+The band contains $D\asymp\exp((\log2)N/2)$ eigenstates. The weak diagonal bound cannot absorb this count, while the new multi-time result proves that finite-time positive moments at $T=a\sqrt N\log\log N$ still include nearly polarized coherent vectors. Simply increasing the moment order at those times cannot fix the method.
 
-## Remaining obstacle
+Two substantive routes remain:
 
-The available weak diagonal bound costs $O(N^{-1})$ per deterministic eigenstate, while the band contains $D\asymp\exp((\log2)N/2)$ eigenstates. A union bound therefore fails. The new dynamical estimate controls a positive trace average, but not the moment-order dependence needed to absorb this exponential count. Rank-one delocalization concerns a different observable class, signed spectral traces allow cancellation, and the whole-band operator norm is exactly obstructed by dimension counting.
+* Control the exact energy-diagonal part, or reach genuinely longer times with estimates that retain the nonleading multi-time corrections. The finite-flavor CAR limit is now a quantified starting point and a limitation, rather than an assumed relaxation mechanism.
+* Establish the joint geometry of the independent bath projection and cubic coupling throughout an exponentially large resonant window. Sparse-superposition exclusion, sign-branch balance, and positive-fraction transport do not control the components selected by the full eigenvalue equation.
 
-The stationary equation couples degree two to degree six with no small coefficient after inversion. The second batch proves that even the full near-isometry statement together with state positivity cannot close this equation by itself. A norm-controlled elimination must retain additional information about the independent Gaussian coupling law. The cavity formulation exposes the same issue through coherent, nearly dark cubic-coupling directions selected jointly with the bath Hamiltonian.
-
-## Continuation
-
-The first continuation is to strengthen positive-fraction bath transport into control of exceptional coherent directions inside an energy strip of width $N^{-1/2}$. Uniform total strength in an independent basis and nonzero central transport are proved; their conjunction still does not bound the components selected by the full eigenvalue equation. This could provide a route to the one-mode case, although resolving this scale alone would not yet prove the final eigenstate supremum.
-
-The second continuation starts from the now-established two-point rooted expansion and seeks positive multi-time moments with useful dependence on $p\asymp N/\log N$. The present limiting measure and slow-time propagation do not control those high moments or the operator norm of the time average. Nonleading overlap graphs can no longer be discarded at that moment order. Extending a one-resolvent law by summing coordinates or replacing signed averages with maxima would not address this gap.
-
-All statements above keep the fixed quartic ensemble and the original supremum as the final target. No proof or counterexample for that target has been obtained.
+The iid exceptional-state exclusions rule out concrete low-complexity mechanisms, but a fixed local defect does not imply low quasiparticle complexity or many exactly pure modes. No proof or counterexample for the original probability-after-eigenstate-supremum assertion has been obtained.
