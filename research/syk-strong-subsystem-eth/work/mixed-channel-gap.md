@@ -336,3 +336,5 @@ The positive cosine majorant of the target interval produces a strict constant c
 The channel gap now applies directly to spectral windows of $A_{\rm b}$ and $D_{\rm b}$, with their physical quadratic perturbation included. Conditional on these blocks, the covariance of the independent normalized cubic coupling is still the corresponding cubic channel. Thus the earlier qualification restricting the channel theorem to a pure quartic bath is removed.
 
 The next distinction remains unchanged: a strict contraction of this conditional covariance does not by itself yield a lower singular-value bound for the realized cubic map, or mass balance for every eigenvector of the full block Hamiltonian. Those conclusions are not claimed here.
+
+Subsequent continuation: [resonant-kernel-obstruction.md](resonant-kernel-obstruction.md) proves that the proposed uniform realized-coupling lower bound on these windows is false, including for the actual mixed blocks. The channel theorem above remains valid. The resulting polarized quasimodes do not decide exact eigenstate ETH.

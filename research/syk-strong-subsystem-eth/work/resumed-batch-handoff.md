@@ -1,6 +1,6 @@
 # Resumed batch handoff
 
-The goal was explicitly resumed after the quota pause recorded in output/handoff.md. The earlier pause condition was fulfilled; the current goal is active. ENTRY.md was reread in full. The original strong subsystem ETH proposition remains unresolved. The resumed batch following `6acc3a1` has now been integrated into output/report.md.
+The goal was explicitly resumed after the quota pause recorded in output/handoff.md. The earlier pause condition was fulfilled; the current goal is active. ENTRY.md was reread in full. The original strong subsystem ETH proposition remains unresolved. The first resumed batch was integrated into output/report.md and committed and pushed as `ec9467f`. A subsequent natural batch is also integrated into that report as described below.
 
 ## New result
 
@@ -20,12 +20,20 @@ A diagonal choice of shrinking widths gives bath vectors $u(G,C)$ with energy re
 
 All three primary agents reported completion. No new numerical run was requested in this batch. Every new derivation remains awaiting independent review.
 
-## Active continuation
+## Subsequent completed batch
 
-The central change is that conditional contraction now holds for the actual bath blocks, while the proposed uniform realized-coupling lower bound is false. Retain the distinction between quasimodes and exact eigenstates. Three agents have been restarted on distinct routes:
+The central change remains that conditional contraction holds for the actual bath blocks, while the proposed uniform realized-coupling lower bound is false. Retain the distinction between quasimodes and exact eigenstates. The subsequent batch adds:
 
-* `analytic_route`: exact eigenvalue response to a local bilinear source, including the gap between spectral rigidity and control of every derivative.
-* `literature_route`: longer-time corrections to the multi-time CAR regime and whether they admit a controlled collision mechanism.
-* `exceptional_state`: iid creation-noise exclusion on broader excitation sectors and the precise near-maximal-covariance regime it reaches. A subextensive Frobenius covariance bound is not by itself enough for the all-state orientation argument; orientation-criterion.md already gives a rank-two counterfamily.
+* [local-source-spectral-flow.md](local-source-spectral-flow.md) and [source-curvature.md](source-curvature.md): the whole ordered spectrum is uniformly source-even up to $CN^{-3/4}$, with failure $Ce^{-cN}$, for every fixed even local Clifford source and bounded source interval. Secants at $h\asymp N^{-1/2}$ vanish as $O(N^{-1/4})$. Exact slopes still require control of the integrated source-odd curvature, with microscopic denominators retained.
+* [long-time-correction.md](long-time-correction.md): an all-time operator-degree Dirichlet bound yields off-flavor CAR control through small-constant logarithmic physical times. It does not yield full scalar CAR: the missing intrinsic term is $b_N-c_N^2$. The finite-$N$ covariance kernel itself is sufficient for a possible endpoint extension. Exact fourth-order time-average moments expose a nonzero $p^2/N$ correction. The retarded ladder is explicitly formal beyond the verified Taylor jets. Supporting code and data are collision_moment.py and collision-moment.json; computations are finished.
+* [low-excitation-virial.md](low-excitation-virial.md): every exact eigenstate at every energy has optimized mean excitation at least $cN^{1/3}$ and uniformly vanishing Gaussian-vacuum overlap. A localized virial identity handles arbitrary high-excitation tails. The corresponding covariance deficit is only $N/2-\sum_{a<b}|\Gamma_{ab}|^2\ge cN^{1/3}$, not subextensive covariance. The bottleneck is degree-six single-contraction terms with low-sector norm $O(r^{3/2}/\sqrt N)$.
+* [subsystem-quasimode.md](subsystem-quasimode.md): the pure first-mode quasimode extends to every fixed subsystem and to a sufficiently slowly increasing subsystem by a diagonal choice.
+* [quasimode-multiplicity.md](quasimode-multiplicity.md), written by the lead: fixed-time endpoint mass supplies a central dark subspace of dimension $\alpha d_L$; the positive filter then gives one resonant window containing at least $c d_L/\sqrt L$ small-intensity directions. Cutting the independent remainder on a large subspace produces exactly pure-subsystem quasimode spaces at a common energy, with residual $o(N^{-1/2})$ and logarithmic dimension $(\log2)N/2-o(N)$. Exact-band projection preserves dimension and maximal subsystem discrepancy up to $o(N^{-1})$. Exponential multiplicity still gives no exact eigenvector.
 
-No unchanged numerical check needs to be repeated. Commit only this unit, fetch and synchronize if there is no conflict. Other research units share the repository and have concurrent work. Keep the goal active: there is no new pause request or external blocker, and the original theorem is not solved.
+All new records have been read for integration into the main report. No independent review was commissioned, consistent with ENTRY.md. The agents and their children have finished this batch, and no research computation remains live.
+
+## Next direction
+
+The most concrete open mechanisms are the source-odd curvature remainder, the two-root factorization error at logarithmic physical time, and sharper lifted degree-six contraction bounds in the virial argument. A small covariance Frobenius norm alone would not close the all-state orientation route; orientation-criterion.md already gives a rank-two counterfamily. The polarized subspace result rules out residual-only exclusion at order $N^{-1/2}$ even for every fixed subsystem.
+
+No unchanged numerical check needs to be repeated. Scope commits to this unit, fetch and synchronize if there is no conflict. Other research units share the repository and have concurrent work. Keep the goal active: there is no new pause request or external blocker, and the original theorem is not solved.

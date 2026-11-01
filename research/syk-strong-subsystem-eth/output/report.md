@@ -40,6 +40,16 @@ $$
 
 Projection into the exact central band preserves the residual order and yields polarization $1-o_{\Pr}(N^{-1})$. The same construction disproves a uniform $\kappa/L$ lower bound for $(A_{\rm b}-e)^2+(\beta/L)C_L^\dagger C_L$, for every fixed $\kappa,\beta>0$, and supplies near-kernel vectors in actual mixed bath windows. These are coherent quasimodes. Their residual is not controlled relative to microscopic spacings, so none is a counterexample to the exact eigenstate assertion.
 
+The [subsystem extension](../work/subsystem-quasimode.md) permits every fixed $m$, and a sufficiently slowly increasing $m_N\to\infty$. The [multiplicity argument](../work/quasimode-multiplicity.md) strengthens existence to a whole subspace $\mathcal U_N$ at one common central energy:
+
+$$
+\mathcal U_N\subset |0^m\rangle\otimes\mathcal H_{\mathrm{bath},+},
+\quad \|(H_N-e_N)|_{\mathcal U_N}\|=o(N^{-1/2}),
+\quad \log\dim\mathcal U_N=\frac{\log2}{2}N-o(N),
+$$
+
+on events of probability tending to one. Projection into the exact central band preserves its dimension, and every normalized vector in the image has subsystem trace discrepancy $2(1-2^{-m})-o(N^{-1})$. For each fixed residual coefficient $r>0$, the unprojected dimension can be at least $c_{m,r,J}D_N/\sqrt N$ with residual at most $r/\sqrt N$. The vanishing-residual and growing-subsystem versions use a nonquantitative diagonal choice. Even this exponential multiplicity does not force an exact energy eigenvector to lie in the polarized subspace.
+
 ## Strongest dynamical result
 
 Let $A=i\gamma_1\gamma_2=-Z_1$, let $\Pi$ be the positive-parity projector onto the prescribed central band, and set
@@ -78,6 +88,8 @@ The resulting $2p$th time-average moment has error at most $3(4p-1)!!\delta_N(t)
 
 Consequently, the positive finite-time moment criterion cannot prove strong ETH at these times, regardless of the chosen moment order: its trace includes the nearly polarized coherent vectors. Longer times or a genuinely energy-diagonal mechanism are required. The available increasing-word control remains far below the $p\asymp N/\log N$ range originally sought.
 
+The [longer-time correction analysis](../work/long-time-correction.md) proves a separate extension for distinct Majorana flavors. The supplied Jacobian event gives an all-time Clifford-degree bound, hence an off-flavor anticommutator mean square of at most $e^{2\kappa_N|t-u|}/(N-1)+O(e^{-N})$, where physical time is used and $\kappa_N\to266$. This tends to zero through a sufficiently small constant times $\log N$. It does not extend the full scalar-CAR endpoint theorem: the exact remaining same-flavor term is the two-root factorization error $b_N(t)-c_N(t)^2$. A new scalar covariance limit is optional because the finite-$N$ covariance already defines a positive time kernel. The same record computes a nonzero $p^2/N$ correction at fourth order in time and distinguishes its verified Taylor coefficients from an unproved kinetic ladder closure.
+
 ## Exclusion of a concrete exceptional-state mechanism
 
 The full independent quartic law supplies a restriction absent from the correlated countermodel. With probability at least $1-\exp(-cN^2\log N)$, uniformly over every disorder-dependent Bogoliubov frame and every normalized state in its vacuum-plus-two-excitation sector,
@@ -99,6 +111,16 @@ $$
 with failure probability at most $\exp(-ck^4)$. The [complete exclusion proof](../work/exceptional-state-route.md) uses independent four-creation coefficients and nets over fermionic frames, without a bath-state net.
 
 These are actual iid-ensemble results. They do not exclude a state with only a fixed nonzero local polarization and an exponentially large excitation-space support.
+
+The [localized virial extension](../work/low-excitation-virial.md) now allows arbitrary tails outside a low-excitation sector. Let $\mathcal N_R$ be quasiparticle number in any optimized orthogonal Majorana frame. With failure at most $C\exp(-cN^2\log N)$, every exact eigenstate at every energy obeys
+
+$$
+\langle\psi,\mathbf1_{\mathcal N_R\le r}\psi\rangle
+\le C\left(\frac{r+24}{cN^{1/3}+24}\right)^\alpha,
+\qquad 0\le r\le cN^{1/3},
+$$
+
+uniformly in $R$. In particular, its minimum mean excitation is at least $cN^{1/3}$, and its maximum squared overlap with any fermionic Gaussian vacuum is at most $CN^{-\alpha/3}$. Its total squared bilinear covariance is therefore at most $N/2-cN^{1/3}$. This is a growing deficit from the Gaussian maximum, not subextensive covariance. The proof uses a positive creation commutator and a number cutoff whose boundary only probes a fixed-width excitation layer. Degree-six contraction terms limit the current cutoff to order $N^{1/3}$.
 
 ## Cavity result
 
@@ -149,6 +171,15 @@ $$
 
 Moreover, a positive fraction of its quartic-noise transition weight lies on at least order $N^2$ eigenstates within an $O(N^{-1/2})$ energy window. The proof combines the deterministic transition-frame bound with the uniform noise energy-transfer variance $64/N+O(N^{-3/2})$. The exact stochastic generator retains coherent drift terms and inverse-gap boundary terms; it does not close into a positive eigenvector averaging flow. Fast eigenprojector motion alone gives no local-amplitude bound.
 
+The [local-source theorem](../work/local-source-spectral-flow.md) gives uniform information about all ordered eigenvalues themselves. For every fixed nontrivial even local Clifford observable $A$ and fixed $h_0<\infty$, with failure at most $Ce^{-cN}$,
+
+$$
+\sup_{|t|\le h_0}\max_j
+|\lambda_j(H+tA)-\lambda_j(H-tA)|\le CN^{-3/4}.
+$$
+
+An incident quartic coefficient block factors into a cubic sum with Gaussian Lipschitz constant $CN^{-5/4}$; the antiunitary sign action centers the source-odd response conditionally, and concentration absorbs the exponential eigenvalue count. Symmetric secant slopes at $t\asymp N^{-1/2}$ are consequently $O_{\Pr}(N^{-1/4})$. The desired local diagonals are the exact derivatives at zero. The [source-curvature identity](../work/source-curvature.md) retains the integrated source-odd curvature needed to pass from secants to derivatives, including its microscopic gap denominators. That remainder remains uncontrolled.
+
 ## Supporting result
 
 | Finding | Consequence and limit | Record |
@@ -183,9 +214,9 @@ The band contains $D\asymp\exp((\log2)N/2)$ eigenstates. The weak diagonal bound
 
 The current continuation focuses on exact-eigenstate mechanisms:
 
-* Control the exact energy-diagonal part, or reach genuinely longer times with estimates that retain the nonleading multi-time corrections. The finite-flavor CAR limit is now a quantified starting point and a limitation, rather than an assumed relaxation mechanism.
-* Use the exact block eigenvalue equation, local-source spectral response, or correlated-disorder evolution to constrain full eigenvectors without assuming uniform realized-coupling invertibility. That proposed window bound is false. The disorder-flow formula identifies coherent drift and microscopic denominators as explicit obstacles rather than replacing them with isotropic matrix noise.
-* Extend the iid exceptional-state exclusion beyond a vacuum-plus-two-excitation sector. Such a result would narrow possible mechanisms, but a small total bilinear covariance alone does not imply the all-state orientation criterion.
+* Control the exact energy-diagonal part, or prove two-root factorization at logarithmic physical times to accompany the new off-flavor bound. The finite-$N$ covariance kernel suffices for a possible extension of the endpoint argument. Any high-moment continuation must retain the explicit nonleading corrections; no kinetic closure is yet proved.
+* Use the exact block eigenvalue equation, local-source spectral response, or correlated-disorder evolution to constrain full eigenvectors without assuming uniform realized-coupling invertibility. That proposed window bound is false. The new uniform source secant estimate leaves its source-odd curvature remainder; the disorder-flow formula leaves coherent drift and microscopic denominators. Neither is replaced by isotropic matrix noise.
+* Extend the new positive creation commutator beyond excitation number of order $N^{1/3}$ by improving the degree-six contraction estimates. The localized virial theorem already handles arbitrary high-excitation tails. A small total bilinear covariance alone would still not imply the all-state orientation criterion.
 
 The iid exceptional-state exclusions rule out concrete low-complexity mechanisms, but a fixed local defect does not imply low quasiparticle complexity or many exactly pure modes. No proof or counterexample for the original probability-after-eigenstate-supremum assertion has been obtained.
 

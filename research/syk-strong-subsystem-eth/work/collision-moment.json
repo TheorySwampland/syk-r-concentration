@@ -1,0 +1,127 @@
+[
+  {
+    "power_of_u": 2,
+    "rooted_count": 1,
+    "size_weighted_count": [
+      1,
+      3,
+      1
+    ],
+    "root_weighted_count": [
+      1,
+      0,
+      1
+    ],
+    "size_coefficient": "2",
+    "root_mass_coefficient": "-1",
+    "off_flavor_coefficient": "3"
+  },
+  {
+    "power_of_u": 4,
+    "rooted_count": 4,
+    "size_weighted_count": [
+      4,
+      12,
+      16,
+      12,
+      4
+    ],
+    "root_weighted_count": [
+      4,
+      0,
+      1,
+      0,
+      4
+    ],
+    "size_coefficient": "1/3",
+    "root_mass_coefficient": "7/12",
+    "off_flavor_coefficient": "-1/4"
+  },
+  {
+    "power_of_u": 6,
+    "rooted_count": 37,
+    "size_weighted_count": [
+      37,
+      111,
+      169,
+      195,
+      169,
+      111,
+      37
+    ],
+    "root_weighted_count": [
+      37,
+      0,
+      4,
+      0,
+      4,
+      0,
+      37
+    ],
+    "size_coefficient": "11/90",
+    "root_mass_coefficient": "-97/360",
+    "off_flavor_coefficient": "47/120"
+  },
+  {
+    "power_of_u": 8,
+    "rooted_count": 640,
+    "size_weighted_count": [
+      640,
+      1920,
+      3052,
+      3888,
+      4180,
+      3888,
+      3052,
+      1920,
+      640
+    ],
+    "root_weighted_count": [
+      640,
+      0,
+      37,
+      0,
+      16,
+      0,
+      37,
+      0,
+      640
+    ],
+    "size_coefficient": "-173/5040",
+    "root_mass_coefficient": "559/5040",
+    "off_flavor_coefficient": "-61/420"
+  },
+  {
+    "power_of_u": 10,
+    "rooted_count": 17968,
+    "size_weighted_count": [
+      17968,
+      53904,
+      87280,
+      115536,
+      133996,
+      140568,
+      133996,
+      115536,
+      87280,
+      53904,
+      17968
+    ],
+    "root_weighted_count": [
+      17968,
+      0,
+      640,
+      0,
+      148,
+      0,
+      148,
+      0,
+      640,
+      0,
+      17968
+    ],
+    "size_coefficient": "151/9072",
+    "root_mass_coefficient": "-9731/226800",
+    "off_flavor_coefficient": "2251/37800"
+  }
+]
