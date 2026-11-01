@@ -123,3 +123,73 @@ The theorem identifies three ways an eventual combinatorial proof could escape t
 * Use a genuinely nonadditive coefficient valuation that separates distinct surviving determinant monomials and prove the required noncancellation.
 
 The present note supplies neither a uniform sparse witness nor a nonadditive valuation proving the RC ranks. Its completed result is the sharp all-$N$, all-$q$ obstruction (1)–(2), together with the necessary cancellation and valuation conditions.
+
+## A sparse interval family and its permanent class
+
+The most immediate sparse escape can also be tested uniformly, without instance enumeration. Let $\mathcal F$ be a $q$-uniform hypergraph on the coordinate set, and allow arbitrary coefficients supported on $\mathcal F$:
+
+$$
+C=\sum_{I\in\mathcal F}c_Ie_I.
+$$
+
+Call $S$ an independent transversal if it meets every edge of $\mathcal F$ and contains no edge of $\mathcal F$. Equivalently, coloring $S$ and its complement with two colors gives no monochromatic edge.
+
+**Permanent monomial theorem.** For every coefficient vector supported on $\mathcal F$, including vectors with some coefficients zero, the monomials $e_S$ indexed by independent transversals give linearly independent cohomology classes. In particular,
+
+$$
+h_C^p\ge
+\#\{S\subseteq[N]:|S|=p,\ S\text{ is an independent transversal}\}.
+\tag{9}
+$$
+
+Indeed, every summand of $C\wedge e_S$ vanishes because $S$ meets its edge. On the other hand, every exterior monomial appearing in any boundary $C\wedge\beta$ contains an edge of $\mathcal F$. Its coefficient at any independent transversal $S$ is therefore zero. The coefficient functionals at all those $S$ separate their cycle classes, proving (9). Complementation gives another independent transversal and hence also the class in degree $N-p$.
+
+Consequently, a sparse support capable of witnessing even-dimensional RC must have every proper two-coloring within the charge window:
+
+$$
+S\text{ an independent transversal}
+\quad\Longrightarrow\quad
+|2|S|-N|\le q.
+\tag{10}
+$$
+
+This is a necessary support condition, not a sufficient one. It applies regardless of coefficient tuning. It complements the [linear-cover obstruction](linear-cover-obstruction.md): here the class has a literal monomial representative and survives without a condition of the form $N\ge q|S|$.
+
+For a concrete all-parameter test, take the cyclic interval support
+
+$$
+\mathcal F_{N,q}=\bigl\{\{i,i+1,\ldots,i+q-1\}\pmod N:i\in\mathbb Z/N\mathbb Z\bigr\},
+\qquad N\ge q.
+\tag{11}
+$$
+
+Put $n=\lceil N/q\rceil$. There is an independent transversal with exactly $n$ vertices. Choose positive cyclic gaps $d_1,\ldots,d_n$ satisfying
+
+$$
+2\le d_i\le q,\qquad\sum_i d_i=N.
+\tag{12}
+$$
+
+Such gaps exist because $2n\le N\le qn$. For the first inequality, the case $n=1$ is immediate; when $n\ge2$, $N\ge q(n-1)+1\ge3n-2\ge2n$. Integer gaps in the interval $[2,q]$ realize every total between $2n$ and $qn$. Place the chosen vertices at those gaps. There are no adjacent chosen vertices, so they contain no $q$-interval. Every gap has at most $q-1$ unchosen vertices, so they meet every $q$-interval. This proves the claim and gives
+
+$$
+\boxed{
+h_C^{\lceil N/q\rceil}\ge1,
+\qquad
+h_C^{N-\lceil N/q\rceil}\ge1
+\quad\text{for every cyclic-interval-supported }C.}
+\tag{13}
+$$
+
+For every even $N$ satisfying
+
+$$
+N-2\lceil N/q\rceil>q,
+\tag{14}
+$$
+
+this entire structured family fails RC. For each fixed odd $q\ge3$, inequality (14) holds for all sufficiently large even $N$. This is a failure of the chosen witness family, not a generic RC counterexample.
+
+The interval support genuinely escapes the earlier decomposable-support obstruction when $N\ge2q$. Its edges cannot be the nonzero Plücker coordinates of a decomposable form: the disjoint intervals $I=\{1,\ldots,q\}$ and $J=\{q+1,\ldots,2q\}$ violate basis exchange. Removing an interior element of $I$ and adjoining any element of $J$ does not give a cyclic interval. Nonzero maximal-minor supports obey basis exchange by elementary column-basis exchange, so this support has no decomposable full-support realization. Nevertheless (13) rules it out as a uniform all-$N$ witness.
+
+Thus sparse nonmatroidal support alone is not enough. A constructive sparse route must also eliminate every imbalanced independent transversal, or retain additional interactions that make its monomial cycle cease to be closed. Cyclic interval interactions do not meet that necessary condition.

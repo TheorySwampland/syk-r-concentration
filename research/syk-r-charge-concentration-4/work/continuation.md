@@ -10,15 +10,16 @@ The current strongest cache result excludes every actual raw second-compound sou
 
 ## Completed batch
 
-The [result](../output/RESULT.md) records the full new rank-two exclusion for odd $q\ge9$, the linear-cover obstruction, the exact quotient-pencil interface, the paired-volume Lefschetz model, and the sharp original-support matching obstruction. The first batch was committed and synchronized as `6ce93b9`; the following natural batch extends its scalar projection theorem to every positive even body label.
+The [result](../output/RESULT.md) records the full new rank-two exclusion for odd $q\ge9$, the stronger eta threshold, the actual rank-three response interface, the linear-cover obstruction, the exact quotient-pencil interface, the paired-volume Lefschetz model, and the sharp support-matching obstruction. The first two batches were committed and synchronized as `6ce93b9` and `366afd6`.
 
 No nonzero generic raw second-compound source now has coefficient rank at most two. The inherited three rank-two interfaces are closed by the combined actual-net theorem. This is not a complete second-compound or RC conclusion.
 
 ## Active direction
 
-* Higher coefficient rank: extend the actual highest-tensor argument to rank three or a bound growing with the auxiliary spin, retaining the same net and full body relations.
+* Higher coefficient rank: retain the full three-step highest-tensor chain. The fixed spin net has an infinite genuine rank-three resonance, so a growing lower bound needs another witness or a deformation.
 * Body growth: classify the next small-shadow spaces using $\Delta=xz-y^2$, with all body labels and multiplicities retained.
-* Eta incidence: use the new minimum coefficient rank only together with a valid bound on the actual coefficient-span image; rank alone is insufficient.
+* Eta incidence: use $R(S)\ge\max\{B_q(t),D_q\}$ only together with a valid bound on the actual coefficient-span image. The response-plane cokernel comparison and scalar depth-three factorization give concrete correlated low-response strata; rank alone is insufficient.
+* Actual deformation: the relative-family harmonic subspace has minimum coefficient rank at least $h$, but is not the full kernel. Spin-four and higher normal directions, beginning with $xE^3$, lie outside the already explored relative family. Their normal action must retain the full cokernel and rank-locus tangent.
 * Uniform construction and global obstruction: retain the explicit odd perturbation criterion, linear-cover exclusions, and actual quotient pencil for later synthesis. The common-kernel and higher-transfer conditions remain unproved.
 
 The team is assigned exploration rather than independent review. Each branch must distinguish a proved statement from a candidate mechanism and must preserve incoming boundaries and coefficient-dependent sources.

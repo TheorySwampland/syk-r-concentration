@@ -1,6 +1,6 @@
 # What minimum coefficient rank gives the eta incidence
 
-Date: 2026-11-01. Status: the abstract fiber bound and explicit obstruction below are proved by the displayed arguments; independent review is pending. The pending actual-net exclusion of coefficient ranks one and two is used only conditionally. This note neither asserts a new actual raw source nor proves or refutes RC.
+Date: 2026-11-01. Status: the abstract fiber bound and explicit obstruction below are proved by the displayed arguments; independent review is pending. The completed [actual-net rank-two exclusion](positive-label-rank-two.md#combined-raw-source-rank-floor) supplies the actual minimum-rank input. This note neither asserts a new actual raw source nor proves or refutes RC.
 
 The accepted incidence interface is [the coefficient-span note](../../syk-r-charge-concentration-3/work/eta-coefficient-span-incidence.md), with its [full spectator shadow](../../syk-r-charge-concentration-3/work/eta-fourth-shadow.md). Write
 
@@ -11,7 +11,7 @@ W=Z\oplus\mathbb Cz.
 \tag{1}
 $$
 
-The actual raw kernel is a linear subspace $X_\Omega\subset A\otimes B$. For a tensor $x$, its coefficient span is $S_x=\operatorname{im}(A^*\xrightarrow{x}B)$. The new input under consideration is
+The actual raw kernel is a linear subspace $X_\Omega\subset A\otimes B$. For a tensor $x$, its coefficient span is $S_x=\operatorname{im}(A^*\xrightarrow{x}B)$. For every odd $q\ge9$, the cited same-net theorem gives, on one nonempty actual-net open,
 
 $$
 0\ne x\in X_\Omega\quad\Longrightarrow\quad\dim S_x\ge3.
