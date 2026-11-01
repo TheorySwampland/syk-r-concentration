@@ -6,18 +6,39 @@ The full [entry](../ENTRY.md), [input authority statement](../input/README.md), 
 
 ## Uniform channel result
 
-The latest batch obtains a genuinely high-rank operator estimate at the resonant scale. Let $G$ be variance-one quartic SYK on $L$ bath Majoranas, let $\Sigma_3$ be conjugation averaged over all cubic Majorana monomials, and put $P_{E,w}=\mathbf1_{\{|G-E|\le w/\sqrt L\}}$. For every fixed $E_*<\infty$ and $w_0<\sqrt{48}$, there is a fixed $c>0$ such that, with probability tending to one,
+The exploration obtains a high-rank operator estimate at the resonant scale, now extended to the actual mixed cavity blocks. Let $T_\varepsilon=H_0+\varepsilon K$, $\varepsilon\in\{+1,-1\}$, be the quartic bath plus its independent physical quadratic term, let $\Sigma_3$ be conjugation averaged over all cubic Majorana monomials, and put $P^\varepsilon_{E,w}=\mathbf1_{\{|T_\varepsilon-E|\le w/\sqrt L\}}$. For every fixed $E_*<\infty$ and $w_0<\sqrt{48}$, there is a fixed $c>0$ such that, with failure probability at most $Ce^{-c'L}$,
 
 $$
-\boxed{\sup_{|E|\le E_*,\,0\le w\le w_0}
-\|\Sigma_3(P_{E,w})\|\le1-c.}
+\boxed{\sup_{\varepsilon=\pm1}\sup_{|E|\le E_*,\,0\le w\le w_0}
+\|\Sigma_3(P^\varepsilon_{E,w})\|\le1-c.}
 $$
 
-This controls every coherent source vector, including vectors chosen after observing the bath, in both parity directions. The [operator-channel proof](../work/operator-channel-route.md) uses a Stinespring isometry, nonzero orthogonal variance, a short-time operator-norm remainder, and a positive cosine majorant. The constants are not optimized.
+This controls every coherent source vector, including vectors chosen after observing the bath, in both parity directions. The [operator-channel proof](../work/operator-channel-route.md) uses a Stinespring isometry, nonzero orthogonal variance, a short-time operator-norm remainder, and a positive cosine majorant. The [mixed-block extension](../work/mixed-channel-gap.md) uses the exact [cross-variance cancellation](../work/mixed-channel-algebra.md) and direct commutator-column bounds; no local law or Jacobian theorem for a mixed ensemble is assumed. The constants are not optimized.
 
 Two new estimates provide its input. The [quartic-square calculation](../work/quartic-square-channel.md) proves $\|\mathsf P_4(G^2)\|=O(L^{-1/2})$ with exponentially small failure after choosing a fixed constant. It gives the cubic-channel second transfer moment $48/L+o(L^{-1})$ uniformly in every central eigenspace. The [fourth-moment argument](../work/channel-fourth-moment.md) reconstructs the relevant Majorana commutators from the supplied Jacobian theorem and proves a $C(w)/L^2$ operator bound on every resonant source window. Convergence of the fourth moment to $7680$ is still unproved; [the exact remainder](../work/channel-fourth-algebra.md) is retained for continuation.
 
-The channel is the conditional mean covariance of the independent cubic coupling. Its strict contraction does **not** imply a lower singular-value bound for a realized cubic matrix. That distinction remains the immediate gap between this result and eigenvector mass balance.
+The channel is the conditional mean covariance of the independent cubic coupling. Its strict contraction does **not** imply a lower singular-value bound for a realized cubic matrix. The proposed uniform positive lower bound on resonant windows is now proved false for this same independent quartic/cubic ensemble, as described next.
+
+## Realized-coupling obstruction
+
+Let $G_L$ be the normalized pure quartic bath, let $C_L$ be the independent normalized complex cubic map, and let $P_{E,w}=\mathbf1_{|G_L-E|\le w/\sqrt L}$. For every fixed $w>0$ and every bounded open central interval $J$,
+
+$$
+\boxed{\inf_{\substack{E\in J\\\operatorname{rank}P_{E,w}>0}}
+s_{\min}(C_L|_{\operatorname{Ran}P_{E,w}})
+\xrightarrow{\Pr}0.}
+$$
+
+The [cubic dynamical theorem](../work/cubic-dynamical-compression.md) first gives near-kernel vectors for every fixed-time positive intensity average inside a fixed central bath interval. The [positive energy-filter argument](../work/resonant-kernel-obstruction.md) places such a vector in a resonant window. The order of limits keeps the averaging time fixed before taking $L\to\infty$. Gaussian concentration also permits the bad window center to be selected from the bath alone, independently of the cubic draw. This is an infimum-over-centers theorem, not a statement about every predetermined center.
+
+A diagonal shrinking-width choice and independence of the quadratic term give positive-parity vectors $\psi_N$ with an exactly pure first mode and energy centers in the interior of the prescribed band such that
+
+$$
+\|(H_N-e_N)\psi_N\|=o_{\Pr}(N^{-1/2}),
+\qquad \langle\psi_N,Z_1\psi_N\rangle=1.
+$$
+
+Projection into the exact central band preserves the residual order and yields polarization $1-o_{\Pr}(N^{-1})$. The same construction disproves a uniform $\kappa/L$ lower bound for $(A_{\rm b}-e)^2+(\beta/L)C_L^\dagger C_L$, for every fixed $\kappa,\beta>0$, and supplies near-kernel vectors in actual mixed bath windows. These are coherent quasimodes. Their residual is not controlled relative to microscopic spacings, so none is a counterexample to the exact eigenstate assertion.
 
 ## Strongest dynamical result
 
@@ -106,7 +127,7 @@ The exact energy-transfer variance is $48/N+O(N^{-2})$. The self-energy identity
 
 For a narrow bath projection $P$ and normalized cubic map $C$, the exact covariance is
 $\mathbb E[(P(C^\dagger C-I)P)^2]=P\Sigma_3^2(P)P$.
-The new channel theorem makes this covariance at most $(1-c)P$ for the stated pure-quartic bath windows. No adequate lower bound for the realized high-rank compression has been obtained. The [correlated-Gaussian comparison analysis](../work/gaussian-compression-source.md) explains why small fixed-direction variances do not make the available singular-value theorem effective. The new theorem is for the pure quartic bath; extending its full uniform conclusion to the actual mixed diagonal cavity blocks is also a separate step.
+The channel theorem makes this covariance at most $(1-c)P$ for both actual mixed bath blocks. Nevertheless, the realized high-rank compression has near-kernel vectors in some such windows. The [correlated-Gaussian comparison analysis](../work/gaussian-compression-source.md) explains why the available general singular-value theorem was ineffective; the new obstruction shows that its hoped-for uniform positive conclusion was itself false here. Information specific to the exact full eigenvalue equation is required.
 
 ## Exact diagonal constraint
 
@@ -118,6 +139,15 @@ $$
 $$
 
 This is a microscopic statement about exact eigenstates, obtained from the antiunitary complementary-support sign character. It forces disorder sensitivity on Gaussian time scale $N^{-1}$, but does not bound the amplitude. The [dephasing record](../work/hyperpfaffian-dephasing.md) also computes the first allowed hyperpfaffian moment exactly and shows why polynomial cancellation and a small averaged diagonal square can still permit a unit diagonal spike. The actual random orthogonal-polynomial norm and the remaining dephasing tail are not replaced by a Hermite approximation.
+
+The [quartic-disorder flow calculation](../work/diagonal-noise-flow.md) gives a second uniform constraint. Writing $c_{jk}=\binom N4^{-1}\sum_I|\langle\psi_k,\Gamma_I\psi_j\rangle|^2$, every exact central eigenstate satisfies, with failure at most $Ce^{-cN}$,
+
+$$
+\sum_{k\ne j}\frac{c_{jk}}{(E_j-E_k)^2}
+\ge\frac N{64}(1-O(N^{-1/2})).
+$$
+
+Moreover, a positive fraction of its quartic-noise transition weight lies on at least order $N^2$ eigenstates within an $O(N^{-1/2})$ energy window. The proof combines the deterministic transition-frame bound with the uniform noise energy-transfer variance $64/N+O(N^{-3/2})$. The exact stochastic generator retains coherent drift terms and inverse-gap boundary terms; it does not close into a positive eigenvector averaging flow. Fast eigenprojector motion alone gives no local-amplitude bound.
 
 ## Supporting result
 
@@ -151,11 +181,12 @@ The [resonant-window probe](../work/resonant-probe.md) finds minimum normalized 
 
 The band contains $D\asymp\exp((\log2)N/2)$ eigenstates. The weak diagonal bound cannot absorb this count, while the new multi-time result proves that finite-time positive moments at $T=a\sqrt N\log\log N$ still include nearly polarized coherent vectors. Simply increasing the moment order at those times cannot fix the method.
 
-Two substantive routes remain:
+The current continuation focuses on exact-eigenstate mechanisms:
 
 * Control the exact energy-diagonal part, or reach genuinely longer times with estimates that retain the nonleading multi-time corrections. The finite-flavor CAR limit is now a quantified starting point and a limitation, rather than an assumed relaxation mechanism.
-* Convert the now-proved conditional channel contraction into information about the realized cubic map throughout an exponentially large resonant window, and then into mass balance for the full eigenvectors. Sparse-superposition exclusion, sign-branch balance, and positive-fraction transport do not close this step. Generic correlated-Gaussian singular-value comparison remains ineffective at the relevant rank.
+* Use the exact block eigenvalue equation, local-source spectral response, or correlated-disorder evolution to constrain full eigenvectors without assuming uniform realized-coupling invertibility. That proposed window bound is false. The disorder-flow formula identifies coherent drift and microscopic denominators as explicit obstacles rather than replacing them with isotropic matrix noise.
+* Extend the iid exceptional-state exclusion beyond a vacuum-plus-two-excitation sector. Such a result would narrow possible mechanisms, but a small total bilinear covariance alone does not imply the all-state orientation criterion.
 
 The iid exceptional-state exclusions rule out concrete low-complexity mechanisms, but a fixed local defect does not imply low quasiparticle complexity or many exactly pure modes. No proof or counterexample for the original probability-after-eigenstate-supremum assertion has been obtained.
 
-The [pause handoff](handoff.md) records the stopping point requested by Owner and the most concrete continuation questions.
+The [pause handoff](handoff.md) records the earlier requested quota pause. The goal was subsequently resumed; the [resumed-batch record](../work/resumed-batch-handoff.md) records the completed continuation and the active research direction.
