@@ -143,9 +143,19 @@ $$
 
 The equality $X_\Omega=X_{\rm can}$ is not proved. This explicit target could control all body parameters simultaneously, whereas removing any fixed number of initial layers leaves exponentially weighted channels.
 
-For every depth-zero label, the [explicit next-kernel product](../work/depth-zero-next-embedding.md) now exhausts the entire matched next kernel as one auxiliary spin representation. Its crossed pairing on $U\otimes U$ is multiplicity-free, reducing that all-label interface to scalar values at each total spin. Those scalar values and the original antisymmetric lift remain unevaluated; no all-label injection theorem follows yet.
+For every depth-zero label, the [explicit next-kernel product](../work/depth-zero-next-embedding.md) exhausts the entire matched next kernel as one auxiliary spin representation. The [complete crossed-scalar evaluation](../work/depth-zero-crossed-racah.md) now gives, on total spin $T$,
 
-The [second-depth label-two spectrum](../work/second-depth-spectrum.md) preserves a partial next-channel result: all $M_{2,2}$ odd matched blocks are nonsingular, while an explicit even quartic and the structural boundary resonance $n=16,T=16$ retain the actual-normal obligation. Its [body model](../work/second-depth-body.md) is complete. The [reducible propagation criterion](../work/reducible-channel-propagation.md) gives an exact three-block alternative, but explicit polynomial kernels require the auxiliary seed spin $j>\max\{s,c\}$; a uniform seed-injection theorem remains unproved.
+$$
+\chi_T=(-1)^T(c!)^2P_c^h(T(T+1)),
+$$
+
+where $P_c^h$ is an explicit monic polynomial of degree $c$, with all reduced weights specified by a finite Racah transform. The actual Frobenius crossing includes an essential partial transpose. Thus there are at most $c$ matched kernel spins in this full-product interface; interpreting them as ordinary second-compound sources still requires the original antisymmetric lift. Integer-spin zeros, that lift, and their generic deformation remain open, so no all-label injection theorem is claimed.
+
+The [universal label-two operator](../work/primitive-kernel-equation.md) identifies the entire target quotient of every $M_{s,2}$ with $S_s\otimes\mathbb C^3$ through $\mathcal L=\Delta-2\nabla\operatorname{div}$. Consequently its complete actual raw equation is $\mathcal L(\Omega X\Omega^{\mathsf T})=0$ for skew auxiliary matrix-valued vector polynomials $X$. The same note retains an exact primitive crossed equation, unique Cartan correction, and inverse-free antisymmetry condition; their coupled rank remains unresolved.
+
+The [complete second-depth label-two theorem](../work/second-depth-injection.md) now proves generic injection on the whole $M_{2,2}$ channel for every $h\ge4$, restoring the full factor $V_{\operatorname{Sp}_{2h+2}}(2^{h-3},1^2)$. Its [actual normal](../work/second-depth-normal.md) has nonzero full-cokernel cofactor at every root of the even resonance quartic, by exact resultant and modular certificates. The [gap theorem](../work/second-depth-gap.md) separates every kernel spin by more than two, including the retained boundary $n=16,T=16$. One shared actual quadrupole deformation therefore removes the entire matched kernel. The pruned sum removes this full weighted term as well. The remaining relative-degree-two channels are $M_{1,4}$ and $M_{0,6}$ when physically present.
+
+The [reducible propagation criterion](../work/reducible-channel-propagation.md) gives an exact three-block alternative, but explicit polynomial kernels require the auxiliary seed spin $j>\max\{s,c\}$; a uniform seed-injection theorem remains unproved.
 
 ## Auxiliary and body geometry retained
 
@@ -193,6 +203,8 @@ $$
 Its body inverse is an explicit radial/tangential formula. The whole remaining first-image intersection is the radical of a specified crossed bilinear form; the canonical parameter slice has exactly the harmonic-gradient intersection $\mathcal H_{h+1}$. Higher odd-spin mixtures and the actual antisymmetry condition remain. The [vector parameter model](../work/primitive-next-vector.md) supplies a complementary derivation.
 
 The [scalar Lefschetz comparison](../work/scalar-lefschetz-limit.md) proves strong Lefschetz for every apolar algebra of a positive quadratic power and retains the infinite matched compound resonance family with exactly those scalar algebras. Scalar Lefschetz alone therefore cannot imply ordinary-compound injection; the actual matrix image and connecting map remain essential.
+
+The [bundle comparison](../work/compound-bundle-interpolation.md) rules out a different shortcut. The actual compound sheaf is a twist of the bundle in $0\to\mathcal O(-h)\to\mathcal O^{2h+1}\to\mathcal E\to0$, so every member has $h^0(\mathcal E)=2h+1$ and $h^1(\mathcal E)=\binom{h-1}{2}$. General-stable-bundle interpolation therefore does not apply directly to this correlated family, and sheafification also deletes the retained origin terms.
 
 On its exact first-normal kernel, the [second-order normal identity](../work/compound-dimension.md) cancels all second Pfaffian jets:
 
@@ -270,6 +282,10 @@ Writing $\epsilon=\dim H_C^p$, the same note proves $\epsilon\le\max(0,\dim K-q)
 
 The [product-shadow refinement](../work/pencil-product-shadow.md) gives $\ell(\dim K-\epsilon)\ge L$ for a shadow-saturated residual, where $L$ is the applicable actual support floor. Under bottom generation this yields the growing repair criterion $r\le\lceil2\sqrt L\rceil$. The [persistent-envelope theorem](../work/pencil-persistent-envelope.md) retains two independent actual hyperplane conditions when its exact-annihilator hypothesis holds. Both notes state their additional hypotheses explicitly; neither supplies them for every predecessor.
 
+The [canonical-response divisibility theorem](../work/pencil-canonical-divisibility.md) excludes an actual generic compression type. If $n=N-2=2p+q-1$ and $\gcd(n,q)>1$, a generic predecessor cannot have $\ell=1$ and $\dim(K/P_0)>2$. The persistent response line descends to a coefficient-canonical equivariant subspace, where the accepted coefficient-weight divisibility applies. More generally its rank is divisible by the full part of $n$ supported on primes dividing $q$, under the stated exact-annihilator hypothesis. For $q\ge5$ and $\dim P_0\le1$, a genuine first failure in that arithmetic range therefore has $\ell\ge2$ and the stronger endpoint/divisor budgets in the note. No unrestricted endpoint bound is inferred.
+
+The [full two-variable primitive propagation theorem](../work/primitive-two-variable.md) preserves more than concentration. If the concentrated predecessor has $P_0=0$ and the two actual even multipliers have common kernel of dimension at most $q-2$ for odd $q\ge5$, generic $E$ gives both concentration and $P_0^{\rm new}=0$. It imposes no bound on either individual multiplier radical. When the common kernel is zero, the same conclusion holds for every $E$ and all odd $q\ge3$. The required uniform bound on the common kernel is not proved; the propagation statement retains all primary and secondary terms.
+
 The [quotient-plane theorem](../work/all-dimension-plane.md) proves that the off-endpoint locus has codimension at least $2q$ and gives the exact two-term transfer on a general plane. It also retains the third correction invisible on every plane fiber. For $q=3$, a first failure requires nonzero actual predecessor triples satisfying $B_i a_j=B_j a_i$; their generic exclusion remains open.
 
 ## Remaining objective
@@ -278,4 +294,4 @@ The first uniform missing group remains $H_C^{q+1}$ at $N=3q+3$. Every nonzero g
 
 The required upper bound on the actual coefficient-span image in eta incidence is still missing. The full eta action does not preserve the body projections used above. Incoming images, eta boundaries, spectator contributions, primitive repairs, higher compounds, and the later corrected differential all remain necessary. Even a complete first-wall result would leave all-dimension propagation.
 
-No finite $(q,N)$ enumeration or numerical exterior rank certificate was used. The symbolic block identities include their structural representation boundaries. This batch is being closed for Owner's requested quota pause; the exact RC objective remains unresolved. The [pause checkpoint](../work/pause-checkpoint-20261101.md) records the handoff and next obligation.
+No finite $(q,N)$ enumeration or numerical exterior rank certificate was used. The symbolic block identities include their structural representation boundaries. Owner explicitly resumed the goal after the historical [quota pause](../work/pause-checkpoint-20261101.md); the research is active and the exact RC objective remains unresolved.

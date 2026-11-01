@@ -1,6 +1,6 @@
 # An explicit all-label depth-zero next-kernel embedding
 
-Date: 2026-11-01. Status: the product embedding and its exhaustion of the matched next kernel have complete uniform derivations. The crossed pairing is specified below, but its scalar eigenvalues and the final antisymmetric lift condition have not been evaluated. Work was stopped at Owner's quota threshold; no all-label compound-injection theorem is claimed.
+Date: 2026-11-01. Status: the product embedding and its exhaustion of the matched next kernel have complete uniform derivations. After Owner resumed the exploration, the [fused spectrum](depth-zero-fused-spectrum.md) and [crossed Racah formula](depth-zero-crossed-racah.md) evaluated the entire crossed scalar. The final antisymmetric lift and all-label generic compound injection remain unresolved. The derivation and original stopping point below are retained with their subsequent continuation identified.
 
 The [entry](../ENTRY.md) was reread in full during this continuation. The complete homogeneous model is [depth-zero-body-model.md](depth-zero-body-model.md). The first-factor character argument is retained in the exhaustion proof below. All parameters remain symbolic; no finite physical-instance rank is used.
 
@@ -166,8 +166,8 @@ $$
 
 The auxiliary positions are crossed as displayed. Replacing (10) by the ordinary Gram contraction of the embeddings changes the first-factor image condition.
 
-The pairing is invariant, and $U\otimes U=\bigoplus_{T=0}^{2h}R_T$ is multiplicity free. Thus (10) reduces the remaining crossed radical to one scalar on each total spin. These scalars have not been evaluated in this batch. In particular no degree bound or proposed factorization in the total Casimir is promoted to a theorem here.
+The pairing is invariant, and $U\otimes U=\bigoplus_{T=0}^{2h}R_T$ is multiplicity free. Thus (10) reduces the crossed radical to one scalar on each total spin. The subsequent [complete Racah evaluation](depth-zero-crossed-racah.md) proves that this scalar is $(-1)^T(c!)^2\mathcal P_c^{(h)}(T(T+1))$, where $\mathcal P_c^{(h)}$ is an explicit real monic polynomial of degree $c$. Its coefficients retain the actual middle Frobenius pairing and crossed auxiliary placement.
 
 Even after the crossed radical is known, the unique preceding first-factor lift must satisfy the original auxiliary antisymmetry condition before it gives a raw second-compound kernel vector. That condition has not been removed or evaluated. The complete $c=2$ generic injection proved in [depth-zero-four-injection.md](depth-zero-four-injection.md) remains separate evidence, not a substitute for this all-$c$ calculation.
 
-At the quota stop, the exact next task is to contract the polynomial product (4) against the full middle pairing, obtain the scalar values of (10), and retain the antisymmetric lift in interpreting any zero. No new process is required to resume this checkpoint, and no all-label injection or RC conclusion is asserted.
+At the earlier quota stop, the uncompleted task was the contraction of (4) against the full middle pairing. That contraction is now recorded in the linked continuation. The remaining obligation is the antisymmetric lift and an actual uniform treatment of the crossed kernel, for example through its integer-spin zeros or a full normal deformation. No all-label injection or RC conclusion is asserted.

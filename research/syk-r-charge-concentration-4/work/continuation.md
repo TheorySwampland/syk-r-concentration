@@ -41,6 +41,20 @@ The team is assigned exploration rather than independent review. Each branch mus
 
 Owner requested on 2026-11-01: continue until the weekly quota is about one percent, finish the current natural batch, pause the goal, and check whether any subagent is still running. The root observed three percent remaining, then two percent; the next observation at 20:12:52 UTC reported zero percent. No one-percent reading was observed between those polls. All active branches were immediately told to stop exploration, finish the current record, and end their child tasks. The final pause checkpoint records the committed batch and agent status; this section alone does not assert that the goal is already paused.
 
+## Resumed exploration
+
+Owner explicitly resumed the goal after that pause. The root reread the full entry and checked the clean current research unit; the prior batch is committed through `3d67a20`. The quota pause is historical and does not authorize another automatic pause after this resume. Four branches are active: the all-label depth-zero crossed scalar, the primitive mixed next-kernel equation, the saved $M_{2,2}$ actual-normal calculation, and the unrestricted all-dimension primitive/endpoint obstruction.
+
+The first resumed natural batch closes [full $M_{2,2}$ injection](second-depth-injection.md) for every $h\ge4$, with exact full-cokernel normal and spin-gap certificates. Its weighted term is removed from [the budget](compound-budget.md). This channel is no longer an active rank target; the other relative-degree-two modules $M_{1,4}$ and $M_{0,6}$ remain.
+
+The [fused spectrum](depth-zero-fused-spectrum.md) and [crossed Racah scalar](depth-zero-crossed-racah.md) completely evaluate the all-label depth-zero crossed form as $(-1)^T(c!)^2P_c^h(T(T+1))$, with explicit monic degree-$c$ polynomial. The remaining problem is the actual antisymmetric lift and generic normal, not an unspecified scalar evaluation. The partial transpose in that crossing is essential.
+
+The [primitive kernel equation](primitive-kernel-equation.md) gives the complete target model $\Delta-2\nabla\operatorname{div}$ for every label-two channel, an exact primitive crossed equation, and an inverse-free antisymmetry condition. The [correction inverse](primitive-correction-inverse.md) removes its previously unspecified harmonic correction solve. No uniform mixed-radical bound follows yet. Further binary/exchange work is being kept in separate notes.
+
+The [canonical-response divisibility theorem](pencil-canonical-divisibility.md) excludes the actual persistent one-dimensional response type in its stated infinite arithmetic range. The [two-variable primitive propagation theorem](primitive-two-variable.md) preserves both concentration and vanishing of $P_0$ when the actual common kernel has dimension at most $q-2$ for odd $q\ge5$; zero common kernel works for every correction and all odd $q\ge3$. No uniform bound on that common kernel is established. The actual axial star-Schur route is a separate active exploration; it has not yet supplied an all-channel theorem.
+
+The root's [bundle interpolation comparison](compound-bundle-interpolation.md) identifies a concrete limitation of a different uniform route: the normalized actual compound bundle always has $h^0=2h+1$ and $h^1=\binom{h-1}{2}$. It therefore cannot be treated as a general stable bundle when importing general-moduli interpolation, and sheafification would also erase the retained origin terms. The actual correlated-kernel routes remain the main next targets.
+
 ## Route already available
 
 A proposed torsor argument for an all-dimension arithmetic lower bound on a generic defect duplicates the stronger elementary [generic defect divisibility theorem](../../syk-r-charge-concentration-2/work/generic-defect-divisibility.md). At a possible first failure $N=2p+q+1$, the entire factor of $N$ supported on primes dividing $q$ already divides $\dim H_C^p$. This is retained as an available constraint; it is not a new result of this unit, and no separate reproof is commissioned.

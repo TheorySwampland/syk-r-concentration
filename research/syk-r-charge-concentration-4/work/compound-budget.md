@@ -2,7 +2,7 @@
 
 Date: 2026-11-01. Status: the exact pruned sum, complete primitive-family reduction, and sufficient budget packages below have full derivations; independent review is pending. No required generic nullity bound is assumed, and no second-compound or RC conclusion is claimed.
 
-The [entry](../ENTRY.md) was reread in full. This note uses the accepted [weighted compound identity](compound-dimension.md), [full ideal-square containment](raw-second-ideal-layer.md), [whole scalar-depth-three injection](scalar-depth-three-injection.md), [rank-four floor](rank-three-deformation-closure.md), and [improved eta shadow](eta-rank-four-shadow.md). No finite physical parameter matrix is formed or numerically ranked. The inequalities below compare symbolic dimension formulas and retain every symplectic multiplicity.
+The [entry](../ENTRY.md) was reread in full. This note uses the accepted [weighted compound identity](compound-dimension.md), [full ideal-square containment](raw-second-ideal-layer.md), [whole scalar-depth-three injection](scalar-depth-three-injection.md), [whole second-depth label-two injection](second-depth-injection.md), [rank-four floor](rank-three-deformation-closure.md), and [improved eta shadow](eta-rank-four-shadow.md). No finite physical parameter matrix is formed or numerically ranked. The inequalities below compare symbolic dimension formulas and retain every symplectic multiplicity.
 
 ## The full remaining sum
 
@@ -43,10 +43,10 @@ The complete $d=0,1$ source layer consists of five channels:
 | $1$ | $M_{1,2}$ | $(2^{h-2},1^2)$ |
 | $1$ | $M_{0,4}$ | $(2^{h-3},1^4)$ |
 
-All five whole-channel injections hold on one nonempty actual-net open by the [ideal-square theorem](raw-second-ideal-layer.md). The [scalar-depth-three theorem](scalar-depth-three-injection.md) also closes the entire $M_{3,0}$ channel for every $h\ge4$, including its full symplectic type $W_{h-2,0}$. Intersecting these nonempty opens is legitimate in the common irreducible actual-net space. Define
+All five whole-channel injections hold on one nonempty actual-net open by the [ideal-square theorem](raw-second-ideal-layer.md). The [scalar-depth-three theorem](scalar-depth-three-injection.md) also closes the entire $M_{3,0}$ channel for every $h\ge4$, including its full symplectic type $W_{h-2,0}$. The [second-depth label-two theorem](second-depth-injection.md) closes the entire $M_{2,2}$ channel in the same range, including $W_{h-3,1}$. Intersecting these nonempty opens is legitimate in the common irreducible actual-net space. Define
 
 $$
-\mathscr I_h=\{(a,c):a,c\ge0,\ a+2c\le h+1,\ a+c\le h-2,\ (a,c)\ne(h-2,0)\}.
+\mathscr I_h=\{(a,c):a,c\ge0,\ a+2c\le h+1,\ a+c\le h-2,\ (a,c)\notin\{(h-2,0),(h-3,1)\}\}.
 $$
 
 Consequently the complete raw kernel satisfies exactly
@@ -96,7 +96,7 @@ The relative-degree-two layer is therefore
 
 Only rows with nonnegative displayed exponent occur. A small source multiplicity is not a small physical channel: its entire symplectic factor in (3) remains.
 
-The first row is now fully closed by the scalar theorem; the other three rows remain full-channel tasks. Formula (3) already removes the closed first row.
+The first two rows are now fully closed by the scalar and second-depth label-two theorems; the other two rows remain full-channel tasks. Formula (3) already removes both closed rows.
 
 ## The improved scalar budget and the invariant channel
 
@@ -350,8 +350,8 @@ All three bullets are unproved as a uniform package. In particular, the number $
 
 ## Remaining global obligation
 
-The complete low-degree removal and scalar-depth-three closure change the actual index set in (3). They do not eliminate the exponentially weighted channels at larger relative degree or large primitive label. The exact next-kernel dimension (14) gives a uniform finite interface, but its coarse bound (15) is insufficient. A useful continuation should control the actual first-image and antisymmetry intersection uniformly in both body parameters, or establish correspondingly strong eta span-image bounds that avoid the raw-kernel budget.
+The complete low-degree removal and the scalar-depth-three and second-depth label-two closures change the actual index set in (3). They do not eliminate the exponentially weighted channels at larger relative degree or large primitive label. The exact next-kernel dimension (14) gives a uniform finite interface, but its coarse bound (15) is insufficient. A useful continuation should control the actual first-image and antisymmetry intersection uniformly in both body parameters, or establish correspondingly strong eta span-image bounds that avoid the raw-kernel budget.
 
-The next uniform target is the actual noncanonical-next antisymmetry image from the product-kernel theorem. Its vanishing would immediately give (18); a weaker alternative is the explicit package (19). The completed primitive next-kernel embedding and crossed pairing remain available in [primitive-next-embedding.md](primitive-next-embedding.md), with their mixed radical still unevaluated. Whole-channel $M_{2,2}$ is an active finite-layer target, but further fixed-layer calculations do not by themselves control the two-parameter index set in (3).
+The next uniform target is the actual noncanonical-next antisymmetry image from the product-kernel theorem. Its vanishing would immediately give (18); a weaker alternative is the explicit package (19). The completed primitive next-kernel embedding and crossed pairing remain available in [primitive-next-embedding.md](primitive-next-embedding.md), with their mixed radical still unevaluated. The [actual kernel equation](primitive-kernel-equation.md) now gives a uniform label-two target operator and an exact polynomial antisymmetry test for the whole primitive parameter space. Further fixed-layer calculations do not by themselves control the two-parameter index set in (3).
 
 Even proving (7) would concern the stated eta-incidence route at the second-compound wall. Incoming boundaries, higher corrected compounds, and the all-dimension RC induction remain separate obligations.

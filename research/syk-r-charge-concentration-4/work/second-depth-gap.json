@@ -1,0 +1,58 @@
+{
+  "quartic": "3*B**4 - B**3*(27*H + 48) + B**2*(84*H**2 + 250*H + 156) - B*(102*H**3 + 420*H**2 + 280*H + 144) + 36*H**4 + 240*H**3 + 288*H**2 - 224*H",
+  "center": "z=T*(T+3)+3",
+  "square_difference": "d**2=4*z-3",
+  "even_part": "36*H**4 - 102*H**3*z + 240*H**3 + 84*H**2*z**2 - 84*H**2*z + 36*H**2 - 27*H*z**3 - 74*H*z**2 + 963*H*z - 974*H + 3*z**4 + 24*z**3 - 426*z**2 + 840*z - 441",
+  "odd_part": "-102*H**3 + 168*H**2*z - 420*H**2 - 81*H*z**2 + 392*H*z - 199*H + 12*z**3 - 96*z**2 + 84*z",
+  "centered_resultant": "2592*(z - 7)**2*(z - 1)**2*(27*z**8 - 4914*z**7 - 257094*z**6 + 68025382*z**5 - 2094723904*z**4 + 17245123914*z**3 - 4473208090*z**2 - 48923586110*z + 39115590789)",
+  "adjacent_resultant": "1492992*(T - 1)**2*(T + 1)**2*(T + 2)**2*(T + 4)**2*(2*T + 3)**4*(27*T**16 + 648*T**15 + 2538*T**14 - 48762*T**13 - 1006668*T**12 - 10026666*T**11 + 3246442*T**10 + 725468154*T**9 + 4061262305*T**8 + 2990429898*T**7 - 36994148100*T**6 - 122367666600*T**5 - 86434259968*T**4 + 282001478016*T**3 + 691606139392*T**2 + 572328486912*T + 164363845632)",
+  "content": "1492992",
+  "factor": [
+    {
+      "polynomial": "T - 1",
+      "multiplicity": 2,
+      "rational_root": "1",
+      "positive_even_candidate": false
+    },
+    {
+      "polynomial": "T + 1",
+      "multiplicity": 2,
+      "rational_root": "-1",
+      "positive_even_candidate": false
+    },
+    {
+      "polynomial": "T + 2",
+      "multiplicity": 2,
+      "rational_root": "-2",
+      "positive_even_candidate": false
+    },
+    {
+      "polynomial": "T + 4",
+      "multiplicity": 2,
+      "rational_root": "-4",
+      "positive_even_candidate": false
+    },
+    {
+      "polynomial": "2*T + 3",
+      "multiplicity": 4,
+      "rational_root": "-3/2",
+      "positive_even_candidate": false
+    },
+    {
+      "polynomial": "27*T**16 + 648*T**15 + 2538*T**14 - 48762*T**13 - 1006668*T**12 - 10026666*T**11 + 3246442*T**10 + 725468154*T**9 + 4061262305*T**8 + 2990429898*T**7 - 36994148100*T**6 - 122367666600*T**5 - 86434259968*T**4 + 282001478016*T**3 + 691606139392*T**2 + 572328486912*T + 164363845632",
+      "multiplicity": 1,
+      "integer_root_exclusion": {
+        "prime": 11,
+        "reduced_factor": "5*T**16 - T**15 - 3*T**14 + T**13 - 3*T**12 - T**11 + T**10 + 4*T**9 + T**8 + 5*T**7 + 3*T**6 - 3*T**5 - T**4 + 5*T**3 + 3*T**2 - 5*T - 3",
+        "frobenius_remainder": "T**11 - T",
+        "bezout_left": "4*T**10 + 5*T**9 - T**8 + 4*T**7 + 5*T**6 + 3*T**5 - T**4 + 3*T**2 - 4",
+        "bezout_right": "2*T**15 + T**14 + T**12 + 5*T**11 - 5*T**9 + 4*T**8 - 3*T**7 + 4*T**6 - 4*T**5 + T**4 + 5*T**3 - 2*T**2 + T - 2",
+        "field_remainder": "T**10 + 4*T**9 + T**8 + 5*T**7 - 3*T**6 - 4*T**5 - 4*T**4 - 5*T**3 + 5*T - 3",
+        "field_bezout_left": "4*T**10 + 5*T**9 - T**8 + 4*T**7 + 5*T**6 + 3*T**5 - T**4 + 3*T**2 - 4",
+        "field_bezout_right": "-4*T**9 + T**8 - T**7 - 3*T**6 - 2*T**4 - 3*T**3 + 2*T**2 + 2*T + 2"
+      }
+    }
+  ],
+  "forced_candidate": [],
+  "elapsed_seconds": 0.09293779199651908
+}
