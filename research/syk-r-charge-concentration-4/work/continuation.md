@@ -10,17 +10,19 @@ The current strongest cache result excludes every actual raw second-compound sou
 
 ## Completed batch
 
-The [result](../output/RESULT.md) records the full new rank-two exclusion for odd $q\ge9$, the stronger eta threshold, the actual rank-three response interface, the linear-cover obstruction, the exact quotient-pencil interface, the paired-volume Lefschetz model, and the sharp support-matching obstruction. The first two batches were committed and synchronized as `6ce93b9` and `366afd6`.
+The [result](../output/RESULT.md) records the full new rank-three exclusion for odd $q\ge9$, the general improved eta threshold, the actual normal and auxiliary interfaces, the linear-cover obstruction, the exact quotient-pencil interface, the paired-volume model, and the sharp support-matching obstruction. The first four batches were committed and synchronized as `6ce93b9`, `366afd6`, `db9b2b6`, and `c58e5e8`.
 
-No nonzero generic raw second-compound source now has coefficient rank at most two. The inherited three rank-two interfaces are closed. The [new full rank-three integration](rank-three-shadow-closure.md) further forces zero scalar projection, body shadow at least eight, and auxiliary response at most ten. This is not a complete second-compound or RC conclusion.
+The [actual axial deformation closure](rank-three-deformation-closure.md) now proves that every nonzero generic raw second-compound source has coefficient rank at least four for every odd $q\ge9$. It removes the last positive-depth label-two resonance using the full normal, exact neighboring-kernel gaps, and the complete moving rank locus. The earlier rank-three shadow and auxiliary-response targets are closed. This is not a complete second-compound or RC conclusion.
 
 ## Active direction
 
-* Higher coefficient rank: retain the full three-step highest-tensor chain. The fixed spin net has an infinite genuine rank-three resonance, so a growing lower bound needs another witness or a deformation.
-* Body growth: rank-three shadows at most seven and all rank-three scalar projections are now closed. Larger shadows and coefficient ranks at least four remain, with all labels and multiplicities retained.
-* Eta incidence: use $R(S)\ge\max\{B_q(t),D_q\}$ only together with a valid bound on the actual coefficient-span image. The current rank-three auxiliary target is the entire three-space locus $c(K)\le10$. Rank alone is insufficient.
-* Actual deformation: the relative-family harmonic subspace has minimum coefficient rank at least $h$, but is not the full kernel. Spin-four and higher normal directions, beginning with $xE^3$, lie outside the already explored relative family. Their normal action must retain the full cokernel and rank-locus tangent.
+* Higher coefficient rank: begin at coefficient rank four. The inherited all-rank quadratic body-shadow floor is still six. Fixed-witness rank-four sources are not generic counterexamples and need their actual deformation or body classification.
+* Eta incidence: use $R(S)\ge\max\{B_q(t),F_q(\min(t,q+4))\}$, where $F_q(t)=B_q(t-1)+\binom{q+3}{4}$. The uniform threshold is $E_q=F_q(4)$. An upper bound on the actual coefficient-span image is still missing; minimum rank alone is insufficient.
+* Full kernel budget: the exact weighted-nullity identity and primitive-next graph retain all actual Cartan maps, symplectic multiplicities, and origin Tor. A bound $\dim X_\Omega\le E_q$ would suffice after pruning, but is unproved.
+* Actual deformation: the relative-family harmonic subspace has minimum coefficient rank at least $h$, but is not the full kernel. The cubic-symmetric spin-four line has an injective scalar-prolongation normal, while the full compound normal still retains a higher-factor connecting quotient. The second-order form cancels second Pfaffian jets but retains the actual repair-space radical. The highest-only spin-four probe has exact survivors and is not a complete witness.
 * Uniform construction and global obstruction: retain the explicit odd perturbation criterion, linear-cover exclusions, and actual quotient pencil for later synthesis. The common-kernel and higher-transfer conditions remain unproved.
+
+The new q-at-least-nine result does not settle the smaller interaction orders, higher compounds, or the all-dimension induction. Do not restart the closed rank-two or rank-three branches without new evidence of an error. Their auxiliary compression and conic calculations remain useful as structural tools, not as still-open rank-three targets.
 
 The team is assigned exploration rather than independent review. Each branch must distinguish a proved statement from a candidate mechanism and must preserve incoming boundaries and coefficient-dependent sources.
 
