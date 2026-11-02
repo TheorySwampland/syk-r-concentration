@@ -2,7 +2,7 @@
 
 Status: a proposed complete derivation, not independently reviewed. The iid quartic model has a uniform exclusion theorem for exact eigenstates with low mean quasiparticle number, allowing arbitrary tails in high excitation sectors. This improves the earlier vacuum-plus-two-excitation exclusion. It does not prove subextensive bilinear covariance or strong subsystem ETH.
 
-The [joint-contraction extension](joint-virial-contraction.md) now improves the cutoff from $N^{1/3}$ to $(N^3/\log N)^{1/4}$ by retaining the correlated degree-six operator product. The localized virial and mass-propagation argument below supplies the common deterministic framework for both cutoffs.
+The [joint-contraction extension](joint-virial-contraction.md) improves the cutoff from $N^{1/3}$ to $(N^3/\log N)^{1/4}$, and the subsequent [square-closure application](positive-density-virial.md) reaches a fixed positive density. The localized virial and mass-propagation argument below supplies the common deterministic framework for these improvements.
 
 The [entry](../ENTRY.md) was reread in full, together with the [orientation criterion](orientation-criterion.md), the [earlier Gaussian exclusion](exceptional-state-route.md), and the [polarized-quasimode construction](resonant-kernel-obstruction.md). The last construction rules out a uniform one-mode quasimode exclusion at residual scale $N^{-1/2}$; the result here concerns a global optimized quasiparticle count and is compatible with those quasimodes.
 

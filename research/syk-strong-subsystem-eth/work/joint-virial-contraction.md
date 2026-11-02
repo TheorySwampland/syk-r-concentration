@@ -1,6 +1,8 @@
 # Joint contraction control for the low-excitation virial
 
-Status: proposed complete derivation, not independently reviewed. Retaining the joint structure of the same quartic tensor improves the optimized-frame excitation cutoff from $N^{1/3}$ to $(N^3/\log N)^{1/4}$. All exact-eigenstate mass-propagation consequences of [low-excitation-virial.md](low-excitation-virial.md) extend to this larger cutoff. A positive excitation density and subextensive bilinear covariance remain unproved.
+Status: proposed complete derivation, not independently reviewed. Retaining the joint structure of the same quartic tensor improves the optimized-frame excitation cutoff from $N^{1/3}$ to $(N^3/\log N)^{1/4}$. All exact-eigenstate mass-propagation consequences of [low-excitation-virial.md](low-excitation-virial.md) extend to this larger cutoff. This record gives the joint operator identities used by the subsequent fixed-density extension; subextensive covariance remains unproved.
+
+The subsequent [square closure](creation-derivative-bootstrap.md) and [positive-density application](positive-density-virial.md) now reach a fixed positive excitation density. The joint factorization and global boundary estimates proved here remain their common input. Subextensive covariance is still unproved.
 
 The [entry](../ENTRY.md) was reread in full. This continuation does not audit the earlier proof. It replaces its separate degree-six coefficient estimates with one correlated operator product and a sharper random three-annihilator frame estimate.
 

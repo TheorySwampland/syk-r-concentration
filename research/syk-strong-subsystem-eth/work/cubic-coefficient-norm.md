@@ -2,6 +2,8 @@
 
 Status: complete elementary derivation and its Gaussian consequences, not independently reviewed. The cubic-specific bound improves the previously used general odd-degree reduced-density-matrix estimate. It strengthens the source response and sparse coherent-state concentration, but does not restore the false uniform resonant-window invertibility claim.
 
+The later [conditional observability calculation](conditional-observability.md) sharpens the independent-basis intensity error further to $O(N^{-1})$ by using the exact degree-two Gaussian variance, rather than the Lipschitz bound alone. Its sparse-support consequence is recorded below.
+
 ## Exact square identity
 
 Let $\gamma_1,\ldots,\gamma_d$ be Hermitian Majoranas, $d\ge3$, and write a Hermitian cubic with real coefficients as
@@ -168,6 +170,24 @@ $$
 For $r\le c\delta^2L$, this is absorbed by the exponent in (8). Smaller supports can be included in a support of size $r$. This proves (10) without a net on an exponentially dimensional resonant window and without conditioning on cubic-dependent vectors.
 
 This extends the sparse-superposition exclusion in [resonant-exception.md](resonant-exception.md) from order $\sqrt N$ bath eigenvectors to order $N$. The near-dark directions in [resonant-kernel-obstruction.md](resonant-kernel-obstruction.md) and [quasimode-multiplicity.md](quasimode-multiplicity.md) remain compatible with it: their coherent support can be much larger.
+
+### Variance refinement
+
+The exact covariance decomposition in [conditional-observability.md](conditional-observability.md) gives, uniformly for every independent unit vector,
+
+$$
+\Pr\left[|\|Cu\|^2-1|>
+C\left(\sqrt{x/L^3}+x/L^2\right)\right]\le2e^{-x}.
+$$
+
+The same support/net argument, now taking $x=K rL$ with sufficiently large fixed $K$, proves
+
+$$
+\|C_S^\dagger C_S-I\|
+\le\frac{C(\sqrt r+r)}L\le\frac{C' r}L
+$$
+
+simultaneously for every support of size at most $r$, for $1\le r\le cL$, with failure at most $Ce^{-crL}$. A union over these integer values of $r$ retains failure $Ce^{-cL}$. Thus the independent-basis error improves from (9) to $O(L^{-1})$, and the uniform sparse distortion can be taken $O(r/L)$. The support-size power in (10) remains linear in $L$.
 
 ## Improved local-source scale
 

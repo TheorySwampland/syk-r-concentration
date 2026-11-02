@@ -2,6 +2,8 @@
 
 Status: **the specified strong subsystem ETH proposition remains unresolved**. The exploration has established several positive results for the independent Gaussian quartic model and a sharp distinction between trace relaxation and operator-norm relaxation. All new derivations below have complete arguments in the linked records but await independent review.
 
+The most direct partial result is a [uniform one-mode polarization ceiling](../work/polarization-envelope.md) strictly below $1/\sqrt2$, obtained from the new fixed fractional covariance deficit. This ceiling is a nonzero constant, whereas the requested theorem requires convergence to zero for every fixed subsystem. The constructions of highly polarized quasimodes below concern coherent superpositions and do not provide a counterexample.
+
 The full [entry](../ENTRY.md), [input authority statement](../input/README.md), and [problem statement](../input/63-syk-strong-subsystem-eth.md) define the unchanged target: probability of a nonthermal fixed subsystem after taking the supremum over every exact positive-parity eigenstate in $[-1,1]$, along $N=8k+2$. None of the averaged, finite-time, or restricted-family statements below replaces that target.
 
 ## Uniform channel result
@@ -99,6 +101,10 @@ Consequently, the positive finite-time moment criterion cannot prove strong ETH 
 
 The [correction analysis](../work/long-time-correction.md) supplies the all-time degree bound used by the impurity proof and retains a nonzero $p^2/N$ correction at fourth order in time-average moments. Its verified Taylor coefficients do not establish a finite-$N$ kinetic ladder closure, a dissipative collision gap, or behavior after the CAR error becomes order one. Those longer-time questions remain open.
 
+The [Dyson regularity argument](../work/dyson-spectral-regularity.md) now proves $\int_{\mathbb R}|c(t)|^4dt\le1/2$, full support and locally bounded density for the limiting one-root measure, and positive scalar damping on every compact frequency interval. For fixed Clifford degree $s\ge4$, this improves the positive trace-relaxation rate to $O((\log N)^{-1})$ at the established logarithmic physical times. The leading bilinear retains the earlier rate. The [frequency-domain impurity identity](../work/frequency-impurity-route.md) removes one scalar resolvent loss but leaves a correlated full/bath Liouvillian overlap uncontrolled.
+
+The approximation must eventually break at finite $N$: [the late-time calculation](../work/late-time-car-floor.md) proves that the Cesàro mean of the same-flavor scalar-CAR squared error is $1/2+O(N^{-1})$ as time tends to infinity with $N$ fixed. A positive part remains at bounded transition frequencies. The proof establishes almost-sure nonresonance of sector energy-pair sums and evaluates the surviving four-point phases. It does not locate the onset time, and the floor cannot be transferred to $b_N-c_N^2$ after off-flavor CAR also becomes large.
+
 ## Exclusion of a concrete exceptional-state mechanism
 
 The full independent quartic law supplies a restriction absent from the correlated countermodel. With probability at least $1-\exp(-cN^2\log N)$, uniformly over every disorder-dependent Bogoliubov frame and every normalized state in its vacuum-plus-two-excitation sector,
@@ -121,7 +127,7 @@ with failure probability at most $\exp(-ck^4)$. The [complete exclusion proof](.
 
 These are actual iid-ensemble results. They do not exclude a state with only a fixed nonzero local polarization and an exponentially large excitation-space support.
 
-The [localized virial argument](../work/low-excitation-virial.md) allows arbitrary tails outside a low-excitation sector. Its [joint-contraction extension](../work/joint-virial-contraction.md) improves the cutoff to $R_N=c(N^3/\log N)^{1/4}$. Let $\mathcal N_R$ be quasiparticle number in any optimized orthogonal Majorana frame. With failure at most $Ce^{-cN}$, every exact eigenstate at every energy obeys
+The [localized virial argument](../work/low-excitation-virial.md) allows arbitrary tails outside a low-excitation sector. The new [positive-density theorem](../work/positive-density-virial.md) extends its cutoff to $R_N=\rho_0N$ for a fixed $\rho_0>0$. Let $\mathcal N_R$ be quasiparticle number in any optimized orthogonal Majorana frame. With failure at most $Ce^{-cN}$, every exact eigenstate at every energy obeys
 
 $$
 \langle\psi,\mathbf1_{\mathcal N_R\le r}\psi\rangle
@@ -129,7 +135,15 @@ $$
 \qquad 0\le r\le R_N,
 $$
 
-uniformly in $R$. In particular, its minimum mean excitation is at least $cR_N$, its maximum squared overlap with any fermionic Gaussian vacuum is at most $CR_N^{-\alpha}$, and its total squared bilinear covariance is at most $N/2-cR_N$. This is a growing deficit from the Gaussian maximum, not subextensive covariance. The proof uses a positive creation commutator and a number cutoff whose boundary only probes a fixed-width excitation layer. Keeping all degree-six terms in one correlated operator product with the bounded full derivative current removes the earlier $N^{1/3}$ restriction. The present loss is the sector-dimension factor in a Gaussian three-annihilator frame estimate.
+uniformly in $R$. Thus every optimized sublinear excitation sector captures vanishing weight; the minimum mean excitation is at least $cN$, the maximum squared overlap with a fermionic Gaussian vacuum is at most $CN^{-\alpha}$, and total squared bilinear covariance is at most $(1-c)N/2$. The [exact square closure](../work/creation-derivative-bootstrap.md) for the shared random four-form removes the previous Gaussian column-variance loss. A rotation-invariant flattening bound also removes the logarithm in the degree-four remainder. The [joint derivative-current argument](../work/joint-virial-contraction.md) retains all degree-six cross terms and the localized boundary identity. The result is a fixed fractional covariance deficit, not subextensive covariance.
+
+Combining this deficit with orthogonal invariance gives a direct [one-mode polarization ceiling](../work/polarization-envelope.md). There is a fixed $0<\epsilon_*<1/\sqrt2$ such that, for every $\delta>0$,
+
+$$
+\Pr[\Delta_{N,1}>\epsilon_*+\delta]\longrightarrow0.
+$$
+
+It also holds simultaneously for all fixed Jordan–Wigner modes. The proof optimizes the large-deviation cost of a random mode plane against the exponential eigenvalue count. The constant is not evaluated because the virial constants are unoptimized. This is a nonzero ceiling; the same covariance-size union strategy cannot suppress the discrepancy to zero even if the covariance density were further reduced.
 
 ## Cavity result
 
@@ -147,7 +161,7 @@ Here the quartic bath $H_0$, quadratic $K$, and two cubic coefficient families i
 | --- | --- | --- |
 | One-mode removal is $O_{\Pr}(N^{-1/2})$ in physical operator norm. | This is much larger than microscopic spacings and gives no eigenvector perturbation bound. | [Cavity route](../work/cavity-route.md) |
 | The normalized complex cubic coupling has squared-singular-value law $\frac12\delta_0+\frac12\delta_2$ and bounded operator norm. | Its covariance channel preserves low Clifford degrees; it cannot be replaced by an independent-entry matrix. | [Cubic coupling](../work/cubic-coupling.md) |
-| Every independent bath eigenbasis vector has total physical coupling strength $v_N(1+O_{\Pr}(N^{-1/2}))$, simultaneously, where $v_N=8(N-4)/(N(N-1))$. | The full eigenvector components depend on the coupling and are not independent test vectors. | [Frame concentration](../work/cubic-frame-concentration.md), [sharper cubic bound](../work/cubic-coefficient-norm.md) |
+| Every independent bath eigenbasis vector has total physical coupling strength $v_N(1+O_{\Pr}(N^{-1}))$, simultaneously, where $v_N=8(N-4)/(N(N-1))$. | The exact squared-channel rank-one bound is $O(N^{-3})$; full eigenvector components are not independent test vectors. | [Frame concentration](../work/cubic-frame-concentration.md), [exact variance refinement](../work/conditional-observability.md) |
 | Restricted isometry holds for every coherent combination of up to $cN$ bath eigenvectors, with distortion at most $1/2$. | Nearly dark vectors retain fixed mass outside every such approximation; resonant windows are exponentially larger. | [Exceptional coherent direction](../work/resonant-exception.md), [linear-support extension](../work/cubic-coefficient-norm.md) |
 | Every eigenvector of both actual diagonal bath blocks has mass $\frac12+O_{\Pr}((\log N/N)^{1/4})$ in each exact cubic sign branch. | This uses growing-moment defect-rank bounds and the supplied random-spin delocalization argument; it does not extend to all coherent window vectors. | [Spectral flattening](../work/cubic-spectral-flattening.md) |
 | A fixed positive fraction of dark-to-bright bath singular channels have amplitude at least $c/\sqrt N$, with high probability. | Exceptional weak directions are still allowed. | [Transport proof](../work/cubic-dark-transport.md) |
@@ -159,6 +173,8 @@ The exact energy-transfer variance is $48/N+O(N^{-2})$. The self-energy identity
 For a narrow bath projection $P$ and normalized cubic map $C$, the exact covariance is
 $\mathbb E[(P(C^\dagger C-I)P)^2]=P\Sigma_3^2(P)P$.
 The channel theorem makes this covariance at most $(1-c)P$ for both actual mixed bath blocks. Nevertheless, the realized high-rank compression has near-kernel vectors in some such windows. The [correlated-Gaussian comparison analysis](../work/gaussian-compression-source.md) explains why the available general singular-value theorem was ineffective; the new obstruction shows that its hoped-for uniform positive conclusion was itself false here. Information specific to the exact full eigenvalue equation is required.
+
+The [conditional observability calculation](../work/conditional-observability.md) retains the bath energy phases in the quadratic Gaussian chaos of $V_T=T^{-1}\int_0^T e^{it\sqrt N A}C^\dagger C e^{-it\sqrt N A}dt$. It gives exact covariance and Clifford partial-transpose formulas, and reduces polynomial-time concentration to fine-scale positive spectral-channel masses for $\Sigma_3$ and $\Sigma_3^2$. An operator-valued Hölder bound with exponent $\alpha$ and their natural atomic errors $N^{-2},N^{-3}$ would suffice at physical time $N^{2/\alpha+\epsilon}$. Those Hölder estimates are unproved. Even the independent-bath observability conclusion would still need a separate step to imply mass balance for full eigenvectors.
 
 ## Exact diagonal constraint
 
@@ -180,6 +196,8 @@ $$
 
 Moreover, a positive fraction of its quartic-noise transition weight lies on at least order $N^2$ eigenstates within an $O(N^{-1/2})$ energy window. The proof combines the deterministic transition-frame bound with the uniform noise energy-transfer variance $64/N+O(N^{-3/2})$. The exact stochastic generator retains coherent drift terms and inverse-gap boundary terms; it does not close into a positive eigenvector averaging flow. Fast eigenprojector motion alone gives no local-amplitude bound.
 
+The new [convex dephased-moment identity](../work/dephased-convex-flow.md) completes that generator into a difference of two positive divided-difference-weighted squares for every convex $C^2$ function, including every even moment order. Its [quadratic specialization](../work/dephased-mass-dirichlet.md) identifies an exact positive unweighted channel excess. The microscopic resolvents prevent transferring that sign directly to the flow; the required comparison and the cutoff boundary terms remain uncontrolled. The complementary-support chaos character also extends to a signed adaptive worst central eigenstate, without a union over indices. It still supplies noise decorrelation rather than amplitude suppression, and the selector has additional switching boundaries.
+
 The [local-source theorem](../work/local-source-spectral-flow.md), improved by an exact [cubic square identity](../work/cubic-coefficient-norm.md), gives uniform information about all ordered eigenvalues themselves. For every fixed nontrivial even local Clifford observable $A$ and fixed $h_0<\infty$, with failure at most $Ce^{-cN}$,
 
 $$
@@ -195,7 +213,7 @@ The [source-regularization analysis](../work/source-regularization.md) proves th
 
 | Finding | Consequence and limit | Record |
 | --- | --- | --- |
-| The selected parity block has simple spectrum almost surely. | Accidental degeneracy is not the obstacle. The supplied global law also makes the empty-band probability vanish. | [Obstruction route](../work/obstruction-route.md) |
+| The selected parity block has simple spectrum and distinct unordered energy-pair sums almost surely. | Accidental degeneracy is not the obstacle; the pair-sum witness also permits exact late-time phase averaging. The supplied global law makes the empty-band probability vanish. | [Obstruction route](../work/obstruction-route.md), [nonresonance witness](../work/late-time-car-floor.md) |
 | Each deterministic eigenvalue index has expected squared fixed-subsystem defect $O_m(N^{-1})$. | The fraction of bad band eigenstates vanishes, but their number may remain exponential. | [Weak subsystem theorem](../work/literature-route.md) |
 | For a fixed local quartic $\Gamma_S$ and fixed admissible spectral test $f$, $\sqrt{\binom N4}\tau_+(\Gamma_Sf(H))-J_S\int xf(x)\rho_G(x)\,dx\to0$ in $L^2$. | An asymmetric subwindow gives $\Delta_{N,m}\ne o_{\Pr}(N^{-2})$ for $m\ge2$, compatible with the target convergence. | [Spectral coefficient](../work/spectral-coefficient.md) |
 | Degree-$2\bmod4$ spectral coefficients have exact low-moment cancellation. | Signed mesoscopic averages can be extremely small without controlling individual diagonals. | [Spectral coefficient](../work/spectral-coefficient.md) |
@@ -225,10 +243,11 @@ The band contains $D\asymp\exp((\log2)N/2)$ eigenstates. The weak diagonal bound
 
 The current continuation focuses on exact-eigenstate mechanisms:
 
-* Control the exact energy-diagonal part, or pass beyond the now-proved scalar-CAR regime at logarithmic physical times. Two-root factorization and the sublogarithmic norm endpoint are established. Any later-time or high-moment continuation must retain the explicit nonleading corrections; no kinetic closure or destruction of the polarized coherent subspace is yet proved.
-* Use the exact block eigenvalue equation, local-source spectral response, or correlated-disorder evolution to constrain full eigenvectors without assuming uniform realized-coupling invertibility. That proposed window bound is false. The new uniform source secant estimate leaves its source-odd curvature remainder; the disorder-flow formula leaves coherent drift and microscopic denominators. Neither is replaced by isotropic matrix noise.
-* Improve the three-annihilator frame estimate beyond its Gaussian matrix sector-dimension loss. The joint-current argument already handles all degree-six terms and reaches excitation number $(N^3/\log N)^{1/4}$, including arbitrary high-excitation tails. A positive excitation density remains unproved, and a small total bilinear covariance alone would still not imply the all-state orientation criterion.
+* Estimate the correlated full/bath Liouvillian overlap in the frequency-domain impurity identity beyond logarithmic physical times. Compact-frequency scalar damping is now proved, but the finite-size CAR floor rules out a uniformly small all-time replacement. Its onset and any later mixing mechanism remain unknown.
+* Compare the two positive weighted forms in the exact convex-moment flow, including inverse-gap and selector boundaries, or control the signed source-odd curvature directly. The current positive formulations retain the required microscopic information but do not establish damping of the largest diagonal.
+* Prove fine-scale positive spectral-channel mass estimates for the conditional observability criterion, and then connect bath observability to the exact coupled eigenvalue equation. The constant resonant-channel gap does not provide the required polynomial-resolution decay.
+* Use additional geometry or counting information about eigenstate covariances beyond the now-proved fractional deficit. Positive-density exclusion is established, and it yields a nonzero one-mode ceiling; covariance size alone still cannot force that ceiling to vanish.
 
 The iid exceptional-state exclusions rule out concrete low-complexity mechanisms, but a fixed local defect does not imply low quasiparticle complexity or many exactly pure modes. No proof or counterexample for the original probability-after-eigenstate-supremum assertion has been obtained.
 
-The [pause handoff](handoff.md) records the earlier requested quota pause. The goal was subsequently resumed; the [resumed-batch record](../work/resumed-batch-handoff.md) records the completed continuation and the active research direction.
+The [pause handoff](handoff.md) records the earlier requested quota pause. The goal was subsequently resumed; the [current continuation](../work/continuation.md) records the completed batch and the most concrete next directions.

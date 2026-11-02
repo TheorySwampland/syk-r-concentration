@@ -1,5 +1,7 @@
 # Resumed batch handoff
 
+The current continuation is summarized in [continuation.md](continuation.md). This record retains the earlier resumed batches and their historical rates.
+
 The goal was explicitly resumed after the quota pause recorded in output/handoff.md. The earlier pause condition was fulfilled; the current goal is active. ENTRY.md was reread in full. The original strong subsystem ETH proposition remains unresolved. The first resumed batch was integrated into output/report.md and committed and pushed as `ec9467f`. A subsequent natural batch is also integrated into that report as described below.
 
 ## Latest completed batch
