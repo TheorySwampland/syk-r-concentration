@@ -178,6 +178,68 @@ Its kernel is precisely the spin-two $T_1Q_0$ summand together with every $J\ge3
 
 The result is uniform in the full primitive multiplicity $P_0$. It identifies the next boundary selected by the actual deformation: the quartic block detects $T_2P_0$, while the next unresolved spin-two copy is exactly $T_1Q_0$. The later relations of these two actual $T$-modules have not been replaced by free modules beyond their proved degree range.
 
+## The bulk is a direct summand of the actual fourth normal
+
+The support statement can be made at the normal level, rather than inferred only from the original compound. Equip the full central source with the invariant auxiliary pairing times the body Frobenius pairing. In this pairing $p_a$ pairs only with $p_{-a}$. The actual normalized compound is self-adjoint, and its complementary auxiliary Schur elimination preserves self-adjointness. Thus every coefficient $\mathscr S_j$ is self-adjoint for this fixed pairing.
+
+The image and kernel of $\mathscr S_2$ are complementary. On each nonexceptional auxiliary sector this is the proved body decomposition $I\oplus\ker L$. On the exceptional pair, the rank factorization is
+
+$$
+\binom{R_z}{-R_x}(L_x,-L_z).
+$$
+
+The row composed with the column is $L_xR_z+L_zR_x$, which is invertible: in the actual compact Hermitian metric it equals
+$-\tfrac12(R_z^\dagger R_z+R_x^\dagger R_x)$ and is negative definite. Therefore the exceptional image also has zero intersection with the kernel. Since $\mathscr S_2$ is self-adjoint, both summands are nondegenerate for the bilinear pairing.
+
+Choose $G_2$ to be the inverse of $\mathscr S_2$ on its image and zero on its kernel. This generalized inverse is self-adjoint. On every bulk image sector it is exactly $(ka)^{-1}\mathcal C^{-1}$, the inverse used in the explicit repair formula. Let $\mathcal K_2=\ker\mathscr S_2$, and view the cubic normal $\mathcal N_3$ as a symmetric form on $\mathcal K_2$. For $v,w\in\ker\mathcal N_3$, the fourth normal is the symmetric bilinear form
+
+$$
+\boxed{
+\mathfrak F_4(v,w)
+=\langle w,(\mathscr S_4-\mathscr S_3G_2\mathscr S_3)v\rangle.}
+\tag{15}
+$$
+
+This formula retains the full moving-source correction. Indeed $v_1=-G_2\mathscr S_3v$ solves the preceding equation; any other repair differs by an element of $\mathcal K_2$, whose cubic image pairs to zero with $w\in\ker\mathcal N_3$. A further quadratic-image correction pairs to zero as well. The target is canonically the dual of $\ker\mathcal N_3$, equivalently the cubic cokernel. No assumption that the ambient pairing remains nondegenerate on $\ker\mathcal N_3$ is needed.
+
+The entire source
+
+$$
+\mathcal V_{\mathrm{bulk}}
+=\bigoplus_{3<|a|\le h}p_a\otimes\ker L
+\tag{16}
+$$
+
+lies in $\ker\mathcal N_3$, and its ambient pairing is nondegenerate. The full column calculation (11)--(12) shows that its output has only the same auxiliary index. It therefore pairs to zero with every source in the remaining auxiliary sectors. Symmetry of (15) gives the reverse vanishing. Consequently (16) is a direct summand of the actual fourth normal, with the exact body block and kernel already proved above. This conclusion uses the normal-level pairing and the actual repair, not merely the symmetry of an unreduced matrix.
+
+## A uniform actual-kernel bound through fourth order
+
+For every positive even label, the [complete quartic boundary theorem](axial-quartic-boundary.md) proves that the spin-one compression on the entire residual spin-one space is invertible, of dimension $(2h-1)p$. The preceding quadratic and cubic normal ranks are $(4h-3)p$ and $4p$. These successive ranks add under formal Schur elimination. Therefore, for generic axial parameter $\lambda$ and $h\ge2$,
+
+$$
+\boxed{
+\dim\ker(\Lambda^2\Omega_\lambda|_{\Lambda^2U\otimes\mathcal B})
+\le 2h\dim\mathcal B-6hp
+=2h\dim\mathcal B_{J\ge2}.}
+\tag{17}
+$$
+
+The initial invertible auxiliary-complement block is already removed in this count; the central source has dimension $2h\dim\mathcal B$. Since $y:M_{m-2}\to\mathcal B$ is injective with image $\mathcal B_{J\ge2}$, the last term is also $2h\dim M_{m-2}$, with a negative graded piece interpreted as zero.
+
+For $c\ge2$ and $h\ge3$, the isolated bulk fourth blocks have total rank $4(2h-6)p$. The remaining fourth boundary has an invertible spin-one compression of dimension $5p$: the two index-three copies and the three exceptional copies. Thus the complete fourth normal has rank at least $(8h-19)p$, including the case $h=3$ when the bulk is empty. Adding the earlier ranks gives the sharper actual bound
+
+$$
+\boxed{
+\dim\ker(\Lambda^2\Omega_\lambda|_{\Lambda^2U\otimes\mathcal B})
+\le 2h\dim\mathcal B-(12h-18)(s+1)
+\qquad(c\ge2,\ h\ge3).}
+\tag{18}
+$$
+
+These are uniform bounds on the actual complete channel kernel. A formal nonzero minor supplies the stated generic parameter open; no numerical rank certificate is used. Each bound tensors with the entire physical symplectic multiplicity factor. Equation (17) recovers the already established adjacent-channel injection when $s=0,c=1$, because no $J\ge2$ part then exists; no new claim about that closed channel is needed.
+
+Neither inequality says that an arbitrary mixed kernel vector has zero spin-one projection. The corrected equations can express that projection in terms of higher-spin coordinates. The proof counts independent equations after retaining those repairs.
+
 ## Remaining boundary
 
 The exceptional indices $|a|\le3$ belong to the separate [quartic boundary calculation](axial-quartic-boundary.md). Inverting a spin-one compression in those blocks does not authorize erasing its spin-two coupling. The present exact bulk rank also does not prove that a general mixed raw source has zero projection onto a chosen body summand: higher-order source repairs remain part of the same moving-kernel problem.

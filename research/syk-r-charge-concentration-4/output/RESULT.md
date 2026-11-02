@@ -188,11 +188,38 @@ The [full axial star Schur reduction](../work/axial-star-schur.md) retains every
 
 The [primitive cubic isomorphism](../work/primitive-cubic-map.md) gives the next intrinsic map, and the [repaired cubic normal](../work/axial-cubic-normal.md) has exact rank $4(s+1)$. The [middle two-variable module](../work/body-middle-quotient.md) retains the two generator families and their exact binary relation degrees. These results leave a higher-order moving kernel; they do not justify deleting its subsequent Schur corrections.
 
-The [complete quartic boundary](../work/axial-quartic-boundary.md), including its [ordered body calculation](../work/body-exceptional-quartic.md), now makes the entire remaining lowest-Lefschetz compression invertible. The [quartic layer theorem](../work/axial-quartic-layer.md) retains its coupling to the next Lefschetz layer and identifies the bulk image there. This is an actual formal elimination with a retained graph into higher components, not vanishing of the original source projection. The [general depth defect](../work/body-depth-defect.md) provides the analogous body identity at every depth; compatibility with the full successive Schur maps remains unproved.
+The [complete quartic boundary](../work/axial-quartic-boundary.md), including its [ordered body calculation](../work/body-exceptional-quartic.md), now makes the entire remaining lowest-Lefschetz compression invertible. The [quartic layer theorem](../work/axial-quartic-layer.md) retains its coupling to the next Lefschetz layer and identifies the bulk image there. In particular the generic axial nullity is at most $2h\dim M_{s,2c}[s+c-2]$. This is an actual formal elimination with a retained graph into higher components, not vanishing of the original source projection. The [general depth defect](../work/body-depth-defect.md) provides the analogous body identity at every depth; compatibility with the full successive Schur maps remains unproved.
+
+The [binary module theorem](../work/body-binary-reduction.md) identifies both complete parity quotients and both dual annihilator families from their actual Cartan relations. The [primitive quotient](../work/body-primitive-quotient.md), with its [exact binary action](../work/body-primitive-binary-action.md), proves that $\mathcal D=zE-xF$ induces a nonzero scalar multiple of the canonical quotient $\mathcal C_{c,s}\twoheadrightarrow\mathcal C_{c-1,s}$. The [restricted primitive metric](../work/body-primitive-metric.md) gives $\mathcal D_P^\dagger\mathcal D_P=\frac23c(c+1)(s+c+1)(s+c+2)I$. These statements concern the actual restricted map; they do not assert that the ambient adjoint product preserves the primitive space. The [deeper body recursion](../work/body-depth-commutator.md) gives $\ker C_j\cong\ker((j-2)^2C_{j-2}-H)$ for $2\le j\le c$, retaining the complete shifted spectrum. Its identification with later repaired Schur operators remains open.
+
+For every depth-zero label, the [primitive conic model](../work/depth-zero-primitive-conic.md) further identifies the complete annihilator as the cyclic operator module $\mathbb C[X,Z,D]/(D^2+4(c+1)^2XZ,(X,Z,D)^{c+1})$, with all inherited norms and critical Lefschetz lifts explicit. The [shifted first-factor theorem](../work/depth-zero-shifted-first-factor.md) proves full injection along the artificial interval $0\le z\le h-c$; that scalar shift is not an actual alternating-net deformation. The [lift coordinate](../work/depth-zero-lift-coordinate.md) and [actual normal curvature](../work/depth-zero-normal-curvature.md) retain the remaining source-lift and anisotropic-fusion corrections. They do not prove all-label physical lift parity or normal nonvanishing.
 
 The [two-plane theorem](../work/body-middle-two-plane.md) excludes any nonzero coefficient of degree below $s+2c$ annihilated by two independent body linear forms. It follows that $A,B$ have no common eigenvector and their commutator words jointly detect the entire critical body for every positive label. The [label-two jet theorem](../work/label-two-higher-jet.md) gives the sharper word-length bound $s+1$ there, with [explicit boundary operators](../work/label-two-commutator.md). Realizing these separate observations as the actual full-net higher Schur equations remains necessary.
 
-The [block-arrow theorem](../work/arrow-compound-transfer.md) puts a dense open of the full actual-net family into an exact smaller Schur problem, retaining every moving source repair. Star-edge coefficients and certain internal shears are auxiliary gauge, so they cannot be counted as independent detector observations. The [graph-gauge obstruction](../work/auxiliary-edge-gauge.md) also rules out the proposed root-aligned odd-cycle witness by its incompatible body-torus weight. The [cycle transfer](../work/cycle-compound-transfer.md) remains an exact model for other permitted relative positions, without an injection theorem.
+The [block-arrow theorem](../work/arrow-compound-transfer.md) puts a dense open of the full actual-net family into an exact smaller Schur problem, retaining every moving source repair. Star-edge coefficients and certain internal shears are auxiliary gauge, so they cannot be counted as independent detector observations. The [graph-gauge obstruction](../work/auxiliary-edge-gauge.md) rules out the proposed root-aligned odd cycle. The stronger family obstruction below also excludes the secant-position extension, while retaining the exact [cycle transfer](../work/cycle-compound-transfer.md).
+
+## Complete Kronecker-extension obstruction
+
+The [cycle pairing reduction](../work/cycle-pairing-reduction.md) puts $\Omega=\left(\begin{smallmatrix}v\Xi&L(x,z)\\-L^{\mathsf T}&0\end{smallmatrix}\right)$ into the exact residual pairing $\left(\begin{smallmatrix}P_0&H_0\\H_0^*&B\end{smallmatrix}\right)$, with $\dim\ker D=h\dim\mathcal B$ and every source repair retained. Here $\Xi$ is any alternating $(h+1)\times(h+1)$ matrix. The [pencil shear](../work/cycle-pencil-shear.md) shows that adding a top pencil $xP+zQ$ supplies no new family. The [Pfaffian formula](../work/kronecker-extension-pfaffian.md) identifies $\Xi$ with a symmetric $h\times h$ matrix $S$ and gives the vector $(p_h(x,z),-vS p_{h-1}(x,z))$. For invertible $S$ and independent $v$, its ideal is $(x,z)^{h-1}(x,z,v)$, including an $h$-dimensional origin term and a projective fat point of length $h(h-1)/2$.
+
+The [complete-intersection classification](../work/ci-cross-lattice.md) and [actual body branching](../work/body-cross-kernel.md) give, for $h\ge s+c$,
+
+$$
+\dim\ker B=hc(s+1)(s+c+1)+\sum_{m=c}^{s+c}\kappa_m(h),
+\qquad 0\le\kappa_m(h)\le\lfloor m^2/4\rfloor,
+$$
+
+with the exact periodic residue formula and a complete coefficient basis for every balanced defect. The [mixed-image theorem](../work/cycle-mixed-interface.md) then proves that all unequal-string cross kernels can map only into balanced target quotients. Their excess dimension gives the actual full-compound lower bound
+
+$$
+\boxed{\dim\ker\Lambda^2\Omega\big|_{M_{s,2c}}
+\ge h(s+1)\left[\left(c-\tfrac12\right)s+c^2\right]>0
+\qquad(c\ge1).}
+$$
+
+This lower bound holds for every $\Xi$ and every actual third form $v$ in the secant family, and tensors with the full physical multiplicity. Each surviving source has the exact lift $(0,f,-g)$, so the correlated quadratic $P_0$ block cannot repair it. The obstruction excludes the entire one-sided Kronecker-extension construction, rather than merely one edge choice or a leading coefficient. It does not apply to the unrestricted net's additional bottom and cross coefficient blocks and gives no generic RC counterexample.
+
+The [actual mixed-body formula](../work/ci-mixed-body.md) now specifies all four neighboring CI components of multiplication by $y$, including their true boundary coefficients. The [full third-coefficient calculation](../work/full-third-coefficient.md) retains both the offdiagonal $y\Gamma$ and bottom $y\Psi$ directions. On unequal-string no-go classes, the $\Gamma$ self-normal is identically zero, while the exact $\Psi$ normal reduces to $\langle e,y^2(\Xi\otimes\Psi)e'\rangle$: the previously required lift corrections vanish there by the literal first-factor kernel equation. This simplification is restricted to that subspace; its rank and its coupling to the rest of the old kernel remain unresolved. The [correlated Gram model](../work/compound-gram-pencil.md) separately records why an absence of a common radical cannot imply generic nonsingularity when the kernel moves.
 
 ## Auxiliary and body geometry retained
 
@@ -326,6 +353,19 @@ The [full two-variable primitive propagation theorem](../work/primitive-two-vari
 The [quotient-plane theorem](../work/all-dimension-plane.md) proves that the off-endpoint locus has codimension at least $2q$ and gives the exact two-term transfer on a general plane. It also retains the third correction invisible on every plane fiber. For $q=3$, a first failure requires nonzero actual predecessor triples satisfying $B_i a_j=B_j a_i$; their generic exclusion remains open.
 
 The [cubic endpoint bridge](../work/cubic-endpoint-action.md) now excludes the former low-image realizations: on the odd predecessor of dimension $2p+1$, every nonzero endpoint class in $H^{p-1}$ has actual quadratic-action rank at least $p+1$. For $p\ge7$ this improves to $p+4$, with the smaller-degree strata retained separately. The proof transfers an actual even-core linear-action bound through an injective hyperplane cone. Higher-rank moving cubic curl relations and an unrestricted endpoint-size bound remain open.
+
+The [growing cubic bound](../work/cubic-growing-action.md) improves that floor, for $p\ge7$, to $p+\max\{4,2+\lfloor\sqrt{p-1}/48\rfloor\}$ by actual quotient avoidance. The [curl coefficient theorem](../work/cubic-curl-coefficient-rank.md) gives fixed-source codimensions at least $2m+1$ and $2m+2$ at source ranks two and three when every nonzero source coefficient has action rank at least $m$. Thus endpoint dimension at most $\lfloor(2m+2)/3\rfloor$ excludes the entire curl by moving-source incidence. No unrestricted endpoint-size estimate is supplied.
+
+The [rank-two response theorem](../work/cubic-curl-response.md) forces a dominating rank-two curl branch to have an at-most-two-dimensional literal quotient-product space. Its recursive bridge requires an exceptional smaller even cubic component of codimension one or two whose full cubic action has dimension at most two and whose degree-four exterior action vanishes. These are necessary actual cohomology constraints; the exceptional component is not ruled out. The [common-factor specialization](../work/cubic-curl-linear-specialization.md) also identifies the exact curl with a symmetric six-copy earlier-endpoint operator, retaining the independent external multiplier and all of its primitive corrections. Its [smaller-body bridge](../work/cubic-curl-body-bridge.md) keeps the nonzero older endpoint and the middle extension; it supplies no independent-body-quadratic injection.
+
+The [volume contraction](../work/cubic-volume-contraction.md) supplies a different exact model on a dense chart of the full cubic coefficient space. A shear removes the two-added-variable coefficient, after which the retained six-copy differential on the entire body exterior algebra is
+
+$$
+\boxed{\mathcal D=\begin{pmatrix}-cI_3&-f^{-1}BB^{\mathsf T}\\K(B)&cI_3\end{pmatrix},
+\qquad f\ne0,\quad K(B)a=B\times a.}
+$$
+
+Its explicit chain map preserves every incoming boundary. The outer-product block uses the same three actual quadratic forms as the curl and cannot be dropped. This removes unspecified body primitives from the model but leaves its uniform concentration rank unresolved.
 
 ## Remaining objective
 

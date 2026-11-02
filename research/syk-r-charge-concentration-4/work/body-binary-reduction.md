@@ -1,0 +1,221 @@
+# The two annihilator families have an exact binary Cartan model
+
+Date: 2026-11-01. Status: the actual binary presentation and family isomorphism below have complete derivations; independent review is pending. After their generator degrees are normalized, the two middle-annihilator families of $M_{s,2c}$ are the binary Cartan modules with parameters $(c,s)$ and $(c-1,s)$. This identifies their actual two-variable maps, rather than only their Hilbert functions or resolution ranks. It does not identify the full three-variable body modules or their axial Schur operators.
+
+The [entry](../ENTRY.md) was read in full. The accepted [actual body presentation](../../syk-r-charge-concentration-3/work/spin-body-decomposition.md) and the [middle quotient theorem](body-middle-quotient.md) supply the complete Cartan relation and the quotient-annihilator duality. The Markdown style skill is applied to this record. No finite physical-parameter enumeration or numerical rank computation is used.
+
+## The actual Cartan relation after setting the middle form to zero
+
+Let
+
+$$
+M=M_{s,2c},\qquad s\ge0,\quad c\ge1,\qquad
+m=s+c,\qquad T=\mathbb C[x,z].
+$$
+
+The minimal generator of the complete body module is $\operatorname{Sym}^{2c}\mathbb C^2$, with basis
+
+$$
+v_j=u^{2c-j}v^j,\qquad0\le j\le2c.
+$$
+
+The actual first relation is the full flavor orbit of $x^{s+1}u^{2c}$. The flavor lowering derivation satisfies
+
+$$
+Fx=2y,\qquad Fy=z,\qquad Fz=0,\qquad Fu=v,\qquad Fv=0.
+$$
+
+Consequently its entire orbit is encoded, with every binomial coefficient fixed, by
+
+$$
+\exp(\tau F)(x^{s+1}u^{2c})
+=(x+2\tau y+\tau^2z)^{s+1}(u+\tau v)^{2c}.
+\tag{1}
+$$
+
+Put $R=M/yM$. Reduction of the complete presentation modulo $y$ is right exact, so the coefficient vectors of
+
+$$
+\boxed{(x+\tau^2z)^{s+1}(u+\tau v)^{2c}}
+\tag{2}
+$$
+
+generate every relation of $R$ over $T$. This uses the full actual presentation; no extra relation is omitted by selecting the displayed orbit.
+
+The coefficient of $\tau^k$ in (2) is
+
+$$
+r_k=
+\sum_{\substack{0\le\ell\le s+1\\0\le j\le2c\\2\ell+j=k}}
+\binom{s+1}{\ell}\binom{2c}{j}
+x^{s+1-\ell}z^\ell v_j.
+\tag{3}
+$$
+
+Thus even and odd generator indices never mix. Write $R^{\mathrm{ev}}$ and $R^{\mathrm{odd}}$ for the two actual quotient summands. Their direct sum is all of $R$.
+
+For $\varepsilon\in\{0,1\}$ put $d=c-\varepsilon$ and make the invertible diagonal change of generator basis
+
+$$
+\boxed{
+f_a^{(\varepsilon)}
+=\frac{\binom{2c}{2a+\varepsilon}}{\binom{d}{a}}
+v_{2a+\varepsilon},\qquad0\le a\le d.}
+\tag{4}
+$$
+
+Every denominator in (4) is nonzero. Substituting (4) into (3) gives
+
+$$
+\boxed{
+r_{2b+\varepsilon}
+=\sum_{a=0}^{d}
+\binom{s+1}{b-a}\binom da
+x^{s+1-b+a}z^{b-a}f_a^{(\varepsilon)}.}
+\tag{5}
+$$
+
+A term is zero unless $0\le b-a\le s+1$. The index ranges are $0\le b\le s+d+1$.
+
+Equation (5) is the coefficient of $t^b$ in
+
+$$
+(x+tz)^{s+1}(U+tV)^d
+\tag{6}
+$$
+
+after identifying $f_a^{(\varepsilon)}$ with $U^{d-a}V^a$. In particular, the passage from (2) to (6) is an exact parity separation and basis change. It does not treat $\tau^2$ and $\tau$ as independent variables in the original three-variable module.
+
+## The binary Cartan module
+
+For nonnegative integers $a,b$, define the actual two-variable module
+
+$$
+\mathcal C_{a,b}
+=\operatorname{coker}\left[
+T(-a-1)\otimes\operatorname{Sym}^{a+b+1}\mathbb C^2
+\longrightarrow
+T\otimes\operatorname{Sym}^b\mathbb C^2
+\right],
+\tag{7}
+$$
+
+where $T$ carries the standard binary action on $x,z$, and the map is the Cartan embedding with highest relation $x^{a+1}U^b$. Equivalently, all its relation vectors are the coefficients of $(x+tz)^{a+1}(U+tV)^b$.
+
+Equations (4)–(6) prove the isomorphisms of actual graded $T$-modules
+
+$$
+\boxed{
+R^{\mathrm{ev}}(s,c)\simeq\mathcal C_{s,c},
+\qquad
+R^{\mathrm{odd}}(s,c)\simeq\mathcal C_{s,c-1}.}
+\tag{8}
+$$
+
+The variables $x,z$ are unchanged. Both isomorphisms act only by the displayed diagonal rescaling on the bottom generators. In particular,
+
+$$
+\boxed{R^{\mathrm{odd}}(s,c)\simeq R^{\mathrm{ev}}(s,c-1)
+\qquad(c\ge2).}
+\tag{9}
+$$
+
+This proves equality of the actual relation maps in suitable bases, not merely equality of their minimal resolution ranks.
+
+## The hidden group action is explicit
+
+The model (7) has an actual binary $\mathfrak{sl}_2$ action. On the new generator basis, its lowering operator sends
+
+$$
+x\longmapsto z,\qquad z\longmapsto0,
+\qquad U^{b-j}V^j\longmapsto(b-j)U^{b-j-1}V^{j+1}.
+\tag{10}
+$$
+
+The raising operator and Cartan operator are the corresponding standard binary operators. They preserve the relation submodule because (6) is its complete Cartan orbit. Therefore they descend to the actual quotient. This action is obtained from the relation map after (4); it is not inferred from a matching character.
+
+There is also a concrete $\mathfrak{sl}_3$ extension. Choose simple lowering operators $f_1=E_{21}$ and $f_2=E_{32}$ in $\mathfrak{sl}_3$. Use the Levi subalgebra generated by $e_2,f_2,h_2$. Its complementary negative nilradical is abelian, with basis
+
+$$
+x=E_{21},\qquad z=E_{31}=[f_2,f_1].
+$$
+
+Begin with the highest Levi representation $\operatorname{Sym}^b\mathbb C^2$ and choose the first simple highest-weight coordinate to be $a$. The induced parabolic module is, as a module for this abelian nilradical,
+
+$$
+T\otimes\operatorname{Sym}^b\mathbb C^2.
+$$
+
+Levi integrability has already imposed $f_2^{b+1}v=0$ on its highest vector. The remaining simple-root integrability relation is $f_1^{a+1}v=0$, namely $x^{a+1}U^b$. Its full Levi orbit is precisely the Cartan factor in (7). Quotienting by the two simple-root integrability relations is the finite irreducible highest-weight module of $\mathfrak{sl}_3$ with Dynkin labels $(a,b)$. Thus (7), including its actual $T$ action, is that parabolic realization.
+
+The negative nilradical raises the displayed relative degree by one. Its bottom degree is zero and its top degree is $a+b$. The familiar dimension
+
+$$
+\dim\mathcal C_{a,b}=\frac{(a+1)(b+1)(a+b+2)}2
+\tag{11}
+$$
+
+also follows by summing the exact Hilbert function of the Cartan presentation. Dimension equality is a consequence of the explicit construction, not its justification.
+
+The contragredient of the finite highest-weight module with labels $(a,b)$ has labels $(b,a)$. Reflecting its relative grading about $a+b$ gives the exact binary duality
+
+$$
+\boxed{
+(\mathcal C_{a,b})_{a+b-j}^{*}
+\simeq(\mathcal C_{b,a})_j
+\quad\text{as a graded }T\text{-module}.}
+\tag{12}
+$$
+
+Here the dual $T$ action is the transpose multiplication action used by the exterior Frobenius pairing. The conventional minus sign in a contragredient Lie algebra action is removed by the inner diagonal automorphism that negates both nilradical generators. Equivalently, rescale degree $j$ by $(-1)^j$. Thus (12) keeps the original multiplication variables $x,z$.
+
+## Identification of the two actual annihilator families
+
+Let $N=\operatorname{Ann}_M(y)$ and retain its exact split $N=N^P\oplus N^Q$ from [the middle quotient theorem](body-middle-quotient.md). That theorem gives
+
+$$
+N_d\simeq(R_{2m-d})^*
+\tag{13}
+$$
+
+with the actual transpose action of $x,z$.
+
+The even quotient factor in (8) is dual to $N^P$; the odd factor is dual to $N^Q$. One can see this directly from the flavor-degree residue. On the even bottom generators of $R$, $H-2\deg$ is congruent to $2c$ modulo four; on the odd ones it is congruent to $2c-2$. Reflection and duality send the first to the residue class of $P$ and the second to the residue class of $Q$ recorded in the middle quotient theorem. Equivalently, their last syzygies occur at degrees $m+2$ and $m+1$, respectively, which under (13) give generator degrees $m$ and $m+1$.
+
+Combining (8), (12), and (13) therefore proves the complete actual module description
+
+$$
+\boxed{
+N^P_{m+j}(s,c)\simeq(\mathcal C_{c,s})_j,
+\qquad
+N^Q_{m+1+j}(s,c)\simeq(\mathcal C_{c-1,s})_j.}
+\tag{14}
+$$
+
+These are identities of graded $T$-modules with every generator and relation retained. Their isomorphisms are fixed explicitly by (4), the exterior pairing, and the conventional binary highest-weight normalization.
+
+For $c\ge2$, put $m'=s+c-1=m-1$ for the neighboring positive body label. The first formula in (14) for $(s,c-1)$ is the same binary module as the second formula for $(s,c)$. Hence
+
+$$
+\boxed{
+N^Q_d(s,c)\simeq N^P_{d-2}(s,c-1)
+\qquad(c\ge2).}
+\tag{15}
+$$
+
+After each generator degree is moved to zero, this is precisely the suggested family recursion. The shift by two in (15) is essential: the first generators occur in actual relative degrees $m+1$ and $m-1$.
+
+At $c=1$, equation (14) still gives the complete auxiliary binary model $\mathcal C_{0,s}$ for the normalized $Q$ family. Its dual quotient model is
+
+$$
+\mathcal C_{s,0}=T/(x,z)^{s+1}.
+\tag{16}
+$$
+
+This treats the endpoint directly. It does not invoke or extend the positive-label Koszul-gap theorem to the scalar body label $c=0$.
+
+## Scope of the recursion
+
+Equation (15) intertwines the actual binary multiplications $x,z$ and their complete relations. It is stronger than equality of Hilbert functions, Betti tables, or flavor characters. The hidden binary and $\mathfrak{sl}_3$ actions are constructed on these two-variable quotient and annihilator modules; they are not asserted to be restrictions of a subgroup of the original $\operatorname{Sp}_4$ action.
+
+In particular, (15) does not yet intertwine the Lefschetz inverse, the normalized critical operators $A,B$, or the repaired higher axial Schur coefficients on different body labels. Those maps involve the embedding of $N$ into the full three-variable module $M$. An all-depth axial induction must still identify its transferred operator with the binary module recursion while retaining that embedding and every moving-kernel repair.
