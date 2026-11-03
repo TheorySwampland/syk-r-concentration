@@ -203,7 +203,7 @@ $$
 =\langle B_\phi,(\mu_2I-\Sigma_4)B\rangle_2.
 $$
 
-Positivity of $\mu_2I-\Sigma_4$ alone does not assign a sign to this mixed quadratic form. Thus the completed-square identity is specific to the total quadratic dephased mass; no high-moment maximum principle is inferred.
+Positivity of $\mu_2I-\Sigma_4$ alone does not assign a sign to this mixed quadratic form. Thus this unweighted channel simplification does not supply a high-moment maximum principle. The companion convex-moment record gives an exact weighted completed square, with the unresolved comparison retained.
 
 ## Stationarity and remaining comparison
 

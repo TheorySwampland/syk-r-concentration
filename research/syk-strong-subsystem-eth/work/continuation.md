@@ -1,5 +1,7 @@
 # Continuation handoff
 
+The in-progress quota-stop batch is recorded in [current-batch-checkpoint.md](current-batch-checkpoint.md). Its new Owner stop instruction supersedes the older no-pause statement below.
+
 ## State
 
 The goal is active. The quota pause in output/handoff.md was fulfilled and the goal was subsequently resumed; there is no new pause request. ENTRY.md was reread in full at the start of this continuation. The preceding turn was substantive progress, committed and pushed as 1261bbe, and this unit was clean on resumption.

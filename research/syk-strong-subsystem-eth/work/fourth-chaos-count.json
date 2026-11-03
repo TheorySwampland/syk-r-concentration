@@ -1,0 +1,213 @@
+{
+  "edge_order": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "nonzero_pattern_count": 15,
+  "labeled_weight_sum": "704/3",
+  "asymptotic_N4_variance_constant": "3244032",
+  "nonzero_pattern": [
+    {
+      "edge_multiplicity": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "absolute_coefficient": 16,
+      "label_denominator": 72
+    },
+    {
+      "edge_multiplicity": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "absolute_coefficient": 16,
+      "label_denominator": 72
+    },
+    {
+      "edge_multiplicity": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "absolute_coefficient": 16,
+      "label_denominator": 72
+    },
+    {
+      "edge_multiplicity": [
+        0,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "absolute_coefficient": 16,
+      "label_denominator": 72
+    },
+    {
+      "edge_multiplicity": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "absolute_coefficient": 32,
+      "label_denominator": 16
+    },
+    {
+      "edge_multiplicity": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "absolute_coefficient": 16,
+      "label_denominator": 72
+    },
+    {
+      "edge_multiplicity": [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0
+      ],
+      "absolute_coefficient": 16,
+      "label_denominator": 72
+    },
+    {
+      "edge_multiplicity": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "absolute_coefficient": 16,
+      "label_denominator": 72
+    },
+    {
+      "edge_multiplicity": [
+        1,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "absolute_coefficient": 16,
+      "label_denominator": 72
+    },
+    {
+      "edge_multiplicity": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "absolute_coefficient": 32,
+      "label_denominator": 16
+    },
+    {
+      "edge_multiplicity": [
+        1,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "absolute_coefficient": 16,
+      "label_denominator": 72
+    },
+    {
+      "edge_multiplicity": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "absolute_coefficient": 32,
+      "label_denominator": 16
+    },
+    {
+      "edge_multiplicity": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      "absolute_coefficient": 16,
+      "label_denominator": 72
+    },
+    {
+      "edge_multiplicity": [
+        2,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "absolute_coefficient": 16,
+      "label_denominator": 72
+    },
+    {
+      "edge_multiplicity": [
+        2,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "absolute_coefficient": 16,
+      "label_denominator": 72
+    }
+  ]
+}

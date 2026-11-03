@@ -17,7 +17,16 @@ $$
 
 This controls every coherent source vector, including vectors chosen after observing the bath, in both parity directions. The [operator-channel proof](../work/operator-channel-route.md) uses a Stinespring isometry, nonzero orthogonal variance, a short-time operator-norm remainder, and a positive cosine majorant. The [mixed-block extension](../work/mixed-channel-gap.md) uses the exact [cross-variance cancellation](../work/mixed-channel-algebra.md) and direct commutator-column bounds; no local law or Jacobian theorem for a mixed ensemble is assumed. The constants are not optimized.
 
-Two new estimates provide its input. The [quartic-square calculation](../work/quartic-square-channel.md) proves $\|\mathsf P_4(G^2)\|=O(L^{-1/2})$ with exponentially small failure after choosing a fixed constant. It gives the cubic-channel second transfer moment $48/L+o(L^{-1})$ uniformly in every central eigenspace. The [fourth-moment argument](../work/channel-fourth-moment.md) reconstructs the relevant Majorana commutators from the supplied Jacobian theorem and proves a $C(w)/L^2$ operator bound on every resonant source window. Convergence of the fourth moment to $7680$ is still unproved; [the exact remainder](../work/channel-fourth-algebra.md) is retained for continuation.
+Two estimates provide its input. The [quartic-square calculation](../work/quartic-square-channel.md) proves $\|\mathsf P_4(G^2)\|=O(L^{-1/2})$ with exponentially small failure after choosing a fixed constant. It gives the cubic-channel second transfer moment $48/L+o(L^{-1})$ uniformly in every central eigenspace. The [fourth-moment argument](../work/channel-fourth-moment.md) reconstructs the relevant Majorana commutators from the supplied Jacobian theorem and proves a $C(w)/L^2$ operator bound on every resonant source window.
+
+The new [fourth-chaos operator proof](../work/fourth-chaos-operator.md) closes one previously missing term in the [exact fourth-transfer algebra](../work/channel-fourth-algebra.md). Put $d_i=\tfrac12[\gamma_i,G]$, $J=\sum_i[G,d_i]^2$, and $P_R=\mathbf1_{[-R,R]}(G)$. A Hessian identity splits the degree-eight remainder into a cyclic term and a commutator-square term. A sparse Gaussian derivative estimate and a centered third-derivative Gram comparison give
+
+$$
+\boxed{\mathbb E\|J^{[4]}\|_{\mathrm{op}}^2=O(L^{-3}),\qquad
+\|P_R(LJ-256I)P_R\|_{L^2(\Pr;\mathrm{op})}=O_R(L^{-1/2}).}
+$$
+
+This is uniform over coherent vectors in the fixed central band. The [overlap calculation](../work/fourth-chaos-structure.md) also identifies the leading normalized Hilbert–Schmidt variance as $3\,244\,032/L^4$. The operator limit fixes the first contribution to the rescaled fourth cubic transfer moment at $3072$, and the full single-Majorana fourth transfer moment at $1024$. The other cubic degree-operator contributions remain uncontrolled, so the total cubic fourth-moment value $7680$ and fine spectral-channel mass decay are still unproved.
 
 The channel is the conditional mean covariance of the independent cubic coupling. Its strict contraction does **not** imply a lower singular-value bound for a realized cubic matrix. The proposed uniform positive lower bound on resonant windows is now proved false for this same independent quartic/cubic ensemble, as described next.
 
@@ -75,13 +84,13 @@ for any deterministic $t_N\to\infty$ with $t_N=o(\log N)$. The new arguments giv
 $$
 \boxed{
 \mathbb E\tau_+(A_{T_N}^2)
-=O(t_N^{-1/2})\longrightarrow0,
+=O(t_N^{-1})\longrightarrow0,
 \qquad
 \|\Pi A_{T_N}\Pi\|\xrightarrow{\Pr}1.
 }
 $$
 
-The first statement is annealed relaxation of a positive time-average moment for static Gaussian disorder. The second states that nearly fully polarized coherent vectors survive inside the central band at those same times. They are superpositions of energy eigenstates, so this is **not** a counterexample to strong diagonal ETH. The trace estimate also holds at $T_N=a\sqrt N\log N$ for sufficiently small fixed $a>0$, with rate $O((\log N)^{-1/2})$. A vanishing norm-endpoint error at one fixed positive multiple of $\log N$ is not claimed.
+The first statement is annealed relaxation of a positive time-average moment for static Gaussian disorder. The second states that nearly fully polarized coherent vectors survive inside the central band at those same times. They are superpositions of energy eigenstates, so this is **not** a counterexample to strong diagonal ETH. The trace estimate also holds at $T_N=a\sqrt N\log N$ for sufficiently small fixed $a>0$, with rate $O((\log N)^{-1})$. A vanishing norm-endpoint error at one fixed positive multiple of $\log N$ is not claimed.
 
 The [two-point dynamical proof](../work/dynamical-limit.md) derives the local Liouvillian limit $\mu^{*s}$ for a fixed degree-$s$ Clifford observable. Its single-root measure satisfies
 
@@ -101,7 +110,9 @@ Consequently, the positive finite-time moment criterion cannot prove strong ETH 
 
 The [correction analysis](../work/long-time-correction.md) supplies the all-time degree bound used by the impurity proof and retains a nonzero $p^2/N$ correction at fourth order in time-average moments. Its verified Taylor coefficients do not establish a finite-$N$ kinetic ladder closure, a dissipative collision gap, or behavior after the CAR error becomes order one. Those longer-time questions remain open.
 
-The [Dyson regularity argument](../work/dyson-spectral-regularity.md) now proves $\int_{\mathbb R}|c(t)|^4dt\le1/2$, full support and locally bounded density for the limiting one-root measure, and positive scalar damping on every compact frequency interval. For fixed Clifford degree $s\ge4$, this improves the positive trace-relaxation rate to $O((\log N)^{-1})$ at the established logarithmic physical times. The leading bilinear retains the earlier rate. The [frequency-domain impurity identity](../work/frequency-impurity-route.md) removes one scalar resolvent loss but leaves a correlated full/bath Liouvillian overlap uncontrolled.
+The [local Dyson regularity argument](../work/dyson-spectral-regularity.md) proves $\int_{\mathbb R}|c(t)|^4dt\le1/2$ and a positive bath density at every finite frequency. The new [interval-mass bootstrap](../work/dyson-global-regularity.md) closes the tail problem using only finite variance: both densities are globally bounded and continuous, $c\in L^2$, and $c^3\in L^1$. The [causal convolution argument](../work/causal-dyson-stability.md) further proves $c\in L^1$ and then $|c(t)|\le Ce^{-\delta|t|}$ for some fixed $\delta>0$, without assuming its sign. Global bounded density gives the $O(t_N^{-1})$ positive trace-relaxation rate for every fixed Clifford degree, including the bilinear. The exponential rate is existential and concerns the limiting covariance.
+
+The finite-bath scalar transfer function is now controlled over the whole frequency axis down to damping $A\log\log N/\log N$. It still cannot converge uniformly at all positive damping: its odd auxiliary bath has an exact zero-frequency atom, forcing $G_N(\eta)\to0$ as $\eta\downarrow0$ at fixed $N$, whereas $G(0)>0$. In particular the finite-bath scalar response cannot converge globally in $L^1$ to $c$. This does not locate the finite-size onset. The [frequency-domain impurity identity](../work/frequency-impurity-route.md) also retains a correlated full/bath Liouvillian overlap that scalar stability alone does not control.
 
 The approximation must eventually break at finite $N$: [the late-time calculation](../work/late-time-car-floor.md) proves that the Cesàro mean of the same-flavor scalar-CAR squared error is $1/2+O(N^{-1})$ as time tends to infinity with $N$ fixed. A positive part remains at bounded transition frequencies. The proof establishes almost-sure nonresonance of sector energy-pair sums and evaluates the surviving four-point phases. It does not locate the onset time, and the floor cannot be transferred to $b_N-c_N^2$ after off-flavor CAR also becomes large.
 
@@ -144,6 +155,10 @@ $$
 $$
 
 It also holds simultaneously for all fixed Jordan–Wigner modes. The proof optimizes the large-deviation cost of a random mode plane against the exponential eigenvalue count. The constant is not evaluated because the virial constants are unoptimized. This is a nonzero ceiling; the same covariance-size union strategy cannot suppress the discrepancy to zero even if the covariance density were further reduced.
+
+A separate [algebraic theorem](../work/exact-pure-mode-exclusion.md) proves that, for each fixed $N=8k+2\ge42$, almost surely no selected eigenstate at any energy has an exactly pure mode in any optimized frame. A quartic stabilizer witness, a simple-spectrum perturbation, and a characteristic-polynomial resultant establish the claim. It gives no $N$-uniform distance below purity and therefore does not yield a small-defect tail estimate.
+
+The limitation of the global exclusions is concrete even within quartic models. The [rotated spectator construction](../work/rotated-spectator-countermodel.md) is spin invariant, matches the iid centered coefficient covariance exactly, has simple selected spectrum, and satisfies all the optimized excitation and Gaussian-fidelity bounds, but has a nonvanishing worst fixed-mode defect. Its law is not jointly Gaussian and it retains extensive quadratic conserved charges, so it fails the iid quadratic coercivity and is not a counterexample to the research target. The supporting [Gaussian postselection lemma](../work/projected-quartic-countermodel.md) preserves excitation cutoffs exactly and explains why global complexity alone does not exclude local purity.
 
 ## Cavity result
 
@@ -196,7 +211,7 @@ $$
 
 Moreover, a positive fraction of its quartic-noise transition weight lies on at least order $N^2$ eigenstates within an $O(N^{-1/2})$ energy window. The proof combines the deterministic transition-frame bound with the uniform noise energy-transfer variance $64/N+O(N^{-3/2})$. The exact stochastic generator retains coherent drift terms and inverse-gap boundary terms; it does not close into a positive eigenvector averaging flow. Fast eigenprojector motion alone gives no local-amplitude bound.
 
-The new [convex dephased-moment identity](../work/dephased-convex-flow.md) completes that generator into a difference of two positive divided-difference-weighted squares for every convex $C^2$ function, including every even moment order. Its [quadratic specialization](../work/dephased-mass-dirichlet.md) identifies an exact positive unweighted channel excess. The microscopic resolvents prevent transferring that sign directly to the flow; the required comparison and the cutoff boundary terms remain uncontrolled. The complementary-support chaos character also extends to a signed adaptive worst central eigenstate, without a union over indices. It still supplies noise decorrelation rather than amplitude suppression, and the selector has additional switching boundaries.
+The [convex dephased-moment identity](../work/dephased-convex-flow.md) completes that generator into a difference of two positive divided-difference-weighted squares for every convex $C^2$ function, including every even moment order. Its [quadratic specialization](../work/dephased-mass-dirichlet.md) identifies an exact positive unweighted channel excess. The new [noise comparison](../work/dephased-noise-comparison.md) bounds diagonal-value noise by $C/N$ times the total unweighted quartic commutator current, deterministically and with every inverse gap retained. The mixed coherent term and cutoff boundaries remain uncontrolled. An explicit [quartic avoided crossing](../work/dephased-comparison-obstruction.md) rules out pointwise damping with forcing bounded only by macroscopic data; it does not rule out a high-probability iid comparison on suitable typical events. The complementary-support chaos character also extends to a signed adaptive worst central eigenstate, but high chaos rank does not suppress its amplitude and its switching sets add boundaries.
 
 The [local-source theorem](../work/local-source-spectral-flow.md), improved by an exact [cubic square identity](../work/cubic-coefficient-norm.md), gives uniform information about all ordered eigenvalues themselves. For every fixed nontrivial even local Clifford observable $A$ and fixed $h_0<\infty$, with failure at most $Ce^{-cN}$,
 

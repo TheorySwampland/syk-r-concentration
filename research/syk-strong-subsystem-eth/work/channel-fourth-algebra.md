@@ -1,6 +1,6 @@
 # Algebra for the fourth cubic-channel transfer moment
 
-Status: exact identities and Gaussian contraction coefficients. They isolate terms relevant to a possible uniform fourth-moment limit. They do not prove that limit or the constant $7680$ uniformly over central eigenvectors. The separate fourth-moment upper-bound argument does not require such a limit.
+Status: exact identities and Gaussian contraction coefficients. The later [fourth-chaos operator proof](fourth-chaos-operator.md) and [overlap calculation](fourth-chaos-structure.md) now establish the uniform current limit $LJ\to256I$ after central compression, including the previously missing fourth-chaos term. The full cubic fourth-moment constant $7680$ remains unproved. The separate fourth-moment upper-bound argument does not require such a limit.
 
 ## Channel identity
 
@@ -168,11 +168,11 @@ The resulting second-chaos coefficient is $(8r\binom{L-1}{3}+4S_r)/M$. At $r=0$ 
 
 ## Scope of the isolation
 
-For a central eigenvector, $\langle S_8\rangle_\psi=E^2-q-\langle R_4\rangle_\psi$. Thus a bound $R_4=o_{\Pr}(1)$ in operator norm makes all explicit nonscalar Wick terms in $L\langle J\rangle_\psi$ negligible, uniformly for bounded $E$, apart from the unestimated fourth-chaos term:
+For a central eigenvector, $\langle S_8\rangle_\psi=E^2-q-\langle R_4\rangle_\psi$. Thus a bound $R_4=o_{\Pr}(1)$ in operator norm makes all explicit nonscalar Wick terms in $L\langle J\rangle_\psi$ negligible, uniformly for bounded $E$, leaving the fourth-chaos term:
 
 $$
 L\langle J\rangle_\psi
 =256+L\langle J^{[4]}\rangle_\psi+o_{\Pr}(1).
 $$
 
-The scalar $q$ concentrates at one because it is a normalized coefficient chi-square. A uniform estimate $J^{[4]}=o_{\Pr}(L^{-1})$ in operator norm, or a corresponding central-eigenstate estimate, would therefore isolate a contribution $3072$ to the rescaled fourth transfer moment. Such an estimate is not proved here. The other degree-operator contributions also require control before one can conclude the proposed total limit $7680$.
+The scalar $q$ concentrates at one because it is a normalized coefficient chi-square. The later [operator estimate](fourth-chaos-operator.md) proves $\mathbb E\|J^{[4]}\|_{\mathrm{op}}^2=O(L^{-3})$. Combined with the [quartic-square bound](quartic-square-channel.md), it yields $P_R(LJ-256I)P_R=O_{L^2(\mathrm{op})}(L^{-1/2})$ for each fixed central band $[-R,R]$, as detailed in [fourth-chaos-structure.md](fourth-chaos-structure.md). This isolates a contribution $3072$ to the rescaled fourth cubic transfer moment. The other degree-operator contributions still require control before one can conclude the proposed total limit $7680$.

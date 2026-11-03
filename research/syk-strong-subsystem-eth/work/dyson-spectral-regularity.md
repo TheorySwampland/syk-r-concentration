@@ -1,6 +1,6 @@
 # Dyson spectral regularity
 
-Status: the limiting scalar Dyson equation implies a global fourth-power time-integrability bound, full spectral support, absolute continuity, and a uniform positive bath spectral damping bound on every compact frequency interval. This supplies a compact-frequency stability input for the scalar Volterra equation. It does not yet prove that the limiting covariance belongs to $L^2(\mathbb R)$ or that its cube belongs to $L^1(\mathbb R)$. The new deductions await independent review.
+Status: the limiting scalar Dyson equation implies a global fourth-power time-integrability bound, full spectral support, absolute continuity, and a uniform positive bath spectral damping bound on every compact frequency interval. This supplies the starting point for the subsequent [global interval-mass bootstrap](dyson-global-regularity.md) and [causal stability theorem](causal-dyson-stability.md), which close the remaining integrability gap and prove exponential limiting decay. The deductions await independent review.
 
 The starting input is the symmetric probability measure constructed in [the dynamical limit](dynamical-limit.md), whose characteristic function also appears in [the dimension-decreasing impurity argument](two-root-factorization.md). No finite-$N$ approximation is used below.
 
@@ -346,6 +346,6 @@ $$
 
 Thus any failure of global $f\in L^2$ is confined to narrow cancellation sets in the distant tails. Their small Lebesgue measure does not control the squared density on them, so this observation does not complete a global integrability proof.
 
-## Remaining gap
+## Limit of this argument
 
-The proved global Fourier input is $c\in L^4$, and the proved density bound for $\mu$ is local. These do not by themselves imply $c\in L^2$, $c^3\in L^1$, or a lower bound on $d_R$ uniform as $R\to\infty$. In particular, a globally integrable scalar memory kernel or a global $L^2$ bound for the Volterra transfer function requires a further tail or regularity argument. All statements here concern the deterministic limiting covariance; they do not decide the exact-eigenstate supremum in the strong subsystem ETH question.
+The global Fourier input from this argument alone is $c\in L^4$, and its density bound for $\mu$ is local. Those conclusions do not by themselves imply $c\in L^2$, $c^3\in L^1$, or a lower bound on $d_R$ uniform as $R\to\infty$. The additional interval-mass argument in [dyson-global-regularity.md](dyson-global-regularity.md) now proves the needed global integrability; [causal-dyson-stability.md](causal-dyson-stability.md) then proves exponential limiting decay. These are deterministic limiting statements and do not decide the exact-eigenstate supremum.

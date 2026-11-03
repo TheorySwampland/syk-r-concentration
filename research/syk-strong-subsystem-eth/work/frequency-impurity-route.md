@@ -2,6 +2,8 @@
 
 Status: the scalar impurity transfer function is uniformly bounded on compact frequency intervals down to an explicit shrinking Laplace damping scale. An exact operator-resolvent identity retains the correlation structure lost by absolute Duhamel envelopes. It improves one factor in the frequency-domain gain, but does not yet close a longer-time two-root estimate. New deductions await independent review.
 
+The [global regularity extension](dyson-global-regularity.md) now makes the scalar frequency bound global at this same damping scale. The [causal theorem](causal-dyson-stability.md) further proves exponential limiting response and explains why finite-bath zero atoms still obstruct uniform convergence at every damping parameter. The correlated full Liouvillian factor retained here remains uncontrolled.
+
 The full entry and the current impurity proof were read before this continuation. The exact diagonal strong-ETH target and the coherent time-average obstruction remain distinct from the scalar stability statements below.
 
 ## Scalar input and notation

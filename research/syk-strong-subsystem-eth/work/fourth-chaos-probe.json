@@ -1,0 +1,86 @@
+{
+  "description": "Diagnostic for the fourth Gaussian chaos in the second-derivative current.\n\nRun: uv run fourth_chaos_probe.py --N 10 14 18 22 --sample 1\nThis is finite-size evidence, not an operator-norm proof.\n",
+  "sample": [
+    {
+      "N": 10,
+      "seed": 650041,
+      "sector_dimension": 16,
+      "central_dimension": 10,
+      "realized_q": 0.8662214359233189,
+      "N_times_mean_J": 184.38095238095235,
+      "N_times_J4_operator_norm": 50.29529768806504,
+      "N_times_J4_central_operator_norm": 36.543176755789844,
+      "N_times_J4_central_diagonal_max": 33.71139110442295,
+      "N_times_J4_HS_norm": 27.24942265454244,
+      "N_squared_times_J4_HS_norm": 272.4942265454244,
+      "N_times_J4_trace": 1.781072224191103,
+      "check": {
+        "hamiltonian_hermiticity": 0.0,
+        "sigma1_quartic_error": 5.551115123125783e-17,
+        "J_minimum_eigenvalue": 2.2202609461555367,
+        "direct_current_error": 7.105427357601002e-15
+      },
+      "seconds": 0.023958083998877555
+    },
+    {
+      "N": 14,
+      "seed": 654041,
+      "sector_dimension": 64,
+      "central_dimension": 40,
+      "realized_q": 0.9951387707603706,
+      "N_times_mean_J": 207.66433566433568,
+      "N_times_J4_operator_norm": 104.80541302462326,
+      "N_times_J4_central_operator_norm": 35.62959426853314,
+      "N_times_J4_central_diagonal_max": 12.972081484309962,
+      "N_times_J4_HS_norm": 43.92550306371446,
+      "N_squared_times_J4_HS_norm": 614.9570428920024,
+      "N_times_J4_trace": -1.311886321105351,
+      "check": {
+        "hamiltonian_hermiticity": 0.0,
+        "sigma1_quartic_error": 5.721958498152797e-17,
+        "J_minimum_eigenvalue": 3.098835475045656
+      },
+      "seconds": 0.06172208300267812
+    },
+    {
+      "N": 18,
+      "seed": 658041,
+      "sector_dimension": 256,
+      "central_dimension": 157,
+      "realized_q": 0.995322026844339,
+      "N_times_mean_J": 219.6705882352941,
+      "N_times_J4_operator_norm": 136.62481819542532,
+      "N_times_J4_central_operator_norm": 49.333023723480665,
+      "N_times_J4_central_diagonal_max": 7.367320559616948,
+      "N_times_J4_HS_norm": 45.48393882288293,
+      "N_squared_times_J4_HS_norm": 818.7108988118929,
+      "N_times_J4_trace": 1.07522553898366,
+      "check": {
+        "hamiltonian_hermiticity": 0.0,
+        "sigma1_quartic_error": 9.71445146547012e-17,
+        "J_minimum_eigenvalue": 2.945195946978475
+      },
+      "seconds": 0.23279399999591988
+    },
+    {
+      "N": 22,
+      "seed": 662041,
+      "sector_dimension": 1024,
+      "central_dimension": 642,
+      "realized_q": 0.976548504477276,
+      "N_times_mean_J": 226.93533834586466,
+      "N_times_J4_operator_norm": 119.54104542404394,
+      "N_times_J4_central_operator_norm": 54.05248274690909,
+      "N_times_J4_central_diagonal_max": 7.691880141168388,
+      "N_times_J4_HS_norm": 42.18504919938259,
+      "N_squared_times_J4_HS_norm": 928.071082386417,
+      "N_times_J4_trace": -0.20088794906190882,
+      "check": {
+        "hamiltonian_hermiticity": 0.0,
+        "sigma1_quartic_error": 8.326672684688674e-17,
+        "J_minimum_eigenvalue": 2.951292391287122
+      },
+      "seconds": 2.3536738749971846
+    }
+  ]
+}
