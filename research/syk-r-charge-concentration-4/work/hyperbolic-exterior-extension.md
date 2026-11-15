@@ -122,22 +122,22 @@ $$
 \tag{8}
 $$
 
-Thus (7), (8), and (4) give an actual two-dimensional propagation of centered-power injection in that range. The edge power $a=h-1$ starts one degree below the band and is not covered. No contraction across that edge is silently assumed.
+Thus (7), (8), and (4) give an actual two-dimensional propagation of centered-power injection in that range. The edge power $a=h-1$ starts one degree below this free band. The subsequent [target-boundary extension](target-boundary-extension.md) includes it by retaining the outgoing source equation and using the absence of an incoming target boundary. The first actual target-boundary obstruction is $a=h$; no contraction across it is assumed.
 
 The three hypotheses in (7) concern one common $\overline\beta$. When each is known on a nonempty open of the same actual quadratic coefficient space for a fixed quotient body, their opens intersect. If the quotient body also varies, one must similarly use their common open in the actual body/quadratic parameter space. The criterion does not assert those nonempty opens without a separate input.
 
 ## A generic triangular range
 
-The companion [symplectic-power seed](symplectic-power-seed.md) proves the following actual seed in dimension $2q+3$: for full generic $c$ and a maximal-rank quadratic $\beta$, the maps
+The companion [stronger symplectic-power seed](symplectic-power-range.md) proves the following actual seed in dimension $2q+3$: for full generic $c$ and a maximal-rank quadratic $\beta$, the maps
 
 $$
 \beta^a:H_c^{q+1-a}\longrightarrow H_c^{q+1+a}
 $$
 
-are injective for $a\ge2$ when $q\ge4a+1$, together with the retained first-power seed for every odd $q\ge5$. Its displayed derivation remains pending independent review. Put
+are injective for $a\ge2$ when $q\ge3a+1$, together with the retained first-power seed for every odd $q\ge5$. The [exact evaluation minimum](primitive-highest-evaluation-rank.md) and the full incidence comparison supply this stronger range without changing the target boundary test. The derivation remains pending independent review. Put
 
 $$
-m=\left\lfloor\frac{q-1}{4}\right\rfloor.
+m=\left\lfloor\frac{q-1}{3}\right\rfloor.
 $$
 
 Intersecting the finite seed opens gives all powers $1\le a\le m$ for one common generic pair at $p_0=q+1$. The hyperbolic extension now proves
@@ -160,9 +160,9 @@ To prove (8a), induct on $t=p-(q+1)$. At $t=0$ it is the seed. At $t>0$, the thr
 
 The concentration used in the central band is already available here. The accepted [first-failure reduction](../../syk-r-charge-concentration-3/output/RESULT.md#first-failure-and-actual-induction) puts any first generic failure at $N\ge3q+3$. Every body and quotient in the triangle is smaller: $p\le q+m$ gives $2p+1\le2q+2m+1<3q+3$. Thus the induction does not assume the all-dimension RC conclusion it seeks to support.
 
-In particular, for every odd $q\ge9$, (8a) gives a new first-power injection at $p=q+2$, in body dimension $2q+5$. More generally it propagates first-power injection through $p=q+m$, while retaining the higher powers at the preceding diagonal positions. This is a theorem about additional quadratic actions inside a known concentration range, not a new RC parameter range.
+In particular, for every odd $q\ge7$, (8a) gives first-power injection at $p=q+2$, in body dimension $2q+5$. More generally it propagates first-power injection through $p=q+m$, while retaining the higher powers at the preceding diagonal positions. This is a theorem about additional quadratic actions inside a known concentration range, not a new RC parameter range.
 
-Beyond the triangle, the recursive proof asks for higher seed powers. Farther out it would also reach the missing edge $a=h-1$ excluded by (8). Neither requirement is removed by the present argument.
+Beyond the triangle, the recursive proof asks for higher seed powers. The subsequent target-boundary theorem extends the propagation criterion through $a=h-1$, but $a=h$ still has a genuine incoming target image. Higher seed powers and that endpoint boundary remain separate obligations.
 
 ## Exact first-power rank
 
@@ -249,4 +249,4 @@ $$
 
 This is a bound on the full remaining dimension after a valid joint minor. It does not assert that a moving kernel has support in the one zero auxiliary row of the chosen corner witness.
 
-Equations (4), (7), (9), and (11) give a positive mechanism linking a quotient quadratic action to the full actual interior matrix. The source dimensions, the edge power outside (8), and any remaining source-repair kernel still require separate control. No unrestricted full-column rank follows from these formulas alone.
+Equations (4), (7), (9), and (11) give a positive mechanism linking a quotient quadratic action to the full actual interior matrix. The source dimensions, the genuine incoming-target endpoint, and any remaining source-repair kernel still require separate control. No unrestricted full-column rank follows from these formulas alone.

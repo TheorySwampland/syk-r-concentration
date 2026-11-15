@@ -4,6 +4,8 @@ Date: 2026-11-15. Status: the cutoff-removal identity on retained total body spi
 
 The [entry](../ENTRY.md) was reread in full after resumption. Inputs are the [complete higher-label inclusion](higher-label-next-embedding.md), [spherical source raising theorem](higher-label-spherical-source.md), [closed source spectrum](higher-label-source-spectrum.md), and [constrained spherical inverse](body-spherical-inverse.md). No finite physical-parameter enumeration or numerical rank certificate is used.
 
+The subsequent [coherent sign theorem](higher-label-eventual-sign.md) proves common Gram and vector signs when $h+1\ge18(s+c)(s+c+1)$, without evaluating the full signed sum below. These exact helicity formulas remain available for its complementary physical range; the canonical primitive zero is retained.
+
 ## The actual scalar target
 
 Fix $s\ge0$, $c\ge1$, $h\ge\max\{2,s+2c-1\}$, and put

@@ -4,6 +4,8 @@ Date: 2026-11-15. Status: the exact quadratic decomposition and its complete det
 
 The [entry](../ENTRY.md) was reread in full. The actual [complete CI branching](body-cross-kernel.md) and its scalar specialization in [the scalar chain-selection theorem](scalar-cluster-selection.md) are accepted inputs. All source and target summands are retained. No finite physical parameter enumeration or numerical rank is used.
 
+The subsequent [universal vector recoupling](body-vector-subprincipal.md) proves the actual expansion required by the conditional criterion below, including the generator-spin term. The [polynomial body theorem](body-polynomial-threshold.md) then supplies a uniform sufficient range for full injection. The classical determinant here remains a separate exact input, not a substitute for those operator and normal arguments.
+
 ## Every actual body summand
 
 Let $M=M_{s,2c}$, $s,c\ge0$, and $m=s+c\ge1$. In two independent null body coordinates $a,b$, the full restriction to the commuting long-root factors is

@@ -1,6 +1,6 @@
 # Research result
 
-Updated 2026-11-15. **The exact generic all-$q$, all-$N$ RC proposition remains unresolved.** Every fixed scalar depth now has generic full-channel injection for all sufficiently large auxiliary spins, with a depth-dependent threshold. The proof establishes actual bounded-Casimir localization, controls repeated clusters, and supplies the required spin gap. The complete depth-zero positive-label family remains closed throughout its physical range. New all-body spin windows, explicit higher-label inverse and contraction formulas, exact central exterior-action ranks, and terminal repair results sharpen the remaining targets. Growing-depth scalar channels, positive-depth joint normals, and all-dimension propagation remain. All conclusions retain actual coefficients and physical multiplicities. The derivations await independent review; no new complete RC parameter range is claimed.
+Updated 2026-11-15. **The exact generic all-$q$, all-$N$ RC proposition remains unresolved.** Generic full-channel injection now holds uniformly whenever $h\ge2^{48}(s+c+1)^{17}$. Its complete physical assembly forces the raw second-compound kernel into an explicitly growing power of the body ideal, retaining every symplectic multiplicity. The proof includes the positive-label generator term, repeated-cluster cancellation, quantitative recoupling bounds and a uniform one-site sign theorem. Stronger quadratic-power seeds, a wider propagation range, and an actual next-terminal quotient rank also advance the other routes. The remaining growing-body region, weighted nullity bound and all-dimension propagation remain open. The derivations await independent review; no new complete RC parameter range is claimed.
 
 The [entry](../ENTRY.md), [specified proposition](../input/39-syk-r-charge-concentration.md), and [input authority](../input/README.md) retain their original scope. The preceding unit and pinned cache result are used as starting points, without a new review campaign. The [continuation record](../work/continuation.md) tracks the active direction.
 
@@ -48,14 +48,18 @@ The next independent component $C_{q-2}$ has a sharper actual input. The [quadra
 
 The [simultaneous exterior-action theorem](../work/central-exterior-action.md) supplies a different positive input. For a carrier $K\subset W$ and quotient cohomology $T$, the complete transfer is $\Lambda K$-linear. In its stated central band there is neither an incoming nor an outgoing differential, giving an actual common model $H_c^j=\bigoplus_r\Lambda^rK\otimes T^{j-r}$ for every action in $\Lambda K$. A narrower band holds for every carrier, and upper semicontinuity then forces the corresponding central quotient dimensions to be constant over the Grassmannian. In particular, under the first-failure predecessor hypotheses, every nonzero decomposable quadratic has rank exactly $b_0(p-1)$ for $q\ge9$. Low exterior-rank quadratics have complete analogous formulas, and the actual middle Cartan relations have an explicit contraction. A block-diagonal alternating corner has rank $(q-1)b_0(p-1)$, providing a genuine coefficient witness. This fixed-operator rank is distinct from the preceding fixed-source evaluation bound; the rank after the other interior images and source repairs remains unproved.
 
-The [symplectic-power seed](../work/symplectic-power-seed.md) proves that a fixed maximal-rank quadratic has injective action $\beta^a:H_c^{q+1-a}\to H_c^{q+1+a}$ for generic $c$ in dimension $2q+3$, for every $a\ge2$ with $q\ge4a+1$. The proof controls every target boundary through a stronger primitive preimage theorem and a uniform coefficient-incidence bound. Together with the accepted first-power seed, [the hyperbolic extension](../work/hyperbolic-exterior-extension.md) propagates simultaneous centered powers to
+The [stronger symplectic-power seed](../work/symplectic-power-range.md) proves that a fixed maximal-rank quadratic has injective action $\beta^a:H_c^{q+1-a}\to H_c^{q+1+a}$ for generic $c$ in dimension $2q+3$, for every $a\ge2$ with $q\ge3a+1$. The [exact evaluation theorem](../work/primitive-highest-evaluation-rank.md) retains every primitive branch and proves that the minimum coefficient-evaluation rank is $\binom{2n-a-1}{n-2}-\binom{2n-a-1}{n-2a-2}$, $n=q+1$. A full-source incidence comparison gives the stronger range while retaining every target boundary. Together with the accepted first-power seed, [the hyperbolic extension](../work/hyperbolic-exterior-extension.md) propagates simultaneous centered powers to
 
 $$
 \dim W=2p+1,\qquad p\ge q+1,\qquad a\ge1,
-\qquad p+a\le q+1+\left\lfloor\frac{q-1}{4}\right\rfloor.
+\qquad p+a\le q+1+\left\lfloor\frac{q-1}{3}\right\rfloor.
 $$
 
-The degeneration retains both mixed transfer corrections. Its first-power rank is at least $\dim T^{p-1}+2\operatorname{rank}(\overline\beta:T^{p-2}\to T^p)+\operatorname{rank}(\overline\beta^2:T^{p-3}\to T^{p+1})$. A joint leading minor then adds the resulting $(q-1)$-fold corner rank to the rank of the actual deeper-source map modulo the top target; arbitrary overlapping ranks are not added. These are new multiplication theorems within an already known concentration range. Higher seed powers, the transfer-band edge, and full interior injection remain open.
+The degeneration retains both mixed transfer corrections. Its first-power rank is at least $\dim T^{p-1}+2\operatorname{rank}(\overline\beta:T^{p-2}\to T^p)+\operatorname{rank}(\overline\beta^2:T^{p-3}\to T^{p+1})$. A joint leading minor then adds the resulting $(q-1)$-fold corner rank to the rank of the actual deeper-source map modulo the top target; arbitrary overlapping ranks are not added. These are new multiplication theorems within an already known concentration range. Higher seed powers and full interior injection remain open.
+
+The [target-boundary extension](../work/target-boundary-extension.md) also proves that source freeness is unnecessary: the full transfer and its outgoing cycle equation can be retained as long as the target has no incoming boundary. The three-neighbor power criterion therefore extends through $a=h-1$, with $q=2h+1$. The [endpoint seeds](../work/endpoint-power-response.md) give, for every odd $q\ge5$, injective $\beta^{(q-3)/2}:H_c^3\to H_c^q$ in dimension $q+4$, and $H_c^4\to H_c^{q+1}$ in dimension $q+6$. The genuine incoming-target obstruction begins at $a=h$. Its full boundary image and corrected secondary response remain explicit; a bare primitive product does not represent that response.
+
+The [stronger endpoint range](../work/endpoint-power-range.md) keeps the exact primitive boundary quotient and proves the endpoint seed in dimension $q+2b$ whenever $q\ge b^2$. With $B=\lfloor\sqrt q\rfloor$, simultaneous pair extension then gives generic centered-power injection for $1\le a\le h$, $a+b\le h+B$, on body dimension $q+2b$. In particular all powers through $h$ are available for $b\le B$. This is another genuine full-coefficient action range inside already known concentration dimensions; it does not remove the incoming boundary at the unrestricted endpoint.
 
 ## An arbitrary common odd factor is insufficient
 
@@ -194,7 +198,28 @@ $$
 
 Here $\kappa_{s,c}>0$ is defined from the actual finite body maps. Thus at fixed body every kernel spin stays a linear distance from both zero and $2h$ as $h$ grows. The constants need not remain bounded when the body labels grow with $h$. For each fixed nonprimitive label-two depth, the lower bound eventually places every constituent in the already-proved definite self-normal range and excludes spin three. This retains all inter-spin couplings and does not prove whole-channel injection.
 
-The [complete classical body spectrum](../work/body-classical-balanced-spectrum.md) gives a precise possible extension. For every label, the actual quadratic $q_u=(u-2)ab-a^2-b^2$ is invertible on every unbalanced CI summand for every $u$; all its roots come from balanced paths of lengths $c,c+1,\ldots,s+c$. A correction containing one Lie-algebra complement factor has zero compression on every repeated root space. The note proves the corresponding bounded-Casimir Schur implication while retaining all unbalanced branches. Its actual positive-label recoupling expansion remains unproved; the scalar calculation is not transferred by character alone.
+The [explicit uniform window](../work/body-uniform-spin-window.md) replaces the body-dependent constants by polynomial bounds in $m=s+c$. Working directly with the graded quadratic map gives same-auxiliary lower singular value $h(h+1)/8$ when $h+1\ge108m^2(m+1)^2$, and lower spin slope $1/[18m(m+1)]$. In the stated stronger polynomial range it gives $[1296m^2(m+1)^2]^{-1}\le T(T+1)/h(h+1)\le4-[1296m^2(m+1)^2]^{-1}$ and puts every self-normal above its sign threshold.
+
+The [complete classical body spectrum](../work/body-classical-balanced-spectrum.md) has roots only on balanced CI paths of lengths $c,c+1,\ldots,s+c$; every unbalanced summand is invertible for every parameter. The [actual universal vector recoupling](../work/body-vector-subprincipal.md) now supplies the positive-label bridge on the complete graded quotient, including all reduced multiplicity matrices and symmetric auxiliary intermediate states. Its first correction contains the additional term $\tau\{Z,C\}/2$, where $C=\mathbf L\cdot x$ includes generator spin. Every term has exactly one Lie-algebra complement factor, so its compression to any repeated balanced root space vanishes. The full Schur argument then gives bounded-Casimir localization and eventual spin separation at every fixed body label.
+
+The [primitive Frobenius theorem](../work/body-primitive-frobenius-sign.md) identifies the actual middle Hermitian matrix as $4^m$ times a compact row involution and proves primitive sign $(-1)^c$ in every real coefficient direction. Its [quantitative coherent consequence](../work/higher-label-eventual-sign.md) proves
+
+$$
+h+1\ge18m(m+1)\quad\Longrightarrow\quad
+(-1)^c\Gamma_a>0,\qquad(-1)^c\gamma_a>0
+$$
+
+simultaneously on every actual next-kernel constituent. This uses the full kernel equation and a positive compression-defect bound, not same-auxiliary invertibility alone. Combining these signs, the actual crossed-source restriction, the high-spin window and the gap, [the all-body eventual theorem](../work/body-eventual-localization.md) proves generic full-channel injection for every fixed positive $(s,c)$ once $h$ is sufficiently large. Together with the scalar theorem this covers every fixed body label, retaining its complete physical factor. It does not by itself supply a threshold covering all labels comparable to $h$.
+
+The [polynomial threshold theorem](../work/body-polynomial-threshold.md) makes this uniform in the body labels:
+
+$$
+\boxed{h\ge2^{48}(s+c+1)^{17}
+\quad\Longrightarrow\quad
+\text{generic full-channel injection on }M_{s,2c}.}
+$$
+
+Its [explicit recoupling bound](../work/body-recoupling-bound.md) has no multiplicity-dimension loss. Compact branch normalization has inverse norm at most one, the balanced path similarity has condition at most $\sqrt{s+c}$, and every unbalanced inverse has a quadratic bound. These estimates give $|T(T+1)-\lambda h(h+1)|\le2^{40}(s+c+1)^{15}$ in the stated earlier range and then the actual integer-spin gap at the displayed threshold. The constant and exponent are sufficient bounds, not optimized estimates.
 
 ## Improved eta threshold and the full kernel budget
 
@@ -341,7 +366,18 @@ $$
 \qquad(q\ge9\text{ odd}).}
 $$
 
-Combining this with the new [depth-zero physical assembly](../work/depth-zero-body-pruning.md), the exact remaining weighted index set is $a,c\ge0$, $a+2c\le h$, $a+c\le h-3$. The canonical Pfaffian term remains. The additional removed boundary is $s=0$, or $a+2c=h+1$; it is distinct from the primitive symplectic family $a=0$. Thus arbitrarily high depth-zero labels are closed, while positive-depth and exponentially weighted interior types remain. The ideal-cube exponent itself has not increased.
+The new [growing-layer physical assembly](../work/raw-growing-ideal-layer.md) strengthens this containment to
+
+$$
+\boxed{
+X_\Omega\subseteq
+\Lambda^2U\otimes\mathfrak I^{\,k(h)}
+\Lambda^{q-1-2k(h)}Z,\qquad
+k(h)=\max\left\{3,\left\lfloor(h/2^{48})^{1/17}\right\rfloor-1\right\}.
+}
+$$
+
+Here $q=2h+1\ge9$, and $k(h)\to\infty$. The total body label is $s+c=d+1$, so the polynomial theorem closes every full source layer $d<k(h)$ on one common actual-net open. The literal exterior ideal filtration retains all Cartan relations and all physical multiplicities. Combining it with [depth-zero boundary removal](../work/depth-zero-body-pruning.md), the exact remaining weighted set is now $a,c\ge0$, $a+2c\le h$, $a+c\le h-k(h)$. The canonical Pfaffian term and invariant scalar channel remain. The boundary $s=0$ is still distinct from the primitive symplectic family $a=0$, and the remaining weighted nullities are not bounded by this growing ideal floor alone.
 
 The [reducible propagation criterion](../work/reducible-channel-propagation.md) gives an exact three-block alternative, but explicit polynomial kernels require the auxiliary seed spin $j>\max\{s,c\}$; a uniform seed-injection theorem remains unproved.
 
@@ -409,6 +445,8 @@ The [next terminal repair](../work/next-terminal-repair.md) retains every source
 The [next-tail residual theorem](../work/next-terminal-tail-residual.md) identifies an actual $cs$-dimensional repaired kernel at a star supported on the final $c+1$ edges, for $c\ge2$. It is the complete kernel whose repair lies in $\operatorname{Ann}(z^2)$, and one further active edge removes every kernel in that repair class. The next-edge normal is also injective with this repair restriction, even after the entire old two-layer source is retained. The unrestricted repair remains essential: [the exact preimage theorem](../work/null-power-linear-preimage.md) identifies its first defect with the actual node quotient $B_{m+1}/fB_m$, of dimension $s+1$, and gives the defect at every null power. The [homogeneous leakage construction](../work/second-leakage-tail-obstruction.md) produces actual deeper repairs with terminal support, so support and annihilator conditions alone cannot remove that defect. The [first null-square relation](../work/null-square-first-relation.md) retains all lower-layer corrections for the remaining inhomogeneous test.
 
 The [second-relation cyclic theorem](../work/second-relation-cyclic-rank.md) proves generic injection of the actual binary multiplication $(\mathcal C_{2c,s})_{c+2}\to(\mathcal C_{2c,s})_{2c+2}$ in its explicit dimension-allowed range, with three specified cyclic-witness exceptions left open generically. Fourier decomposition of a roots-of-unity product turns the complete Cartan equations into falling-factorial Vandermonde blocks. This also kills the entire shifted leakage row, including both endpoints and all intermediate lifts. It remains a row theorem: the full skew-matrix recovery and the special inhomogeneous source of the next normal are not settled by it.
+
+The new [inhomogeneous head gluing](../work/next-terminal-head-gluing.md) and [primitive node injection](../work/primitive-null-lift-injection.md) now remove the square-null repair restriction for the normal on the explicit $cs$ residual, under that actual shifted-product hypothesis. The complete old source equations force the head rows to vanish and reduce the new row to a correction-independent primitive test. Its body map $Q'\to M_m/fM_{m-1}$, $Q\mapsto[y^{c+1}Q]$, is uniformly injective by an exact triangular CI path sum. Thus the normal has rank $cs$ in the full old-image cokernel, giving generic rank at least $cs$ for the actual next-layer quotient. Other unrestricted old kernel vectors and the rest of the new source remain unclassified; full length-one injection is not claimed.
 
 The [projection-lattice theorem](../work/chain-projection-jet.md) determines the exact local Smith orders $\min(j,h)$, $0\le j\le c+1$, and the complete terminal kernel bundle. It reduces the remaining first-coordinate image to one finite connecting map with target dimension $\max(h-c-1,0)$. The embedded image lattice stabilizes after $h\ge c+1$, while the extension still retains the later nodes. Neither the connecting rank nor the full mixed rank is inferred from those dimensions.
 

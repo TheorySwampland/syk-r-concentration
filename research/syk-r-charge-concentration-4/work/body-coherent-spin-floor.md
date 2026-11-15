@@ -4,6 +4,8 @@ Date: 2026-11-15. Status: the complete same-auxiliary estimate and matched-kerne
 
 The [entry](../ENTRY.md) was reread in full. The accepted inputs are the complete body module, its invariant-quadratic isomorphism, and its nonnull linear-form-square Lefschetz isomorphism. The latter is retained in [the actual body transfer](repaired-star-transfer.md). The argument uses the complete source and target and does not enumerate physical parameters or compute numerical ranks.
 
+The subsequent [uniform spin-window theorem](body-uniform-spin-window.md) removes the invariant-quadratic inverse from this estimate and gives explicit polynomial constants in $s+c$. The present argument remains a valid fixed-body proof and the source of the coherent product estimate used by that refinement.
+
 ## Actual finite body and its invertible symbol
 
 Fix $M=M_{s,2c}$ with $s,c\ge0$, $s+c\ge1$, and put

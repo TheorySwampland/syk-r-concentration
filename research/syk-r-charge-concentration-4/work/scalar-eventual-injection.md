@@ -1,6 +1,6 @@
 # Generic scalar injection at every fixed depth and sufficiently large auxiliary spin
 
-Date: 2026-11-15. Status: the actual Casimir localization, eventual kernel-spin gap, and fixed-depth generic injection theorem below have complete uniform derivations. The threshold may depend on scalar depth. The theorem does not cover all growing depths simultaneously and does not settle RC.
+Date: 2026-11-15. Status: the actual Casimir localization, eventual kernel-spin gap, and fixed-depth generic injection theorem below have complete uniform derivations, pending independent review. The later [all-body polynomial threshold](body-polynomial-threshold.md) gives the explicit sufficient scalar range $h\ge2^{48}(s+1)^{17}$ and its positive-label extension. The complementary growing-depth region and full RC remain unresolved.
 
 The [entry](../ENTRY.md) was reread in full. The new finite-spin ingredient is the [actual subprincipal operator](scalar-subprincipal-operator.md), obtained by exact recoupling before taking an asymptotic expansion. The [magnetic compression](scalar-magnetic-compression.md) retains the complete scalar source and every representation boundary. The [coherent spin window](body-coherent-spin-floor.md) excludes endpoint branches at fixed body, and the [scalar self-normal theorem](scalar-normal-positive-range.md) retains the actual source-image restriction. No physical parameter enumeration or numerical rank certificate is used.
 

@@ -1,6 +1,6 @@
 # The pruned full-compound budget
 
-Updated 2026-11-15. Status: the exact pruned sum removes every physical depth-zero channel by the [all-label injection theorem](depth-zero-all-label-injection.md) and its [physical assembly](depth-zero-body-pruning.md). The [eventual scalar theorem](scalar-eventual-injection.md) additionally removes each fixed scalar depth above its own auxiliary-spin threshold, as specified below. The dimension comparisons and sufficient budget packages retain every remaining multiplicity. Independent review is pending. No required generic nullity bound, second-compound theorem, or RC conclusion is claimed.
+Updated 2026-11-15. Status: the exact pruned sum now uses the unbounded ideal floor from [the quantitative all-body assembly](raw-growing-ideal-layer.md), in addition to the complete depth-zero boundary removal. Channel-specific scalar thresholds may further prune the same sum. Every surviving physical multiplicity is retained. Independent review is pending. No sufficient generic nullity bound, second-compound theorem, or RC conclusion is claimed.
 
 The [entry](../ENTRY.md) was reread in full. This note uses the accepted [weighted compound identity](compound-dimension.md), the complete [ideal-cube containment](raw-third-ideal-layer.md), the [rank-four floor](rank-three-deformation-closure.md), and the [improved eta shadow](eta-rank-four-shadow.md). No finite physical parameter matrix is formed or numerically ranked. The inequalities below compare symbolic dimension formulas and retain every symplectic multiplicity.
 
@@ -43,10 +43,17 @@ The complete $d=0,1$ source layer consists of five channels:
 | $1$ | $M_{1,2}$ | $(2^{h-2},1^2)$ |
 | $1$ | $M_{0,4}$ | $(2^{h-3},1^4)$ |
 
-All five whole-channel injections hold on one nonempty actual-net open by the [ideal-square theorem](raw-second-ideal-layer.md). The complete [relative-degree-two assembly](raw-third-ideal-layer.md) also removes $M_{3,0},M_{2,2},M_{1,4},M_{0,6}$ whenever physically present. The last channel is absent at $h=4$; every present row is closed for all $h\ge4$. The new all-label theorem additionally removes the entire $s=0$ boundary $a+2c=h+1$, including arbitrarily large relative degrees. Intersecting these nonempty opens is legitimate in the common irreducible actual-net space. Define
+All five whole-channel injections hold on one nonempty actual-net open by the [ideal-square theorem](raw-second-ideal-layer.md). The complete [relative-degree-two assembly](raw-third-ideal-layer.md) also removes $M_{3,0},M_{2,2},M_{1,4},M_{0,6}$ whenever physically present. The last channel is absent at $h=4$; every present row is closed for all $h\ge4$. The depth-zero theorem additionally removes the entire $s=0$ boundary $a+2c=h+1$, including arbitrarily large relative degrees.
+
+The [polynomial body threshold](body-polynomial-threshold.md) now removes every complete layer $d$ satisfying $h\ge2^{48}(d+2)^{17}$, uniformly over all its body labels. Its [physical assembly](raw-growing-ideal-layer.md) restores every factor $W_{a,c}$ and intersects the finitely many nonempty full-net opens. Define
 
 $$
-\mathscr I_h=\{(a,c):a,c\ge0,\ a+2c\le h,\ a+c\le h-3\}.
+\begin{gathered}
+k(h)=\max\left\{3,\
+\left\lfloor(h/2^{48})^{1/17}\right\rfloor-1\right\},\\
+\mathscr I_h=\{(a,c):a,c\ge0,\ a+2c\le h,\
+a+c\le h-k(h)\}.
+\end{gathered}
 $$
 
 Consequently the complete raw kernel satisfies exactly
@@ -80,15 +87,16 @@ $$
 
 The removed physical factor is the entire $V_{\operatorname{Sp}_{2h+2}}(2^{h+1-s})$, not only a selected scalar multiplicity vector. The threshold is not uniform in $s$; this does not remove all scalar pairs at a fixed $h$ or turn the remaining weighted sum into a bounded finite list. The invariant pair $(0,0)$ remains untouched.
 
-All surviving critical body components are generated in relative degree at least three. In the full exterior body this is precisely
+All surviving critical body components have relative degree at least $k(h)$, and $k(h)$ tends to infinity. In the full exterior body this gives
 
 $$
 X_\Omega\subseteq
-\Lambda^2U\otimes (x,y,z)^3\Lambda^{q-7}Z,
+\Lambda^2U\otimes (x,y,z)^{k(h)}
+\Lambda^{q-1-2k(h)}Z,
 \tag{4}
 $$
 
-with the ideal-cube expression interpreted as actual multiplication by the invariant body quadratics. This is a containment of the complete kernel, not only a coefficient-rank restriction.
+with the ideal-power expression interpreted as actual multiplication by the invariant body quadratics. The complete module is generated in relative degree zero, so the filtration includes an entire critical component exactly when its relative degree is at least $k(h)$. This is a containment of the complete kernel, not only a coefficient-rank restriction. The canonical incoming term remains in the invariant type at relative degree $h$.
 
 The source multiplicity dimension of any remaining channel follows from the full body presentation:
 
@@ -115,7 +123,7 @@ The relative-degree-two layer is therefore
 
 Only rows with nonnegative displayed exponent occur. A small source multiplicity is not a small physical channel: its entire symplectic factor in (3) remains.
 
-All four rows are fully closed by their actual whole-channel theorems. Formula (3) removes every physically present row. The next relative-degree-three modules have source multiplicity dimensions $10,30,39,37,24$, respectively, for $M_{4,0},M_{3,2},M_{2,4},M_{1,6},M_{0,8}$. The final row is removed by the all-label depth-zero theorem, and the first row is additionally removed for $h\ge h_0(4)$ by (3a). The other three weighted kernels, and the bounded initial range of $M_{4,0}$ not covered by that threshold, remain.
+All four rows are fully closed by their actual whole-channel theorems. Formula (3) removes every physically present row. The next relative-degree-three modules have source multiplicity dimensions $10,30,39,37,24$, respectively, for $M_{4,0},M_{3,2},M_{2,4},M_{1,6},M_{0,8}$. The final row is removed throughout its physical range by the depth-zero theorem. The quantitative theorem now removes the entire layer whenever $h\ge2^{48}5^{17}$; the scalar-specific threshold may improve its first row. The complementary range remains unless a separate proved channel theorem applies.
 
 ## The improved scalar budget and the invariant channel
 

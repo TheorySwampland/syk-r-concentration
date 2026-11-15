@@ -1,6 +1,6 @@
 # A uniform symplectic-power seed
 
-Date: 2026-11-15. Status: the primitive preimage theorem, uniform coefficient-rank estimate, and cohomological injection below have complete derivations, pending independent review. They give positive actual multiplier injections for an unbounded range of odd interaction degrees and powers. They do not assert a new RC concentration range.
+Date: 2026-11-15. Status: the primitive preimage theorem, uniform coefficient-rank estimate, and cohomological injection below have complete derivations, pending independent review. The subsequent [exact evaluation theorem](primitive-highest-evaluation-rank.md) and [stronger seed range](symplectic-power-range.md) improve the sufficient condition from $q\ge4a+1$ to $q\ge3a+1$. This note retains the original proof and actual target-boundary interface. No new RC concentration range is asserted.
 
 The [entry](../ENTRY.md) was reread in full. The predecessor's [central even injection](../../syk-r-charge-concentration-3/work/central-even-injection.md) supplies power one for every odd $q\ge5$. The argument below treats higher powers and retains their actual target boundaries. It uses no finite physical-parameter rank calculation.
 
@@ -261,4 +261,4 @@ $$
 
 under the concentration hypotheses stated there. In this finite range those quotient dimensions are before the inherited first possible RC failure. In particular $q\ge9$ gives the next actual quadratic injection in dimension $2q+5$.
 
-The seed does not establish the omitted larger powers. The extension's own central band stops before power $h-1$, with $q=2h+1$; that structural edge remains distinct from the current sufficient bound $a\le m$. No claim of all-dimensional strong Lefschetz, full alternating-corner injection, or RC follows from (11) alone.
+The later seed-range theorem supplies the larger common value $m_3=\lfloor(q-1)/3\rfloor$, and the target-boundary extension propagates through $a=h-1$ while retaining the actual source equation. The true incoming-target obstruction is now $a=h$, with $q=2h+1$. Powers beyond the stronger seed range and that endpoint remain separate obligations. No claim of all-dimensional strong Lefschetz, full alternating-corner injection, or RC follows from these action results alone.
