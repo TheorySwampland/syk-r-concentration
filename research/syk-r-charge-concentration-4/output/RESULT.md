@@ -1,8 +1,54 @@
 # Research result
 
-Updated 2026-11-01. **The exact generic all-$q$, all-$N$ RC proposition remains unresolved.** For every odd $q\ge9$, the entire generic raw second-compound kernel now lies in the cube of the three-generator body ideal. Every nonzero raw source has coefficient rank at least four, and every source of rank at most four has zero scalar projection. These conclusions retain all symplectic multiplicities. The all-label crossed polynomial now has an exact Casimir-compression model, and the actual axial and first-failure routes have further uniform constraints. The derivations await independent review; no new complete RC parameter range is claimed.
+Updated 2026-11-15. **The exact generic all-$q$, all-$N$ RC proposition remains unresolved.** Owner resumed exploration after the previous quota pause. For every odd $q\ge9$, the entire generic raw second-compound kernel lies in the cube of the three-generator body ideal. Every nonzero raw source has coefficient rank at least four, and every source of rank at most four has zero scalar projection. These conclusions retain all symplectic multiplicities. The resumed work adds an exact volume reduction for every odd interaction degree. The derivations await independent review; no new complete RC parameter range is claimed.
 
 The [entry](../ENTRY.md), [specified proposition](../input/39-syk-r-charge-concentration.md), and [input authority](../input/README.md) retain their original scope. The preceding unit and pinned cache result are used as starting points, without a new review campaign. The [continuation record](../work/continuation.md) tracks the active direction.
+
+## All-degree volume reduction and propagation criterion
+
+The [exact volume reduction](../work/odd-volume-reduction.md) applies for every odd $q\ge3$ and $N\ge q$ on a dense chart of the full coefficient space. Choose $V=L\oplus W$, $\dim L=q$, and a nonzero volume coefficient $f$. On the complete internal module $\mathcal M^p=\bigoplus_{r=1}^{q-1}\Lambda^rL\otimes\Lambda^{p-r}W$, it gives
+
+$$
+D=D_0-f^{-1}vw,\qquad
+H_C^p\simeq\ker D^p/\operatorname{im}D^{p-q},\qquad
+\operatorname{rank}d_C^p=\binom{N-q}{p}+\operatorname{rank}D^p.
+$$
+
+The proof is an explicit graded chain isomorphism splitting off $\Lambda W\xrightarrow{f}\nu\Lambda W$. It retains all incoming boundaries and proves equality of the corresponding determinantal ideals after localizing at $f$. Thus all rank beyond the sharp original-support matching bound is isolated in this actual linear-plus-quadratic differential. Its row, column, and internal map remain correlated by exterior multiplication.
+
+At a possible first failure $N=2p+q+1$, the [all-degree interior relation](../work/odd-volume-interior-relation.md) instead contracts the full generic body coefficient on $\dim W=2p+1$. Writing $q=2h+1$, its complete bottom differential is
+
+$$
+\begin{pmatrix}B&M\\fI+K&R\end{pmatrix}:
+H_c^p\oplus\bigoplus_{r=1}^h\Lambda^rL\otimes H_c^{p-r}
+\longrightarrow
+\bigoplus_{t=h}^{q-1}\Lambda^tL\otimes H_c^{p+q-t}\oplus H_c^p.
+$$
+
+The interior map $M$ retains every primitive correction of $L$-degree at most $q-2$ and is independent of the two highest coefficient components. Its injection at one actual predecessor witness excludes that first failure by the leading coefficient of a minor in $f$. For $q=3$ this is exactly the earlier curl criterion; for all higher odd $q$, it uses the scalar top-volume coefficient without assuming injection of a degree-$(q-3)$ body action. When $M$ has a kernel, the exact remaining map is $M-B(fI+K)^{-1}R$, including every moving-source repair. Its uniform injection is unproved.
+
+The highest coefficient visible to $M$ enters only one corner, as a $q\times q$ alternating matrix of actual quadratic body actions. Its canonical Pfaffian source would begin below the predecessor support and is absent; noncanonical source classes and the other blocks are retained.
+
+The [second volume transfer](../work/odd-volume-cohomology-transfer.md) further contracts the exact diagonal complexes. At a first failure it identifies $H_{D_0}^p=\ker M$ and $H_{D_0}^{p+q}=\operatorname{coker}M$, and reduces the full bottom group to
+
+$$
+\boxed{H_C^p\simeq
+\ker\left[\bar B(fI-S_0)^{-1}R_0:
+\ker M\longrightarrow\operatorname{coker}M\right],
+\qquad S_0=Rh_MB-K.}
+$$
+
+Here $R_0=R|_{\ker M}$, $\bar B$ is the actual map to $\operatorname{coker}M$, and $h_M$ inverts the full-rank complement of $M$. The complete correction factors through the actual body group $H_c^p$. The kernel of $R_0$ consists of permanent classes when the lower coefficients are fixed and only $f$ varies. Generic scalar-volume repair requires $R_0$ injective and $\dim\ker M\le\operatorname{rank}\bar B$, but these separate conditions do not establish the required transversality of the correlated resolvent orbit. This is the precise remaining all-dimension rank target supplied by the resumed batch.
+
+## An arbitrary common odd factor is insufficient
+
+The [odd-factor identity](../work/odd-factor-cohomology.md) applies to arbitrary $C=BD$ on the same full space, where $D$ has odd degree $d<q$ and $B$ has even degree $q-d$. With $Q=(D)/(BD)$, it proves
+
+$$
+\boxed{h_C^p=h_D^p+\dim Q^p+\dim Q^{N-p}.}
+$$
+
+The exact module sequences retain all incoming boundaries and imply $h_C^{d+k}\ge\binom{N-d}{k}$ for $0\le k<q-d$. Every such coefficient therefore fails the displayed nonzero-index RC profile when $N>q+2d$, including the odd-dimensional tied-residue case. In particular, multiplying any full-support cubic by an even form to obtain degree $q\ge5$ fails for every $N>q+6$. This excludes a broad degree-raising construction; it is not a counterexample in the full generic coefficient space.
 
 ## Complete rank-three exclusion
 
@@ -165,6 +211,16 @@ The [uniform root-gap theorem](../work/depth-zero-root-gap.md) identifies these 
 
 The [invariant formal normal](../work/depth-zero-formal-normal.md), [fixed-order axial projector](../work/depth-zero-axial-projector.md), and [complete lift recursion](../work/depth-zero-lift-recursion.md) now express that actual scalar in finite highest coordinates, with the unique critical lift and full cokernel retained. The [one-site Gram identity](../work/depth-zero-one-site-gram.md) supplies one positive scalar factor, while the internal vector and the actual critical-lift repair remain. The [CG normal reduction](../work/depth-zero-cg-normal.md) retains those same terms in total-spin coordinates. These give an exact all-label evaluation mechanism; no nonzero actual self-normal is inferred from the positive factor alone. The [all-label handoff](../work/depth-zero-all-label-handoff.md) records the complete frozen proof chain and precise remaining scalar.
 
+The resumed [one-site vector calculation](../work/depth-zero-one-site-vector.md) now evaluates the vector factor exactly. With $H=h(h+1)$ and $F_c(H)=\prod_{r=0}^c[H-r(r+1)]$,
+
+$$
+QJ_{{\rm a},i}Y=\gamma_c(h)J_i,\qquad
+\gamma_c(h)=(c!)^2\frac{(c+1)F_c(H)}H,\qquad
+\frac12<\frac{\gamma_c(h)}{(c!)^2F_c'(H)}<1.
+$$
+
+Its signed trace includes the negative adjacent-spin terms and telescopes exactly. The [complete normal split](../work/depth-zero-normal-split.md) then gives, in its fixed full-cokernel normalization, $LVWX=t\gamma_c(h)+2(c+1)\delta$, where $t=T(T+1)$ and $\delta=Q_AU_ADX$ is the actual weighted critical-lift response. The unweighted response $Q_ADX$ is also evaluated as a derivative of the explicit shifted compression determinant. The remaining nonvanishing condition is exactly $\delta\ne-(c!)^2tF_c(H)/(2H)$. Neither the positive one-site scalar nor the unweighted determinant derivative establishes that exclusion.
+
 The [universal label-two operator](../work/primitive-kernel-equation.md) identifies the entire target quotient of every $M_{s,2}$ with $S_s\otimes\mathbb C^3$ through $\mathcal L=\Delta-2\nabla\operatorname{div}$. Consequently its complete actual raw equation is $\mathcal L(\Omega X\Omega^{\mathsf T})=0$ for skew auxiliary matrix-valued vector polynomials $X$. The same note retains an exact primitive crossed equation, unique Cartan correction, and inverse-free antisymmetry condition; their coupled rank remains unresolved.
 
 The [uniform label-two next kernel](../work/uniform-label-two-next.md) extends the whole primitive embedding to every $h\ge\max\{2,s+1\}$:
@@ -244,6 +300,10 @@ The [chain interpolation theorem](../work/diagonal-cross-interpolation.md) ident
 The [ordered chain recurrence](../work/repaired-chain-recurrence.md) determines every first-factor kernel from its last coordinate, retaining each propagated primitive compatibility. Its dimension lower bound also proves that these first-factor observations alone cannot be injective throughout the desired range. The top-star and full compound equations remain essential.
 
 The [jet reconstruction theorem](../work/star-jet-reconstruction.md) gives actual local value-and-derivative reconstruction, the exact multi-node gluing condition, and a degree-at-most-$2(s+c)$ polynomial with a valid Hermite criterion. It retains the nonzero redundancy in its two-input parameterization. The full Schur rows have not been identified with those common-input jets, so that criterion is not yet a compound-injection theorem.
+
+The resumed [primitive factorization](../work/star-diagonal-primitive-factor.md) gives both diagonal blocks of the exact star Schur through explicit middle primitive spaces of dimension $h^2(s+1)$, with ordered forward and backward recursions. On its literal first-factor source, the mixed block is now an exact quotient map with a unique $\Lambda^2Y$ repair, displayed in equation (22) of that note. Full injection requires this mixed block to have rank at least $h\max\{b-h(s+1),0\}$, where $b$ is the complete critical body dimension. Its required rank is unproved.
+
+The same note proves that two distinct node values already determine a common middle input, but the literal mixed source is too large to admit that parameterization whenever $(h-1)b>(h^2+1)(s+1)$. This holds for every physical depth-zero boundary $s=0$, $c\ge2$, $h=2c-1$. Thus a valid interpolation bridge must first impose genuine mixed equations to reduce the source; direct gluing of every source slot to one common input is excluded in this range.
 
 The [exact apolar inverse](../work/diagonal-cross-inverse.md) retains the correlated residue units and proves the scalar central $y^2$ map is an isomorphism. Nevertheless the [positive-parameter obstruction](../work/diagonal-cross-positive.md) constructs, for every $h\ge5$, distinct positive nodes and positive star coefficients for which the longest $y$-power vanishes. Thus even this explicit positive family does not have a universal scalar strong-Lefschetz shortcut to the actual compound rank.
 
@@ -401,4 +461,4 @@ The first uniform missing group remains $H_C^{q+1}$ at $N=3q+3$. Every nonzero g
 
 The required upper bound on the actual coefficient-span image in eta incidence is still missing. The full eta action does not preserve the body projections used above. Incoming images, eta boundaries, spectator contributions, primitive repairs, higher compounds, and the later corrected differential all remain necessary. Even a complete first-wall result would leave all-dimension propagation.
 
-No finite $(q,N)$ enumeration or numerical exterior rank certificate was used. The symbolic block identities include their structural representation boundaries. After the earlier resumption, Owner renewed the quota-stop instruction. The [second quota checkpoint](../work/pause-checkpoint-20261101-2.md) records the final batch after one percent remaining was observed. The exact RC objective remains unresolved; research is stopping for that requested pause.
+No finite $(q,N)$ enumeration or numerical exterior rank certificate was used. The symbolic block identities include their structural representation boundaries. The [second quota checkpoint](../work/pause-checkpoint-20261101-2.md) records the earlier requested pause. Owner resumed the objective on 2026-11-15; the [continuation](../work/continuation.md) records the active work. The exact RC objective remains unresolved.

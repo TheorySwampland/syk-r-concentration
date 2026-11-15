@@ -2,6 +2,22 @@
 
 Started 2026-11-01. The exact generic RC proposition for every odd $q\ge3$ and every $N\ge q$ remains the objective. The [entry](../ENTRY.md) was read in full before work began. No finite parameter enumeration or numerical rank certificate is planned.
 
+## Current resumption
+
+Owner resumed the goal on 2026-11-15. The entry was reread in full, followed by the current result and the last pause checkpoint. The quota-stop sections below describe the earlier session; they do not authorize a new pause. The exact RC objective remains active and unresolved.
+
+The [all-odd-degree volume reduction](odd-volume-reduction.md) now gives an explicit graded chain isomorphism on the full nonzero-volume coefficient chart. It splits off $E\xrightarrow{f}\nu E$ and retains $D=D_0-f^{-1}vw$ on the complete internal exterior-degree module, with every incoming boundary. The exact rank identity is $r_p(C)=\binom{N-q}{p}+\operatorname{rank}D^p$. Thus all rank beyond the sharp original-support matching bound is isolated in this actual correlated differential. Its uniform concentration rank remains unproved.
+
+The [interior relation criterion](odd-volume-interior-relation.md) and [second volume transfer](odd-volume-cohomology-transfer.md) identify one full all-$q$ first-failure problem: $H_C^p=\ker[\bar B(fI-S_0)^{-1}R_0]$ on $\ker M$, with $S_0=Rh_MB-K$ and target $\operatorname{coker}M$. The correction factors through actual $H_c^p$. Injection of $M$ is sufficient; if its kernel is nonzero, injectivity of $R_0$ and the remaining correlated resolvent transversality are required. Separate rank bounds or fixed-source detector observations do not prove that transversality. The independent $C_{q-2}$ corner consists of alternating quadratic actions on the actual predecessor and gives a concrete coefficient direction to investigate.
+
+The [odd-factor identity](odd-factor-cohomology.md) excludes all coefficients $BD$ with a common odd factor of degree $d<q$ when $N>q+2d$, even when that factor has full growing support. Direct multiplication of a cubic by a Lefschetz power cannot propagate RC to all higher odd degrees.
+
+The [one-site vector theorem](depth-zero-one-site-vector.md) evaluates the internal-vector contraction, and the [complete normal split](depth-zero-normal-split.md) evaluates the scalar critical-lift projection. One body-vector-weighted critical response remains. Its actual mixed spectral weights would imply a repair criterion if nonnegative, but their signs and the unweighted derivative sign are not established.
+
+The [primitive star factorization](star-diagonal-primitive-factor.md) gives both complete diagonal factors and the exact mixed quotient on the literal source, with its unique exterior-square repair. Every depth-zero physical boundary has too many literal source dimensions for a direct one-middle-input interpolation model. The next chain target is its actual mixed map (22), after retaining that repair.
+
+This natural batch is integrated into the result. All exploratory branches and their children completed their records without finite-instance rank computations; no previously closed body channel was reopened. The full objective remains active.
+
 ## Starting point
 
 The [problem](../input/39-syk-r-charge-concentration.md) and [input authority](../input/README.md) govern the task. The preceding unit's [result](../../syk-r-charge-concentration-3/output/RESULT.md) and the cache result at commit `e2eebb6`, attempt `20261029-pfaffian-borel-closure`, are accepted starting points. The other units and cache are read-only.

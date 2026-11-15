@@ -1,8 +1,17 @@
-# Research pause handoff
+# Research continuation checkpoint
 
-Updated 2026-11-01. Owner renewed the instruction to work until weekly quota was about one percent, finish the current natural batch, pause the goal, and check every subagent. One percent remaining was observed. Research is stopped, all files in the batch are frozen, and the final tree check found no running subagent. One completed writer was explicitly interrupted after its successful final save. No live symbolic process belonging to this unit was found.
+Updated 2026-11-15. Owner resumed the exploration goal. The full entry, current result, and previous pause checkpoint were read before research continued. The exact all-odd-$q$, all-$N$ RC objective remains active and unresolved. The quota pause described in the earlier checkpoint is historical and does not authorize a new pause.
 
-**Do not resume without Owner's instruction.** On resumption, read the [entry](../ENTRY.md) in full, then the [second quota checkpoint](pause-checkpoint-20261101-2.md), [result](../output/RESULT.md), and [continuation](continuation.md). The prior complete structural batch is committed and synchronized as `68732ed`; the final batch accompanies this handoff. The exact all-odd-$q$, all-$N$ RC objective remains unresolved. All new derivations await independent review; do not start a review campaign.
+For the next continuation, read the [entry](../ENTRY.md) in full, then the [result](../output/RESULT.md) and [continuation](continuation.md). The [second quota checkpoint](pause-checkpoint-20261101-2.md) preserves the earlier stopping record. All new derivations await independent review; do not start a review campaign.
+
+## Resumed batch
+
+* The [all-degree volume reduction](odd-volume-reduction.md) gives an explicit chain isomorphism on the full nonzero-volume chart, with reduced differential $D_0-f^{-1}vw$, all incoming boundaries, and exact rank excess beyond $\binom{N-q}{p}$.
+* The [all-degree interior relation](odd-volume-interior-relation.md) isolates the scalar top-volume coefficient at a first failure. Injection of its complete interior map would supply all-$q$ propagation; its actual Schur correction and moving-source recurrence remain explicit and unresolved.
+* The [second volume transfer](odd-volume-cohomology-transfer.md) identifies the complete interior kernel and cokernel and gives $H_C^p=\ker[\bar B(fI-S_0)^{-1}R_0]$ with $S_0=Rh_MB-K$. The full repair factors through $H_c^p$; $\ker R_0$ is permanent when only the volume coefficient varies. The remaining generic resolvent transversality is unproved.
+* The [odd-factor identity](odd-factor-cohomology.md) proves $h_{BD}^p=h_D^p+\dim((D)/(BD))^p+\dim((D)/(BD))^{N-p}$. It excludes every such degree-raising family for $N>q+2\deg D$, including full-support cubic factors.
+* The [one-site vector factor](depth-zero-one-site-vector.md) is evaluated exactly. The [complete normal split](depth-zero-normal-split.md) evaluates the unweighted lift and leaves one body-vector-weighted critical response. Its actual spectral weights, rather than an unrelated positive norm, are the next concrete target.
+* The [diagonal star factorization](star-diagonal-primitive-factor.md) gives the full primitive diagonal factors and the exact mixed quotient on the literal first-factor source. Direct identification of that full source with one common middle input is dimensionally impossible on every depth-zero physical boundary. The next target is its actual mixed map (22).
 
 ## Strongest result
 
@@ -15,9 +24,11 @@ Updated 2026-11-01. Owner renewed the instruction to work until weekly quota was
 
 ## Exact next target
 
-For depth zero, the remaining scalar is $\kappa_c(h,T)$. The [all-label handoff](depth-zero-all-label-handoff.md) links the formal family, universal crossing, actual boundary lift, parity, gap, exact lift/cokernel recursion, axial projector, invariant normal, CG reduction, and one-site Gram factor. The positive Gram scalar does not remove the internal vector or actual critical-lift repair. A missing $+1$ in one formal first-factor band was found and corrected in all copies; the rank and parity arguments are unchanged.
+For all-dimension propagation, analyze the actual map in [the cohomology transfer](odd-volume-cohomology-transfer.md), either proving $\ker M=0$ or retaining the full secondary operator while proving resolvent transversality. Its independent alternating quadratic corner is explicit in [the interior relation](odd-volume-interior-relation.md). A fixed lower-coefficient permanent kernel is not a generic counterexample.
 
-For the cross-chain family, identify the full star Schur equations with a valid common-input jet system or another exact mechanism. The [jet theorem](star-jet-reconstruction.md) keeps its nonzero two-input redundancy and exact gluing condition. The [node theorem](star-parameter-gauge.md) keeps genuine parameter data and its finite-span/cocycle correlations. First-factor node observations alone necessarily have a kernel in part of the desired range. The [positive-parameter obstruction](diagonal-cross-positive.md) rules out a universal scalar strong-Lefschetz shortcut.
+For depth zero, the remaining scalar is $\kappa_c(h,T)$. The [all-label handoff](depth-zero-all-label-handoff.md) links its accepted parity, gap, actual lift, and full-cokernel chain. The new [normal split](depth-zero-normal-split.md) evaluates the one-site vector term and unweighted critical lift; one weighted response remains. Its proposed spectral bound requires signs of the actual mixed contraction weights, which are not proved. A missing $+1$ in an earlier formal first-factor band was already corrected; the rank and parity arguments are unchanged.
+
+For the cross-chain family, analyze the actual mixed quotient (22) in [the primitive factorization](star-diagonal-primitive-factor.md), including its unique exterior-square repair. Any common-input jet realization must first impose genuine mixed equations to reduce the source. The [jet theorem](star-jet-reconstruction.md), [node theorem](star-parameter-gauge.md), and [positive-parameter obstruction](diagonal-cross-positive.md) retain their exact correlations and limitations.
 
 For the bottom direction, compare the canonical first exit with every balanced and old-kernel repair. Finite-order lifts do not imply all-order persistence, and a canonical exit rank is not the full normal rank.
 
@@ -27,6 +38,6 @@ For cubic propagation, the primitive $A^*$ response after the entire curl is exp
 
 Only this unit and temporary locations are writable. Do not read `AGENTS2.md`, modify `AGENTS.md`, or touch concurrent strong-ETH changes. Use `uv run` for Python. No finite physical parameter ranks replace the uniform theorem. Do not restart closed coefficient-rank or fixed-layer targets without concrete evidence of an error.
 
-Commit only completed unit files in natural batches and preserve parallel repository changes. Check links and whitespace without repeating unchanged proof calculations. No child or computation needs to be resumed automatically: all are terminal.
+Commit only completed unit files in natural batches and preserve parallel repository changes. Check links and whitespace without repeating unchanged proof calculations. Historical quota-reading commands are not a current stopping instruction.
 
-The read-only command `uv run --no-project python /tmp/lacia-current-quota-read.py` reads the current account's rate limits and prints only percentage and window metadata. The weekly window has duration 10080 minutes. The temporary server is terminated by the script; no credential or reset action is used.
+The resumed natural batch's three branches and all their descendants completed. They report no live symbolic process or tool session. No background computation needs to be resumed automatically; the goal itself remains active.
