@@ -2,6 +2,8 @@
 
 Status: the local stochastic generator, the uniform central-eigenstate diffusion bound, and the localized stationary identity below have complete derivations, not yet independently reviewed. They give an additional constraint on exact eigenstates of the iid quartic ensemble. No bound on the largest local diagonal amplitude follows yet.
 
+The later [Gaussian cutoff theorem](ou-degeneracy-cutoff.md) proves OU noncollision and removes the degeneracy/norm cutoff boundary for bounded smooth moments using the global codimension-two result. It does not imply squared-gap integrability or remove boundaries introduced by separate typical-event restrictions or discontinuous selectors.
+
 The [entry](../ENTRY.md), current [report](../output/report.md), and [handoff](../output/handoff.md) were reread. This continuation uses the [high Hermite-rank selection rule](hyperpfaffian-dephasing.md) and the established [quartic-square operator estimate](quartic-square-channel.md), without repeating the polynomial-normalization audit.
 
 ## Setup
@@ -311,7 +313,7 @@ $$
 \tag{18}
 $$
 
-The right-hand side is the boundary contribution from removing the cutoff. It cannot be set to zero merely because the degeneracy set has probability zero. A limiting stationary moment-flow argument needs either a bound on this term or a proof of the relevant Gaussian Sobolev regularity.
+The right-hand side is the boundary contribution from removing the cutoff. It cannot be set to zero merely because the degeneracy set has probability zero. The subsequent Gaussian cutoff theorem supplies the required vanishing boundary for bounded observables smooth on the simple locus; its stronger codimension input is essential. Separate inverse-gap terms need not become integrable.
 
 The high-rank character survives every odd power: for odd $q$, $a_j^q$ has no Gaussian chaos below $p=(N-2)/4$. **If additionally** $a_j^q$ belongs to Gaussian Sobolev space, the chaos Dirichlet inequality and (16) imply the necessary susceptibility bound
 
@@ -334,4 +336,4 @@ The unconditional finite-noise inequality from [hyperpfaffian-dephasing.md](hype
 
 The full iid quartic law forces every exact central eigenprojector to have large instantaneous disorder susceptibility, with an explicit rate $N/64$ in (2). Its noise transition weight cannot sit on a small number of states: a positive fraction occupies at least order $N^2$ targets within an energy window of width order $N^{-1/2}$. These are uniform microscopic constraints, consistent with and complementary to the exact high-Hermite-rank decorrelation.
 
-The local amplitude problem remains open for two concrete reasons exposed by the exact generator. First, the correlated quartic covariance produces the coherent drift (14), so the positive pair drift is not a closed evolution for diagonal moments. Second, stationary derivative identities require control of inverse-gap boundary terms, and the retained susceptibility in (19) has no useful established upper bound. The present calculation therefore identifies an actual fast disorder-motion mechanism, but does not infer thermal amplitudes from motion alone.
+The local amplitude problem remains open because the correlated quartic covariance produces the coherent drift (14), so the positive pair drift is not a closed evolution for diagonal moments. The retained susceptibility in (19) still has no useful established upper bound. The degeneracy cutoff is now handled for bounded smooth moments, but the quantitative drift comparison and any typical-event or selector boundary remain. Fast disorder motion alone does not imply thermal amplitudes.

@@ -4,6 +4,8 @@ Status: the exact quartic-disorder generator of every convex dephased observable
 
 The [entry](../ENTRY.md) was read in full. The source route's existing finite-response and regularization results are not repeated. This continuation instead uses an exact positive representation of the energy diagonal.
 
+The subsequent [Gaussian cutoff theorem](ou-degeneracy-cutoff.md) uses the proved global codimension-two bound to remove the degeneracy and coefficient-norm boundary for these bounded smooth moments. It gives a cutoff balance without separately integrating the two positive forms; if either is integrable, both are and their expectations agree. Typical-event and discontinuous-selector boundaries remain separate, and the quantitative square comparison is still unproved.
+
 ## Setup
 
 Work in the positive-parity sector, with normalized trace $\tau=D^{-1}\operatorname{Tr}$. At a simple spectrum write
@@ -228,9 +230,9 @@ $$
 \tag{6}
 $$
 
-The boundary term is retained. Almost-sure simplicity alone does not justify sending the cutoff to one, because the two positive terms can contain nonintegrable inverse-gap factors. Equivalently, (5) can be used as the exact drift of a stopped finite-dimensional diffusion without asserting unconditioned integrability.
+Almost-sure simplicity alone would not justify sending the cutoff to one, because the two positive terms can contain nonintegrable inverse-gap factors. The later [cutoff theorem](ou-degeneracy-cutoff.md) supplies a specific sequence for which this boundary tends to zero. When neither positive form is known integrable, the result is a cutoff balance, not subtraction of two finite expectations. The same theorem removes pathwise stopping at degeneracy for the coefficient OU diffusion, without asserting unconditioned squared-gap integrability.
 
-The completed square makes the required comparison concrete. Suppressing high diagonal moments would require control of the negative weighted square relative to the positive weighted Dirichlet term, including the boundary contribution. Neither term has an established comparison of the needed strength. Their positivity does not determine the sign of their difference.
+The completed square makes the required comparison concrete. Suppressing high diagonal moments requires control of the negative weighted square relative to the positive weighted Dirichlet term. A comparison on only a typical-disorder region still needs its additional boundary or complement controlled. Neither term has an established comparison of the needed strength. Their positivity does not determine the sign of their difference.
 
 ## What the bilinear channel eigenrelation adds
 

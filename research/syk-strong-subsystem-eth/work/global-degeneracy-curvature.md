@@ -4,6 +4,8 @@ Status: for every $N=8k+2\ge10$, the selected-sector quartic degeneracy set has 
 
 The [entry](../ENTRY.md) was reread in full. The decisive input is the local [virtual quartic unfolding theorem](virtual-quartic-unfolding.md), now combined with the exact multiplicity of the diagonal discriminant. No irreducibility assumption on the full discriminant is needed.
 
+The subsequent [Gaussian cutoff theorem](ou-degeneracy-cutoff.md) turns codimension two into vanishing generator cutoffs for bounded smooth dephased moments and pathwise OU noncollision. The separate [codimension limitation](codimension-and-squared-gap.md) shows why the existing algebraic data and absence of singular curvature do not imply codimension three or squared-gap integrability.
+
 ## A discriminant restriction lemma
 
 Let $L:\mathbb R^m\to\operatorname{Herm}(D)$ be real linear and let

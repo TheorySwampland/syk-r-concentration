@@ -2,6 +2,8 @@
 
 Status: complete proposed finite-size reduction and obstruction, not independently reviewed. The zero-frequency transfer matrix of an exact eigenstate has rank at most one on the specified symmetry subsequence. Positivity then converts isotropy of a regularized current-resolvent Gram matrix, together with a small second residual eigenvalue, into local ETH. Neither required estimate is proved for iid quartic SYK. The original strong subsystem ETH proposition remains unresolved.
 
+The successor [quartic realization](transfer-realization.md) implements the collapsing-frequency obstruction with actual CAR probes and an exact central eigenstate of a normalized, simple-spectrum correlated quartic model. It also proves an exact pole cancellation and a weaker target-specific criterion for observables of degree divisible by four. The new [finite-size probe](transfer-rank-probe.md) resolves the criterion's terms in separate iid draws at $N=10,18,26$; it supplies no asymptotic uniform estimate.
+
 The [entry](../ENTRY.md), [problem](../input/63-syk-strong-subsystem-eth.md), and [input authority statement](../input/README.md) were read before the existing report. This direction uses the rank of the opposite-parity eigenspace at the exact source energy. It differs from scalar transfer moments, channel estimates, and a coherent quasimode argument.
 
 ## A positive transfer matrix

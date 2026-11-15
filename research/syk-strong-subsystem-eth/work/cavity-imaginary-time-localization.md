@@ -2,6 +2,8 @@
 
 Status: complete proposed derivation, awaiting independent review. The supplied Jacobian estimate implies a bounded imaginary-time cocycle between the actual full Hamiltonian and its one-mode diagonal pinching. This gives coherent exponential energy-transfer tails in both directions and a uniform physical exponential moment for every actual diagonal-bath eigenstate. An explicit weighted polynomial then extends cubic-outlier avoidance for full resolvent vectors below the resonant scale: at bounded physical detuning it suffices that $\eta\sqrt L\log L\to\infty$. Exact-eigenstate outlier weight and strong subsystem ETH remain unresolved.
 
+The subsequent [spin-window construction](spin-window-outlier-obstruction.md) shows that the coherent window condition at the end cannot follow from independent spin invariance, matching coefficient covariance, small outlier rank, and single-state dressing avoidance alone. Its correlated quartic clock violates the physical Jacobian bound exponentially, leaving that stronger iid input available to exclude the mechanism.
+
 The [entry](../ENTRY.md) was reread in full. The new step uses the Hermitian mixed-CAR similarity in [Cai–Zhan–Zlokapa, equation `eq:sim` and Corollary `cor:jacobian_high_probability`](../input/arxiv-2610.05953v1/source/main.tex), together with the retained [dressing theorem](cubic-outlier-dressing.md). It avoids the dimension loss in reconstructing a single imaginary-time Majorana from a whole operator column. No numerical calculation is needed.
 
 ## Physical normalization and local pinching

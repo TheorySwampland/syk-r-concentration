@@ -4,6 +4,8 @@ Status: exact local identities combine the pair drift, observable diffusion, and
 
 The companion [convex-moment calculation](dephased-convex-flow.md) extends the completed square to every convex $C^2$ function using a positive divided-difference weight. It still supplies no quantitative comparison or maximum principle.
 
+The later [Gaussian cutoff theorem](ou-degeneracy-cutoff.md) removes the degeneracy and coefficient-norm boundary for the bounded mass $f$. It preserves a cutoff balance even when the separate positive forms are not known integrable; if either is integrable, both are and their expectations agree. The remaining task is their quantitative comparison, with any additional typical-event boundary retained.
+
 ## Setup
 
 Use the positive-parity sector and normalized trace $\tau=D^{-1}\operatorname{Tr}$. At a simple spectrum of $H$, let $\mathsf D=\mathsf D_H$ be energy dephasing and put
@@ -214,7 +216,7 @@ $$
 =-\mathbb E[\nabla\chi\cdot\nabla f].
 $$
 
-Inserting the completed square gives a balance between two positive quantities and this boundary term. Removing the cutoff still needs inverse-gap integrability or a boundary estimate.
+Inserting the completed square gives a balance between two positive quantities and this boundary term. The subsequent cutoff theorem supplies a sequence for which the boundary tends to zero, without assuming squared-gap integrability. It does not make the separate positive quantities integrable automatically.
 
 The useful new reduction is therefore explicit: a closed diagonal-mass argument would need to compare
 $\sum_I\|M_{V_I}+\mathsf O[V_I,K]\|_2^2$
