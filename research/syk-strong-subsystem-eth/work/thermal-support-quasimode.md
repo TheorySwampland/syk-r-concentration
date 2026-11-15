@@ -2,6 +2,8 @@
 
 Status: complete consequence of the established weak subsystem bound and quasimode multiplicity theorem, awaiting independent review. Large, nearly maximally polarized subspaces can be chosen to use only exact eigenstates whose fixed-subsystem defect is at most $N^{-a}$, for every fixed $a<1/4$. Thus the coherent obstruction persists after removing every eigenstate failing that shrinking threshold. It also forces many large singular values of the exact inverse-commutator current on the retained thermal spectral space. This does not decide whether any exceptional exact eigenstate exists.
 
+The subsequent [selected-eigenstate concentration theorem](selected-subsystem-eth.md) improves the retained threshold to $\epsilon_N=\sqrt{2K_m\gamma\log N/(N-2m+1)}$, for any fixed $\gamma>1/2$ and $K_m=2^{2m-1}-1$. Every conclusion below remains valid at that threshold. The original weaker-threshold proof is retained; the improvement replaces only its exceptional-state count, using an exponential fixed-index tail.
+
 The [entry](../ENTRY.md) was reread in full. The inputs are the [weak subsystem estimate](literature-route.md), equation (4), and the [quantitative quasimode theorem](quasimode-multiplicity.md), equations (15)–(16). Their unchanged proofs are not repeated.
 
 ## Statement
