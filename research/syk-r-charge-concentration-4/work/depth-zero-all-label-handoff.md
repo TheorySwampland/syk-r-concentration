@@ -1,6 +1,6 @@
 # Depth-zero all-label handoff
 
-Date: 2026-11-01. Status: this batch is frozen at Owner's weekly-quota stop. The actual lift parity and surviving-root gap are proved uniformly. Generic all-label injection and RC remain unresolved.
+Updated 2026-11-15. Status: **the all-label depth-zero injection target is now closed**, pending independent review. The [actual Ward identity and skew-insertion theorem](depth-zero-all-label-injection.md) prove that the weighted correction is zero and give the nonzero complete self-normal for every $c\ge2$, $h\ge2c-1$. The [physical assembly](depth-zero-body-pruning.md) removes the entire $s=0$ boundary from the raw-kernel budget. Positive-depth channels and RC remain unresolved. The sections below preserve the earlier proof chain and identify the obligation that has now been discharged.
 
 ## Completed matched theorem
 
@@ -56,12 +56,12 @@ This is a normalization result. It does not give a sign for the internal vector 
 
 The final [CG normal reduction](depth-zero-cg-normal.md) records the exact kernel identity $WX=(T(T+1)/2-U_{\rm body})(\Omega_A+\Omega_B)X$ and the corresponding retained normal expression. It leaves the same scalar nonvanishing gap.
 
-## Exact remaining obligation
+## The former obligation and its closure
 
-Prove that the retained scalar $\langle\tau X^\vee,VWX\rangle$ is nonzero at every selected crossed root. Equivalently, prove nonvanishing of the explicit finite scalar recurrence in the lift note. The source inverse, actual self-spin projection, full cokernel, physical boundary normalization, parity selection, and inter-root coupling have all been fixed; the scalar nonvanishing itself remains open.
+The earlier obligation was nonvanishing of $\langle\tau X^\vee,VWX\rangle$ at every selected crossed root, with the actual critical lift and full cokernel. The [normal split](depth-zero-normal-split.md) reduces it to $t\gamma_c(h)+2(c+1)\delta$. The new [crossed skew insertion](depth-zero-skew-insertion.md) proves $\delta=0$ exactly, and $\gamma_c(h)>0$. This discharges that obligation without replacing the actual normal by a compression derivative.
 
-A successful uniform nonvanishing proof would combine with the gap and quadrupole theorem to give one actual spin-two direction repairing the entire matched kernel at each $(h,c)$. It would then establish generic injection on every full depth-zero channel. That implication is conditional here.
+The [whole-channel theorem](depth-zero-all-label-injection.md) combines this nonvanishing with the gap and quadrupole theorem to give one actual relative direction repairing the entire matched kernel. At fixed $h$, one relative recombination works simultaneously for every physical depth-zero label $c\ge2$, with every symplectic multiplicity retained. The previously accepted $c=1$ injection is intersected with these full-net opens in the physical assembly.
 
 The [bare polarization-coordinate obstruction](depth-zero-howe-lift.md) is retained to prevent reuse of an incorrect shortcut. Its exact exchange symmetry and source injection do not make that bare family a model of the product kernel. Likewise simple roots of the compression do not alone establish a nonzero actual normal.
 
-No finite physical-parameter rank computation was performed in this batch. All branch files are frozen; no symbolic command process remains live. The parent controls the repository commit and the requested goal pause.
+No finite physical-parameter rank computation was used. The earlier quota pause is historical. Further generic depth-zero closure work is unnecessary without concrete new evidence of an error; the remaining physical channels have positive depth.

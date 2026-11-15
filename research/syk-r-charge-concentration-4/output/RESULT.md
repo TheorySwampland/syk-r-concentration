@@ -1,6 +1,6 @@
 # Research result
 
-Updated 2026-11-15. **The exact generic all-$q$, all-$N$ RC proposition remains unresolved.** Owner resumed exploration after the previous quota pause. For every odd $q\ge9$, the entire generic raw second-compound kernel lies in the cube of the three-generator body ideal. Every nonzero raw source has coefficient rank at least four, and every source of rank at most four has zero scalar projection. These conclusions retain all symplectic multiplicities. The resumed work adds an exact volume reduction for every odd interaction degree. The derivations await independent review; no new complete RC parameter range is claimed.
+Updated 2026-11-15. **The exact generic all-$q$, all-$N$ RC proposition remains unresolved.** The complete depth-zero body family $M_{0,2c}$ is now generically injective throughout its physical range. An exact commutator and crossed transpose symmetry remove its last weighted-lift correction. For every odd $q\ge9$, the generic raw second-compound kernel retains the ideal-cube containment and now has zero projection to every maximal-length symplectic type. The all-degree volume reduction and its complete propagation criterion remain available. All conclusions retain their actual coefficients and physical multiplicities. The derivations await independent review; no new complete RC parameter range is claimed.
 
 The [entry](../ENTRY.md), [specified proposition](../input/39-syk-r-charge-concentration.md), and [input authority](../input/README.md) retain their original scope. The preceding unit and pinned cache result are used as starting points, without a new review campaign. The [continuation record](../work/continuation.md) tracks the active direction.
 
@@ -40,6 +40,10 @@ $$
 
 Here $R_0=R|_{\ker M}$, $\bar B$ is the actual map to $\operatorname{coker}M$, and $h_M$ inverts the full-rank complement of $M$. The complete correction factors through the actual body group $H_c^p$. The kernel of $R_0$ consists of permanent classes when the lower coefficients are fixed and only $f$ varies. Generic scalar-volume repair requires $R_0$ injective and $\dim\ker M\le\operatorname{rank}\bar B$, but these separate conditions do not establish the required transversality of the correlated resolvent orbit. This is the precise remaining all-dimension rank target supplied by the resumed batch.
 
+The independent highest mixed coefficient $C_{q-1}$ leaves $M$ fixed and varies $R_0$ through actual vector actions. The [vector-action incidence theorem](../work/volume-vector-action-incidence.md) proves the uniform floor $\dim(Wa)\ge p+4$ for every nonzero $a\in H_c^{p-1}$, when $q\ge5$ and $p\ge q+1$. If $z=\dim\ker M$ and $f_0$ is its fixed invisible-kernel dimension, it gives $f_0\le\dim\ker R_0\le\max\{f_0,z-p-4\}$ for generic highest coefficient, with exact quotient-stratum refinements retained.
+
+The [complete highest-coefficient cancellation](../work/volume-highest-normal-cancellation.md) proves why this does not independently improve the full normal. Writing $C_{q-1}=\delta\nu$ for the actual shear derivation, it gives the chain identity $vw-v_0w_0=(m_{\delta\ell+\delta^2\nu/2})_{\rm int}-[G,D_0]$. On the full generic lower-coefficient rank open, the tangent term induces zero on $H_{D_0}$. Thus the whole first normal is independent of $C_{q-1}$, including its linear and quadratic terms. The exact shear also preserves all generic determinantal orders in $f^{-1}$. The remaining lower-family resolvent rank cannot be obtained by counting its two highest-coefficient factors as independent maps.
+
 ## An arbitrary common odd factor is insufficient
 
 The [odd-factor identity](../work/odd-factor-cohomology.md) applies to arbitrary $C=BD$ on the same full space, where $D$ has odd degree $d<q$ and $B$ has even degree $q-d$. With $Q=(D)/(BD)$, it proves
@@ -49,6 +53,8 @@ $$
 $$
 
 The exact module sequences retain all incoming boundaries and imply $h_C^{d+k}\ge\binom{N-d}{k}$ for $0\le k<q-d$. Every such coefficient therefore fails the displayed nonzero-index RC profile when $N>q+2d$, including the odd-dimensional tied-residue case. In particular, multiplying any full-support cubic by an even form to obtain degree $q\ge5$ fails for every $N>q+6$. This excludes a broad degree-raising construction; it is not a counterexample in the full generic coefficient space.
+
+The [factor-sum theorem](../work/odd-factor-sum-obstruction.md) extends the obstruction to $C=\sum_{i=1}^rB_iD_i$ with arbitrary overlapping odd factors of degrees $d_i<q$. Put $d=\sum_i d_i$. For $N\ge rq$, it proves $h_C^{d+k}\ge\binom{N-d}{k}$ whenever $k<\min_i(q-d_i)$ and $d-r+k<q$. Therefore the entire family and its image closure fail displayed RC if $d-r\le q-3$ and $N>q+2d$. At the limiting value $d-r=q-1$, the retained incoming-source bound is $h_C^{d+1}\ge\max(N-d-q^r,0)$, giving an all-parity exclusion for sufficiently large $N$. The proof uses polynomially moving product cycles and explicitly bounds their possible incoming-boundary loss.
 
 ## Complete rank-three exclusion
 
@@ -123,7 +129,7 @@ $$
 \qquad q\ge9,}
 $$
 
-where $\mathcal L$ is the actual three-space of invariant body two-forms and $\mathcal I=(\mathcal L)$. This is a complete raw-kernel containment, without a coefficient-rank hypothesis. The next relative-degree layer consists of $M_{3,0},M_{2,2},M_{1,4},M_{0,6}$ when physically present. The [general depth-zero body model](../work/depth-zero-body-model.md) gives an exact transfer realization for every label, without yet proving every channel injective.
+where $\mathcal L$ is the actual three-space of invariant body two-forms and $\mathcal I=(\mathcal L)$. This is a complete raw-kernel containment, without a coefficient-rank hypothesis. The next relative-degree layer consists of $M_{3,0},M_{2,2},M_{1,4},M_{0,6}$ when physically present; its later closure is recorded below. The [general depth-zero body model](../work/depth-zero-body-model.md) supplies the complete realization used by the new all-label injection theorem.
 
 ## Complete scalar rank-four projection
 
@@ -207,9 +213,9 @@ $$
 
 Thus the ordinary compound retains exactly those roots with $\varepsilon_j=(-1)^T$, with every boundary and full symplectic multiplicity included. The proof uses a fixed [formal highest family](../work/depth-zero-formal-highest.md), an exact [universal crossing](../work/depth-zero-formal-crossing.md), and the [actual tensor-complex boundary lift](../work/depth-zero-boundary-lift.md); it does not continue finite-dimensional representations through nonintegral spins.
 
-The [uniform root-gap theorem](../work/depth-zero-root-gap.md) identifies these selected roots with zeros of the single Clebsch–Gordan coordinate $\langle h,0;h,c+1\mid T,c+1\rangle$. Its dual Jacobi recurrence has nonzero constant diagonal, so distinct zeros have $|T-T'|\ge3$. Therefore every actual spin-two inter-root normal block vanishes. The all-label depth-zero deformation target is now precisely nonvanishing of each self-coefficient $\kappa_c(h,T)$; if proved, the existing quadrupole repair gives one nonsingular normal for the entire channel. That self-normal statement remains unresolved.
+The [uniform root-gap theorem](../work/depth-zero-root-gap.md) identifies these selected roots with zeros of the single Clebsch–Gordan coordinate $\langle h,0;h,c+1\mid T,c+1\rangle$. Its dual Jacobi recurrence has nonzero constant diagonal, so distinct zeros have $|T-T'|\ge3$. Therefore every actual spin-two inter-root normal block vanishes. The remaining self-coefficient is now evaluated by the all-label theorem below.
 
-The [invariant formal normal](../work/depth-zero-formal-normal.md), [fixed-order axial projector](../work/depth-zero-axial-projector.md), and [complete lift recursion](../work/depth-zero-lift-recursion.md) now express that actual scalar in finite highest coordinates, with the unique critical lift and full cokernel retained. The [one-site Gram identity](../work/depth-zero-one-site-gram.md) supplies one positive scalar factor, while the internal vector and the actual critical-lift repair remain. The [CG normal reduction](../work/depth-zero-cg-normal.md) retains those same terms in total-spin coordinates. These give an exact all-label evaluation mechanism; no nonzero actual self-normal is inferred from the positive factor alone. The [all-label handoff](../work/depth-zero-all-label-handoff.md) records the complete frozen proof chain and precise remaining scalar.
+The [invariant formal normal](../work/depth-zero-formal-normal.md), [fixed-order axial projector](../work/depth-zero-axial-projector.md), and [complete lift recursion](../work/depth-zero-lift-recursion.md) express the actual scalar with its unique critical lift and full cokernel. The [one-site Gram identity](../work/depth-zero-one-site-gram.md) and [CG normal reduction](../work/depth-zero-cg-normal.md) supply earlier ingredients. The [all-label handoff](../work/depth-zero-all-label-handoff.md) links their proof chain and the new closure; positivity of an isolated Gram factor is not used to replace the actual normal.
 
 The resumed [one-site vector calculation](../work/depth-zero-one-site-vector.md) now evaluates the vector factor exactly. With $H=h(h+1)$ and $F_c(H)=\prod_{r=0}^c[H-r(r+1)]$,
 
@@ -219,7 +225,29 @@ QJ_{{\rm a},i}Y=\gamma_c(h)J_i,\qquad
 \frac12<\frac{\gamma_c(h)}{(c!)^2F_c'(H)}<1.
 $$
 
-Its signed trace includes the negative adjacent-spin terms and telescopes exactly. The [complete normal split](../work/depth-zero-normal-split.md) then gives, in its fixed full-cokernel normalization, $LVWX=t\gamma_c(h)+2(c+1)\delta$, where $t=T(T+1)$ and $\delta=Q_AU_ADX$ is the actual weighted critical-lift response. The unweighted response $Q_ADX$ is also evaluated as a derivative of the explicit shifted compression determinant. The remaining nonvanishing condition is exactly $\delta\ne-(c!)^2tF_c(H)/(2H)$. Neither the positive one-site scalar nor the unweighted determinant derivative establishes that exclusion.
+Its signed trace includes the negative adjacent-spin terms and telescopes exactly. The [complete normal split](../work/depth-zero-normal-split.md) gives $LVWX=t\gamma_c(h)+2(c+1)\delta$, where $\delta=Q_AU_ADX$ uses the actual weighted critical lift. The new [skew-insertion theorem](../work/depth-zero-skew-insertion.md) evaluates that term exactly: for $O=(\mathbf J_E-\mathbf J_W)\cdot\mathbf J_{\rm tot}$, the actual Ward identity $[O,\Omega_A]=-U_AD$ gives $\delta=-\eta Q_AOY_B$. The middle Frobenius transpose makes $O$ skew, while auxiliary exchange and multiplicity-free invariance force $Q_AOY_B=0$. Thus $\delta=0$, with no positivity assumption on the signed lift weights.
+
+The resulting [all-label depth-zero theorem](../work/depth-zero-all-label-injection.md) proves
+
+$$
+\boxed{\widetilde\kappa_c(h,T)
+=\frac{6(c!)^2(c+1)F_c(H)}{H(2T-1)(2T+3)}\ne0
+\qquad(c\ge2,\ h\ge2c-1).}
+$$
+
+The coefficient is in the theorem's complete first-factor normalization; other nonzero intertwiner normalizations preserve nonvanishing. The root gap and quadrupole theorem now give one actual relative recombination repairing every matched kernel constituent, and at fixed $h$ one recombination works for every physical depth-zero label $c\ge2$. The accepted $c=1$ injection is retained separately. Tensoring restores the complete type $V_{\operatorname{Sp}_{2h+2}}(2^{h+1-2c},1^{2c})$.
+
+The [exact Schur extension](../work/body-schur-branching.md) provides a bridge to positive depth: $\mathbb S_{(s+2c,s)}\mathbb C^4=\bigoplus_{r=0}^s I^{s-r}M_{r,2c}$, with aligned critical degrees and every neighboring complement map retained. Its diagonal scalar is $P_rDP_r=(s+c+2)B_r/[(r+c+1)(r+c+2)]$, where $B_r=2\mathbf J_{\rm body}\cdot\mathbf S$. This nonzero coefficient gives a projected Ward identity on each positive-label summand, without declaring that summand stable under the full complement.
+
+The resulting [positive-label normal theorem](../work/positive-depth-ward-normal.md) proves that the weighted repair vanishes on the entire actual antisymmetric kernel, including multiplicities. For $T\ge1$, the remaining self-spin normal is
+
+$$
+\langle\tau X,K'_{\rm ax,T}Z\rangle
+=\frac4{(T+1)(2T+3)}
+\langle\Omega_BX,U_A\Omega_BZ\rangle.
+$$
+
+The complete matched next kernel has character $\bigoplus_{a=0}^sR_{h+s-2a}$, independent of the positive label $c$. The one-site vector compression is diagonal on these parameter spins by the rank-one selection rule. Its total-spin-$T$ entries are $\gamma_a[T(T+1)+j_a(j_a+1)-h(h+1)]/2$, with $j_a=h+s-2a$, restricted to the actual crossed and antisymmetric source image. The one-site scalars, nondegeneracy on that image, and possible inter-spin couplings remain unproved uniformly. This closes the general weighted-repair term but does not claim positive-depth injection.
 
 The [universal label-two operator](../work/primitive-kernel-equation.md) identifies the entire target quotient of every $M_{s,2}$ with $S_s\otimes\mathbb C^3$ through $\mathcal L=\Delta-2\nabla\operatorname{div}$. Consequently its complete actual raw equation is $\mathcal L(\Omega X\Omega^{\mathsf T})=0$ for skew auxiliary matrix-valued vector polynomials $X$. The same note retains an exact primitive crossed equation, unique Cartan correction, and inverse-free antisymmetry condition; their coupled rank remains unresolved.
 
@@ -246,7 +274,7 @@ $$
 \qquad(q\ge9\text{ odd}).}
 $$
 
-The exact remaining weighted index set is $a,c\ge0$, $a+2c\le h+1$, $a+c\le h-3$. The canonical Pfaffian term remains. This removes three complete source layers; it does not show that the remaining raw kernel vanishes.
+Combining this with the new [depth-zero physical assembly](../work/depth-zero-body-pruning.md), the exact remaining weighted index set is $a,c\ge0$, $a+2c\le h$, $a+c\le h-3$. The canonical Pfaffian term remains. The additional removed boundary is $s=0$, or $a+2c=h+1$; it is distinct from the primitive symplectic family $a=0$. Thus arbitrarily high depth-zero labels are closed, while positive-depth and exponentially weighted interior types remain. The ideal-cube exponent itself has not increased.
 
 The [reducible propagation criterion](../work/reducible-channel-propagation.md) gives an exact three-block alternative, but explicit polynomial kernels require the auxiliary seed spin $j>\max\{s,c\}$; a uniform seed-injection theorem remains unproved.
 
@@ -260,7 +288,7 @@ The [complete quartic boundary](../work/axial-quartic-boundary.md), including it
 
 The [binary module theorem](../work/body-binary-reduction.md) identifies both complete parity quotients and both dual annihilator families from their actual Cartan relations. The [primitive quotient](../work/body-primitive-quotient.md), with its [exact binary action](../work/body-primitive-binary-action.md), proves that $\mathcal D=zE-xF$ induces a nonzero scalar multiple of the canonical quotient $\mathcal C_{c,s}\twoheadrightarrow\mathcal C_{c-1,s}$. The [restricted primitive metric](../work/body-primitive-metric.md) gives $\mathcal D_P^\dagger\mathcal D_P=\frac23c(c+1)(s+c+1)(s+c+2)I$. These statements concern the actual restricted map; they do not assert that the ambient adjoint product preserves the primitive space. The [deeper body recursion](../work/body-depth-commutator.md) gives $\ker C_j\cong\ker((j-2)^2C_{j-2}-H)$ for $2\le j\le c$, retaining the complete shifted spectrum. Its identification with later repaired Schur operators remains open.
 
-For every depth-zero label, the [primitive conic model](../work/depth-zero-primitive-conic.md) further identifies the complete annihilator as the cyclic operator module $\mathbb C[X,Z,D]/(D^2+4(c+1)^2XZ,(X,Z,D)^{c+1})$, with all inherited norms and critical Lefschetz lifts explicit. The [complete Lefschetz transfer](../work/depth-zero-lefschetz-transfer.md) gives every normalized $A,B$ coefficient across all depths and every primitive and quadratic multiplier. The [shifted first-factor theorem](../work/depth-zero-shifted-first-factor.md) proves full injection along the artificial interval used in the parity proof; that shift is not an actual alternating-net deformation. The [lift coordinate](../work/depth-zero-lift-coordinate.md), [failed bare-lift identity](../work/depth-zero-howe-lift.md), and [actual normal curvature](../work/depth-zero-normal-curvature.md) retain the source and anisotropic-fusion corrections. Neither the action formulas nor the parity theorem proves actual self-normal nonvanishing.
+For every depth-zero label, the [primitive conic model](../work/depth-zero-primitive-conic.md) identifies the complete annihilator as the cyclic operator module $\mathbb C[X,Z,D]/(D^2+4(c+1)^2XZ,(X,Z,D)^{c+1})$, with all inherited norms and critical Lefschetz lifts explicit. The [complete Lefschetz transfer](../work/depth-zero-lefschetz-transfer.md) gives every normalized $A,B$ coefficient across all depths and every primitive and quadratic multiplier. The [shifted first-factor theorem](../work/depth-zero-shifted-first-factor.md) proves full injection along the artificial interval used in the parity proof; that shift is not an actual alternating-net deformation. The [lift coordinate](../work/depth-zero-lift-coordinate.md), [failed bare-lift identity](../work/depth-zero-howe-lift.md), and [actual normal curvature](../work/depth-zero-normal-curvature.md) retain the source and anisotropic-fusion corrections. The new Ward and skew-insertion argument supplies the separate actual self-normal nonvanishing theorem.
 
 The [two-plane theorem](../work/body-middle-two-plane.md) excludes any nonzero coefficient of degree below $s+2c$ annihilated by two independent body linear forms. It follows that $A,B$ have no common eigenvector and their commutator words jointly detect the entire critical body for every positive label. The [label-two jet theorem](../work/label-two-higher-jet.md) gives the sharper word-length bound $s+1$ there, with [explicit boundary operators](../work/label-two-commutator.md). Realizing these separate observations as the actual full-net higher Schur equations remains necessary.
 
@@ -304,6 +332,12 @@ The [jet reconstruction theorem](../work/star-jet-reconstruction.md) gives actua
 The resumed [primitive factorization](../work/star-diagonal-primitive-factor.md) gives both diagonal blocks of the exact star Schur through explicit middle primitive spaces of dimension $h^2(s+1)$, with ordered forward and backward recursions. On its literal first-factor source, the mixed block is now an exact quotient map with a unique $\Lambda^2Y$ repair, displayed in equation (22) of that note. Full injection requires this mixed block to have rank at least $h\max\{b-h(s+1),0\}$, where $b$ is the complete critical body dimension. Its required rank is unproved.
 
 The same note proves that two distinct node values already determine a common middle input, but the literal mixed source is too large to admit that parameterization whenever $(h-1)b>(h^2+1)(s+1)$. This holds for every physical depth-zero boundary $s=0$, $c\ge2$, $h=2c-1$. Thus a valid interpolation bridge must first impose genuine mixed equations to reduce the source; direct gluing of every source slot to one common input is excluded in this range.
+
+The [all-label terminal-source construction](../work/chain-terminal-source.md) now gives a literal chain subspace of dimension $T_{s,c}=c(s+1)(s+c+1)/2$ for $h\ge s+c-1$. It persists as the number of nodes increases and forces the mixed block to detect at least $hT_{s,c}$ dimensions. At depth zero, the [complete terminal theorem](../work/depth-zero-terminal-chain.md) identifies it with the whole first-coordinate kernel, of dimension $c(c+1)/2$, and gives its exact polynomial normal form. These are first-factor sources; the full mixed quotient can still remove them.
+
+The [projection-lattice theorem](../work/chain-projection-jet.md) determines the exact local Smith orders $\min(j,h)$, $0\le j\le c+1$, and the complete terminal kernel bundle. It reduces the remaining first-coordinate image to one finite connecting map with target dimension $\max(h-c-1,0)$. The embedded image lattice stabilizes after $h\ge c+1$, while the extension still retains the later nodes. Neither the connecting rank nor the full mixed rank is inferred from those dimensions.
+
+For each actual constant-rank net, the [tangent-line bundle theorem](../work/depth-zero-tangent-bundle.md) identifies the complete depth-zero compound with a global-section map on $\mathbb P^1$. Its kernel bundle has rank $2\binom{2h+1}{2}$ and degree $-2c\binom{2h+1}{2}$; compound injection is exactly its balanced splitting $\mathcal O(-c)^{2\binom{2h+1}{2}}$. The generic full-net theorem supplies such nets, but balanced splitting for the particular cross-chain family remains unproved.
 
 The [exact apolar inverse](../work/diagonal-cross-inverse.md) retains the correlated residue units and proves the scalar central $y^2$ map is an isomorphism. Nevertheless the [positive-parameter obstruction](../work/diagonal-cross-positive.md) constructs, for every $h\ge5$, distinct positive nodes and positive star coefficients for which the longest $y$-power vanishes. Thus even this explicit positive family does not have a universal scalar strong-Lefschetz shortcut to the actual compound rank.
 

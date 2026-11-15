@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: the normal decomposition and scalar-shift evaluation below have complete uniform algebraic derivations, pending independent review. The one-site vector term is explicit. A single weighted critical-lift term remains, and its exclusion from the stated exceptional value is not proved.
 
+Subsequent closure on the same date: [the exact skew-insertion theorem](depth-zero-skew-insertion.md) proves that this weighted term is identically zero. The [all-label injection theorem](depth-zero-all-label-injection.md) completes the resulting generic depth-zero argument. The formulas and conditional sign criteria below are retained as derivations; their former nonvanishing gap is no longer open.
+
 The [entry](../ENTRY.md) was read in full. The inputs are the [actual critical lift and normal](depth-zero-crossed-normal.md), [invariant normal identity](depth-zero-formal-normal.md), [formal crossed obstruction](depth-zero-formal-crossing.md), and the new [one-site vector contraction](depth-zero-one-site-vector.md). The derivation keeps both labels arbitrary and performs no finite physical-parameter rank computation.
 
 ## Fixed normalization
