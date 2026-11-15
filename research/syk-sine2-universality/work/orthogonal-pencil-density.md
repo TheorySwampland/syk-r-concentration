@@ -2,6 +2,8 @@
 
 Research date: 2026-11-15. Status: an all-regulator sufficient theorem and exact boundary formula are established, pending independent review. Integrability of the required condition number for the full orthogonal Pauli family remains unproved. No counterexample within that family was found.
 
+Subsequent [regulator-displacement analysis](regulator-displacement.md) gives a direct alternative target, proves the sharper bound \(\kappa_*\le\sum_\lambda\|P_\lambda\|_{\rm op}\), and records why second-moment conditioning is too strong even inside the orthogonal Pauli class. The original all-regulator theorem below remains valid.
+
 ## Exact target
 
 The universal chiral construction in [Pauli density bridge](pauli-density-bridge.md) preserves the mean spectral law of the full independent Gaussian Pauli sum and reduces its central density to

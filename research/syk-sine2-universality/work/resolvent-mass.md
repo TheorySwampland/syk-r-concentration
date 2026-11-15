@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: an unconditional microscopic derivative estimate for the coherent loop contribution, an exact subtraction of its real background, and a quantitative limitation of the available scalar inputs. No upper counting theorem at mean-spacing scale is proved.
 
+Subsequent [background cancellation](background-cancellation.md) improves the subtraction to use only the original source moments and incorporates the real background into a combined residual criterion. Its separate vanishing is no longer required by that route. The original scalar alternatives below remain sufficient, and the residual unitary comparison remains open.
+
 ## Progress
 
 The absolute trace requirement in [coherent drift](coherent-drift.md) can be bypassed for every positive-order derivative in the distinguished microscopic spectral variable. With its notation and normalization,

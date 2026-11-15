@@ -1,6 +1,6 @@
 # The general Pauli density bridge
 
-Date: 2026-11-15. Status: exact reductions and an obstruction to a proposed proof, pending independent review. No proof or counterexample to the general finite-family Pauli density conjecture was obtained in this batch.
+Date: 2026-11-15. Status: exact reductions and an obstruction to a proposed proof, pending independent review. No proof or counterexample to the general finite-family Pauli density conjecture was obtained in this batch. Subsequent [product-integrability analysis](pauli-product-integrability.md) resolves the nine-Pauli example below: its full local eigenvalue branch has bounded density.
 
 ## Candidate statement
 
@@ -176,10 +176,10 @@ The dependence of the inverse on the small eigenvalue first changes this expansi
 
 The rank-one property is not just a floating-point near-degeneracy. In this family the four bit-flip channels are \(\{3,4,5,6\}\). Once the row at \(|000\rangle\) vanishes, the Hamiltonian restricted to the three basis vectors with labels \(\{1,2,7\}\) is identically zero. The complementary inverse compression can consequently have rank one, as it does at (8).
 
-This example does **not** establish divergent density. The nonzero cubic product (10), the remaining parameter directions, and higher terms must all be included in a local mass estimate. It specifically rules out replacing the general Pauli bridge by a universal Hessian-rank-three claim.
+This example does **not** establish divergent density. The later [full-parameter determinant factorization](pauli-product-integrability.md) retains all nine directions and gives an exact analytic eigenvalue normal form \(z^2+\alpha bc\). A convolution estimate proves bounded local density. The example still rules out replacing the general Pauli bridge by a universal Hessian-rank-three claim.
 
 ## Remaining issue
 
 The general bridge is still unresolved. The universal chiral representation converts it to a precise singular-value problem with independent Gaussian coefficients, but discarding the orthogonal commutation structure gives a false statement. Conversely, the exact rank-one example shows that complete coefficient averaging does not automatically make every critical simple zero quadratic and nondegenerate.
 
-A successful proof would need a higher-order statement, for example a bound on the resolved eigenbranch exponents that uses the independent signed-permutation directions. The elementary raising/lowering constructions examined here suggest that independent reverse-path variables can remove a repeated-variable singularity, but no general squarefree-path or Newton-polyhedron theorem was established. No counterexample to the finite-family Pauli statement, and no upper bound for the full quartic ensemble, is claimed.
+A successful proof would need a higher-order statement, for example a bound on the resolved eigenbranch exponents that uses the independent signed-permutation directions. The exact product normal form resolves the displayed example, and [angular condition-number analysis](condition-number-angular.md) gives an integrable tensor family with arbitrarily long Jordan chains. No general squarefree-path or Newton-polyhedron theorem was established. No counterexample to the finite-family Pauli statement, and no upper bound for the full quartic ensemble, is claimed.

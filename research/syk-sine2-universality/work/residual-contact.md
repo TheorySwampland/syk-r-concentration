@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. The entry was reread in full. This note proves that the three global moment constraints imposed by radial and cubic-trace projection change the unitary microscopic contact target by a negligible amount. It also constructs actual quartic SYK Hamiltonians for which the residual two-level noise frame has rank one. Thus coefficient-fiber ellipticity and Clifford algebra generation do not supply the missing contact identity by themselves.
 
+The later [polynomial-contact theorem](polynomial-contact.md) extends the target correction to every fixed number of polynomial spectral constraints and improves the exceptional-event estimate. [Background cancellation](background-cancellation.md) gives a combined residual loop criterion that retains the explicit coherent real counterterm; neither result establishes the adaptive frame comparison below.
+
 ## Notation
 
 Use $M=\binom N4$, $D=2^{N/2-1}$, $H=M^{-1/2}\sum_AJ_AQ_A$, and $\tau=D^{-1}\operatorname{Tr}$. Let $Q$ denote the coefficient-space orthogonal projection that removes the radial direction and the radius-free cubic-trace direction $W$, as defined in [projected-loop.md](projected-loop.md). It is defined almost surely on $X=\tau W^2>0$. The [inverse-moment result](coherent-inverse-moment.md) justifies the fixed-$N$ uncut formulas for sufficiently large $N$; uniform asymptotic estimates are separate.

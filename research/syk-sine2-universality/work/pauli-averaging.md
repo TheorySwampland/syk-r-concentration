@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: a general sufficient theorem is proved for a class of commutation graphs, but its hypothesis fails for the full quartic SYK family. The required general-\(N\) central upper bound remains unresolved.
 
+The later [four-path conditioning theorem](orthogonal-exception.md) handles the noncograph \(P_4\) in the orthogonal scalar-shift formulation, including every symmetric/skew signature. It goes beyond the recursion below but does not extend it to an arbitrary larger graph containing a path.
+
 ## Mean-law reduction
 
 Consider a finite family of Hermitian involutions satisfying scalar commutation relations

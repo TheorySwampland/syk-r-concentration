@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. The complete [entry](../ENTRY.md) and [authoritative problem](../input/05-syk-sine2-universality.md) were read before starting this exploration.
 
-**The specified proposition remains unresolved.** Five exploration batches give partial density results and a conditional loop-equation route. The radial microscopic contribution is controlled, and a new exponential lower-tail estimate removes the nonradial coherent covariance cutoff. Normalized derivatives and finite differences of that coherent term vanish; an undetermined real resolvent background and the residual contact estimate remain. General density finiteness and canonical unfolding are also open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
+**The specified proposition remains unresolved.** Six exploration batches give partial density results and a conditional loop-equation route. The radial microscopic contribution and coherent covariance cutoff are controlled. A new exact cancellation retains the coherent real background inside the residual comparison, so its separate negligibility is no longer required. The resulting residual loop estimate, general density finiteness, and canonical unfolding remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
 
 ## Requirement
 
@@ -216,6 +216,23 @@ A_N=\frac{\chi_NZ_W+(V\chi_N)W}{X}.
 \]
 Only its mixed moments with the other resolvent traces remain in this coherent reduction. They are independent of the distinguished source variable, but are not known to vanish. The mesoscopic anchor lies an exponentially large unfolded distance away and does not determine this background from the compact-set derivative estimate. An explicit non-SYK spectrum in the same note shows that polynomial-scale laws and fixed moments alone cannot supply the absolute-trace bound.
 
+The sixth batch shows that this background need not vanish separately. [Background cancellation](../work/background-cancellation.md) proves the sharper pathwise estimate
+\[
+|\operatorname{Tr}(A_NR_w)-B_N|
+\le\frac{1+|w|^2}{|\operatorname{Im}w|}
+\|A_N\|\,|\operatorname{Im}s_N(w)|.
+\]
+It uses only the original source moments in the loop normalization. The resulting centered coherent error is \(O((a_NN^{3/2})^{-1})\). Meanwhile the residual adaptive drift contains \(+A_N/M\), exactly opposite to the coherent drift \(-A_N/M\). The background therefore cancels in their sum before expectation.
+
+The new sufficient criterion includes the explicit real counterterm \(D B_N/(a_NMb_N)\) in the residual one-point comparison and retains the residual contact comparison in a combined signed estimate. It allows the background to be nonzero and correlated with local resolvents. This closes its algebraic accounting; it does not prove the residual contraction has the required unitary value. The full constant in the loop hierarchy is retained.
+
+The [positive-measure representation](../work/positive-loop-bootstrap.md) supplies additional first-loop structure. There is an exact even probability measure \(\widehat\nu_N\), formed by distributing the normalized \(|W_{ij}|^2\) weights along spectral intervals, such that
+\[
+\mathcal C^W_{N,1}(w)=
+\frac{D^2}{a_NM}\int\frac{\widehat\nu_N(dx)}{(b_Nx-w)^2}.
+\]
+Its contribution from \(|x|\ge r\) is bounded by \(C/(a_NMr^2)\). Thus any nonvanishing annealed background must come from \(|x|\lesssim N^{-2+\delta}\), for every fixed \(\delta>0\). Positivity and finitely many moments do not control the measure inside this window; an explicit interval-mixture example demonstrates that limitation. A separate simple-spectrum commuting Gaussian pencil shows that generic Gaussian integration by parts, covariance positivity, and even an exact Gaussian mean density do not imply bounded microscopic counting moments. Both examples delimit proposed shortcuts, rather than refute SYK universality.
+
 ### Residual contact
 
 Removing radius and cubic trace forces the residual diagonal covariance to annihilate \(\mathbf1,\lambda,\lambda^2\). The [residual-contact calculation](../work/residual-contact.md) proves that replacing the unitary contact target \(\delta_{ij}\) by its orthogonal projection away from this three-dimensional span costs only
@@ -225,6 +242,13 @@ O\!\left(D^{-1}+M^{-2/(p+1)}\right)
 in the normalized fixed-order loop moments. These exact moment constraints therefore pose no obstruction to the desired contact term.
 
 The remaining estimate is an adaptive covariance comparison on projected resolvent vectors. It cannot hold uniformly over coefficient space: an actual quartic Cartan family has arbitrarily close adjacent central levels with zero off-diagonal quartic transition noise and positive gap diffusion, even along a fixed radius/cubic-trace fiber. This rules out a deterministic two-level isotropy shortcut. The construction does not have a probability bound uniform in \(N\), so it does not refute typical Gaussian universality.
+
+The [polynomial-contact theorem](../work/polynomial-contact.md) extends the negligible target correction to projection onto \(\operatorname{span}\{\mathbf1,\lambda,\ldots,\lambda^r\}\), for every fixed \(r\). Its normalized error is
+\[
+O_{r,p,K}(D^{-1})+
+O_{r,p,K}\!\left(e^{-c_{r,p}M^{1/(2r)}}\right).
+\]
+Gaussian polynomial concentration controls the empirical moment matrix, and the projection norm controls the exceptional event without inverse moment assumptions. Thus removing any fixed number of global spectral moments is compatible with the unitary contact target. This does not establish the corresponding adaptive covariance estimate.
 
 ## Collective-mode result
 
@@ -292,6 +316,28 @@ The pencil is diagonalizable almost surely. Thus \(\mathbb E\kappa_*(A)<\infty\)
 
 For a fixed generic pencil, the exact boundary is a sum over real eigenvalues weighted by the nuclear norms of their spectral projectors. Averaging that pointwise formula requires additional control: exceptional neighborhoods can carry regulator-dependent mass. The uniform condition-number bound supplies a sufficient domination if its expectation is finite; almost-sure diagonalizability alone does not.
 
+The next investigation identifies a genuine limitation of stronger moment methods. An [explicit two-coefficient orthogonal Pauli pencil](../work/complex-rotation-density.md) has finite condition-number moments precisely below order two. Squared projector norms are not integrable, and rotation from its Hermitian form has a logarithmically divergent second moment. Thus an \(L^2\) estimate cannot be inserted into the proposed \(L^1\) density argument. A [tensor-family calculation](../work/condition-number-angular.md) nevertheless proves integrability with arbitrarily long Jordan chains when their reverse coefficient directions vary independently. It does not cover the coupled full quartic graph.
+
+The [regulator-displacement identity](../work/regulator-displacement.md) gives a sufficient target that avoids eigenbasis conditioning altogether. For
+\[
+Z_\eta=\begin{pmatrix}-A&-i\eta I\\-i\eta I&-A^*\end{pmatrix},
+\qquad
+S_\eta=\sum_{\zeta\in\operatorname{spec}Z_\eta}|\operatorname{Im}\zeta|,
+\]
+the unweighted scalar-shift Poisson integral equals \((\pi/2)\partial_\eta S_\eta\), and concavity of the log determinant in \(\eta^2\) bounds it by \(\pi(S_\eta-S_0)/\eta\). A bound \(\mathbb E(S_\eta-S_0)\le L_N\eta\), with finite \(L_N\), would therefore prove finite central density. This averaged Lipschitz bound is unproved. The same note sharpens the alternative first-moment criterion to \(\kappa_*(A)\le\sum_\lambda\|P_\lambda\|_{\rm op}\), without squared projector norms.
+
+A new [four-path theorem](../work/orthogonal-exception.md) does prove \(\mathbb E\kappa_*(A)<\infty\) when the four coefficient matrices have the path anticommutation graph, for every symmetric/skew signature and positive Gaussian variance. Its explicit quartic characteristic polynomial permits a complete treatment of angular exceptional intersections, including the deepest nilpotent stratum. This extends the earlier recursive graph class to a noncograph example. Adding further coupled Pauli directions is not covered, so the full quartic density problem remains open.
+
+### Resolved low-rank Hessian example
+
+The earlier nine-Pauli example has a simple critical zero with Hessian rank one. The [new complete determinant identity](../work/pauli-product-integrability.md) now resolves its local density, including all nine independent coefficient directions. An invertible analytic coordinate change puts its small eigenvalue in the exact form
+\[
+\lambda=z^2+\alpha bc.
+\]
+The product \(\alpha bc\) has only a squared-logarithmic density singularity, which is integrable against the square-coordinate density. Young's convolution inequality gives a bounded local eigenvalue density. The symbolic determinant identity was checked exactly by the accompanying script.
+
+This point remains a counterexample to a universal Hessian-rank-three argument, but is no longer an unresolved candidate for divergent density. General simple-zero and multiple-zero strata of full quartic SYK remain outside this local result.
+
 ## Source and failed approach
 
 The [literature record](../work/literature-frontier.md) documents a bounded primary-source search and verifies the current versions of the two supplied 2026 mathematical references. No theorem or counterexample for the exact proposition was found. The supplied local law reaches approximately \(N^{-1/2}\), up to logarithms; conditional on order-one central density, the target spacing is of order \(2^{-N/2}\). The eigenvector theorem also covers integrable quadratic SYK and does not settle spectral correlations.
@@ -303,6 +349,6 @@ Two failures are retained because they constrain further work:
 
 ## Next step
 
-For density finiteness, pursue either integrability of the orthogonal-pencil condition number or a SYK-specific bound on neighborhoods of small quartic eigenvalue gradients, with integrable constants over the remaining coefficients. A finite-\(N\) density bound would settle finiteness; identifying \(c_N\) asymptotically would require additional uniform regularity.
+For density finiteness, pursue the averaged regulator-displacement bound, integrability of the orthogonal-pencil condition number, or a SYK-specific bound near small quartic eigenvalue gradients. The exact local product normal form supplies one resolved example but no general classification. A finite-\(N\) density bound would settle finiteness; identifying \(c_N\) asymptotically would require additional uniform regularity.
 
-For universality, control the real background mixed moments identified in resolvent-mass.md; a mild upper counting or absolute-resolvent-mass bound remains a sufficient alternative. This would close the full coherent component, whose cutoff is now removed. The residual adaptive covariance must still reproduce the unitary contact term. Global existence of the conditional fiber diffusion supplies a legitimate process but no quantitative microscopic comparison. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
+For universality, prioritize the combined signed residual estimate in background-cancellation.md, which includes the explicit real counterterm and avoids a separate background-vanishing hypothesis. A mild upper counting or absolute-resolvent-mass bound remains an alternative way to control the full coherent component. Global existence of the conditional fiber diffusion and removal of finitely many moment constraints supply useful structure but no quantitative microscopic comparison. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
