@@ -4,6 +4,8 @@ Date: 2026-11-15. The entry was reread in full. Status: actual quartic examples 
 
 The exact base construction and its integer certificate are in [quotient compression obstruction](quotient-compression-obstruction.md). The complementary [real-form rank theorem](quotient-moment-identity.md) controls every simple zero in the complete product-code annihilators used below. This note explains the geometric obstruction, extends it across sizes, and records what remains unresolved.
 
+The later [indefinite curvature theorem](indefinite-curvature-average.md) needs only one quotient compression of rank at least two at a rank-one critical point; its form may be indefinite. The remaining first-variation obstruction is therefore a common rank-one square or zero compression space, not failure of definiteness alone. The same certified flat tangent also generates the [non-Spin core family](non-spin-core-family.md), with Hessian rank at least \(4000\) at every simple member outside finitely many angles.
+
 ## A flat-state tangent supplies a positive-semidefinite obstruction
 
 Use the notation of [balanced critical averaging](balanced-critical-average.md): \(H_0\psi=0\) is a simple critical zero of the full actual quartic pencil,

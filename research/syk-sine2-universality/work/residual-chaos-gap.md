@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: an exact equivariant-module argument and a quantitative limitation of Gaussian smoothing, pending independent review. The fully adaptive five-direction residual frame itself has no Gaussian chaos below degree four, including after multiplication by any square-integrable invariant scalar observable. The signed microscopic contact comparison and canonical density statement remain open.
 
+The later [five-cycle witness](remaining-coherent-mobility.md) proves that this exact degree-three removal still leaves global mobility mass at least \(cDM^{-17}\). [Regularized chaos removal](regularized-chaos-removal.md) handles the entire equivariant module through a growing degree, with an explicit centered-loop cost and low-chaos leakage, without requiring a pointwise invertible Gram matrix. Its generic smoothing estimate still does not reach the microscopic noise layer.
+
 ## Result
 
 Use \(N=8k+2\ge18\), \(M=\binom N4\), \(D=2^{N/2-1}\), \(h=J/\sqrt M\), and the five-direction projector \(Q_4\) of [one-body control](one-body-control.md). Write

@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. The complete [entry](../ENTRY.md) and [authoritative problem](../input/05-syk-sine2-universality.md) were read before starting this exploration.
 
-**The specified proposition remains unresolved.** Thirteen exploration batches establish finite positive central density at \(N=10,18\), transfer conditioning down to \((\log N)^2/\sqrt N\), and a continuous smooth-cutoff mobility-weighted density at zero. Spin-orbit noise can now be removed exactly without changing the eigenvalue-path law. Every simple zero in the specified complete Golay/Reed–Muller product-state annihilators has a uniform high Hessian-rank bound, while an actual-model certificate disproves unrestricted quotient definiteness. Further conditional local theorems handle some real-transition double zeros and larger collisions. The unitary-scale fixed-center comparison, eventual unweighted density finiteness, and canonical unfolding remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
+**The specified proposition remains unresolved.** Fourteen exploration batches establish finite positive central density at \(N=10,18\), transfer conditioning down to \((\log N)^2/\sqrt N\), and a continuous smooth-cutoff mobility-weighted density at zero. For mobility bounded below, growing-degree regularized chaos removal has a vanishing centered drift cost without a pointwise Gram assumption; an actual sixth coherent direction nevertheless prevents a global unitary comparison after the original five projections. Density coverage now includes non-Spin critical families, every real twenty-four-Majorana simple critical state, and qualifying block collisions. The annealed cumulant logarithm has actual complex zeros at distance \(\Theta(\sqrt N)\). The unitary-scale fixed-center comparison, eventual unweighted density finiteness, and canonical unfolding remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations remain subject to independent review.
 
 ## Requirement
 
@@ -307,6 +307,12 @@ A connected Wick-graph/tree bound controls all mean spectral cumulants and gives
 
 This argument bypasses the unquantified growing-order use of the supplied mean-law induction. Its own absolute recursion still fails to gain when \(N\eta^2=O(1)\); it gives no continuation to mean spacing.
 
+The [annealed crossover theorem](../work/annealed-crossover.md) identifies an actual limitation of cumulant continuation. If \(R_N\) is the nearest complex zero of \(\mathcal M_N(z)=\mathbb E\tau e^{zH}\), then
+\[
+(e\alpha_N)^{-1/2}\le R_N\le\sqrt{12/\alpha_N},\qquad \alpha_N\sim16/N.
+\]
+The lower bound uses the connected-Wick estimate; the upper bound follows from the entire-function growth and exact fourth cumulant. The actual scaled logarithm converges on a fixed small disk to \(s^2/2-4s^4/3+352s^6/45+O(s^8)\). Its sixth coefficient includes a leading common-Majorana triangle correction. This proves a non-Gaussian crossover at time \(\sqrt N\), but neither locates a zero on the real-time axis nor rules out stronger real-time decay. No finer endpoint regulator is obtained.
+
 The interval-mass bound also gives
 \[
 |\mathcal C^W_{N,1}(b_Ni\eta)|
@@ -368,7 +374,17 @@ The residual frame now consists exactly of the adaptively projected chaos orders
 
 The [adaptive Mehler estimate](../work/mehler-bound.md) gives dimension-independent projector derivative energy and frame Dirichlet bound \(C(\mu_N(z)\eta^{-3}+\eta^{-2})\). It legitimizes Gaussian smoothing and an exact signed fourth-derivative interpolation formula for the contact. However, its certified stability requires \(1-\rho=o(\eta^2)\); at \(\eta\asymp D^{-1}\), this leaves too little noise to damp a fixed chaos gap. The signed correlation in the layer \(1-\rho\asymp D^{-2}\) remains unestimated. The direct normalized contact envelope is still \(D^2/(a_NM)\). Also, \(Y,F_{22}\) remain general coefficient invariants, so their constraints do not automatically have the polynomial-contact target correction.
 
-The same nondegenerate Gram calculation extends the global residual diffusion to almost every compact five-statistic fiber. Its conditional invariant density is proportional to \(1/(R\sqrt{XZ_2Z_3Z_4})\). Each connected component has a positive fixed-\(N\) gap; no uniform mixing estimate follows.
+The [regularized removal theorem](../work/regularized-chaos-removal.md) now permits a growing polynomial degree without pointwise Gram conditioning. For an \(L^2\)-orthonormal family of equivariant pure-chaos polynomial columns \(U\) through degree \(L\), set
+\[
+P_\epsilon=U(U^\top U+\epsilon I)^{-1}U^\top,\qquad Q_\epsilon=I-P_\epsilon.
+\]
+Under the established candidate unfolding, with \(D/b_N\) bounded, its centered fixed-order loop drift costs at most
+\[
+\frac C{a_N}\left[\frac{r}{N^3}+\frac{p^{(L-1)/2}\sqrt{rL}}{N\sqrt\epsilon}\right],
+\]
+and the low-chaos part of the actual invariantly weighted field \(\Psi Q_\epsilon q\) has norm at most \(\sqrt\epsilon\|\Psi q\|_2/2\). The equivariant dimension bound \(r_L\le(L+1)(4L+4)^{2L+2}\) allows \(L=\lfloor c\log N/\log\log N\rfloor\), \(\epsilon=N^{c-1}\), \(0<c<1\). Both errors then vanish as \(N^{-(1-c)/2+o(1)}\), for mobility bounded below and fixed loop order. The real counterterm remains in the signed comparison. This is a smooth covariance contraction, not an exact projection onto a statistic fiber, and the growing chaos gap still does not overcome the microscopic Mehler stability layer.
+
+For the original five exact directions, the nondegenerate Gram calculation extends the global residual diffusion to almost every compact five-statistic fiber. Its conditional invariant density is proportional to \(1/(R\sqrt{XZ_2Z_3Z_4})\). Each connected component has a positive fixed-\(N\) gap; no uniform mixing estimate follows.
 
 The [quantitative fiber estimate](../work/fiber-geometry.md) now controls whole stationary paths: the probability of encountering a fixed-fraction small normalization before time \(T\) is at most \(C(1+T)e^{-cN^{4/3}}\). This remains negligible for every \(T\le D^A\), with fixed \(A\). The weighted Ricci tensor also differs from the identity by \(O_{L^q}(\log N/N)\) at a Gaussian point on the normalization cutoff. This typical curvature bound is not a global bound on a fiber; neither it nor the path cutoff proves a uniform spectral gap or the unitary eigenvalue covariance.
 
@@ -409,6 +425,10 @@ The [Gaussian-circle crossing theorem](../work/weighted-density-circle.md) suppl
 is continuous on the real line and bounded by \(CD/N\), including at zero. Weighted crossing speeds cancel the singular coarea denominator; this mechanism does not apply to the unweighted density. The full mobility measure differs in \(L^\infty\) by at most \(CDN e^{-cN^{4/3}}\), uniformly after any Poisson regularization. Continuity or the exact finite-\(N\) boundary value of the uncut measure is not inferred from that small fixed error.
 
 This bounds the fixed-center opposite-half diagonal contact by \(CD/(a_NN)\), improving its previous envelope by an exponential factor but still leaving an exponentially large gap to the unitary scale. The off-diagonal contact remains uncontrolled. The [spectral Dirichlet identities](../work/spectral-dirichlet-energy.md) express the full contact through energies of smoothed counts and logarithmic moduli, and identify their fixed-\(N\), energy-integrated boundary limits. A lower dynamical gap gives an energy lower bound, not the upper bound needed here. The infinite-time plateau has bound \(CN^2/D\), without a rate applicable at time \(D\).
+
+There is now a quantitative reason to retain further coherent directions. The [five-cycle witness](../work/remaining-coherent-mobility.md) proves that \(Q_4\nabla\tau H^5\) is nonzero and, with probability bounded below, has squared norm at least \(cM^{-17}\). Thus \(\lambda_{\max}(K^{Q_4})\ge cDM^{-17}\) on that event, and the total cutoff mobility mass is at least \(cDM^{-17}\). The exponent is coarse, but this disproves a global order-one mobility comparison after five projections. It does not locate that mass at the center or exclude cancellation in the complete signed hierarchy.
+
+The [mobility-wedge Rice theorem](../work/mobility-wedge-rice.md) controls a different multi-level quantity. For any measurable coefficient contraction \(0\le B\le I\), the determinant-weighted factorial density of \(r\) distinct levels is bounded by \(L_N^r(D)_r/(2\pi)^{r/2}\), where \(L_N=O(N^{-1})\) bounds eigenvalue gradients. At two microscopic intervals this gives an \(O(N^{-2})\) bound on their weighted coincidence count, including for uncut residual covariance. The determinant vanishes on collinear gradients even when their linear contact is large, so it supplies neither the off-diagonal contact estimate nor unweighted microscopic level repulsion.
 
 ## Collective-mode result
 
@@ -561,6 +581,14 @@ The [virtual double-transition criterion](../work/rank-one-virtual-regularizatio
 
 The [higher-cluster theorem](../work/higher-cluster-regularization.md) handles an isolated \(m\)-fold zero when the quartic compression supplies every Hermitian kernel entry except one flat diagonal, a rank-\((m^2-1)\) condition. A weighted Schur bound followed by independent diagonal-coordinate integration controls the whole cluster, including nearby repeated eigenvalues. Deficient kernel compressions and the remaining low-rank simple strata are not covered universally.
 
+The [filtered Clifford frame](../work/filtered-clifford-rank.md) removes the stabilizer assumption in one complete real sector. At twenty-four Majoranas, the quadratic and quartic error spaces saturate the real parity space, forcing Hessian rank exactly \(1495\) at every simple critical zero. A real quartic-flat core with a final parity pair consequently has target-model Hessian rank at least \(5495\) at every globally simple \(N=26\) zero. Larger real-block products inherit the corresponding bounds. General nonreal target states and multiple zeros are not classified by this saturation.
+
+An explicit [non-Spin deformation](../work/non-spin-core-family.md) also leaves the protected product-code orbits: its degree-six expectation is nonzero. Except at finitely many angles, every simple member of its complete annihilator has Hessian rank at least \(4000\). A spectator-block splitting extends actual nonempty families and this bound to every target \(k\ge9\). These are additional covered critical neighborhoods, not a classification of all critical states.
+
+For Hessian rank one, [indefinite curvature averaging](../work/indefinite-curvature-average.md) replaces the old definite-quotient hypothesis by the existence of any annihilator compression of rank at least two. A binary cubic slice and a uniform discriminant integral prove bounded density on a full coefficient neighborhood. Failure of this sufficient condition forces all quotient compression forms to vanish or to be multiples of one fixed rank-one form. Excluding that common-radical case in the actual full model remains open; rank-zero branches require a separate argument.
+
+Finally, [block-collision regularization](../work/block-collision-regularization.md) verifies the previously conditional virtual rank for Golay/RM block sums whose local blocks have unique zeros. An isolated global double zero with any nonzero quartic transition has virtual rank at least \(5495a+2263b-2\), and hence bounded local density even for a real-rank-one transition. At an \(m\)-fold collision the same construction gives rank at least \(5495a+2263b-2(m-1)^2\), but that bound alone is not a higher-collision density theorem. Zero transition maps, locally multiple blocks, and general deficient clusters remain uncovered.
+
 ## Source and failed approach
 
 The [literature record](../work/literature-frontier.md) documents a bounded primary-source search and verifies the current versions of the two supplied 2026 mathematical references. No theorem or counterexample for the exact proposition was found. The supplied local law reaches approximately \(N^{-1/2}\), up to logarithms; conditional on order-one central density, the target spacing is of order \(2^{-N/2}\). The eigenvector theorem also covers integrable quadratic SYK and does not settle spectral correlations.
@@ -572,6 +600,6 @@ Two failures are retained because they constrain further work:
 
 ## Next step
 
-For density finiteness beyond \(N=18\), the remaining local cover must handle low-rank simple states outside the controlled product-code family and collisions with deficient direct and virtual compression. The actual PSD obstruction rules out unrestricted quotient definiteness as a shortcut. The joint normalized-Schur, regulator-displacement, and condition-number criteria remain alternatives. Canonical density matching still needs unweighted boundary regularity; the continuous mobility-weighted density does not supply it.
+For density finiteness beyond \(N=18\), the remaining local cover must handle rank-zero branches, rank-one states with the unresolved common-radical obstruction, and deficient or higher collisions outside the covered block family. The real-core and non-Spin results enlarge the covered state class without settling this cover. The joint normalized-Schur, regulator-displacement, and condition-number criteria remain alternatives. Canonical density matching still needs unweighted boundary regularity; the continuous mobility-weighted density does not supply it.
 
-For universality, retain the real counterterms and use the horizontal diffusion to exclude pure Spin-orientation relaxation. The fixed-center diagonal bound is still exponentially above the unitary value, and the off-diagonal mixed-half contact remains open. The endpoint expansion now reaches \((\log N)^2/\sqrt N\), while its absolute recursion still stops at \(N\eta^2=O(1)\). Long-time correlation or an equivalent spectral-generator estimate remains necessary. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
+For universality, retain the real counterterms and separate horizontal spectral evolution from Spin-orientation relaxation. Growing-degree soft removal controls drift and low-chaos leakage, but needs a signed microscopic stability estimate beyond generic Mehler bounds. The remaining coherent direction and determinant-weighted Rice bound do not determine central linear contact. The endpoint expansion still stops above \(N^{-1/2}\); actual complex zeros rule out unrestricted continuation of one cumulant logarithm without ruling out stronger real-time decay. Long-time correlation or an equivalent spectral-generator estimate remains necessary. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.

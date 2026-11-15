@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: a continuous finite central mobility-weighted density, a uniform cutoff-removal estimate, and a fixed-center diagonal mixed-half contact bound, pending independent review. These concern eigenvalue mobility weights, not the unweighted canonical density in the original proposition. The off-diagonal mixed-half contact and its unitary comparison remain open.
 
+The subsequent [Gaussian-sphere argument](mobility-wedge-rice.md) bounds determinant-weighted factorial densities for several levels, without a covariance cutoff. The complementary [coherent-mobility lower bound](remaining-coherent-mobility.md) shows that the total five-direction residual measure still has mass at least \(cDM^{-17}\). Neither result locates that mass at zero or controls the linear off-diagonal contact. The continuity statement below is for the smooth-cutoff density; the uncut density is controlled by the stated \(L^\infty\) approximation.
+
 ## Result
 
 For sufficiently large target sizes \(N=8k+2\ge18\), write \(M=\binom N4\), \(D=2^{N/2-1}\), and \(H(J)=M^{-1/2}\sum_AJ_AQ_A\). The deterministic quartic operator estimate gives a constant

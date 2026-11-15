@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. The entry was reread in full. This note supplies uniform cumulant and resolvent-word bounds and uses them to reach an explicit logarithmic endpoint height. The argument uses finite expansions and an actual characteristic-function estimate; it does not continue a formal series to microscopic scales.
 
+The subsequent [annealed crossover theorem](annealed-crossover.md) proves that the actual mean exponential transform has its nearest complex zero at distance \(\Theta(\sqrt N)\), and identifies a non-Gaussian limiting logarithm at that scale. Thus the cumulant-logarithm radius has an actual-model obstruction. This does not exclude stronger decay along real time, and it does not extend the endpoint regulator proved here.
+
 ## Result
 
 Set
