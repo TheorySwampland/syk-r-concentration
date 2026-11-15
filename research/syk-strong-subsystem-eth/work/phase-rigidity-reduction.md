@@ -286,3 +286,5 @@ $$
 Thus maximal rigidity is compatible with a thermal fixed subsystem at the state level. Such states are not being asserted to be eigenstates of the iid Hamiltonian.
 
 Thus the unresolved step is the actual eigenvector response to the independent imaginary antisymmetric block in $K_0+V$. The positive conclusions here are the uniform nonzero ceiling (5), the exact energy-tail reduction (13)–(15), the iid breaking-strength consequence (16), and their precise connection to the pole in (17). Neither support entropy nor a small near-zero rank fraction is promoted to a vanishing phase-rigidity statement or to strong subsystem ETH.
+
+The subsequent [radial phase flow](radial-phase-flow.md) varies precisely that independent block. It retains an explicit three-level coherence term in the phase equation and the score correlation under the actual radius law. Uniform positive susceptibility and a complementary eigenvalue-gradient estimate are proved, while the signed comparison needed for vanishing rigidity remains open.

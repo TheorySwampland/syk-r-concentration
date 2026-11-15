@@ -157,3 +157,7 @@ Condition (6), equivalently $\sup_{|E|\le R}\|\sqrt L K_3P_E\|\to0$, is the addi
 The equivalent remaining target is $\sup_{|E|\le R}\|\sqrt L V_8P_E\|\to0$, by (4b). Its known operator bound is only $O(1)$ after multiplication by $\sqrt L$. The identity
 $V_8=6\mathsf P_8(R_4G)-2\mathsf P_8G^3$
 contains Clifford projections; it does not permit replacing the internal $G$ factors by the scalar energy before those projections act. No such replacement is used here.
+
+The subsequent [two-path square reduction](odd-tree-square-reduction.md) now proves $\|V_8^2-\Pi_6\mathsf P_{16}(V_8^2)\|_{L^p(\mathrm{op})}=O_p(L^{-2})$ for every fixed finite $p$. All lower Gaussian chaoses and lower Clifford grades are therefore removed from the leading column problem. The remaining estimate is the exact-eigenspace compression of the single degree-sixteen, sixth-chaos disconnected tree tensor. The [central-lift boundary](odd-current-central-lift-obstruction.md) rules out eliminating that tensor by the simplest fixed-degree commutator or globally small anticommutator lift; it does not disprove its central suppression.
+
+The complementary [exact trace calculation](odd-current-trace.md) gives $\mathbb EV_8^2=(L)_8(L^2-5L+30)/(9\binom L4^3)\,I$ and scalar trace fluctuations $O_{L^p}(L^{-4})$. Its new exact-state diagnostic retains both diagonal and full-column values and confirms that these quantities differ substantially at the tested sizes. Neither the scalar concentration nor the diagnostic supplies the remaining maximum estimate.

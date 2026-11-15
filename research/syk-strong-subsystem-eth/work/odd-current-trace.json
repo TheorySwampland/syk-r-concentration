@@ -1,0 +1,160 @@
+{
+  "cell_order": [
+    "a",
+    "b",
+    "c",
+    "ab",
+    "ac",
+    "bc",
+    "abc"
+  ],
+  "normalization": "Multiply coefficient by binom(N,4)^(-3/2)",
+  "expected_trace_square": "(N)_8*(N*N-5*N+30)/(9*binom(N,4)^3)",
+  "falling_factorial_coefficient": {
+    "8": "6",
+    "9": "4/3",
+    "10": "1/9"
+  },
+  "case": [
+    {
+      "venn_cell": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "union_size": 8,
+      "coefficient": -24,
+      "falling_factorial_weight": "6"
+    },
+    {
+      "venn_cell": [
+        3,
+        2,
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      "union_size": 9,
+      "coefficient": -8,
+      "falling_factorial_weight": "4/9"
+    },
+    {
+      "venn_cell": [
+        4,
+        2,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "union_size": 10,
+      "coefficient": 0,
+      "falling_factorial_weight": "0"
+    },
+    {
+      "venn_cell": [
+        2,
+        3,
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "union_size": 9,
+      "coefficient": -8,
+      "falling_factorial_weight": "4/9"
+    },
+    {
+      "venn_cell": [
+        3,
+        3,
+        2,
+        0,
+        1,
+        1,
+        0
+      ],
+      "union_size": 10,
+      "coefficient": -4,
+      "falling_factorial_weight": "1/27"
+    },
+    {
+      "venn_cell": [
+        2,
+        4,
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "union_size": 10,
+      "coefficient": 0,
+      "falling_factorial_weight": "0"
+    },
+    {
+      "venn_cell": [
+        2,
+        2,
+        3,
+        1,
+        0,
+        0,
+        1
+      ],
+      "union_size": 9,
+      "coefficient": -8,
+      "falling_factorial_weight": "4/9"
+    },
+    {
+      "venn_cell": [
+        3,
+        2,
+        3,
+        1,
+        0,
+        1,
+        0
+      ],
+      "union_size": 10,
+      "coefficient": -4,
+      "falling_factorial_weight": "1/27"
+    },
+    {
+      "venn_cell": [
+        2,
+        3,
+        3,
+        1,
+        1,
+        0,
+        0
+      ],
+      "union_size": 10,
+      "coefficient": -4,
+      "falling_factorial_weight": "1/27"
+    },
+    {
+      "venn_cell": [
+        2,
+        2,
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      "union_size": 10,
+      "coefficient": 0,
+      "falling_factorial_weight": "0"
+    }
+  ]
+}

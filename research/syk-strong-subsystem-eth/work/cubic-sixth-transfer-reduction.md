@@ -140,6 +140,8 @@ $$
 
 By [odd-transfer-current.md](odd-transfer-current.md), this is equivalently the same column bound for $\sqrt L\,V_8P_E$. It is a positive column problem, stronger than controlling the diagonal compression $P_EK_3P_E$ alone.
 
+The [subsequent square decomposition](odd-tree-square-reduction.md) further reduces it to $\sup_{|E|\le R}\|L P_E\mathcal T_{16}P_E\|\to0$, where $\mathcal T_{16}=\Pi_6\mathsf P_{16}(V_8^2)$; the removed terms have full operator norm $O_{L^p}(L^{-2})$. This confines the missing contribution to one explicit disconnected tree tensor, without discarding the positive full-column criterion from which it arose.
+
 The currently proved statements are
 
 $$
