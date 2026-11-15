@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. The complete [entry](../ENTRY.md) and [authoritative problem](../input/05-syk-sine2-universality.md) were read before starting this exploration.
 
-**The specified proposition remains unresolved.** Eleven exploration batches establish finite positive central density at \(N=10,18\), complete the cubic covariance subtraction, and prove that the actual invariant-weighted adaptive residual frame has Gaussian chaos gap four. Transfer estimates now permit conditioning on polynomial central windows, but the microscopic covariance remains uncontrolled. Exact rank certificates supply simple critical-zero families at every sufficiently large target size, ruling out a uniform eigenvalue-gradient shortcut. Joint Schur normalization isolates a bounded random-compression density criterion and the genuinely present balanced critical regime. The residual covariance comparison, eventual density finiteness, and canonical unfolding remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
+**The specified proposition remains unresolved.** Twelve exploration batches establish finite positive central density at \(N=10,18\), actual adaptive chaos-gap and fiber-path estimates, and transfer conditioning at every fixed \(N^{-\delta}\) with \(\delta<1/2\). Signed same-half-plane microscopic contacts are now controlled after energy averaging; mixed-half contacts retain an unknown long-time correlation. Local density bounds cover further full neighborhoods of critical families, qualifying double zeros, and low-rank simple zeros satisfying an explicit Spin-quotient criterion. The fixed-center covariance comparison, eventual density finiteness, and canonical unfolding remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
 
 ## Requirement
 
@@ -295,13 +295,17 @@ on a fixed small complex \(t\)-disk. Positivity at imaginary transfer time gives
 \]
 This is derived conditioning under the actual adaptive pair law. The transfer window may be microscopic, but its endpoint conditioning remains polynomial.
 
+The [conjugated-resolvent expansion](../work/conjugated-resolvent-expansion.md) extends this threshold to every fixed \(\delta<1/2\). An exact Gaussian integration-by-parts recursion replaces words of conjugated resolvents by mean-resolvent derivatives, with one factor \(O(N^{-1})\) for each additional pair of resolvents. At extraction depth \(K\), the remainder is \(O_K(N^{-K-1}\eta^{-2K-3})\). The supplied higher-order mean expansion, rather than the leading local law alone, bounds the finitely many required derivatives. This reaches \(\eta\ge N^{-\delta}\) for each fixed \(\delta<1/2\); constants and extraction order are not uniform at the boundary.
+
+The resulting sharp central-window short-transfer theorem holds at those same widths. The transfer-law error remains logarithmic. The interval measure bound improves to \(\widehat\nu_N([-r,r])\le C_\delta(\sqrt r+N^{-\delta})\), which extends the annealed coherent first-loop bound to physical heights \(N^{-s}\) for every fixed \(s<9/4\), when the mobility is bounded below. None of these statements supplies a mean-spacing endpoint law.
+
 The interval-mass bound also gives
 \[
 |\mathcal C^W_{N,1}(b_Ni\eta)|
 \le\frac C{a_NM}
 \left(\eta^{-3/2}+y_N^{1/5}\eta^{-2}+1\right).
 \]
-Thus the full coherent first-loop term vanishes at physical heights \(\eta=N^{-s}\) for every \(s<11/5\). This is an annealed first-loop estimate at an escaping unfolded source, not a microscopic local law or a bound for all mixed loop moments.
+The new endpoint expansion replaces \(y_N^{1/5}\) here by \(N^{-\delta}\), for any fixed \(\delta<1/2\), with a constant depending on \(\delta\). Thus the full coherent first-loop term vanishes at physical heights \(\eta=N^{-s}\) for every fixed \(s<9/4\), when the mobility is bounded below. This is an annealed first-loop estimate at an escaping unfolded source, not a microscopic local law or a bound for all mixed loop moments.
 
 ### Residual contact
 
@@ -359,6 +363,27 @@ The [adaptive Mehler estimate](../work/mehler-bound.md) gives dimension-independ
 The same nondegenerate Gram calculation extends the global residual diffusion to almost every compact five-statistic fiber. Its conditional invariant density is proportional to \(1/(R\sqrt{XZ_2Z_3Z_4})\). Each connected component has a positive fixed-\(N\) gap; no uniform mixing estimate follows.
 
 The [quantitative fiber estimate](../work/fiber-geometry.md) now controls whole stationary paths: the probability of encountering a fixed-fraction small normalization before time \(T\) is at most \(C(1+T)e^{-cN^{4/3}}\). This remains negligible for every \(T\le D^A\), with fixed \(A\). The weighted Ricci tensor also differs from the identity by \(O_{L^q}(\log N/N)\) at a Gaussian point on the normalization cutoff. This typical curvature bound is not a global bound on a fiber; neither it nor the path cutoff proves a uniform spectral gap or the unitary eigenvalue covariance.
+
+The [fiber curvature path theorem](../work/fiber-curvature-path.md) strengthens this to deterministic positive weighted curvature throughout the well-conditioned part of a typical invariant fiber. The conserved pair and one-body contractions bound its derivative operators; all tangent traces are controlled by the conserved values. With probability at least \(1-C(1+T)e^{-cN^{4/3}}\), weighted Ricci stays above \(1/2\) along the entire stationary path up to \(T\). Stopped damped parallel transport contracts there. Exceptional transport contributions still prevent a global semigroup-gradient or scalar spectral-gap conclusion.
+
+There is a separate exact [conditional frame gap](../work/orbit-frame-gap.md). Every equivariant \(V=\Lambda^4\)-valued field on a regular fiber obeys a conditional Poincaré bound with rate
+\[
+\lambda_\Sigma\ge\frac{N-4}{4M(4r/N+\sqrt F)},
+\]
+which is of order \(N^{-2}\) on typical fibers. This applies to invariant-weighted residual frames, but not to invariant scalar spectral functions. Pure Spin-orbit diffusion already has frame decay while keeping every eigenvalue fixed, so the restricted gap cannot be interpreted as eigenvalue relaxation.
+
+The [signed same-half-plane estimate](../work/same-half-contact.md) gives a genuine contact bound at microscopic regulator after averaging the common physical energy with a smooth width-\(\ell\) kernel. For \(p\) sources in one half-plane, the averaged defect is bounded by
+\[
+C_{p,\phi}\left(\frac1{a_NM}+\frac1{D^2}\right)\ell^{-p-1}.
+\]
+For two sources this vanishes at every \(\ell\gg N^{-4/3}\), and the estimate is pathwise and uniform in the Gaussian noise interpolation. It does not transfer to the specified center.
+
+For opposite-half-plane sources, [the exact time representation](../work/noise-resolvent-contact.md) instead retains
+\[
+-2\pi i\int_0^\infty t e^{-2\eta t}V_\rho(t)\,dt,
+\qquad V_\rho(t)\ge0.
+\]
+The cubic subtraction gives \(V_\rho(t)\le\rho^4\min(1,105t^8/576)\). At \(\eta\asymp D^{-1}\), the unknown correlation at \(t\asymp D\) remains. The signed interpolation error is linear in \(1-\rho\), but its current bound still requires \(1-\rho=o(D^{-2})\). Thus the mixed-half-plane and fixed-center requirements remain substantive.
 
 ## Collective-mode result
 
@@ -487,6 +512,17 @@ A separate [peeling certificate](../work/annihilator-peeling.md) proves the Gola
 
 Generic weighted sums of the resulting twenty-four- and thirty-two-Majorana blocks provide quartic-flat simple critical zeros at every \(N=8k+2\) with \(k\ge6\), and generic full and selected-octad corank one for those fixed-state annihilators. The [cross-sector Schur criterion](../work/annihilator-cross-sector.md) also gives a reusable exact cubic-return mechanism when an anticommutation cancels the quadratic return. These results establish specified nonempty critical strata at all sufficiently large sizes; they do not classify arbitrary critical states or control neighborhoods of multiple zeros.
 
+The [critical-tube theorem](../work/critical-tube-bound.md) now supplies uniform full-neighborhood estimates around compact, gapped critical families with Hessian rank at least \(r\ge3\):
+\[
+\mathbb P_{\mathrm{local}}\{|\lambda-E|\le t,\ \|\nabla\lambda\|\le\epsilon\}
+\le Ct\epsilon^{r-2}.
+\]
+It includes nonstabilizer perturbations and gives energy-local inverse-gradient moments below order \(r-2\). A [double-zero criterion](../work/multiple-zero-regularization.md) also proves bounded local density when one kernel vector is quartic-flat and the actual transition map to its partner has real rank two in \(\mathbb C\). Compact families can therefore include qualifying double collisions; low-rank transitions and higher multiplicities remain outside that cover.
+
+For simple Hessian-rank-zero or rank-one points, [balanced critical averaging](../work/balanced-critical-average.md) identifies an exact forced radical from Spin symmetry. After removing those orbit directions by a full analytic coefficient chart, a definite annihilator compression on the remaining inverse-tangent radical yields \(O(t)\) local spectral mass, provided its dimension is at least three in rank zero or two in rank one. The availability of that definite form is not proved generally; failure has an explicit positive-semidefinite moment certificate. General linear-pencil examples in [the annihilator obstruction](../work/balanced-annihilator-average.md) and the tube note show why a remote high-rank witness alone cannot settle the low-rank boundary.
+
+Finally, [multiple-pivot averaging](../work/multiple-pivot-density.md) constructs four actual joint sectors with independent \(O(N)\) noise in each, and proves a conditional partial Wegner bound away from simultaneous four-way balance and sector flatness. A constant-weight-code calculation shows that a closed quartic pivot group has rank at most three, and rank three permits no quartic noise supported in just one sector. Repeating the same sector pairing therefore cannot provide an unlimited averaging scheme.
+
 ## Source and failed approach
 
 The [literature record](../work/literature-frontier.md) documents a bounded primary-source search and verifies the current versions of the two supplied 2026 mathematical references. No theorem or counterexample for the exact proposition was found. The supplied local law reaches approximately \(N^{-1/2}\), up to logarithms; conditional on order-one central density, the target spacing is of order \(2^{-N/2}\). The eigenvector theorem also covers integrable quadratic SYK and does not settle spectral correlations.
@@ -500,4 +536,4 @@ Two failures are retained because they constrain further work:
 
 For density finiteness beyond \(N=18\), the next estimates must average actual defective remainder neighborhoods, control the joint small-Hermitian-part/small-absorption event, or extend the nonvanishing-minor construction beyond the certified stabilizer families. The regulator-displacement and condition-number criteria remain alternatives. Canonical density matching also needs uniform boundary regularity.
 
-For universality, use the complete five-direction decomposition and the actual invariant-weighted chaos gap, retaining the real counterterms. The unresolved contact is the signed higher-chaos correlation in the microscopic noise layer; generic Mehler smoothing does not evaluate it. The stationary fiber path cutoff is available, while typical positive curvature does not justify global mixing. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
+For universality, retain the real counterterms and distinguish the controlled energy-averaged same-half-plane contact from the unresolved fixed-center mixed-half hierarchy. The latter requires the long-time projected coefficient correlation or a comparison that supplies its unitary value. The endpoint expansion reaches every fixed power above \(N^{-1/2}\), not exponential resolution. Positive curvature along typical paths and an equivariant frame gap do not yet give scalar spectral relaxation. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.

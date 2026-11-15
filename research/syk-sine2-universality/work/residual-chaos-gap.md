@@ -215,6 +215,8 @@ The positive conclusion is the exact actual-frame and invariant-weighted chaos g
 
 The negative conclusion is narrower: generic Gaussian smoothing with those estimates does not yield a microscopic residual contact gain. The noise layer of width \(D^{-2}\), the value of its signed contraction, and its comparison with the unitary contact remain uncontrolled. No new density law, canonical unfolding identity, or Sine₂ limit is proved.
 
+The later [same-half-plane estimate](same-half-contact.md) controls the signed contact throughout this noise layer after common physical-energy averaging. The complementary [time representation](noise-resolvent-contact.md) shows why opposite-half-plane contacts retain an unknown positive long-time correlation. Neither result identifies the full fixed-center hierarchy.
+
 ## Source
 
 * [One-body control](one-body-control.md): the complete five-direction span, its quantitative cutoffs, and the earlier projected-component closure.

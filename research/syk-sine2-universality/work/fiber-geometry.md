@@ -272,6 +272,8 @@ Neither assertion proves a uniform fiber Poincaré inequality. The path theorem 
 
 Even a uniform coefficient-fiber mixing rate would not by itself identify the instantaneous eigenbasis covariance with the unitary contact term. Such a conclusion still requires a spectral comparison or a relaxation theorem adapted to this highly correlated quartic noise. The Sine₂ proposition and eventual finite canonical density remain unresolved.
 
+The later [fiber curvature path theorem](fiber-curvature-path.md) strengthens the curvature conclusion using the conserved invariant values: positivity holds throughout the Gram-good part of each typical fiber and along long stationary paths with exponentially small exception. The [orbit frame gap](orbit-frame-gap.md) also gives a quantitative conditional gap restricted to equivariant vector fields. Neither supplies a gap for invariant scalar spectral observables or removes the exceptional transport issue.
+
 ## Source
 
 * [Complete third-chaos projection](one-body-control.md), [third-direction control](third-direction-control.md), and [pair-invariant control](pair-invariant-control.md): normalization tails, field derivatives, divergences, and the global five-statistic diffusion.
