@@ -2,6 +2,8 @@
 
 Status: the positive Hessian contribution shared by adjacent Ky Fan cuts can be removed before Gaussian smoothing. This gives a sharper finite-noise and high-chaos bound with an explicit row-susceptibility budget, retaining any singular curvature supported on degeneracies. A separate optimality theorem proves that ordinary convex spectral decompositions, including nonlinear homogeneous ones, cannot achieve this reduction. No polynomial bound on the new budget or strong-ETH conclusion is claimed. The derivation has not received independent review.
 
+The subsequent [frequency-resolution theorem](quartic-susceptibility-resolution.md) controls the exterior row contribution and forces a larger contribution into gaps below $C/(\sqrt N\log N)$. The [ten-Majorana geometry](ten-majorana-degeneracy.md) proves the singular term vanishes at that size only. A targeted [numerical probe](noise-susceptibility-probe.md) measures the regular row at $N=10,18,26$; the general-size small-gap upper bound and singular term remain unresolved.
+
 The [entry](../ENTRY.md) was reread in full. The setup and Gaussian notation are those of [quartic-chaos-tail-bound.md](quartic-chaos-tail-bound.md): $H=\sum_IJ_IV_I$, $V_I=\Gamma_I/\sqrt M$, $M=\binom N4$, and the selected-sector dimension is $D$. Eigenvalues are increasing. Put
 
 $$
