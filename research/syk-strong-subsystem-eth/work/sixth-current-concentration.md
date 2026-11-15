@@ -120,7 +120,7 @@ Equation (4) is stated for exact eigenspaces. A broad-band statement for $U$ wou
 
 ## Remaining target
 
-For the cubic channel, the first degree-operator contribution to the sixth transfer moment is $12P_EQ_3P_E/L$. Its rescaled limit is therefore now proved to be $454656$. The full candidate cubic sixth moment is $2297856$; the second and third falling-factorial degree-operator contributions still require their own estimates.
+For the cubic channel, the first degree-operator contribution to the sixth transfer moment is $12P_EQ_3P_E/L$. Its rescaled limit is therefore proved to be $454656$. The subsequent [full sixth-transfer reduction](cubic-sixth-transfer-reduction.md) controls the second and third falling-factorial contributions and gives $2297856P_E+960L P_EK_3^\dagger K_3P_E+O_{L^2}(L^{-1/2})$. The uniform suppression of this positive odd-current square remains unproved; the scalar value $2297856$ is not yet established uniformly.
 
 Neither one additional current moment nor a finite list of transfer moments yields short-interval operator-valued spectral mass. The original task still asks for the worst exact eigenstate's fixed-subsystem reduction. No implication from (1) to that strong subsystem ETH assertion is claimed.
 

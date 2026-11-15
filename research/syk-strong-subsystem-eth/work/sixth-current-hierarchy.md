@@ -200,4 +200,4 @@ m_6(\mu^{*3})
 =2297856.
 $$
 
-The exact cubic channel polynomial additionally retains its second and third falling-factorial degree terms. Thus the completed current concentration is not by itself a proof of the cubic sixth-moment limit. Those two terms and the original exact-eigenstate subsystem assertion remain separate targets.
+The [subsequent full cubic sixth-transfer calculation](cubic-sixth-transfer-reduction.md) now controls both remaining degree terms. It retains the positive correction $960L P_EK_3^\dagger K_3P_E$ above the scalar value $2297856$, where $K_3=\sum_i d_i[G,d_i]$. Proving its uniform central column decay is a new requirement; the normalized trace bound alone does not supply it. The scalar cubic sixth-moment limit and the original exact-eigenstate subsystem assertion therefore remain unresolved.

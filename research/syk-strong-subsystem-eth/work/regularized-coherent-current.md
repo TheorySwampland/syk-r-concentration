@@ -278,3 +278,5 @@ Equations (6)–(8) are finite-resolution identities for the original iid law, a
 The negative current in (7) contains the full response (4). Neither replacing $K_\eta$ by its first chaos nor commuting the quartic covariance through the regularized Liouvillian preserves that response. The positive averaged difference does not give a negative drift for the bounded diagonal moment.
 
 No uniform estimate as $\eta\downarrow0$ is supplied for the separate current expectations or for their degree-weighted higher-chaos sum. Such an estimate, or another quantitative signed comparison, is still needed to pass from these iid identities to the exact dephased-moment damping criterion and the original eigenstate supremum.
+
+The subsequent [weighted regression hierarchy](weighted-current-regression.md) inserts the exact diagonal and bounded spectral weights, including hard central-band and amplitude selectors. It gives a positive measure identity for every moment decrement and a summable first-chaos energy bound across all orders. The higher-chaos and residual comparisons remain separate.

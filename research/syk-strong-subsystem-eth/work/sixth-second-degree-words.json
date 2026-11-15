@@ -1,0 +1,111 @@
+{
+  "purpose": "Exact disjoint-contraction word count; grouping uses anticommutators with separately bounded remainders",
+  "ordered_disjoint_pair_count": 90,
+  "compressed_word_count": 18,
+  "compressed_word": [
+    {
+      "word": "d0 d0 d1 y1",
+      "coefficient": 48
+    },
+    {
+      "word": "d0 d0 x1 x1",
+      "coefficient": 64
+    },
+    {
+      "word": "d0 d0 y1 d1",
+      "coefficient": 24
+    },
+    {
+      "word": "d0 x0 d1 x1",
+      "coefficient": 32
+    },
+    {
+      "word": "d0 x0 x1 d1",
+      "coefficient": 24
+    },
+    {
+      "word": "d0 y0 d1 d1",
+      "coefficient": 8
+    },
+    {
+      "word": "d0 d1 d0 y1",
+      "coefficient": -48
+    },
+    {
+      "word": "d0 d1 x0 x1",
+      "coefficient": -64
+    },
+    {
+      "word": "d0 d1 y0 d1",
+      "coefficient": -24
+    },
+    {
+      "word": "d0 d1 d1 y0",
+      "coefficient": 48
+    },
+    {
+      "word": "d0 d1 x1 x0",
+      "coefficient": 64
+    },
+    {
+      "word": "d0 d1 y1 d0",
+      "coefficient": 24
+    },
+    {
+      "word": "d0 x1 d0 x1",
+      "coefficient": -32
+    },
+    {
+      "word": "d0 x1 x0 d1",
+      "coefficient": -24
+    },
+    {
+      "word": "d0 x1 d1 x0",
+      "coefficient": 32
+    },
+    {
+      "word": "d0 x1 x1 d0",
+      "coefficient": 24
+    },
+    {
+      "word": "d0 y1 d0 d1",
+      "coefficient": -8
+    },
+    {
+      "word": "d0 y1 d1 d0",
+      "coefficient": 8
+    }
+  ],
+  "grouped_word": [
+    {
+      "first_pair": "dd",
+      "second_pair": "dy",
+      "coefficient": 120
+    },
+    {
+      "first_pair": "dd",
+      "second_pair": "xx",
+      "coefficient": 120
+    },
+    {
+      "first_pair": "dd",
+      "second_pair": "yd",
+      "coefficient": 40
+    },
+    {
+      "first_pair": "dx",
+      "second_pair": "dx",
+      "coefficient": 160
+    },
+    {
+      "first_pair": "dx",
+      "second_pair": "xd",
+      "coefficient": 80
+    },
+    {
+      "first_pair": "dy",
+      "second_pair": "dd",
+      "coefficient": 80
+    }
+  ]
+}
