@@ -2,6 +2,8 @@
 
 Status: for the $N=10$ positive-parity quartic family, every eigenvalue-degeneracy stratum has real codimension at least three. Therefore every Ky Fan Hessian has zero singular part, and the reduced curvature budget is exactly the expected quartic row susceptibility. The dimension-specific compression argument fails for every $N=8k+2\ge18$; no general-$N$ singular-curvature claim is made. The derivation has not received independent review.
 
+The later [global discriminant argument](global-degeneracy-curvature.md) proves codimension at least two and vanishing singular curvature at every specified size. The stronger codimension-three statement and the failure of this particular first-order compression mechanism remain specific findings of the present note.
+
 The [entry](../ENTRY.md) was read in full. This note supplies a finite-size specialization of the singular-curvature question retained in [adjacent-cut-cancellation.md](adjacent-cut-cancellation.md). The coefficient normalization has no effect on the geometry below.
 
 ## A rank two obstruction in the quadratic space

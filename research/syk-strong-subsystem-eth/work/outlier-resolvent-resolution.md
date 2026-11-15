@@ -2,6 +2,8 @@
 
 Status: complete proposed derivation, awaiting independent review. The coherent dressing theorem now implies a bound for actual full-Hamiltonian spectral vectors, uniformly over every diagonal-bath seed and every real spectral center. Their normalized outlier weight vanishes whenever the imaginary part satisfies $\eta\sqrt L\to\infty$. A relative resolvent approximation avoids polynomial prefactors in $L$ or $\eta^{-1}$. A matching approximation obstruction explains why this argument does not reach the resonant scale $\eta\asymp L^{-1/2}$ or exact eigenvectors.
 
+The subsequent [imaginary-time and weighted approximation theorem](cavity-imaginary-time-localization.md) proves the missing exponential source moment and controls polynomial growth on the entire real axis. At bounded physical detuning it extends actual full-resolvent avoidance to $\eta\sqrt L\log L\to\infty$, including below resonance. The global-interval obstruction below remains valid for that different approximation requirement; exact eigenvectors remain unresolved.
+
 The [entry](../ENTRY.md) was read in full. The input is [cubic-outlier-dressing.md](cubic-outlier-dressing.md); its bath independence and adaptive-vector quantifiers are retained. No independent-entry replacement or new numerical calculation is used.
 
 ## Full Hamiltonian and seed

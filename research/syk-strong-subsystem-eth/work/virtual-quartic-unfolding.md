@@ -2,6 +2,8 @@
 
 Status: for every size in the specified subsequence and every pair of positive-parity occupation states, a generic crossing in the diagonal quartic family has no codimension-one degeneracy germ in the full quartic coefficient space. The associated Ky Fan singular curvature vanishes in a neighborhood of each such crossing. A finite-order virtual coupling proves this even when the first-order two-state compression has rank one. Genuine rank-three degeneracy points occur arbitrarily close to these crossings. The argument does not cover arbitrary nondiagonal degeneracy components and does not prove that the global singular masses $\sigma_r$ vanish. The derivation has not received independent review.
 
+The subsequent [global restriction theorem](global-degeneracy-curvature.md) uses this local result and the multiplicity-two diagonal discriminant to exclude every ambient hypersurface factor. It thereby proves global $\sigma_r=0$ without needing to deform each nondiagonal component into a diagonal crossing. The present local proof is a key input to that extension.
+
 The [entry](../ENTRY.md) was reread in full. This addresses the occupation-pair obstruction in [the ten-Majorana geometry record](ten-majorana-degeneracy.md). The variance normalization is immaterial to the local geometry, so quartic coefficients below are unnormalized.
 
 ## A generic diagonal crossing

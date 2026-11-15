@@ -4,6 +4,8 @@ Status: the normalized mean quartic-noise row susceptibility above the establish
 
 The [entry](../ENTRY.md) was reread in full. The result uses the established positive trace-relaxation theorem from [global Dyson regularity](dyson-global-regularity.md) and [two-root factorization](two-root-factorization.md), and extends the finite-character argument in [the bilinear susceptibility record](susceptibility-lower-bound.md).
 
+Subsequent continuation: [global-degeneracy-curvature.md](global-degeneracy-curvature.md) proves every singular Ky Fan curvature term vanishes for the specified ensemble. The quantitative row estimates here are unchanged; there is no longer a separate singular-curvature contribution to bound.
+
 ## Row and transfer measure
 
 In the selected positive-parity sector, put
@@ -219,4 +221,4 @@ $$
 
 for sufficiently large $N$, since $\mathcal B_j\ge\mathbb E s_j$ and all terms are positive. It also forces at least one central row with a susceptibility of that order. Neither statement bounds the local diagonal amplitude: it measures how that amplitude can change under quartic disorder perturbations.
 
-What remains is a useful upper bound within the window in (13), together with any singular-curvature contribution for general $N$. The new exterior estimate removes the already controlled frequencies from that task; the lower bound shows that simply neglecting the unresolved window would discard the leading presently provable contribution.
+What remains is a useful upper bound within the window in (13). The subsequent global theorem eliminates singular curvature for general $N$. The exterior estimate removes the already controlled frequencies from the quantitative task; the lower bound shows that simply neglecting the unresolved window would discard the leading presently provable contribution.

@@ -2,6 +2,8 @@
 
 Status: the exact local diagonal is reduced to a source derivative, and the independent quartic law gives uniform near-evenness of the entire ordered source spectrum at scale $N^{-1}$. The sharper scale uses the subsequent cubic-specific coefficient bound. It controls finite source secants uniformly over all eigenvalue indices, but does not yet control the derivatives at zero; the precise missing quantity is an integrated microscopic curvature remainder. The derivation has not received independent review.
 
+The later [global degeneracy theorem](global-degeneracy-curvature.md) makes the simple-source-branch requirement automatic: for each fixed Hermitian $A$, almost surely all ordered branches of $H+tA$ are simple and real analytic for every real $t$. It gives no quantitative minimum gap or bound on the signed remainder below.
+
 The [entry](../ENTRY.md) was reread in full. The [realized resonant-kernel obstruction](resonant-kernel-obstruction.md) is taken as established rather than revisited. Because that obstruction concerns coherent quasimodes, this route works directly with exact eigenvalues and their derivatives.
 
 ## Exact source

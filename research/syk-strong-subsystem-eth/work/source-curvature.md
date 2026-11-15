@@ -2,6 +2,8 @@
 
 Status: deterministic identities and a quantitative sufficient criterion for the exact diagonal observable. No required source-rigidity or curvature estimate is asserted for quartic SYK. The microscopic denominators are retained throughout.
 
+The subsequent [global degeneracy theorem](global-degeneracy-curvature.md) proves that, for every fixed Hermitian source $A$, the iid selected-sector pencil $H(J)+tA$ is simple for all real $t$ almost surely. Thus the simple-branch interval assumptions below are automatic for each fixed source in this ensemble. The quantitative curvature bounds remain unproved; the general deterministic statements below retain their original hypotheses.
+
 ## Setup
 
 Work in the selected positive-parity sector, of dimension $D$, and set

@@ -1,6 +1,6 @@
 # Quartic noise susceptibility probe
 
-Status: a new finite-size probe measures the regular part of the reduced curvature budget in [adjacent-cut-cancellation.md](adjacent-cut-cancellation.md). The observed central row costs are much smaller than the cumulative Ky Fan cost at the tested sizes. This is exploratory evidence, not an asymptotic upper bound or a rare-disorder estimate. The probe does not measure singular Hessian curvature.
+Status: a finite-size probe measures the row contribution to the reduced curvature budget in [adjacent-cut-cancellation.md](adjacent-cut-cancellation.md). The subsequent [global degeneracy theorem](global-degeneracy-curvature.md) proves the singular curvature is zero, so the expectation of this row is the full reduced budget. The observed central row costs are much smaller than the cumulative Ky Fan cost at the tested sizes. This is exploratory evidence, not an asymptotic upper bound or a rare-disorder estimate. The data are unchanged.
 
 The [entry](../ENTRY.md) was reread in full. This is a new diagnostic of the exact-eigenstate source route; it does not rerun the earlier subsystem-defect checks as a research objective.
 
@@ -15,7 +15,7 @@ s_j=2\sum_{k\ne j}\frac{c_{jk}}{|E_j-E_k|}.
 \tag{1}
 $$
 
-The reduced analytic budget is $\mathcal B_j=\mathbb E s_j+\sigma_{j-1}+\sigma_j$. Equation (1) is only its regular realization-wise part. The new [ten-Majorana theorem](ten-majorana-degeneracy.md) proves $\sigma_r=0$ at $N=10$; no such conclusion is used at larger size.
+The reduced analytic budget was initially written as $\mathcal B_j=\mathbb E s_j+\sigma_{j-1}+\sigma_j$. The global degeneracy theorem now proves $\sigma_r=0$ at every specified size, so $\mathcal B_j=\mathbb E s_j$. This analytic conclusion does not change the realization-wise estimator or increase its sample count.
 
 For each Hamiltonian draw, independently draw $P=16$ quartic Gaussian perturbations $V^{(b)}=\sum_Ig_I^{(b)}V_I$ with standardized real coefficients and set
 
@@ -62,7 +62,7 @@ For comparison, the pooled mean of the realized cumulative quantity $f_{j-1}(H)+
 
 The median relative pointwise probe standard error is $8.58\%$, $4.58\%$, and $3.06\%$ for $N=10,18,26$. The $N=10$ table avoids this sampling uncertainty by using the exact coefficient sum. In the single $N=26$ sample, the row attaining the largest estimate has $E=-0.25854$, estimate $17.5967$, and pointwise standard error $1.9861$. The uncertainty of that selected maximum is larger than a fixed-row interpretation would suggest.
 
-The observed reduction from a cumulative rank-scale quantity to a row-scale quantity supports studying the cancellation budget directly. The sample count, especially one draw at $N=26$, cannot establish polynomial growth, control exceptional rows in the large-$N$ limit, or estimate the remaining singular-curvature term. No exponent is fitted.
+The observed reduction from a cumulative rank-scale quantity to a row-scale quantity supports studying the cancellation budget directly. The sample count, especially one draw at $N=26$, cannot establish polynomial growth or control exceptional rows in the large-$N$ limit. Singular curvature is eliminated by the separate theorem, not by these data. No exponent is fitted.
 
 ## Provenance and reproduction
 
