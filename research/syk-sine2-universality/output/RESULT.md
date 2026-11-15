@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. The complete [entry](../ENTRY.md) and [authoritative problem](../input/05-syk-sine2-universality.md) were read before starting this exploration.
 
-**The specified proposition remains unresolved.** Two exploration batches give partial density results and a precise conditional route from two microscopic covariance estimates to the full point-process limit. They also identify an order-one nonlinear obstruction to a proposed collective-mode approximation. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
+**The specified proposition remains unresolved.** Three exploration batches give partial density results, a conditional loop-equation route to the full point-process limit, and a proved nonradial covariance contribution in a shrinking central window. An exact coefficient flow nearly preserves the Gaussian law at the candidate microscopic translation time, but its microscopic spectral action remains uncontrolled. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
 
 ## Requirement
 
@@ -151,7 +151,35 @@ A subsequent [exact covariance projection](../work/coherent-mode.md) identifies 
 K-K^{\mathrm{rad}}\succeq
 \frac{\operatorname{diag}(W)\operatorname{diag}(W)^\top}{M\,\tau W^2}.
 \]
-Exact Gaussian moments show \(\mathbb E\tau W^2\sim144/N^2\); a moment bound gives, with probability bounded below, an eigenvalue of order at least \(D/N^6\) in the covariance orthogonal to both the trace and radial directions. This establishes an additional global mode. Its profile on central neighboring levels, and its contribution to the signed loop error, remain unproved.
+The [quartic norm concentration](../work/quartic-norm-concentration.md) proves relative concentration of \(\tau W^2\) about \(y_N\sim144/N^2\). The centered quadratic spectral direction has covariance Rayleigh quotient \((1728+o_{\mathbb P}(1))D/N^6\), orthogonal to both trace and radius. A byproduct is a total-variation Gaussian limit, with error \(O(N^{-2})\), for the normalized cubic trace \(\tau H^3\). That scalar limit is not an independence statement about the microscopic spectrum.
+
+### Central profile and translation flow
+
+The third batch locates this mode near the center. For any fixed nonnegative smooth \(\varphi\) supported in \((-1,1)\), \(r_N=N^{-\delta}\), and \(0<\delta<1/5\), the [quartic insertion calculation](../work/quartic-insertion.md) proves
+
+\[
+\frac{\tau[W\varphi(H/r_N)]}{\tau\varphi(H/r_N)}
+=-\frac{y_N}{2}\bigl(1+o_{\mathbb P}(1)\bigr).
+\]
+
+The proof combines double Gaussian integration by parts, a Hermite-two mean profile, and concentration in the polynomial-sized coefficient space. If
+\(p_i=\varphi(\lambda_i/r_N)/(D\tau\varphi(H/r_N))\),
+then these weights are supported in the shrinking central window and
+
+\[
+p^\top(K-K^{\mathrm{rad}})p
+\ge\frac{864+o_{\mathbb P}(1)}{N^6}.
+\]
+
+This is a high-probability mesoscopic covariance lower bound. It does not establish constancy of the velocity on adjacent microscopic levels.
+
+The [translation Ward identity](../work/translation-ward.md) constructs a coefficient vector field \(V\) with \(dH[V]=W\) and \(V\cdot J=0\). Its Gaussian integration-by-parts score is exactly
+\[
+S_N=(M+1)\frac{\tau H^3}{R^2},\qquad \|S_N\|_{L^q}=O_q(N).
+\]
+The associated flow is complete on each coefficient sphere. At time \(t=\theta/(b_N\beta_N)\), \(\beta_N=y_N/2\), its pushforward changes the full Gaussian coupling law by at most \(O(|\theta|N^3/D)\) in total variation. If the central velocity were nearly \(-\beta_N\) at microscopic resolution, this would produce local translation stationarity.
+
+For a cutoff-aware covariance weighting, the remaining measure score is \(O((a_NN^3)^{-1})\); derivatives of the cutoff are included. The note also combines the actual adaptive \(T^W\) and \(K^W\) contributions into an exact direction-variation drift. The microscopic velocity defect, that drift, and the covariance after removal of coherent directions remain uncontrolled. Translation stationarity alone would not determine the sine process.
 
 ## Collective-mode result
 
@@ -197,6 +225,8 @@ The same note and [critical-stratum analysis](../work/critical-stratum.md) expre
 A complementary [Pauli averaging theorem](../work/pauli-averaging.md) proves bounded mean density for families admitting a recursive commuting/anticommuting decomposition. The full quartic family contains an explicit four-vertex path that prevents this decomposition. The equivalent family-dependent bound
 \(\mathbb E\tau e^{-tH^2}\le A_N(1+t)^{-1/2}\), with finite \(A_N\), remains a concrete sufficient target. Sharp Gaussian domination and dimension-free replacements are false for general independent Pauli families.
 
+The third density investigation uses the actual allowed grades. [Graded density](../work/graded-density.md) proves a uniform conditional bound when the remainder lies in a multiplicity-collinear quadratic sector, and a rank bound \(D/16\) for every nonzero quartic block. It also gives a restricted spectral-mass bound for eigenvectors with sufficiently large overlap with a pure Gaussian state, and shows that a specified family of product-code simple-zero strata is locally integrable at every sufficiently large target size. General grade-three/four remainders and multiple-zero strata are still outside these results.
+
 ## Source and failed approach
 
 The [literature record](../work/literature-frontier.md) documents a bounded primary-source search and verifies the current versions of the two supplied 2026 mathematical references. No theorem or counterexample for the exact proposition was found. The supplied local law reaches approximately \(N^{-1/2}\), up to logarithms; conditional on order-one central density, the target spacing is of order \(2^{-N/2}\). The eigenvector theorem also covers integrable quadratic SYK and does not settle spectral correlations.
@@ -210,4 +240,4 @@ Two failures are retained because they constrain further work:
 
 The most direct finite-dimensional target is a SYK-specific bound on neighborhoods of small quartic eigenvalue gradients, with integrable constants over the remaining coefficients. A finite-\(N\) density bound would settle finiteness; identifying \(c_N\) asymptotically would require additional uniform regularity.
 
-For universality, prioritize the anchored contraction \(\mathfrak D_N\) and contact contraction \(\mathfrak B_N\) in the loop criterion. This is a sufficient bridge to the full point-process theorem and is weaker than entrywise adaptive covariance matching. For density, use the actual graded quartic remainder rather than arbitrary-remainder averaging, or prove the family-dependent heat bound. A collective-mode route must address the proved order-one nonlinear terms before claiming a small microscopic error. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
+For universality, use the exact Ward identities to handle the centrally visible coherent mode while estimating the full signed loop defect. The next missing spectral input is a microscopic, resolvent-weighted description of the \(W\) velocity or the exact adaptive direction-variation drift. Even after that mode is handled, the residual covariance must satisfy the loop criterion. For density, the full grade-three/four average and general multiple-zero strata remain the bottleneck. A collective-mode route must address the proved order-one nonlinear terms before claiming a small microscopic error. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.

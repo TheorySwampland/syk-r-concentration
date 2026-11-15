@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: exact algebra and moment bounds derived in this exploration, pending independent review. The result identifies a further global covariance direction after removing the radius. It does not locate that direction at the spectral center or prove a local translation-noise decomposition.
 
+Subsequent work proves [relative norm concentration](quartic-norm-concentration.md) and locates this contribution in a [shrinking central mesoscopic window](quartic-insertion.md). The microscopic neighboring-level profile remains open.
+
 ## Projection
 
 Use \(N=8k+2\ge18\), \(M=\binom N4\), \(D=2^{N/2-1}\), \(\tau=D^{-1}\operatorname{Tr}_{+}\), and the notation of [microscopic route](microscopic-route.md). Write

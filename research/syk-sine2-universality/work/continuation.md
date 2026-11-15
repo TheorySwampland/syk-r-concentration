@@ -1,6 +1,6 @@
 # Continuation record
 
-Date: 2026-11-15. This records two exploration batches. The full specified proposition is unresolved; the research goal must not be reported as proved or refuted.
+Date: 2026-11-15. This records three exploration batches. The full specified proposition is unresolved; the research goal must not be reported as proved or refuted.
 
 ## Resume
 
@@ -21,6 +21,10 @@ These are new arguments with full derivations, pending any separately commission
 * [Pauli averaging](pauli-averaging.md) and [heat-kernel averaging](heat-kernel-averaging.md): a bounded-density theorem for recursively commuting/anticommuting families; an explicit failure of this hypothesis for full q4; equivalence of a family-dependent heat bound with the needed spectral-mass bound; counterexamples to universal Gaussian domination.
 * [Covariance probe](covariance-probe.md): 16 samples each at \(N=10,18\), with saved code and raw JSON. The gap-based mobility ratio is close to one at these sizes. An exact scalar-translation calculation shows how the full signed loop error can cancel even when separate absolute defects do not. No actual coherent-mode decomposition or asymptotic conclusion is established.
 * [Nonradial coherent mode](coherent-mode.md): after removing the radius, the quartic part of \(H^2\) gives an exact positive covariance projection. Its squared Hilbert–Schmidt norm has expectation asymptotic to \(144/N^2\). A further global covariance eigenvalue is at least a constant times \(D/N^6\) with probability bounded below. The local central profile remains unknown.
+* [Quartic norm concentration](quartic-norm-concentration.md): \(\operatorname{Var}Y\le14y_N^2/M\) for \(Y=\tau B_4^2\); the radius-free norm satisfies \(X/y_N\to1\). The quadratic spectral Rayleigh quotient is \((1728+o_{\mathbb P}(1))D/N^6\). The normalized cubic trace has total-variation Gaussian approximation error at most \(2\sqrt{14/M}\).
+* [Quartic insertion](quartic-insertion.md): a Hermite-two profile for \(\tau[B_4f(H)]/y_N\), with concentration. In windows \(r_N=N^{-\delta}\), \(0<\delta<1/5\), the normalized central \(W\) velocity is \(-y_N/2\) in probability. Positive weights supported in that window give \(p^\top(K-K^{\rm rad})p\ge(864+o_{\mathbb P}(1))N^{-6}\). No neighboring-level constancy is proved.
+* [Translation Ward](translation-ward.md): an exact radius-preserving coefficient flow with \(dH=W\), Gaussian score \(S_N=(M+1)F/R^2\), and coupling-law TV change \(O(N^3/D)\) at the candidate translation time. Cutoff-aware weighted scores are controlled at \(O((a_NN^3)^{-1})\). Microscopic velocity and adaptive direction-variation remainders remain explicit and unbounded.
+* [Graded density](graded-density.md), [graded Clifford averaging](graded-clifford-averaging.md), and [graded stratum](graded-stratum.md): a uniform conditional bound in an actual quadratic sector; minimum nonzero quartic rank \(D/16\); a Gaussian-fidelity exclusion and restricted Wegner bound; and local integrability of a specified product-code simple-zero family at every sufficiently large target size. Full grade-three/four averaging and arbitrary multiple zeros remain open.
 
 ## Unclosed question
 
@@ -48,26 +52,28 @@ These observations limit particular routes and do not refute the SYK proposition
 
 ## Next investigation
 
-For the density clause, read [critical-zero geometry](critical-zero-geometry.md). It now gives the actual conditional subspace
+For the density clause, read [graded density](graded-density.md) and its scope limitations, then [critical-zero geometry](critical-zero-geometry.md). The actual conditional subspace is
 \(I_2\otimes(\mathcal C_1\oplus\mathcal C_4)\oplus\operatorname{span}\{\sigma_a\}\otimes(\mathcal C_2\oplus\mathcal C_3)\)
-and its matrix partial-trace constraint. Seek a bound using this structure, or prove the family-dependent heat bound for the full quartic anticommutation graph. Arbitrary-remainder averaging and further isolated commuting examples will not close the target.
+with zero matrix partial trace. The retained field plus a multiplicity-collinear quadratic remainder is now handled. The next useful bound must involve the actual grade-three/four Gaussian terms, noncollinear quadratic coupling, or general multiple-zero strata. The rank \(D/16\) bound excludes low-rank Pfaffian repairs but is not itself an integrability estimate. Repeating an isolated quadratic or commuting case will not close the target.
 
 For microscopic universality, work directly with equations (6), (8)–(9), and (15) in [stationary window](stationary-window.md). The scalar background is already anchored at \(z_0=iN^{-\delta}\), \(\delta<1/4\). The remaining task is to transport the weighted \(T\) contraction to microscopic \(z\) and identify the \(K\) contact term. Every-fixed-\(L^q\) convergence is sufficient but may be stronger than necessary; the normalized weighted expectations are the actual criterion. The deterministic candidate \(d_N=\rho_0\) separates this question from the unresolved canonical-density match.
 
 Before committing to separate absolute defect estimates, examine the combined signed right-hand side of equation (7). The common-translation calculation at the end of covariance-probe.md shows an exact Ward cancellation available in a translation-stationary setting. Establishing the relevant local stationarity or a controlled coherent-mode subtraction could be more appropriate than trying to remove each term separately. The 32 small-size samples only motivate this question; they do not establish its premise. No larger run is queued, and merely repeating these small sizes will not close the analytic gap.
 
-There is now a concrete analytic target for that question: \(W=B_4-(\tau H^3/R^2)H\) in coherent-mode.md. Its diagonal in the eigenbasis is orthogonal to the trace and radial modes and has a nontrivial global weighted correlation with the centered quadratic spectral statistic. Establish a mesoscopic description of \(\tau[B_4 f(H)]\), then determine whether the corresponding diagonal mode is almost constant in a central microscopic window. Do not infer that local shape from the global Rayleigh bound. The exact identity \(K\lambda^2=(D/M)\operatorname{diag}B_4\) and \(\operatorname{Var}(\tau H^3)=36\binom{N-4}{2}/M^2\) are available inputs.
+The mesoscopic description of \(W=B_4-(\tau H^3/R^2)H\) is now proved in quartic-insertion.md. Do not redo it as a next target. The unresolved step is its microscopic, resolvent-weighted shape or an estimate of the exact direction-variation drift in translation-ward.md, equation (20). Equation (12) isolates the unweighted velocity defect; equation (15) isolates the weighted one, including cutoff derivatives. The nearly invariant flow by itself does not prove that its spectral action is a translation.
+
+The coherent contribution must be treated as a combined signed contraction of \(T^W\) and \(K^W\), not merely a diagonal covariance. Even if this contribution is shown to cancel, the residual loop defects still need control; translation stationarity alone is also compatible with Poisson statistics. For a cutoff in \(X\), the new concentration estimate makes the retained event high probability, but does not automatically bound microscopic resolvent products on its complement.
 
 For the field-theory route, the exact finite-dimensional generating function is now recorded. A useful next step must resum the order-one crossing contractions before estimating the residual retarded/advanced fluctuations. Repeating the quadratic multiplicity sum or a semicircle saddle with only vanishing corrections cannot close the gap.
 
 ## Source and calculation
 
-The bounded literature check is in [literature frontier](literature-frontier.md). Current arXiv records were retrieved successfully on 2026-11-15 and retain the supplied local-law v3 and eigenvector v1. The second batch adds the primary-source loop characterization theorem, cited with its exact normalization in stationary-window.md. No exact-target theorem or counterexample was found. This is not a proof of universal absence from the literature.
+The bounded literature check is in [literature frontier](literature-frontier.md). Current arXiv records were retrieved successfully on 2026-11-15 and retain the supplied local-law v3 and eigenvector v1. The second batch adds the primary-source loop characterization theorem. The third uses Tropp's Gaussian matrix-series bound in polynomial dimension and Nourdin–Peccati's scalar Stein bound, with primary citations in the relevant notes. No new broad status search was performed. No exact-target theorem or counterexample has been identified.
 
-The algebraic checks use small exact combinatorial calculations. Use uv run for Python execution. The covariance probe at \(N=10,18\) completed with 16 samples per size, approximately one second runtime and 63.9 MiB peak resident memory. Its code, raw JSON, checks, and limitations are saved. No numerical process remains live, and its finite-size results cannot prove the limiting theorem.
+The algebraic checks use small exact combinatorial calculations. Use uv run for Python execution. The covariance probe at \(N=10,18\) completed in the second batch with 16 samples per size, approximately one second runtime and 63.9 MiB peak resident memory. Its code, raw JSON, checks, and limitations are saved. The third batch used analytic derivations only. No numerical process remains live, and the probe cannot prove the limiting theorem.
 
 ## Collaboration
 
-The first batch separated central-density geometry, exact microscopic dynamics, literature and collective modes, and a complementary density-upper-bound route. The second focused on actual conditional geometry, Pauli averaging, weighted loop equations, and the nonlinear generating function. Exploration took priority over repeated independent checking, in accordance with the entry.
+The first batch separated central-density geometry, exact microscopic dynamics, literature and collective modes, and a complementary density-upper-bound route. The second focused on actual conditional geometry, Pauli averaging, weighted loop equations, and the nonlinear generating function. The third connected coefficient norm concentration, the central insertion profile, and a near-invariant Ward flow, while advancing actual-grade density bounds. Exploration took priority over repeated independent checking, in accordance with the entry.
 
 Other research units had concurrent tracked and untracked changes in the shared worktree. Preserve them. Commit this unit by explicit paths and synchronize only without moving or clearing other work.
