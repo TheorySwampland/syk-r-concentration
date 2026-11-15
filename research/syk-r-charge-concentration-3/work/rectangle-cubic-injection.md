@@ -31,7 +31,7 @@ $$
 \tag{2}
 $$
 
-The proof below is self-contained apart from the already proved [stable-degree injection theorem, equation (18)](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-stable-accretivity.md). That theorem injects every actual source component of total degree at most $p-1$ and therefore covers all degrees at most six in the stated range.
+The proof below is self-contained apart from the already proved [stable-degree injection theorem, equation (18)](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-stable-accretivity.md). That theorem injects every actual source component of total degree at most $p-1$ and therefore covers all degrees at most six in the stated range.
 
 ## Exact cubic highest basis
 

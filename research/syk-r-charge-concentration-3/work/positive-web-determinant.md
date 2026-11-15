@@ -2,7 +2,7 @@
 
 Date: 2026-10-28. Status: the full matrix formula and its matching-completion identity below are proved. They do not prove nonvanishing of the projected-power determinant. A separate uniform sign obstruction excludes a direct nonnegative path-matrix interpretation in the literal web and monomial bases, even after diagonal changes of scale.
 
-The unit [entry](../ENTRY.md) was read in full. This branch inspected the prior primitive Hodge and scalar-basis positivity limitations before considering the different web basis. The [balanced primitive-form obstruction](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-balanced-frobenius.md) and the [scalar-basis minor obstruction](scalar-boundary-minor.md) are not used as substitutes for the actual entry calculation here. No finite parameter enumeration or numerical rank calculation is used.
+The unit [entry](../ENTRY.md) was read in full. This branch inspected the prior primitive Hodge and scalar-basis positivity limitations before considering the different web basis. The [balanced primitive-form obstruction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-balanced-frobenius.md) and the [scalar-basis minor obstruction](scalar-boundary-minor.md) are not used as substitutes for the actual entry calculation here. No finite parameter enumeration or numerical rank calculation is used.
 
 ## Actual square map
 

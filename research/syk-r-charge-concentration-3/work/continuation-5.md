@@ -44,7 +44,7 @@ The rectangle branch is pursuing the complete determinantal intersection and the
 
 No finite $(q,N)$ enumeration, numerical exterior rank certificate, or physical instance calculation was used. New imported inputs are checked against primary sources at the point of use. Unchanged completed mathematics and symbolic checks are not rerun. Document checks concern new or changed files, their local links, delimiters, and whitespace; they are not independent mathematical review.
 
-Only the current research unit and temporary paths are writable for this task. Input, other units, pinned research-cache, and instruction files remain unchanged; `AGENTS2.md` was not read. Completed work is committed in natural batches and synchronized when conflict-free; ongoing drafts remain in place.
+Only the current research unit and temporary paths are writable for this task. Input, other units, pinned research-atlas-cache, and instruction files remain unchanged; `AGENTS2.md` was not read. Completed work is committed in natural batches and synchronized when conflict-free; ongoing drafts remain in place.
 
 ## Continuing handle
 

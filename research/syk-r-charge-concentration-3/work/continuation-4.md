@@ -40,7 +40,7 @@ No finite $(q,N)$ enumeration, physical exterior-matrix computation, or numerica
 
 The root flagged only concrete presentation issues encountered in new proof text: missing literal plus signs in a collision band formula and the Capelli invariant-block identity, and a stray comma in the Bethe subleading display. Branch authors retained ownership of those corrections. No mathematical review campaign was added.
 
-Input files, other research units, pinned research-cache, `AGENTS.md`, and repository instructions remain unchanged. `AGENTS2.md` was not read. Natural batches are committed and synchronized when conflict-free without moving or removing ongoing drafts.
+Input files, other research units, pinned research-atlas-cache, `AGENTS.md`, and repository instructions remain unchanged. `AGENTS2.md` was not read. Natural batches are committed and synchronized when conflict-free without moving or removing ongoing drafts.
 
 ## Continuing handle
 

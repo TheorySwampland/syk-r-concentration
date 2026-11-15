@@ -22,7 +22,7 @@ $$
 =\delta_{\lambda\mu}2^{-\ell(\lambda)}z_\lambda.
 $$
 
-The pinned [stable accretivity result](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-stable-accretivity.md) gives, for $n\ge2$,
+The pinned [stable accretivity result](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-stable-accretivity.md) gives, for $n\ge2$,
 
 $$
 \operatorname{Re}\langle F,TF\rangle_{1/2}

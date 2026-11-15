@@ -185,7 +185,7 @@ $$
 
 Indeed the second term is the rank of $f_w^2$ restricted to the image of the first map. This is an identity for one actual w, without an independence assumption between different powers.
 
-The inherited [generic weighted-lowering theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/weighted-lowering-generic.md) makes the map in (10) onto whenever
+The inherited [generic weighted-lowering theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/weighted-lowering-generic.md) makes the map in (10) onto whenever
 
 $$
 4s\ge3(s+1+K)-K,

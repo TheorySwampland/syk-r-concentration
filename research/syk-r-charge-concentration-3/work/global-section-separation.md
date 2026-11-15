@@ -30,7 +30,7 @@ $$
 
 is injective. Its image is $I_t$.
 
-The inherited [global kernel identification](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-kernel-bundle.md) gives
+The inherited [global kernel identification](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-kernel-bundle.md) gives
 
 $$
 H^0(\mathbb P(U),\mathcal K(1))\cong\operatorname{Soc}(F/I)_{t-1}.

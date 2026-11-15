@@ -279,7 +279,7 @@ $$
 
 For $r\ge2$, the Hankel determinant verifies effectiveness at this boundary as well: $n\ge2j-2$, and equality can occur only at $r=j=k=2$, where the infinity multiplicity is one. The divisor is non-redundant because its curve multiplicity is one. Subsets containing the infinity point shift the correction argument down by $k\ge1$, so they add no extra curve correction. Higher secant terms vanish by their binomial degree bounds, exactly as in (13).
 
-For $r=1$, the same statement is the adjacent-dimension formula of the inherited [weighted-lowering power theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/weighted-lowering-generic.md), extended to distinct weights by [the transport theorem](conformal-kernel.md). This also covers the empty-system edge cases without applying an effectiveness hypothesis to them.
+For $r=1$, the same statement is the adjacent-dimension formula of the inherited [weighted-lowering power theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/weighted-lowering-generic.md), extended to distinct weights by [the transport theorem](conformal-kernel.md). This also covers the empty-system edge cases without applying an effectiveness hypothesis to them.
 
 Hence the sharp power boundary is
 

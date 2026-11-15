@@ -4,7 +4,7 @@ Date: 2026-10-28. This is the first research batch in this unit. The complete ob
 
 ## Starting state
 
-The unit initially contained only its entry and two input documents; the worktree was clean. The root entry was read in full, followed by the authoritative proposition and input provenance. The older unit's result was read selectively at the relevant reduction and route summaries. The research-cache result and its linked dependencies were accessed at pinned commit `3849a09b2b61bb6bf30c028093dedc8b27f6e213`, which was also the local cache HEAD.
+The unit initially contained only its entry and two input documents; the worktree was clean. The root entry was read in full, followed by the authoritative proposition and input provenance. The older unit's result was read selectively at the relevant reduction and route summaries. The research-atlas-cache result and its linked dependencies were accessed at pinned commit `3849a09b2b61bb6bf30c028093dedc8b27f6e213`, which was also the local cache HEAD.
 
 The inherited universal claim is neither proved nor refuted. Its reported complete range through $N=3q+2$ and first uniform missing group at $(N,p)=(3q+3,q+1)$ were retained as inherited results, without an independent re-review of their dependency chains. The latest cache result improves stable accretivity but leaves finite-variable admissibility and the critical determinant unresolved.
 
@@ -22,7 +22,7 @@ No finite $(q,N)$ enumeration, exterior-matrix rank calculation, or numerical ra
 
 A targeted literature search checked possible binary-form and symmetric-function identifications. The already recorded obstruction to identifying the full rectangle covariant with ordinary symmetric multiplication was retained. No external maximal-rank theorem was imported without identifying its actual map.
 
-Repository checks cover document links, whitespace, and changed-file scope. They are not mathematical validation of the universal RC statement. Inputs, `AGENTS.md`, the other units, and research-cache were left unchanged. `AGENTS2.md` was not read.
+Repository checks cover document links, whitespace, and changed-file scope. They are not mathematical validation of the universal RC statement. Inputs, `AGENTS.md`, the other units, and research-atlas-cache were left unchanged. `AGENTS2.md` was not read.
 
 ## Completion boundary
 

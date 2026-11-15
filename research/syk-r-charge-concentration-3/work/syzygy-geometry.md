@@ -6,7 +6,7 @@ The actual quotient necessarily creates polynomial pencil kernels of degree at m
 
 ## Dependency
 
-The setup and actual coefficient maps are those of the pinned research-cache attempt at commit `3849a09`, especially [symplectic-line-pencil.md](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-line-pencil.md), [symplectic-kernel-bundle.md](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-kernel-bundle.md), and [RESULT-10.md](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/output/RESULT-10.md).
+The setup and actual coefficient maps are those of the pinned research-atlas-cache attempt at commit `3849a09`, especially [symplectic-line-pencil.md](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-line-pencil.md), [symplectic-kernel-bundle.md](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-kernel-bundle.md), and [RESULT-10.md](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/output/RESULT-10.md).
 
 Put $q=2s+3$, $s\ge2$. Let $W$ be symplectic of dimension $6s+2$, let $D=L^s$, and retain the actual base map and first-layer maps
 

@@ -10,7 +10,7 @@ E_r=e_r[2X],\qquad D_r=h_r^\perp,
 \qquad T=T_n=\sum_{r=0}^{n}c_rM_{E_r}D_r.
 $$
 
-The [pinned accretivity theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/parity-sensitive-accretivity.md) makes $T$ invertible in every degree at most $n+1$. This established fact is reused. The target is
+The [pinned accretivity theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/parity-sensitive-accretivity.md) makes $T$ invertible in every degree at most $n+1$. This established fact is reused. The target is
 
 $$
 \gamma_n=(T^{-1}e_{n+1})[1].

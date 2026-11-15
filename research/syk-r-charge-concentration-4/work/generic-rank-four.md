@@ -57,7 +57,7 @@ Equation (2) is an absence theorem for the entire rank-at-most-three locus, not 
 
 For each nonresonant physical depth, proper projection of the closed incidence of actual nets and projective sources gives a nonempty actual-net open with the same absence. The same fixed witness works simultaneously for all nonresonant depths, of which there are finitely many for a fixed \(q\).
 
-The depth-zero block \(M_{0,2}\) uses its separately accepted complete generic injection, retained in the [full second-label-two source](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-three-space/work/all-depth-five-shadow.md), Section 7. That generic open is not asserted to contain the fixed spin witness; its known fixed-witness resonance is respected.
+The depth-zero block \(M_{0,2}\) uses its separately accepted complete generic injection, retained in the [full second-label-two source](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-three-space/work/all-depth-five-shadow.md), Section 7. That generic open is not asserted to contain the fixed spin witness; its known fixed-witness resonance is respected.
 
 ## One common generic open and full projection
 

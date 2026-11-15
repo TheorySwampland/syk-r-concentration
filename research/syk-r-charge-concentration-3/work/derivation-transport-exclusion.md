@@ -56,7 +56,7 @@ $$
 \tag{4}
 $$
 
-The inherited [symplectic-power kernel theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-power-kernel.md), at the pinned cache commit `3849a09`, gives one actual multiplier $\alpha_0=A^s$ for which
+The inherited [symplectic-power kernel theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-power-kernel.md), at the pinned cache commit `3849a09`, gives one actual multiplier $\alpha_0=A^s$ for which
 
 $$
 \operatorname{rank}(\alpha_0:V\to T)=r_s.

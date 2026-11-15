@@ -40,7 +40,7 @@ The root corrected a missing literal plus sign in the dimension formula of `mixe
 
 No finite $(q,N)$ enumeration, physical exterior-matrix computation, or numerical rank certificate was used. Symbolic certificates treat the parameter as an indeterminate and verify the displayed low-dimensional normal-coordinate identities and positivity polynomials. Their scope is not the full RC proposition. Previously completed unchanged checks were not rerun.
 
-All new mathematical results remain pending independent review. Inputs, other research units, research-cache, and repository instruction files remain unchanged. `AGENTS2.md` was not read.
+All new mathematical results remain pending independent review. Inputs, other research units, research-atlas-cache, and repository instruction files remain unchanged. `AGENTS2.md` was not read.
 
 ## Continuing obligation
 

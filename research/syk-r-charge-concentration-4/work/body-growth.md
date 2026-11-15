@@ -44,7 +44,7 @@ $$
 
 with the complete multiplicity spaces $W_{s,c}$ and the same three body operators. The multiplicity factors are $\operatorname{SL}_2$-trivial. Write $\mathcal B^{[j]}$ for the corresponding degree-$j$ target.
 
-The [pinned higher-label theorem](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/higher-label-shadow.md) supplies the following exact facts.
+The [pinned higher-label theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/higher-label-shadow.md) supplies the following exact facts.
 
 * $\Delta:\mathcal B\to\mathcal B^{[2]}$ is an isomorphism.
 * In each summand, $\operatorname{Ann}_x M_{s+t}$ is a free binary-polynomial window $\mathbb C[y,z]_t^{\,s+1}$ for $0\le t\le2c$. Multiplication by a nonzero binary polynomial is injective when both degrees stay in this window.

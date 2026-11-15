@@ -29,7 +29,7 @@ F_pR_p(a)=R_{p-1}(a)\ne0,\qquad K_p^{(p+1)}=0.}
 \tag{1}
 $$
 
-The inherited [actual interpolation theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-interpolation.md) gives
+The inherited [actual interpolation theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-interpolation.md) gives
 
 $$
 \star\bigl(h(a)R_p(a)\bigr)

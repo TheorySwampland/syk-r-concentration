@@ -183,7 +183,7 @@ For example, keep $D_0=\{-1,-2,\ldots,-(p-2)\}$, take $\alpha=0$, $\beta=1$, and
 
 [Heard--Kujawa, *Positivity and Web Bases for Specht Modules of Hecke Algebras*, Theorems 5.1.1, 5.1.3, and 5.2.1](https://arxiv.org/html/2207.00654v2#S5) concerns the transition between standard and web bases of two-row Specht modules. That positive transition is a different matrix from multiplication by the parameter-dependent projected power. It does not impose a sign on (5), and it does not supply a target-basis transformation making the actual multiplier totally nonnegative.
 
-The existing [balanced Frobenius analysis](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-balanced-frobenius.md) excludes definite first-power primitive forms by a trace argument. The present obstruction is different: it concerns four literal web/monomial entries and survives arbitrary row and column gauge, without identifying the map with a symmetric bilinear form.
+The existing [balanced Frobenius analysis](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-balanced-frobenius.md) excludes definite first-power primitive forms by a trace argument. The present obstruction is different: it concerns four literal web/monomial entries and survives arbitrary row and column gauge, without identifying the map with a symmetric bilinear form.
 
 ## Remaining full determinant
 

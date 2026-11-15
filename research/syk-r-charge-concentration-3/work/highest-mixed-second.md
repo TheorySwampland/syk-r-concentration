@@ -317,7 +317,7 @@ $$
 \tag{27}
 $$
 
-These are the established formulas in the pinned [three-cluster calculation](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-three-cluster-normal.md). The first-normal kernel decomposes into the unrestricted graph
+These are the established formulas in the pinned [three-cluster calculation](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-three-cluster-normal.md). The first-normal kernel decomposes into the unrestricted graph
 
 $$
 (v,u)=\left(v,-\frac{\mu(q)}{\nu(q)}v\right)

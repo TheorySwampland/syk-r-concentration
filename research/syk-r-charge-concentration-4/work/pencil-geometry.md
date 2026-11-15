@@ -17,7 +17,7 @@ K_\Omega=\Lambda^2\Omega:
 
 For a tensor \(a\), let \(\mathcal S(a)\) be its complete body coefficient span, let \(t(a)=\dim\mathcal S(a)\), and let \(\sigma(a)=\dim S_2\mathcal S(a)\). The latter is the actual quadratic body shadow, not the exterior shadow used in eta incidence.
 
-The accepted [five-shadow integration](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/five-shadow-closure.md), Sections 3–4, gives on one common open, for odd \(q\ge9\),
+The accepted [five-shadow integration](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/five-shadow-closure.md), Sections 3–4, gives on one common open, for odd \(q\ge9\),
 
 \[
 t(a)=2,\quad K_\Omega a=0
@@ -43,7 +43,7 @@ E_Bx=0,\qquad E_By=x,\qquad E_Bz=2y,
 \qquad \Delta=xz-y^2.
 \]
 
-We use the [accepted scalar geometry](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/scalar-shadow.md): the highest lines of \(S_d\), \(d=s-1\), are
+We use the [accepted scalar geometry](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/scalar-shadow.md): the highest lines of \(S_d\), \(d=s-1\), are
 
 \[
 \mathbb C\gamma_j,
@@ -59,7 +59,7 @@ Their quadratic shadows have dimension three for \(j=0\) and six for \(j\ge1\). 
 \tag{4}
 \]
 
-has shadow five. The [accepted reducible spin witness](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/scalar-spin.md), Sections 4–7, is injective on \(\Lambda^2U\otimes\Pi_s\) for every \(s\ge3\).
+has shadow five. The [accepted reducible spin witness](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/scalar-spin.md), Sections 4–7, is injective on \(\Lambda^2U\otimes\Pi_s\) for every \(s\ge3\).
 
 ## A complete fixed-plane list through shadow eight
 

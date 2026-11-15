@@ -83,6 +83,6 @@ The current mathematical boundary is therefore sharper: the full coefficient-lin
 
 ## Persistence boundary
 
-Only the current unit and temporary paths are written. Inputs, other research units, pinned research-cache, and repository instruction files remain unchanged. `AGENTS2.md` is not read. No finite $(q,N)$ enumeration or numerical exterior-rank certificate is authorized by this continuation.
+Only the current unit and temporary paths are written. Inputs, other research units, pinned research-atlas-cache, and repository instruction files remain unchanged. `AGENTS2.md` is not read. No finite $(q,N)$ enumeration or numerical exterior-rank certificate is authorized by this continuation.
 
 New complete derivations and explicitly unresolved checkpoints will be saved in distinct notes. Natural batches will be committed and synchronized when conflict-free without moving or removing uncommitted work. Mathematical completion remains unproved; the first uniform missing group is still $H_C^{q+1}$ at $N=3q+3$.

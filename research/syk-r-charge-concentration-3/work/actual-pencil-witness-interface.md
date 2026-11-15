@@ -2,7 +2,7 @@
 
 Date: 2026-10-28. Status: the factorization and uniform lower bound for common-derivation layers below have complete arguments; independent review remains pending. No small-kernel witness or uniform upper bound for unrestricted actual coefficient layers is constructed.
 
-The unit [entry](../ENTRY.md) was read in full. The setup is [joint-column-separation.md](joint-column-separation.md), with the line reduction read from the pinned research-cache commit `3849a09`, file `problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-line-pencil.md`. The cache was read only. No finite exterior rank calculation or parameter enumeration is used.
+The unit [entry](../ENTRY.md) was read in full. The setup is [joint-column-separation.md](joint-column-separation.md), with the line reduction read from the pinned research-atlas-cache commit `3849a09`, file `problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-line-pencil.md`. The cache was read only. No finite exterior rank calculation or parameter enumeration is used.
 
 ## Fixed actual base
 

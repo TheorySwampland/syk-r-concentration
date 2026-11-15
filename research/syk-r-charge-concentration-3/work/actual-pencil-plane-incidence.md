@@ -202,7 +202,7 @@ $$
 \beta_1=2o_s/b,\qquad\beta=\beta_0+\beta_1=\dim Q/b.
 $$
 
-The accepted [critical symmetric balancing](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/critical-even-detection.md) has source and coefficient Gram operators equal to the identity and target operator $\beta_0I$. The two odd channels have coefficient Gram norm at most $\alpha_1<1/4$ and total target operator $\beta_1I$, by the actual channel metrics used in [carrier-source-incidence.md](carrier-source-incidence.md). In particular
+The accepted [critical symmetric balancing](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/critical-even-detection.md) has source and coefficient Gram operators equal to the identity and target operator $\beta_0I$. The two odd channels have coefficient Gram norm at most $\alpha_1<1/4$ and total target operator $\beta_1I$, by the actual channel metrics used in [carrier-source-incidence.md](carrier-source-incidence.md). In particular
 
 $$
 \alpha_1+\beta_1<1,

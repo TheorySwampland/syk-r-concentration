@@ -52,7 +52,7 @@ The exact identity
 \tag{3}
 \]
 
-is inherited from the pinned [highest-evaluation note, equation (11)](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-highest-evaluation.md). It is reused here, not claimed as a new covariance theorem.
+is inherited from the pinned [highest-evaluation note, equation (11)](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-highest-evaluation.md). It is reused here, not claimed as a new covariance theorem.
 
 Since \(\delta_ne_{n+1}=0\) and \(d_{n+1}F_n=\gamma_n\), its exact consequence for the unknown inverse vector is
 

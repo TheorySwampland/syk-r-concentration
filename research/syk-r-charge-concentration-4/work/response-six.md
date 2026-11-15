@@ -2,7 +2,7 @@
 
 Date: 2026-11-01. Status: the two propositions below have complete uniform derivations; independent review is pending. They give a structural restriction and a conditional response lower bound. They do not exclude every response-five or response-six auxiliary pencil.
 
-The unit [entry](../ENTRY.md) was read in full. The actual-net hypotheses and response notation are inherited from [the auxiliary-pencil note](../../syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md) and the pinned research-cache [five-shadow closure](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/five-shadow-closure.md). No finite physical-parameter calculation is used.
+The unit [entry](../ENTRY.md) was read in full. The actual-net hypotheses and response notation are inherited from [the auxiliary-pencil note](../../syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md) and the pinned research-atlas-cache [five-shadow closure](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/five-shadow-closure.md). No finite physical-parameter calculation is used.
 
 ## Actual restriction
 
@@ -28,7 +28,7 @@ $$
 P(s,t)=\sum_{i=0}^h(-s)^it^{h-i}a_i.
 $$
 
-Consequently $D$ is intrinsic: it is the $(h+1)$-dimensional linear span of this actual Pfaffian curve. This is the same binary restriction underlying the inherited [binary compound gap](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-pencil-closure/work/binary-compound-gap.md).
+Consequently $D$ is intrinsic: it is the $(h+1)$-dimensional linear span of this actual Pfaffian curve. This is the same binary restriction underlying the inherited [binary compound gap](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-pencil-closure/work/binary-compound-gap.md).
 
 For a bivector $B$, define its polar response
 

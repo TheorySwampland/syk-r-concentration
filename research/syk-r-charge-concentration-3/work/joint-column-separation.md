@@ -13,7 +13,7 @@ T=(E/(D))_{4s},\qquad C:Z\hookrightarrow T,\qquad
 \overline T=T/CZ,
 $$
 
-with the actual base and source from the [line reduction](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-line-pencil.md). Write
+with the actual base and source from the [line reduction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-line-pencil.md). Write
 
 $$
 P=(E_{2s}/\mathbb CD)\oplus E_{2s-1}^{\oplus2}\oplus E_{2s-2},

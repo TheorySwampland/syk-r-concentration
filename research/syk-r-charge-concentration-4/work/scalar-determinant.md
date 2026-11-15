@@ -2,7 +2,7 @@
 
 Date: 2026-11-01. Status: the symbolic determinant and rank-drop theorem below have complete derivations; independent review is pending. They constrain a possible rank-three raw source and do not establish its exclusion, eta injection, or RC.
 
-The accepted [scalar body presentation](https://github.com/ACACIA0047/research-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/scalar-shadow.md) identifies the depth-three critical source with ternary quadratics and its target with quartics modulo the harmonic Cartan summand. This note uses that complete quotient. It does not sample physical parameter pairs or numerical exterior ranks.
+The accepted [scalar body presentation](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/scalar-shadow.md) identifies the depth-three critical source with ternary quadratics and its target with quartics modulo the harmonic Cartan summand. This note uses that complete quotient. It does not sample physical parameter pairs or numerical exterior ranks.
 
 ## The actual multiplication operator
 

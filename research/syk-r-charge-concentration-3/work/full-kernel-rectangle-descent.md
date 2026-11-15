@@ -263,7 +263,7 @@ Scalar multiplication cannot repair a failure of (16): the rectangle span is an 
 
 ## Positive implication when the width test passes
 
-The pinned [exact rectangle action theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-rectangle-operator.md) says, with exactly the sign in (18),
+The pinned [exact rectangle action theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-rectangle-operator.md) says, with exactly the sign in (18),
 
 $$
 \boxed{

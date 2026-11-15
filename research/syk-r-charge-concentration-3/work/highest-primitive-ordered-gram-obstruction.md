@@ -2,7 +2,7 @@
 
 Date: 2026-10-28. Status: a uniform obstruction to the standard ordered Gram criterion is proved below. It persists after restricting the critical source to its highest primitive summand and is stronger than the earlier scalar obstruction. It does not produce an actual pencil kernel or rule out a more refined rank-stratum argument.
 
-The unit [entry](../ENTRY.md) was reread in full. The accepted highest-primitive injection is used, without rechecking it. Its inherited source is [pencil-top-primitive.md, Section 6](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/pencil-top-primitive.md); the present unit's [global-section-top-primitive.md](global-section-top-primitive.md) records the same remaining independent highest-primitive pair. No finite physical parameter enumeration or numerical rank certificate is used.
+The unit [entry](../ENTRY.md) was reread in full. The accepted highest-primitive injection is used, without rechecking it. Its inherited source is [pencil-top-primitive.md, Section 6](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/pencil-top-primitive.md); the present unit's [global-section-top-primitive.md](global-section-top-primitive.md) records the same remaining independent highest-primitive pair. No finite physical parameter enumeration or numerical rank certificate is used.
 
 ## The actual three-row tensor
 
@@ -73,7 +73,7 @@ $$
 \tag{3}
 $$
 
-Indeed, the tensor norm on that source subspace is $d_B$, while the supported coefficient projection has dimension $d_A$ and trace at most $d_A\|G_{\mathrm{coefficient}}\|_{\mathrm{op}}$. This is the dimension-channel argument from the inherited [scalar obstruction](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/line-pencil-gram-obstruction.md); no assumption of invariant metrics is needed.
+Indeed, the tensor norm on that source subspace is $d_B$, while the supported coefficient projection has dimension $d_A$ and trace at most $d_A\|G_{\mathrm{coefficient}}\|_{\mathrm{op}}$. This is the dimension-channel argument from the inherited [scalar obstruction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/line-pencil-gram-obstruction.md); no assumption of invariant metrics is needed.
 
 Thus a block containing the highest critical channel has
 

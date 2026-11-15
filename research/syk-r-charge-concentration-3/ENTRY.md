@@ -22,7 +22,7 @@ Physics Atlas #39：[Finite-N R-charge concentration in the standard N=2 SYK mod
 
 * 本机配置：计算资源为 Apple M2（8 核 CPU）、24 GiB 内存和约 100 GiB 可用硬盘；计算工具有 Wolfram Language、SageMath 和 Python，不限于所列工具。
 * 子智能体：最多 32 个并发子智能体，**积极使用**。
-* 文件操作：允许读写本单元和临时目录；输入中引用的本仓库其它研究单元与 research-cache 中的尝试可只读访问。
+* 文件操作：允许读写本单元和临时目录；输入中引用的本仓库其它研究单元与 research-atlas-cache 中的尝试可只读访问。
 * 联网：允许检索研究文献、查找工具文档、下载工具和依赖。
 
 ## 问题界定

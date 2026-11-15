@@ -52,7 +52,7 @@ $$
 \tag{2}
 $$
 
-This is the general zero-cluster filter computation in the pinned [all-order cluster reduction](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-all-order-cluster.md), applied with old ambient size $3r+1$. In particular $f^3g=0$.
+This is the general zero-cluster filter computation in the pinned [all-order cluster reduction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-all-order-cluster.md), applied with old ambient size $3r+1$. In particular $f^3g=0$.
 
 Write the ordinary core Lefschetz decomposition as
 
@@ -145,7 +145,7 @@ I=M_{\Lambda G}: (T_{\rm old})_r
 \xrightarrow{\sim}(T_{\rm old})_{2r+1}.
 $$
 
-It remains invertible for generic core weights with the old pair fixed at zero. The actual witness in the pinned [forced-kernel theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-forced-kernel.md) can be chosen with $r$ weight-one sites in the core and all other sites weight zero, including this pair. At that witness, the residual raising exponent for $\Lambda G$ is $r+1$, larger than its source degree $r$. The theorem therefore gives the required square inverse at this same specialization. Openness gives the generic core statement.
+It remains invertible for generic core weights with the old pair fixed at zero. The actual witness in the pinned [forced-kernel theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-forced-kernel.md) can be chosen with $r$ weight-one sites in the core and all other sites weight zero, including this pair. At that witness, the residual raising exponent for $\Lambda G$ is $r+1$, larger than its source degree $r$. The theorem therefore gives the required square inverse at this same specialization. Openness gives the generic core statement.
 
 Its exact parity blocks are
 

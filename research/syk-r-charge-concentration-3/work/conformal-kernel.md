@@ -2,7 +2,7 @@
 
 Date: 2026-10-28. Status: proved below, with independent review pending. The kernel line left by the mixed collision calculation has an explicit rational generator, a primitive polynomial generator of minimal degree, and a flat transport equation. The transport argument also proves that every primitive weighted-lowering power has constant rank on the entire distinct-weight locus, extending the inherited generic-rank formula. The central line's next squared weight symbol is nonzero. A genuine fourth collision normal must nevertheless retain companion symbols and source corrections, because an explicit projective identity can cancel that next symbol.
 
-The [entry](../ENTRY.md) was read in full. The only inherited rank input is the pinned [generic weighted lowering theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/weighted-lowering-generic.md): its central specialization gives generic kernel dimension one. Everything identifying and transporting that line below is proved directly. No finite parameter enumeration or exterior-matrix rank certificate is used.
+The [entry](../ENTRY.md) was read in full. The only inherited rank input is the pinned [generic weighted lowering theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/weighted-lowering-generic.md): its central specialization gives generic kernel dimension one. Everything identifying and transporting that line below is proved directly. No finite parameter enumeration or exterior-matrix rank certificate is used.
 
 ## Setup
 

@@ -220,7 +220,7 @@ m_{g(t)}:T'_{p-1}\longrightarrow T'_{2p-1}.
 \tag{15}
 $$
 
-The precise source is [projected-power-collision-reduction.md, Section 4, Theorem 4, equation (F6), pinned at `3849a09`](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-collision-reduction.md), with zero-cluster size $a=1$. Translate all original weights by $-a_i$; the final site has weight zero and the theorem's old-site coefficient is exactly $g(t)$. This is a dominant affine reparametrization. This accepted invertibility input is used without an additional review.
+The precise source is [projected-power-collision-reduction.md, Section 4, Theorem 4, equation (F6), pinned at `3849a09`](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-collision-reduction.md), with zero-cluster size $a=1$. Translate all original weights by $-a_i$; the final site has weight zero and the theorem's old-site coefficient is exactly $g(t)$. This is a dominant affine reparametrization. This accepted invertibility input is used without an additional review.
 
 On this generic open set define the actual rational operator
 

@@ -24,7 +24,7 @@ F_n=T_n^{-1}e_p,\qquad
 \tag{1}
 \]
 
-Here the inverse is on the whole \(\Lambda_p\). Its existence is the inherited [stable accretivity theorem](https://github.com/ACACIA0047/research-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-stable-accretivity.md). In particular, for the positive Hermitian Fock form
+Here the inverse is on the whole \(\Lambda_p\). Its existence is the inherited [stable accretivity theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-stable-accretivity.md). In particular, for the positive Hermitian Fock form
 
 \[
 \langle p_\lambda,p_\mu\rangle_{1/2}
