@@ -4,6 +4,8 @@ Status: the full eighth Gaussian chaos of the eighth current has physical operat
 
 The [entry](../ENTRY.md) was reread in full. The analytic inputs are the [quartic derivative tensor estimates](sixth-middle-graph-bound.md), the [same-disorder block and partial-decoupling rule](higher-current-frame.md), and the supplied fixed-even-degree coefficient inequality recorded in [literature-route.md](literature-route.md). The previously completed coefficient enumeration was reused; it was not rerun.
 
+The subsequent [full eighth-current reduction](eighth-current-reduction.md) now controls all lower Gaussian chaoses and retains the positive correction $3840L V_8^2$ above the rescaled scalar mean $10485760$. The highest-chaos theorem here is unchanged; the unresolved scalar limit is precisely the corresponding odd-current column estimate.
+
 ## Statement
 
 Write

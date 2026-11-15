@@ -178,3 +178,5 @@ $$
 $$
 
 Its disorder expectation is now exactly bounded by $Nt_N/\epsilon$, but the maximum over exponentially many states remains separate. All computations in this note are terminal. The original strong subsystem ETH statement and the uniform scalar cubic sixth-transfer limit remain unresolved.
+
+The subsequent [growing Gaussian moment theorem](odd-current-gaussian-moment.md) gives $\mathbb E\tau V_8^{2r}\le[CrN^{-2}(1+r/N^2)^2]^r$ with constants uniform in $r$. Positive exact-energy pinching improves the exceptional fraction to $Ce^{-c\epsilon N}$, while the [central moment barrier](odd-current-central-moment-barrier.md) retains the exponential cost of a maximum. This does not change the exact covariance or scalar concentration proved here.

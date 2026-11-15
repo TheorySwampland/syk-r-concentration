@@ -4,6 +4,8 @@ Status: complete proposed finite-size reduction and obstruction, not independent
 
 The successor [quartic realization](transfer-realization.md) implements the collapsing-frequency obstruction with actual CAR probes and an exact central eigenstate of a normalized, simple-spectrum correlated quartic model. It also proves an exact pole cancellation and a weaker target-specific criterion for observables of degree divisible by four. The new [finite-size probe](transfer-rank-probe.md) resolves the criterion's terms in separate iid draws at $N=10,18,26$; it supplies no asymptotic uniform estimate.
 
+The later [positive-polynomial criterion](transfer-christoffel-criterion.md) distinguishes isotropy from identification of the full scalar law. All fixed full probe-matrix even moments converging uniformly to the actual atom-free Dyson laws would suffice for exact-state ETH. Christoffel constants at zero quantify the finite-moment estimate and decrease to zero for those laws. Such probe-matrix convergence is unproved; the collapsing-frequency examples instead retain a limiting zero mass, and the coherent-window criterion remains stronger.
+
 The [entry](../ENTRY.md), [problem](../input/63-syk-strong-subsystem-eth.md), and [input authority statement](../input/README.md) were read before the existing report. This direction uses the rank of the opposite-parity eigenspace at the exact source energy. It differs from scalar transfer moments, channel estimates, and a coherent quasimode argument.
 
 ## A positive transfer matrix
