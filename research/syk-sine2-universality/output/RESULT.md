@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. The complete [entry](../ENTRY.md) and [authoritative problem](../input/05-syk-sine2-universality.md) were read before starting this exploration.
 
-**The specified proposition remains unresolved.** Nine exploration batches establish finite positive central density at \(N=10,18\), explicit convergence rates for deterministic and adaptive energy-transfer measures, and quantitative control of a third coefficient direction in the microscopic loop. New density estimates handle actual weighted crossings and coupling to independent cavity vectors, but not the full correlated remainder. The residual covariance comparison, eventual density finiteness, and canonical unfolding remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
+**The specified proposition remains unresolved.** Ten exploration batches establish finite positive central density at \(N=10,18\) and now remove all coefficient-frame Gaussian chaos through degree three with controlled centered microscopic loop errors. Joint adaptive transfer estimates allow conditioning on logarithmically shrinking central windows. Exact annihilator certificates establish actual simple critical zeros for two \(N=26\) states and a Golay family at every \(N=24m+2\). New density estimates permit restricted vector adaptivity but leave a joint Schur estimate unproved. The residual covariance comparison, eventual density finiteness, and canonical unfolding remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
 
 ## Requirement
 
@@ -271,6 +271,15 @@ The interval measure itself has the Gaussian central profile for \(\delta<1/3\).
 
 The [adaptive transfer theorem](../work/adaptive-transfer-limit.md) now identifies its \(\sqrt N\)-scaled transfer law as the same \(\mu_4\) obtained for a deterministic quartic. A seeded Wick expansion retains the dependence of \(W\) on the couplings. Its [uniform-order refinement](../work/adaptive-transfer-rate.md) proves the same \(O((\log\log N)^{-1/2})\) Kolmogorov rate. Consequently the diagonal fraction and every \(o(N^{-1/2})\) short-transfer mass vanish. Nevertheless, the diagonal atom has the polynomial lower bound \(\liminf N^2\omega_N^W(\{0\})\ge72\), so it cannot be discarded at exponential resolution.
 
+The [joint endpoint/transfer estimate](../work/adaptive-joint-transfer.md) strengthens this to central conditioning. For the actual normalized \(W\)-weighted pair law, with endpoint \(E=\lambda_i\) and transfer \(T=\sqrt N(\lambda_j-\lambda_i)\),
+\[
+\mathbb P_W\{|E|\le h,\ |T|\le s\}
+\le C\bigl(h+(\log N)^{-1/2}\bigr)
+\bigl(\sqrt s+(\log\log N)^{-1/2}\bigr)
++Ce^{-c\sqrt{\log N}}.
+\]
+Joint mixed-moment counting and finite-frequency factorization prove this without assuming independence. Dividing by the actual Gaussian central endpoint profile makes the conditional short-transfer weight vanish whenever \(h_N\gtrsim(\log N)^{-1/2}\) and \(s_N\to0\), even for a mean-spacing transfer window. The endpoint conditioning itself does not reach polynomial or microscopic widths.
+
 The interval-mass bound also gives
 \[
 |\mathcal C^W_{N,1}(b_Ni\eta)|
@@ -312,7 +321,25 @@ The [third-direction estimate](../work/third-direction-control.md) now controls 
 \zeta_N=\mathbb E\tau C_3^2
 \sim\frac{55296}{N^4}.
 \]
-Its lower tail is \(O(e^{-cN^{4/3}})\), enough to remove its cutoff against fixed powers of \(D\). Its Gaussian drift matrix has operator moments \(O(N^{-1})\), and its full signed microscopic loop contribution, after its own real-background subtraction, is \(O((a_NN)^{-1})\) in the required normalization. The counterterm cancels against the remaining residual drift. This makes the \(Y^{[4]}\) direction quantitatively usable after \(H,W\), but does not include projection onto \(\nabla\tau H^4\), close every third-chaos direction, or identify the residual unitary contact.
+Its lower tail is \(O(e^{-cN^{4/3}})\), enough to remove its cutoff against fixed powers of \(D\). Its Gaussian drift matrix has operator moments \(O(N^{-1})\), and its full signed microscopic loop contribution, after its own real-background subtraction, is \(O((a_NN)^{-1})\) in the required normalization. The counterterm cancels against the remaining residual drift.
+
+The tenth batch completes this degree-three subtraction. The [pair-invariant estimate](../work/pair-invariant-control.md) controls \(F_{22}=\operatorname{Tr}_{\Lambda^2}\Phi(h)^4\), where \(h=J/\sqrt M\). Its cubic gradient and \(C_3\) have the joint scaled Gram limit
+\[
+M\,\operatorname{Gram}(C_3,d_{22})
+\longrightarrow
+\begin{pmatrix}2304&288\\288&72\end{pmatrix},
+\]
+so the fourth orthogonal direction has squared norm asymptotic to \(36/M\). The [one-body calculation](../work/one-body-contraction.md) identifies the remaining invariant \(F=\operatorname{Tr}(L-4R^2I/N)^2\), where \(L_{ij}=\langle\iota_i h,\iota_jh\rangle\). Its [projection theorem](../work/one-body-control.md) gives a fifth orthogonal direction of squared norm asymptotic to \(64/M\). Both have lower tails \(Ce^{-cN^{4/3}}\), physical drift norms \(O_{L^q}(N^{-1})\), and centered loop errors \(O((a_NN)^{-1})\).
+
+The exact identity
+\[
+\tau H^4=(3-32/N)R^4+Y+F_{22}-2F
+\]
+identifies the fifth direction with the remaining fourth spectral-moment gradient, up to sign. Together the five directions annihilate the coefficient-frame chaoses \(q^{[0]},q^{[1]},q^{[2]},q^{[3]}\) at every nonreal spectral parameter. The sum of their centered errors is \(O((a_NN)^{-1})\), with exponentially negligible cutoff error. Their cutoff-defined real counterterms remain in the complementary drift.
+
+The residual frame now consists exactly of the adaptively projected chaos orders at least four. No microscopic bound for that frame has been proved. In particular, \(Y\) and \(F_{22}\) remain general coefficient invariants, so the polynomial-contact correction theorem does not automatically handle their constraints.
+
+The same nondegenerate Gram calculation extends the global residual diffusion to almost every compact five-statistic fiber. Its conditional invariant density is proportional to \(1/(R\sqrt{XZ_2Z_3Z_4})\). Each connected component has a positive fixed-\(N\) gap; no uniform mixing estimate follows.
 
 ## Collective-mode result
 
@@ -404,6 +431,10 @@ The [weighted-remainder analysis](../work/weighted-remainder-bound.md) now quant
 
 The [self-energy damping estimate](../work/self-energy-damping.md) uses actual quartic Gram identities: a sector vector with small diagonal-noise gradient has many independent off-diagonal coupling directions. It gives negative moments and simultaneous bounds over eligible bare or cavity eigenvectors. For a cubic-size deleted family, the failure probability is \(e^{-cN^3+O(N^2)}\), and the worst eligible inverse-coupling expectation is \(O(N)\). The vectors must be independent of the deleted coefficients. Their resonant spectral projections and the fully adapted Schur vectors remain uncontrolled.
 
+The [resonant and adapted refinement](../work/resonant-adapted-control.md) permits vector selection depending on those Gaussian coefficients inside an independent complex subspace of dimension \(\ell\). If the selected real Gram rank is \(r\), inverse coupling moments of order \(2p\) are finite for \(p<r/2-\ell+1\), with polynomial dependence on the conditioned Gaussian remainder. A common-triple family has \(r=N-4\) for every unit vector, without a flatness assumption. Exact scalar-pivot identities also average the resonant Gram at bare on-shell energies despite shared disorder.
+
+There is a matching obstruction: on a positive-probability actual bare-gap event, the Schur absorption satisfies \(Y_+\le C\eta I\). Thus every adapted unit vector obeys \(\mathbb E\langle\psi,Y_+\psi\rangle^{-p}\ge c\eta^{-p}\). Uniform inverse absorption alone is impossible. The density estimate must instead control its joint occurrence with a near-zero Hermitian Schur eigenvalue. That joint bound remains open.
+
 ### Resolved low-rank Hessian example
 
 The earlier nine-Pauli example has a simple critical zero with Hessian rank one. The [new complete determinant identity](../work/pauli-product-integrability.md) now resolves its local density, including all nine independent coefficient directions. An invertible analytic coordinate change puts its small eigenvalue in the exact form
@@ -418,7 +449,11 @@ The [annihilator criterion](../work/annihilator-cubic-test.md) adds an eigenstat
 
 An octad construction supplies such a witness under an explicit sector-compression hypothesis. In particular, a simple critical zero commuting with an octad that stabilizes its eigenvector cannot be a persistent indefinite rank-two product node. The construction makes no product-state assumption. It does not cover general critical states without that hypothesis, rank-zero or rank-one branches, or all multiple zeros.
 
-The [Schur-rank extension](../work/annihilator-schur-rank.md) now permits an extra compressed kernel of complex dimension \(z\): an \(m\)-dimensional protected real tangent space gives a witness of Hessian rank at least \(m-2z\). For an octad, \(m=6(N-8)\). The construction also covers specified nonmonomial stabilizing involutions. In the relevant stabilizer setting, the compressed annihilator has no additional common kernel and every other syndrome vertex lies in a four-clique, but a generic-corank bound still needs a nonvanishing-minor argument. General critical strata remain unresolved.
+The [Schur-rank extension](../work/annihilator-schur-rank.md) now permits an extra compressed kernel of complex dimension \(z\): an \(m\)-dimensional protected real tangent space gives a witness of Hessian rank at least \(m-2z\). For an octad, \(m=6(N-8)\). The construction also covers specified nonmonomial stabilizing involutions. In the relevant stabilizer setting, the compressed annihilator has no additional common kernel and every other syndrome vertex lies in a four-clique. A generic-corank conclusion requires a nonvanishing minor.
+
+The [exact rank certificate](../work/stabilizer-rank-witness.md) supplies that minor for both the Golay-plus-pair and nonproduct \([26,13,6]\) states at \(N=26\). Their \(2048\)-dimensional octad compressions have exact rank \(2047\) over \(\mathbb F_{257}\). Integer completions make the opposite sector invertible, giving full simple critical zeros and generic full corank one. Thus the earlier Hessian bounds \(4000\) and \(5096\) apply to actual nonempty strata. A block-sum construction extends simple-zero and generic compressed-corank-one existence to the Golay family at every \(N=24m+2\).
+
+A separate [peeling certificate](../work/annihilator-peeling.md) proves the Golay minor by nine exact octad reductions and a terminal three-state triangle with real phase product. The saved bit verifier passed. Bounded Reed–Muller attempts ended in exact rank obstructions for selected eight- and sixteen-state nested compressions; those failures do not determine the full annihilator rank. Arbitrary critical eigenstates and multiple-zero geometry remain unhandled.
 
 ## Source and failed approach
 
@@ -431,6 +466,6 @@ Two failures are retained because they constrain further work:
 
 ## Next step
 
-For density finiteness beyond \(N=18\), the next estimates must average the actual defective remainder neighborhoods, control resonant coupling for vectors adapted to the Schur complement, or bound generic compressed corank in the annihilator construction. The regulator-displacement and condition-number criteria remain alternatives. Canonical density matching also needs uniform boundary regularity.
+For density finiteness beyond \(N=18\), the next estimates must average actual defective remainder neighborhoods, control the joint small-Hermitian-part/small-absorption event, or extend the nonvanishing-minor construction beyond the certified stabilizer families. The regulator-displacement and condition-number criteria remain alternatives. Canonical density matching also needs uniform boundary regularity.
 
-For universality, use the controlled \(H,W,C_3\) decomposition in the combined residual criterion. Other contraction directions and the unitary contact comparison still need quantitative estimates. The deterministic and adaptive transfer rates remain far too slow and lack microscopic endpoint conditioning. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
+For universality, use the complete five-direction decomposition in the combined residual criterion, retaining its real counterterms. The unresolved object is now the projected chaos of degree at least four; another derivation of the degree-three subtraction would not address it. Joint transfer estimates reach logarithmic central conditioning, while polynomial and microscopic endpoint conditioning remain missing. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.

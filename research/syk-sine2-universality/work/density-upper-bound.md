@@ -122,7 +122,7 @@ If a member of this subspace has \(\psi\) as a simple zero eigenvector, then \(D
 \geq2(6095)-2(4095)=4000.
 \]
 
-Such a simple critical point is therefore locally integrable. The existence of a simple-zero member was not established; it is unnecessary for this conditional conclusion. Quartic-flat states by themselves are not evidence of density divergence.
+Such a simple critical point is therefore locally integrable. The later [exact annihilator certificate](stabilizer-rank-witness.md) establishes a simple-zero member and generic compressed and full corank one for this Golay state. Thus this locally integrable stratum is nonempty. Quartic-flat states by themselves are not evidence of density divergence.
 
 The script uses twelve shifted copies of \(g(x)=x^{11}+x^9+x^7+x^6+x^5+x+1\), extends each to even parity on twenty-four coordinates, and adds the final pair generator. The exact weight enumerator is
 
@@ -158,4 +158,4 @@ At an admissible mesoscopic scale \(\eta_N\), (7) and the supplied local law imp
 
 ## Remaining gap
 
-A full upper bound needs control of every angular zero stratum. A sufficient route would bound the regular coarea contribution and show that every critical simple-zero branch and every multiple-zero configuration has locally \(O(t)\) spectral mass. The Golay calculation treats one family conditionally; the Gaussian comparison pencil shows why the critical-stratum analysis cannot simply be omitted.
+A full upper bound needs control of every angular zero stratum. A sufficient route would bound the regular coarea contribution and show that every critical simple-zero branch and every multiple-zero configuration has locally \(O(t)\) spectral mass. The Golay calculation, with its later existence certificate, treats a specific nonempty family; the Gaussian comparison pencil shows why the critical-stratum analysis cannot simply be omitted.

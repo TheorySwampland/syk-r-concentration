@@ -184,7 +184,7 @@ The weight-eight span has dimension \(12\), so (9) holds. However, the full quar
 \ge2(6643)-2(4096-1)=5096.
 \]
 
-This candidate cannot refute the proposed simple-critical Hessian bound. No Hamiltonian diagonalization was performed, and existence of a simple-zero annihilator was not asserted. The script preserves the exact calculation; repeating it at the same code supplies no additional evidence toward the asymptotic theorem.
+This candidate cannot refute the proposed simple-critical Hessian bound. The tangent-rank calculation itself did not assert existence of a simple-zero annihilator. The later [exact annihilator certificate](stabilizer-rank-witness.md) supplies an integer witness, proves generic compressed and full corank one, and thereby makes this high-Hessian-rank stratum nonempty. The original script preserves the tangent calculation; repeating it at the same code supplies no additional evidence toward the asymptotic theorem.
 
 ## What is still missing
 

@@ -421,6 +421,8 @@ Because \(u\) is the component of \(c=(\sqrt M/2)\nabla Y^{[4]}\) orthogonal to 
 
 This is a coefficient-invariant direction, not a polynomial spectral null vector. No use is made of the polynomial-contact theorem to replace its target by an eigenvalue-space finite-rank correction. Nor is the entire third-chaos closure complete: other invariant gradient directions from third-chaos-structure.md remain, and the residual contact still needs a unitary comparison. If the fourth spectral moment is also projected out, the Gram analysis must be extended to that larger family; the present theorem does not silently include it.
 
+The later [pair-invariant estimate](pair-invariant-control.md) and [one-body projection theorem](one-body-control.md) extend this construction to all five directions and complete the degree-three subtraction, with controlled centered loop errors. Their additional joint Gram and derivative estimates are necessary for that extension.
+
 The Sine₂ assertion, eventual finite central density, and canonical unfolding remain unresolved.
 
 ## Source
