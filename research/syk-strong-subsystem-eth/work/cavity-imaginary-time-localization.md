@@ -4,6 +4,8 @@ Status: complete proposed derivation, awaiting independent review. The supplied 
 
 The subsequent [spin-window construction](spin-window-outlier-obstruction.md) shows that the coherent window condition at the end cannot follow from independent spin invariance, matching coefficient covariance, small outlier rank, and single-state dressing avoidance alone. Its correlated quartic clock violates the physical Jacobian bound exponentially, leaving that stronger iid input available to exclude the mechanism.
 
+The later [actual iid window lower bound](outlier-window-lower-bound.md) goes further: the physical Jacobian controls intensity-energy commutators and makes a persisting deeper outlier generate almost fully outlying central windows at widths $r/\sqrt L$ with $r\to\infty$. Thus the broad-window avoidance condition below would force operator-level disappearance of deeper outliers. Their existence probability is unknown; the exact-state and resolvent results in this note remain at their stated quantifiers.
+
 The [entry](../ENTRY.md) was reread in full. The new step uses the Hermitian mixed-CAR similarity in [Cai–Zhan–Zlokapa, equation `eq:sim` and Corollary `cor:jacobian_high_probability`](../input/arxiv-2610.05953v1/source/main.tex), together with the retained [dressing theorem](cubic-outlier-dressing.md). It avoids the dimension loss in reconstructing a single imaginary-time Majorana from a whole operator column. No numerical calculation is needed.
 
 ## Physical normalization and local pinching
@@ -292,6 +294,6 @@ $$
 \tag{18}
 $$
 
-Thus the remaining geometric question is the outlier projection's norm on a coherent diagonal-bath energy window. For $r$ growing slowly, that window still contains exponentially many bath eigenstates. The dressing theorem for one bath eigenstate does not control its entire span.
+This gives a sufficient geometric condition through a coherent diagonal-bath energy window. For $r$ growing slowly, that window still contains exponentially many bath eigenstates. The later actual iid lower bound shows that its uniform avoidance would additionally require deeper outliers to disappear in operator norm. The dressing theorem for one bath eigenstate does not control its entire span, and exact-state outlier control need not follow this stronger route.
 
 Likewise, the product-polynomial bound ceases to force a vanishing error when $\eta\sqrt L\log L$ is bounded. It does not justify taking $\eta$ to microscopic spacings or extracting an exact full eigenvector from a pole. The new result is a genuine improvement below resonance and an actual full/bath norm-localization theorem, with these remaining coherent and microscopic limits retained.

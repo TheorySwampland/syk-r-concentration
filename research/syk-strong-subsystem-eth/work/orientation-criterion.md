@@ -2,6 +2,8 @@
 
 This note addresses whether orthogonal invariance can upgrade a uniform bound on fermionic covariance into one-mode strong ETH. It provides a sufficient entropy criterion strictly weaker than uniform covariance operator-norm decay, and an obstruction to replacing that hypothesis by a small Frobenius norm. These are derived results, not a proof or counterexample for the quartic proposition; independent review remains outstanding.
 
+The later [common-envelope criterion](common-correlation-envelope.md) extends the covering argument by replacing a uniform operator-norm error with a common positive residual envelope of trace $o(N)$. It also gives an exterior-power version for every fixed subsystem. Neither the entropy bound here nor the new envelope bound has been proved for the iid eigenstate family.
+
 ## Covariance and random orientation
 
 For a normalized parity eigenstate define the real antisymmetric covariance matrix

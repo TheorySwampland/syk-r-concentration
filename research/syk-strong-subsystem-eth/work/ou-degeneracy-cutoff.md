@@ -4,6 +4,8 @@ Status: the proved codimension-two bound permits smooth cutoffs whose Gaussian g
 
 The [entry](../ENTRY.md) was reread in full. The geometric input is [global-degeneracy-curvature.md](global-degeneracy-curvature.md): for each fixed $N=8k+2$, the closed real algebraic degeneracy set $\mathcal Z\subset\mathbb R^M$, $M=\binom N4$, has dimension at most $M-2$. Everything below is at fixed finite $N$; no size-uniform cutoff rate is claimed.
 
+The companion [buffered Gaussian-event theorem](buffered-gaussian-cutoff.md) handles a distinct typical-event restriction with an explicit probability-versus-buffer cost. It combines with these degeneracy cutoffs without requiring inverse-gap integrability; it does not eliminate the need to prove the quantitative moment comparison on that event.
+
 Write $\gamma_M$ for standardized Gaussian measure and
 
 $$

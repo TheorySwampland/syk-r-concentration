@@ -4,6 +4,8 @@ Status: the diagonal-value noise is proved to be an $O(N^{-1})$ fraction of the 
 
 The [entry](../ENTRY.md) was read in full. The notation and exact Hessian formula from [dephased-convex-flow.md](dephased-convex-flow.md) are used without rederiving them.
 
+The subsequent [regularized current calculation](regularized-coherent-current.md) proves an exact first-chaos regression and a positive averaged comparison at finite resolution for the actual iid law. Its higher-chaos energy dominates at the established logarithmic resolution; it does not close the unregularized coherent term below. [Buffered Gaussian cutoffs](buffered-gaussian-cutoff.md) separately quantify the boundary cost of a suitable typical-event restriction.
+
 ## Uniform comparison
 
 Let $\mathcal D=\mathcal D_H$ be the dephasing of any simple Hermitian $H$ in the positive-parity sector, and let $K$ be any anti-Hermitian matrix with $\tau K=0$. For the actual quartic Gaussian directions

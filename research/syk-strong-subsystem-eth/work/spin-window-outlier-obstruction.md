@@ -4,6 +4,8 @@ Status: complete proposed comparison construction, awaiting independent review. 
 
 The [entry](../ENTRY.md) was read in full. The missing quantity is the coherent bath-window norm in equation (18) of [cavity-imaginary-time-localization.md](cavity-imaginary-time-localization.md). The counterexample below keeps the small projection as an actual pure-cubic singular-value outlier rather than an arbitrary auxiliary subspace.
 
+The subsequent [actual iid implication](outlier-window-lower-bound.md) uses that stronger Jacobian input directly. Conditional on a deeper cubic outlier persisting, it forces nearly unit outlier overlap in some slowly widening central coherent window. Broad-window avoidance would therefore require operator disappearance of deeper outliers, whose probability remains unknown.
+
 ## A normalized quartic clock
 
 Let $L=8k$, $n=L/2$, and $d=2^{n-1}$. Work in positive bath parity, while defining all Clifford operators on the full bath space. In each block of eight Majoranas use the four commuting quartic involutions with supports

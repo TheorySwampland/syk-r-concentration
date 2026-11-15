@@ -1,6 +1,6 @@
 # Positive current hierarchy for transfer moments
 
-Status: exact identities reduce every single-Majorana even transfer moment to a positive current. The sixth current has a uniform central-eigenspace lower bound, an operator upper bound at the correct scale, and a scalar disorder mean with limiting value $37888/L^2$. Its uniform concentration at that value remains unproved. These new derivations await independent review.
+Status: exact identities reduce every single-Majorana even transfer moment to a positive current. The subsequent [sixth-current concentration theorem](sixth-current-concentration.md) now proves $\|P_R(L^2Q_3-37888I)P_R\|_{L^2(\mathrm{op})}=O_R(L^{-1/2})$ for every fixed broad central band. That note is the authoritative completed-batch summary, linking the full second-, fourth-, and sixth-chaos estimates and their retained finite certificates. The full cubic sixth transfer moment and the original strong subsystem ETH assertion remain unresolved. All new derivations await independent review.
 
 The [entry](../ENTRY.md) was read in full. The [fourth current limit](fourth-chaos-operator.md), [quartic-square bound](quartic-square-channel.md), and [rooted moment theorem](dynamical-limit.md) are retained inputs.
 
@@ -166,7 +166,7 @@ $$
 For clarity, this follows pointwise for every unit vector from
 $m_{2r}\ge m_4^{r-1}/m_2^{r-2}$, then uses the uniform operator estimates for $m_2$ and $m_4$. It does not invoke operator convexity of arbitrary powers.
 
-## Sixth current and its unresolved derivative
+## Sixth current derivative
 
 Put $x_i=[G,d_i]$, $y_i=[G,x_i]$, and $H_{ij}=\partial_jd_i$. The new positive current is $Q_3=-\sum_i y_i^2$. Its exact derivative is
 
@@ -180,7 +180,7 @@ $$
 
 Indeed $\partial_jx_i=\{d_j,d_i\}+[G,H_{ij}]$, and differentiating the next commutator adds $\{d_j,x_i\}$ before applying $\operatorname{ad}_G$ to that expression. Equation (13) exhibits the second Hessian current and the mixed gradient-current anticommutator that replace the preceding fourth-order Hessian structure.
 
-The operators $y_i$ are real anti-Hermitian Clifford polynomials of degrees three and seven. Therefore $Q_3$ has Clifford degrees zero, four, eight, and twelve, and Gaussian chaoses zero, two, four, and six. Establishing the desired central limit would require
+The operators $y_i$ are real anti-Hermitian Clifford polynomials of degrees three and seven. Therefore $Q_3$ has Clifford degrees zero, four, eight, and twelve, and Gaussian chaoses zero, two, four, and six. The desired central limit, now established by the [complete concentration proof](sixth-current-concentration.md), is
 
 $$
 \sup_{E\in\operatorname{spec}(G)\cap[-R,R]}
@@ -188,11 +188,11 @@ $$
 \tag{14}
 $$
 
-in probability. The Jacobian bound controls the full norm at order $L^{-2}$ but does not make its nonconstant Gaussian chaoses smaller than that order. The earlier fourth-chaos estimate for $J$ does not estimate the mixed terms or the sixth chaos in (13).
+in probability, with the stronger broad-band operator $L^2$ rate stated at the start. The Jacobian bound alone only controls the natural $L^{-2}$ size. The completed proof separately bounds all nonconstant Gaussian chaoses, using the fourth-chaos central lift, sparse Gaussian frames, and the finite eight-edge tensor contraction certificate. None is discarded merely because its disorder mean vanishes.
 
 ## Cubic sixth-moment interface
 
-For the cubic channel, its first degree-operator term is exactly $12P_EQ_3P_E/L$. If (14) were proved, it would contribute $454656$ to the rescaled sixth moment. The scalar convolution target is
+For the cubic channel, its first degree-operator term is exactly $12P_EQ_3P_E/L$. The proved limit (14) fixes its contribution to the rescaled sixth moment at $454656$. The scalar convolution target is
 
 $$
 m_6(\mu^{*3})
@@ -200,4 +200,4 @@ m_6(\mu^{*3})
 =2297856.
 $$
 
-The exact cubic channel polynomial additionally retains its second and third falling-factorial degree terms. Thus (14) is a concrete next operator-current problem, not by itself a proof of the cubic sixth-moment limit. The positivity, matching upper scale, and scalar mean above locate this missing concentration without assuming an iid-entry model or replacing a coherent source by its trace.
+The exact cubic channel polynomial additionally retains its second and third falling-factorial degree terms. Thus the completed current concentration is not by itself a proof of the cubic sixth-moment limit. Those two terms and the original exact-eigenstate subsystem assertion remain separate targets.

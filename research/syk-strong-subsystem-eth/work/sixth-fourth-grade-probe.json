@@ -1,0 +1,365 @@
+{
+  "purpose": "Exact new grade-12 contraction diagnostic",
+  "case": [
+    {
+      "name": "two_disjoint_edges",
+      "shared_label_incidence": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "union_size": 14,
+      "output_degree": 12,
+      "coefficient_in_binomial_basis": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "nonzero_pattern_count": {
+        "0": 108,
+        "1": 144,
+        "2": 36,
+        "3": 0,
+        "4": 0
+      },
+      "first_nonzero_pattern": {
+        "2": {
+          "retained": [
+            2,
+            8
+          ],
+          "value": -64
+        },
+        "1": {
+          "retained": [
+            0,
+            2,
+            8
+          ],
+          "value": -32
+        },
+        "0": {
+          "retained": [
+            0,
+            1,
+            2,
+            8
+          ],
+          "value": 128
+        }
+      },
+      "interpretation": "Sum_k coefficient[k] * binom(L-union_size,k), before M^(-3)",
+      "basis_G4_coefficient": 0,
+      "basis_R4G2_coefficient": 0,
+      "basis_GV8_coefficient": 0,
+      "degree_identity_check": true
+    },
+    {
+      "name": "two_edge_path_isolated",
+      "shared_label_incidence": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "union_size": 14,
+      "output_degree": 12,
+      "coefficient_in_binomial_basis": {
+        "0": 79872,
+        "1": -8192,
+        "2": -1024,
+        "3": 0,
+        "4": 0
+      },
+      "nonzero_pattern_count": {
+        "0": 600,
+        "1": 164,
+        "2": 8,
+        "3": 0,
+        "4": 0
+      },
+      "first_nonzero_pattern": {
+        "2": {
+          "retained": [
+            0,
+            10
+          ],
+          "value": -128
+        },
+        "1": {
+          "retained": [
+            0,
+            1,
+            10
+          ],
+          "value": -128
+        },
+        "0": {
+          "retained": [
+            0,
+            1,
+            2,
+            10
+          ],
+          "value": 576
+        }
+      },
+      "interpretation": "Sum_k coefficient[k] * binom(L-union_size,k), before M^(-3)",
+      "basis_G4_coefficient": 8,
+      "basis_R4G2_coefficient": 0,
+      "basis_GV8_coefficient": -4,
+      "degree_identity_check": true
+    },
+    {
+      "name": "double_edge_two_isolated",
+      "shared_label_incidence": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "union_size": 14,
+      "output_degree": 12,
+      "coefficient_in_binomial_basis": {
+        "0": -223232,
+        "1": -18432,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "nonzero_pattern_count": {
+        "0": 304,
+        "1": 32,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "first_nonzero_pattern": {
+        "1": {
+          "retained": [
+            0,
+            6,
+            10
+          ],
+          "value": -576
+        },
+        "0": {
+          "retained": [
+            0,
+            1,
+            6,
+            10
+          ],
+          "value": -1920
+        }
+      },
+      "interpretation": "Sum_k coefficient[k] * binom(L-union_size,k), before M^(-3)",
+      "basis_G4_coefficient": -24,
+      "basis_R4G2_coefficient": -4,
+      "basis_GV8_coefficient": 0,
+      "degree_identity_check": true
+    },
+    {
+      "name": "triple_label_internal_pair",
+      "shared_label_incidence": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "union_size": 13,
+      "output_degree": 12,
+      "coefficient_in_binomial_basis": {
+        "0": -30720,
+        "1": -32768,
+        "2": -2048,
+        "3": 0,
+        "4": 0
+      },
+      "nonzero_pattern_count": {
+        "0": 396,
+        "1": 136,
+        "2": 8,
+        "3": 0,
+        "4": 0
+      },
+      "first_nonzero_pattern": {
+        "2": {
+          "retained": [
+            0,
+            9
+          ],
+          "value": -256
+        },
+        "1": {
+          "retained": [
+            0,
+            1,
+            9
+          ],
+          "value": -768
+        },
+        "0": {
+          "retained": [
+            0,
+            1,
+            6,
+            9
+          ],
+          "value": -1152
+        }
+      },
+      "interpretation": "Sum_k coefficient[k] * binom(L-union_size,k), before M^(-3)",
+      "basis_G4_coefficient": -8,
+      "basis_R4G2_coefficient": -4,
+      "basis_GV8_coefficient": -8,
+      "degree_identity_check": true
+    },
+    {
+      "name": "triple_label_pendant_pair",
+      "shared_label_incidence": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "union_size": 13,
+      "output_degree": 12,
+      "coefficient_in_binomial_basis": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "nonzero_pattern_count": {
+        "0": 282,
+        "1": 162,
+        "2": 42,
+        "3": 0,
+        "4": 0
+      },
+      "first_nonzero_pattern": {
+        "2": {
+          "retained": [
+            0,
+            2
+          ],
+          "value": -64
+        },
+        "1": {
+          "retained": [
+            0,
+            1,
+            2
+          ],
+          "value": -320
+        },
+        "0": {
+          "retained": [
+            0,
+            1,
+            2,
+            10
+          ],
+          "value": 576
+        }
+      },
+      "interpretation": "Sum_k coefficient[k] * binom(L-union_size,k), before M^(-3)",
+      "basis_G4_coefficient": 0,
+      "basis_R4G2_coefficient": 0,
+      "basis_GV8_coefficient": 0,
+      "degree_identity_check": true
+    },
+    {
+      "name": "fourfold_label",
+      "shared_label_incidence": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "union_size": 13,
+      "output_degree": 12,
+      "coefficient_in_binomial_basis": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "nonzero_pattern_count": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "first_nonzero_pattern": {},
+      "interpretation": "Sum_k coefficient[k] * binom(L-union_size,k), before M^(-3)",
+      "basis_G4_coefficient": 0,
+      "basis_R4G2_coefficient": 0,
+      "basis_GV8_coefficient": 0,
+      "degree_identity_check": true
+    },
+    {
+      "name": "triple_label_only_degree14",
+      "shared_label_incidence": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "union_size": 14,
+      "output_degree": 14,
+      "coefficient_in_binomial_basis": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "nonzero_pattern_count": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "first_nonzero_pattern": {},
+      "interpretation": "Sum_k coefficient[k] * binom(L-union_size,k), before M^(-3)",
+      "basis_G4_coefficient": 0,
+      "basis_R4G2_coefficient": 0,
+      "basis_GV8_coefficient": 0,
+      "degree_identity_check": null
+    }
+  ]
+}
