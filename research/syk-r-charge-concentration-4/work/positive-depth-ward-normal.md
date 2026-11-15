@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: the projected Ward identity, repair cancellation, and reduced full self-normal below have complete uniform derivations, pending independent review. They extend the cancellation mechanism beyond depth zero while retaining every actual source, target, and inter-summand projection. They do not establish generic injection on every positive-depth channel.
 
+Subsequent one-site evaluation: [label two](label-two-extremal-vector.md) now has explicit finite signed formulas and closed extremal coefficients, including [the exact canonical zero](label-two-canonical-vector-zero.md). The separate [scalar-body calculation](scalar-one-site-vector.md) evaluates every nonzero-spin scalar coefficient positively and yields [a definite self-normal range](scalar-normal-positive-range.md). Higher positive labels, the remaining restricted multiplicity forms, and joint inter-spin repair are still open.
+
 The [entry](../ENTRY.md) was reread in full. The exact [Schur restriction and projected complement coefficient](body-schur-branching.md) supplies the new body operator. The invariant highest-spin projection is the one proved in [the formal normal](depth-zero-formal-normal.md); its operator proof uses only vector covariance and commuting body multipliers and therefore applies to the full body module below. No finite physical-parameter enumeration or numerical rank certificate is used.
 
 ## Actual module and normalized projected operator

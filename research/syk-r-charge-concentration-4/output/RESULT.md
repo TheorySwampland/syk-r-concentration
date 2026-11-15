@@ -44,6 +44,8 @@ The independent highest mixed coefficient $C_{q-1}$ leaves $M$ fixed and varies 
 
 The [complete highest-coefficient cancellation](../work/volume-highest-normal-cancellation.md) proves why this does not independently improve the full normal. Writing $C_{q-1}=\delta\nu$ for the actual shear derivation, it gives the chain identity $vw-v_0w_0=(m_{\delta\ell+\delta^2\nu/2})_{\rm int}-[G,D_0]$. On the full generic lower-coefficient rank open, the tangent term induces zero on $H_{D_0}$. Thus the whole first normal is independent of $C_{q-1}$, including its linear and quadratic terms. The exact shear also preserves all generic determinantal orders in $f^{-1}$. The remaining lower-family resolvent rank cannot be obtained by counting its two highest-coefficient factors as independent maps.
 
+The next independent component $C_{q-2}$ has a sharper actual input. The [quadratic-action theorem](../work/volume-quadratic-action-floor.md) proves $\dim(\Lambda^2W\,a)\ge p+3$ for every nonzero $a\in H_c^{p-1}$, improving to $p+4$ for $p\ge q+2$; deeper initial degrees retain the bound $p+r+3$. The [alternating-corner incidence](../work/alternating-corner-incidence.md) converts this into complete fixed-source coefficient codimension at least $(q-1)m$, with gains of one and two at tuple ranks two and at least three. After imposing all fixed non-top equations and retaining their repair image, it gives $f_*\le\dim\ker M\le\max\{f_*,z_*-(q-1)m\}$. Here $z_*$ is the entire remaining source dimension and $f_*$ its fixed invisible kernel. Neither has an adequate unrestricted bound, so the sufficient interior-injection thresholds remain conditional.
+
 ## An arbitrary common odd factor is insufficient
 
 The [odd-factor identity](../work/odd-factor-cohomology.md) applies to arbitrary $C=BD$ on the same full space, where $D$ has odd degree $d<q$ and $B$ has even degree $q-d$. With $Q=(D)/(BD)$, it proves
@@ -144,6 +146,20 @@ $$
 on one nonempty actual-net open, simultaneously over every scalar depth and full multiplicity. The [four-chain classification](../work/scalar-four-chain.md) and exact highest-block determinants retain every Borel raising type and all lower-rank degenerations. The [depth-three deformation](../work/scalar-polynomial-normal.md) retains the whole special kernel and its clean rank-four fiber, including ramified branches. Its nonzero normal is taken modulo rank-constrained repairs; the unrestricted first normal at that polynomial witness vanishes. Positive-label coefficient-rank-four sources remain, so no global rank-five floor is claimed.
 
 The separate [complete scalar-depth-three theorem](../work/scalar-depth-three-injection.md) now proves generic injection on the entire $M_{3,0}$ channel for every $h\ge4$, without a coefficient-rank restriction. The [exact matched spectrum](../work/scalar-depth-three-spectrum.md), [boundary](../work/scalar-depth-three-boundary.md), and [gap calculation](../work/scalar-depth-three-gap.md) retain every candidate kernel representation. For $h\ge5$, their spins are separated by more than two and each has a nonzero reduced quadrupole normal. The forced $h=4$ exception requires the full coupled kernel $R_3\oplus R_4\oplus R_5\oplus R_6\oplus R_7\oplus R_9$; the [joint normal](../work/scalar-depth-three-normal.md) repairs its two axial radical lines with exact biaxial Schur coefficient $500/289$. One actual relative deformation supplies a full-channel witness in every case.
+
+## Uniform scalar normal
+
+The scalar body now has a separate uniform normal calculation. For every nontrivial physical scalar channel $M_{s,0}$, $1\le s\le h$, the [complete one-site theorem](../work/scalar-one-site-vector.md) constructs every actual next-kernel embedding and evaluates, for $j_a=h+s-2a>0$,
+
+$$
+\boxed{\gamma_a=
+\frac{(h-a)(h+s-a+1)(2a+1)(2s-2a+1)}
+{(2s+1)j_a(j_a+1)}>0.}
+$$
+
+This uses a sphere-normalized top harmonic, with the complete positive Gram recurrence retained. The [scalar normal theorem](../work/scalar-normal-positive-range.md) proves nondegeneracy of the entire self-spin multiplicity form whenever $T(T+1)>s(2h-s+1)$, and also at $h=s,T=h$ by excluding the zero-parameter-spin Pfaffian line from the actual first image.
+
+The [Gaussian harmonic normal](../work/scalar-gaussian-normal.md) gives a complete kernel model $F_X=(\Lambda^2\Omega)X\in\mathcal H_{s+1}$, injective highest-harmonic source projection, and the exact relative normal $2^ss!\,\mathbb E[(\xi^{\mathsf T}G\xi)X^{\mathsf T}F_Z]$. Its uniform kernel-spin bound implies that every self-spin normal is nondegenerate if $h>2s(2s+1)C_{s-1}+s-1$, where $C_d=\binom{d+1/2}{\lfloor d/2\rfloor}$. This does not remove couplings between distinct kernel spins or prove the full joint normal invertible. The invariant scalar channel $s=h+1$ remains outside these statements.
 
 ## Improved eta threshold and the full kernel budget
 
@@ -249,6 +265,8 @@ $$
 
 The complete matched next kernel has character $\bigoplus_{a=0}^sR_{h+s-2a}$, independent of the positive label $c$. The one-site vector compression is diagonal on these parameter spins by the rank-one selection rule. Its total-spin-$T$ entries are $\gamma_a[T(T+1)+j_a(j_a+1)-h(h+1)]/2$, with $j_a=h+s-2a$, restricted to the actual crossed and antisymmetric source image. The one-site scalars, nondegeneracy on that image, and possible inter-spin couplings remain unproved uniformly. This closes the general weighted-repair term but does not claim positive-depth injection.
 
+For label two, the [signed one-site evaluation](../work/label-two-extremal-vector.md) now gives every $\Gamma_a,\gamma_a$ by explicit factorial and angular-momentum sums, with the actual middle inverse eliminated. Both extremal sums have closed formulas: their Gram coefficients and the top vector coefficient are strictly negative in the fixed matrix-potential normalization; the bottom vector coefficient is negative off the canonical boundary and zero precisely at $s=h-1$. The [canonical theorem](../work/label-two-canonical-vector-zero.md) proves this zero directly from commuting Pfaffian products and computes its two opposite-sign body weights. Therefore a claim that every positive-label vector coefficient is nonzero is false. Interior label-two signs, higher-label coefficients, and the restricted full normal remain unresolved.
+
 The [universal label-two operator](../work/primitive-kernel-equation.md) identifies the entire target quotient of every $M_{s,2}$ with $S_s\otimes\mathbb C^3$ through $\mathcal L=\Delta-2\nabla\operatorname{div}$. Consequently its complete actual raw equation is $\mathcal L(\Omega X\Omega^{\mathsf T})=0$ for skew auxiliary matrix-valued vector polynomials $X$. The same note retains an exact primitive crossed equation, unique Cartan correction, and inverse-free antisymmetry condition; their coupled rank remains unresolved.
 
 The [uniform label-two next kernel](../work/uniform-label-two-next.md) extends the whole primitive embedding to every $h\ge\max\{2,s+1\}$:
@@ -335,6 +353,8 @@ The same note proves that two distinct node values already determine a common mi
 
 The [all-label terminal-source construction](../work/chain-terminal-source.md) now gives a literal chain subspace of dimension $T_{s,c}=c(s+1)(s+c+1)/2$ for $h\ge s+c-1$. It persists as the number of nodes increases and forces the mixed block to detect at least $hT_{s,c}$ dimensions. At depth zero, the [complete terminal theorem](../work/depth-zero-terminal-chain.md) identifies it with the whole first-coordinate kernel, of dimension $c(c+1)/2$, and gives its exact polynomial normal form. These are first-factor sources; the full mixed quotient can still remove them.
 
+The new [tail-star theorem](../work/terminal-tail-star-rank.md) computes the actual repaired mixed rank on the entire shortest terminal layer: $k\le\min(c,h)$ consecutive nonzero tail edges give rank exactly $k(h-1)(s+1)$. The full root equation forces the unique unrestricted repair into the actual null-annihilator binary module in this range; it is not imposed as a simplification. Taking $k=c$ gives generic restricted nullity at most $c(s+1)$, independent of $h$. The residual has explicit coefficients $u_i=(F/f_i)R_i$, with $R_i\in\operatorname{Sym}^s\mathbb C^2$. The next edge reaches the first binary Cartan relation and its full old-image normal remains unproved. The [null-repair theorem](../work/null-annihilator-mixed-repair.md) also identifies the exact higher-degree leakage that any unrestricted survivor must retain. Longer terminal layers and the full star kernel are not bounded by this restricted nullity.
+
 The [projection-lattice theorem](../work/chain-projection-jet.md) determines the exact local Smith orders $\min(j,h)$, $0\le j\le c+1$, and the complete terminal kernel bundle. It reduces the remaining first-coordinate image to one finite connecting map with target dimension $\max(h-c-1,0)$. The embedded image lattice stabilizes after $h\ge c+1$, while the extension still retains the later nodes. Neither the connecting rank nor the full mixed rank is inferred from those dimensions.
 
 For each actual constant-rank net, the [tangent-line bundle theorem](../work/depth-zero-tangent-bundle.md) identifies the complete depth-zero compound with a global-section map on $\mathbb P^1$. Its kernel bundle has rank $2\binom{2h+1}{2}$ and degree $-2c\binom{2h+1}{2}$; compound injection is exactly its balanced splitting $\mathcal O(-c)^{2\binom{2h+1}{2}}$. The generic full-net theorem supplies such nets, but balanced splitting for the particular cross-chain family remains unproved.
@@ -417,6 +437,8 @@ $$
 The proof keeps literal common cycles and removes poles from an incoming Laurent-series primitive. Upper semicontinuity supplies the dimension bound at every target coefficient; it does not claim that the same named cycles remain nonboundaries everywhere. An optimized seed proves that every first-wall coefficient with linear cover of dimension at most $q+1$ fails RC. The [equal-half bidegree theorem](../work/cartan-form.md) supplies another general witness obstruction, including cotangent Cartan cubics.
 
 The [paired-volume theorem](../work/block-transfer.md) constructs an actual even strong Lefschetz action on the full cohomology of paired volume blocks. The [uniform perturbation model](../work/uniform-construction.md) gives an exact sufficient odd-differential criterion in every even dimension. That rank criterion is unproved. The simplest one-generator completion fails RC, and no homogeneous contraction commutes with the actual even Lefschetz operator; the higher transfer cannot be silently discarded.
+
+The [central-component obstruction](../work/central-component-obstruction.md) rules out a different proposed volume witness unconditionally. Write $q=2h+1\ge11$, $\dim L=q$, $\dim W=2p+1$. Every coefficient $C=c+A+f\nu$ with $A\in\Lambda^hL\otimes\Lambda^{h+1}W$ fails displayed RC when $p\ge q+1$ and $p>(q^2/8)\log(7q^2)$. The original exterior complex has a literal direct summand in $L$-degrees $h-1,2h-1$ whose exact residue index is positive, whereas concentration would force that summand's index nonpositive. No body concentration or genericity assumption is used. Additional mixed coefficient components are necessary to escape this family obstruction.
 
 ## Actual quotient pencil at a first failure
 
