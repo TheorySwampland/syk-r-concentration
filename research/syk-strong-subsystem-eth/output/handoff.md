@@ -1,6 +1,6 @@
 # Pause handoff
 
-Historical quota-pause record. Owner has since resumed the goal; the [current continuation](../work/continuation.md) records the November 15, 2026 work and current state.
+Historical quota-pause record. Owner resumed this goal and later requested another pause at the compute budget on November 15, 2026. The [current continuation](../work/continuation.md) records that latest closure, its result, open gap, next direction, and worker state. The material below describes the earlier pause.
 
 Owner requested continued work until the weekly quota reached about 1%, followed by completion of the current natural batch, a goal pause, and a check for running subagents. The live account read reached 99% weekly usage on 2026-11-01 at 20:38:37 UTC. This handoff closes that research batch. The quota-monitor process exited after observing the threshold.
 
