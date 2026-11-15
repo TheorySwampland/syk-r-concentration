@@ -196,7 +196,7 @@ To avoid assuming inverse moments of $X$, take the smooth cutoff $\chi_N=\chi(X/
 \tag{14}
 \]
 
-The plus sign before the cutoff derivative follows from differentiating $\chi_NP_1$ and then subtracting it from the identity covariance. Equation (9) with (14) is a globally legitimate cutoff version. The subsequent [inverse-moment theorem](coherent-inverse-moment.md) supplies every fixed inverse moment at sufficiently large fixed $N$, permitting an uncut identity. Its constants are not uniform in $N$, so the theorem does not by itself provide the limiting microscopic estimate.
+The plus sign before the cutoff derivative follows from differentiating $\chi_NP_1$ and then subtracting it from the identity covariance. Equation (9) with (14) is a globally legitimate cutoff version. The subsequent [inverse-moment theorem](coherent-inverse-moment.md) supplies every fixed inverse moment at sufficiently large fixed $N$, permitting an uncut identity. Its constants are not uniform in $N$. The later [coherent-cutoff estimate](coherent-cutoff.md) instead removes the cutoff from the bounded covariance contractions with an error $a_N^{-1}e^{-cN^2+O_p(N)}$.
 
 ## What the residual diffusion preserves
 
@@ -215,7 +215,7 @@ Q\nabla R^2=0,\qquad Q\nabla F_3=0,
 \tag{16}
 \]
 
-both $R^2$ and $F_3$ have zero generator and zero quadratic variation. Any diffusion realizing this generator before leaving its regular domain therefore preserves both quantities exactly. The assertion is local to the regular domain; no global existence or avoidance of its singular set is assumed here.
+both $R^2$ and $F_3$ have zero generator and zero quadratic variation. Any diffusion realizing this generator before leaving its regular domain therefore preserves both quantities exactly. This calculation is local to the regular domain. The later [regular-fiber argument](regular-fiber.md) proves that almost every Gaussian initial point lies on an entire compact regular fiber, and therefore establishes global existence on its connected component. It gives no uniform quantitative mixing rate.
 
 The same fact is visible in the residual eigenvalue covariance:
 
@@ -319,4 +319,4 @@ The bound loses the microscopic scale even before comparison with $s(w)^2$. Remo
 
 Equation (3) closes the radial part of the microscopic covariance removal with an explicit rate. Equations (9) and (14) remove the $W$ part exactly at the level of signed identities and identify the residual drift, including all cutoff terms. They also show why it is incorrect to replace the residual with a new unconstrained Gaussian ensemble: it preserves the radius and cubic trace and lives on their weighted moment fibers.
 
-What is still missing is a bound on the $W$ direction-variation drift and the residual adaptive contractions at nonreal unfolded arguments of order one. Cauchy–Schwarz and the projected Gaussian Dirichlet form provide (20)–(21), whose exponential losses are explicit. The exact projection theorem cannot itself turn them into the required unitary contact identity. This remaining obstacle concerns microscopic spectral geometry of the actual quartic pencil; it is not removed merely by eliminating finitely many global coherent observables.
+The subsequent [coherent-drift estimate](coherent-drift.md) bounds the $W$ direction-variation drift in operator norm; [resolvent mass](resolvent-mass.md) reduces its remaining contribution to real background mixed moments. The residual adaptive contractions at nonreal unfolded arguments of order one remain open. Cauchy–Schwarz and the projected Gaussian Dirichlet form provide (20)–(21), whose exponential losses are explicit. The [residual-contact note](residual-contact.md) removes the three spectral moment constraints from the target with negligible error and identifies the remaining adaptive frame estimate. The exact projection theorem cannot itself supply this spectral information.

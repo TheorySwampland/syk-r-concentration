@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. The complete [entry](../ENTRY.md) and [authoritative problem](../input/05-syk-sine2-universality.md) were read before starting this exploration.
 
-**The specified proposition remains unresolved.** Four exploration batches give partial density results, a conditional loop-equation route, and a proved coherent covariance contribution at the center. The radial loop contribution is now controlled at microscopic resolution. The retained nonradial coherent contribution is reduced to a scalar upper bound on absolute resolvent mass; that bound and the residual covariance estimates remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
+**The specified proposition remains unresolved.** Five exploration batches give partial density results and a conditional loop-equation route. The radial microscopic contribution is controlled, and a new exponential lower-tail estimate removes the nonradial coherent covariance cutoff. Normalized derivatives and finite differences of that coherent term vanish; an undetermined real resolvent background and the residual contact estimate remain. General density finiteness and canonical unfolding are also open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
 
 ## Requirement
 
@@ -179,11 +179,11 @@ S_N=(M+1)\frac{\tau H^3}{R^2},\qquad \|S_N\|_{L^q}=O_q(N).
 \]
 The associated flow is complete on each coefficient sphere. At time \(t=\theta/(b_N\beta_N)\), \(\beta_N=y_N/2\), its pushforward changes the full Gaussian coupling law by at most \(O(|\theta|N^3/D)\) in total variation. If the central velocity were nearly \(-\beta_N\) at microscopic resolution, this would produce local translation stationarity.
 
-For a cutoff-aware covariance weighting, the remaining measure score is \(O((a_NN^3)^{-1})\); derivatives of the cutoff are included. The note also combines the actual adaptive \(T^W\) and \(K^W\) contributions into an exact direction-variation drift. The microscopic velocity defect, that drift, and the covariance after removal of coherent directions remain uncontrolled. Translation stationarity alone would not determine the sine process.
+For a cutoff-aware covariance weighting, the remaining measure score is \(O((a_NN^3)^{-1})\); derivatives of the cutoff are included. The note also combines the actual adaptive \(T^W\) and \(K^W\) contributions into an exact direction-variation drift. The following estimates control its operator norm and isolate the unresolved microscopic background. Translation stationarity alone would not determine the sine process.
 
 ### Microscopic drift bound
 
-The fourth batch controls the radial contribution directly: its complete normalized microscopic loop term is \(O((a_NM)^{-1})\), without assuming a microscopic local law. The [projected-loop identity](../work/projected-loop.md) also gives exact adaptive removal of \(W\), including its direction derivatives. The residual diffusion preserves both the radius and cubic trace; it is not a new unconstrained Gaussian ensemble.
+The fourth batch controls the radial contribution directly: its complete normalized microscopic loop term is \(O((a_NM)^{-1})\), without assuming a microscopic local law. The [projected-loop identity](../work/projected-loop.md) also gives exact adaptive removal of \(W\), including its direction derivatives. The residual diffusion preserves both the radius and cubic trace. The [regular-fiber argument](../work/regular-fiber.md) now establishes global existence for almost every Gaussian initial coupling: its entire compact moment fiber is regular. Each connected component has invariant density proportional to \(X^{-1/2}\) and a positive fixed-dimensional spectral gap. No uniform mixing rate is proved.
 
 The [coherent drift estimate](../work/coherent-drift.md) proves
 \[
@@ -200,7 +200,31 @@ for every fixed \(q\), using an exact conditional variance formula and Gaussian 
 \]
 An \(O(\log D)=O(N)\) bound on these absolute-trace moments would therefore make this component vanish. This approach does not require pointwise constancy of neighboring eigenvalue velocities. The sufficient counting bound permits Poisson-size fluctuations, but is not yet proved for SYK at the required resolution.
 
-A separate [quartic contraction bound](../work/quartic-contraction.md) gives a dimension-independent coefficient-operator norm. It forces the angular Hessian of the cubic trace to have rank of order \(N^2\) at every critical point. The resulting [inverse-moment theorem](../work/coherent-inverse-moment.md) proves \(\mathbb E X^{-q}<\infty\) for every fixed \(q\) at sufficiently large \(N\), justifying uncut identities at fixed dimension. Its constants are not uniform in \(N\), so it does not yet remove the cutoff in the limiting estimate.
+A separate [quartic contraction bound](../work/quartic-contraction.md) gives a dimension-independent coefficient-operator norm. It forces the angular Hessian of the cubic trace to have rank of order \(N^2\) at every critical point. The resulting [inverse-moment theorem](../work/coherent-inverse-moment.md) proves \(\mathbb E X^{-q}<\infty\) for every fixed \(q\) at sufficiently large \(N\), justifying uncut identities at fixed dimension. Its constants are not uniform in \(N\).
+
+The fifth batch bypasses that lack of uniform inverse moments. The [coherent-cutoff estimate](../work/coherent-cutoff.md) combines a deterministic angular Lipschitz bound with sphere concentration to prove
+\[
+\mathbb P(X<y_N/16)\le Ce^{-cN^2}.
+\]
+The original projected covariance contractions have deterministic bounds by fixed powers of \(D\). Their omitted contribution is therefore at most \(a_N^{-1}e^{-cN^2+O_p(N)}\). The preceding absolute-trace estimate now applies to the full coherent term, with this negligible addition.
+
+The [resolvent-mass analysis](../work/resolvent-mass.md) makes a further reduction without assuming the counting bound. Every fixed positive-order derivative in the distinguished source variable, and finite differences on fixed nonreal compact sets, are \(O((a_NN^{3/2})^{-1})\) after the appropriate loop-moment normalization, plus the same negligible cutoff error. A resolvent identity isolates the remaining insertion as
+\[
+B_N=\operatorname{Re}\operatorname{Tr}\!\left[A_N(b_NH-i)^{-1}\right],
+\qquad
+A_N=\frac{\chi_NZ_W+(V\chi_N)W}{X}.
+\]
+Only its mixed moments with the other resolvent traces remain in this coherent reduction. They are independent of the distinguished source variable, but are not known to vanish. The mesoscopic anchor lies an exponentially large unfolded distance away and does not determine this background from the compact-set derivative estimate. An explicit non-SYK spectrum in the same note shows that polynomial-scale laws and fixed moments alone cannot supply the absolute-trace bound.
+
+### Residual contact
+
+Removing radius and cubic trace forces the residual diagonal covariance to annihilate \(\mathbf1,\lambda,\lambda^2\). The [residual-contact calculation](../work/residual-contact.md) proves that replacing the unitary contact target \(\delta_{ij}\) by its orthogonal projection away from this three-dimensional span costs only
+\[
+O\!\left(D^{-1}+M^{-2/(p+1)}\right)
+\]
+in the normalized fixed-order loop moments. These exact moment constraints therefore pose no obstruction to the desired contact term.
+
+The remaining estimate is an adaptive covariance comparison on projected resolvent vectors. It cannot hold uniformly over coefficient space: an actual quartic Cartan family has arbitrarily close adjacent central levels with zero off-diagonal quartic transition noise and positive gap diffusion, even along a fixed radius/cubic-trace fiber. This rules out a deterministic two-level isotropy shortcut. The construction does not have a probability bound uniform in \(N\), so it does not refute typical Gaussian universality.
 
 ## Collective-mode result
 
@@ -256,6 +280,18 @@ H_0=(Z_1-Z_2)(Z_3-Z_4)
 \]
 has rank \(D/4\) and determinant multiplicity \(3D/4\). Its unweighted determinant log-canonical threshold is at most \(4M/(3D)<1\) for \(N\ge34\). Thus a blanket determinant-singularity estimate cannot prove the spectral-density clause. The spectral measure counts individual eigenvalue branches additively, so this is not a counterexample to finite \(c_N\). The same note separates the fixed-\(N\) density bound from the uniform higher counting moments required by the coherent-loop estimate.
 
+### Orthogonal-pencil criterion
+
+The fifth density investigation gives another sufficient route. A chiral representation rewrites the mean spectral law using singular values of \(tI+A(y)\), where \(t\) is an independent Gaussian scalar and \(A(y)\) is a real orthogonal Pauli pencil. The [orthogonal-pencil theorem](../work/orthogonal-pencil-density.md) proves, uniformly for every Poisson regulator \(\eta>0\),
+\[
+q_\eta(A)\le\|f_0\|_\infty\,\kappa_*(A),
+\qquad
+\kappa_*(A)=\inf_{A=V\Lambda V^{-1}}\|V\|_{\rm op}\|V^{-1}\|_{\rm op}.
+\]
+The pencil is diagonalizable almost surely. Thus \(\mathbb E\kappa_*(A)<\infty\) would prove finite central density, with constants allowed to depend on \(N\). This integrability near defective coefficient strata remains unproved.
+
+For a fixed generic pencil, the exact boundary is a sum over real eigenvalues weighted by the nuclear norms of their spectral projectors. Averaging that pointwise formula requires additional control: exceptional neighborhoods can carry regulator-dependent mass. The uniform condition-number bound supplies a sufficient domination if its expectation is finite; almost-sure diagonalizability alone does not.
+
 ## Source and failed approach
 
 The [literature record](../work/literature-frontier.md) documents a bounded primary-source search and verifies the current versions of the two supplied 2026 mathematical references. No theorem or counterexample for the exact proposition was found. The supplied local law reaches approximately \(N^{-1/2}\), up to logarithms; conditional on order-one central density, the target spacing is of order \(2^{-N/2}\). The eigenvector theorem also covers integrable quadratic SYK and does not settle spectral correlations.
@@ -267,6 +303,6 @@ Two failures are retained because they constrain further work:
 
 ## Next step
 
-The most direct finite-dimensional target is a SYK-specific bound on neighborhoods of small quartic eigenvalue gradients, with integrable constants over the remaining coefficients. A finite-\(N\) density bound would settle finiteness; identifying \(c_N\) asymptotically would require additional uniform regularity.
+For density finiteness, pursue either integrability of the orthogonal-pencil condition number or a SYK-specific bound on neighborhoods of small quartic eigenvalue gradients, with integrable constants over the remaining coefficients. A finite-\(N\) density bound would settle finiteness; identifying \(c_N\) asymptotically would require additional uniform regularity.
 
-For universality, prioritize a sufficiently mild upper counting or absolute-resolvent-mass bound, or the weaker signed mixed estimate in coherent-drift.md. This would close the retained coherent component. The residual covariance must still reproduce the unitary contact term, and cutoff removal needs uniform inverse-moment or weighted exceptional-event control. A microscopic velocity argument remains an alternative, not a prerequisite for the drift route. For density, the full grade-three/four average and general multiple-zero strata remain the bottleneck. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
+For universality, control the real background mixed moments identified in resolvent-mass.md; a mild upper counting or absolute-resolvent-mass bound remains a sufficient alternative. This would close the full coherent component, whose cutoff is now removed. The residual adaptive covariance must still reproduce the unitary contact term. Global existence of the conditional fiber diffusion supplies a legitimate process but no quantitative microscopic comparison. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.

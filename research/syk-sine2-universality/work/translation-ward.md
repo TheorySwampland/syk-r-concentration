@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. The entry, continuation record, stationary-window note, coherent-mode note, and covariance probe were read before this continuation. This note derives an exact coefficient-space flow and quantitative integration-by-parts identities. The flow nearly preserves the Gaussian coupling law on the time needed for a candidate microscopic translation. Its action on microscopic spectral windows is not yet known to be a translation.
 
-Subsequent work gives a [conditional microscopic drift bound](coherent-drift.md) that can bypass pointwise velocity constancy, and proves [fixed-dimensional inverse-moment existence](coherent-inverse-moment.md). The remaining scalar resolvent-mass estimate and uniform cutoff control are not supplied by those results.
+Subsequent work gives a [conditional microscopic drift bound](coherent-drift.md) that can bypass pointwise velocity constancy, and proves [fixed-dimensional inverse-moment existence](coherent-inverse-moment.md). The [coherent-cutoff theorem](coherent-cutoff.md) then removes the cutoff from bounded covariance contractions. The [resolvent-mass reduction](resolvent-mass.md) controls their distinguished-source derivatives but leaves a real background mixed moment, alongside the residual contact estimate.
 
 ## Notation
 
@@ -257,7 +257,7 @@ For the normalization used in the loop criterion, put $\mathcal R_N=\max_j|s_N(w
 \le\|\mathcal S_N^{\mathrm{wt}}\|_{L^{p+1}}.
 \]
 
-The unresolved term in (15) is a signed, weighted velocity defect. An absolute bound on it would be sufficient but could again be stronger than necessary. Removing the cutoff also requires control of the omitted region; high probability of $X\asymp N^{-2}$ alone does not automatically control products of microscopic resolvents there.
+The unresolved term in (15) is a signed, weighted velocity defect. An absolute bound on it would be sufficient but could again be stronger than necessary. Removing the cutoff requires control of the omitted region; high probability of $X\asymp N^{-2}$ alone does not automatically control products of microscopic resolvents there. The later [coherent-cutoff theorem](coherent-cutoff.md) supplies an exponential bound sufficient to remove the cutoff from the combined covariance contraction in (20).
 
 ## Actual coherent contraction
 

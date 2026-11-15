@@ -353,7 +353,7 @@ retains an exponential factor and cannot close (3).
 
 The new estimate separates two issues. The actual quartic structure makes the adaptive coherent drift sufficiently small in operator norm. What is still needed for its microscopic signed contraction is a sufficiently mild upper bound on absolute spectral resolvent mass, or the weaker mixed estimate (19). This is a different target from proving that the coherent velocity is pointwise constant on neighboring levels.
 
-The quantitative statement retains the \(X\) cutoff. The subsequent [inverse-moment theorem](coherent-inverse-moment.md) justifies uncut identities at sufficiently large fixed \(N\), but does not provide uniform normalized inverse-moment constants. Removing the cutoff in the limiting estimate and controlling the remaining covariance directions are not solved by (1)–(3).
+The displayed quantitative statement retains the \(X\) cutoff. The subsequent [inverse-moment theorem](coherent-inverse-moment.md) justifies uncut identities at sufficiently large fixed \(N\), but does not provide uniform normalized inverse-moment constants. The later [coherent-cutoff estimate](coherent-cutoff.md) removes the cutoff directly at the bounded covariance level with error \(a_N^{-1}e^{-cN^2+O_p(N)}\). Thus the absolute-trace hypothesis controls the full coherent term. The [resolvent-mass note](resolvent-mass.md) also controls its positive-order source derivatives and reduces the remaining insertion to a real background mixed moment. That moment and the residual contact estimate are still open.
 
 ## Source
 
