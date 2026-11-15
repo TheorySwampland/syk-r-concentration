@@ -1,6 +1,6 @@
 # The pruned full-compound budget
 
-Updated 2026-11-15. Status: the exact pruned sum now also removes every physical depth-zero channel by the [all-label injection theorem](depth-zero-all-label-injection.md) and its [physical assembly](depth-zero-body-pruning.md). The dimension comparisons and sufficient budget packages below retain every remaining multiplicity. Independent review is pending. No required generic nullity bound, second-compound theorem, or RC conclusion is claimed.
+Updated 2026-11-15. Status: the exact pruned sum removes every physical depth-zero channel by the [all-label injection theorem](depth-zero-all-label-injection.md) and its [physical assembly](depth-zero-body-pruning.md). The [eventual scalar theorem](scalar-eventual-injection.md) additionally removes each fixed scalar depth above its own auxiliary-spin threshold, as specified below. The dimension comparisons and sufficient budget packages retain every remaining multiplicity. Independent review is pending. No required generic nullity bound, second-compound theorem, or RC conclusion is claimed.
 
 The [entry](../ENTRY.md) was reread in full. This note uses the accepted [weighted compound identity](compound-dimension.md), the complete [ideal-cube containment](raw-third-ideal-layer.md), the [rank-four floor](rank-three-deformation-closure.md), and the [improved eta shadow](eta-rank-four-shadow.md). No finite physical parameter matrix is formed or numerically ranked. The inequalities below compare symbolic dimension formulas and retain every symplectic multiplicity.
 
@@ -61,6 +61,25 @@ $$
 
 The term $q$ is the entire incoming canonical Pfaffian image and remains separate. The invariant pair $(a,c)=(0,0)$ is included in the sum. For every other pair, its raw-channel kernel dimension is exactly $\kappa_{a,c}$.
 
+There is now a further proved scalar pruning. Let $h_0(s)$ be the depth-dependent threshold in [the eventual scalar injection theorem](scalar-eventual-injection.md). For every scalar pair with $a\ge1$, put $s=h+1-a$. That theorem gives
+
+$$
+\boxed{h\ge h_0(h+1-a)\quad\Longrightarrow\quad
+\kappa_{a,0}=0\text{ on a nonempty full-net open}.}
+\tag{3a}
+$$
+
+At each fixed $h$ only finitely many pairs are present, so all those opens intersect the preceding common open. Thus (3) and every sufficient budget below may use the stronger index set
+
+$$
+\mathscr I_h^{\rm ev}
+=\mathscr I_h\setminus
+\{(a,0):a\ge1,\ h\ge h_0(h+1-a)\}.
+\tag{3b}
+$$
+
+The removed physical factor is the entire $V_{\operatorname{Sp}_{2h+2}}(2^{h+1-s})$, not only a selected scalar multiplicity vector. The threshold is not uniform in $s$; this does not remove all scalar pairs at a fixed $h$ or turn the remaining weighted sum into a bounded finite list. The invariant pair $(0,0)$ remains untouched.
+
 All surviving critical body components are generated in relative degree at least three. In the full exterior body this is precisely
 
 $$
@@ -96,7 +115,7 @@ The relative-degree-two layer is therefore
 
 Only rows with nonnegative displayed exponent occur. A small source multiplicity is not a small physical channel: its entire symplectic factor in (3) remains.
 
-All four rows are fully closed by their actual whole-channel theorems. Formula (3) removes every physically present row. The next relative-degree-three modules have source multiplicity dimensions $10,30,39,37,24$, respectively, for $M_{4,0},M_{3,2},M_{2,4},M_{1,6},M_{0,8}$. The final row is now removed by the all-label depth-zero theorem; the other four weighted kernels remain.
+All four rows are fully closed by their actual whole-channel theorems. Formula (3) removes every physically present row. The next relative-degree-three modules have source multiplicity dimensions $10,30,39,37,24$, respectively, for $M_{4,0},M_{3,2},M_{2,4},M_{1,6},M_{0,8}$. The final row is removed by the all-label depth-zero theorem, and the first row is additionally removed for $h\ge h_0(4)$ by (3a). The other three weighted kernels, and the bounded initial range of $M_{4,0}$ not covered by that threshold, remain.
 
 ## The improved scalar budget and the invariant channel
 

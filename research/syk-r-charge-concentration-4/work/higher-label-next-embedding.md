@@ -70,7 +70,7 @@ N_{h,s,c}:=
 \tag{4}
 $$
 
-The inverse in (4) is the full finite catalecticant inverse on the actual quotient. It is not the pointwise inverse of a spherical matrix weight. In particular (4) fixes the embedding in the complete middle body; it does not choose an arbitrary copy of its representation character.
+The inverse in (4) is the full finite catalecticant inverse on the actual quotient. The subsequent [constrained spherical inverse theorem](body-spherical-inverse.md) proves that it can be evaluated by pointwise inversion of the spherical weight after Fischer-to-sphere conversion, precisely on the complete relation annihilator. Pointwise invertibility alone would not justify that placement. Formula (4) fixes the embedding in the complete middle body; it does not choose an arbitrary copy of its representation character.
 
 ## The common harmonic differential kernel
 
@@ -267,4 +267,4 @@ restores the complete physical symplectic multiplicity. No multiplicity is prune
 
 For $c=1$, formula (3) is the retained label-two expression. For every $c\ge2$, it supplies a uniform actual dual inclusion and fixes the middle embedding through the full catalecticant, rather than extrapolating a scalar body model. The previously proposed exponent $-m$ is not used.
 
-The theorem does not evaluate the higher-label one-site Gram or vector contractions. Their calculation still uses the actual finite Frobenius inverse in (4), including the polynomial compression described by the spherical-pairing theorem. The crossed two-site image condition, actual antisymmetric lift, inter-spin normal blocks, eta action, and universal RC proposition remain separate obligations.
+The theorem does not evaluate the higher-label one-site Gram or vector contractions. The subsequent [constrained inverse](body-spherical-inverse.md), [closed source spectrum](higher-label-source-spectrum.md), and [spherical recurrence](higher-label-spherical-source.md) give their complete finite contractions without a remaining quotient solve. Their signed cancellation, the crossed two-site image condition, actual antisymmetric lift, inter-spin normal blocks, eta action, and universal RC proposition remain separate obligations.

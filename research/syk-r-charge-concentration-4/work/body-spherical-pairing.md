@@ -1,6 +1,6 @@
 # The exact spherical pairing at every body label
 
-Date: 2026-11-15. Status: the actual exterior inverse-system potential and the complete pointwise spectrum of its spherical matrix weight are evaluated uniformly. They retain the full Cartan quotient and provide higher-label pairing data. They do not supply a pointwise inverse for the compressed body pairing or an unevaluated one-site kernel embedding. Independent review is pending.
+Date: 2026-11-15. Status: the actual exterior inverse-system potential and the complete pointwise spectrum of its spherical matrix weight are evaluated uniformly. They retain the full Cartan quotient and provide higher-label pairing data. The subsequent [constrained inverse theorem](body-spherical-inverse.md) proves the additional relation-annihilator condition under which pointwise inversion evaluates the compressed body inverse. Independent review is pending.
 
 The [entry](../ENTRY.md) was read in full. The actual body module is the accepted [symplectic Howe component](../../syk-r-charge-concentration-3/work/spin-body-decomposition.md). The exterior-block calculation extends [the predecessor matrix-potential derivation](../../syk-r-charge-concentration-3/work/spin-compound-trace.md) to every even generator label. No finite physical-parameter enumeration or numerical rank calculation is used.
 
@@ -241,7 +241,7 @@ It follows either from the scalar trace $\operatorname{Tr}T_c(n)=(-1)^c$ and (4)
 
 Equations (1)–(6) evaluate the complete Frobenius pairing for every positive label. For middle degree, they say that the actual catalecticant on generator-valued degree-$m$ polynomials is the finite polynomial compression of multiplication by the matrix $W_{s,c}(n)$, with its full Cartan relation as radical before quotienting. Its induced form on $M_m$ is the nondegenerate actual body form.
 
-The pointwise inverse $W_{s,c}(n)^{-1}$ exists because of (6), but it is not thereby an inverse of this finite polynomial compression. It need not preserve the degree-$m$ polynomial subspace or the actual relation complement. Thus no pointwise inversion is substituted for the required body inverse or next-kernel inclusion.
+The pointwise inverse $W_{s,c}(n)^{-1}$ exists because of (6), but that fact alone does not make it an inverse of the finite polynomial compression. The subsequent [constrained inverse theorem](body-spherical-inverse.md) proves that it preserves degree $m$ on the complete spherical relation annihilator, by matching the actual Cartan radical to the omitted orbital space. This supplies the quotient inverse after the required Fischer conversion. It is not a statement that pointwise inversion preserves every degree-$m$ tensor polynomial or the ordinary orthogonal relation complement.
 
 For $c=1$, (6) gives $\lambda_0=\kappa_m(m+2)$ and $\lambda_{\pm1}=-\kappa_m(m+1)$, with $\kappa_m=2^m(m-1)!(2m+1)!!$. Hence (5) becomes the established matrix $\kappa_m[(2m+3)nn^{\mathsf T}-(m+1)I]$. The higher-label formula retains all $2c+1$ magnetic weights, rather than extrapolating its radial/tangential split.
 
@@ -249,7 +249,7 @@ To evaluate a higher-label one-site scalar $\gamma_a$, the actual embedded next-
 
 ## The complete differential inclusion
 
-The differential formula below now gives the complete actual inclusion by [the higher-label next-kernel theorem](higher-label-next-embedding.md). The formula and its original quotient-descent argument are retained here; the linked theorem proves the full Cartan annihilation, injectivity, and exhaustion as well. Its actual middle representative is obtained through the quotient catalecticant, rather than through a pointwise inverse of (5).
+The differential formula below gives the complete actual inclusion by [the higher-label next-kernel theorem](higher-label-next-embedding.md). The formula and its original quotient-descent argument are retained here; the linked theorem proves the full Cartan annihilation, injectivity, and exhaustion as well. Its actual middle representative is obtained through the quotient catalecticant, now evaluated by the constrained inverse theorem just linked.
 
 For $c\ge1$, $m=s+c$, and physical $h\ge\max\{2,s+2c-1\}$, let $R\in S_{h+s}$ and define the symmetric trace-free rank-$c$ polynomial
 
