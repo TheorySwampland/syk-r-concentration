@@ -1,6 +1,6 @@
 # Continuation record
 
-Date: 2026-11-15. This records three exploration batches. The full specified proposition is unresolved; the research goal must not be reported as proved or refuted.
+Date: 2026-11-15. This records four exploration batches. The full specified proposition is unresolved; the research goal must not be reported as proved or refuted.
 
 ## Resume
 
@@ -25,6 +25,10 @@ These are new arguments with full derivations, pending any separately commission
 * [Quartic insertion](quartic-insertion.md): a Hermite-two profile for \(\tau[B_4f(H)]/y_N\), with concentration. In windows \(r_N=N^{-\delta}\), \(0<\delta<1/5\), the normalized central \(W\) velocity is \(-y_N/2\) in probability. Positive weights supported in that window give \(p^\top(K-K^{\rm rad})p\ge(864+o_{\mathbb P}(1))N^{-6}\). No neighboring-level constancy is proved.
 * [Translation Ward](translation-ward.md): an exact radius-preserving coefficient flow with \(dH=W\), Gaussian score \(S_N=(M+1)F/R^2\), and coupling-law TV change \(O(N^3/D)\) at the candidate translation time. Cutoff-aware weighted scores are controlled at \(O((a_NN^3)^{-1})\). Microscopic velocity and adaptive direction-variation remainders remain explicit and unbounded.
 * [Graded density](graded-density.md), [graded Clifford averaging](graded-clifford-averaging.md), and [graded stratum](graded-stratum.md): a uniform conditional bound in an actual quadratic sector; minimum nonzero quartic rank \(D/16\); a Gaussian-fidelity exclusion and restricted Wegner bound; and local integrability of a specified product-code simple-zero family at every sufficiently large target size. Full grade-three/four averaging and arbitrary multiple zeros remain open.
+* [Projected loop](projected-loop.md): the complete radial contribution is \(O((a_NM)^{-1})\) in normalized microscopic loop moments. A general adaptive-projection IBP theorem removes coefficient directions with their divergence drift. The radius/cubic-trace residual preserves both statistics and has weighted conditional fiber measure; it is not an independent Gaussian remainder.
+* [Coherent drift](coherent-drift.md): \(\|B_4\|_{\rm op},\|W\|_{\rm op}=O_{L^q}(N^{-1/2})\) by an exact decoupled covariance computation; \(\|Z_W\|_{\rm op}=O_{L^q}(\sqrt N)\). With the fixed-fraction \(X\) cutoff, an \(O(\log D)\) absolute microscopic Stieltjes-trace moment bound closes the retained coherent loop term at \(O((a_N\sqrt N)^{-1})\).
+* [Quartic contraction](quartic-contraction.md) and [coherent inverse moment](coherent-inverse-moment.md): \(\|\mathsf T(J)\|_{\rm op}\le6\sqrt2\|J\|_2\); its shifted rank forces angular cubic critical rank \(r_N\sim N^2/24\). Thus \(\mathbb EX^{-p}<\infty\) when \(2p<r_N\) and \(4p<M\). This is fixed-\(N\) integrability, with no uniform normalized inverse-moment constant.
+* [Full density criterion](full-density-criterion.md): \(\det H_{N,+}\) is irreducible over \(\mathbb C\) for every target \(N\). An actual quartic point of rank \(D/4\) has determinant multiplicity \(3D/4\), so an unweighted log-canonical threshold bound already fails for \(N\ge34\). Global irreducibility does not exclude local analytic nodes. The finite-family independent-Pauli heat bound remains open.
 
 ## Unclosed question
 
@@ -47,12 +51,15 @@ These are new arguments with full derivations, pending any separately commission
 * The \(N=10\) uniform pure-state quartic gradient argument does not automatically extend to larger \(N\); [density upper bound](density-upper-bound.md) and the appended geometry example record the issue.
 * The small diagonal collective-mode sum does not control nonlinear mode contractions. Fixed-order quartic commutation signs are predominantly positive and can leave order-one terms.
 * Inserting a high-probability event into the exact Gaussian IBP identity is not free: derivative terms from a cutoff need explicit control.
+* Finite inverse moments of \(X\) at each \(N\) do not supply uniform normalized inverse moments or microscopic exceptional-event control.
+* Determinant irreducibility does not prove a finite spectral density. The actual full-q4 determinant has high-multiplicity points with unweighted threshold below one, while the spectral measure uses additive branch weights.
+* A universal Hessian-rank-three claim for independent Pauli families is false. The exact nine-Pauli example in pauli-density-bridge.md has a simple critical zero of Hessian rank one and nonzero higher terms; it is not a density counterexample.
 
 These observations limit particular routes and do not refute the SYK proposition.
 
 ## Next investigation
 
-For the density clause, read [graded density](graded-density.md) and its scope limitations, then [critical-zero geometry](critical-zero-geometry.md). The actual conditional subspace is
+For the density clause, start with [full density criterion](full-density-criterion.md), then use [graded density](graded-density.md) and [critical-zero geometry](critical-zero-geometry.md) as structural input. The actual conditional subspace is
 \(I_2\otimes(\mathcal C_1\oplus\mathcal C_4)\oplus\operatorname{span}\{\sigma_a\}\otimes(\mathcal C_2\oplus\mathcal C_3)\)
 with zero matrix partial trace. The retained field plus a multiplicity-collinear quadratic remainder is now handled. The next useful bound must involve the actual grade-three/four Gaussian terms, noncollinear quadratic coupling, or general multiple-zero strata. The rank \(D/16\) bound excludes low-rank Pfaffian repairs but is not itself an integrability estimate. Repeating an isolated quadratic or commuting case will not close the target.
 
@@ -60,20 +67,24 @@ For microscopic universality, work directly with equations (6), (8)–(9), and (
 
 Before committing to separate absolute defect estimates, examine the combined signed right-hand side of equation (7). The common-translation calculation at the end of covariance-probe.md shows an exact Ward cancellation available in a translation-stationary setting. Establishing the relevant local stationarity or a controlled coherent-mode subtraction could be more appropriate than trying to remove each term separately. The 32 small-size samples only motivate this question; they do not establish its premise. No larger run is queued, and merely repeating these small sizes will not close the analytic gap.
 
-The mesoscopic description of \(W=B_4-(\tau H^3/R^2)H\) is now proved in quartic-insertion.md. Do not redo it as a next target. The unresolved step is its microscopic, resolvent-weighted shape or an estimate of the exact direction-variation drift in translation-ward.md, equation (20). Equation (12) isolates the unweighted velocity defect; equation (15) isolates the weighted one, including cutoff derivatives. The nearly invariant flow by itself does not prove that its spectral action is a translation.
+The mesoscopic description of \(W=B_4-(\tau H^3/R^2)H\) and its operator norm are now proved. Do not redo them. The most direct next scalar target is the counting or absolute-trace bound in coherent-drift.md, equations (4), (19), and (22). Uniform count moments with a factor \(g_N=o(a_N\sqrt N)\) already suffice for the retained coherent component. A one-point fixed-\(N\) density bound does not supply these higher moments or their uniform constants.
 
-The coherent contribution must be treated as a combined signed contraction of \(T^W\) and \(K^W\), not merely a diagonal covariance. Even if this contribution is shown to cancel, the residual loop defects still need control; translation stationarity alone is also compatible with Poisson statistics. For a cutoff in \(X\), the new concentration estimate makes the retained event high probability, but does not automatically bound microscopic resolvent products on its complement.
+The coherent contribution must be treated as a combined signed contraction of \(T^W\) and \(K^W\), not merely a diagonal covariance. The exact drift decomposition isolates explicitly harmless \(H\) and \(I\) terms; the remaining single-resolvent insertions are in coherent-drift.md, equation (21). A microscopic velocity/Ward argument remains an alternative if the scalar counting route stalls. Neither route alone handles the residual covariance, which must still reproduce the unitary loop contact term.
+
+The radial microscopic loop term is already negligible and should not be re-proved. For the residual after radial and cubic-trace removal, projected-loop.md gives the exact moment-fiber diffusion and drift. Direct Cauchy–Schwarz still loses \(D^2/(a_NM)\) in the contact term. An improvement must exploit actual adaptive correlations or signed cancellation.
+
+The inverse-\(X\) theorem now legitimizes uncut identities at fixed \(N\), but its compact-chart constants are uncontrolled as \(N\) grows. The limiting estimates retain a fixed-fraction cutoff in \(X\). Removing it requires uniform normalized inverse moments or a direct weighted exceptional-event bound; relative concentration of \(X\) alone is insufficient.
 
 For the field-theory route, the exact finite-dimensional generating function is now recorded. A useful next step must resum the order-one crossing contractions before estimating the residual retarded/advanced fluctuations. Repeating the quadratic multiplicity sum or a semicircle saddle with only vanishing corrections cannot close the gap.
 
 ## Source and calculation
 
-The bounded literature check is in [literature frontier](literature-frontier.md). Current arXiv records were retrieved successfully on 2026-11-15 and retain the supplied local-law v3 and eigenvector v1. The second batch adds the primary-source loop characterization theorem. The third uses Tropp's Gaussian matrix-series bound in polynomial dimension and Nourdin–Peccati's scalar Stein bound, with primary citations in the relevant notes. No new broad status search was performed. No exact-target theorem or counterexample has been identified.
+The bounded literature check is in [literature frontier](literature-frontier.md). Current arXiv records were retrieved successfully on 2026-11-15 and retain the supplied local-law v3 and eigenvector v1. The second batch adds the primary-source loop characterization theorem. Later batches use Tropp's Gaussian matrix-series bound and Nourdin–Peccati's scalar Stein bound, with primary citations in the relevant notes. A targeted determinantal-singularity search in batch four did not supply an applicable spectral-weight theorem; the actual multiplicity witness explains why an unweighted route fails. No new broad open-status survey was performed.
 
-The algebraic checks use small exact combinatorial calculations. Use uv run for Python execution. The covariance probe at \(N=10,18\) completed in the second batch with 16 samples per size, approximately one second runtime and 63.9 MiB peak resident memory. Its code, raw JSON, checks, and limitations are saved. The third batch used analytic derivations only. No numerical process remains live, and the probe cannot prove the limiting theorem.
+The algebraic checks use small exact combinatorial calculations. Use uv run for Python execution. The covariance probe at \(N=10,18\) completed in the second batch with 16 samples per size, approximately one second runtime and 63.9 MiB peak resident memory. The third batch used analytic derivations only. The fourth added two executed exact checks: the nine-Pauli rational Taylor jet and one nonproduct binary-code tangent rank; scripts and outcomes are in pauli-density-bridge.md and full-quartic-critical.md. No numerical process remains live. None of these checks proves a limiting spectral theorem.
 
 ## Collaboration
 
-The first batch separated central-density geometry, exact microscopic dynamics, literature and collective modes, and a complementary density-upper-bound route. The second focused on actual conditional geometry, Pauli averaging, weighted loop equations, and the nonlinear generating function. The third connected coefficient norm concentration, the central insertion profile, and a near-invariant Ward flow, while advancing actual-grade density bounds. Exploration took priority over repeated independent checking, in accordance with the entry.
+The first batch separated central-density geometry, exact microscopic dynamics, literature and collective modes, and a complementary density-upper-bound route. The second focused on actual conditional geometry, Pauli averaging, weighted loop equations, and the nonlinear generating function. The third connected coefficient norm concentration, the central insertion profile, and a near-invariant Ward flow. The fourth controlled the radial loop term, reduced coherent drift to spectral counting, proved fixed-dimensional inverse moments, and established determinant irreducibility and its actual singularity limitation. Exploration took priority over repeated independent checking.
 
 Other research units had concurrent tracked and untracked changes in the shared worktree. Preserve them. Commit this unit by explicit paths and synchronize only without moving or clearing other work.

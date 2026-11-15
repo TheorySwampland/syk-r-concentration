@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. The complete [entry](../ENTRY.md) and [authoritative problem](../input/05-syk-sine2-universality.md) were read before starting this exploration.
 
-**The specified proposition remains unresolved.** Three exploration batches give partial density results, a conditional loop-equation route to the full point-process limit, and a proved nonradial covariance contribution in a shrinking central window. An exact coefficient flow nearly preserves the Gaussian law at the candidate microscopic translation time, but its microscopic spectral action remains uncontrolled. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
+**The specified proposition remains unresolved.** Four exploration batches give partial density results, a conditional loop-equation route, and a proved coherent covariance contribution at the center. The radial loop contribution is now controlled at microscopic resolution. The retained nonradial coherent contribution is reduced to a scalar upper bound on absolute resolvent mass; that bound and the residual covariance estimates remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
 
 ## Requirement
 
@@ -181,6 +181,27 @@ The associated flow is complete on each coefficient sphere. At time \(t=\theta/(
 
 For a cutoff-aware covariance weighting, the remaining measure score is \(O((a_NN^3)^{-1})\); derivatives of the cutoff are included. The note also combines the actual adaptive \(T^W\) and \(K^W\) contributions into an exact direction-variation drift. The microscopic velocity defect, that drift, and the covariance after removal of coherent directions remain uncontrolled. Translation stationarity alone would not determine the sine process.
 
+### Microscopic drift bound
+
+The fourth batch controls the radial contribution directly: its complete normalized microscopic loop term is \(O((a_NM)^{-1})\), without assuming a microscopic local law. The [projected-loop identity](../work/projected-loop.md) also gives exact adaptive removal of \(W\), including its direction derivatives. The residual diffusion preserves both the radius and cubic trace; it is not a new unconstrained Gaussian ensemble.
+
+The [coherent drift estimate](../work/coherent-drift.md) proves
+\[
+\|B_4\|_{\mathrm{op}},\ \|W\|_{\mathrm{op}}
+=O_{L^q}(N^{-1/2}),\qquad
+\|Z_W\|_{\mathrm{op}}=O_{L^q}(N^{1/2})
+\]
+for every fixed \(q\), using an exact conditional variance formula and Gaussian decoupling. With the fixed-fraction cutoff in \(X\), its signed \(p\)-th loop contribution satisfies
+\[
+\frac{|\mathcal C^W_{N,p}|}{1+\mathbb E\mathcal R_N^{p+1}}
+\le
+\frac{C_{p,K}}{a_NN^{3/2}}
+\left\|\operatorname{Tr}|(b_NH-w_1)^{-1}|\right\|_{L^{p+1}}.
+\]
+An \(O(\log D)=O(N)\) bound on these absolute-trace moments would therefore make this component vanish. This approach does not require pointwise constancy of neighboring eigenvalue velocities. The sufficient counting bound permits Poisson-size fluctuations, but is not yet proved for SYK at the required resolution.
+
+A separate [quartic contraction bound](../work/quartic-contraction.md) gives a dimension-independent coefficient-operator norm. It forces the angular Hessian of the cubic trace to have rank of order \(N^2\) at every critical point. The resulting [inverse-moment theorem](../work/coherent-inverse-moment.md) proves \(\mathbb E X^{-q}<\infty\) for every fixed \(q\) at sufficiently large \(N\), justifying uncut identities at fixed dimension. Its constants are not uniform in \(N\), so it does not yet remove the cutoff in the limiting estimate.
+
 ## Collective-mode result
 
 On one parity block, take even grades \(p<N/2\), with multiplicity \(\binom Np\), and exclude the identity mode \(p=0\). A complete combinatorial calculation gives, for \(N\ge18\),
@@ -227,6 +248,14 @@ A complementary [Pauli averaging theorem](../work/pauli-averaging.md) proves bou
 
 The third density investigation uses the actual allowed grades. [Graded density](../work/graded-density.md) proves a uniform conditional bound when the remainder lies in a multiplicity-collinear quadratic sector, and a rank bound \(D/16\) for every nonzero quartic block. It also gives a restricted spectral-mass bound for eigenvectors with sufficiently large overlap with a pure Gaussian state, and shows that a specified family of product-code simple-zero strata is locally integrable at every sufficiently large target size. General grade-three/four remainders and multiple-zero strata are still outside these results.
 
+The fourth batch gives a full-model algebraic result: [the determinant \(\det H_{N,+}\) is irreducible over \(\mathbb C\)](../work/full-density-criterion.md) for every target \(N\). Its Cartan restriction has distinct nonproportional linear factors; adding quartic two-bit flips forces any proposed factor to contain all or none of them.
+
+This does not settle local density integrability. The actual quartic point
+\[
+H_0=(Z_1-Z_2)(Z_3-Z_4)
+\]
+has rank \(D/4\) and determinant multiplicity \(3D/4\). Its unweighted determinant log-canonical threshold is at most \(4M/(3D)<1\) for \(N\ge34\). Thus a blanket determinant-singularity estimate cannot prove the spectral-density clause. The spectral measure counts individual eigenvalue branches additively, so this is not a counterexample to finite \(c_N\). The same note separates the fixed-\(N\) density bound from the uniform higher counting moments required by the coherent-loop estimate.
+
 ## Source and failed approach
 
 The [literature record](../work/literature-frontier.md) documents a bounded primary-source search and verifies the current versions of the two supplied 2026 mathematical references. No theorem or counterexample for the exact proposition was found. The supplied local law reaches approximately \(N^{-1/2}\), up to logarithms; conditional on order-one central density, the target spacing is of order \(2^{-N/2}\). The eigenvector theorem also covers integrable quadratic SYK and does not settle spectral correlations.
@@ -240,4 +269,4 @@ Two failures are retained because they constrain further work:
 
 The most direct finite-dimensional target is a SYK-specific bound on neighborhoods of small quartic eigenvalue gradients, with integrable constants over the remaining coefficients. A finite-\(N\) density bound would settle finiteness; identifying \(c_N\) asymptotically would require additional uniform regularity.
 
-For universality, use the exact Ward identities to handle the centrally visible coherent mode while estimating the full signed loop defect. The next missing spectral input is a microscopic, resolvent-weighted description of the \(W\) velocity or the exact adaptive direction-variation drift. Even after that mode is handled, the residual covariance must satisfy the loop criterion. For density, the full grade-three/four average and general multiple-zero strata remain the bottleneck. A collective-mode route must address the proved order-one nonlinear terms before claiming a small microscopic error. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
+For universality, prioritize a sufficiently mild upper counting or absolute-resolvent-mass bound, or the weaker signed mixed estimate in coherent-drift.md. This would close the retained coherent component. The residual covariance must still reproduce the unitary contact term, and cutoff removal needs uniform inverse-moment or weighted exceptional-event control. A microscopic velocity argument remains an alternative, not a prerequisite for the drift route. For density, the full grade-three/four average and general multiple-zero strata remain the bottleneck. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.

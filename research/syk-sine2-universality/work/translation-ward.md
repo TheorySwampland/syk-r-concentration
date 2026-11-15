@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. The entry, continuation record, stationary-window note, coherent-mode note, and covariance probe were read before this continuation. This note derives an exact coefficient-space flow and quantitative integration-by-parts identities. The flow nearly preserves the Gaussian coupling law on the time needed for a candidate microscopic translation. Its action on microscopic spectral windows is not yet known to be a translation.
 
+Subsequent work gives a [conditional microscopic drift bound](coherent-drift.md) that can bypass pointwise velocity constancy, and proves [fixed-dimensional inverse-moment existence](coherent-inverse-moment.md). The remaining scalar resolvent-mass estimate and uniform cutoff control are not supplied by those results.
+
 ## Notation
 
 Use $H=M^{-1/2}\sum_AJ_AQ_A$, $M=\binom N4$, $D=2^{N/2-1}$, and $\tau=D^{-1}\operatorname{Tr}$. Write
