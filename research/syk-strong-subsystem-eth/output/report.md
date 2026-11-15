@@ -26,7 +26,17 @@ $$
 \|P_R(LJ-256I)P_R\|_{L^2(\Pr;\mathrm{op})}=O_R(L^{-1/2}).}
 $$
 
-This is uniform over coherent vectors in the fixed central band. The [overlap calculation](../work/fourth-chaos-structure.md) also identifies the leading normalized Hilbert–Schmidt variance as $3\,244\,032/L^4$. The operator limit fixes the first contribution to the rescaled fourth cubic transfer moment at $3072$, and the full single-Majorana fourth transfer moment at $1024$. The other cubic degree-operator contributions remain uncontrolled, so the total cubic fourth-moment value $7680$ and fine spectral-channel mass decay are still unproved.
+This is uniform over coherent vectors in the fixed central band. The [overlap calculation](../work/fourth-chaos-structure.md) also identifies the leading normalized Hilbert–Schmidt variance as $3\,244\,032/L^4$. The operator limit fixes the first contribution to the rescaled fourth cubic transfer moment at $3072$, and the full single-Majorana fourth transfer moment at $1024$.
+
+The new [second-degree calculation](../work/second-degree-fourth-transfer.md) supplies the remaining leading contribution $4608$. A contraction-graph estimate bounds the third falling-factorial degree remainder by $O_{\Pr}(\sqrt L)$ and completes the [full cubic fourth-transfer limit](../work/cubic-fourth-transfer-limit.md): for each fixed $R$, with $P_E=\mathbf1_{\{E\}}(G)$,
+
+$$
+\boxed{\sup_{E\in\operatorname{spec}(G)\cap[-R,R]}
+\left\|L^2P_E\Sigma_3((G-E)^4)P_E-7680P_E\right\|
+=O_{\Pr,R}(L^{-1/2}).}
+$$
+
+This includes every vector in each bounded-energy bath eigenspace and both parity directions. It does not assert the same centered formula for coherent superpositions of different bath energies. Together with the second moment $48/L$, it fixes two positive transfer moments, which still allow a zero-frequency atom; fine spectral-channel mass decay remains open.
 
 The channel is the conditional mean covariance of the independent cubic coupling. Its strict contraction does **not** imply a lower singular-value bound for a realized cubic matrix. The proposed uniform positive lower bound on resonant windows is now proved false for this same independent quartic/cubic ensemble, as described next.
 
@@ -224,6 +234,21 @@ An incident quartic coefficient block factors into a cubic sum with Gaussian Lip
 
 The [source-regularization analysis](../work/source-regularization.md) proves that replacing this remainder by positive absolute curvature cannot work at widths $h\asymp N^{-1/2}$: its cost is bounded below by a fixed positive constant on every simple branch. A [finite-size susceptibility argument](../work/susceptibility-lower-bound.md) also proves a central weighted-average lower bound $c\sqrt N\log N$ at zero source, with high probability. Smaller widths remain possible, but a positive-curvature approach must at least have $N^{-1}\ll h\ll N^{-1/2}$. Random bilinear-source smoothing changes the ensemble to a mutually singular law; it bounds signed averaged slopes without resolving the original exact derivative.
 
+The [quartic source identity](../work/quartic-source-noise-identity.md) uses the fact that a quartic observable is a derivative in the actual Gaussian coefficient space. For a deterministic ordered index $j$, set $v_{j,p}=\mathbb E|\lambda_j^{[p]}|^2$, with the superscript denoting Gaussian chaos degree, and let $a_{I,j}$ be its quartic diagonal. Its exact OU correlation satisfies
+
+$$
+C_j(t)=\mathbb E[a_{I,j}(J)a_{I,j}(J_t)]
+=\sum_{p\ge2}p e^{-(p-1)t}v_{j,p},
+\qquad
+\operatorname{Var}\lambda_j=\int_0^\infty e^{-t}C_j(t)\,dt.
+$$
+
+The first diagonal chaos is exactly $(\mathbb E\lambda_j)J_I/\sqrt{\binom N4}$, and a positive radial decomposition gives $\mathbb E a_{I,j}^2\ge\mathbb E\lambda_j^2/\binom N4$. Global Lipschitz continuity of the eigenvalue justifies these formulas without differentiating a spectral projector. The gap is a weighted high-chaos tail: eigenvalue variance controls $\sum_pv_{j,p}$, whereas diagonal variance requires $\sum_ppv_{j,p}$, before any worst-index estimate.
+
+The [orbit-tangent calculation](../work/orbital-transverse-noise.md) separates the isospectral rotation directions of actual Gaussian coefficient noise. Their Gram matrix is $s_N(I+O_{\Pr}(N^{-1/2}))$, $s_N=2\binom{N-2}{3}$, with an integrable inverse. For the bilinear diagonal it gives the gap-free bound $\mathbb E\max_j\|\nabla_{\mathrm{tan}}a_j\|^2=O(N^{-3})$. The exact orbit Casimir supplies all even moments but reproduces a nonzero ceiling after the eigenstate union. A smooth maximum has an additional nonnegative gradient-variance term, explicitly retaining the cost of changing the maximizing eigenstate. Under finite Sobolev energy the high-chaos rule forces transverse energy at least $(N-2)\mathbb E a_j^2/4-O(N^{-3})$; this is a necessary sensitivity bound, not amplitude control.
+
+An [exact noise-process comparison](../work/orbital-noise-comparison.md) shows why the full joint disorder law matters. Spin Brownian motion can preserve the iid Gaussian marginal law and match the OU coefficient covariance $e^{-t}I$ exactly. Its bilinear diagonal correlation nevertheless decays at rate $(N-2)/[2(N-4)]$, whereas the true OU rate is at least $(N-2)/4$. At time $b\log N/N$ the first retains asymptotically all normalized diagonal correlation and the second retains at most $N^{-b/4+o(1)}$. Their conditional diffusion matrices have different ranks; averaging them before applying correlated eigenprojector derivatives loses this distinction. Neither correlation estimate controls the diagonal amplitude.
+
 ## Supporting result
 
 | Finding | Consequence and limit | Record |
@@ -259,7 +284,7 @@ The band contains $D\asymp\exp((\log2)N/2)$ eigenstates. The weak diagonal bound
 The current continuation focuses on exact-eigenstate mechanisms:
 
 * Estimate the correlated full/bath Liouvillian overlap in the frequency-domain impurity identity beyond logarithmic physical times. Compact-frequency scalar damping is now proved, but the finite-size CAR floor rules out a uniformly small all-time replacement. Its onset and any later mixing mechanism remain unknown.
-* Compare the two positive weighted forms in the exact convex-moment flow, including inverse-gap and selector boundaries, or control the signed source-odd curvature directly. The current positive formulations retain the required microscopic information but do not establish damping of the largest diagonal.
+* Compare the two positive weighted forms in the exact convex-moment flow, including inverse-gap and selector boundaries, or control the signed source-odd curvature directly. The new orbit decomposition isolates transverse Gaussian directions and a positive switching term; replacing these directions by covariance-matched rotation noise is insufficient. For quartic sources, a weighted eigenvalue-chaos tail estimate is another exact formulation of the missing amplitude control.
 * Prove fine-scale positive spectral-channel mass estimates for the conditional observability criterion, and then connect bath observability to the exact coupled eigenvalue equation. The constant resonant-channel gap does not provide the required polynomial-resolution decay.
 * Use additional geometry or counting information about eigenstate covariances beyond the now-proved fractional deficit. Positive-density exclusion is established, and it yields a nonzero one-mode ceiling; covariance size alone still cannot force that ceiling to vanish.
 

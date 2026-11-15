@@ -1,5 +1,7 @@
 # Pause handoff
 
+Historical quota-pause record. Owner has since resumed the goal; the [current continuation](../work/continuation.md) records the November 15, 2026 work and current state.
+
 Owner requested continued work until the weekly quota reached about 1%, followed by completion of the current natural batch, a goal pause, and a check for running subagents. The live account read reached 99% weekly usage on 2026-11-01 at 20:38:37 UTC. This handoff closes that research batch. The quota-monitor process exited after observing the threshold.
 
 The original strong subsystem ETH proposition remains unresolved. The [report](report.md) is the current overview. New derivations have complete written arguments but have not received independent review. On resumption, read [ENTRY.md](../ENTRY.md) in full as it requires, then use the report and the focused files below; unchanged material does not need another audit without a specific new concern.

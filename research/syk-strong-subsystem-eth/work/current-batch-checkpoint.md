@@ -1,5 +1,7 @@
 # Current batch checkpoint
 
+Historical record from November 2, 2026. The interrupted batch was retained in commit a10e751, and Owner explicitly resumed the goal on November 15. Use [continuation.md](continuation.md) for current state. The process handle and pending actions below describe that earlier session; they are not evidence of a live process or a current pause request.
+
 ## Stop instruction
 
 Owner has issued a new instruction: continue working until weekly quota is about 1%, then finish the current natural batch, pause the goal, and check whether any subagent remains running. This supersedes the older continuation text saying there is no new pause request. The goal is currently active; the original strong subsystem ETH proposition remains unresolved.

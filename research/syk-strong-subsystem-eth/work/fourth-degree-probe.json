@@ -1,0 +1,17 @@
+{
+  "purpose": "Exact finite-dimensional sign diagnostic, not asymptotic evidence",
+  "sample": [
+    {
+      "majorana_count": 6,
+      "seed": 20261115,
+      "max_first_identity_error": 2.5278029285346794e-14,
+      "max_second_identity_error": 5.460623214408046e-13
+    },
+    {
+      "majorana_count": 10,
+      "seed": 20261116,
+      "max_first_identity_error": 6.718056750575466e-14,
+      "max_second_identity_error": 1.24529936384872e-12
+    }
+  ]
+}

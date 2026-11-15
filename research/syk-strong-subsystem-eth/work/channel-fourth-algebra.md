@@ -1,6 +1,6 @@
 # Algebra for the fourth cubic-channel transfer moment
 
-Status: exact identities and Gaussian contraction coefficients. The later [fourth-chaos operator proof](fourth-chaos-operator.md) and [overlap calculation](fourth-chaos-structure.md) now establish the uniform current limit $LJ\to256I$ after central compression, including the previously missing fourth-chaos term. The full cubic fourth-moment constant $7680$ remains unproved. The separate fourth-moment upper-bound argument does not require such a limit.
+Status: exact identities and Gaussian contraction coefficients. The later [fourth-chaos operator proof](fourth-chaos-operator.md) and [overlap calculation](fourth-chaos-structure.md) establish the uniform current limit $LJ\to256I$ after central compression. The subsequent [second-degree calculation](second-degree-fourth-transfer.md) and [third-degree remainder proof](cubic-fourth-transfer-limit.md) close the full cubic fourth-moment constant $7680$, uniformly within bounded-energy eigenspaces. The separate fourth-moment upper-bound argument does not require this refinement. The new derivations await independent review.
 
 ## Channel identity
 
@@ -175,4 +175,4 @@ L\langle J\rangle_\psi
 =256+L\langle J^{[4]}\rangle_\psi+o_{\Pr}(1).
 $$
 
-The scalar $q$ concentrates at one because it is a normalized coefficient chi-square. The later [operator estimate](fourth-chaos-operator.md) proves $\mathbb E\|J^{[4]}\|_{\mathrm{op}}^2=O(L^{-3})$. Combined with the [quartic-square bound](quartic-square-channel.md), it yields $P_R(LJ-256I)P_R=O_{L^2(\mathrm{op})}(L^{-1/2})$ for each fixed central band $[-R,R]$, as detailed in [fourth-chaos-structure.md](fourth-chaos-structure.md). This isolates a contribution $3072$ to the rescaled fourth cubic transfer moment. The other degree-operator contributions still require control before one can conclude the proposed total limit $7680$.
+The scalar $q$ concentrates at one because it is a normalized coefficient chi-square. The later [operator estimate](fourth-chaos-operator.md) proves $\mathbb E\|J^{[4]}\|_{\mathrm{op}}^2=O(L^{-3})$. Combined with the [quartic-square bound](quartic-square-channel.md), it yields $P_R(LJ-256I)P_R=O_{L^2(\mathrm{op})}(L^{-1/2})$ for each fixed central band $[-R,R]$, as detailed in [fourth-chaos-structure.md](fourth-chaos-structure.md). This isolates a contribution $3072$ to the rescaled fourth cubic transfer moment. The [completed continuation](cubic-fourth-transfer-limit.md) supplies the second contribution $4608$ and proves that the third contribution vanishes, yielding the total $7680$. Fine spectral-channel mass decay does not follow from these two even moments.
