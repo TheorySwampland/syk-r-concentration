@@ -274,4 +274,4 @@ by the same interval-length split used in coherent-endpoint.md. Thus the unresol
 
 ## Limitation
 
-The word recursion and the supplied finite-order mean expansion reach every fixed power above the $N^{-1/2}$ scale. They do not reach its exact logarithmic lower boundary with uniform constants, allow the expansion depth to grow with $N$, or control an exponentially small endpoint regulator. The transfer convergence error also remains logarithmic. These restrictions leave the canonical-density boundary and the microscopic residual contact hierarchy unresolved.
+The word recursion and the supplied finite-order mean expansion reach every fixed power above the $N^{-1/2}$ scale. The later [growing-order argument](growing-order-control.md) supplies explicit uniform cumulant, Fourier, and word-depth bounds and reaches $(\log N)^2/\sqrt N$. It bypasses the source's finite-order stability induction rather than assuming its constants are uniform. The absolute recursion still does not cross $N\eta^2=O(1)$, and the transfer convergence error remains logarithmic. The canonical-density boundary and microscopic contact hierarchy remain unresolved.

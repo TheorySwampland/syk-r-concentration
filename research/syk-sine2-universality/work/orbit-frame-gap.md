@@ -154,3 +154,5 @@ Its frame correlations therefore decay exponentially. Nevertheless its paths are
 Thus covariance-frame orientation can relax even when the spectrum does not move at all. The conditional gap (2) for the full residual process is a valid quantitative statement, but does not identify the same-Hamiltonian scalar contact \(f^\top g\) or give a gap for invariant spectral functions. A universality argument still needs a comparison after this symmetry-driven orientation relaxation has been accounted for.
 
 The Sine₂ and canonical-density requirements remain unresolved.
+
+The subsequent [horizontal diffusion construction](spin-horizontal-diffusion.md) removes the orbit covariance smoothly while preserving the entire eigenvalue-path law. The contact frame is unchanged, but the present orbit-based gap does not transfer to the horizontal form. It therefore isolates the additional invariant-spectral estimate that is still needed.

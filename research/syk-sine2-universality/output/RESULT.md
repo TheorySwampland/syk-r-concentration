@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. The complete [entry](../ENTRY.md) and [authoritative problem](../input/05-syk-sine2-universality.md) were read before starting this exploration.
 
-**The specified proposition remains unresolved.** Twelve exploration batches establish finite positive central density at \(N=10,18\), actual adaptive chaos-gap and fiber-path estimates, and transfer conditioning at every fixed \(N^{-\delta}\) with \(\delta<1/2\). Signed same-half-plane microscopic contacts are now controlled after energy averaging; mixed-half contacts retain an unknown long-time correlation. Local density bounds cover further full neighborhoods of critical families, qualifying double zeros, and low-rank simple zeros satisfying an explicit Spin-quotient criterion. The fixed-center covariance comparison, eventual density finiteness, and canonical unfolding remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
+**The specified proposition remains unresolved.** Thirteen exploration batches establish finite positive central density at \(N=10,18\), transfer conditioning down to \((\log N)^2/\sqrt N\), and a continuous smooth-cutoff mobility-weighted density at zero. Spin-orbit noise can now be removed exactly without changing the eigenvalue-path law. Every simple zero in the specified complete Golay/Reed–Muller product-state annihilators has a uniform high Hessian-rank bound, while an actual-model certificate disproves unrestricted quotient definiteness. Further conditional local theorems handle some real-transition double zeros and larger collisions. The unitary-scale fixed-center comparison, eventual unweighted density finiteness, and canonical unfolding remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
 
 ## Requirement
 
@@ -299,6 +299,14 @@ The [conjugated-resolvent expansion](../work/conjugated-resolvent-expansion.md) 
 
 The resulting sharp central-window short-transfer theorem holds at those same widths. The transfer-law error remains logarithmic. The interval measure bound improves to \(\widehat\nu_N([-r,r])\le C_\delta(\sqrt r+N^{-\delta})\), which extends the annealed coherent first-loop bound to physical heights \(N^{-s}\) for every fixed \(s<9/4\), when the mobility is bounded below. None of these statements supplies a mean-spacing endpoint law.
 
+The [growing-order estimate](../work/growing-order-control.md) now reaches the explicit height
+\[
+\eta_N=(\log N)^2/\sqrt N.
+\]
+A connected Wick-graph/tree bound controls all mean spectral cumulants and gives actual Gaussian characteristic-function decay up to time \(c\sqrt N\). This supplies mean-resolvent power bounds through order \(O(\log N/\log\log N)\). Combining them with an explicit factorial-cubed word-recursion bound proves adaptive insertion error \(O(\log^3N/N)\) uniformly for \(\eta\ge\eta_N\). Poisson-conditioned transfer convergence follows there, and sharp central conditioning holds for \(h\ge C_0\eta_N\). The interval plateau becomes \(\eta_N\), giving a vanishing coherent first loop even at \(N^{-9/4}(\log N)^{1+\epsilon}\), \(\epsilon>0\).
+
+This argument bypasses the unquantified growing-order use of the supplied mean-law induction. Its own absolute recursion still fails to gain when \(N\eta^2=O(1)\); it gives no continuation to mean spacing.
+
 The interval-mass bound also gives
 \[
 |\mathcal C^W_{N,1}(b_Ni\eta)|
@@ -372,6 +380,12 @@ There is a separate exact [conditional frame gap](../work/orbit-frame-gap.md). E
 \]
 which is of order \(N^{-2}\) on typical fibers. This applies to invariant-weighted residual frames, but not to invariant scalar spectral functions. Pure Spin-orbit diffusion already has frame decay while keeping every eigenvalue fixed, so the restricted gap cannot be interpreted as eigenvalue relaxation.
 
+The [horizontal diffusion theorem](../work/spin-horizontal-diffusion.md) removes that orientation mechanism exactly. The \(N(N-1)/2\)-column orbit Gram matrix has fixed-fraction lower tail \(Ce^{-cN^3}\), and the cutoff orbit projector can be subtracted from \(Q_4\) without changing its semigroup on any invariant scalar or its full eigenvalue-path law. The resolvent contact is unchanged pointwise because the frame was already orthogonal to orbit tangents. The removed drift is
+\[
+\frac{12}{(N-2)(N-3)}H+O_{L^q}(N^{-3/2})
+\]
+in physical operator norm, giving a controlled centered loop contribution and exponentially negligible cutoff error. Thus the frame-orientation gap is separated from the remaining spectral comparison rather than treated as evidence for it.
+
 The [signed same-half-plane estimate](../work/same-half-contact.md) gives a genuine contact bound at microscopic regulator after averaging the common physical energy with a smooth width-\(\ell\) kernel. For \(p\) sources in one half-plane, the averaged defect is bounded by
 \[
 C_{p,\phi}\left(\frac1{a_NM}+\frac1{D^2}\right)\ell^{-p-1}.
@@ -384,6 +398,17 @@ For opposite-half-plane sources, [the exact time representation](../work/noise-r
 \qquad V_\rho(t)\ge0.
 \]
 The cubic subtraction gives \(V_\rho(t)\le\rho^4\min(1,105t^8/576)\). At \(\eta\asymp D^{-1}\), the unknown correlation at \(t\asymp D\) remains. The signed interpolation error is linear in \(1-\rho\), but its current bound still requires \(1-\rho=o(D^{-2})\). Thus the mixed-half-plane and fixed-center requirements remain substantive.
+
+The [Gaussian-circle crossing theorem](../work/weighted-density-circle.md) supplies a fixed-center result for the diagonal mobility measure. For a smooth invariant normalization cutoff, its density
+\[
+\kappa_\chi(E)=
+\frac{d}{dE}\mathbb E\sum_i
+\chi^2\langle\nabla\lambda_i,Q_4\nabla\lambda_i\rangle
+\mathbf1_{\{\lambda_i\le E\}}
+\]
+is continuous on the real line and bounded by \(CD/N\), including at zero. Weighted crossing speeds cancel the singular coarea denominator; this mechanism does not apply to the unweighted density. The full mobility measure differs in \(L^\infty\) by at most \(CDN e^{-cN^{4/3}}\), uniformly after any Poisson regularization. Continuity or the exact finite-\(N\) boundary value of the uncut measure is not inferred from that small fixed error.
+
+This bounds the fixed-center opposite-half diagonal contact by \(CD/(a_NN)\), improving its previous envelope by an exponential factor but still leaving an exponentially large gap to the unitary scale. The off-diagonal contact remains uncontrolled. The [spectral Dirichlet identities](../work/spectral-dirichlet-energy.md) express the full contact through energies of smoothed counts and logarithmic moduli, and identify their fixed-\(N\), energy-integrated boundary limits. A lower dynamical gap gives an energy lower bound, not the upper bound needed here. The infinite-time plateau has bound \(CN^2/D\), without a rate applicable at time \(D\).
 
 ## Collective-mode result
 
@@ -523,6 +548,19 @@ For simple Hessian-rank-zero or rank-one points, [balanced critical averaging](.
 
 Finally, [multiple-pivot averaging](../work/multiple-pivot-density.md) constructs four actual joint sectors with independent \(O(N)\) noise in each, and proves a conditional partial Wegner bound away from simultaneous four-way balance and sector flatness. A constant-weight-code calculation shows that a closed quartic pivot group has rank at most three, and rank three permits no quartic noise supported in just one sector. Repeating the same sector pairing therefore cannot provide an unlimited averaging scheme.
 
+The [real-form rank theorem](../work/quotient-moment-identity.md) now handles every simple zero in the complete annihilator of a state with \(a\) Golay and \(b\) Reed–Muller blocks:
+\[
+\operatorname{rank}_{\mathbb R}\operatorname{Hess}\lambda
+\ge5495a+2263b.
+\]
+The complete real annihilator splits into block annihilators because all code octads lie in a single block. Real parity-sector inverse forms give the stated additive bound, rather than only a generic witness. Thus rank zero or one cannot occur at a simple zero in this family, including pure Reed–Muller products.
+
+An [exact actual-model certificate](../work/quotient-compression-obstruction.md) nevertheless shows that strict quotient definiteness is not automatic after Spin reduction. A filtered Golay annihilator has compressed rank \(2047\) modulo \(257\); its explicit completion gives a simple zero and a non-Spin, quartic-flat inverse-tangent vector annihilating every quotient quadratic form. The [block extension](../work/quotient-positivity-scope.md) supplies this obstruction at every target \(k\ge9\). These examples have the high Hessian rank above and bounded local density. They disprove unrestricted quotient positivity, not the sufficient criterion specifically for rank-zero or rank-one points, whose general applicability remains open.
+
+The [virtual double-transition criterion](../work/rank-one-virtual-regularization.md) treats some real rank-one double zeros: an independent partner-diagonal shift and two nondegenerate actual virtual self-energy channels suffice. The determinant's weighted leading form degenerates to \(x^2+suv\); its finite-quotient rational singularity, weighted degeneration, and real pushforward regularity give a full-neighborhood density bound. The virtual rank is not automatic at actual block collisions.
+
+The [higher-cluster theorem](../work/higher-cluster-regularization.md) handles an isolated \(m\)-fold zero when the quartic compression supplies every Hermitian kernel entry except one flat diagonal, a rank-\((m^2-1)\) condition. A weighted Schur bound followed by independent diagonal-coordinate integration controls the whole cluster, including nearby repeated eigenvalues. Deficient kernel compressions and the remaining low-rank simple strata are not covered universally.
+
 ## Source and failed approach
 
 The [literature record](../work/literature-frontier.md) documents a bounded primary-source search and verifies the current versions of the two supplied 2026 mathematical references. No theorem or counterexample for the exact proposition was found. The supplied local law reaches approximately \(N^{-1/2}\), up to logarithms; conditional on order-one central density, the target spacing is of order \(2^{-N/2}\). The eigenvector theorem also covers integrable quadratic SYK and does not settle spectral correlations.
@@ -534,6 +572,6 @@ Two failures are retained because they constrain further work:
 
 ## Next step
 
-For density finiteness beyond \(N=18\), the next estimates must average actual defective remainder neighborhoods, control the joint small-Hermitian-part/small-absorption event, or extend the nonvanishing-minor construction beyond the certified stabilizer families. The regulator-displacement and condition-number criteria remain alternatives. Canonical density matching also needs uniform boundary regularity.
+For density finiteness beyond \(N=18\), the remaining local cover must handle low-rank simple states outside the controlled product-code family and collisions with deficient direct and virtual compression. The actual PSD obstruction rules out unrestricted quotient definiteness as a shortcut. The joint normalized-Schur, regulator-displacement, and condition-number criteria remain alternatives. Canonical density matching still needs unweighted boundary regularity; the continuous mobility-weighted density does not supply it.
 
-For universality, retain the real counterterms and distinguish the controlled energy-averaged same-half-plane contact from the unresolved fixed-center mixed-half hierarchy. The latter requires the long-time projected coefficient correlation or a comparison that supplies its unitary value. The endpoint expansion reaches every fixed power above \(N^{-1/2}\), not exponential resolution. Positive curvature along typical paths and an equivariant frame gap do not yet give scalar spectral relaxation. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
+For universality, retain the real counterterms and use the horizontal diffusion to exclude pure Spin-orientation relaxation. The fixed-center diagonal bound is still exponentially above the unitary value, and the off-diagonal mixed-half contact remains open. The endpoint expansion now reaches \((\log N)^2/\sqrt N\), while its absolute recursion still stops at \(N\eta^2=O(1)\). Long-time correlation or an equivalent spectral-generator estimate remains necessary. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
