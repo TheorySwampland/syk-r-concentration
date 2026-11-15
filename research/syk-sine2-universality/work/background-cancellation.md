@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: a new pointwise subtraction estimate and a cancellation-aware sufficient loop criterion, pending independent review. The real background is not proved small. Instead, its exact opposite contribution in the residual covariance is retained. Verifying the resulting unitary residual target remains open.
 
+The later [quartic-cavity analysis](quartic-cavity.md) shows that the residual frame annihilates the exact first two Gaussian-chaos projections of the quartic resolvent coefficients. It gives explicit shared-cavity expansions for the remaining problem, while leaving their leading contractions and the microscopic criterion below unproved.
+
 ## Result
 
 The real background isolated in [resolvent mass](resolvent-mass.md) need not be estimated separately to obtain a sufficient universality criterion. It has an exact opposite sign in the residual projected drift. Moreover, the coherent term after background subtraction is small in the original loop normalization, without adding a moment at an extra spectral anchor.

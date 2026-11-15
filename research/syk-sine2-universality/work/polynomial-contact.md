@@ -104,7 +104,7 @@ For \(a=0\), \(q_0=s\). For \(a\ge1\), polynomial division gives
 q_a(w)=
 \sum_{\ell=0}^{a-1}
 \frac{w^\ell}{b^{\ell+1}}\operatorname{Tr}H^{a-1-\ell}
-\frac{w^a}{b^a}s(w).
++\frac{w^a}{b^a}s(w).
 \tag{7}
 \]
 Also

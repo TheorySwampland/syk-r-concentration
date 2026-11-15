@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. The entry was reread in full, together with the current stationary-window, projected-loop, residual-contact, coherent-drift, and resolvent-mass results. This note adds an exact positive-measure representation of the annealed coherent insertion, bounds its noncentral contribution, and gives precise counterexamples to two proposed positivity bootstraps. Neither counterexample is the iid quartic SYK ensemble.
 
+The subsequent [coherent-transfer estimate](coherent-transfer.md) uses the actual \(W\) field to prove endpoint \(L^2\) domination, a polynomially shrinking central-mass bound, and nontrivial interval-length spread. Those estimates improve on positivity alone but remain insufficient for the exponential microscopic amplification.
+
 ## Annealed coherent insertion as a measure derivative
 
 Use the coherent-drift notation

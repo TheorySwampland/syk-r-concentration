@@ -4,6 +4,8 @@ Status: exploration on 2026-11-15. The algebraic identities below are proved dir
 
 The subsequent [stationary-window note](stationary-window.md) gives a more direct conditional point-process criterion through weighted resolvent contractions. The identities below remain inputs, while entrywise matching and a separate relaxation argument are no longer the only proposed route.
 
+The later [Liouvillian limit](liouvillian-limit.md) extends the annealed transition moments below to a full determinate weak limit at the \(N^{-1/2}\) energy-transfer scale, with macroscopic energy factorization. It does not supply uniform conditioning in shrinking central windows or the microscopic contact estimate.
+
 ## Convention
 
 Write

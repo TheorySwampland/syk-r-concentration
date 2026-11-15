@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. The complete [entry](../ENTRY.md) and [authoritative problem](../input/05-syk-sine2-universality.md) were read before starting this exploration.
 
-**The specified proposition remains unresolved.** Six exploration batches give partial density results and a conditional loop-equation route. The radial microscopic contribution and coherent covariance cutoff are controlled. A new exact cancellation retains the coherent real background inside the residual comparison, so its separate negligibility is no longer required. The resulting residual loop estimate, general density finiteness, and canonical unfolding remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
+**The specified proposition remains unresolved.** Seven exploration batches now establish finite positive central density at \(N=10,18\), an averaged energy-transfer limit at scale \(N^{-1/2}\), and exact removal of two Gaussian-chaos components from the residual resolvent frame. The radial microscopic contribution and coherent cutoff are controlled; the coherent real background is retained through an exact cancellation. The remaining microscopic residual estimate, eventual density finiteness, and canonical unfolding are still open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
 
 ## Requirement
 
@@ -12,7 +12,7 @@ Write \(M=\binom N4\), \(D=2^{N/2-1}\), and \(N=8k+2\ge10\). The target uses the
 | --- | --- | --- |
 | Existence of the central boundary limit | Exists as an extended real number | Angular constructibility and radial averaging in [density geometry](../work/density-geometry.md) |
 | Strict positivity | \(c_N>0\), allowing \(+\infty\), for every permitted \(N\) | A simple transverse zero eigenvalue in [finite-N foundation](../work/finite-n-foundation.md) |
-| Finiteness for all sufficiently large \(N\) | Unresolved; proved only for \(N=10\) | Coarea bound in [density geometry](../work/density-geometry.md); remaining issue in [density upper bound](../work/density-upper-bound.md) |
+| Finiteness for all sufficiently large \(N\) | Unresolved; proved for \(N=10,18\) | Coarea bound in [density geometry](../work/density-geometry.md) and the [star Gram bound](../work/star-gram-density.md) |
 | Convergence of the unfolded counting measure to Sine₂ | Reduced conditionally to two weighted microscopic covariance estimates; these remain unproved | Exact hierarchy, controlled mesoscopic anchor, and characterization theorem in [stationary window](../work/stationary-window.md) |
 
 ## Density result
@@ -43,7 +43,14 @@ One-dimensional coarea, with the determinant polynomial bounding the number of c
 0<c_{10}\le\frac{210^2}{\sqrt{20\pi}}<\infty.
 \]
 
-The bound is deliberately crude. Higher Clifford grades invalidate the Parseval lower-bound argument at large \(N\). Thus the density part of the original problem has been reduced to excluding \(+\infty\), but that exclusion is not achieved for the asymptotic sequence.
+The bound is deliberately crude. Higher Clifford grades invalidate this Parseval argument at large \(N\).
+
+The seventh batch extends finiteness to the next target size. The [star Gram estimate](../work/star-gram-density.md) considers quartics containing one fixed Majorana index, so its Gram entries involve only quartic expectations. A real-rank bound gives, for every pure state in the \(N=18\) parity block,
+\[
+\sum_{|A|=4}\langle\psi,Q_A\psi\rangle^2
+\ge\frac{13260}{3577}.
+\]
+Thus every simple eigenvalue has squared coefficient-gradient norm at least \(13/10731\). The same coarea argument gives a global bounded mean density and proves \(0<c_{18}<\infty\), including control near multiple-zero configurations. This also excludes every simple critical eigenvalue at that size. The bound ceases to be positive at \(N=26\), where quartic-flat states already exist. Excluding \(+\infty\) along the entire asymptotic sequence remains open.
 
 The [upper-bound investigation](../work/density-upper-bound.md) identifies a useful second-order criterion. At a simple critical zero, if the real span of \(Q_Au\) has dimension \(r\), the eigenvalue Hessian has rank at least \(2r-2(D-1)\). Rank at least three makes that point's local spectral mass \(O(t)\) in an interval of radius \(t\). An exact stabilizer-code calculation at \(N=26\) gives a state with every quartic expectation zero but \(r=6095\); any associated simple critical zero would have Hessian rank at least \(4000\), and therefore be locally harmless for density finiteness. This treats one conditional family, not all critical or multiple-zero strata.
 
@@ -93,6 +100,10 @@ It obeys \(T\lambda=\kappa_4\lambda\), so, with
 \]
 
 The coupling noise therefore transfers spectral weight predominantly over a polynomial energy width; it cannot be globally replaced by Haar-isotropic matrix noise. Moreover, \(\mathcal S(vv^*)\) has rank at most \(M\), precluding the usual full positive-matrix flatness estimate on a block whose dimension is exponential in \(N\). Neither obstruction rules out local sine statistics.
+
+The [fixed-grade transfer theorem](../work/liouvillian-limit.md) now identifies a full annealed weak limit at that polynomial scale. For a deterministic Clifford monomial of fixed grade \(p\), its transition measure for \(\sqrt N(\lambda_j-\lambda_i)\) converges to a determinate law \(\mu_p=\mu_1^{*p}\). A finite Wick-forest rule gives all its moments and proves exponential integrability. For \(p=4\), the second and fourth moments are \(64\) and \(13312\), and the sixth and eighth are \(5029888\) and \(2909274112\). Exact integer enumeration checks these values and the component-convolution formula.
+
+The joint annealed law of the initial macroscopic energy and scaled transfer converges to \(\rho_{\rm G}(E)\,dE\otimes\mu_p\). This factorization applies to fixed macroscopic tests. It gives neither uniform conditioning on shrinking central intervals nor individual microscopic matrix elements, and it does not determine the diagonal covariance \(K\).
 
 The exact coupling Ornstein–Uhlenbeck process gives an eigenvalue diffusion with drift coefficients \(T_{ij}/(\lambda_i-\lambda_j)\) and diagonal-noise covariance
 
@@ -233,6 +244,14 @@ The [positive-measure representation](../work/positive-loop-bootstrap.md) suppli
 \]
 Its contribution from \(|x|\ge r\) is bounded by \(C/(a_NMr^2)\). Thus any nonvanishing annealed background must come from \(|x|\lesssim N^{-2+\delta}\), for every fixed \(\delta>0\). Positivity and finitely many moments do not control the measure inside this window; an explicit interval-mixture example demonstrates that limitation. A separate simple-spectrum commuting Gaussian pencil shows that generic Gaussian integration by parts, covariance positivity, and even an exact Gaussian mean density do not imply bounded microscopic counting moments. Both examples delimit proposed shortcuts, rather than refute SYK universality.
 
+The [coherent-transfer calculation](../work/coherent-transfer.md) now bounds that central mass using the actual quadratic field \(W\). Its endpoint-weighted spectral measure has a uniformly bounded \(L^2\) density relative to the ordinary mean spectral measure. Together with the mesoscopic law and interval averaging this yields
+\[
+\widehat\nu_N([-r,r])
+\le C\left(r^{1/3}+\sqrt{\eta_*}\right),
+\qquad \eta_*\asymp N^{-1/2}(\log N)^\varepsilon.
+\]
+At the relevant polynomial background window this is \(O(N^{-1/4}(\log N)^{\varepsilon/2})\). An exact commutator calculation gives transfer variance \(64/N+O(N^{-2})\), and a fourth-moment bound forces a nonvanishing fraction of the coherent pair weight onto intervals of order \(N^{-1/2}\). The diagonal fraction has limsup at most \(6/7\). These bounds constrain the actual measure, but remain too weak after multiplication by the exponential factor \(D^2/M\).
+
 ### Residual contact
 
 Removing radius and cubic trace forces the residual diagonal covariance to annihilate \(\mathbf1,\lambda,\lambda^2\). The [residual-contact calculation](../work/residual-contact.md) proves that replacing the unitary contact target \(\delta_{ij}\) by its orthogonal projection away from this three-dimensional span costs only
@@ -249,6 +268,15 @@ O_{r,p,K}(D^{-1})+
 O_{r,p,K}\!\left(e^{-c_{r,p}M^{1/(2r)}}\right).
 \]
 Gaussian polynomial concentration controls the empirical moment matrix, and the projection norm controls the exceptional event without inverse moment assumptions. Thus removing any fixed number of global spectral moments is compatible with the unitary contact target. This does not establish the corresponding adaptive covariance estimate.
+
+The [quartic cavity identity](../work/quartic-cavity.md) identifies the removed components more precisely. If \(q_A(z)=\tau[Q_A(H-z)^{-1}]\) and \(b_A=\tau(Q_AH^2)\), its exact first and second Gaussian-chaos projections are
+\[
+q_A^{[1]}(z)=\frac{1+zm_N(z)}{\sqrt M}J_A,\qquad
+q_A^{[2]}(z)=\frac{\mathbb E\tau[B_4(H-z)^{-1}]}{y_N}\,b_A.
+\]
+The residual coefficient projection annihilates both at every nonreal parameter. Its contact contraction therefore depends only on the projected chaos orders at least three. This is not independence or isotropy, because the projection itself is random.
+
+Deleting one Gaussian coefficient also gives explicit cavity expansions whose absolute remainders tend to zero at any fixed polynomial regulator \(N^{-\delta}\), \(\delta<2\), after sufficiently many terms. The leading cavity contractions remain unevaluated, so this does not extend the local law to those scales. In particular, the triangle coefficient \(b_A\) survives deletion and is exactly independent of the deleted \(J_A\); coefficient independence cannot justify discarding it.
 
 ## Collective-mode result
 
@@ -328,6 +356,8 @@ the unweighted scalar-shift Poisson integral equals \((\pi/2)\partial_\eta S_\et
 
 A new [four-path theorem](../work/orthogonal-exception.md) does prove \(\mathbb E\kappa_*(A)<\infty\) when the four coefficient matrices have the path anticommutation graph, for every symmetric/skew signature and positive Gaussian variance. Its explicit quartic characteristic polynomial permits a complete treatment of angular exceptional intersections, including the deepest nilpotent stratum. This extends the earlier recursive graph class to a noncograph example. Adding further coupled Pauli directions is not covered, so the full quartic density problem remains open.
 
+The [density-composition theorem](../work/density-composition.md) supplies a genuine extension mechanism. A central linear-mass bound for any homogeneous Gaussian Hermitian pencil upgrades to a global Gaussian density envelope. Exact substitution of graph modules then propagates such envelopes through admissible quotient graphs, including a five-cycle supplied by the four-path theorem. This covers arbitrarily large noncograph families. However, the [quartic module obstruction](../work/quartic-module-obstruction.md) proves that both the full quartic graph and its orthogonal-pivot graph have no nontrivial modules for every \(N\ge10\). The new induction therefore cannot reach the target family without a rule for growing prime components.
+
 ### Resolved low-rank Hessian example
 
 The earlier nine-Pauli example has a simple critical zero with Hessian rank one. The [new complete determinant identity](../work/pauli-product-integrability.md) now resolves its local density, including all nine independent coefficient directions. An invertible analytic coordinate change puts its small eigenvalue in the exact form
@@ -349,6 +379,6 @@ Two failures are retained because they constrain further work:
 
 ## Next step
 
-For density finiteness, pursue the averaged regulator-displacement bound, integrability of the orthogonal-pencil condition number, or a SYK-specific bound near small quartic eigenvalue gradients. The exact local product normal form supplies one resolved example but no general classification. A finite-\(N\) density bound would settle finiteness; identifying \(c_N\) asymptotically would require additional uniform regularity.
+For density finiteness beyond \(N=18\), pursue the averaged regulator-displacement bound, integrability of the orthogonal-pencil condition number, or control near nonproduct quartic-flat eigenstates. The exact local normal form and module-composition theorem cover useful cases, but the full quartic graph is prime and the uniform state-gradient bound fails at \(N=26\). Identifying \(c_N\) asymptotically would also require uniform boundary regularity.
 
-For universality, prioritize the combined signed residual estimate in background-cancellation.md, which includes the explicit real counterterm and avoids a separate background-vanishing hypothesis. A mild upper counting or absolute-resolvent-mass bound remains an alternative way to control the full coherent component. Global existence of the conditional fiber diffusion and removal of finitely many moment constraints supply useful structure but no quantitative microscopic comparison. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
+For universality, prioritize the combined residual estimate in background-cancellation.md, now expressed through the projected higher-chaos frame in quartic-cavity.md. The controlled cavity remainders leave explicit leading expectations to evaluate. The transfer limit and coherent endpoint bounds provide polynomial-scale structure, but a new estimate must control shrinking central windows or the short-interval weighted component at much finer resolution. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.

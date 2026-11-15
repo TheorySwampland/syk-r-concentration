@@ -2,6 +2,8 @@
 
 Status: derivation completed within this exploration, pending independent review. The first result proves existence only as an extended nonnegative number. The second proves finiteness for \(N=10\), not for the asymptotic subsequence.
 
+The later [star Gram theorem](star-gram-density.md) applies the uniform-gradient lemma below at \(N=18\), proving \(0<c_{18}<\infty\). Eventual finiteness along the target sequence remains open.
+
 ## Extended boundary-value theorem
 
 Let \(M>1\), let \(A_1,\ldots,A_M\) be fixed Hermitian \(D\times D\) matrices, and let
