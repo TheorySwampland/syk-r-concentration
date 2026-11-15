@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. The complete [entry](../ENTRY.md) and [authoritative problem](../input/05-syk-sine2-universality.md) were read before starting this exploration.
 
-**The specified proposition remains unresolved.** Eight exploration batches establish finite positive central density at \(N=10,18\), a regular limiting energy-transfer law at scale \(N^{-1/2}\), and increasingly explicit structure of the residual resolvent frame. The adaptive coherent endpoint profile now reaches polynomial windows \(N^{-2/5+\varepsilon}\), and symmetry averaging gives new reductions of the actual full model. The microscopic residual estimate, eventual density finiteness, and canonical unfolding remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
+**The specified proposition remains unresolved.** Nine exploration batches establish finite positive central density at \(N=10,18\), explicit convergence rates for deterministic and adaptive energy-transfer measures, and quantitative control of a third coefficient direction in the microscopic loop. New density estimates handle actual weighted crossings and coupling to independent cavity vectors, but not the full correlated remainder. The residual covariance comparison, eventual density finiteness, and canonical unfolding remain open. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
 
 ## Requirement
 
@@ -115,7 +115,14 @@ Its [analytic consequence](../work/liouvillian-regularity.md) is
 \qquad
 \sup_x\mu_p([x-r,x+r])\le\min(1,\sqrt r).
 \]
-Thus the limiting transfer laws are atomless, with uniform Hölder distribution functions and finite fractional singular integrals below exponent \(1/2\). This also gives decay of the limiting return amplitude in time average. No bounded density, quantitative convergence rate, or finite-\(N\) singular-integral bound is asserted; finite-\(N\) transition measures can still have diagonal atoms at zero.
+Thus the limiting transfer laws are atomless, with uniform Hölder distribution functions and finite fractional singular integrals below exponent \(1/2\). This also gives decay of the limiting return amplitude in time average. No bounded density or finite-\(N\) singular-integral bound is asserted; finite-\(N\) transition measures can still have diagonal atoms at zero.
+
+The [quantitative transfer theorem](../work/quantitative-transfer.md) now gives the explicit Kolmogorov rate
+\[
+d_{\mathrm K}(\mu_{N,p},\mu_p)
+=O_p((\log\log N)^{-1/2}).
+\]
+It uses an all-order Wick-counting error, a uniform exponential-moment strip, analytic continuation, and Fourier smoothing. Characteristic functions are controlled for scaled times up to \(c_p\log\log N\). This supplies a genuine finite-\(N\) estimate, but its error is vastly larger than the expected mean-spacing transition weight and it does not condition on a shrinking initial-energy window.
 
 The exact coupling Ornstein–Uhlenbeck process gives an eigenvalue diffusion with drift coefficients \(T_{ij}/(\lambda_i-\lambda_j)\) and diagonal-noise covariance
 
@@ -256,19 +263,21 @@ The [positive-measure representation](../work/positive-loop-bootstrap.md) suppli
 \]
 Its contribution from \(|x|\ge r\) is bounded by \(C/(a_NMr^2)\). Thus any nonvanishing annealed background must come from \(|x|\lesssim N^{-2+\delta}\), for every fixed \(\delta>0\). Positivity and finitely many moments do not control the measure inside this window; an explicit interval-mixture example demonstrates that limitation. A separate simple-spectrum commuting Gaussian pencil shows that generic Gaussian integration by parts, covariance positivity, and even an exact Gaussian mean density do not imply bounded microscopic counting moments. Both examples delimit proposed shortcuts, rather than refute SYK universality.
 
-The [coherent-transfer calculation](../work/coherent-transfer.md) now bounds that central mass using the actual quadratic field \(W\). Its endpoint-weighted spectral measure has a uniformly bounded \(L^2\) density relative to the ordinary mean spectral measure. Together with the mesoscopic law and interval averaging this yields
-\[
-\widehat\nu_N([-r,r])
-\le C\left(r^{1/3}+\sqrt{\eta_*}\right),
-\qquad \eta_*\asymp N^{-1/2}(\log N)^\varepsilon.
-\]
-At the relevant polynomial background window this is \(O(N^{-1/4}(\log N)^{\varepsilon/2})\). An exact commutator calculation gives transfer variance \(64/N+O(N^{-2})\), and a fourth-moment bound forces a nonvanishing fraction of the coherent pair weight onto intervals of order \(N^{-1/2}\). The diagonal fraction has limsup at most \(6/7\). These bounds constrain the actual measure, but remain too weak after multiplication by the exponential factor \(D^2/M\).
-
-The eighth batch improves this using the [adaptive endpoint profile](../work/coherent-endpoint.md). Its Stieltjes transform differs from the ordinary mean transform by at most \(C y_N\eta^{-5}\), where \(y_N\asymp N^{-2}\). The endpoint law converges to Gaussian, with smooth central profiles at widths \(N^{-\delta}\), \(\delta<2/5\). Linear endpoint counts down to \(N^{-2/5}\) give the stronger interval bound
+The [coherent-transfer calculation](../work/coherent-transfer.md) gives endpoint \(L^2\) domination and an exact commutator identity for the actual \(W\) field. The [adaptive endpoint profile](../work/coherent-endpoint.md) then bounds its Stieltjes-transform difference from the ordinary mean transform by \(C y_N\eta^{-5}\), where \(y_N\asymp N^{-2}\). The endpoint law converges to Gaussian, with smooth central profiles at widths \(N^{-\delta}\), \(\delta<2/5\). Linear endpoint counts down to \(N^{-2/5}\) give
 \[
 \widehat\nu_N([-r,r])\le C\left(\sqrt r+N^{-2/5}\right).
 \]
-The interval measure itself has the Gaussian central profile for \(\delta<1/3\). These are direct calculations for the adaptive \(W\) field; its scaled transfer law is still unidentified. The improved central mass remains too large to control the microscopic transform with prefactor \(D^2/M\).
+The interval measure itself has the Gaussian central profile for \(\delta<1/3\). These are direct calculations for the adaptive field.
+
+The [adaptive transfer theorem](../work/adaptive-transfer-limit.md) now identifies its \(\sqrt N\)-scaled transfer law as the same \(\mu_4\) obtained for a deterministic quartic. A seeded Wick expansion retains the dependence of \(W\) on the couplings. Its [uniform-order refinement](../work/adaptive-transfer-rate.md) proves the same \(O((\log\log N)^{-1/2})\) Kolmogorov rate. Consequently the diagonal fraction and every \(o(N^{-1/2})\) short-transfer mass vanish. Nevertheless, the diagonal atom has the polynomial lower bound \(\liminf N^2\omega_N^W(\{0\})\ge72\), so it cannot be discarded at exponential resolution.
+
+The interval-mass bound also gives
+\[
+|\mathcal C^W_{N,1}(b_Ni\eta)|
+\le\frac C{a_NM}
+\left(\eta^{-3/2}+y_N^{1/5}\eta^{-2}+1\right).
+\]
+Thus the full coherent first-loop term vanishes at physical heights \(\eta=N^{-s}\) for every \(s<11/5\). This is an annealed first-loop estimate at an escaping unfolded source, not a microscopic local law or a bound for all mixed loop moments.
 
 ### Residual contact
 
@@ -296,7 +305,14 @@ The residual coefficient projection annihilates both at every nonreal parameter.
 
 Deleting one Gaussian coefficient also gives explicit cavity expansions whose absolute remainders tend to zero at any fixed polynomial regulator \(N^{-\delta}\), \(\delta<2\), after sufficiently many terms. The leading cavity contractions remain unevaluated, so this does not extend the local law to those scales. In particular, the triangle coefficient \(b_A\) survives deletion and is exactly independent of the deleted \(J_A\); coefficient independence cannot justify discarding it.
 
-The [third-chaos calculation](../work/third-chaos-structure.md) shows that simply adding the gradient of \(\tau H^4\) does not remove the next chaos order. An exact sixth-moment contraction introduces \(Y=\tau(P_4H^2)^2\) with nonzero coefficient, and an explicit full-quartic witness proves its gradient is independent of the preceding spectral gradients. There is a finite algebraic remedy: four quartic tensor-contraction types span the scalar invariant space, so at most five coefficient directions, including the existing two, remove all chaos through order three. The added directions need not be spectral-moment gradients. Their Gram bounds, adaptive drifts, and contact corrections remain to be proved; the earlier polynomial-contact theorem does not apply automatically.
+The [third-chaos calculation](../work/third-chaos-structure.md) shows that simply adding the gradient of \(\tau H^4\) does not remove the next chaos order. An exact sixth-moment contraction introduces \(Y=\tau(P_4H^2)^2\) with nonzero coefficient, and an explicit full-quartic witness proves its gradient is independent of the preceding spectral gradients. Four quartic tensor-contraction types span the scalar invariant space, so at most five coefficient directions, including the existing two, remove all chaos through order three algebraically. The added directions need not be spectral-moment gradients, so the earlier polynomial-contact theorem does not apply automatically.
+
+The [third-direction estimate](../work/third-direction-control.md) now controls one of these additions. Orthogonalizing the cubic coefficient field \(C_3=(\sqrt M/2)\nabla Y^{[4]}\) against \(H,W\) leaves a direction with squared norm concentrated about
+\[
+\zeta_N=\mathbb E\tau C_3^2
+\sim\frac{55296}{N^4}.
+\]
+Its lower tail is \(O(e^{-cN^{4/3}})\), enough to remove its cutoff against fixed powers of \(D\). Its Gaussian drift matrix has operator moments \(O(N^{-1})\), and its full signed microscopic loop contribution, after its own real-background subtraction, is \(O((a_NN)^{-1})\) in the required normalization. The counterterm cancels against the remaining residual drift. This makes the \(Y^{[4]}\) direction quantitatively usable after \(H,W\), but does not include projection onto \(\nabla\tau H^4\), close every third-chaos direction, or identify the residual unitary contact.
 
 ## Collective-mode result
 
@@ -384,6 +400,10 @@ The [orbit comparison](../work/symmetry-density-reduction.md) now works across n
 
 These are sufficient comparisons to explicit reduced ensembles; a density or counting estimate for those ensembles remains unproved. Iteration must preserve the modified covariance. A separate [paired-sector decomposition](../work/paired-quartic-averaging.md) gives actual independent Gaussian noises in the two sectors of a quartic involution and an exact Schur-complement response formula. Flat vectors for that very noise rule out bounds uniform over arbitrary offsets or arbitrary positive matrix regulators. A valid averaging argument must retain the true joint self-energy distribution.
 
+The [weighted-remainder analysis](../work/weighted-remainder-bound.md) now quantifies part of that problem. A signed-chi weight with exponent \(r=N-3\) regularizes a zero crossing of contact order \(k\) precisely up to \(k\le r\). Actual allowed remainders exhibit growing-order nilpotent contacts that it suppresses, but also shifted defective contacts where the conditional Poisson average diverges. Releasing the genuine independent reverse coefficients repairs the constructed family with an explicit all-regulator bound. This rules out a bound for every fixed allowed remainder while retaining a concrete joint-averaging mechanism.
+
+The [self-energy damping estimate](../work/self-energy-damping.md) uses actual quartic Gram identities: a sector vector with small diagonal-noise gradient has many independent off-diagonal coupling directions. It gives negative moments and simultaneous bounds over eligible bare or cavity eigenvectors. For a cubic-size deleted family, the failure probability is \(e^{-cN^3+O(N^2)}\), and the worst eligible inverse-coupling expectation is \(O(N)\). The vectors must be independent of the deleted coefficients. Their resonant spectral projections and the fully adapted Schur vectors remain uncontrolled.
+
 ### Resolved low-rank Hessian example
 
 The earlier nine-Pauli example has a simple critical zero with Hessian rank one. The [new complete determinant identity](../work/pauli-product-integrability.md) now resolves its local density, including all nine independent coefficient directions. An invertible analytic coordinate change puts its small eigenvalue in the exact form
@@ -398,6 +418,8 @@ The [annihilator criterion](../work/annihilator-cubic-test.md) adds an eigenstat
 
 An octad construction supplies such a witness under an explicit sector-compression hypothesis. In particular, a simple critical zero commuting with an octad that stabilizes its eigenvector cannot be a persistent indefinite rank-two product node. The construction makes no product-state assumption. It does not cover general critical states without that hypothesis, rank-zero or rank-one branches, or all multiple zeros.
 
+The [Schur-rank extension](../work/annihilator-schur-rank.md) now permits an extra compressed kernel of complex dimension \(z\): an \(m\)-dimensional protected real tangent space gives a witness of Hessian rank at least \(m-2z\). For an octad, \(m=6(N-8)\). The construction also covers specified nonmonomial stabilizing involutions. In the relevant stabilizer setting, the compressed annihilator has no additional common kernel and every other syndrome vertex lies in a four-clique, but a generic-corank bound still needs a nonvanishing-minor argument. General critical strata remain unresolved.
+
 ## Source and failed approach
 
 The [literature record](../work/literature-frontier.md) documents a bounded primary-source search and verifies the current versions of the two supplied 2026 mathematical references. No theorem or counterexample for the exact proposition was found. The supplied local law reaches approximately \(N^{-1/2}\), up to logarithms; conditional on order-one central density, the target spacing is of order \(2^{-N/2}\). The eigenvector theorem also covers integrable quadratic SYK and does not settle spectral correlations.
@@ -409,6 +431,6 @@ Two failures are retained because they constrain further work:
 
 ## Next step
 
-For density finiteness beyond \(N=18\), pursue the reduced ensemble from symmetry averaging, the actual paired-sector self-energy, or a high-rank witness in general fixed-state annihilators. The regulator-displacement and first-moment condition-number criteria remain alternatives. Uniform state-gradient control fails at \(N=26\), and canonical density matching needs additional boundary regularity.
+For density finiteness beyond \(N=18\), the next estimates must average the actual defective remainder neighborhoods, control resonant coupling for vectors adapted to the Schur complement, or bound generic compressed corank in the annihilator construction. The regulator-displacement and condition-number criteria remain alternatives. Canonical density matching also needs uniform boundary regularity.
 
-For universality, prioritize the combined residual estimate in background-cancellation.md and its projected higher-chaos frame. The third-chaos contraction fields identify additional directions but need quantitative control before use in a loop argument. The regular transfer limit and improved adaptive endpoint profiles still leave a large gap to mean-spacing resolution. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
+For universality, use the controlled \(H,W,C_3\) decomposition in the combined residual criterion. Other contraction directions and the unitary contact comparison still need quantitative estimates. The deterministic and adaptive transfer rates remain far too slow and lack microscopic endpoint conditioning. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.

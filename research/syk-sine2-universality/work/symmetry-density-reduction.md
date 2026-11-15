@@ -2,6 +2,8 @@
 
 Research date: 2026-11-15. Status: exact comparison and obstruction results, pending independent review. They use the actual quartic coefficient geometry. No finite-density bound for the remaining reduced ensembles is claimed.
 
+The later [weighted-remainder analysis](weighted-remainder-bound.md) retains the signed-chi weight, constructs actual defective crossings, and quantifies a joint repair for one coefficient family. It also gives negative coupling moments for independent near-flat cavity vectors, while leaving the full remainder average and adapted Schur response open.
+
 ## A nonuniform-cross-commutation rule
 
 The primeness obstruction prevents module substitution, but it does not prevent averaging through a covariance symmetry. Let a compact unitary conjugation group preserve an orthogonal coefficient decomposition

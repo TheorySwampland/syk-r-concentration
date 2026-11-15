@@ -2,7 +2,7 @@
 
 Date: 2026-11-15. Status: an annealed transition-measure limit derived by fixed-order Wick counting, pending independent review. This is a limit at energy-difference scale \(N^{-1/2}\), not at the exponentially small eigenvalue spacing.
 
-The later [first-return recursion](liouvillian-recursion.md) proves that every surviving leading recipe has positive sign and gives a closed Volterra equation. [Liouvillian regularity](liouvillian-regularity.md) derives a nonlinear Stieltjes identity and an atomless square-root interval bound for the limiting law. These refinements still give no quantitative finite-\(N\) microscopic comparison.
+The later [first-return recursion](liouvillian-recursion.md) proves that every surviving leading recipe has positive sign and gives a closed Volterra equation. [Liouvillian regularity](liouvillian-regularity.md) derives an atomless square-root interval bound; [quantitative transfer](quantitative-transfer.md) gives an explicit logarithmic finite-\(N\) convergence rate. None supplies the microscopic covariance comparison.
 
 ## Result
 

@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. The entry was reread in full. Status: this note proves eigenstate-specific criteria excluding a persistent indefinite rank-two zero branch, and an actual quartic construction satisfying one criterion. It does not classify all critical zero states or prove general finiteness of \(c_N\).
 
+The later [annihilator Schur-rank estimate](annihilator-schur-rank.md) permits an extra compressed kernel of dimension \(z\), giving witness rank at least \(m-2z\), and extends the construction to specified nonmonomial stabilizing involutions.
+
 ## Fixed-state notation
 
 Use the unnormalized real quartic space

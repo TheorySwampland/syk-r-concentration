@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. The entry, coherent-transfer note, and fixed-grade Liouvillian result were read for this batch. This note identifies the limiting endpoint measure of the *adaptive* field $W$ directly, without replacing it by a deterministic Clifford monomial. It improves the small-window bound for the associated interval measure.
 
+The later [adaptive transfer limit](adaptive-transfer-limit.md) identifies the scaled transfer law as \(\mu_4\) by a separate seeded Wick argument; [adaptive transfer rate](adaptive-transfer-rate.md) quantifies its convergence. The endpoint and interval profiles below remain inputs to that work.
+
 ## Result
 
 Use

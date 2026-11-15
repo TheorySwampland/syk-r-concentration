@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: consequences of the proved one-root recursion, pending independent review. These estimates concern the limiting transfer measure at scale \(N^{-1/2}\). They do not give a regulator-uniform finite-\(N\) density bound or microscopic level statistics.
 
+The later [quantitative-transfer theorem](quantitative-transfer.md) bounds the finite-\(N\) Kolmogorov error by \(O_p((\log\log N)^{-1/2})\) and controls a growing scaled-time window. The singular-integral limitation below remains.
+
 ## Nonlinear Stieltjes identity
 
 Let \(\mu=\mu_1\) be the symmetric one-root law from [Liouvillian limit](liouvillian-limit.md), and write
@@ -124,7 +126,7 @@ For closed intervals, the same bound applies to left limits of the distribution 
 \le\sqrt r+2d_{N,p}.
 \tag{7}
 \]
-The right side has no established quantitative rate in \(N\).
+The subsequent quantitative-transfer theorem bounds \(d_{N,p}\) by \(O_p((\log\log N)^{-1/2})\). This rate remains too slow for mean-spacing comparisons.
 
 For any sequence \(\varepsilon_N=o(N^{-1/2})\), (7) implies
 \[
