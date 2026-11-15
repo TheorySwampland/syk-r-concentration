@@ -173,3 +173,5 @@ The new finite calculations are retained with compact exact data:
 * [Denser residual graph family](eighth_sixth_lower_graph.py) and [data](eighth-sixth-lower-graph.json).
 
 All computations are terminal. The new fourth-, sixth-, and lower-chaos notes plus the previously completed eighth-chaos theorem establish (1)–(3). The unresolved step is the specified positive odd-current column, which is shared with the cubic sixth-transfer problem; the original strong subsystem ETH target remains open.
+
+The subsequent [Majorana-column projection](odd-current-majorana-projection.md) improves the positive-square cap to $768$ on the whole broad band. Thus the eighth-current upper constant in (7) improves to $13434880$, with the same scalar error scale and broad-band scope. This proven upper bound, without assuming a scalar eighth limit, supplies the sharper positive [current-dilation defect](current-dilation-defect.md).

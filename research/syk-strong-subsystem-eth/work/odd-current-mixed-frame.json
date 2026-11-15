@@ -1,0 +1,117 @@
+{
+  "purpose": "Exact mixed Gaussian frame Pi2(G V8)",
+  "formula_convention": "V8=6 P8(P4(G^2)G)-2 P8(G^3)",
+  "pattern": [
+    {
+      "residual_overlap": 0,
+      "nonzero_pattern": [
+        {
+          "left_only": 1,
+          "right_only": 1,
+          "common": 0,
+          "fresh": 2,
+          "relative_coefficient": -4,
+          "fixed_label_multiplicity": 16
+        }
+      ]
+    },
+    {
+      "residual_overlap": 1,
+      "nonzero_pattern": [
+        {
+          "left_only": 0,
+          "right_only": 1,
+          "common": 0,
+          "fresh": 3,
+          "relative_coefficient": -4,
+          "fixed_label_multiplicity": 3
+        },
+        {
+          "left_only": 0,
+          "right_only": 1,
+          "common": 1,
+          "fresh": 2,
+          "relative_coefficient": -8,
+          "fixed_label_multiplicity": 3
+        },
+        {
+          "left_only": 1,
+          "right_only": 0,
+          "common": 0,
+          "fresh": 3,
+          "relative_coefficient": 4,
+          "fixed_label_multiplicity": 3
+        },
+        {
+          "left_only": 1,
+          "right_only": 0,
+          "common": 1,
+          "fresh": 2,
+          "relative_coefficient": 8,
+          "fixed_label_multiplicity": 3
+        }
+      ]
+    },
+    {
+      "residual_overlap": 2,
+      "nonzero_pattern": [
+        {
+          "left_only": 0,
+          "right_only": 0,
+          "common": 1,
+          "fresh": 3,
+          "relative_coefficient": 8,
+          "fixed_label_multiplicity": 2
+        },
+        {
+          "left_only": 0,
+          "right_only": 0,
+          "common": 2,
+          "fresh": 2,
+          "relative_coefficient": 24,
+          "fixed_label_multiplicity": 1
+        }
+      ]
+    },
+    {
+      "residual_overlap": 3,
+      "nonzero_pattern": []
+    },
+    {
+      "residual_overlap": 4,
+      "nonzero_pattern": []
+    }
+  ],
+  "finite_size_coefficient_sum": [
+    {
+      "L": 10,
+      "relative_sum_by_overlap": [
+        -64,
+        0,
+        208,
+        0,
+        0
+      ]
+    },
+    {
+      "L": 12,
+      "relative_sum_by_overlap": [
+        -384,
+        0,
+        680,
+        0,
+        0
+      ]
+    },
+    {
+      "L": 16,
+      "relative_sum_by_overlap": [
+        -1792,
+        0,
+        3000,
+        0,
+        0
+      ]
+    }
+  ]
+}
