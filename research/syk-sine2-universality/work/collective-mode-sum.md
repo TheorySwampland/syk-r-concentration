@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. The result in this note is an exact Clifford-combinatorial estimate, with a complete derivation. Its application to a spectral sigma model remains conditional. In particular, this note does not justify a saddle-point reduction or prove the Sine$_2$ limit.
 
+Subsequent exploration identifies an [order-one nonlinear contraction](nonlinear-obstruction.md) despite the small sum proved here. The quadratic estimate remains valid; it cannot control the complete nonlinear action by itself.
+
 ## Result
 
 Let $N=8k+2\ge18$, $M=\binom N4$, and $D=2^{N/2-1}$. Define

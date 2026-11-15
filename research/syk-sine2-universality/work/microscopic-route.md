@@ -2,6 +2,8 @@
 
 Status: exploration on 2026-11-15. The algebraic identities below are proved directly from the model. They do not prove or refute the Sine₂ assertion. The dynamical comparison proposed at the end still needs estimates on matrix elements in the random eigenbasis.
 
+The subsequent [stationary-window note](stationary-window.md) gives a more direct conditional point-process criterion through weighted resolvent contractions. The identities below remain inputs, while entrywise matching and a separate relaxation argument are no longer the only proposed route.
+
 ## Convention
 
 Write

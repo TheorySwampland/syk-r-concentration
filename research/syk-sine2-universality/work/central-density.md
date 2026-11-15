@@ -81,7 +81,7 @@ Let \(x\) have three independent standard Gaussian coordinates. Its radial measu
 
 The last integral tends to a positive finite constant, so this contribution diverges like \(\eta^{-1/4}\). Even three independent Clifford Gaussian directions can produce an infinite central mean density after conditioning on a deterministic remainder.
 
-This example only excludes a theorem based on three directions and arbitrary \(B\). It does not decide a theorem that requires all \(N-3\) retained directions, nor a theorem exploiting the specific quartic structure or the remaining Gaussian average in SYK.
+This example only excludes a theorem based on three directions and arbitrary \(B\). A subsequent [Clifford averaging obstruction](clifford-averaging-obstruction.md) excludes arbitrary-remainder averaging even with all \(N-3\) retained directions and a traceless remainder. The actual quartic remainder has stronger constraints, identified in [full-space geometry](critical-zero-geometry.md), and its full Gaussian average remains unresolved.
 
 ## Remaining approach
 

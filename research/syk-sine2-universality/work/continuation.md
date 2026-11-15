@@ -1,6 +1,6 @@
 # Continuation record
 
-Date: 2026-11-15. This records the first exploration batch. The full specified proposition is unresolved; the research goal must not be reported as proved or refuted.
+Date: 2026-11-15. This records two exploration batches. The full specified proposition is unresolved; the research goal must not be reported as proved or refuted.
 
 ## Resume
 
@@ -15,13 +15,19 @@ These are new arguments with full derivations, pending any separately commission
 * [Density upper bound](density-upper-bound.md): finiteness is equivalent to a local linear mean spectral-mass bound; Hessian rank at least three suffices locally at a simple critical zero; the \(N=26\) Golay state has real quartic tangent rank \(6095\), giving conditional Hessian rank at least \(4000\). Two exact bit-arithmetic scripts preserve the code and tangent-rank calculations.
 * [Microscopic route](microscopic-route.md): exact Clifford covariance eigenvalues; rank obstruction to full flatness; eigenbasis transition matrix \(T\); \(T\lambda=\kappa_4\lambda\); central-shell averaged transition variance \(64/N+o_{\mathbb P}(N^{-1})\); global annealed fourth moment \(13312/N^2+O(N^{-3})\); exact coupling OU eigenvalue equation, diagonal covariance \(K\), and radial covariance mode.
 * [Collective-mode sum](collective-mode-sum.md): the normalized nonidentity sum of \([\kappa_p/(1-\kappa_p)]^2\) equals \(M^{-1}+12\binom{N-4}{2}M^{-2}+O(N^{-8})\). This is a rigorous algebraic estimate. Its interpretation as a correction to spectral statistics is conditional on an unproved spectral reduction.
+* [Stationary window](stationary-window.md): exact Gaussian resolvent hierarchy; a conditional Sine₂ theorem requiring two weighted covariance defects to vanish; a mesoscopic background anchor proved in every fixed \(L^q\). The point-process conclusion uses Bourgade–Huang, arXiv:2607.07617v1, Theorem 1.9. Microscopic defect control and canonical density matching remain open.
+* [Generating function](generating-function.md) and [nonlinear obstruction](nonlinear-obstruction.md): an exact convergent determinant-ratio integral; an order-one character-coupled contraction despite the small quadratic sum; a specific failure of random-sign suppression in the source's fixed-order coefficient; and an exact Gaussian-reference resolvent identity. These results do not refute universality.
+* [Full-space critical geometry](critical-zero-geometry.md), [critical stratum](critical-stratum.md), and [Clifford obstruction](clifford-averaging-obstruction.md): all retained Clifford directions can fail with an arbitrary traceless remainder, but the example violates the full quartic matrix partial-trace constraint. The allowed grade decomposition and resolved-eigenbranch integrability criterion are explicit.
+* [Pauli averaging](pauli-averaging.md) and [heat-kernel averaging](heat-kernel-averaging.md): a bounded-density theorem for recursively commuting/anticommuting families; an explicit failure of this hypothesis for full q4; equivalence of a family-dependent heat bound with the needed spectral-mass bound; counterexamples to universal Gaussian domination.
+* [Covariance probe](covariance-probe.md): 16 samples each at \(N=10,18\), with saved code and raw JSON. The gap-based mobility ratio is close to one at these sizes. An exact scalar-translation calculation shows how the full signed loop error can cancel even when separate absolute defects do not. No actual coherent-mode decomposition or asymptotic conclusion is established.
+* [Nonradial coherent mode](coherent-mode.md): after removing the radius, the quartic part of \(H^2\) gives an exact positive covariance projection. Its squared Hilbert–Schmidt norm has expectation asymptotic to \(144/N^2\). A further global covariance eigenvalue is at least a constant times \(D/N^6\) with probability bounded below. The local central profile remains unknown.
 
 ## Unclosed question
 
 1. **General finiteness:** exclude \(c_N=+\infty\) for all sufficiently large \(N\). Existence and positivity have been separated from this question. A local transverse crossing supplies a lower bound only.
 2. **Uniform density control:** even finite \(c_N\) for each \(N\) would not prove \(c_N\to(2\pi)^{-1/2}\). The available mesoscopic law needs an additional uniform boundary-regularity input.
-3. **Microscopic correlations:** no argument presently proves the full local point-process law. The most concrete dynamical target is matching the random-eigenbasis coefficients \(T\) and \(K\) on a growing microscopic window, with a common mobility and controlled cumulative error.
-4. **Collective-mode reduction:** the quadratic sum is under control, but nonlinear terms, contours or replicas, the correct density, and full counting statistics are not.
+3. **Microscopic correlations:** the sufficient target is now the anchored \(T\) contraction and the \(K\) contact contraction in the stationary-window note, in its normalized weighted resolvent moments. Entrywise matching and a separate relaxation theorem are not necessary for that route.
+4. **Collective-mode reduction:** the quadratic sum is under control, but specific nonlinear contractions remain order one. The exact finite-regulator integral is established; a microscopic resummation around the correct Gaussian background is not.
 
 ## Failed shortcut
 
@@ -32,26 +38,36 @@ These are new arguments with full derivations, pending any separately commission
 * Global Haar-type matching of \(T\) contradicts \(T\lambda=\kappa_4\lambda\).
 * Full-spectrum total-variation or entropy comparison to GUE is obstructed by the polynomial-dimensional support.
 * Three Clifford Gaussian directions plus arbitrary deterministic remainder need not have a finite central density: [central density](central-density.md) gives an explicit quartically flat eigenbranch.
+* Increasing this conditional subfamily to all \(N-3\) directions does not repair arbitrary-remainder averaging, even with a traceless remainder. The actual q4 partial-trace and grade restrictions must be used.
+* Powered covariance flatness does not suffice: the divergent three-dimensional Gaussian triangle already has a strongly flat second covariance power.
 * The \(N=10\) uniform pure-state quartic gradient argument does not automatically extend to larger \(N\); [density upper bound](density-upper-bound.md) and the appended geometry example record the issue.
+* The small diagonal collective-mode sum does not control nonlinear mode contractions. Fixed-order quartic commutation signs are predominantly positive and can leave order-one terms.
+* Inserting a high-probability event into the exact Gaussian IBP identity is not free: derivative terms from a cutoff need explicit control.
 
 These observations limit particular routes and do not refute the SYK proposition.
 
 ## Next investigation
 
-For the density clause, first read the final criterion and examples in [density upper bound](density-upper-bound.md). Seek a SYK-specific small-gradient or small-ball estimate, with constants integrable over all other coefficients. At a simple critical zero, the Hessian is the real restriction of the inverse complementary Hamiltonian to the span of \(Q_Au\). Its rank, together with the codimension of any further degenerate stratum, may be more useful than a uniform first-gradient bound. A high-rank critical point can be harmless for density integrability.
+For the density clause, read [critical-zero geometry](critical-zero-geometry.md). It now gives the actual conditional subspace
+\(I_2\otimes(\mathcal C_1\oplus\mathcal C_4)\oplus\operatorname{span}\{\sigma_a\}\otimes(\mathcal C_2\oplus\mathcal C_3)\)
+and its matrix partial-trace constraint. Seek a bound using this structure, or prove the family-dependent heat bound for the full quartic anticommutation graph. Arbitrary-remainder averaging and further isolated commuting examples will not close the target.
 
-For microscopic universality, work directly with the coefficient estimates at the end of the microscopic-route note. A mesoscopic shell remains too large for full covariance matching. A window of at most polynomially many nearby levels is dimensionally possible, but no adaptive isotropy estimate has been proved. A finite-window Stein or stationary-generator formulation could avoid comparing the singular full spectral laws.
+For microscopic universality, work directly with equations (6), (8)–(9), and (15) in [stationary window](stationary-window.md). The scalar background is already anchored at \(z_0=iN^{-\delta}\), \(\delta<1/4\). The remaining task is to transport the weighted \(T\) contraction to microscopic \(z\) and identify the \(K\) contact term. Every-fixed-\(L^q\) convergence is sufficient but may be stronger than necessary; the normalized weighted expectations are the actual criterion. The deterministic candidate \(d_N=\rho_0\) separates this question from the unresolved canonical-density match.
 
-For the field-theory route, start from a genuinely finite-dimensional generating function and retain its exact error accounting. The collective-mode estimate already resolves the quadratic multiplicity sum; repeating it or only recomputing two-point physics will not close the missing reduction.
+Before committing to separate absolute defect estimates, examine the combined signed right-hand side of equation (7). The common-translation calculation at the end of covariance-probe.md shows an exact Ward cancellation available in a translation-stationary setting. Establishing the relevant local stationarity or a controlled coherent-mode subtraction could be more appropriate than trying to remove each term separately. The 32 small-size samples only motivate this question; they do not establish its premise. No larger run is queued, and merely repeating these small sizes will not close the analytic gap.
+
+There is now a concrete analytic target for that question: \(W=B_4-(\tau H^3/R^2)H\) in coherent-mode.md. Its diagonal in the eigenbasis is orthogonal to the trace and radial modes and has a nontrivial global weighted correlation with the centered quadratic spectral statistic. Establish a mesoscopic description of \(\tau[B_4 f(H)]\), then determine whether the corresponding diagonal mode is almost constant in a central microscopic window. Do not infer that local shape from the global Rayleigh bound. The exact identity \(K\lambda^2=(D/M)\operatorname{diag}B_4\) and \(\operatorname{Var}(\tau H^3)=36\binom{N-4}{2}/M^2\) are available inputs.
+
+For the field-theory route, the exact finite-dimensional generating function is now recorded. A useful next step must resum the order-one crossing contractions before estimating the residual retarded/advanced fluctuations. Repeating the quadratic multiplicity sum or a semicircle saddle with only vanishing corrections cannot close the gap.
 
 ## Source and calculation
 
-The bounded literature check is in [literature frontier](literature-frontier.md). Current arXiv records were retrieved successfully on 2026-11-15 and retain the supplied local-law v3 and eigenvector v1. No exact-target theorem or counterexample was found. This is not a proof of universal absence from the literature.
+The bounded literature check is in [literature frontier](literature-frontier.md). Current arXiv records were retrieved successfully on 2026-11-15 and retain the supplied local-law v3 and eigenvector v1. The second batch adds the primary-source loop characterization theorem, cited with its exact normalization in stationary-window.md. No exact-target theorem or counterexample was found. This is not a proof of universal absence from the literature.
 
-The only numerical checks in this batch are small exact combinatorial calculations. They support explicit algebraic identities; no finite-size spacing simulation is being used as evidence for the limiting theorem. Use uv run for Python execution. No long-running numerical job is needed to resume these arguments.
+The algebraic checks use small exact combinatorial calculations. Use uv run for Python execution. The covariance probe at \(N=10,18\) completed with 16 samples per size, approximately one second runtime and 63.9 MiB peak resident memory. Its code, raw JSON, checks, and limitations are saved. No numerical process remains live, and its finite-size results cannot prove the limiting theorem.
 
 ## Collaboration
 
-The first batch separated central-density geometry, exact microscopic dynamics, literature and collective modes, and a complementary density-upper-bound route. The research lead supplied the finite-N foundation and integrated the result. Exploration took priority over repeated independent checking, in accordance with the entry.
+The first batch separated central-density geometry, exact microscopic dynamics, literature and collective modes, and a complementary density-upper-bound route. The second focused on actual conditional geometry, Pauli averaging, weighted loop equations, and the nonlinear generating function. Exploration took priority over repeated independent checking, in accordance with the entry.
 
 Other research units had concurrent tracked and untracked changes in the shared worktree. Preserve them. Commit this unit by explicit paths and synchronize only without moving or clearing other work.

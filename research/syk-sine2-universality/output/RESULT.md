@@ -1,8 +1,8 @@
-# First exploration result
+# Research result
 
 Date: 2026-11-15. The complete [entry](../ENTRY.md) and [authoritative problem](../input/05-syk-sine2-universality.md) were read before starting this exploration.
 
-**The specified proposition remains unresolved.** This batch gives partial mathematical results, an exact microscopic-dynamics formulation, and a quantitative estimate relevant to a collective-mode approach. It gives neither a proof nor a refutation of central Sine₂ universality. The new derivations below are recorded in full and remain subject to independent review.
+**The specified proposition remains unresolved.** Two exploration batches give partial density results and a precise conditional route from two microscopic covariance estimates to the full point-process limit. They also identify an order-one nonlinear obstruction to a proposed collective-mode approximation. No proof or refutation of central Sine₂ universality is claimed. New derivations are recorded in full and remain subject to independent review.
 
 ## Requirement
 
@@ -13,7 +13,7 @@ Write \(M=\binom N4\), \(D=2^{N/2-1}\), and \(N=8k+2\ge10\). The target uses the
 | Existence of the central boundary limit | Exists as an extended real number | Angular constructibility and radial averaging in [density geometry](../work/density-geometry.md) |
 | Strict positivity | \(c_N>0\), allowing \(+\infty\), for every permitted \(N\) | A simple transverse zero eigenvalue in [finite-N foundation](../work/finite-n-foundation.md) |
 | Finiteness for all sufficiently large \(N\) | Unresolved; proved only for \(N=10\) | Coarea bound in [density geometry](../work/density-geometry.md); remaining issue in [density upper bound](../work/density-upper-bound.md) |
-| Convergence of the unfolded counting measure to Sine₂ | Unresolved | Exact dynamics and missing coefficient estimates in [microscopic route](../work/microscopic-route.md) |
+| Convergence of the unfolded counting measure to Sine₂ | Reduced conditionally to two weighted microscopic covariance estimates; these remain unproved | Exact hierarchy, controlled mesoscopic anchor, and characterization theorem in [stationary window](../work/stationary-window.md) |
 
 ## Density result
 
@@ -103,6 +103,56 @@ K_{ij}=M^{-1}\sum_A
 
 A viable local Dyson-flow argument must control these adaptive matrix elements in a growing microscopic window, match diffusion and repulsion with the same local mobility, and control the remaining drift. The fixed-direction delocalization theorem does not furnish these estimates.
 
+## Microscopic loop criterion
+
+The second batch gives a more direct sufficient route than a separate dynamical relaxation argument. [Bourgade–Huang, Theorem 1.9](https://arxiv.org/abs/2607.07617v1) characterizes the full Sine process through approximate resolvent loop equations. The [stationary-window note](../work/stationary-window.md) derives the exact Gaussian SYK hierarchy and isolates its two errors.
+
+Take a deterministic candidate density \(d_N\to\rho_0=(2\pi)^{-1/2}\) and mobility \(a_N\ge a_*>0\). Put
+
+\[
+b_N=\pi Dd_N,\quad h_i(w)=(b_N\lambda_i-w)^{-1},\quad
+U_{ij}=DT_{ij}/a_N,\quad C_{ij}=DK_{ij}/a_N.
+\]
+
+Choose \(w_0=ib_NN^{-\delta}\), with \(0<\delta<1/4\). The two remaining contractions are
+
+\[
+\mathfrak D_N(w)=\sum_{i,j}(U_{ij}-1)
+\bigl[h_i(w)h_j(w)-h_i(w_0)h_j(w_0)\bigr],
+\]
+
+\[
+\mathfrak B_N(w,v)=\sum_{i,j}(C_{ij}-\delta_{ij})h_i(w)h_j(v)^2.
+\]
+
+Their normalized weighted-moment convergence, stated precisely in the note, suffices to prove
+\(\sum_i\delta_{Dd_N\lambda_i}\Rightarrow\mathrm{Sine}_2\).
+A stronger sufficient condition is convergence of both contractions to zero in every fixed \(L^q\), uniformly on compact sets of nonreal arguments. No separate tightness or eigenvalue-relaxation assumption is needed for this application.
+
+The background at \(w_0\) has been proved to converge in every fixed \(L^q\), using the supplied mesoscopic law, Gaussian concentration, and a pathwise commutator estimate. Global entrywise covariance matching is neither assumed nor valid. The two microscopic contraction estimates themselves remain open.
+
+For the original proposition one must additionally prove eventual finite positive \(c_N\) and \(c_N/d_N\to1\). Candidate-scale point-process convergence alone does not supply those density facts.
+
+### Covariance diagnostic
+
+A [bounded numerical probe](../work/covariance-probe.md), with reproducible code and raw JSON, used 16 Gaussian samples each at \(N=10,18\). For adjacent central pairs, the ratio of interaction mobility \(T_{ij}\) to gap-diffusion mobility
+\(g_{ij}=(K_{ii}+K_{jj}-2K_{ij})/2\)
+averaged \(1.00248\pm0.00747\) and \(0.99865\pm0.00462\), respectively; uncertainties are sample-based standard errors. The representation and normalization checks passed. Both sizes have anticommutation probability close to one half, so the data do not calibrate the large-\(N\) regime or prove a limiting law.
+
+An exact auxiliary calculation explains why shared noise deserves attention. A scalar-translation covariance component has \(\Delta C=r\,\mathbf1\mathbf1^\top\) and \(\Delta U=rI\). Its combined loop contribution is
+\[
+r\left(\sum_{\ell=1}^p\partial_{w_\ell}\right)
+\mathbb E\prod_{\ell=1}^p s_N(w_\ell).
+\]
+Translation stationarity would cancel this expression while its separate terms need not be small. Such a component has not been proved to describe local SYK noise, and a literal global scalar direction is absent from the trace-zero ensemble. The calculation motivates estimating the full signed loop error, including any coherent-mode cancellation, alongside the stronger sufficient conditions above.
+
+A subsequent [exact covariance projection](../work/coherent-mode.md) identifies a concrete nonradial direction. Set \(W=B_4-(\tau H^3/R^2)H\), where \(B_4\) is the quartic part of \(H^2\). Then
+\[
+K-K^{\mathrm{rad}}\succeq
+\frac{\operatorname{diag}(W)\operatorname{diag}(W)^\top}{M\,\tau W^2}.
+\]
+Exact Gaussian moments show \(\mathbb E\tau W^2\sim144/N^2\); a moment bound gives, with probability bounded below, an eigenvalue of order at least \(D/N^6\) in the covariance orthogonal to both the trace and radial directions. This establishes an additional global mode. Its profile on central neighboring levels, and its contribution to the signed loop error, remain unproved.
+
 ## Collective-mode result
 
 On one parity block, take even grades \(p<N/2\), with multiplicity \(\binom Np\), and exclude the identity mode \(p=0\). A complete combinatorial calculation gives, for \(N\ge18\),
@@ -118,6 +168,35 @@ The [collective-mode note](../work/collective-mode-sum.md) supplies the exact mo
 
 This calculation removes a particular concern in a proposed sigma-model route: the exponentially many modes and the polynomially small low-grade gap do not themselves produce an order-one normalized quadratic correction at microscopic frequency. Applying it to the actual spectral process still requires a justified reduction, nonlinear error control, the correct central density, and control of the full local counting law. A two-point calculation alone does not prove point-process convergence.
 
+The second batch proves that this nonlinear issue is substantive. With \(\chi(\mu,\nu)\) the Clifford commutation sign,
+
+\[
+\frac1{D^2}\sum_{\mu,\nu}\kappa_\mu\kappa_\nu\chi(\mu,\nu)
+=\kappa_4\longrightarrow1,
+\qquad
+\frac1{D^2}\sum_\mu\kappa_\mu^2=M^{-1}\longrightarrow0.
+\]
+
+Thus the small diagonal mode sum cannot control all interacting contractions. The [nonlinear-obstruction note](../work/nonlinear-obstruction.md) also identifies a fixed-order sign average in the source's approximation that tends to one, including for nonzero fixed external grade. This contradicts the stated random-sign suppression for that coefficient; it does not refute the physical sine prediction.
+
+An [exact generating-function note](../work/generating-function.md) supplies a convergent finite-regulator determinant-ratio integral on ordinary bosonic contours and derives the Gaussian-reference identity
+
+\[
+m_N'(z)+zm_N(z)+1
+=-\frac1{2M}\sum_A\mathbb E\tau[Q_A,(H-z)^{-1}]^2.
+\]
+
+The elementary residual bound is \(2\alpha_{N,4}(\operatorname{Im}z)^{-4}\). It controls fixed smoothing, but grows at microscopic resolution. A useful collective-mode approach must first retain or resum the order-one crossing contributions responsible for the Gaussian bulk profile.
+
+## Full-space density constraint
+
+The second density batch strengthens the conditional counterexample: even all \(N-3\) anticommuting directions sharing a fixed triple can have infinite central density with an arbitrary traceless remainder. A Pfaffian-square eigenbranch gives divergence of order \(\eta^{-1/2}\). The [full-space geometry note](../work/critical-zero-geometry.md) proves that this remainder violates a matrix partial-trace constraint obeyed by every actual quartic SYK Hamiltonian, and gives the exact allowed Clifford-grade decomposition. Thus it does not furnish a SYK counterexample.
+
+The same note and [critical-stratum analysis](../work/critical-stratum.md) express general finiteness as bounds on resolved individual eigenvalue branches, including multiple zeros. Resolving the determinant alone loses the spectral weight and is insufficient.
+
+A complementary [Pauli averaging theorem](../work/pauli-averaging.md) proves bounded mean density for families admitting a recursive commuting/anticommuting decomposition. The full quartic family contains an explicit four-vertex path that prevents this decomposition. The equivalent family-dependent bound
+\(\mathbb E\tau e^{-tH^2}\le A_N(1+t)^{-1/2}\), with finite \(A_N\), remains a concrete sufficient target. Sharp Gaussian domination and dimension-free replacements are false for general independent Pauli families.
+
 ## Source and failed approach
 
 The [literature record](../work/literature-frontier.md) documents a bounded primary-source search and verifies the current versions of the two supplied 2026 mathematical references. No theorem or counterexample for the exact proposition was found. The supplied local law reaches approximately \(N^{-1/2}\), up to logarithms; conditional on order-one central density, the target spacing is of order \(2^{-N/2}\). The eigenvector theorem also covers integrable quadratic SYK and does not settle spectral correlations.
@@ -131,4 +210,4 @@ Two failures are retained because they constrain further work:
 
 The most direct finite-dimensional target is a SYK-specific bound on neighborhoods of small quartic eigenvalue gradients, with integrable constants over the remaining coefficients. A finite-\(N\) density bound would settle finiteness; identifying \(c_N\) asymptotically would require additional uniform regularity.
 
-For universality, the exact stationary coupling flow gives a concrete set of quantities to estimate: local \(T_{ij}\), local \(K_{ij}\), and their accumulated errors on the relaxation time scale. A separate promising route is a rigorous collective-mode reduction using the proved quadratic sum estimate. Neither route presently supplies its essential bridge. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
+For universality, prioritize the anchored contraction \(\mathfrak D_N\) and contact contraction \(\mathfrak B_N\) in the loop criterion. This is a sufficient bridge to the full point-process theorem and is weaker than entrywise adaptive covariance matching. For density, use the actual graded quartic remainder rather than arbitrary-remainder averaging, or prove the family-dependent heat bound. A collective-mode route must address the proved order-one nonlinear terms before claiming a small microscopic error. Resume from [the continuation record](../work/continuation.md) and reread the entry in full as required.
