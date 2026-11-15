@@ -201,6 +201,6 @@ $$
 \tag{9}
 $$
 
-No such small tail is established here. A fixed-index second-moment estimate would in addition need sufficiently strong tails or a separate mechanism to address the exponential supremum in the research target. The index in (2)–(9) is deterministic; substituting an adaptive maximizer is invalid without treating the discontinuities of that selector.
+The subsequent [convex tail bound](quartic-chaos-tail-bound.md) proves $r_{j,L}\le CB_j/\sqrt L$ with an explicit adjacent Ky Fan budget $B_j$. Its central-rank cost is exponential, so a useful small tail remains unproved. A fixed-index second-moment estimate would in addition need sufficiently strong tails or a separate mechanism to address the exponential supremum in the research target. The index in (2)–(9) is deterministic; substituting an adaptive maximizer is invalid without treating the discontinuities of that selector.
 
 The quartic translation structure therefore yields an exact regression, a positive stationary-noise representation, and a radial lower bound, while exposing the unresolved high-chaos and worst-index costs. It supplies neither a proof nor a counterexample for strong subsystem ETH.

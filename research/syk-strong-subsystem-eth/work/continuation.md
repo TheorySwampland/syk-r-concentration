@@ -4,11 +4,23 @@ This is the current resumption record. The [earlier quota checkpoint](current-ba
 
 ## State
 
-The goal is active. ENTRY.md was reread in full, together with the exact problem and input authority statement. The authoritative worktree was clean at resumption, at repository commit 55a0780; this unit's most recent prior commit was a10e751. The previous research turn made substantive progress, and the new turn has continued from its recorded results without repeating unchanged diagnostics. No prior process or monitor is being treated as live from a stored handle alone.
+The goal is active. ENTRY.md was reread in full at the current continuation. The authoritative worktree was clean at commit 694e0e8, which contains the preceding substantive research turn. The current turn continued from its fourth-transfer and exact-noise results without repeating unchanged diagnostics. No prior process or monitor is being treated as live from a stored handle alone.
 
 The original strong subsystem ETH proposition remains unresolved. The current overview is [output/report.md](../output/report.md). New derivations have complete written arguments but await independent review. No completion or blocked status is warranted: the exact-eigenstate amplitude problem is still open and substantive routes remain.
 
 ## Completed batch
+
+The continuation after 694e0e8 adds five derivation records, all read and integrated into output/report.md:
+
+* [thermal-support-quasimode.md](thermal-support-quasimode.md), written by the lead, intersects the existing polarized quasimode space with the span of central exact eigenstates whose subsystem defect is at most $N^{-a}$, for any fixed $a<1/4$. The discarded expected count $O(D_NN^{-1+2a})$ is negligible compared with quasimode dimension $D_NN^{-1/2-o(1)}$. Residual $O(N^{-1/2}(\log N)^{-c})$ and nearly maximal polarization survive, although every dephased state on this support is $N^{-a}$-thermal. Exact full-energy windows of width $N^{-1/2}(\log N)^{-d}$, $d<c$, also retain these large nearly polarized spaces. The inverse-commutator current restricted to the thermal spectral space has at least that many singular values above $C^{-1}\sqrt N(\log N)^c$, even after diagonal gauge additions. No inverse-gap expectation is used.
+* [channel-exponential-tail.md](channel-exponential-tail.md) uses integral Clifford Euler reconstruction and the supplied simultaneous all-order Jacobian event to prove coherent exponential transfer tails for $\Sigma_3$ and $\Sigma_3^2$, uniformly over every resonant source window. This supplies operator-valued tightness, not short-interval mass. A Fourier-unitary counterchannel shows that even all uniform exact-eigenstate moment limits alone cannot establish the required coherent norm estimate.
+* [sixth-current-hierarchy.md](sixth-current-hierarchy.md) derives exact positive currents for every single-Majorana even transfer moment. The sixth current $Q_3$ has mean $(37888/L^2+O(L^{-3}))I$, full operator upper bound $O(L^{-2})$, and uniform central lower bound $(16384-o(1))/L^2$. Its mixed and sixth Gaussian chaos terms are displayed. Concentration at the mean and the full cubic sixth-moment limit remain unproved.
+* [quartic-chaos-tail-bound.md](quartic-chaos-tail-bound.md) bounds the weighted response tail by $CB_j/\sqrt\ell$, where $B_j$ is the sum of two expected adjacent negative Ky Fan sums. Positive Hessians after Gaussian smoothing avoid inverse-gap integrability. The entire radial fluctuation can also be removed. Central $B_j\asymp D_N$ means this method still needs angular eigenvalue variance $o(D_N^{-2})$ even to suppress a fixed-index response; cancellation before the cumulative rank loss is the new target.
+* [sampler-energy-resolution.md](sampler-energy-resolution.md) proves uniform extensive escape of all central iid eigenstates under the supplied filtered sampler: $r_\psi\ge Ne^{-4\beta^2-O(N^{-1/2})}$, purity derivative $-2r_\psi$. Energy dephasing at infinite temperature has a deterministic classical gap in $[4,8]$ even for nonthermal quartic product-state examples. Restricting unbiased physical transitions to width $h$ forces gap at most $h^2/(2\tau H^2)$. Sampler coercivity therefore cannot be transferred to exact eigenstates or arbitrarily fine energy resolution without another estimate.
+
+No independent review, new numerical run, or repetition of unchanged diagnostics was needed for this batch. The new work consists of analytic deductions from the retained results and explicit deterministic comparison constructions.
+
+## Fourth moment batch
 
 The November 15 continuation adds the following exact-eigenstate results. None resolves the original amplitude supremum.
 
@@ -43,12 +55,12 @@ The most concrete unresolved interfaces are:
 
 * The comparison of the two weighted positive forms in the exact convex-moment flow, using the transverse Gaussian directions and retaining inverse-gap and selector boundaries. The orbit-tangent energy and smooth-maximum switching term are now explicit.
 * The correlated full/bath Liouvillian overlap in the frequency-domain impurity equation, with the genuine late-time variance floor retained.
-* Fine-scale operator-valued channel mass for the conditional observability criterion, and the separate connection from bath dynamics to the full eigenvalue equation. The full fourth moment is now proved, so it is no longer a missing prerequisite; two moments alone cannot give the required mass decay.
-* A weighted high-chaos eigenvalue-tail estimate in the exact quartic source identity, followed by an estimate strong enough for the eigenstate supremum.
+* Fine-scale operator-valued channel mass for the conditional observability criterion, and the separate connection from bath dynamics to the full eigenvalue equation. The full fourth moment and coherent exponential tails are now proved. Concentration of the sixth positive current is a concrete next moment step, but exact-eigenstate moment convergence needs additional coherent control.
+* Improvement of the adjacent Ky Fan budget in the now-proved weighted high-chaos tail estimate, or cancellation before taking positive cumulative Hessian norms, followed by a worst-index argument.
 * Additional geometry or exceptional-state counting beyond the fractional covariance deficit. Positive-density excitation exclusion is now proved; improving only covariance size cannot finish the all-state fixed-mode target.
 
 ## Worker and repository state
 
-All three research agents and their children completed the November 15 batch; no research computation remains live. No independent review was commissioned, in accordance with ENTRY.md, and unchanged numerical checks were not repeated. The new low-dimensional algebra diagnostic is auxiliary to the written derivation. Origin was fetched, and the branch had no incoming or outgoing commits before this scoped batch was committed.
+All three agents assigned to this continuation and their children completed their work; no research computation remains live. No independent review was commissioned, in accordance with ENTRY.md, and unchanged numerical checks were not repeated. The preceding batch's low-dimensional algebra diagnostic remains auxiliary to its written derivation. Synchronization is scoped to this unit and checked against current Git state at batch closure.
 
 Scope commits and synchronization to this research unit. Other units share the branch and have concurrent work; their files must not be staged, cleared, or moved. Exploration tasks must not read AGENTS2.md or modify AGENTS.md. On the next continuation, reread ENTRY.md in full, inspect the current worktree, and keep the goal active until the original research objective or an explicit stopping condition is actually met.
