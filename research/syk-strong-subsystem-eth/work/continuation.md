@@ -4,11 +4,23 @@ This is the current resumption record. The [earlier quota checkpoint](current-ba
 
 ## State
 
-The goal is active. ENTRY.md was reread in full at the current continuation. The authoritative worktree was clean at commit 694e0e8, which contains the preceding substantive research turn. The current turn continued from its fourth-transfer and exact-noise results without repeating unchanged diagnostics. No prior process or monitor is being treated as live from a stored handle alone.
+The goal is active. ENTRY.md was reread in full at the current continuation. The authoritative worktree was clean at commit f5761c9, which contains the preceding substantive research turn. The current turn continued from its coherent transfer tails, chaos-tail bound, and thermal-support construction without repeating unchanged diagnostics. No prior process or monitor is being treated as live from a stored handle alone.
 
 The original strong subsystem ETH proposition remains unresolved. The current overview is [output/report.md](../output/report.md). New derivations have complete written arguments but await independent review. No completion or blocked status is warranted: the exact-eigenstate amplitude problem is still open and substantive routes remain.
 
 ## Completed batch
+
+The continuation after f5761c9 adds four focused derivation records and a consequence of the thermal-support construction. All have been read for integration into output/report.md:
+
+* [adjacent-cut-cancellation.md](adjacent-cut-cancellation.md) subtracts the common positive Hessian measure shared by adjacent Ky Fan cuts. The weighted high-chaos and finite-noise estimates now use $\mathcal B_j=2\mathbb E\sum_{k\ne j}c_{jk}/|E_j-E_k|+\sigma_{j-1}+\sigma_j\le B_j$, retaining singular curvature. The weighted first inverse-gap moment is consequently finite for each fixed $N$, without an assumption about level repulsion. A separate sharp theorem proves that the original Ky Fan cost is optimal among convex homogeneous spectral-function decompositions: smoothing $r$ central indices still costs order $D_N/r$. A useful upper bound on the reduced row and singular-curvature budget remains open.
+* [small-rank-bath-leakage.md](small-rank-bath-leakage.md) proves that, conditional on any bath-independent projection of rank fraction at most $e^{-\kappa L}$, a fixed fraction of quartic leakage singular values exceed a positive constant, with failure $Ce^{-c_\kappa L^2}$. A coupling-invariant lift of cubic squared-singular-value outliers makes this applicable to the actual cavity. A polynomial observability witness also excludes exact full eigenvectors supported entirely in that lifted defect space almost surely. The main dark branch is half-dimensional and is not covered, and nearly supported eigenvectors still need quantitative joint-spectrum control.
+* [channel-schur-damping.md](channel-schur-damping.md) proves global source localization with error $Ce^{-c\sqrt L}$ and writes the exact correlated Stinespring complementary resolvent. Its first hopping square is $48rI+O_{\Pr}(L^{-1/2})$ for $r=1,2$. During integration, the lead identified that uniform damping on the full broad source band was too strong. The finished note proves an off-resonant upper bound $C\eta/L+C_m/(\eta L^m)$, ruling out that proposed condition at polynomial resolution. The replacement is the full Loewner comparison $\mathcal D\ge g\mathbf1_{[-w,w]}(T)$ for the real Schur pencil, yielding interval mass at most $C(\eta/g+\eta/w+w^{-2})+Ce^{-c\sqrt L}$. This localized comparison remains unproved.
+* [radial-channel-spectral-average.md](radial-channel-spectral-average.md) derives a sharp conditional radial Wegner bound away from zero. It gives a zero-energy angular witness and an exact scaling identity for the adaptive-center modulus. Radial fluctuations change its width only by relative $O_{\Pr}(L^{-2})$, so they cannot replace the missing angular and coherent information.
+* The lead extended [thermal-support-quasimode.md](thermal-support-quasimode.md), equations (12a)–(12e). Its polarized space has an orthonormal basis with energy effective dimension at least $D_NN^{-3/2-o(1)}$. The established gap nonresonance then gives exponentially small infinite-time subsystem fluctuations for every basis state, while the whole basis retains the earlier polarized time interval. The time limit is at fixed $N$; no equilibration-time upper bound or preparation-complexity estimate follows.
+
+No independent review or numerical run was commissioned. The one corrected channel hypothesis was a specific new concern identified during integration, not a re-audit of unchanged material. The exponential localization theorem remains valid; only the incompatible broad damping target was replaced.
+
+## Thermal support batch
 
 The continuation after 694e0e8 adds five derivation records, all read and integrated into output/report.md:
 
@@ -55,8 +67,9 @@ The most concrete unresolved interfaces are:
 
 * The comparison of the two weighted positive forms in the exact convex-moment flow, using the transverse Gaussian directions and retaining inverse-gap and selector boundaries. The orbit-tangent energy and smooth-maximum switching term are now explicit.
 * The correlated full/bath Liouvillian overlap in the frequency-domain impurity equation, with the genuine late-time variance floor retained.
-* Fine-scale operator-valued channel mass for the conditional observability criterion, and the separate connection from bath dynamics to the full eigenvalue equation. The full fourth moment and coherent exponential tails are now proved. Concentration of the sixth positive current is a concrete next moment step, but exact-eigenstate moment convergence needs additional coherent control.
-* Improvement of the adjacent Ky Fan budget in the now-proved weighted high-chaos tail estimate, or cancellation before taking positive cumulative Hessian norms, followed by a worst-index argument.
+* Fine-scale operator-valued channel mass through the localized Schur comparison retaining real-part detuning, followed by the separate connection from bath observability to the full eigenvalue equation. Uniform broad-source damping is now ruled out at polynomial resolution. Concentration of the sixth positive current is a separate next moment step, but exact-eigenstate moment convergence needs additional coherent control.
+* A quantitative bound on the reduced row-susceptibility and singular-curvature budget after adjacent-cut cancellation, followed by a worst-index argument. A cheaper convex homogeneous spectral-function decomposition cannot reduce the original rank cost; that obstruction is now proved.
+* Joint compressed-spectrum control for full eigenvectors nearly supported in the cubic outlier space. Positive-fraction leakage and qualitative exact-support exclusion are established, but the main half-dimensional dark branch remains outside their scope.
 * Additional geometry or exceptional-state counting beyond the fractional covariance deficit. Positive-density excitation exclusion is now proved; improving only covariance size cannot finish the all-state fixed-mode target.
 
 ## Worker and repository state

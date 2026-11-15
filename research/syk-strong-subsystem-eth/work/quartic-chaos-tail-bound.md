@@ -2,6 +2,8 @@
 
 Status: convex Ky Fan sums give an explicit upper bound on the weighted high-chaos tail in the exact quartic-source identity. The argument uses only globally Lipschitz eigenvalues and positive Hessians after Gaussian smoothing, so no microscopic inverse-gap integrability is assumed. The bound has an exponential central-rank cost and does not prove strong ETH. The derivation has not received independent review.
 
+The subsequent [adjacent-cut cancellation](adjacent-cut-cancellation.md) removes the common positive Hessian measure before smoothing and replaces $B_j$ by a smaller row-susceptibility budget, retaining singular curvature. It also proves that $B_j$ is optimal within the convex spectral-function decomposition used here. The original formulas remain valid, but the reduced measure budget is the current target.
+
 The [entry](../ENTRY.md) was reread in full. Notation follows [quartic-source-noise-identity.md](quartic-source-noise-identity.md): $M=\binom N4$, the selected sector has dimension $D$, $\lambda_1\le\cdots\le\lambda_D$, and
 
 $$

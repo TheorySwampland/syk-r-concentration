@@ -164,6 +164,69 @@ $$
 
 Hence this entire large subspace stays nearly maximally nonthermal for every prescribed $T_N=o(\sqrt N(\log N)^c)$, uniformly for $|t|\le T_N$, although its dephased subsystem is $N^{-a}$-thermal. This is a dynamical statement about coherent states, not a violation of diagonal ETH.
 
+## Large energy participation and late time fluctuation
+
+The polarized space also contains an orthonormal basis whose energy participation is exponentially large. This strengthens the distinction from an exceptional energy eigenstate, without placing a bound on the time needed to reach the late-time regime.
+
+Here is a deterministic subspace lemma. If $\mathcal W$ has dimension $r\ge2$ inside a $D$-dimensional space with an arbitrary fixed orthonormal energy basis, then it has an orthonormal basis $\{\phi_\ell\}_{\ell=1}^r$ such that
+
+$$
+\max_{j,\ell}|\langle\psi_j,\phi_\ell\rangle|^2
+\le\min\left\{1,\frac{\log(2Dr)}{r-1}\right\}.
+\tag{12a}
+$$
+
+To prove it, choose a Haar orthonormal basis of $\mathcal W$. For each fixed $j,\ell$, put $q_j=\|P_{\mathcal W}\psi_j\|^2\le1$. If $q_j>0$, the squared overlap divided by $q_j$ is a coordinate of a Haar vector in $\mathbb C^r$, with tail $(1-x)^{r-1}$. Thus for $0<u<1$ the overlap has tail at most $e^{-(r-1)u}$. A union bound over $Dr$ pairs at $u=\log(2Dr)/(r-1)$ has failure at most $1/2$ when this value is below one. Otherwise the bound one is automatic. This proves existence. Independence between different basis columns is not needed.
+
+Apply the lemma conditionally to the already constructed $\mathcal W_N$. With $r_N'=\dim\mathcal W_N\ge D_NN^{-1/2-o(1)}$, every vector in the resulting basis still satisfies (2)–(3), and its energy weights $p_j=|\langle\psi_j,\phi_\ell\rangle|^2$ obey
+
+$$
+\max_jp_j\le C\frac{N}{r_N'},\qquad
+d_{\mathrm{eff}}:=\left(\sum_jp_j^2\right)^{-1}
+\ge\frac{r_N'}{CN}
+\ge D_NN^{-3/2-o(1)}.
+\tag{12b}
+$$
+
+Its energy Shannon entropy is at least $\log D_N-(3/2+o(1))\log N$. The basis is selected after the disorder; no preparation-complexity claim is made.
+
+The [nonresonance theorem](late-time-car-floor.md) gives distinct nonzero energy gaps within the selected parity sector almost surely. Therefore, for any norm-one Hermitian observable $O$, exact phase averaging at fixed $N$ gives
+
+$$
+\begin{aligned}
+\lim_{T\to\infty}\frac1T\int_0^T
+\left|\langle\phi_\ell(t),O\phi_\ell(t)\rangle
+-\operatorname{Tr}(O\mathcal D_H(P_{\phi_\ell}))\right|^2dt
+&=\sum_{j\ne k}p_jp_k|O_{jk}|^2\\
+&\le\max_jp_j\le\frac{CN}{r_N'}.
+\end{aligned}
+\tag{12c}
+$$
+
+The last inequality uses $\sum_j|O_{jk}|^2\le1$ and $\sum_kp_k=1$. Applying this to the finite even Clifford basis on the first $m$ modes, and using the same trace-to-Hilbert–Schmidt inequality as in the weak subsystem theorem, gives
+
+$$
+\lim_{T\to\infty}\frac1T\int_0^T
+\|\rho_{\phi_\ell(t),[m]}-\bar\rho_{\ell,[m]}\|_1^2dt
+\le\frac{C_mN}{r_N'},
+\qquad
+\bar\rho_\ell=\mathcal D_H(P_{\phi_\ell}).
+\tag{12d}
+$$
+
+Since $\|\bar\rho_{\ell,[m]}-2^{-m}I\|_1\le\epsilon_N$, for every $\varepsilon>\epsilon_N$ this implies
+
+$$
+\limsup_{T\to\infty}\frac1T
+\left|\left\{t\in[0,T]:
+\|\rho_{\phi_\ell(t),[m]}-2^{-m}I\|_1>\varepsilon
+\right\}\right|
+\le\frac{C_mN}{r_N'(\varepsilon-\epsilon_N)^2}.
+\tag{12e}
+$$
+
+For fixed $\varepsilon>0$, this fraction is exponentially small in $N$, simultaneously for the constructed basis. Nevertheless, every one of those basis states retains nearly maximal local defect throughout the initial interval in (11). The time average in (12c)–(12e) takes $T\to\infty$ at fixed $N$; it does not supply an upper bound on equilibration time. Large energy participation and small late-time fluctuations therefore do not remove the early coherent obstruction.
+
 ## Large inverse-commutator current
 
 Take $A=Z_1=-i\gamma_1\gamma_2$, so $A=+1$ on the vacuum subsystem. On $\operatorname{Ran}G_N$, write $H_G=G_NH_NG_N$, $A_G=G_NAG_N$, and
