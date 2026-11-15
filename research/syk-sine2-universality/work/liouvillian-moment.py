@@ -92,6 +92,26 @@ def convolution_moment(single, grade, pair_count):
     return coefficient[pair_count]
 
 
+def first_return_moment(pair_count):
+    """Compute one-root and three-root moments from the separator recursion."""
+    single = [1]
+    triple = [1]
+    for total in range(1, pair_count + 1):
+        single.append(sum(
+            single[left] * triple[total - 1 - left]
+            for left in range(total)
+        ))
+        triple.append(sum(
+            factorial(2 * total)
+            // (factorial(2 * first) * factorial(2 * second)
+                * factorial(2 * (total - first - second)))
+            * single[first] * single[second] * single[total - first - second]
+            for first in range(total + 1)
+            for second in range(total - first + 1)
+        ))
+    return single, triple
+
+
 if __name__ == "__main__":
     order = 4
     single = [normalized_moment(1, n) for n in range(order + 1)]
@@ -105,3 +125,11 @@ if __name__ == "__main__":
               f"{[16**n * result[n] for n in range(order + 1)]}")
     assert single == [1, 1, 4, 37, 640]
     print("Exact enumeration and independent-component convolution agree.")
+    recursive_single, recursive_triple = first_return_moment(8)
+    assert recursive_single[:order + 1] == single
+    assert recursive_triple[:order + 1] == [
+        convolution_moment(single, 3, n) for n in range(order + 1)
+    ]
+    print(f"First-return one-root counts: {recursive_single}")
+    print(f"First-return three-root counts: {recursive_triple}")
+    print("First-return recursion agrees with the direct finite enumeration.")

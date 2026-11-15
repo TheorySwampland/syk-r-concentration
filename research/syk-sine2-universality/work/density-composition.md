@@ -2,6 +2,8 @@
 
 Research date: 2026-11-15. Status: the composition criterion and envelope upgrade are derived, pending independent review. They cover arbitrarily large noncograph families, but the full quartic graph and its orthogonal pivot graph are prime and do not satisfy the proposed reduction.
 
+The later [symmetry-density reduction](symmetry-density-reduction.md) bypasses the uniform-cross-sign hypothesis by averaging a complete covariance orbit together with its invariant Gaussian remainder. It applies to actual full-quartic coefficient blocks, although its resulting reduced ensembles still need a density estimate.
+
 ## New sufficient structural criterion
 
 Let a graph encode scalar anticommutation signs of Hermitian involutions, and assign independent centered Gaussian coefficients of arbitrary fixed positive variances. The mean spectral measure has a global Gaussian density envelope if the graph can be built recursively from single vertices using:

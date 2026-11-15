@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. Status: exact quartic identities and controlled cavity expansions, pending independent review. The expansion remainder is small at polynomial imaginary parts below the existing local-law scale, but its leading cavity contractions are not evaluated there. This is not a new local law or a microscopic universality proof.
 
+The later [third-chaos analysis](third-chaos-structure.md) proves that adding \(\nabla\tau H^4\) leaves a nonzero third-chaos direction. General quartic contraction gradients close that chaos algebraically, but need new quantitative projection and contact estimates.
+
 ## New information
 
 There are two concrete facts about the actual quartic resolvent frame.

@@ -2,6 +2,8 @@
 
 Date: 2026-11-15. The entry and positive-loop-bootstrap note were reread in full. This note uses the actual quadratic quartic field $W$ to bound its energy-transfer distribution and the positive interval measure. It gives no microscopic density or universality theorem.
 
+The subsequent [coherent-endpoint profile](coherent-endpoint.md) identifies the adaptive endpoint limit as Gaussian and improves the central interval bound to \(C(\sqrt r+N^{-2/5})\). The commutator, interval-length, and endpoint-domination estimates below remain inputs to that result.
+
 ## Measure and main bound
 
 Use $M=\binom N4$, $D=2^{N/2-1}$, $H=M^{-1/2}\sum_AJ_AQ_A$, and $\tau=D^{-1}\operatorname{Tr}$. Set

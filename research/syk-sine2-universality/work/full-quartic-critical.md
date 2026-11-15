@@ -2,6 +2,8 @@
 
 Research date: 2026-11-15. Status: two exact local/algebraic reductions and one targeted stabilizer calculation are established as research derivations, pending independent review. No all-\(N\) Wegner bound or microscopic count-moment estimate is proved.
 
+The later [annihilator tests](annihilator-cubic-test.md) give cubic and rational-minor criteria for excluding the persistent product case below. An actual octad construction proves the exclusion for a simple critical pair commuting with an octad that stabilizes its eigenvector, without requiring a product state.
+
 ## A sharper rank-two criterion
 
 Consider a real-analytic simple eigenvalue branch \(\lambda(J)\) of the full quartic pencil, with a critical zero at \(J^0\). Suppose its real Hessian has rank two and is indefinite. Analytic Morse splitting, followed by a linear change of the two nondegenerate coordinates, gives local coordinates in which
