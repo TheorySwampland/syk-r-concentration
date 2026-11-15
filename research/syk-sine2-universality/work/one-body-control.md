@@ -405,6 +405,8 @@ The centered errors of the five removed directions sum to
 
 The residual resolvent frame is now exactly \(Q_4(q-q^{[0]}-q^{[1]}-q^{[2]}-q^{[3]})\). A microscopic unitary comparison for this adaptive higher-chaos frame is still missing. In particular, (26) supplies no small bound on its high-chaos norm at exponentially small imaginary part. General coefficient-invariant constraints \(Y,F_{22}\) still cannot be treated as eigenvalue-polynomial contact corrections merely because (28) identifies the last direction spectrally.
 
+The later [equivariant-module argument](residual-chaos-gap.md) proves that the actual adaptive frame itself, including invariant scalar weights, has no Gaussian chaos below degree four. Its quantitative Mehler estimate still leaves the microscopic contact unresolved. The [fiber geometry estimate](fiber-geometry.md) supplies a stationary path cutoff and typical weighted curvature, without a uniform mixing conclusion.
+
 These results remove the previously identified complete degree-three obstruction from the centered loop hierarchy. They do not establish the residual contact criterion or the separate canonical-density matching requirement. The target proposition remains unresolved.
 
 ## Source

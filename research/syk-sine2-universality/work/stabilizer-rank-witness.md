@@ -161,4 +161,6 @@ It follows by polynomial nonvanishing that the complete quartic annihilator of t
 
 The certificates remove the existence and generic-corank caveats for these two \(N=26\) families and the repeated Golay block family. They do not bound the generic compressed kernel for every quartic-flat stabilizer state, much less every nonstabilizer critical eigenstate. They also do not control how local density constants behave near multiple zero eigenvalues.
 
+The later [RM32 rank lift](rm32-rank-lift.md) adds a certified thirty-two-Majorana block. Combining it with the Golay block extends the specified simple-critical family to every target \(N=8k+2\) with \(k\ge6\), while leaving the arbitrary-state and multiple-zero gaps intact.
+
 A complementary combinatorial route, [annihilator peeling](annihilator-peeling.md), gives a hierarchy-plus-real-triangle sufficient condition for a nonvanishing compressed minor. Its application to an arbitrary code requires proving that the requisite sequence and terminal phase occur. The exact finite certificates here establish actual instances without assuming that general condition.
