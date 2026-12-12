@@ -40,3 +40,11 @@
 ## 全谱及全带转移
 
 2026-12-12 04:28 UTC。[条件、量词与映射](Consequence.md)。`+SYK.ConsequenceAudit` 退出 0。新增 LogSpectrum 和 Consequence 共 184 行正文及 50 行审计，分别增量 2.9、2.1、1.3 秒。[14 项实际签名及公理](audit/ConsequenceAudit.txt) 仅列标准三项。无条件的有限全谱上界是 $2^{n-1}$ 乘以任意态的最坏 Haar 概率。全谱指数结论仍需 Haar 上界，全带还需空带趋零，任意态锐率还需匹配下界。扩充实数上极限保留零概率。最新共享 codex1 周余量采样 04:21 为 90%。
+
+## 组合稿续接
+
+04:30 UTC 起将未核验分支另存 `draft/`。在本单元根以 `uv run --no-project draft/ledger.py 目标名` 只读列依赖，`uv run --no-project draft/place.py prepare 目标名` 将目标与未在构建路径内的本地依赖放回 `output/`，同时调整工作稿的文件链接。这两个命令均不编译。不要一次重放整套。需要验证时按 [入口](../ENTRY.md) 当前政策给一项实际命令加前缀。验收后用 `uv run --no-project draft/record.py 目标名` 提取已有日志。若某文件留待后续，用 `uv run --no-project draft/place.py shelve 模块名` 逐个放回草稿。文件移动保持源码，按原路径和新路径共同限域提交。
+
+* 真空 [代数](Vacuum.md)、[球面](Sphere.md)、[下界](Pair.md) 与 [空带](EmptyBand.md) 是与一般上界独立的链。单模亦可独立验收。
+* 一般上界依次见 [矩](Moment.md)、[倾斜](Tilt.md)、[旋转](Rotation.md)、[系数](Parseval.md)、[两份态](TwoCopy.md) 和 [小矩阵](Block.md)。最终合成草案为 `SYK.Result`，审计为 `SYK.ResultAudit`。其入口与中间模块的状态分别记录。现阶段只做了静态导入图检查，写出声明并不等于实编通过。
+* 源码中关于编译时间和统计的分支附记均是各该时间的截面。后续核验取本页按时间排序的最新记录。已编的 PairFrame 147 行在球面 Beta 文件开放接口后还需随下界入口复核。

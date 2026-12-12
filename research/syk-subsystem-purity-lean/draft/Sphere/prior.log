@@ -1,0 +1,30 @@
+build-1797046320711129000.log
+lake build +SYK.Sphere +SYK.Word +SYK.Selection +SYK.TwoCopy
+⚠ [5610/5672] Built SYK.SphereMoment (21s)
+Exit 1
+
+build-1797046536895576000.log
+lake build +SYK.MomentTree +SYK.Parseval +SYK.SpectrumOrdered +SYK.SphereAudit
+✔ [6676/6688] Built SYK.SphereMoment (2.6s)
+⚠ [6685/6710] Built SYK.Sphere (2.5s)
+Exit 1
+
+build-1797046931189417000.log
+lake build +SYK.MomentAudit +SYK.SphereAudit +SYK.SimpleCovariance +SYK.TwoCopyAudit
+✔ [6462/6478] Built SYK.Sphere (3.2s)
+Exit 1
+
+build-1797047071736209000.log
+lake build +SYK.SimpleCovariance +SYK.SphereAudit +SYK.RotationAudit +SYK.ReplacementAudit
+✔ [6568/6582] Built SYK.SphereFrame (2.7s)
+⚠ [6590/6598] Built SYK.SphereBeta (2.4s)
+Exit 1
+
+build-1797047236683103000.log
+lake build +SYK.RotationAudit +SYK.SphereAudit +SYK.SimpleAudit +SYK.Purity +SYK.Vacuum +SYK.PairFrame
+⚠ [6600/6612] Built SYK.SphereHaar (2.3s)
+error: SYK/SphereCoefficient.lean:71:69: failed to synthesize instance of type class
+error: SYK/SphereCoefficient.lean:103:8: Failed to rewrite using equation theorems for `V`
+error: SYK/SphereCoefficient.lean:109:10: failed to synthesize instance of type class
+✔ [6624/6660] Built SYK.SphereBeta (3.3s)
+Exit 1

@@ -19,11 +19,11 @@ for pkg in ['SYK', 'TauCeti', 'ResearchAtlas', 'PaperLib']:
     for file in sorted((out / pkg).rglob('*.lean')):
         sources['.'.join(file.relative_to(out).with_suffix('').parts)] = file
 sources['SYK'] = out / 'SYK.lean'
-for pattern in ['Frame/TauCeti/**/*.lean', '*/SYK/*.lean', 'Rotation/*.lean',
+for pattern in ['*/TauCeti/**/*.lean', '*/SYK/*.lean', 'Rotation/*.lean',
                 'Parseval*.lean', 'Moment/*.lean', 'MajoranaOverlap.lean']:
     for file in sorted((root / 'draft').glob(pattern)):
         if 'TauCeti' in file.parts:
-            key = '.'.join(file.relative_to(root / 'draft/Frame').with_suffix('').parts)
+            key = '.'.join(file.relative_to(root / 'draft').with_suffix('').parts[1:])
         else:
             key = 'SYK.' + file.stem
         if key in sources:
@@ -77,7 +77,7 @@ def group(k):
         return 'upstream'
     if 'Audit' in k:
         return 'query'
-    if k in ['SYK.Sphere', 'SYK.SphereBeta', 'SYK.Spectrum', 'SYK.RotationWeight']:
+    if k in ['SYK.Sphere', 'SYK.SphereBeta', 'SYK.Spectrum', 'SYK.RotationWeight', 'SYK.TiltRotation']:
         return 'adaptation'
     return 'local'
 
