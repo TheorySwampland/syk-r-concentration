@@ -48,7 +48,7 @@ def extract(module):
                 raise ValueError((nm, msg))
             m = re.search(r'depends on axioms: \[([^\]]*)\]', msg)
             if m:
-                used = set(re.sub(r'\.\{[^}]*\}', '', m.group(1)).split(', '))
+                used = {item.strip() for item in re.sub(r'\.\{[^}]*\}', '', m.group(1)).split(',')}
                 if not used <= accepted:
                     raise ValueError((nm, used))
         summary = ('Source   SYK/' + src.name + '\nSHA-256  ' + sha256(src.read_bytes()).hexdigest()

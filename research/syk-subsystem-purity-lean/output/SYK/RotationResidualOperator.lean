@@ -10,10 +10,10 @@ import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith
 
 /-!
-# From the actual variance cutoff to the projected two-slot estimate (draft)
+# From the actual variance cutoff to the projected two-slot estimate
 
-This file uses the `Good` predicate of `SYK.MomentQuadraticState`, not an
-independent smallness assumption on the residual. The ordering of the two
+The variance hypothesis is the `Good` predicate of `SYK.MomentUpper`.
+The ordering of the two
 free inputs is the front-pair convention. Moving them back to their
 original slots supplies a common sign and does not change the square.
 -/
@@ -108,7 +108,7 @@ end SYK
 end
 
 /-!
-## Cost of removing the complementary projection (draft)
+## Cost of removing the complementary projection
 
 In a basis consisting of the tail directions and a complementary frame,
 the projected estimate controls the complement-complement entries. Every
@@ -242,7 +242,7 @@ end SYK
 end
 
 /-!
-## A two-slot residual as a test of a random column (draft)
+## A two-slot residual as a test of a random column
 
 The sign associated with any fixed permutation is retained in the raw
 coefficient and in its factorized part. It cancels from their squared

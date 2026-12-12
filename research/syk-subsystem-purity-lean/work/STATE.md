@@ -141,3 +141,9 @@
 * `+SYK.SelectionGrowthAudit` 通过 SelectionGrowth 200 行及查询 37 行，增量 2.5、0.896 秒。[10 项实录](audit/SelectionGrowthAudit.txt)。可测不变选集的基数仅需满足对所有 $\eta>0$，超过 $e^{(a+\eta)N}$ 的概率趋零，$a\ge0$。对应高概率缺陷阈值为 $\sqrt{(2-e^{-2a/m})^m-1}$ 加任意正余量。该式未声称是实际 SYK 本征态的最佳阈值。有未用简化参数提示。
 * `+SYK.SelectionEndpointAudit` 通过正文 122 行及查询 22 行，增量 1.3、0.897 秒。[5 项实录](audit/SelectionEndpointAudit.txt)。验证选态稿式 (7) 的全部常数，依概率次指数选集趋零、全谱端点规模，以及实际选窗事件与原空带约定的准确关系。
 * `+SYK.MajoranaOverlapAudit` 通过正文 102 行及查询 13 行，增量 1.2、0.921 秒。[5 项实录](audit/MajoranaOverlapAudit.txt)。补齐原稿 $(-1)^{|I\cap K|}$ 交叉符号的精确公式及 $\mathbb E\tau H^4\to3$。
+
+## 交付入口
+
+05:20 UTC。移去四份旋转正文已过时的草稿标记，只改模块说明。逐文件核过非说明部分相同。`+SYK.RotationResidualAudit` 依赖更新后通过。移除 Lake 文件中从未使用的空 PaperLib 库目标。所有保留的上游移植都随源码附带。
+
+`+SYK.DeliveryAudit` 仅通过 `import SYK` 读取成果，目标退出 0，增量实际构建 SYK 4.9 秒、DeliveryAudit 1.0 秒。[20 个完整签名与传递公理](audit/DeliveryAudit.txt) 均只有标准三项。入口从本单元的 131 个模块取得正文与全部依赖，没有任何 Audit 或 Challenge 进入 `SYK` 的导入链。Lake 行尾 7048 jobs 包括缓存、依赖和其他构建动作，不是此次编译的模块数。未发起冷启动或全量重放。早期分支内个别目标虽成功但当批兄弟目标失败，仍按当时原日志标注，不作为整批成功引用。

@@ -9,9 +9,8 @@ import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Positivity
 
 /-!
-# Directional variance controls the two-slot error (draft)
+# Directional variance controls the two-slot error
 
-This file is intentionally outside the build graph until a separate check.
 The variance hypothesis used here is homogeneous and is made on the exact
 orthogonal-complement coordinates in the assertion. There is no assertion
 that an arbitrary input state already has small directional variances.
@@ -289,7 +288,7 @@ end SYK
 end
 
 /-!
-## Orthonormal changes of two-slot test coordinates (draft)
+## Orthonormal changes of two-slot test coordinates
 
 The minors are indexed by strictly increasing pairs. Zero padding below
 the diagonal lets all tests have an ordinary product-domain type. The

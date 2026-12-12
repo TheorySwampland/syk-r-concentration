@@ -31,7 +31,7 @@ for pattern in ['*/TauCeti/**/*.lean', '*/SYK/*.lean', 'Rotation/*.lean',
         sources[key] = file
 texts = {k: p.read_text() for k, p in sources.items()}
 imports = {k: re.findall(
-    r'^(?:public )?import (?:all )?((?:SYK|TauCeti|ResearchAtlas|PaperLib)\.[\w.]+)', text, re.M)
+    r'^(?:public )?import (?:all )?((?:SYK|TauCeti|ResearchAtlas|PaperLib)(?:\.[\w.]+)?)\b', text, re.M)
     for k, text in texts.items()}
 
 

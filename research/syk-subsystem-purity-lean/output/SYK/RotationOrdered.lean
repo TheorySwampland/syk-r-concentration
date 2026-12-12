@@ -5,9 +5,9 @@ public import SYK.ParsevalPair
 import Mathlib.Data.List.Nodup
 
 /-!
-# Bridge to ordered coefficient lists (draft)
+# Bridge to ordered coefficient lists
 
-This is outside the build graph until reviewed. Repeated indices are zero
+Repeated indices are zero
 because the real angular form is alternating, including the leading pair
 of repeated indices that appears on the diagonal of the skew contraction.
 -/

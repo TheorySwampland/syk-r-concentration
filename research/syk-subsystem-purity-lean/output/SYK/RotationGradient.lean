@@ -8,7 +8,7 @@ import Mathlib.Tactic.Choose
 import Mathlib.Tactic.Ring
 
 /-!
-# The full residual estimate on a tilted frame (draft)
+# The full residual estimate on a tilted frame
 
 The tail is fixed on each fibre. Its auxiliary orthonormal completion
 does not enter the bound or the bad event. A single standard basis gives
@@ -94,7 +94,7 @@ end SYK.Tilt
 end
 
 /-!
-## Signs at two removed slots and the Riesz gradient difference (draft)
+## Signs at two removed slots and the Riesz gradient difference
 
 The permutation sends the sorted indices to the order with `j,i`
 in front. This choice of sign is used on the two terms of the
