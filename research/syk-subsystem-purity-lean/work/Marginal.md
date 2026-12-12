@@ -1,6 +1,6 @@
 # 偏迹与谱事件
 
-[模型及原题定义](../input/README.md) · [原稿](../input/purity.md) · [偏迹](../output/SYK/Marginal.lean) · [谱事件](../output/SYK/Band.lean) · [类型与公理检查](../draft/Pending/SYK/MarginalAudit.lean)
+[模型及原题定义](../input/README.md) · [原稿](../input/purity.md) · [偏迹](../output/SYK/Marginal.lean) · [谱事件](../output/SYK/Band.lean) · [类型与公理检查](../output/SYK/MarginalAudit.lean)
 
 ## 证明对应
 
@@ -33,6 +33,6 @@ For the quartic ensemble the graphs of the normalized positive-parity eigenstate
 
 ## 核验
 
-2026-12-12 03:39 UTC，批次 `1797046536895576000` 已编译 `SYK.Marginal`，耗时 4.2 秒。03:49 UTC，批次 `1797047236683103000` 已编译 `SYK.Band`，耗时 2.3 秒。两批都包含其它未通过模块，以上仅指这两个已成功的目标。新增正文共 555 行，检查另计。完整签名和传递公理待主端在 [MarginalAudit](../draft/Pending/SYK/MarginalAudit.lean) 中验收。
+2026-12-12 03:39 UTC，批次 `1797046536895576000` 已编译 `SYK.Marginal`，耗时 4.2 秒。03:49 UTC，批次 `1797047236683103000` 已编译 `SYK.Band`，耗时 2.3 秒。两批都包含其它未通过模块，以上仅指这两个已成功的目标。新增正文共 555 行，检查另计。完整签名和传递公理待主端在 [MarginalAudit](../output/SYK/MarginalAudit.lean) 中验收。
 
 该部分提供确定性和可测性步骤，仍须另接随机标架尾率、谱并集与 [空带概率](EmptyBand.md)。未匹配完整 Atlas 声明，未运行 Comparator。

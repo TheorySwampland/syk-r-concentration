@@ -60,3 +60,5 @@
 * `one_mode_haar_rate` 无额外条件，对每个 $1<r<2$ 同时给最终正性和最坏角度率 $\frac12\log(2-r)$。
 * `one_mode_spectrum_finite` 无额外条件，对任意 Atlas 尺寸及 $1\le r<2$ 给全谱上界 $[2(2-r)]^{n-1}$。
 * `one_mode_band_finite` 对 $0\le u<1$ 给原全带超阈概率上界 $\Pr(\text{空带})+[2(1-u^2)]^{n-1}$。因此 `one_mode_band_of_empty` 只需要空带消失，阈值为 $\sqrt{1/2}+\varepsilon$。一般 $m$ 不能由此直接推出。
+
+04:41 UTC。`+SYK.EmptyBandAudit` 退出 0，通过 238 行空带多项式归约及 140 行查询。实编 MarginalAudit 3.8 秒、EmptyBand 4.2 秒、EmptyBandAudit 1.1 秒。按 [边际及全带](audit/MarginalAudit.txt) 的 53 项和 [谱矩归约](audit/EmptyBandAudit.txt) 的 7 项实录，传递公理均仅标准三项。尤其 `measurable_worstDefect` 对所有 $m,n$ 成立。由二、四、六阶矩假设已推出空带趋零。模型中的这些矩假设另验。
