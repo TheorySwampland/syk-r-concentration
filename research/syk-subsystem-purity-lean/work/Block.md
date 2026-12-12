@@ -12,7 +12,7 @@
 
 1. `Block` 取斜矩阵 $L$ 每个非零标准二维块中的第一根向量张成 $K$。则 $L(K)\subseteq K^\perp$ 且 $L(K^\perp)\subseteq K$。在两部分内分别对角化对称算子 $X$ 的压缩。每一组内两种矩阵的非对角元均为零。这里让 $\ker L$ 整体留在 $K^\perp$，因而两组可不等长。两份态乘积用互补子集，只要求每个指标恰好放大一次。
 2. `SmallPair` 与 `BlockData` 用 $d^2 2^d$ 作为两个算子的共同范数界。每个系数是密度矩阵在相位乘酉词上的期望实部或零，故绝对值不超过一。用所有 $2^d$ 个子集作上界，再把小矩阵展开为 $d^2$ 个秩一项即可。紧集只含这两个矩阵，维数与 $n$ 无关。
-3. 对于预定误差，用 [AdaptiveCover](../draft/Pending/SYK/AdaptiveCover.lean) 的 `compact_test_list` 每个小矩阵对选出一个开邻域，使选定基的组内非对角元仍小。紧性给出一个有限基列表及各自的分组。列表大小无需随 $n$ 变化。
+3. 对于预定误差，用 [AdaptiveCover](../output/SYK/AdaptiveCover.lean) 的 `compact_test_list` 每个小矩阵对选出一个开邻域，使选定基的组内非对角元仍小。紧性给出一个有限基列表及各自的分组。列表大小无需随 $n$ 变化。
 4. `BlockAction` 把每个小旋转延拓到全空间并在右侧相乘。纯度不变，因此原 Haar 和倾斜概率均不变。有限列表各自的可测好事件拉回后取交。其补集的概率至多为原失败概率乘以列表长度。只有在这个交集上才逐点选择合适的小旋转。
 5. `penalty_le_of_blockTest` 按 $|L_{ki}|+|X_{ik}|$ 的顺序读出两项损失。投影项 $X$ 保留。此方法不需要构造可测对角化器，也不要求投影秩局部恒定。
 
@@ -22,4 +22,4 @@ Choose one axis per nonzero rotation plane of the skew operator. The span and it
 
 ## 核验范围
 
-04:27 UTC 初稿，新增正文 544 行，外部文件 448 行。尚未编译。暂存于 [Frame](../draft/Frame/) 的文件按包名放入构建路径。先核基础分块，再在 `ParsevalRotation` 和 `ProbePenalty` 成功后核实际读出与 `GoodTilt`。是否通过以 [最新记录](STATE.md) 为准。
+04:58 UTC。[分块与紧性](../output/SYK/SmallPair.lean) 及所用 [TauCeti 文件](../output/TauCeti/Analysis/InnerProductSpace/) 已通过，见 [类型与公理](audit/BlockAudit.txt)。实际矩阵对、右平移和损失读出已合并至 GoodTilt。后者按 [最新记录](STATE.md) 另验。

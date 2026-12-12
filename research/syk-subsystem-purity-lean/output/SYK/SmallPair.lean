@@ -76,9 +76,9 @@ theorem exists_isotropic_complements (L : E →ₗ[ℝ] E)
     have h : z ∈ (span ℝ (Set.range (Sum.elim q p)))ᗮ :=
       orthogonal_le hplanes hh
     rw [hker] at h
-    exact LinearMap.mem_ker.mp ((Submodule.mem_iInf.mp h) ())
+    exact LinearMap.mem_ker.mp ((Submodule.mem_iInf _).mp h ())
   have hz' : z = 0 := by
-    apply inner_self_eq_zero.mp (𝕜 := ℝ)
+    apply (inner_self_eq_zero (𝕜 := ℝ)).mp
     calc
       ⟪z, z⟫_ℝ = ⟪L v, z⟫_ℝ - ⟪w,z⟫_ℝ := inner_sub_left _ _ _
       _ = 0 := by rw [hL, hz0, inner_zero_right, (K.mem_orthogonal _).mp hz w hw]; simp
@@ -94,7 +94,8 @@ theorem compressed_basis (X : E →ₗ[ℝ] E) (hX : X.IsSymmetric) (K : Submodu
     change ⟪K.orthogonalProjectionOnto (X u), v⟫_ℝ =
       ⟪u, K.orthogonalProjectionOnto (X v)⟫_ℝ
     rw [inner_orthogonalProjectionOnto_eq_of_mem_right,
-      inner_orthogonalProjectionOnto_eq_of_mem_left, hX]
+      inner_orthogonalProjectionOnto_eq_of_mem_left]
+    exact hX u v
   let b := hT.eigenvectorBasis rfl
   refine ⟨b, fun i j hij => ?_⟩
   rw [← inner_orthogonalProjectionOnto_eq_of_mem_left]
@@ -118,9 +119,13 @@ theorem paired_basis {d : ℕ} (hd : finrank ℝ E = d) (L X : E →ₗ[ℝ] E)
   let e : J ≃ Fin d := Fintype.equivFinOfCardEq
     ((Module.finrank_eq_card_basis c.toBasis).symm.trans hd)
   have hl (i : Fin (finrank ℝ K)) : c (Sum.inl i) = a i := by
-    simp [c, Submodule.orthogonalDecomposition_symm_apply]
+    change K.orthogonalDecomposition.symm ((a.prod b) (Sum.inl i)) = _
+    rw [OrthonormalBasis.prod_apply]
+    simp [Submodule.orthogonalDecomposition_symm_apply]
   have hr (i : Fin (finrank ℝ Kᗮ)) : c (Sum.inr i) = b i := by
-    simp [c, Submodule.orthogonalDecomposition_symm_apply]
+    change K.orthogonalDecomposition.symm ((a.prod b) (Sum.inr i)) = _
+    rw [OrthonormalBasis.prod_apply]
+    simp [Submodule.orthogonalDecomposition_symm_apply]
   let I := Finset.univ.filter fun i => (e.symm i).isLeft = true
   refine ⟨c.reindex e, I, ?_⟩
   intro i j hij hsame
@@ -131,7 +136,10 @@ theorem paired_basis {d : ℕ} (hd : finrank ℝ E = d) (L X : E →ₗ[ℝ] E)
   | inl s =>
     cases h2 : e.symm j with
     | inl t =>
-      have hst : s ≠ t := by simpa [h1, h2] using hne
+      have hst : s ≠ t := by
+        intro heq
+        apply hne
+        rw [h1, h2, heq]
       rw [hl, hl]
       exact ⟨(K.mem_orthogonal _).mp (hK _ (a t).property) _ (a s).property, ha s t hst⟩
     | inr t => simp [h1, h2] at hsame
@@ -139,7 +147,10 @@ theorem paired_basis {d : ℕ} (hd : finrank ℝ E = d) (L X : E →ₗ[ℝ] E)
     cases h2 : e.symm j with
     | inl t => simp [h1, h2] at hsame
     | inr t =>
-      have hst : s ≠ t := by simpa [h1, h2] using hne
+      have hst : s ≠ t := by
+        intro heq
+        apply hne
+        rw [h1, h2, heq]
       rw [hr, hr]
       exact ⟨(K.mem_orthogonal' _).mp (b s).property _ (hK' _ (b t).property), hb s t hst⟩
 
@@ -174,18 +185,18 @@ def smallPairs (m : ℕ) (C : ℝ) : Set (SmallPair m) :=
        (∀ x y, ⟪p.2 x, y⟫_ℝ = ⟪x,p.2 y⟫_ℝ)}
 
 theorem compact_smallPairs (m : ℕ) (C : ℝ) : IsCompact (smallPairs m C) := by
-  have := FiniteDimensional.proper ℝ (SmallPair m)
+  let := FiniteDimensional.proper ℝ (SmallPair m)
   refine (isCompact_closedBall _ _).inter_right ?_
-  rw [Set.setOf_and]
+  rw [Set.ofPred_and]
   apply IsClosed.inter
-  · simp only [Set.setOf_forall]
+  · simp only [Set.ofPred_forall]
     refine isClosed_iInter fun x => isClosed_iInter fun y => isClosed_eq ?_ ?_
-    · exact (continuous_fst.clm_apply continuous_const).inner continuous_const
-    · exact (continuous_const.inner (continuous_fst.clm_apply continuous_const)).neg
-  · simp only [Set.setOf_forall]
+    · exact (continuous_fst.clm_apply continuous_const).inner (𝕜 := ℝ) continuous_const
+    · exact (continuous_const.inner (𝕜 := ℝ) (continuous_fst.clm_apply continuous_const)).neg
+  · simp only [Set.ofPred_forall]
     refine isClosed_iInter fun x => isClosed_iInter fun y => isClosed_eq ?_ ?_
-    · exact (continuous_snd.clm_apply continuous_const).inner continuous_const
-    · exact continuous_const.inner (continuous_snd.clm_apply continuous_const)
+    · exact (continuous_snd.clm_apply continuous_const).inner (𝕜 := ℝ) continuous_const
+    · exact continuous_const.inner (𝕜 := ℝ) (continuous_snd.clm_apply continuous_const)
 
 /-- Small loss term in (17), retaining the contribution from the projection. -/
 def pairEntry (q : BasisChoice m) (p : SmallPair m) (i j : Fin (2*m)) : ℝ :=
@@ -196,11 +207,12 @@ def blockTest (q : BasisChoice m) (z : Fin (2*m) × Fin (2*m)) (p : SmallPair m)
 
 theorem continuous_blockTest (q : BasisChoice m) (z : Fin (2*m) × Fin (2*m)) :
     Continuous (blockTest q z) := by
+  unfold blockTest
   by_cases h : z.2 ≠ z.1 ∧ (z.1 ∈ q.2 ↔ z.2 ∈ q.2)
-  · simp only [blockTest, ite_eq_left h, pairEntry]
-    exact (continuous_const.inner (continuous_fst.clm_apply continuous_const)).abs.add
-      (continuous_const.inner (continuous_snd.clm_apply continuous_const)).abs
-  · simp only [blockTest, ite_eq_right h]
+  · simp only [ite_eq_left h, pairEntry]
+    exact (continuous_const.inner (𝕜 := ℝ) (continuous_fst.clm_apply continuous_const)).abs.add
+      (continuous_const.inner (𝕜 := ℝ) (continuous_snd.clm_apply continuous_const)).abs
+  · simp only [ite_eq_right h]
     exact continuous_const
 
 theorem exists_zero_blockTest (C : ℝ) (p : SmallPair m) (hp : p ∈ smallPairs m C) :
