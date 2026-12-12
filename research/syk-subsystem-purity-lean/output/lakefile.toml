@@ -17,3 +17,11 @@ leanOptions.relaxedAutoImplicit = false
 name = "SYK"
 leanOptions.autoImplicit = false
 leanOptions.relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "TauCeti"
+globs = ["TauCeti.+"]
+
+[[lean_lib]]
+name = "PaperLib"
+globs = ["PaperLib.+"]
