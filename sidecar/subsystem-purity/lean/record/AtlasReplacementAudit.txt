@@ -1,0 +1,105 @@
+Source   SYK/AtlasReplacementAudit.lean
+SHA-256  ed4dcf521a366eecacf294b43104df00e1f05501eb17dd9c6fc15a35c91ec530
+Log      build-1797047393971769000.log
+Status   Target built, other targets failed
+
+info: SYK/AtlasReplacementAudit.lean:3:0: @SYK.twoCopy_gamma_raw_le : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : LinearOrder ι] {n p : ℕ}
+  (ρ : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ)
+  (σ : Matrix (ResearchAtlas.Foundation.SYK.Spin p) (ResearchAtlas.Foundation.SYK.Spin p) ℂ) (v : ι → SYK.V n)
+  (w : ι → SYK.V p),
+  ρ.PosSemidef →
+    ρ.trace = 1 →
+      σ.PosSemidef →
+        σ.trace = 1 →
+          ∑ s, (SYK.rawFrameCoeff ρ (SYK.gamma ∘ v) s * SYK.rawFrameCoeff σ (SYK.gamma ∘ w) s).re ≤
+            ∏ i, √(1 + ‖v i‖ ^ 2 * ‖w i‖ ^ 2)
+info: SYK/AtlasReplacementAudit.lean:4:0: @SYK.amplification_gamma : ∀ {m : ℕ} {ι : Type u_1} [inst : Fintype ι] [inst_1 : LinearOrder ι] {n p : ℕ}
+  (ρ : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ)
+  (σ : Matrix (ResearchAtlas.Foundation.SYK.Spin p) (ResearchAtlas.Foundation.SYK.Spin p) ℂ) (v : ι → SYK.V n)
+  (w : ι → SYK.V p) (x : Finset ι → ℝ) {Y δ : ℝ},
+  Fintype.card ι = 2 * m →
+    ρ.PosSemidef →
+      ρ.trace = 1 →
+        σ.PosSemidef →
+          σ.trace = 1 →
+            0 ≤ Y →
+              (∀ (i : ι), ‖v i‖ ^ 2 * ‖w i‖ ^ 2 ≤ Y) →
+                (∀ (s : Finset ι), |x s| ≤ 1) →
+                  (∀ (s : Finset ι), ‖SYK.rawFrameCoeff ρ (SYK.gamma ∘ v) s - ↑(x s)‖ ≤ δ) →
+                    (∀ (s : Finset ι), ‖SYK.rawFrameCoeff σ (SYK.gamma ∘ w) s - ↑(x s)‖ ≤ δ) →
+                      ∑ s, x s ^ 2 ≤ (1 + Y) ^ m + 2 ^ (2 * m) * (δ * (2 + δ))
+info: SYK/AtlasReplacementAudit.lean:5:0: @SYK.ResidualTests : {n : ℕ} →
+  {ι : Type u_1} →
+    [LinearOrder ι] →
+      Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ →
+        (ι → SYK.V n) → (ι → SYK.V n) → (ι → ι → SYK.V n) → Finset ι → ℝ → Prop
+info: SYK/AtlasReplacementAudit.lean:6:0: @SYK.purity_le_of_residual_tests : ∀ {m n : ℕ} {ι : Type u_1} [inst : Fintype ι] [inst_1 : LinearOrder ι]
+  (ρ : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ) (v b : ι → SYK.V n)
+  (p : ι → ι → SYK.V n) (I : Finset ι) {Y η : ℝ},
+  Fintype.card ι = 2 * m →
+    ρ.PosSemidef →
+      ρ.trace = 1 →
+        Orthonormal ℝ v →
+          Y ∈ Set.Icc 0 1 →
+            η ∈ Set.Icc 0 1 →
+              (∀ (i : ι), ‖b i‖ ^ 2 ≤ Y + η) →
+                (∀ (i j : ι), j ≠ i → (i ∈ I ↔ j ∈ I) → ‖b j - p i j‖ ≤ η) →
+                  SYK.ResidualTests ρ v b p I η →
+                    ∑ s, SYK.frameCoeff ρ (SYK.gamma ∘ v) s ^ 2 ≤ SYK.replacementBound m Y η
+info: SYK/AtlasReplacementAudit.lean:7:0: SYK.tendsto_replacementBound : ∀ (m : ℕ) (Y : ℝ),
+  Filter.Tendsto (SYK.replacementBound m Y) (nhds 0) (nhds ((1 + Y) ^ m))
+info: SYK/AtlasReplacementAudit.lean:8:0: 'SYK.twoCopy_gamma_raw_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/AtlasReplacementAudit.lean:9:0: 'SYK.amplification_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/AtlasReplacementAudit.lean:10:0: 'SYK.purity_le_of_residual_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/AtlasReplacementAudit.lean:11:0: 'SYK.tendsto_replacementBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+  [inst : NormedAddCommGroup E] →
+    [InnerProductSpace ℝ E] → {Ω : Type u_2} → [inst : MeasurableSpace Ω] → MeasureTheory.Measure Ω → (Ω → E) → ℝ → Prop
+  [inst_2 : Fintype n] [inst_3 : DecidableEq n] [inst_4 : NormedAddCommGroup E] [inst_5 : NormedSpace ℝ E]
+  (ρ : Matrix n n ℂ) (β : E →ₗ[ℝ] Matrix n n ℂ),
+  ρ.PosSemidef →
+    ρ.trace = 1 →
+      (∀ (v : E), (β v).conjTranspose * β v = ↑‖v‖ ^ 2 • 1) →
+        ∀ {C : ℝ},
+          1 ≤ C →
+            ∀ {s : Finset ι} {i : ι},
+              i ∈ s →
+                ∀ (u : ι → E),
+                  (∀ (j : ι), j ≠ i → ‖u j‖ ≤ C) →
+                    ∃ L, ‖L‖ ≤ C ^ Fintype.card ι ∧ ∀ (x : E), SYK.rawFrameCoeff ρ (⇑β ∘ Function.update u i x) s = L x
+  [inst_1 : Fintype ι] [inst_2 : Fintype n] [inst_3 : DecidableEq n] [inst_4 : NormedAddCommGroup E]
+  [inst_5 : InnerProductSpace ℝ E] [CompleteSpace E] {Ω : Type u_4} [inst_7 : MeasurableSpace Ω] (ρ : Matrix n n ℂ)
+  (β : E →ₗ[ℝ] Matrix n n ℂ),
+  ρ.PosSemidef →
+    ρ.trace = 1 →
+      (∀ (v : E), (β v).conjTranspose * β v = ↑‖v‖ ^ 2 • 1) →
+        ∀ {C : ℝ},
+          1 ≤ C →
+            ∀ {s : Finset ι} {i : ι},
+              i ∈ s →
+                ∀ (u : ι → E),
+                  (∀ (j : ι), j ≠ i → ‖u j‖ ≤ C) →
+                    ∀ {μ : MeasureTheory.Measure Ω} {g : Ω → E} {κ : ℝ},
+                      SYK.ColumnSecondMoment μ g κ →
+                        0 ≤ κ →
+                          MeasureTheory.Integrable
+                              (fun ω => ‖SYK.rawFrameCoeff ρ (⇑β ∘ Function.update u i (g ω)) s‖ ^ 2) μ ∧
+                            ∫ (ω : Ω), ‖SYK.rawFrameCoeff ρ (⇑β ∘ Function.update u i (g ω)) s‖ ^ 2 ∂μ ≤
+                              2 * κ * (C ^ Fintype.card ι) ^ 2
+  [inst_1 : Fintype ι] [inst_2 : Fintype n] [inst_3 : DecidableEq n] [inst_4 : NormedAddCommGroup E]
+  [inst_5 : InnerProductSpace ℝ E] [CompleteSpace E] {Ω : Type u_4} [inst_7 : MeasurableSpace Ω] (ρ : Matrix n n ℂ)
+  (β : E →ₗ[ℝ] Matrix n n ℂ),
+  ρ.PosSemidef →
+    ρ.trace = 1 →
+      (∀ (v : E), (β v).conjTranspose * β v = ↑‖v‖ ^ 2 • 1) →
+        ∀ {C : ℝ},
+          1 ≤ C →
+            ∀ {s : Finset ι} {i : ι},
+              i ∈ s →
+                ∀ (u : ι → E),
+                  (∀ (j : ι), j ≠ i → ‖u j‖ ≤ C) →
+                    ∀ {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsFiniteMeasure μ] {g : Ω → E} {κ ε : ℝ},
+                      SYK.ColumnSecondMoment μ g κ →
+                        0 ≤ κ →
+                          0 < ε →
+                            μ.real {ω | ε < ‖SYK.rawFrameCoeff ρ (⇑β ∘ Function.update u i (g ω)) s‖} ≤
+                              2 * κ * (C ^ Fintype.card ι) ^ 2 / ε ^ 2

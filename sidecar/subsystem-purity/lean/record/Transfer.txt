@@ -1,0 +1,121 @@
+ℹ [6759/6760] Built SYK.TransferAudit (1.4s)
+info: SYK/TransferAudit.lean:10:0: @section_transfer : ∀ {X : Type u_1} {G : Type u_2} [inst : MeasurableSpace X] [inst_1 : MeasurableSpace G]
+  (μ : MeasureTheory.Measure X) (ν : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μ]
+  [MeasureTheory.IsProbabilityMeasure ν] (A : Set X) (E : Set (X × G)),
+  MeasurableSet E →
+    (∀ (g : G), μ ((fun x => (x, g)) ⁻¹' E) = μ A) →
+      ∀ {c : ℝ}, 0 ≤ c → (∀ᵐ (x : X) ∂μ, ν.real ((fun g => (x, g)) ⁻¹' E) ≤ c) → μ.real A ≤ c
+info: SYK/TransferAudit.lean:11:0: 'SYK.section_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:13:0: @invariant_selection_bound : ∀ {X : Type u_1} {G : Type u_2} {I : Type u_3} [inst : MeasurableSpace X]
+  [inst_1 : MeasurableSpace G] [Countable I] (μ : MeasureTheory.Measure X) (ν : MeasureTheory.Measure G)
+  [MeasureTheory.IsProbabilityMeasure μ] [MeasureTheory.IsProbabilityMeasure ν] (T : G → X → X),
+  (Measurable fun p => T p.2 p.1) →
+    (∀ (g : G), MeasureTheory.MeasurePreserving (T g) μ μ) →
+      ∀ (S : X → Finset I),
+        MeasurableSelection S →
+          (∀ (g : G), ∀ᵐ (x : X) ∂μ, S (T g x) = S x) →
+            ∀ (B : I → Set X),
+              (∀ (i : I), MeasurableSet (B i)) →
+                ∀ {k : ℕ},
+                  (∀ᵐ (x : X) ∂μ, (S x).card ≤ k) →
+                    ∀ {b : ℝ},
+                      0 ≤ b →
+                        (∀ᵐ (x : X) ∂μ, ∀ i ∈ S x, ν.real {g | T g x ∈ B i} ≤ b) → μ.real (selectedEvent S B) ≤ ↑k * b
+info: SYK/TransferAudit.lean:14:0: 'SYK.invariant_selection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:16:0: @invariant_spectrum_bound : ∀ {X : Type u_1} {G : Type u_2} {I : Type u_3} [inst : MeasurableSpace X]
+  [inst_1 : MeasurableSpace G] [inst_2 : Fintype I] (μ : MeasureTheory.Measure X) (ν : MeasureTheory.Measure G)
+  [MeasureTheory.IsProbabilityMeasure μ] [MeasureTheory.IsProbabilityMeasure ν] (T : G → X → X),
+  (Measurable fun p => T p.2 p.1) →
+    (∀ (g : G), MeasureTheory.MeasurePreserving (T g) μ μ) →
+      ∀ (B : I → Set X),
+        (∀ (i : I), MeasurableSet (B i)) →
+          ∀ {b : ℝ},
+            0 ≤ b → (∀ᵐ (x : X) ∂μ, ∀ (i : I), ν.real {g | T g x ∈ B i} ≤ b) → μ.real (⋃ i, B i) ≤ ↑(Fintype.card I) * b
+info: SYK/TransferAudit.lean:17:0: 'SYK.invariant_spectrum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:19:0: @card_supports : ∀ {m : ℕ}, 1 ≤ m → (supports m).card = K m
+info: SYK/TransferAudit.lean:20:0: 'SYK.card_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:22:0: @singleBound_of_coefficients : ∀ {G : Type u_1} [inst : MeasurableSpace G] (ν : MeasureTheory.Measure G)
+  [MeasureTheory.IsFiniteMeasure ν] {m n : ℕ},
+  1 ≤ m →
+    ∀ (F : G → Finset (Fin (2 * m)) → ℝ) (E : Set G) {ε : ℝ},
+      0 < ε →
+        (∀ g ∈ E, ε ^ 2 < ∑ s ∈ supports m, F g s ^ 2) →
+          (∀ s ∈ supports m,
+              ∀ (x : ℝ), 0 < x → ν.real {g | x < |F g s|} ≤ 2 * Real.exp (-((2 * ↑n - 2 * ↑m + 1) * x ^ 2) / 2)) →
+            ν.real E ≤ singleBound m n ε
+info: SYK/TransferAudit.lean:23:0: 'SYK.singleBound_of_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:25:0: @selected_finite_tail : ∀ {X : Type u_1} {G : Type u_2} {I : Type u_3} [inst : MeasurableSpace X]
+  [inst_1 : MeasurableSpace G] [Countable I] (μ : MeasureTheory.Measure X) (ν : MeasureTheory.Measure G)
+  [MeasureTheory.IsProbabilityMeasure μ] [MeasureTheory.IsProbabilityMeasure ν] (T : G → X → X),
+  (Measurable fun p => T p.2 p.1) →
+    (∀ (g : G), MeasureTheory.MeasurePreserving (T g) μ μ) →
+      ∀ (S : X → Finset I),
+        MeasurableSelection S →
+          (∀ (g : G), ∀ᵐ (x : X) ∂μ, S (T g x) = S x) →
+            ∀ (B : I → Set X),
+              (∀ (i : I), MeasurableSet (B i)) →
+                ∀ {m n k : ℕ},
+                  1 ≤ m →
+                    (∀ᵐ (x : X) ∂μ, (S x).card ≤ k) →
+                      ∀ {ε : ℝ},
+                        0 < ε →
+                          (∀ᵐ (x : X) ∂μ,
+                              ∀ i ∈ S x,
+                                ∃ F,
+                                  (∀ (g : G), T g x ∈ B i → ε ^ 2 < ∑ s ∈ supports m, F g s ^ 2) ∧
+                                    ∀ s ∈ supports m,
+                                      ∀ (y : ℝ),
+                                        0 < y →
+                                          ν.real {g | y < |F g s|} ≤
+                                            2 * Real.exp (-((2 * ↑n - 2 * ↑m + 1) * y ^ 2) / 2)) →
+                            μ.real (selectedEvent S B) ≤
+                              2 * ↑(K m) * ↑k * Real.exp (-((2 * ↑n - 2 * ↑m + 1) * ε ^ 2) / (2 * ↑(K m)))
+info: SYK/TransferAudit.lean:26:0: 'SYK.selected_finite_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:28:0: @selected_limit : ∀ {m : ℕ},
+  1 ≤ m →
+    ∀ {ε : ℝ},
+      0 < ε →
+        ∀ {k : ℕ → ℕ},
+          SubexponentialSize k →
+            ∀ {p : ℕ → ℝ},
+              (∀ (j : ℕ), 0 ≤ p j) →
+                (∀ᶠ (j : ℕ) in Filter.atTop,
+                    p j ≤ ↑(k j) * singleBound m (ResearchAtlas.Foundation.SYK.spinCount j) ε) →
+                  Filter.Tendsto p Filter.atTop (nhds 0)
+info: SYK/TransferAudit.lean:29:0: 'SYK.selected_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:31:0: @criticalBase_pow_bounds : ∀ {m : ℕ}, 1 ≤ m → 1 < criticalBase m ^ m ∧ criticalBase m ^ m < 2
+info: SYK/TransferAudit.lean:32:0: 'SYK.criticalBase_pow_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:34:0: @defectCut_bounds : ∀ {m : ℕ}, 1 ≤ m → 0 < defectCut m ∧ defectCut m < 1
+info: SYK/TransferAudit.lean:35:0: 'SYK.defectCut_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:37:0: defectCut_one : defectCut 1 = √(1 / 2)
+info: SYK/TransferAudit.lean:38:0: 'SYK.defectCut_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:40:0: @exists_purity_threshold : ∀ {m : ℕ},
+  1 ≤ m → ∀ {ε : ℝ}, 0 < ε → ∃ t, 1 < t ∧ t < 2 ∧ spectrumRate m t < 0 ∧ t ^ m ≤ (defectCut m + ε) ^ 2 + 1
+info: SYK/TransferAudit.lean:41:0: 'SYK.exists_purity_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:43:0: @spectrumRate_of_union : ∀ {p : ℕ → ℝ} {m : ℕ} {t : ℝ},
+  (∀ (η : ℝ),
+      0 < η →
+        ∀ᶠ (j : ℕ) in Filter.atTop,
+          p j ≤ 2 ^ (ResearchAtlas.Foundation.SYK.spinCount j - 1) * Real.exp (speed j * (haarRate m t + η))) →
+    ExpUpper speed p (spectrumRate m t)
+info: SYK/TransferAudit.lean:44:0: 'SYK.spectrumRate_of_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:46:0: @log_rate_of_exp_sandwich : ∀ {v p : ℕ → ℝ} {a : ℝ},
+  Filter.Tendsto v Filter.atTop Filter.atTop →
+    ExpUpper v p a →
+      (∀ (η : ℝ), 0 < η → ∀ᶠ (j : ℕ) in Filter.atTop, Real.exp (v j * (a - η)) ≤ p j) →
+        Filter.Tendsto (fun j => Real.log (p j) / v j) Filter.atTop (nhds a)
+info: SYK/TransferAudit.lean:47:0: 'SYK.log_rate_of_exp_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:49:0: @haar_rightFrame_map : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] (T : E ≃ₗᵢ[ℝ] E),
+  MeasureTheory.Measure.map (fun ω x => ω (T x)) (orthogonalHaar E) =
+    MeasureTheory.Measure.map (fun ω x => ω x) (orthogonalHaar E)
+info: SYK/TransferAudit.lean:50:0: 'SYK.haar_rightFrame_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:52:0: @det_oriented : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  {u : E}, u ≠ 0 → ∀ (R : E ≃ₗᵢ[ℝ] E), LinearMap.det ↑(oriented u R).toLinearEquiv = 1
+info: SYK/TransferAudit.lean:53:0: 'SYK.det_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:55:0: @oriented_apply_of_inner_eq_zero : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  (u v : E), inner ℝ u v = 0 → ∀ (R : E ≃ₗᵢ[ℝ] E), (oriented u R) v = R v
+info: SYK/TransferAudit.lean:56:0: 'SYK.oriented_apply_of_inner_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/TransferAudit.lean:58:0: @measurable_oriented : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] (u : E),
+  Measurable (oriented u)
+info: SYK/TransferAudit.lean:59:0: 'SYK.measurable_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]

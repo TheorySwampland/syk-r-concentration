@@ -1,0 +1,106 @@
+\section{\Bi{四次耦合留下的局部信号}{A local signature of the quartic couplings}}\label{sec:interaction}
+
+\Bi{真空给出的下界涉及随机方向。对于实际的四次本征态，同一固定子系统上还可以检出一个不同尺度的偏差。它来自完全落在子系统内的相互作用。在 \eqref{eq:syk} 的同一个样本中，不加全局归一化因子，记}
+{The vacuum lower bound concerns random directions. For actual quartic eigenstates, the same fixed subsystem exhibits a deviation on a different scale. It comes from interactions lying entirely inside the subsystem. In the same sample as \eqref{eq:syk}, without the global normalization, put}
+\begin{equation*}
+ H_{[m]}=\sum_{\substack{I\subseteq[2m]\\|I|=4}}J_I\beta_I,
+ \qquad T_m=\tau_m\bigl(|H_{[m]}|\bigr).
+\end{equation*}
+
+\begin{theorem}\label{thm:lower}
+\Bi{固定 $m\ge2$，沿 $N=8k+2\to\infty$ 有}
+{For fixed $m\ge2$ along $N=8k+2\to\infty$,}
+\begin{equation}\label{eq:lower}
+ \left(T_m-\sqrt M\,\Delta_{N,m}\right)_+
+       \xrightarrow{\Prob}0 .
+\end{equation}
+\Bi{因此对每个确定的非负数列 $x_N=o(N^{-2})$，$\Prob_J\{\Delta_{N,m}\le x_N\}\to0$。}
+{Consequently $\Prob_J\{\Delta_{N,m}\le x_N\}\to0$ for every deterministic nonnegative sequence $x_N=o(N^{-2})$.}
+\end{theorem}
+
+\Bi{证明只需要固定谱区间。令 $\|B\|_{2,\tau}^2=\tau(B^*B)$，在正宇称块中记四次正交投影为}
+{The proof uses only fixed spectral intervals. Write $\|B\|_{2,\tau}^2=\tau(B^*B)$ and define the orthogonal projection onto the quartic span in the positive-parity block by}
+\begin{equation*}
+ \mathcal Q_4 B=\sum_{|I|=4}\tau(A_I B) A_I .
+\end{equation*}
+\Bi{这里继续用 \lref{lem:band} 的正交性。下面的双迹配对在通常的高斯谱矩计算 \cite{FTWglobal} 中保留了四次分量。}
+{We use the orthogonality from \lref{lem:band}. The following pairing of two traces retains the quartic component in the usual Gaussian spectral moment calculation \cite{FTWglobal}.}
+
+\begin{lemma}\label{lem:quartic}
+\Bi{设 $G$ 为标准实高斯变量，$g$ 为固定有界区间的指示函数，$\mu_g=\E g(G)$，$a_g=\E[Gg(G)]$。则}
+{Let $G$ be a standard real Gaussian, $g$ the indicator of a fixed bounded interval, $\mu_g=\E g(G)$ and $a_g=\E[Gg(G)]$. Then}
+\begin{equation}\label{eq:filter}
+ \E|\tau(g(H))-\mu_g|^2\longrightarrow0,\qquad
+ \E\|\mathcal Q_4 g(H)-a_g H\|_{2,\tau}^2\longrightarrow0.
+\end{equation}
+\end{lemma}
+\begin{proof}
+\Bi{先令 $g(x)=x^\ell$，其中 $\ell\ge0$ 固定。高斯配对给出 $\E\tau(H^\ell)\to\E G^\ell$。确实，奇矩为零。每个偶矩的每种配对在求和归一化后，为每对赋以独立均匀的四元组。它们以 $1-O_\ell(1/N)$ 的概率互不相交，此时各四次因子对易且成对消去。其余配置的归一化迹模长至多为一。}
+{First take $g(x)=x^\ell$ for fixed $\ell\ge0$. Gaussian pairing gives $\E\tau(H^\ell)\to\E G^\ell$. Indeed, odd moments vanish. For each pairing of an even moment the normalized summation assigns an independent uniform quadruple to each pair. With probability $1-O_\ell(1/N)$ these quadruples are disjoint, so all quartic factors commute and cancel in pairs. For all other configurations the normalized trace has modulus at most one.}
+
+\Bi{现在对两个长度为 $\ell$ 的词中的 $2\ell$ 个位置作配对。若一对的两个位置分属不同的词，就称它为跨词对。比较}
+{Now pair the $2\ell$ positions in two words of length $\ell$ each. Call a pair joining different words a crossing between words. Compare}
+\begin{equation*}
+ \E|\tau(H^\ell)|^2
+ \qquad\Bi{\text{与}}{\text{and}}\qquad
+ \E\|\mathcal Q_4 H^\ell\|_{2,\tau}^2
+     =\E\sum_{|I|=4}|\tau(A_I H^\ell)|^2 .
+\end{equation*}
+\Bi{对每种配对，给各对赋四元组后，每个词的乘积均为相位乘以支撑在各四元组对称差上的单项式。两词的支撑相同。取 $N>4\ell+8$，即便再乘一个四次项，支撑也不可能遍及全部坐标。非空真子集上的偶次单项式可如 \lref{lem:band} 那样保宇称地变号，故迹非零只可能对应空支撑。因此在第二式中，只有 $I$ 恰等于该支撑才有贡献。即便四元组相交，整个 $I$ 求和的绝对值也至多为一。}
+{After quadruples have been assigned to the pairs, each word is a phase times a monomial supported on the symmetric difference of its quadruples. The two words have the same support. Take $N>4\ell+8$, so a word cannot have full support even after multiplication by a further quartic term. A nonzero trace then requires empty support, since an even monomial on a nonempty proper subset can be negated while preserving parity as in \lref{lem:band}. Thus in the second expression only $I$ equal to the support can contribute. Even for intersecting quadruples, the entire sum over $I$ has modulus at most one.}
+
+\Bi{当各对的四元组互不相交时，词的支撑恰为跨词对的四元组之并。第一式中恰有零个跨词对才贡献一，第二式中恰有一个才贡献一。相应配对数为 $(\E G^\ell)^2$ 和 $(\E G^{\ell+1})^2$。后者在 $\ell$ 为偶数时为零，在 $\ell$ 为奇数时等于 $\ell^2((\ell-2)!!)^2$，其中 $(-1)!!=1$。因此两式分别趋于这两个数。再用}
+{When the assigned quadruples are disjoint, the support is exactly the union of the quadruples on pairs crossing between words. The first expression receives a unit contribution precisely for zero such pairs, the second precisely for one. The counts are $(\E G^\ell)^2$ and $(\E G^{\ell+1})^2$. The latter vanishes for even $\ell$ and equals $\ell^2((\ell-2)!!)^2$ for odd $\ell$, with $(-1)!!=1$. The two expressions thus converge to the respective counts. Using}
+\begin{equation*}
+ \tau\bigl(H\,\mathcal Q_4 H^\ell\bigr)=\tau(H^{\ell+1}),
+ \qquad \E\tau(H^2)=1,
+\end{equation*}
+\Bi{展开平方即得单项式的 \eqref{eq:filter}。三角不等式给出任意固定多项式的情形。}
+{and expanding the squares proves \eqref{eq:filter} for monomials. The triangle inequality extends it to fixed polynomials.}
+
+\Bi{令 $\lambda_N$ 为平均正宇称经验谱测度，$\gamma$ 为标准实高斯律。由上述矩收敛，$\lambda_N$ 弱收敛到 $\gamma$。例如，对 $e^{itx}$ 取到 $2r-1$ 阶的 Taylor 展开，特征函数之差的绝对值的上极限至多为 $2(t^2/2)^r/r!$，再令 $r\to\infty$。对区间指示函数 $g$ 和固定多项式 $p$ 有}
+{Let $\lambda_N$ be the expected positive-parity empirical spectral measure and $\gamma$ the standard Gaussian law. The moment convergence gives weak convergence of $\lambda_N$ to $\gamma$. For example, Taylor expansion of $e^{itx}$ through order $2r-1$ bounds the upper limit of the absolute difference between the characteristic functions by $2(t^2/2)^r/r!$, which tends to zero as $r\to\infty$. For an interval indicator $g$ and a fixed polynomial $p$,}
+\begin{equation*}
+ \E\|(g-p)(H)\|_{2,\tau}^2
+   =\int|g-p|^2\,\dif\lambda_N
+   \longrightarrow\int|g-p|^2\,\dif\gamma .
+\end{equation*}
+\Bi{其中 $p^2$ 用矩收敛，$g,pg$ 有界，间断点为高斯零测集。多项式在 $L^2(\gamma)$ 中稠密，因为与所有多项式正交的 $u$ 满足 $\int u(x)e^{itx}\dif\gamma(x)=0$，这由 Cauchy--Schwarz 和逐项积分得到，再用傅里叶变换唯一性。归一化迹和 $\mathcal Q_4$ 都是二范数收缩，且 $|\mu_g-\mu_p|,|a_g-a_p|\le\|g-p\|_{L^2(\gamma)}$。故 \eqref{eq:filter} 中两项的平方根的上极限都至多为 $2\|g-p\|_{L^2(\gamma)}$。用多项式逼近即证。}
+{Here $p^2$ is handled by moment convergence, and $g,pg$ are bounded with discontinuities of Gaussian measure zero. Polynomials are dense in $L^2(\gamma)$, since for $u$ orthogonal to all polynomials, Cauchy--Schwarz and termwise integration give $\int u(x)e^{itx}\dif\gamma(x)=0$, and Fourier uniqueness applies. The normalized trace and $\mathcal Q_4$ are contractions in the normalized Hilbert--Schmidt norm, and $|\mu_g-\mu_p|,|a_g-a_p|\le\|g-p\|_{L^2(\gamma)}$. The square root of each expectation in \eqref{eq:filter} therefore has upper limit at most $2\|g-p\|_{L^2(\gamma)}$. Approximate by polynomials to finish.}
+\end{proof}
+
+\begin{proof}[\Bi{定理~\ref{thm:lower} 的证明}{Proof of Theorem~\ref{thm:lower}}]
+\Bi{固定 $0<\epsilon<1$，取 $g=\mathbf1_{[1-\epsilon,1]}$。保定向的带符号坐标置换在同一大小的支撑间传递。由 \lref{lem:ensemble-spectrum}，四次系数及相应耦合在置换下获得相同的符号。因此对每个四元组 $I$，}
+{Fix $0<\epsilon<1$ and take $g=\mathbf1_{[1-\epsilon,1]}$. Orientation-preserving signed permutations act transitively on supports of a given size. By \lref{lem:ensemble-spectrum} a quartic coefficient and its corresponding coupling acquire the same sign under this action. Thus for each quadruple $I$,}
+\begin{equation}\label{eq:local-response}
+ \E\left|\sqrt M\,\tau(A_I g(H))-a_g J_I\right|^2
+ =\E\|\mathcal Q_4 g(H)-a_g H\|_{2,\tau}^2\longrightarrow0.
+\end{equation}
+\Bi{对固定偶数 $s>4$ 和 $|S|=s$，令 $\Gamma_S=\ii^{s/2}\prod_{j\in S}^{\uparrow}\gamma_j$。当 $N>2s$ 时同阶单项式在正宇称块中正交归一。由同一对称性和 Bessel 不等式，}
+{For fixed even $s>4$ and $|S|=s$ write $\Gamma_S=\ii^{s/2}\prod_{j\in S}^{\uparrow}\gamma_j$. For $N>2s$ these monomials of the same degree are orthonormal in the positive-parity block. By the same symmetry and Bessel's inequality,}
+\begin{equation*}
+ M\E\left|\tau(\Gamma_S g(H))\right|^2
+   \le\frac{M}{\binom{N}{s}}\E\tau(g(H)^2)\longrightarrow0 .
+\end{equation*}
+
+\Bi{在前 $m$ 个自旋上取 $B=\operatorname{sgn}(H_{[m]})$，零点取零。它是自伴收缩，且展开中只含次数为四的倍数的项。事实上，在有限谱上用实系数多项式插值，可将 $B$ 写成 $H_{[m]}$ 的实系数多项式。未带相位的四次单项式相乘只产生符号和未带相位的偶次单项式，故展开系数为实。自伴性排除了次数模四余二的反自伴项。}
+{On the first $m$ spins take $B=\operatorname{sgn}(H_{[m]})$, with value zero at zero. It is a self-adjoint contraction whose expansion contains only degrees divisible by four. Indeed, $B$ is a real polynomial in $H_{[m]}$ by interpolation on its finite spectrum. Products of unphased quartic monomials are signed unphased even monomials, so the coefficients in the unphased basis are real. Self-adjointness excludes the skew-adjoint terms of degree two modulo four.}
+
+\Bi{每个局部系数 $\tau_m(B\beta_S)$ 的绝对值至多为一。因 $m$ 固定，可逐项乘上上述误差，尽管 $B$ 依赖样本。可对所取区间内每个正宇称本征态应用迹范数对偶性。先减掉标量项再用 \eqref{eq:local-response}，得}
+{Each local coefficient $\tau_m(B\beta_S)$ has absolute value at most one. Since $m$ is fixed, these coefficients can multiply the errors above even though $B$ depends on the sample. Trace-norm duality applies to each positive-parity eigenstate with energy in the chosen interval. Subtracting the scalar part before using \eqref{eq:local-response} gives}
+\begin{equation*}
+ \begin{aligned}
+ \sqrt M\,\tau(g(H))\Delta_{N,m}
+ &\ge\sqrt M\,\tau\bigl(g(H)(B\otimes\id-\tau_m(B)\id)\bigr)\\
+ &=a_g\tau_m(BH_{[m]})+\oP=a_g T_m+\oP .
+ \end{aligned}
+\end{equation*}
+\Bi{该不等式对区间内无谱的样本也成立。由 \lref{lem:quartic}，$\tau(g(H))\to\mu_g>0$ 依概率成立，且 $1-\epsilon\le a_g/\mu_g\le1$。$T_m$ 的分布不随 $N$ 变化，因而是紧的。故对每个固定 $\epsilon$ 有 $\sqrt M\,\Delta_{N,m}\ge(1-\epsilon)T_m+\oP$。先取 $N$ 的极限，再令 $\epsilon\downarrow0$ 即得 \eqref{eq:lower}。}
+{The inequality also holds if the interval contains no spectrum. By \lref{lem:quartic}, $\tau(g(H))\to\mu_g>0$ in probability, and $1-\epsilon\le a_g/\mu_g\le1$. The law of $T_m$ is independent of $N$ and hence tight. Thus $\sqrt M\,\Delta_{N,m}\ge(1-\epsilon)T_m+\oP$ for each fixed $\epsilon$. Taking the limit in $N$ before sending $\epsilon\downarrow0$ proves \eqref{eq:lower}.}
+
+\Bi{最后，$m\ge2$ 时至少有一个局部四次项，局部基的线性无关性给出 $T_m>0$ 几乎必然成立。由于 $\sqrt M\,x_N\to0$，对任意 $\eta>0$，$\Prob(\Delta_{N,m}\le x_N)$ 的上极限至多为 $\Prob(T_m\le 2\eta)$。令 $\eta\downarrow0$ 即可。}
+{Finally $m\ge2$ gives at least one local quartic term, so linear independence of the local basis implies $T_m>0$ almost surely. As $\sqrt M\,x_N\to0$, for every $\eta>0$ the upper limit of $\Prob(\Delta_{N,m}\le x_N)$ is at most $\Prob(T_m\le 2\eta)$. Let $\eta\downarrow0$.}
+\end{proof}
+
+\Bi{这个随机下界本身趋零。$T_m$ 可任意接近零，因此上述论证也没有给出某个固定 $c>0$ 使 $\Prob(\Delta_{N,m}\ge cN^{-2})\to1$。}
+{This random lower bound itself tends to zero. Since $T_m$ can be arbitrarily small, the argument also gives no fixed $c>0$ with $\Prob(\Delta_{N,m}\ge cN^{-2})\to1$.}

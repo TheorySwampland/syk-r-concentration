@@ -1,0 +1,192 @@
+\section{\Bi{从随机标架到四次系综}{From a random frame to the quartic ensemble}}\label{sec:ensemble}
+
+\Bi{固定 $N=2n=8k+2$，其中 $k\ge 1$，并取 $1\le m<n$。本节始终观测前 $m$ 个 Jordan--Wigner 自旋。我们将一次独立的随机旋转施于整个哈密顿量，因而所有本征态都在同一个标架上接受检验。}{Fix $N=2n=8k+2$ with $k\ge 1$ and take $1\le m<n$. Throughout this section the observed subsystem consists of the first $m$ Jordan--Wigner spins. We apply a single independent random rotation to the entire Hamiltonian, so all eigenstates are tested in the same frame.}
+
+\subsection{\Bi{正宇称谱与旋转}{The positive-parity spectrum under rotation}}
+
+\Bi{记 $H_{+}(J)$ 为 $H(J)$ 在 $\mathcal{H}_{+}=\ker(P-\id)$ 上的限制，$\lambda_{1}(J)\le\cdots\le\lambda_{D_{+}}(J)$ 为其按重数排列的本征值。对 $R\in\mathrm{SO}(N)$，用 $T_{R}=\bigwedge^{4}R$ 表示递增四元组基下的四阶外幂。}{Let $H_{+}(J)$ be the restriction of $H(J)$ to $\mathcal{H}_{+}=\ker(P-\id)$, with eigenvalues $\lambda_{1}(J)\le\cdots\le\lambda_{D_{+}}(J)$ counted with multiplicity. For $R\in\mathrm{SO}(N)$ let $T_{R}=\bigwedge^{4}R$ in the basis indexed by increasing quadruples.}
+
+\begin{lemma}\label{lem:ensemble-spectrum}
+\Bi{正宇称谱几乎必然为单谱。相应的秩一谱投影 $\Pi_{j}(J)$ 可取为 $J$ 的 Borel 函数。对每个 $R\in\mathrm{SO}(N)$，$T_{R}J$ 与 $J$ 同分布，且存在保持宇称的酉算符 $S_{R}$ 使得}{The positive-parity spectrum is almost surely simple. Its rank-one spectral projections $\Pi_{j}(J)$ can be chosen as Borel functions of $J$. For each $R\in\mathrm{SO}(N)$, the coupling vector $T_{R}J$ has the law of $J$, and there is a parity-preserving unitary $S_{R}$ such that}
+\begin{equation*}
+    S_{R}\gamma(v)S_{R}^{*}=\gamma(Rv),\qquad
+    H(T_{R}J)=S_{R}H(J)S_{R}^{*},\qquad
+    \Pi_{j}(T_{R}J)=S_{R}\Pi_{j}(J)S_{R}^{*}.
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+\Bi{由于 $-\gamma_{1}\gamma_{2}\gamma_{2a-1}\gamma_{2a}=Z_{1}Z_{a}$ 对 $a\ge 2$ 成立，这个四次族包含对角算符 $\sum_{a=2}^{n}2^{a}Z_{1}Z_{a}$。其本征值确定全部符号积 $s_{1}s_{a}$，其中 $s_{a}\in\{-1,1\}$ 为 $Z_{a}$ 的本征值。事实上，两个符号积序列若有差异，最大差异指标的权重超过所有更小指标的权重之和。符号串因此只差一个整体符号，而 $n$ 为奇数，整体反号改变宇称。该算符在 $\mathcal{H}_{+}$ 上具有单谱。}{Since $-\gamma_{1}\gamma_{2}\gamma_{2a-1}\gamma_{2a}=Z_{1}Z_{a}$ for $a\ge 2$, the quartic family contains the diagonal operator $\sum_{a=2}^{n}2^{a}Z_{1}Z_{a}$. Its eigenvalue determines all products $s_{1}s_{a}$ of the eigenvalues $s_{a}\in\{-1,1\}$ of $Z_{a}$. Indeed, at the largest index where two sequences of products differ, the weight exceeds the sum of all smaller weights. The spin string is thus determined up to a global sign, and reversing all signs changes the parity since $n$ is odd. This operator has simple spectrum on $\mathcal{H}_{+}$.}
+
+\Bi{故 $H_{+}(J)$ 的特征多项式的判别式是 $J$ 的非零多项式，其零集为高斯零测集。由极小极大原理，有序本征值连续。在单谱集上取}{Consequently the discriminant of the characteristic polynomial of $H_{+}(J)$ is a nonzero polynomial in $J$, whose zero set is Gaussian null. The ordered eigenvalues are continuous by the min--max principle. On the simple-spectrum set put}
+\begin{equation*}
+    \Pi_{j}(J)=\prod_{\ell\ne j}
+        \frac{H_{+}(J)-\lambda_{\ell}(J)\id}{\lambda_{j}(J)-\lambda_{\ell}(J)}.
+\end{equation*}
+\Bi{将投影在 $\mathcal{H}_{+}^{\perp}$ 上延拓为零，在重谱样本上也置零，就得到全空间上的 Borel 矩阵。}{Extend the projections by zero on $\mathcal{H}_{+}^{\perp}$ and set them to zero at samples with repeated eigenvalues. This gives Borel matrices on the full spin space.}
+
+\Bi{由 Clifford 关系，$\exp(\theta\gamma_{a}\gamma_{b}/2)$ 的共轭作用把 $\gamma_{a}$ 送到 $\cos(\theta)\gamma_{a}-\sin(\theta)\gamma_{b}$，把 $\gamma_{b}$ 送到 $\sin(\theta)\gamma_{a}+\cos(\theta)\gamma_{b}$，并固定其余生成元。这些酉算符与 $P$ 对易。坐标平面旋转生成 $\mathrm{SO}(N)$，从而得到 $S_{R}$。}{By the Clifford relations, conjugation by $\exp(\theta\gamma_{a}\gamma_{b}/2)$ sends $\gamma_{a}$ to $\cos(\theta)\gamma_{a}-\sin(\theta)\gamma_{b}$ and $\gamma_{b}$ to $\sin(\theta)\gamma_{a}+\cos(\theta)\gamma_{b}$, fixing the other generators. These unitaries commute with $P$. Coordinate plane rotations generate $\mathrm{SO}(N)$, giving $S_{R}$.}
+
+\Bi{四个正交方向上的乘积等于其全反对称化，故 $S_{R}A_{I}S_{R}^{*}=\sum_{K}\det(R_{K,I})A_{K}$。这些子式正是 $T_{R}$ 的矩阵元。由 Cauchy--Binet 公式，$T_{R}$ 正交，因而保持标准高斯律。对四次项求和便得哈密顿量的变换律，代入投影公式即得最后一式。}{The product along four orthogonal directions equals its antisymmetrization, so $S_{R}A_{I}S_{R}^{*}=\sum_{K}\det(R_{K,I})A_{K}$. The minors are the entries of $T_{R}$. By Cauchy--Binet, $T_{R}$ is orthogonal and hence preserves the standard Gaussian law. Summing the quartic terms gives the transformation of the Hamiltonian, and the projection formula gives the last identity.}
+\end{proof}
+
+\Bi{记 $\rho_{j,[m]}(J)$ 为 $\Pi_{j}(J)$ 对后 $n-m$ 个自旋的偏迹。在单谱集上，若 $\psi$ 是对应的单位本征向量，$a,b$ 为前 $m$ 个自旋的基串，则}{Let $\rho_{j,[m]}(J)$ be the partial trace of $\Pi_{j}(J)$ over the last $n-m$ spins. On the simple-spectrum set, for any corresponding unit eigenvector $\psi$ and basis strings $a,b$ of the first $m$ spins,}
+\begin{equation*}
+    \bigl(\rho_{j,[m]}(J)\bigr)_{ab}
+    =\sum_{w\in\{0,1\}^{n-m}}\psi(a,w)\overline{\psi(b,w)}
+    =\bigl(\rho_{\psi,[m]}\bigr)_{ab}.
+\end{equation*}
+\Bi{因此在单谱集上，用谱投影就能检验每个本征空间的全部单位向量，无须选择相位。即使保留重谱样本，$\Delta_{N,m}$ 也可测。确实，令 $\psi$ 取遍单位球面，$E$ 取遍闭带，则本征方程、宇称条件和 $\delta_{m}(\psi)\ge t$ 给出关于 $(J,\psi,E)$ 的闭集。因 $(\psi,E)$ 的取值空间紧，投影到 $J$ 后仍为闭集。去掉偏差条件可得非空带事件，再按定义处理空带即可。}{Thus the projections test every unit vector in each eigenspace on the simple-spectrum set without choosing phases. The variable $\Delta_{N,m}$ is measurable even with repeated eigenvalues retained. Indeed, with $\psi$ on the unit sphere and $E$ in the closed band, the eigenvalue equation, parity constraint and inequality $\delta_{m}(\psi)\ge t$ define a closed set of triples $(J,\psi,E)$. Since the domain of $(\psi,E)$ is compact, the projection onto the space of $J$ is closed. Omitting the defect constraint gives the nonempty-band event, and the empty band can then be treated as in the definition.}
+
+\subsection{\Bi{旋转不变的选态}{Rotation-invariant selection}}
+
+\Bi{令 $\mathcal{J}(J)\subseteq\{1,\ldots,D_{+}\}$ 为可测的谱序指标集。以下假设对每个固定的 $R\in\mathrm{SO}(N)$ 都有}{Let $\mathcal{J}(J)\subseteq\{1,\ldots,D_{+}\}$ be a measurable set of ordered spectral indices. We assume that for each fixed $R\in\mathrm{SO}(N)$,}
+\begin{equation}\label{eq:ensemble-selection}
+    \Prob_{J}\{\mathcal{J}(T_{R}J)=\mathcal{J}(J)\}=1.
+\end{equation}
+\Bi{例如，可以按有序本征值选取指标。按固定子系统的偏差挑选最大者通常不满足此条件。}{For example, the indices may be selected using the ordered eigenvalues. Choosing the largest defect of the fixed subsystem generally violates this condition.}
+
+\begin{lemma}\label{lem:transfer}
+\Bi{给定局部密度矩阵的任意 Borel 集 $\mathcal{B}$，记 $\rho_{U}^{\omega}$ 为输入态 $\omega$ 在标架 $U$ 上经宇称平均的局部态。设 $U$ 为 Haar 均匀的 $d$ 标架，$d=2m$。则在条件 \eqref{eq:ensemble-selection} 下，}{For a Borel set $\mathcal{B}$ of local density matrices, let $\rho_{U}^{\omega}$ denote the restriction of the parity-averaged input state $\omega$ to frame $U$. Let $U$ be a Haar-distributed $d$-frame with $d=2m$. Under \eqref{eq:ensemble-selection},}
+\begin{equation*}
+    \Prob_{J}\bigl\{\exists\,j\in\mathcal{J}(J),\,
+        \rho_{j,[m]}(J)\in\mathcal{B}\bigr\}
+    \le \E_{J}|\mathcal{J}(J)|\,
+        \sup_{\omega}\Prob_{U}\{\rho_{U}^{\omega}\in\mathcal{B}\}.
+\end{equation*}
+\Bi{把右侧上确界限制在支撑于 $\mathcal{H}_{+}$ 上的纯态后，不等式仍成立。}{The inequality remains valid if the supremum on the right is restricted to pure states supported on $\mathcal{H}_{+}$.}
+\end{lemma}
+
+\begin{proof}
+\Bi{抽取 Haar 旋转 $R\in\mathrm{SO}(N)$，使其独立于 $J$，令 $U(R)=(R^{\mathsf{T}}e_{1},\ldots,R^{\mathsf{T}}e_{d})$。由于 $d<N$，任何标架都能补成正定向正交基，故 $U(R)$ 具有上述均匀分布。在单谱样本上写 $\omega_{j}(J)(X)=\Tr(\Pi_{j}(J)X)$。对每个偶集 $S\subseteq[d]$，前 $m$ 个自旋的 Jordan--Wigner 约定给出}{Draw a Haar rotation $R\in\mathrm{SO}(N)$ independently of $J$ and put $U(R)=(R^{\mathsf{T}}e_{1},\ldots,R^{\mathsf{T}}e_{d})$. Since $d<N$, any frame extends to a positively oriented orthonormal basis, so $U(R)$ has the stated uniform distribution. On a simple-spectrum sample write $\omega_{j}(J)(X)=\Tr(\Pi_{j}(J)X)$. For every even set $S\subseteq[d]$, the Jordan--Wigner convention on the first $m$ spins gives}
+\begin{equation*}
+    \beta_{S}\otimes\id=\ii^{|S|/2}\prod_{a\in S}^{\uparrow}\gamma_{a}.
+\end{equation*}
+\Bi{由引理~\ref{lem:ensemble-spectrum} 及迹的循环性，}{By Lemma~\ref{lem:ensemble-spectrum} and cyclicity of the trace,}
+\begin{equation*}
+    \Tr\bigl(\rho_{j,[m]}(T_{R}J)\beta_{S}\bigr)
+    =\omega_{j}(J)\biggl(\ii^{|S|/2}
+        \prod_{a\in S}^{\uparrow}\gamma(R^{\mathsf{T}}e_{a})\biggr)
+    =F_{S}^{\omega_{j}(J)}(U(R)).
+\end{equation*}
+\Bi{奇次系数由宇称消失。展开局部基后，对所有 $j$ 同时得到}{The odd coefficients vanish by parity. Expanding in the local basis gives, simultaneously for all $j$,}
+\begin{equation*}
+    \rho_{j,[m]}(T_{R}J)=\rho_{U(R)}^{\omega_{j}(J)}.
+\end{equation*}
+\Bi{两边都由谱投影和标架坐标联合可测地确定，无须可测地选取 $S_{R}$。选集可取 Borel 版本。由 Tonelli 定理，\eqref{eq:ensemble-selection} 对几乎所有 $(J,R)$ 成立，即使关于 $J$ 的例外集依赖于 $R$。因此左侧概率由保律性等于}{Both sides are jointly measurable functions of the spectral projections and the frame coordinates, so no measurable choice of $S_{R}$ is needed. Take a Borel version of the selection. By Tonelli's theorem, \eqref{eq:ensemble-selection} holds for almost every pair $(J,R)$ even if the exceptional set of $J$ depends on $R$. Invariance of the law thus identifies the probability on the left with}
+\begin{equation*}
+    \E_{J}\Prob_{U}\biggl(
+        \bigcup_{j\in\mathcal{J}(J)}
+        \bigl\{\rho_{U}^{\omega_{j}(J)}\in\mathcal{B}\bigr\}
+    \biggr)
+    \le \E_{J}\sum_{j\in\mathcal{J}(J)}
+        \Prob_{U}\{\rho_{U}^{\omega_{j}(J)}\in\mathcal{B}\}.
+\end{equation*}
+\Bi{内层概率中样本和选集均已固定，逐项取上界即得结论。}{The sample and the selection are fixed in the inner probability. Bounding each summand proves the claim.}
+\end{proof}
+
+\begin{theorem}\label{thm:selection}
+\Bi{取满足 \eqref{eq:ensemble-selection} 的选集，令 $K_{m}=2^{2m-1}-1$，并将空选集的最大值记为 $0$。若 $|\mathcal J(J)|\le k_N$ 几乎处处成立，其中 $k_N$ 是确定的非负整数，则对任意 $\varepsilon>0$，}{For a selection satisfying \eqref{eq:ensemble-selection}, put $K_{m}=2^{2m-1}-1$ and assign the value $0$ to the maximum over an empty selection. If $|\mathcal J(J)|\le k_N$ almost surely for a deterministic nonnegative integer $k_N$, then for every $\varepsilon>0$,}
+\begin{equation}\label{eq:selected-cap}
+    \Prob_{J}\biggl\{\max_{j\in\mathcal{J}(J)}
+        \|\rho_{j,[m]}(J)-2^{-m}\id\|_{1}>\varepsilon\biggr\}
+    \le 2K_{m}\,k_N
+        \exp\biggl(-\frac{(N-2m+1)\varepsilon^{2}}{2K_{m}}\biggr).
+\end{equation}
+\Bi{更一般地，无须给出确定上限，右侧的 $k_N$ 可换为 $\E_J|\mathcal J(J)|$。特别地，对固定 $m$，若 $\log(1+\E_{J}|\mathcal{J}(J)|)=o(N)$，则所选本征态的最大偏差依概率趋于零。}{More generally, without a prescribed cap, one may replace $k_N$ on the right by $\E_J|\mathcal J(J)|$. In particular, for fixed $m$, if $\log(1+\E_{J}|\mathcal{J}(J)|)=o(N)$, the maximum defect of the selected eigenstates converges to zero in probability.}
+\end{theorem}
+
+\begin{proof}
+\Bi{固定输入态 $\omega$。由迹范数与 Hilbert--Schmidt 范数的比较及局部基的正交性，}{Fix an input state $\omega$. The comparison of trace and Hilbert--Schmidt norms and orthogonality of the local basis give}
+\begin{equation*}
+    \|\rho_{U}^{\omega}-2^{-m}\id\|_{1}^{2}
+    \le 2^{m}\Tr\bigl((\rho_{U}^{\omega}-2^{-m}\id)^{2}\bigr)
+    =\sum_{\substack{\varnothing\ne S\subseteq[d]\\2\mid |S|}}
+      |F_{S}^{\omega}(U)|^{2}.
+\end{equation*}
+\Bi{和式中恰有 $K_{m}$ 项。固定其中一个集合 $S$，按指标顺序取出相应的 $s$ 列 $u_{1},\ldots,u_{s}$。给定前 $s-1$ 列，末列在它们的正交补的单位球面上均匀分布。记该补空间的维数为 $h=N-s+1$，取一组正交基 $w_{1},\ldots,w_{h}$。令}{There are exactly $K_{m}$ terms. Fix a set $S$ of size $s$ in this sum and extract the corresponding columns $u_{1},\ldots,u_{s}$ in index order. Given the first $s-1$ of them, the last is uniform on the unit sphere of their orthogonal complement. Write $h=N-s+1$ for its dimension and choose an orthonormal basis $w_{1},\ldots,w_{h}$. Put}
+\begin{equation*}
+    C_{\ell}=\ii^{s/2}\gamma(u_{1})\cdots\gamma(u_{s-1})\gamma(w_{\ell}),
+    \qquad b_{\ell}=\omega(C_{\ell}).
+\end{equation*}
+\Bi{这些 Hermitian 对合两两反对易，故 $(\sum_{\ell}b_{\ell}C_{\ell})^{2}=\|b\|^{2}\id$。取算符 $\sum_{\ell}b_{\ell}C_{\ell}$ 的期望得 $\|b\|^{2}\le\|b\|$。于是 $F_{S}^{\omega}(U)$ 的条件分布为 $\|b\|Y$，其中 $Y$ 为 $\R^{h}$ 中均匀单位向量的首坐标。}{These Hermitian involutions anticommute pairwise, so $(\sum_{\ell}b_{\ell}C_{\ell})^{2}=\|b\|^{2}\id$. Taking the expectation of $\sum_{\ell}b_{\ell}C_{\ell}$ gives $\|b\|^{2}\le\|b\|$. Thus the conditional law of $F_{S}^{\omega}(U)$ is that of $\|b\|Y$, where $Y$ is the first coordinate of a uniform unit vector in $\R^{h}$.}
+
+\Bi{标准高斯向量的方向与长度独立。将首坐标的偶矩除以长度的相应偶矩，再利用奇矩为零，得到}{A standard Gaussian vector has independent direction and length. Dividing the even moments of its first coordinate by those of its length and using the vanishing odd moments gives}
+\begin{equation*}
+    \E Y^{2a}=\frac{(2a-1)!!}{h(h+2)\cdots(h+2a-2)}
+    \le\frac{(2a-1)!!}{h^{a}}\quad(a\ge 1),\qquad
+    \E\exp(tY)\le\exp\biggl(\frac{t^{2}}{2h}\biggr).
+\end{equation*}
+\Bi{对两个符号分别用指数 Markov 不等式，再对条件取平均，得 $\Prob_{U}\{|F_{S}^{\omega}|>x\}\le 2\exp(-hx^{2}/2)$，其中 $x>0$。若迹范数偏差超过 $\varepsilon$，至少有一项的绝对值超过 $\varepsilon/\sqrt{K_{m}}$。由 $h\ge N-2m+1$，对各项取并集界并应用引理~\ref{lem:transfer} 即得所述估计。固定 $m,\varepsilon$ 后，指数衰减压过次指数的期望选集大小。}{Applying the exponential Markov inequality to both signs and averaging over the conditioning gives $\Prob_{U}\{|F_{S}^{\omega}|>x\}\le 2\exp(-hx^{2}/2)$ for $x>0$. A trace norm defect larger than $\varepsilon$ forces at least one coefficient to exceed $\varepsilon/\sqrt{K_{m}}$ in absolute value. Since $h\ge N-2m+1$, a union bound over the coefficients followed by Lemma~\ref{lem:transfer} gives the estimate. For fixed $m,\varepsilon$, the exponential decay dominates a subexponential expected selection size.}
+\end{proof}
+
+\Bi{若 $\log(1+k_N)=o(N)$，则 \eqref{eq:selected-cap} 直接给出固定 $m$ 时的趋零结论。具体地，对任意 $u>0$，除去概率至多为 $e^{-u}$ 的事件，有}
+{If $\log(1+k_N)=o(N)$, then \eqref{eq:selected-cap} directly gives convergence to zero for fixed $m$. In particular, for $u>0$, outside an event of probability at most $e^{-u}$,}
+\begin{equation}\label{eq:selection-size}
+ \max_{j\in\mathcal J(J)}\|\rho_{j,[m]}(J)-2^{-m}\id\|_1
+ \le \sqrt{\frac{2K_m}{N-2m+1}
+              \bigl(\log(2K_m\max\{1,k_N\})+u\bigr)}.
+\end{equation}
+\Bi{该有限样本式允许阈值随维数缩小。取整个中心带时，选集的空集约定与 \eqref{eq:defect} 不同，还须控制空带概率。}
+{The finite-sample formula allows a shrinking threshold. For the full central band the empty-selection convention differs from \eqref{eq:defect}, so we also need a bound on the probability of an empty band.}
+
+\subsection{\Bi{中心带的谱质量}{Spectral mass of the central band}}
+
+\Bi{在 $\Delta_{N,m}$ 的定义中，空带的偏差为 $2$。Feng、Tian 与 Wei 已研究高斯 SYK 经验谱测度的集中 \cite{FTW}。为在转入中心带时保留以 $N$ 为尺度的指数上界，下面在正宇称块内给出一个只需六阶矩的直接证明。记 $\tau$ 为 $\mathcal{H}_{+}$ 上的归一化迹。}{The definition of $\Delta_{N,m}$ assigns defect $2$ to an empty band. Feng, Tian and Wei studied concentration of the empirical spectral measure for Gaussian SYK \cite{FTW}. To retain exponential bounds at speed $N$ upon restriction to the central band, we give a direct proof in the positive-parity block using moments only through order six. Write $\tau$ for the normalized trace on $\mathcal{H}_{+}$.}
+
+\begin{lemma}\label{lem:band}
+\Bi{对充分大的 $N$，}{For all sufficiently large $N$,}
+\begin{equation*}
+    \Prob_{J}\biggl\{\tau\bigl(\mathbf{1}_{[-1,1]}(H)\bigr)<\frac{1}{8}\biggr\}
+    \le \exp\biggl(-\frac{M}{128\pi^{2}}\biggr).
+\end{equation*}
+\Bi{特别地，空带概率在尺度 $N$ 上超指数衰减。}{In particular, the empty-band probability decays superexponentially at speed $N$.}
+\end{lemma}
+
+\begin{proof}
+\Bi{取标量函数}{Consider the scalar functions}
+\begin{equation*}
+    p(x)=(1-x^{2})(1-x^{2}/6)^{2},
+    \qquad g(x)=(1-x^{2})_{+},
+    \qquad p(x)\le g(x)\le\mathbf{1}_{[-1,1]}(x).
+\end{equation*}
+\Bi{由 $A_{I}^{2}=\id$ 得 $\E\tau(H^{2})=1$。四阶高斯配对中，两种配对给出单位阵，交叉配对由 $A_{I}A_{K}=(-1)^{|I\cap K|}A_{K}A_{I}$ 给出符号。因此}{Since $A_{I}^{2}=\id$, we have $\E\tau(H^{2})=1$. Of the three Gaussian pairings at fourth order, two give the identity and the crossing pairing gives the sign in $A_{I}A_{K}=(-1)^{|I\cap K|}A_{K}A_{I}$. Hence}
+\begin{equation*}
+    \E\tau(H^{4})=2+\frac{1}{M^{2}}\sum_{I,K}(-1)^{|I\cap K|}
+    \ge 3-\frac{32}{N}.
+\end{equation*}
+\Bi{这里两个独立均匀四元组相交的概率至多为其交集大小的期望 $16/N$。六阶的 $15$ 种配对各自给出酉矩阵的归一化迹的平均，故 $\E\tau(H^{6})\le 15$。令 $G(J)=\tau(g(H(J)))$，展开 $p$ 得}{Here two independent uniform quadruples intersect with probability at most their expected intersection size $16/N$. Each of the $15$ pairings at sixth order gives an average of normalized traces of unitaries, so $\E\tau(H^{6})\le 15$. Put $G(J)=\tau(g(H(J)))$. Expanding $p$ gives}
+\begin{equation*}
+    \E G\ge \E\tau(p(H))
+    \ge 1-\frac{4}{3}+\frac{13}{36}\biggl(3-\frac{32}{N}\biggr)
+       -\frac{15}{36}
+    =\frac{1}{3}-\frac{104}{9N}\ge\frac{1}{4}
+\end{equation*}
+\Bi{其中末式对充分大的 $N$ 成立。}{for all sufficiently large $N$.}
+
+\Bi{若 $I\ne K$，则 $I\mathbin{\triangle}K$ 非空，且因 $N>8$ 而非全体。从该集合中取 $a$，从其补集中取 $b$，用 $\gamma_{a}\gamma_{b}$ 共轭使 $A_{I}A_{K}$ 变号并保持宇称。故 $\tau(A_{I}A_{K})=\mathbf{1}_{I=K}$。}{If $I\ne K$, the symmetric difference $I\mathbin{\triangle}K$ is nonempty and proper since $N>8$. Choose $a$ in this set and $b$ in its complement. Conjugation by $\gamma_{a}\gamma_{b}$ changes the sign of $A_{I}A_{K}$ and preserves parity. Thus $\tau(A_{I}A_{K})=\mathbf{1}_{I=K}$.}
+
+\Bi{对两个样本 $J,J'$，取正宇称本征基 $u_{a},v_{b}$，相应本征值记为 $\lambda_{a},\mu_{b}$。权重 $w_{ab}=D_{+}^{-1}|\langle u_{a},v_{b}\rangle|^{2}$ 的行和与列和均为 $D_{+}^{-1}$。由 $g$ 的 Lipschitz 常数为 $2$ 及 Cauchy--Schwarz 不等式，}{For two samples $J,J'$, take positive-parity eigenbases $u_{a},v_{b}$ with eigenvalues $\lambda_{a},\mu_{b}$, respectively. The weights $w_{ab}=D_{+}^{-1}|\langle u_{a},v_{b}\rangle|^{2}$ have every row and column sum equal to $D_{+}^{-1}$. Since $g$ is $2$-Lipschitz, Cauchy--Schwarz yields}
+\begin{equation*}
+    \begin{aligned}
+        |G(J)-G(J')|^{2}
+        &\le 4\sum_{a,b}w_{ab}(\lambda_{a}-\mu_{b})^{2}\\
+        &=4\tau\bigl((H(J)-H(J'))^{2}\bigr)
+        =\frac{4}{M}\|J-J'\|^{2}.
+    \end{aligned}
+\end{equation*}
+
+\Bi{最后给出高斯旋转估计 \cite{Pisier} 以明确常数。设 $X,Y$ 是独立的标准高斯向量，令 $X_{\theta}=X\cos(\theta)+Y\sin(\theta)$。对每个 $\theta$，$X_{\theta}$ 与其导数 $\dot{X}_{\theta}$ 仍为独立标准高斯向量。先设 $G$ 光滑，Lipschitz 常数为 $L$。对 $Y$ 及区间 $[0,\pi/2]$ 上的均匀测度依次用 Jensen 不等式，随后给定 $X_{\theta}$ 对 $\dot{X}_{\theta}$ 积分。对 $s>0$ 有}{We give the Gaussian rotation argument \cite{Pisier} to track the constant. Let $X,Y$ be independent standard Gaussian vectors and put $X_{\theta}=X\cos(\theta)+Y\sin(\theta)$. For each $\theta$, the vector $X_{\theta}$ and its derivative $\dot{X}_{\theta}$ are again independent standard Gaussian vectors. First suppose $G$ is smooth with Lipschitz constant $L$. Apply Jensen's inequality successively in $Y$ and in the uniform measure on $[0,\pi/2]$, then condition on $X_{\theta}$ and integrate over $\dot{X}_{\theta}$. For $s>0$ this gives}
+\begin{equation*}
+    \begin{aligned}
+        \E\exp\bigl(s(\E G-G(X))\bigr)
+        &\le \E\exp\bigl(s(G(Y)-G(X))\bigr)\\
+        &\le\frac{2}{\pi}\int_{0}^{\pi/2}
+            \E\exp\biggl(\frac{\pi s}{2}
+                \langle\nabla G(X_{\theta}),\dot{X}_{\theta}\rangle\biggr)
+            \,\mathrm{d}\theta\\
+        &\le\exp\biggl(\frac{\pi^{2}s^{2}L^{2}}{8}\biggr).
+    \end{aligned}
+\end{equation*}
+\Bi{对上面的 $G$，用光滑概率核卷积可在保持 $L=2/\sqrt{M}$ 的同时一致逼近，故估计仍成立。对任意 $t>0$，关于 $s$ 优化指数 Markov 界，得到 $\Prob\{G<\E G-t\}\le\exp(-2t^{2}/(\pi^{2}L^{2}))$。由于 $\tau(\mathbf{1}_{[-1,1]}(H))\ge G$ 且 $\E G\ge 1/4$，取 $t=1/8$ 即证。}{Convolution with smooth mollifiers approximates the function $G$ above uniformly while preserving the bound $L=2/\sqrt{M}$, so the estimate still holds. For each $t>0$, optimizing the exponential Markov bound over $s$ yields $\Prob\{G<\E G-t\}\le\exp(-2t^{2}/(\pi^{2}L^{2}))$. Since $\tau(\mathbf{1}_{[-1,1]}(H))\ge G$ and $\E G\ge 1/4$, taking $t=1/8$ proves the lemma.}
+\end{proof}

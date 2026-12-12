@@ -1,0 +1,144 @@
+Source   SYK/ConsequenceAudit.lean
+SHA-256  fcddc00f5cecca759bd4132513eaf108a4511ad68c1cf6e7fe4b60462275c113
+Log      verify-ConsequenceAudit.log
+Status   Target built
+
+info: SYK/ConsequenceAudit.lean:10:0: @SYK.rotatedPurity_eq_trace : ∀ {m n : ℕ} (h : LE.le.{0} m n) (ρ : SYK.Density n) (R : SYK.Frame n),
+  Eq.{1} (SYK.rotatedPurity h (↑ρ) R)
+    (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} 2 m)
+      (Matrix.trace.{0, 0}
+          (HMul.hMul.{0, 0, 0} (SYK.frameReduction.{0} (↑ρ) (SYK.rotatedPrefix h R))
+            (SYK.frameReduction.{0} (↑ρ) (SYK.rotatedPrefix h R)))).re)
+info: SYK/ConsequenceAudit.lean:11:0: 'SYK.rotatedPurity_eq_trace' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:13:0: SYK.samplePurity_mem_Icc : ∀ (m n : ℕ) (ρ : SYK.Density n) (R : SYK.Frame n),
+  Membership.mem.{0, 0} (Set.Icc.{0} 1 (HPow.hPow.{0, 0, 0} 2 m)) (SYK.samplePurity m n ρ R)
+info: SYK/ConsequenceAudit.lean:14:0: 'SYK.samplePurity_mem_Icc' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:16:0: SYK.measurableSet_purity_event : ∀ (m n : ℕ) (ρ : SYK.Density n) (r : ℝ),
+  MeasurableSet.{0} (Set.ofPred.{0} fun (R : SYK.Frame n) => LT.lt.{0} r (SYK.samplePurity m n ρ R))
+info: SYK/ConsequenceAudit.lean:17:0: 'SYK.measurableSet_purity_event' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:19:0: @SYK.rotatedPurity_oriented : ∀ {m n : ℕ} (h : LT.lt.{0} m n)
+  (ρ : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ)
+  (R : SYK.Frame n), Eq.{1} (SYK.rotatedPurity ⋯ ρ (SYK.oriented.{0} (SYK.spare h) R)) (SYK.rotatedPurity ⋯ ρ R)
+info: SYK/ConsequenceAudit.lean:20:0: 'SYK.rotatedPurity_oriented' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:22:0: @SYK.band_probability_le : ∀ {m n : ℕ},
+  LT.lt.{0} m n →
+    ∀ {t r : ℝ},
+      LE.le.{0} 0 t →
+        LE.le.{0} r (HAdd.hAdd.{0, 0, 0} (HPow.hPow.{0, 0, 0} t 2) 1) →
+          LE.le.{0}
+            (MeasureTheory.Measure.real.{0} (ResearchAtlas.Foundation.SYK.couplingLaw n)
+              (Set.ofPred.{0} fun (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) =>
+                GT.gt.{0} (ResearchAtlas.Atlas0063SykStrongSubsystemEth.worstDefect m n J) t))
+            (HAdd.hAdd.{0, 0, 0}
+              (MeasureTheory.Measure.real.{0} (ResearchAtlas.Foundation.SYK.couplingLaw n)
+                (Set.ofPred.{0} fun (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) =>
+                  ¬Set.Nonempty.{0} (ResearchAtlas.Atlas0063SykStrongSubsystemEth.bandStates n J)))
+              (MeasureTheory.Measure.real.{0} (ResearchAtlas.Foundation.SYK.couplingLaw n) (SYK.fullPurityBad m n r)))
+info: SYK/ConsequenceAudit.lean:23:0: 'SYK.band_probability_le' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:25:0: @SYK.central_band_of_spectrum_rate : ∀ {m : ℕ},
+  LE.le.{0} 1 m →
+    SYK.FullSpectrumRate m →
+      SYK.EmptyBandVanishes →
+        ∀ {ε : ℝ},
+          LT.lt.{0} 0 ε →
+            Filter.Tendsto.{0, 0}
+              (fun (j : ℕ) =>
+                (ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+                  (Set.ofPred.{0}
+                    fun (J : ResearchAtlas.Foundation.SYK.Quartet (ResearchAtlas.Foundation.SYK.spinCount j) → ℝ) =>
+                    GT.gt.{0}
+                      (ResearchAtlas.Atlas0063SykStrongSubsystemEth.worstDefect m
+                        (ResearchAtlas.Foundation.SYK.spinCount j) J)
+                      (HAdd.hAdd.{0, 0, 0} (SYK.defectCut m) ε)))
+              Filter.atTop.{0} (nhds.{0} 0)
+info: SYK/ConsequenceAudit.lean:26:0: 'SYK.central_band_of_spectrum_rate' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:28:0: @SYK.fullPurityBad_le_frame : ∀ {m : ℕ} (j : ℕ),
+  LT.lt.{0} m (ResearchAtlas.Foundation.SYK.spinCount j) →
+    ∀ {r b : ℝ},
+      LE.le.{0} 0 b →
+        (∀ (ρ : SYK.Density (ResearchAtlas.Foundation.SYK.spinCount j)),
+            LE.le.{0}
+              (MeasureTheory.Measure.real.{0} (SYK.frameLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+                (Set.ofPred.{0} fun (R : SYK.Frame (ResearchAtlas.Foundation.SYK.spinCount j)) =>
+                  LT.lt.{0} r (SYK.samplePurity m (ResearchAtlas.Foundation.SYK.spinCount j) ρ R)))
+              b) →
+          LE.le.{0}
+            (MeasureTheory.Measure.real.{0}
+              (ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+              (SYK.fullPurityBad m (ResearchAtlas.Foundation.SYK.spinCount j) r))
+            (HMul.hMul.{0, 0, 0}
+              (HPow.hPow.{0, 0, 0} 2 (HSub.hSub.{0, 0, 0} (ResearchAtlas.Foundation.SYK.spinCount j) 1)) b)
+info: SYK/ConsequenceAudit.lean:29:0: 'SYK.fullPurityBad_le_frame' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:31:0: SYK.fullPurityBad_le_worstAngular : ∀ (m j : ℕ),
+  LT.lt.{0} m (ResearchAtlas.Foundation.SYK.spinCount j) →
+    ∀ (r : ℝ),
+      LE.le.{0}
+        (MeasureTheory.Measure.real.{0}
+          (ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+          (SYK.fullPurityBad m (ResearchAtlas.Foundation.SYK.spinCount j) r))
+        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} 2 (HSub.hSub.{0, 0, 0} (ResearchAtlas.Foundation.SYK.spinCount j) 1))
+          (SYK.worstAngular m (ResearchAtlas.Foundation.SYK.spinCount j) r))
+info: SYK/ConsequenceAudit.lean:32:0: 'SYK.fullPurityBad_le_worstAngular' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:34:0: @SYK.haar_upper_of_split_and_tilt : ∀ {m : ℕ},
+  LE.le.{0} 1 m →
+    ∀ (Good : (n : ℕ) → SYK.Density n → Prop) (E : (n : ℕ) → SYK.Density n → ℝ) {C : ℝ},
+      (∀ᶠ (n : ℕ) in Filter.atTop.{0},
+          SYK.PuritySplit.{0, 0} (SYK.samplePurity m n) (Good n) (E n) (HPow.hPow.{0, 0, 0} 2 m) (1 / 2)
+            (SYK.varianceGain (SYK.majoranaScale n))
+            (HMul.hMul.{0, 0, 0} C (HPow.hPow.{0, 0, 0} (SYK.majoranaScale n) (Neg.neg.{0} (1 / 2))))) →
+        SYK.UniformTiltedPurityCutoff.{0, 0, 0} SYK.frameLaw
+            (fun (n : ℕ) (ρ : Subtype.{1} fun (ρ : SYK.Density n) => Good n ρ) => SYK.samplePurity m n ↑ρ)
+            SYK.majoranaScale m Filter.atTop.{0} →
+          SYK.HaarUpper m
+info: SYK/ConsequenceAudit.lean:35:0: 'SYK.haar_upper_of_split_and_tilt' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:37:0: @SYK.haar_extremum_of_bounds : ∀ {m : ℕ}, LE.le.{0} 1 m → SYK.HaarUpper m → SYK.HaarLower m → SYK.HaarExtremum m
+info: SYK/ConsequenceAudit.lean:38:0: 'SYK.haar_extremum_of_bounds' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:40:0: @SYK.syk_spectrum_of_haar : ∀ {m : ℕ}, SYK.HaarUpper m → SYK.FullSpectrumRate m
+info: SYK/ConsequenceAudit.lean:41:0: 'SYK.syk_spectrum_of_haar' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:43:0: SYK.syk_band_of_haar : ∀ (m : ℕ),
+  LE.le.{0} 1 m →
+    SYK.HaarUpper m →
+      SYK.EmptyBandVanishes →
+        ∀ (ε : ℝ),
+          LT.lt.{0} 0 ε →
+            Filter.Tendsto.{0, 0}
+              (fun (j : ℕ) =>
+                (ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+                  (Set.ofPred.{0}
+                    fun (J : ResearchAtlas.Foundation.SYK.Quartet (ResearchAtlas.Foundation.SYK.spinCount j) → ℝ) =>
+                    GT.gt.{0}
+                      (ResearchAtlas.Atlas0063SykStrongSubsystemEth.worstDefect m
+                        (ResearchAtlas.Foundation.SYK.spinCount j) J)
+                      (HAdd.hAdd.{0, 0, 0}
+                        (√(HSub.hSub.{0, 0, 0}
+                            (HPow.hPow.{0, 0, 0}
+                              (HSub.hSub.{0, 0, 0} 2 (HPow.hPow.{0, 0, 0} 2 (Neg.neg.{0} (Inv.inv.{0} ↑m)))) m)
+                            1))
+                        ε)))
+              Filter.atTop.{0} (nhds.{0} 0)
+info: SYK/ConsequenceAudit.lean:44:0: 'SYK.syk_band_of_haar' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:46:0: @SYK.limsup_log_of_expUpper : ∀ {p : ℕ → ENNReal} {v : ℕ → ℝ} {a : ℝ},
+  (∀ (j : ℕ), Ne.{1} (p j) Top.top.{0}) →
+    (∀ (j : ℕ), LT.lt.{0} 0 (v j)) →
+      SYK.ExpUpper v (fun (j : ℕ) => (p j).toReal) a →
+        LE.le.{0}
+          (Filter.limsup.{0, 0} (fun (j : ℕ) => HMul.hMul.{0, 0, 0} (↑(Inv.inv.{0} (v j))) (p j).log) Filter.atTop.{0})
+          ↑a
+info: SYK/ConsequenceAudit.lean:47:0: 'SYK.limsup_log_of_expUpper' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ConsequenceAudit.lean:49:0: @SYK.FullSpectrumRate.limsup : ∀ {m : ℕ},
+  LE.le.{0} 1 m →
+    SYK.FullSpectrumRate m →
+      ∀ {r : ℝ},
+        LT.lt.{0} 1 r →
+          LT.lt.{0} r (HPow.hPow.{0, 0, 0} 2 m) →
+            LE.le.{0}
+              (Filter.limsup.{0, 0}
+                (fun (j : ℕ) =>
+                  HMul.hMul.{0, 0, 0} (↑(Inv.inv.{0} (SYK.speed j)))
+                    ((ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+                        (SYK.fullPurityBad m (ResearchAtlas.Foundation.SYK.spinCount j) r)).log)
+                Filter.atTop.{0})
+              ↑(HAdd.hAdd.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} (Real.log 2) 2)
+                  (HMul.hMul.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} (↑m) 2)
+                    (Real.log (HSub.hSub.{0, 0, 0} 2 (HPow.hPow.{0, 0, 0} r (HDiv.hDiv.{0, 0, 0} 1 ↑m))))))
+info: SYK/ConsequenceAudit.lean:50:0: 'SYK.FullSpectrumRate.limsup' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

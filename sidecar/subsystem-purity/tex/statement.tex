@@ -1,0 +1,88 @@
+\section{\Bi{随机标架的极值律}{An extremal law for random frames}}\label{sec:statement}
+
+\Bi{给定一个多体态，如果只随机选择子系统，它偏离最大混合态的概率能有多大？一个自然的候选极端情形是自由费米真空。它在坐标模式上完全无纠缠，任意旋转后的局部相关函数都由一个斜矩阵决定。一般态没有这种约束。本文证明，在固定模式数和固定偏差的尺度上，即使允许所有混态，也不能提高真空的纯度上尾指数。}
+{How likely is a fixed many-body state to look far from maximally mixed when only the subsystem is random? A natural candidate for an extremal input is the fermionic vacuum. It is unentangled across coordinate modes, and a single skew matrix determines its local correlations after any rotation. General states need not obey this constraint. We show that, for a fixed number of modes and a fixed deviation, even optimization over all mixed states cannot improve the upper-tail exponent of the vacuum purity.}
+
+\Bi{这个问题也出现在无序哈密顿量的本征态研究中。同一个旋转会移动全部本征态。若每个态的坏事件概率和本征态数都在 $N$ 的指数尺度上，一个常数因子上的误差就可能改变并集估计是否有效。为此，我们先在没有哈密顿量的情形求出精确指数，再把结果用于 Sachdev--Ye--Kitaev（SYK）模型。}
+{The same question arises for eigenstates of a disordered Hamiltonian. A single rotation moves all eigenstates. When the tail for one state and the number of states both vary exponentially in $N$, a constant factor in the exponent can decide whether a union bound is useful. We determine the exponent in the absence of a Hamiltonian, then apply it to the Sachdev--Ye--Kitaev (SYK) model.}
+
+\subsection{\Bi{子系统的定义}{The subsystem}}
+\Bi{令 $N=2n$。在 $(\C^2)^{\otimes n}$ 上取 Pauli 矩阵 $X,Y,Z$ 的 Jordan--Wigner 表示}
+{Let $N=2n$. On $(\C^2)^{\otimes n}$ use the Jordan--Wigner representation in terms of the Pauli matrices $X,Y,Z$,}
+\begin{equation}\label{eq:jw}
+  \gamma_{2j-1}=Z^{\otimes(j-1)}\otimes X\otimes\id^{\otimes(n-j)},
+  \qquad
+  \gamma_{2j}=Z^{\otimes(j-1)}\otimes Y\otimes\id^{\otimes(n-j)} .
+\end{equation}
+\Bi{则 $\gamma(u)=\sum_a u_a\gamma_a$ 满足 $\{\gamma(u),\gamma(v)\}=2\langle u,v\rangle\id$，其中 $u,v\in\R^N$。宇称为 $P=(-\ii)^n\gamma_1\cdots\gamma_N=Z^{\otimes n}$。对任意态 $\omega$，定义}
+{Thus $\gamma(u)=\sum_a u_a\gamma_a$ satisfies $\{\gamma(u),\gamma(v)\}=2\langle u,v\rangle\id$ for $u,v\in\R^N$. Parity is $P=(-\ii)^n\gamma_1\cdots\gamma_N=Z^{\otimes n}$. For any state $\omega$ put}
+\begin{equation*}
+  \omega_{\ev}(B)=\tfrac12\bigl(\omega(B)+\omega(PBP)\bigr).
+\end{equation*}
+\Bi{定宇称态经此操作保持不变。取 $1\le m<n$，$d=2m$，$U=(v_1,\ldots,v_d)$ 是 $\R^N$ 中的有序正交单位标架。用 $\beta_1,\ldots,\beta_d$ 表示 $m$ 个模式上的标准 Majorana 算符。令 $\rho_U=\rho_U^\omega$ 为局部密度矩阵，它在 $\beta_i\mapsto\gamma(v_i)$ 下表示 $\omega_{\ev}$ 的限制。该代数嵌入可将标架延拓为定向正交基后用平面旋转实现，详见 \sref{sec:ensemble}。标准标架对应 $\omega_{\ev}$ 在前 $m$ 个自旋上的通常约化态。这个约定不可随意省略。例如密度矩阵 $2^{-n}(\id+\gamma_1)$ 的宇称平均为 $2^{-n}\id$，而原态在第一根生成元上的期望为一。}
+{A state of definite parity is unchanged. Take $1\le m<n$, $d=2m$, and let $U=(v_1,\ldots,v_d)$ be an ordered orthonormal frame in $\R^N$. Write $\beta_1,\ldots,\beta_d$ for the standard Majoranas on $m$ modes. Define $\rho_U=\rho_U^\omega$ to be the local density matrix representing the restriction of $\omega_{\ev}$ under $\beta_i\mapsto\gamma(v_i)$. This embedding can be realized by extending the frame to an oriented basis and implementing plane rotations, as detailed in \sref{sec:ensemble}. For the coordinate frame it gives the usual reduction of $\omega_{\ev}$ to the first $m$ spins. The convention matters. For example, the density matrix $2^{-n}(\id+\gamma_1)$ has parity average $2^{-n}\id$, whereas its expectation of the first generator is one.}
+
+\Bi{记 $[d]=\{1,\dots,d\}$。对偶数 $s$，在正交单位输入上定义}
+{Write $[d]=\{1,\dots,d\}$. For even $s$ define on orthonormal inputs}
+\begin{equation}\label{eq:forms}
+ F_s^\omega(u_1,\ldots,u_s)
+    =\ii^{s/2}\omega\bigl(\gamma(u_1)\cdots\gamma(u_s)\bigr),
+ \qquad F_0^\omega=1 .
+\end{equation}
+\Bi{一般输入使用带 $1/s!$ 的全反对称化。原单项式含相位后为自伴对合，因此 $F_s$ 是实交替形式。正交化给出}
+{For arbitrary inputs use full antisymmetrization with factor $1/s!$. The phased monomial on an orthonormal frame is a self-adjoint involution, so $F_s$ is a real alternating form. Orthogonalization gives}
+\begin{equation}\label{eq:volume}
+  |F_s(u_1,\ldots,u_s)|\le\|u_1\wedge\cdots\wedge u_s\|
+  \le\prod_{i=1}^{s}\|u_i\|.
+\end{equation}
+\Bi{对偶集 $S\subseteq[d]$，记 $F_S$ 为按递增次序取相应列得到的系数，$F_\varnothing=1$。奇集系数置零。取 $\beta_S=\ii^{|S|(|S|-1)/2}\prod_{j\in S}^{\uparrow}\beta_j$，其中偶数 $|S|$ 时的相位等于 $\ii^{|S|/2}$。每个非空单项式与某个生成元反对易，故迹为零。不同单项式相乘是相位乘以非空单项式，所以这 $2^d$ 个矩阵对归一化迹 $\tau_m=2^{-m}\Tr$ 构成正交归一基。于是}
+{For even $S\subseteq[d]$, let $F_S$ be the coefficient obtained on the corresponding columns in increasing order, with $F_\varnothing=1$. Set odd coefficients to zero. Put $\beta_S=\ii^{|S|(|S|-1)/2}\prod_{j\in S}^{\uparrow}\beta_j$, whose phase for even $|S|$ equals $\ii^{|S|/2}$. Every nonempty monomial anticommutes with some generator and hence has trace zero. The product of distinct monomials is a phase times a nonempty monomial, so these $2^d$ matrices form an orthonormal basis for the normalized trace $\tau_m=2^{-m}\Tr$. Consequently}
+\begin{equation}\label{eq:expansion}
+ \begin{aligned}
+ A&=2^m\rho_U=\sum_S F_S\beta_S, &
+ D&=\tau_m(A^2)=2^m\Tr(\rho_U^2)=\sum_S F_S^2,\\
+ Z(U)&=\lambda_{\max}(A),&
+ f(U)&=F_{[d]}(U).
+ \end{aligned}
+\end{equation}
+\Bi{下文 $Z(U)$ 与单自旋 Pauli 矩阵由语境区分。我们有 $1\le D,Z(U)\le 2^m$ 和 $|f|\le1$。除非特别说明，所有子集求和只取偶集。}
+{The argument distinguishes $Z(U)$ from the one-spin Pauli matrix. We have $1\le D,Z(U)\le 2^m$ and $|f|\le1$. Unless indicated otherwise, sums over subsets run over even sets.}
+
+\subsection{\Bi{同一标架上的三个偏差}{Three deviations on the same frame}}
+\Bi{使 $U$ 服从 Stiefel 流形上的 Haar 概率测度。它也可由 $SO(N)$ 的前 $d<N$ 列生成。所有对数均为自然对数，对零概率约定 $\log 0=-\infty$。}
+{Give $U$ the Haar probability law on the Stiefel manifold, equivalently the law of the first $d<N$ columns of a Haar element of $SO(N)$. All logarithms are natural, with $\log 0=-\infty$ for zero probabilities.}
+
+\begin{theorem}[\Bi{共同的上尾指数}{Common upper-tail exponent}]\label{thm:frame}
+\Bi{固定 $m\ge1$ 和 $0<b<1$。考虑下列三个事件}
+{Fix $m\ge1$ and $0<b<1$. Consider the three events}
+\begin{equation}\label{eq:events}
+  \mathcal D_b=\{D>(1+b^2)^m\},\qquad
+  \mathcal Z_b=\{Z(U)>(1+b)^m\},\qquad
+  \mathcal F_b=\{|f|>b^m\}.
+\end{equation}
+\Bi{令 $\mathcal A_b$ 为三者中任一事件、三者的交或三者的并。沿偶数 $N\to\infty$，对正宇称真空 $\Omega=|0\rangle^{\otimes n}$ 有}
+{Let $\mathcal A_b$ be any one of the events, their intersection, or their union. Along even $N\to\infty$, for the positive-parity vacuum $\Omega=|0\rangle^{\otimes n}$ we have}
+\begin{equation}\label{eq:shared}
+ \lim_{N\to\infty}\frac1N\log\sup_{\omega}\Prob_U(\mathcal A_b^\omega)
+ =\lim_{N\to\infty}\frac1N\log\Prob_U(\mathcal A_b^\Omega)
+ =-I_m(b),\qquad I_m(b)=-\frac m2\log(1-b^2).
+\end{equation}
+\Bi{每个维数的上确界包括所有混态。态可以依赖于 $N$，须在抽取 $U$ 前固定。}
+{The supremum at each dimension includes all mixed states. The state may depend on $N$ and must be fixed before drawing $U$.}
+\end{theorem}
+
+\Bi{特别地，对 $1<r<2^m$ 及 $0<a<1$，三条边际公式为}
+{In particular, for $1<r<2^m$ and $0<a<1$ the marginal formulas read}
+\begin{equation}\label{eq:marginal}
+ \begin{aligned}
+ \lim_{N\to\infty}\frac1N\log\sup_\omega\Prob_U(D>r)
+   &=\frac m2\log(2-r^{1/m}),\\
+ \lim_{N\to\infty}\frac1N\log\sup_\omega\Prob_U(Z(U)>r)
+   &=\frac m2\log\bigl(1-(r^{1/m}-1)^2\bigr),\\
+ \lim_{N\to\infty}\frac1N\log\sup_\omega\Prob_U(|f|>a)
+   &=\frac m2\log(1-a^{2/m}).
+ \end{aligned}
+\end{equation}
+\Bi{最后一式令 $m=p$ 即适用于任意固定的 $2p$ 阶单项式。$m=1$ 时，$D=1+f^2$ 且 $Z(U)=1+|f|$，三个事件相同。一般 $m$ 下，三个统计量各自衡量局部谱的平方和、最高权重及局部宇称的绝对期望。定理不要求它们在有限维逐态等价。}
+{Taking $m=p$ in the last line covers an arbitrary fixed degree $2p$. For $m=1$ we have $D=1+f^2$ and $Z(U)=1+|f|$, so the three events coincide. For general $m$ these statistics probe the sum of squared local eigenvalues, the largest weight, and the absolute expectation of local parity. The theorem requires no pointwise equivalence at finite dimension.}
+\input{context}

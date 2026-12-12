@@ -1,0 +1,99 @@
+\section{\Bi{两组互补方向}{Two complementary groups of directions}}\label{sec:replacement}
+
+\Bi{单列估计的难点在于同时使用多列。向量 $g_i$ 在给定其余列和 $z_i$ 后仍有随机性，而 $b_j$ 一般依赖于这部分随机性。我们将这种依赖分成由 $L,X$ 控制的两项和 \lref{lem:residual} 中的余项。}
+{The difficulty with the one-column estimate is using it for several columns at once. The vector $g_i$ retains randomness after we specify the other columns and $z_i$, and $b_j$ generally depends on that randomness. We separate this dependence into two terms controlled by $L,X$ and the remainder in \lref{lem:residual}.}
+
+\begin{lemma}[\Bi{两份局部态}{Two local states}]\label{lem:two-states}
+\Bi{假设 \eqref{eq:variance}，并固定 \eqref{eq:tilt} 中一种权。在标架内作适当的正交变换后，可将 $[d]$ 分为大小均为 $m$ 的 $I,I'$，并找到两份宇称不变的局部态，其偶次系数分别为 $a_S,a'_S$。令 $s_i=\|b_i\|$。在变换后的坐标中，对所有偶集同时有}
+{Assume \eqref{eq:variance} and fix a weight in \eqref{eq:tilt}. After a suitable orthogonal change of frame coordinates, one can partition $[d]$ into $I,I'$ of size $m$ each and find two parity-invariant local states with even coefficients $a_S,a'_S$. Put $s_i=\|b_i\|$. In the new coordinates we have, simultaneously for all even sets,}
+\begin{equation}\label{eq:two-states}
+ \begin{aligned}
+   F_S&=a_S\prod_{i\in S\cap I}s_i+\otilt
+       =a'_S\prod_{i\in S\cap I'}s_i+\otilt,\\
+   \max_i s_i&\le \sigma(c)+\otilt .
+ \end{aligned}
+\end{equation}
+\Bi{这里的概率断言指在概率趋于一的可测事件上，可逐点作出选择并使所有误差小于任意预定正数。}
+{The probabilistic assertion means that for every prescribed positive tolerance, pointwise choices attaining that tolerance exist on measurable events of probability tending to one.}
+\end{lemma}
+
+\begin{proof}
+\Bi{先保持原坐标不动。以下使用三步论证。}
+{First keep the original coordinates. The proof has three steps.}
+
+\smallskip
+\noindent\Lead{\Bi{固定一列的条件数据。}{Conditioning on one column's data.}}
+\Bi{设 $\xi_i=v_i-z_i$。在给定 $U_{\widehat i},z_i$ 后，倾斜权已固定。由旋转对称性，$\xi_i$ 在 $V_i\cap E_i^\perp$ 中半径为 $\sqrt{1-\|z_i\|^2}$ 的球面上均匀分布。这个空间在充分大的 $N$ 下有正维数。因此条件均值为零，二阶矩矩阵至多为 $\id/(n_0-h_i)$。}
+{Write $\xi_i=v_i-z_i$. Given $U_{\widehat i},z_i$, the tilting weight is fixed. By rotational invariance, $\xi_i$ is uniform on the sphere of radius $\sqrt{1-\|z_i\|^2}$ in $V_i\cap E_i^\perp$. This space has positive dimension for large $N$. Thus the conditional mean is zero and the second moment matrix is bounded by $\id/(n_0-h_i)$.}
+
+\Bi{若 $w$ 由这些条件数据决定且 $\|w\|\le C$，因 $g_i=\xi_i+(z_i-b_i)$，由 \eqref{eq:prediction} 得 $\E_{\nu_c}|\langle g_i,w\rangle|^2=O(N^{-1})$。对 $R=R^S_{ji}$，先仅给定其余列，再对 $z_i$ 积分，同理得到}
+{For any vector $w$ determined by these data with $\|w\|\le C$, the decomposition $g_i=\xi_i+(z_i-b_i)$ and \eqref{eq:prediction} give $\E_{\nu_c}|\langle g_i,w\rangle|^2=O(N^{-1})$. For $R=R^S_{ji}$, conditioning on the other columns and integrating over $z_i$ likewise gives}
+\begin{equation}\label{eq:rms}
+ \E_{\nu_c}\bigl[\|Rg_i\|^2\mid U_{\widehat i}\bigr]
+ \le\frac{\|R\|_{\mathrm F}^2}{n_0-h_i}
+       +\frac{C\|R\|_{\op}^2}{N}
+ =O(\delta_N+N^{-1})
+\end{equation}
+\Bi{其中用到 \eqref{eq:residual}，且 $R$ 不依赖第 $i$ 列。}
+{by \eqref{eq:residual}, since $R$ is independent of the choice of column $i$ once the others are fixed.}
+
+\Bi{对 $j\ne i$，在 $H_j$ 的定义中保持 $W_S$ 的值不动，仅将 $B_{S,j}$ 中出现的 $v_i$ 换成 $b_i$，得到 $H_{j|i}$。定义}
+{For $j\ne i$, hold the values of $W_S$ fixed in $H_j$ and replace $v_i$ by $b_i$ only where it occurs in $B_{S,j}$. Call the result $H_{j|i}$. Define}
+\begin{equation*}
+ b_{j|i}=\alpha_j\left(H_{j|i}
+           -\sum_{\ell\ne i,j}v_\ell X_{\ell j}-b_i X_{ij}\right).
+\end{equation*}
+\Bi{式 \eqref{eq:contraction} 保证 $X$ 和 $\alpha_j$ 也由条件数据决定。因此 $b_{j|i}$ 是上述可用的有界测试向量。由 \eqref{eq:gradient} 和 \eqref{eq:residual}，}
+{By \eqref{eq:contraction}, $X$ and $\alpha_j$ too are fixed by the conditional data. Thus $b_{j|i}$ is an admissible bounded test vector. By \eqref{eq:gradient} and \eqref{eq:residual},}
+\begin{equation}\label{eq:coupling}
+ b_j-b_{j|i}=\alpha_j\left(
+    L_{ji}\Gamma g_i-X_{ij}g_i+
+    \sum_{S\supseteq\{i,j\}}W_S R^S_{ji}g_i\right).
+\end{equation}
+\Bi{第二项来自投影 $\Pi_j$。它与第一项需要同时消去。再令 $Y_{i,S,J}$ 表示在 $F_S$ 中将 $v_i$ 换为 $g_i$，并对 $j\in J$ 将 $v_j$ 换为 $b_{j|i}$ 所得的值，其中 $i\in S$ 且 $J\subseteq S\setminus\{i\}$。由 \eqref{eq:volume}，这是 $g_i$ 与另一个允许的有界测试向量的内积。因而}
+{The second term comes from the projection $\Pi_j$. We need to eliminate it together with the first term. For $i\in S$ and $J\subseteq S\setminus\{i\}$ let $Y_{i,S,J}$ denote the value of $F_S$ with $v_i$ replaced by $g_i$ and $v_j$ replaced by $b_{j|i}$ for every $j\in J$. By \eqref{eq:volume} this is the inner product of $g_i$ with another admissible bounded test vector. Thus}
+\begin{equation}\label{eq:tests}
+ |\langle g_i,b_{j|i}\rangle|=\otilt,\qquad |Y_{i,S,J}|=\otilt .
+\end{equation}
+
+\smallskip
+\noindent\Lead{\Bi{依样本选择坐标。}{Choosing coordinates from the sample.}}
+\Bi{下列四类误差都要在 $UO$ 上同时控制}
+{We require simultaneous control at $UO$ of the four types of errors}
+\begin{equation}\label{eq:net}
+ (\|b_i\|-\sigma(c))_+,\qquad \|R^S_{ji}g_i\|,\qquad
+ |\langle g_i,b_{j|i}\rangle|,\qquad |Y_{i,S,J}|.
+\end{equation}
+\Bi{对每个固定的 $O\in O(d)$，由 \lref{lem:equivariance}，$UO$ 仍服从 $\nu_c$，故它们均依概率趋零。它们关于 $O$ 的 Lipschitz 常数一致有界。事实上，对 \eqref{eq:volume} 中的输入逐个作差，再对一个或两个单位测试向量取上确界，即控制了 $B_{S,j}$ 的向量范数变化及 $C^S_{ji}$ 的算符范数变化。由 \eqref{eq:residual} 的定义，$R^S_{ji}$ 在算符范数下亦然。其余表达式只涉及有限次有界运算、光滑的系数函数和有固定正下界的分母，特别是 $\eta+f^2\ge\eta$ 且 $1+cX_{ii}\ge1$。变秩投影 $P_i$ 没有出现在 \eqref{eq:net} 中。}
+{For each fixed $O\in O(d)$, the law of $UO$ is again $\nu_c$ by \lref{lem:equivariance}, so all these errors vanish in probability. Their Lipschitz constants as functions of $O$ are uniformly bounded. Indeed, telescope the arguments in \eqref{eq:volume} and take suprema over one or two unit test vectors to bound changes of $B_{S,j}$ in vector norm and $C^S_{ji}$ in operator norm. The definition in \eqref{eq:residual} gives the same control of $R^S_{ji}$ in operator norm. The remaining expressions use a fixed number of bounded operations, smooth coefficient functions and denominators bounded away from zero, in particular $\eta+f^2\ge\eta$ and $1+cX_{ii}\ge1$. The variable-rank projection $P_i$ does not occur in \eqref{eq:net}.}
+
+\Bi{给定容限，在紧群 $O(d)$ 上取与 $N$ 无关的有限网。对网点和所有指标取并集界，再用 Lipschitz 性可知，\eqref{eq:net} 中各误差对 $O$ 的上确界仍依概率趋零。此上确界可测，因为可在可数稠密集上求取。}
+{For each tolerance take a finite net of the compact group $O(d)$ independent of $N$. A union bound over the net and the indices followed by the Lipschitz estimate shows that the supremum over $O$ of each error in \eqref{eq:net} still vanishes in probability. These suprema are measurable since they can be taken over a countable dense subset.}
+
+\Bi{现在把 $L$ 化成实二阶斜块，核中的方向两两配对。从每块各取一个坐标构成 $I$，其余构成 $I'$。$L$ 在两组上的主块都为零。在每组内再用正交变换对角化 $X$ 的对应主块。由 \eqref{eq:equivariance}，此时}
+{Now reduce $L$ to real skew blocks of size two, pairing any null directions. Take one coordinate from each block for $I$ and the rest for $I'$. Both principal blocks of $L$ vanish. Within each group separately diagonalize the corresponding principal block of $X$ by an orthogonal transformation. By \eqref{eq:equivariance} this gives}
+\begin{equation}\label{eq:partition}
+ L_{ji}=X_{ij}=0\qquad
+ \Bi{\text{若 }i\ne j\text{ 且同组}}{\text{for distinct }i,j\text{ in the same group}} .
+\end{equation}
+\Bi{在该标架中，同组的不同指标满足 $b_j-b_{j|i}=\otilt$，见 \eqref{eq:coupling}。又因 $\langle v_i,b_j\rangle=0$，由 \eqref{eq:tests} 得}
+{In this frame $b_j-b_{j|i}=\otilt$ for distinct indices in the same group by \eqref{eq:coupling}. Also $\langle v_i,b_j\rangle=0$, so \eqref{eq:tests} yields}
+\begin{equation}\label{eq:orthogonal}
+ \langle b_i,b_j\rangle=-\langle g_i,b_j\rangle
+      =-\langle g_i,b_{j|i}\rangle+\otilt=\otilt .
+\end{equation}
+
+\smallskip
+\noindent\Lead{\Bi{分别替换两组。}{Replacing each group separately.}}
+\Bi{先逐一把 $S\cap I$ 中的 $v_i$ 换成 $b_i$。每一步的差在第 $i$ 个位置含 $g_i$，在先前已替换的位置 $j\in J$ 含 $b_j$。把这些 $b_j$ 全部换成 $b_{j|i}$ 只付出 $\otilt$ 的误差，因为同组且 \eqref{eq:volume} 适用。余下的差正是 $Y_{i,S,J}$。由一致估计，替换完毕后每个 $F_S$ 只改变了 $\otilt$。}
+{First replace the $v_i$ in $S\cap I$ one at a time by $b_i$. Each difference has $g_i$ in slot $i$ and $b_j$ in previously replaced slots $j\in J$. Changing all these $b_j$ to $b_{j|i}$ costs only $\otilt$ by the same-group estimate and \eqref{eq:volume}. The remaining difference is exactly $Y_{i,S,J}$. The uniform estimates show that the completed replacement changes every $F_S$ by only $\otilt$.}
+
+\Bi{以 $b_i$（$i\in I$）为列组成矩阵 $B$。这些列均垂直于 $I'$ 中的原列，且由 \eqref{eq:orthogonal}，$B^{\mathsf T}B=\operatorname{diag}(s_i^2)_{i\in I}+\otilt$，误差以算符范数计。取极分解}
+{Form the matrix $B$ with columns $b_i$ for $i\in I$. All columns are orthogonal to the original columns in $I'$. By \eqref{eq:orthogonal}, $B^{\mathsf T}B=\operatorname{diag}(s_i^2)_{i\in I}+\otilt$ in operator norm. Write the polar decomposition}
+\begin{equation*}
+ B=Q_I(B^{\mathsf T}B)^{1/2},\qquad Q_I^{\mathsf T}Q_I=\id_m,\qquad
+ \operatorname{ran}Q_I\subseteq\operatorname{span}(v_j:j\in I')^\perp .
+\end{equation*}
+\Bi{该正交补维数为 $N-m\ge m$，故可在其中补齐部分等距映射，包括 $B$ 降秩的情形。固定维数上平方根在有界半正定矩阵集上一致连续，故 $b_i=s_i w_i+\otilt$，其中 $w_i$ 为 $Q_I$ 的列。这一步无须除以 $s_i$。取 $I$ 上的 $w_i$ 和 $I'$ 上的原列构成完整标架，得到系数 $a_S$。从同一组变换后的原列重新出发，只替换 $I'$，即得 $a'_S$。多线性给出 \eqref{eq:two-states}。整个论证没有把两次新取的列拼成一个标架，也未假定各 $g_i$ 独立。}
+{The indicated complement has dimension $N-m\ge m$, so the partial isometry can be completed within it even when $B$ loses rank. Uniform continuity of the square root on bounded positive semidefinite matrices of fixed size gives $b_i=s_i w_i+\otilt$ for the columns $w_i$ of $Q_I$. This step involves no division by $s_i$. The $w_i$ in $I$ and the original columns in $I'$ form a full frame giving coefficients $a_S$. Starting again from the same rotated original columns, replace only $I'$ to obtain $a'_S$. Multilinearity gives \eqref{eq:two-states}. We never combine the two newly chosen groups into one frame or assume independence of the $g_i$.}
+\end{proof}

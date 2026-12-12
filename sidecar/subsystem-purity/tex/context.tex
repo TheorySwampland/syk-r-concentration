@@ -1,0 +1,47 @@
+\subsection{\Bi{四次系综中的问题}{The question for the quartic ensemble}}
+\Bi{本文采用《理论物理研究图谱》第 63 题的约定 \cite{Atlas}。令 $N=8k+2$，$k\ge1$，正宇称空间维数为 $D_+=2^{n-1}$。每个递增四元组 $I$ 对应一个独立标准实高斯变量 $J_I$。定义}
+{We use the formulation of problem 63 in the \emph{Theoretical Physics Research Atlas} \cite{Atlas}. Take $N=8k+2$, $k\ge1$, so the positive-parity space has dimension $D_+=2^{n-1}$. Assign an independent standard real Gaussian $J_I$ to each increasing quadruple $I$. Define}
+\begin{equation}\label{eq:syk}
+ M=\binom{N}{4},\qquad A_I=-\prod_{a\in I}^{\uparrow}\gamma_a,\qquad
+ H(J)=\frac{1}{\sqrt M}\sum_{|I|=4}J_I A_I .
+\end{equation}
+\Bi{对单位向量 $\psi$ 置 $\rho_{\psi,[m]}=\Tr_{m+1,\ldots,n}|\psi\rangle\langle\psi|$，并记}
+{For a unit vector $\psi$ put $\rho_{\psi,[m]}=\Tr_{m+1,\ldots,n}|\psi\rangle\langle\psi|$ and set}
+\begin{equation}\label{eq:defect}
+ \begin{aligned}
+ \delta_m(\psi)&=\|\rho_{\psi,[m]}-2^{-m}\id\|_1,
+   \|B\|_1=\Tr\sqrt{B^*B},\\
+ \mathcal E_N&=\{\psi:\|\psi\|=1,\ P\psi=\psi,\ \exists E\in[-1,1]\quad H(J)\psi=E\psi\},\\[-2pt]
+ \Delta_{N,m}&=\begin{cases}
+ \sup_{\psi\in\mathcal E_N}\delta_m(\psi),&\mathcal E_N\ne\varnothing,\\
+ 2,&\mathcal E_N=\varnothing .
+ \end{cases}
+ \end{aligned}
+\end{equation}
+\Bi{迹范数不含因子 $1/2$。上确界包括简并本征空间中的任意单位叠加。原问题是对每个固定 $m\ge1$ 及每个 $\varepsilon>0$，是否有 $\Prob_J\{\Delta_{N,m}>\varepsilon\}\to0$。}
+{There is no factor $1/2$ in this norm. The supremum includes all unit superpositions within a degenerate eigenspace. The question is whether $\Prob_J\{\Delta_{N,m}>\varepsilon\}\to0$ for every fixed $m\ge1$ and every $\varepsilon>0$.}
+
+\Bi{由 \tref{thm:frame}，若 $I_m(b)>(\log 2)/2$，则一个态的尾概率足以抵消整个正宇称谱的大小。令 $b$ 降到使两者相等的值，\tref{thm:band} 给出}
+{By \tref{thm:frame}, if $I_m(b)>(\log 2)/2$, the tail for one state decays faster than the reciprocal size of the positive-parity spectrum. Lowering $b$ to the point of equality yields the following consequence of \tref{thm:band},}
+\begin{equation}\label{eq:preview}
+ \Delta_{N,m}\le P_m+\oP,\qquad
+ P_m=\sqrt{(2-2^{-1/m})^m-1}\in(0,1).
+\end{equation}
+\Bi{记号 $X_N\le c_N+\oP$ 表示对每个 $\varepsilon>0$ 都有 $\Prob(X_N>c_N+\varepsilon)\to0$。对 $m\ge2$，\tref{thm:fidelity} 用逐列保真度得到更小的常数。其统一形式在 $4^m=o(N)$ 下仍成立。两者都只给出正常数上界。对旋转不变、期望大小次指数的谱序选集，最大偏差依概率趋零。固定 $m$ 时见 \tref{thm:selection}，增长的 $m$ 见 \tref{thm:fidelity}。}
+{The notation $X_N\le c_N+\oP$ means $\Prob(X_N>c_N+\varepsilon)\to0$ for every $\varepsilon>0$. For $m\ge2$, \tref{thm:fidelity} gives a smaller constant by tracking fidelity one column at a time. Its uniform version still holds when $4^m=o(N)$. Both bounds have positive thresholds. For invariant selections of spectral indices of subexponential expected size the maximum deviation vanishes in probability. See \tref{thm:selection} for fixed $m$ and \tref{thm:fidelity} for growing $m$.}
+
+\subsection{\Bi{已有结果与证明思路}{Prior work and strategy}}
+\Bi{对费米高斯态，Bravyi \cite{Bravyi} 给出了 Pfaffian 公式和乘积标准形。Bianchi、Hackl 与 Kieburg \cite[式~(13)]{BHK} 给出纯高斯态局部协方差奇异值的联合密度。Hackl、Kieburg 与 Maldonado \cite{HKM} 研究了给定谱的混合高斯态。Turkeshi、Sierant 与 Tarabunga \cite[式~(4.9)]{TST} 将 Haar 随机纯高斯态上固定偶阶 Majorana 单项式的期望值平方写成独立 Beta 变量之积。比较这些分布时需区分模式数 $n=N/2$ 与 Majorana 数 $N$。这些分布已经蕴含相应的真空下界。Bernard 与 Piroli \cite{BP} 研究了守粒子数轨道上宏观子系统的 Rényi 熵大偏差，其子系统大小随总系统线性增长。}
+{For fermionic Gaussian states, Bravyi \cite{Bravyi} gives the Pfaffian formula and the product normal form. Bianchi, Hackl and Kieburg \cite[Eq.~(13)]{BHK} give the joint density of local covariance singular values for pure Gaussian states. Hackl, Kieburg and Maldonado \cite{HKM} study mixed Gaussian states with prescribed spectrum. Turkeshi, Sierant and Tarabunga \cite[Eq.~(4.9)]{TST} express the squared expectation of a fixed even Majorana monomial in a Haar-random pure Gaussian state as a product of independent beta variables. In comparing these distributions the mode count is $n=N/2$, while $N$ here counts Majoranas. The corresponding vacuum lower bounds already follow from these laws. Bernard and Piroli \cite{BP} study large deviations of Rényi entropy on a number-conserving orbit with subsystem size proportional to the total size.}
+
+\Bi{一般态的二阶矩已有精确的轨道平均公式 \cite{Diaz}。事实上，将标架补全并对坐标子集取平均，外幂范数的不变性给出}
+{Exact orbit averages for second moments of general states are available \cite{Diaz}. Indeed, completing the frame and averaging over coordinate subsets gives, by invariance of the exterior-power norm,}
+\begin{equation*}
+ \E_U f(U)^2
+ =\binom{N}{2m}^{-1}\sum_{|S|=2m}F_{2m}^\omega((e_i)_{i\in S})^2.
+\end{equation*}
+\Bi{右侧的上确界就是 Majorana 单项式的对易指数。Hastings 与 O'Donnell \cite{HO} 研究了四次情形，Anschuetz 等 \cite[arXiv 版定理 B.1]{ACKK} 对固定 $m$ 给出 $\binom{n}{m}/\binom{N}{2m}$ 乘以 $1+O_m(N^{-1})$ 的渐近值。一个二阶矩界控制了典型尺度，却不足以决定概率为 $\exp(-cN)$ 的事件。$m=1$ 时另有一个直接的球面论证。给定 $v_1$，$f$ 是球面坐标乘以 $\|\Gamma v_1\|\le1$，其中 $\Gamma_{ab}=F_2(e_a,e_b)$。真空使此长度为一，故此时真空甚至在有限维达到精确上尾。}
+{The supremum of the right-hand side is the commutation index of the Majorana monomials. Hastings and O'Donnell \cite{HO} treat the quartic case. For fixed $m$, Anschuetz et al.\ \cite[arXiv version, Theorem B.1]{ACKK} obtain $\binom{n}{m}/\binom{N}{2m}$ up to a factor $1+O_m(N^{-1})$. A second moment controls typical scales but does not determine probabilities of order $\exp(-cN)$. There is a simple direct argument when $m=1$. Conditional on $v_1$, the law of $f$ is that of a spherical coordinate multiplied by $\|\Gamma v_1\|\le1$, where $\Gamma_{ab}=F_2(e_a,e_b)$. For the vacuum this length is one, so in this case the vacuum even maximizes the tail at finite dimension.}
+
+\Bi{一般 $m$ 下的核心是对所有态统一的上界。\sref{sec:variance} 先用一棵测量树逼近低阶系数，使每个保留态的二次观测量方差足够小。\sref{sec:tilt} 和 \sref{sec:replacement} 在倾斜测度下，找出两组互补方向，分别替换后仍得到物理态。\sref{sec:exponent} 将它们的系数合并并优化指数。\sref{sec:vacuum} 从头构造同时实现三条下界的真空标架。随后把结论转回真实系综。\sref{sec:interaction} 在同一中心带上证明由局部四次耦合决定的随机下界，说明当 $m\ge2$ 固定时不能把偏差压到任意给定的 $o(N^{-2})$ 尺度。}
+{For general $m$ the central issue is an upper bound uniform over states. In \sref{sec:variance} a tree of measurements approximates low-degree coefficients by those of states with small quadratic variances. In \sref{sec:tilt} and \sref{sec:replacement} we find two complementary groups of directions under tilted measures. Replacing them separately gives two physical states. We combine their coefficients and optimize the exponent in \sref{sec:exponent}. In \sref{sec:vacuum} we construct vacuum frames realizing all three lower bounds together. We then transfer the results to the actual ensemble. For fixed $m\ge2$, \sref{sec:interaction} gives a random lower bound on the same central band in terms of the local quartic couplings. It rules out every prescribed $o(N^{-2})$ scale for the deviation.}

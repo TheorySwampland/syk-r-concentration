@@ -1,0 +1,119 @@
+\section{\Bi{二次观测量的方差}{Variance of quadratic observables}}\label{sec:variance}
+
+\Bi{固定一个偶阶系数的其余输入后，剩下的两个输入给出一个斜对称双线性型。为了用二阶系数估计这个型，我们先控制二次观测量的方差。}{Fixing all but two arguments of an even coefficient gives a skew-symmetric bilinear form. To estimate this form in terms of the degree-two coefficients, we first control the variance of quadratic observables.}
+
+\Bi{对实斜矩阵 $B$，令}{For a real skew-symmetric matrix $B$, set}
+\begin{equation*}
+    |B|^2=\sum_{a<b}B_{ab}^2=\frac{1}{2}\|B\|_{\mathrm{F}}^2,
+    \qquad Q(B)=\frac{\ii}{\sqrt{N}}\sum_{a<b} B_{ab}\gamma_a\gamma_b.
+\end{equation*}
+\Bi{对态 $\omega$ 施加的方差条件为}{A state $\omega$ satisfies the variance condition if}
+\begin{equation}\label{eq:variance}
+    \sup_{|B|\le 1}\operatorname{Var}_{\omega}\bigl(Q(B)\bigr)\le\delta_N,
+    \qquad \delta_N=N^{-1/8}.
+\end{equation}
+
+\begin{lemma}\label{lem:tree}
+\Bi{令 $L_N=\lceil N^{3/8}\rceil$。对充分大的偶数 $N$ 和该维数上的任意态 $\omega$，存在至多 $2^{L_N}=\exp(o(N))$ 个满足 \eqref{eq:variance} 的态 $\omega_h$ 及正权重 $w_h$，使得}{Let $L_N=\lceil N^{3/8}\rceil$. For all sufficiently large even $N$ and every state $\omega$ in that dimension, there are at most $2^{L_N}=\exp(o(N))$ states $\omega_h$ satisfying \eqref{eq:variance} and positive weights $w_h$ such that}
+\begin{equation*}
+    1-N^{-1/8}\le\sum_h w_h\le 1,
+    \qquad
+    \sup_U\max_{\substack{S\subseteq[d]\\2\mid |S|}}
+    \left|F_S^\omega(U)-\sum_h w_h F_S^{\omega_h}(U)\right|
+    \le C_d N^{-1/8}.
+\end{equation*}
+\Bi{这些态和权重适用于所有标架及全部偶阶 $s\le d$。若原态 $\omega$ 在宇称共轭下不变，每个 $\omega_h$ 也保持此性质。}{The same states and weights work for every frame and every even degree $s\le d$. If $\omega$ is invariant under parity conjugation, so is each $\omega_h$.}
+\end{lemma}
+
+\begin{proof}
+\Bi{将 $B$ 正交化为二阶斜块后，各块上三角元的平方和为 $|B|^2$，每块对应的两个正交方向给出一个范数为一的二次单项式。因此 $\|B\|_{\op}\le |B|$ 且 $\|Q(B)\|_{\op}\le\sqrt{N/2}\,|B|/\sqrt{N}=|B|/\sqrt{2}$。由反对易关系，}{In the orthogonal block decomposition of $B$, the upper off-diagonal entries of the two-dimensional blocks have squared sum $|B|^2$. The two orthogonal directions in each block give a quadratic monomial of norm one. Thus $\|B\|_{\op}\le |B|$ and $\|Q(B)\|_{\op}\le\sqrt{N/2}\,|B|/\sqrt{N}=|B|/\sqrt{2}$. The anticommutation relations give}
+\begin{equation*}
+    [Q(B),\gamma(v)]=\frac{2\ii}{\sqrt{N}}\gamma(Bv),
+    \qquad [Q(B),Q(D)]=\frac{2\ii}{\sqrt{N}}Q([B,D]).
+\end{equation*}
+\Bi{以下令 $X$ 为定义任一 $F_S$ 的标架单项式，或为 $|D|\le1$ 时的 $Q(D)$。对乘积逐项取对易子，并用 $|[B,D]|\le 2|B||D|$，得到 $|B|\le1$ 时的一致界 $\|[Q(B),X]\|_{\op}\le C_d N^{-1/2}$。}{Let $X$ be any frame monomial defining an $F_S$, or any $Q(D)$ with $|D|\le1$. The product rule for commutators and the bound $|[B,D]|\le 2|B||D|$ give $\|[Q(B),X]\|_{\op}\le C_d N^{-1/2}$ uniformly for $|B|\le1$.}
+
+\Bi{若当前态 $\sigma$ 违反 \eqref{eq:variance}，选取 $|B|=1$ 使 $Q=Q(B)$ 的方差满足 $V>\delta_N$。作一次两结果测量，令}{If the current state $\sigma$ violates \eqref{eq:variance}, choose $|B|=1$ such that $Q=Q(B)$ has variance $V>\delta_N$. Perform a measurement with two outcomes by setting}
+\begin{equation*}
+    M_\pm=\left(\frac{\id\pm Q}{2}\right)^{1/2},
+    \qquad w_\pm=\sigma(M_\pm^2),
+    \qquad \sigma_\pm(X)=\frac{\sigma(M_\pm X M_\pm)}{w_\pm}.
+\end{equation*}
+\Bi{两个 $M_\pm$ 都与宇称对易，且 $M_\pm\ge\kappa\id$，其中 $\kappa=\sqrt{(1-1/\sqrt{2})/2}>0$。对 $e^{-tM_\pm}[M_\pm,X]e^{-tM_\pm}$ 求导再积分，利用 $[M_\pm^2,X]=\pm[Q,X]/2$，得}{Both $M_\pm$ commute with parity and satisfy $M_\pm\ge\kappa\id$ for $\kappa=\sqrt{(1-1/\sqrt{2})/2}>0$. Integrating the derivative of $e^{-tM_\pm}[M_\pm,X]e^{-tM_\pm}$ and using $[M_\pm^2,X]=\pm[Q,X]/2$ gives}
+\begin{equation*}
+    [M_\pm,X]=\pm\frac{1}{2}\int_0^\infty e^{-tM_\pm}[Q,X]e^{-tM_\pm}\,\mathrm{d}t,
+    \qquad
+    \|[M_\pm,X]\|_{\op}\le\frac{\|[Q,X]\|_{\op}}{4\kappa}.
+\end{equation*}
+\Bi{于是由 $\sum_\pm M_\pm^2=\id$，测量对上述期望的平均扰动满足}{Since $\sum_\pm M_\pm^2=\id$, the change in the expectation averaged over the outcomes satisfies}
+\begin{equation}\label{eq:measurement}
+    \left|\sum_\pm w_\pm\sigma_\pm(X)-\sigma(X)\right|
+    =\left|\sigma\left(\sum_\pm M_\pm[X,M_\pm]\right)\right|
+    \le C_d N^{-1/2}.
+\end{equation}
+
+\Bi{用斜矩阵空间上与 $|{\cdot}|$ 对应的内积，令 $x(\sigma)$ 满足 $\langle D,x(\sigma)\rangle=\sigma(Q(D))$。则 $|x(\sigma)|^2\le1/2$。令 $x_\pm=x(\sigma_\pm)$、$\bar{x}=\sum_\pm w_\pm x_\pm$。在 \eqref{eq:measurement} 中取 $X=Q(D)$，对所有 $|D|\le1$ 取上确界，得 $|\bar{x}-x(\sigma)|\le C N^{-1/2}$。记 $\mu=\sigma(Q)$。在测量方向上，由 $Q$ 与 $M_\pm$ 对易可得}{With the inner product induced by $|{\cdot}|$ on skew-symmetric matrices, define $x(\sigma)$ by $\langle D,x(\sigma)\rangle=\sigma(Q(D))$. Then $|x(\sigma)|^2\le1/2$. Write $x_\pm=x(\sigma_\pm)$ and $\bar{x}=\sum_\pm w_\pm x_\pm$. Taking the supremum in \eqref{eq:measurement} over $X=Q(D)$ with $|D|\le1$ gives $|\bar{x}-x(\sigma)|\le C N^{-1/2}$. In the measured direction, $Q$ commutes with $M_\pm$, so with $\mu=\sigma(Q)$ we have}
+\begin{equation*}
+    w_\pm=\frac{1\pm\mu}{2},
+    \qquad \langle B,x_\pm\rangle=\mu\pm\frac{V}{1\pm\mu},
+    \qquad \langle B,\bar{x}\rangle=\mu.
+\end{equation*}
+\Bi{仅用沿 $B$ 的分量估计离差平方，充分大 $N$ 时得到}{Keeping only the component along $B$ in the squared deviations gives, for all sufficiently large $N$,}
+\begin{align*}
+    \sum_\pm w_\pm |x_\pm|^2
+    &=|\bar{x}|^2+\sum_\pm w_\pm |x_\pm-\bar{x}|^2\\
+    &\ge |x(\sigma)|^2-C N^{-1/2}+\frac{V^2}{1-\mu^2}
+    \ge |x(\sigma)|^2+\frac{\delta_N^2}{2}.
+\end{align*}
+
+\Bi{从 $\omega$ 出发，逐层分裂违反方差条件的节点，已满足条件的节点原样保留。节点权重为沿途各条件权重之积。设 $b_j$ 为第 $j$ 层仍违反条件的总权重。它随 $j$ 非增，而每层 $|x|^2$ 的加权平均至少增加 $b_j\delta_N^2/2$。由其上界 $1/2$，}{Starting from $\omega$, split every node that violates the variance condition and carry the other nodes forward unchanged. The weight of a node is the product of the conditional weights along its path. Let $b_j$ be the total weight still violating the condition at level $j$. This quantity is nonincreasing in $j$, and the weighted mean of $|x|^2$ increases by at least $b_j\delta_N^2/2$ at each step. Since this mean is at most $1/2$,}
+\begin{equation*}
+    b_{L_N}\le \frac{1}{L_N}\sum_{j=0}^{L_N-1}b_j
+    \le\frac{1}{L_N\delta_N^2}\le N^{-1/8}.
+\end{equation*}
+\Bi{在第 $L_N$ 层丢弃这些节点。逐层按权重累加 \eqref{eq:measurement}，每个单项式的总误差至多 $C_d L_N N^{-1/2}+b_{L_N}$，空集项的误差恰为 $b_{L_N}$。分裂只由节点的态决定，因此同一棵树给出所需的一致估计。}{Discard these nodes at level $L_N$. Summing \eqref{eq:measurement} with the node weights over the levels bounds the total error for each monomial by $C_d L_N N^{-1/2}+b_{L_N}$. The error for the empty set is exactly $b_{L_N}$. Each split depends only on the state at the node, so one tree gives the claimed uniform estimate.}
+\end{proof}
+
+\Bi{现在固定满足 \eqref{eq:variance} 的态，省略上标 $\omega$。用 $U_{j\leftarrow u}$ 表示把第 $j$ 列换成 $u$，对替换后的输入使用交替延拓。设 $S$ 的基数为偶数，$j,i\in S$ 互异。定义}{Fix a state satisfying \eqref{eq:variance} and suppress the superscript $\omega$. Write $U_{j\leftarrow u}$ for replacement of column $j$ by $u$, using the alternating extension on the resulting inputs. For an even set $S$ and distinct $j,i\in S$, define}
+\begin{equation*}
+    F_S(U_{j\leftarrow u})=u^{\mathsf{T}}B_{S,j},
+    \qquad F_S(U_{j\leftarrow u,\,i\leftarrow v})=u^{\mathsf{T}} C^S_{ji} v.
+\end{equation*}
+\Bi{由交替性，$C^S_{ij}=-C^S_{ji}$。向量 $B_{S,j}=C^S_{ji}v_i$ 是关于第 $j$ 列在整个 $\R^N$ 中的梯度。若 $j\notin S$，置 $B_{S,j}=0$。令 $\varepsilon^S_{ji}$ 为把 $S$ 的递增序列中的 $j,i$ 依此次序移到最前、其余次序不变的符号。若 $j,i$ 分别处在第 $a,b$ 位且 $a<b$，此符号为 $(-1)^{b-a-1}$，交换两指标则反号。记}{By alternation, $C^S_{ij}=-C^S_{ji}$. The vector $B_{S,j}=C^S_{ji}v_i$ is the gradient in the full space $\R^N$ with respect to column $j$. Set $B_{S,j}=0$ if $j\notin S$. Let $\varepsilon^S_{ji}$ be the sign of moving $j,i$, in that order, to the front of the increasing list of $S$ while preserving the order of the other indices. If $j,i$ occupy positions $a,b$ with $a<b$, the sign is $(-1)^{b-a-1}$, and interchanging the indices reverses it. Write}
+\begin{equation*}
+    \ell^S_{ji}=\varepsilon^S_{ji}F_{S\setminus\{j,i\}}(U),
+    \qquad \Gamma_{ab}=F_2(e_a,e_b).
+\end{equation*}
+
+\begin{lemma}\label{lem:residual}
+\Bi{斜矩阵 $C^S_{ji}$ 有如下分解，其中余项只依赖于 $S\setminus\{j,i\}$ 中的列。}{The skew-symmetric matrix $C^S_{ji}$ admits the following decomposition, whose remainder depends only on the columns in $S\setminus\{j,i\}$.}
+\begin{equation}\label{eq:residual}
+    \begin{gathered}
+        C^S_{ji}=\ell^S_{ji}\Gamma+R^S_{ji},\\
+        \|R^S_{ji}\|_{\mathrm{F}}\le\sqrt{2N\delta_N}+2\sqrt{|S|-2},
+        \qquad \|R^S_{ji}\|_{\op}\le 2.
+    \end{gathered}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\Bi{令 $K=S\setminus\{j,i\}$，$\Pi$ 为到 $\operatorname{span}(v_k:k\in K)^{\perp}$ 的正交投影。交替性给出 $C^S_{ji}=\Pi C^S_{ji}\Pi$。先考虑}{Put $K=S\setminus\{j,i\}$ and let $\Pi$ be the orthogonal projection onto $\operatorname{span}(v_k:k\in K)^{\perp}$. Alternation gives $C^S_{ji}=\Pi C^S_{ji}\Pi$. First consider}
+\begin{equation*}
+    \widehat{R}=C^S_{ji}-\ell^S_{ji}\Pi\Gamma\Pi,
+    \qquad A=\ii^{|K|/2}\prod_{k\in K}^{\uparrow}\gamma(v_k).
+\end{equation*}
+\Bi{在 $\Pi$ 的像中取正交基。对任意 $D=\Pi D\Pi$ 且 $|D|\le1$ 的实斜矩阵，把两个待填方向移到最前，得到}{Choose an orthonormal basis of the range of $\Pi$. For any real skew-symmetric $D=\Pi D\Pi$ with $|D|\le1$, moving the two free arguments to the front gives}
+\begin{equation*}
+    \frac{\langle D,\widehat{R}\rangle}{\sqrt{N}}
+    =\varepsilon^S_{ji}\,\omega\bigl(A(Q(D)-\omega(Q(D))\id)\bigr).
+\end{equation*}
+\Bi{这里 $A$ 是与 $Q(D)$ 对易的自伴对合。由态的正性和 \eqref{eq:variance}，右侧绝对值至多 $\sqrt{\omega(A^2)\operatorname{Var}_{\omega}(Q(D))}\le\sqrt{\delta_N}$。因 $\widehat{R}=\Pi\widehat{R}\Pi$，对 $D$ 取上确界即得 $\|\widehat{R}\|_{\mathrm{F}}^2=2|\widehat{R}|^2\le 2N\delta_N$。}{Here $A$ is a self-adjoint involution commuting with $Q(D)$. Positivity of the state and \eqref{eq:variance} bound the absolute value on the right by $\sqrt{\omega(A^2)\operatorname{Var}_{\omega}(Q(D))}\le\sqrt{\delta_N}$. Since $\widehat{R}=\Pi\widehat{R}\Pi$, taking the supremum over $D$ gives $\|\widehat{R}\|_{\mathrm{F}}^2=2|\widehat{R}|^2\le 2N\delta_N$.}
+
+\Bi{交替形式的体积界给出 $\|C^S_{ji}\|_{\op},\|\Gamma\|_{\op},|\ell^S_{ji}|\le1$，从而 $\|R^S_{ji}\|_{\op}\le2$。又因 $\id-\Pi$ 的秩为 $|K|$，}{The volume bound for alternating forms gives $\|C^S_{ji}\|_{\op},\|\Gamma\|_{\op},|\ell^S_{ji}|\le1$, hence $\|R^S_{ji}\|_{\op}\le2$. Since $\id-\Pi$ has rank $|K|$,}
+\begin{equation*}
+    \|\Gamma-\Pi\Gamma\Pi\|_{\mathrm{F}}
+    \le\|(\id-\Pi)\Gamma\|_{\mathrm{F}}+\|\Pi\Gamma(\id-\Pi)\|_{\mathrm{F}}
+    \le 2\sqrt{|K|}.
+\end{equation*}
+\Bi{与 $\widehat{R}$ 的估计合并即得 \eqref{eq:residual}。}{Combining this with the estimate for $\widehat{R}$ proves \eqref{eq:residual}.}
+\end{proof}

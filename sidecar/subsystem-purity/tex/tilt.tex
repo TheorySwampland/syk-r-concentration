@@ -1,0 +1,151 @@
+\section{\Bi{倾斜测度下的一列}{One column under a tilted measure}}\label{sec:tilt}
+
+\Bi{Haar 标架的一列通常几乎垂直于任何预先给定的低维空间。上尾事件偏向这个投影反常地大的情形。我们按局部观测量的高次幂改变测度，利用条件球面上的分部积分，定量找出这个投影。}
+{A column of a Haar frame is typically almost orthogonal to any prescribed low-dimensional space. The upper tail favors an unusually large projection. We change measure by a high power of a local observable and identify the projection quantitatively by integration by parts on the conditional sphere.}
+
+\subsection{\Bi{三种权函数}{Choice of weight}}
+\Bi{固定 $c>0$。将 $F=(F_S)_S$ 视为偶次系数向量，$A=\sum_S F_S\beta_S$。用下列任一种 $T$ 定义概率测度}
+{Fix $c>0$. Regard $F=(F_S)_S$ as the vector of even coefficients, with $A=\sum_S F_S\beta_S$. Use any one of the following functions $T$ to define a probability measure}
+\begin{equation}\label{eq:tilt}
+ \begin{aligned}
+  \dif\nu_c(U)&=\frac{\exp(cNT(F(U)))}{\E_U\exp(cNT(F(U)))}\,\dif U,\\
+  T_D&=\log\sum_S F_S^2,\qquad
+  T_q=\frac1q\log\Tr(A^q),\qquad
+  T_\eta=\log(\eta+f^2).
+ \end{aligned}
+\end{equation}
+\Bi{这里 $\dif U$ 表示 Haar 概率，整数 $q\ge2$ 和 $0<\eta\le1$ 在取 $N$ 的极限时固定。记 $\otilt$ 为在相应 $\nu_c$ 下依概率趋于零的量。常数可以依赖 $m,c$ 和固定的正则化参数，均与 $N$ 和输入态无关。}
+{Here $\dif U$ is Haar probability. The integer $q\ge2$ and $0<\eta\le1$ are held fixed as $N$ tends to infinity. We use $\otilt$ for convergence to zero in probability under the indicated $\nu_c$. Constants may depend on $m,c$ and the fixed regularization parameter but are uniform in $N$ and the state.}
+
+\Bi{令 $W_S=\partial T/\partial F_S$，其中包括空集坐标。对每个 $i$ 记}
+{Write $W_S=\partial T/\partial F_S$, allowing the empty coordinate as well. For each $i$ set}
+\begin{equation}\label{eq:gradient}
+ \begin{aligned}
+  H_i&=\sum_{S\ni i}W_S B_{S,i},&
+  X_{\ell i}&=\langle v_\ell,H_i\rangle,&
+  \Pi_i&=\id-\sum_{\ell\ne i}v_\ell v_\ell^{\mathsf T},\\
+  G_i&=\Pi_i H_i=H_i-\sum_{\ell\ne i}v_\ell X_{\ell i},&
+  L_{ji}&=\sum_{S\supseteq\{j,i\}} W_S\ell^S_{ji}\quad(j\ne i),&
+  L_{ii}&=0 .
+ \end{aligned}
+\end{equation}
+\Bi{$H_i$ 是第 $i$ 列的环境空间梯度，$G_i$ 是到其余列正交补的投影。对有序下标 $F_{iK}$，把 $i$ 放在递增的 $K$ 前面，有重复时置零，$W$ 也使用同一交替约定。于是}
+{$H_i$ is the ambient gradient in column $i$, and $G_i$ its projection onto the complement of the other columns. In an ordered subscript such as $F_{iK}$, place $i$ before the increasing list $K$, with repeated indices giving zero. Use the same alternating convention for $W$. Then}
+\begin{equation}\label{eq:contraction}
+ X_{\ell i}=\sum_{2\nmid |K|}F_{\ell K}W_{iK},\qquad
+ L_{ji}=\sum_{2\mid |K|}W_{jiK}F_K .
+\end{equation}
+\Bi{第一式中，替换列后将它移到首位，两个符号抵消。第二式直接使用 $\ell^S_{ji}$ 的定义。}
+{In the first identity the signs cancel when the substituted column is moved to the front. The second uses the definition of $\ell^S_{ji}$.}
+
+\begin{lemma}\label{lem:equivariance}
+\Bi{$X$ 对称，$L$ 斜对称。对 $O\in O(d)$ 有}
+{$X$ is symmetric and $L$ skew-symmetric. For $O\in O(d)$,}
+\begin{equation}\label{eq:equivariance}
+ T(F(UO))=T(F(U)),\quad X(UO)=O^{\mathsf T}X(U)O,\quad
+ L(UO)=O^{\mathsf T}L(U)O.
+\end{equation}
+\end{lemma}
+\begin{proof}
+\Bi{各阶系数满足 $F^{(s)}(UO)=(\bigwedge^s O^{\mathsf T})F^{(s)}(U)$，其中 $F^{(s)}$ 收集全部 $s$ 阶系数。局部生成元沿单位方向 $w$ 的共轭在向量空间上给出 $v\mapsto2\langle w,v\rangle w-v$，再作宇称共轭即实现超平面反射。故 $O(d)$ 的变换由局部酉共轭实现。这保持 $A$ 的谱，同时顶阶系数只乘 $\det O$。三种 $T$ 作为系数函数都在相应正交作用下不变，梯度 $W$ 因而与 $F$ 同律变换。对 \eqref{eq:contraction} 中的 $K$ 指标取外幂内积即得两个矩阵的变换律。$L$ 的斜对称性直接来自交替性。对任意斜矩阵 $K$，沿 $U\exp(sK)$ 在零点微分给出 $\sum_{\ell,i}K_{\ell i}X_{\ell i}=0$，故 $X$ 对称。}
+{The vector $F^{(s)}$ of all degree-$s$ coefficients transforms by $F^{(s)}(UO)=(\bigwedge^s O^{\mathsf T})F^{(s)}(U)$. Conjugation by the local Majorana in a unit direction $w$ induces $v\mapsto2\langle w,v\rangle w-v$. Composing with parity conjugation implements a hyperplane reflection. Thus the action of $O(d)$ is implemented by local unitary conjugation. It preserves the spectrum of $A$, and the top coefficient is multiplied by $\det O$. All three functions $T$ are invariant under this orthogonal action on coefficients, so the gradient $W$ transforms as $F$ does. Contracting the $K$ indices by the exterior-power inner product in \eqref{eq:contraction} gives the two matrix laws. Alternation makes $L$ skew-symmetric. Differentiation along $U\exp(sK)$ at zero for each skew matrix $K$ gives $\sum_{\ell,i}K_{\ell i}X_{\ell i}=0$, proving symmetry of $X$.}
+\end{proof}
+
+\subsection{\Bi{条件投影和径向导数}{Conditional projection and radial derivative}}
+\Bi{给定除 $v_i$ 外的列，写 $V_i=\operatorname{ran}\Pi_i$，$n_0=\dim V_i=N-d+1$。在 $V_i$ 中令 $P_i$ 为到下列子空间的正交投影}
+{Condition on all columns except $v_i$ and write $V_i=\operatorname{ran}\Pi_i$, $n_0=\dim V_i=N-d+1$. In $V_i$ let $P_i$ be the orthogonal projection onto}
+\begin{equation}\label{eq:subspace}
+ E_i=\operatorname{span}\{\Pi_i B_{S,i}:S\ni i\},\qquad
+ h_i=\dim E_i\le 2^{d-2},\qquad z_i=P_i v_i .
+\end{equation}
+\Bi{该空间只依赖其余列，因为 $F_S$ 对第 $i$ 列是线性的。令 $M_i$ 为上式中各生成向量与自身的外积之和，则 $P_i=\lim_{\epsilon\downarrow0}M_i(M_i+\epsilon\id)^{-1}$，故即使秩变化仍为 Borel 函数。全体 $F_S$ 以及 $G_i\in E_i$ 均由其余列和 $z_i$ 决定。于是 $X_{ii}=\langle z_i,G_i\rangle$。}
+{This space depends only on the other columns by linearity of $F_S$ in column $i$. If $M_i$ is the sum of the outer products of the spanning vectors with themselves, then $P_i=\lim_{\epsilon\downarrow0}M_i(M_i+\epsilon\id)^{-1}$ is Borel even when the rank changes. All the $F_S$ and the vector $G_i\in E_i$ are determined by the other columns and $z_i$. In particular $X_{ii}=\langle z_i,G_i\rangle$.}
+
+\Bi{将第 $i$ 列换成向量 $v\in V_i$。系数展开使 $A(v)$ 成为 $P_i v$ 的仿射函数。单位球内每个点都是球面点的凸组合，所以 $A(v)\succeq0$ 且 $\Tr A(v)=2^m$。因此三种 $T$ 及其关于系数的一、二阶导数在这些数据上一致有界，特别是 $\Tr(A(v)^q)\ge 2^m$。}
+{Replace column $i$ by $v\in V_i$. The coefficient expansion makes $A(v)$ affine in $P_i v$. Every point of the unit ball is a convex combination of unit vectors, so $A(v)\succeq0$ and $\Tr A(v)=2^m$ there. Hence each $T$ and its first two coefficient derivatives are uniformly bounded on these data. In particular $\Tr(A(v)^q)\ge 2^m$.}
+
+\begin{lemma}\label{lem:radial}
+\Bi{令 $t=\|z_i\|$。三种函数的径向导数满足}
+{Put $t=\|z_i\|$. The radial derivatives obey}
+\begin{equation}\label{eq:radial}
+ 0\le X_{ii}\le
+ \begin{cases}
+  2t^2/(1+t^2), & T_D,\\
+  t/(1+t), & T_q,\\
+  2, & T_\eta .
+ \end{cases}
+\end{equation}
+\end{lemma}
+\begin{proof}
+\Bi{$t=0$ 时 $X_{ii}=0$。否则沿 $z_i/t$ 写 $A(s)=A_0+sB$，$-1\le s\le1$。在偶次展开中，$\beta_i$ 共轭仅将含 $i$ 的项变号，所以 $\beta_i A(s)\beta_i=A(-s)$ 且 $X_{ii}=t\,\dif T/\dif s|_{s=t}$。对纯度有 $D(s)=a+s^2x$，其中 $a=\tau_m(A_0^2)$，$x=\tau_m(B^2)$。因 $a-x=\tau_m(A(1)A(-1))\ge0$，得 $2t^2x/(a+t^2x)\le 2t^2/(1+t^2)$。}
+{At $t=0$ we have $X_{ii}=0$. Otherwise write $A(s)=A_0+sB$ along $z_i/t$, for $-1\le s\le1$. In the even expansion, conjugation by $\beta_i$ negates exactly the terms containing $i$. Hence $\beta_i A(s)\beta_i=A(-s)$ and $X_{ii}=t\,\dif T/\dif s|_{s=t}$. For purity, $D(s)=a+s^2x$ with $a=\tau_m(A_0^2)$ and $x=\tau_m(B^2)$. Since $a-x=\tau_m(A(1)A(-1))\ge0$, we get $2t^2x/(a+t^2x)\le 2t^2/(1+t^2)$.}
+
+\Bi{对 $T_q$ 令 $A=A(t)$。迹的循环性和 Hölder 不等式给出}
+{For $T_q$ put $A=A(t)$. Cyclicity and the trace Hölder inequality give}
+\begin{equation*}
+ X_{ii}=\frac{t\Tr(A^{q-1}B)}{\Tr(A^q)}
+     =\frac12\left(1-\frac{\Tr(A^{q-1}\beta_i A\beta_i)}{\Tr(A^q)}\right)\ge0.
+\end{equation*}
+\Bi{由 $A(-1)\succeq0$ 得 $(1+t)B\preceq A$，代入第一式即得上界。最后，顶阶系数沿该方向与 $s$ 成正比，故 $T_\eta$ 给出 $X_{ii}=2f^2/(\eta+f^2)$。}
+{Since $A(-1)\succeq0$, we have $(1+t)B\preceq A$, giving the upper bound in the first expression. Finally, the top coefficient is proportional to $s$ along this line, giving $X_{ii}=2f^2/(\eta+f^2)$ for $T_\eta$.}
+\end{proof}
+
+\subsection{\Bi{球面分部积分}{Integration by parts on the sphere}}
+
+\Bi{投影 $z_i$ 在变秩处可能不连续。下面的代替量关于整个标架光滑，因而适合随后依样本选择坐标。令}
+{The projection $z_i$ can be discontinuous where the rank changes. The following substitute is smooth in the full frame, which will allow us to choose coordinates after seeing the sample. Put}
+\begin{equation}\label{eq:predictor}
+ \alpha_i=\frac{c}{1+cX_{ii}},\qquad b_i=\alpha_i G_i,\qquad g_i=v_i-b_i .
+\end{equation}
+
+\begin{lemma}\label{lem:column}
+\Bi{对每一组固定的其余列，在 \eqref{eq:tilt} 的条件分布下有}
+{For every fixed configuration of the other columns, the conditional law in \eqref{eq:tilt} satisfies}
+\begin{equation}\label{eq:prediction}
+ \E_{\nu_c}\bigl[\|z_i-b_i\|^2\mid U_{\widehat i}\bigr]\le \frac{C}{N},
+ \qquad
+ \|b_i\|\le \sigma(c)+\otilt,
+\end{equation}
+\Bi{其中 $U_{\widehat i}$ 表示删除第 $i$ 列的标架，第二式表示正部超额依概率趋零，收敛对给定的其余列一致，且}
+{where $U_{\widehat i}$ omits column $i$, the second assertion is convergence of the positive excess to zero in probability uniformly over the given remaining columns, and}
+\begin{equation}\label{eq:sigma}
+  \sigma_D(c)=\sqrt{\left(\frac{2c-1}{2c+1}\right)_{\!+}},\qquad
+  \sigma_q(c)=\frac{c}{1+c},\qquad
+  \sigma_\eta(c)=\sqrt{\frac{2c}{1+2c}}.
+\end{equation}
+\Bi{本引理不需要方差条件。}{This lemma does not require the variance condition.}
+\end{lemma}
+
+\begin{proof}
+\Bi{在 $V_i$ 内写 $v=v_i$，$P_v=\id-vv^{\mathsf T}$，$a(v)=P_i v-b_i(v)$。给定其余列，$v$ 在单位球面上的密度正比于 $\exp(cNT)$。等式 \eqref{eq:gradient} 中的 $G_i$ 正是 $T$ 在 $V_i$ 上的梯度。对切向量场 $\exp(cNT)P_v a$ 取球面积分，散度的积分为零。沿一组单位正交切向量求导 $P_v a$ 并取迹，得 $\operatorname{tr}(P_v\,\mathrm{D}a)-(n_0-1)\langle v,a\rangle$。因此在该条件期望下}
+{In $V_i$ write $v=v_i$, $P_v=\id-vv^{\mathsf T}$ and $a(v)=P_i v-b_i(v)$. Conditional on the other columns, $v$ has density proportional to $\exp(cNT)$ on the unit sphere. The vector $G_i$ in \eqref{eq:gradient} is precisely the gradient of $T$ in $V_i$. Integrate the divergence of the tangent field $\exp(cNT)P_v a$ over this sphere. The integral is zero. Differentiating $P_v a$ along an orthonormal tangent basis and taking the trace gives $\operatorname{tr}(P_v\,\mathrm{D}a)-(n_0-1)\langle v,a\rangle$. Thus, in conditional expectation,}
+\begin{equation*}
+ (N-d)\E\langle v,a\rangle
+ =\E\operatorname{tr}(P_v\,\mathrm{D}a)+cN\E\langle G_i-X_{ii}v,a\rangle.
+\end{equation*}
+\Bi{因为 $a,b_i\in E_i$，有 $\langle v-b_i,a\rangle=\|a\|^2$。将上式整理为}
+{Since $a,b_i\in E_i$, we have $\langle v-b_i,a\rangle=\|a\|^2$. Rearranging gives}
+\begin{equation}\label{eq:stein}
+ N\E\bigl[(1+cX_{ii})\|a\|^2\bigr]
+    =\E\bigl[\operatorname{tr}(P_v\,\mathrm{D}a)+d\langle v,a\rangle\bigr].
+\end{equation}
+\Bi{此处只对 $v$ 求导，$P_i$ 固定。系数的线性部分由至多 $2^{d-2}$ 个范数至多一的向量给出。由前述导数界和 $1+cX_{ii}\ge1$，$\|a\|$ 与 $\|\mathrm{D}a\|_{\op}$ 一致有界。$\mathrm{D}a$ 的像在 $E_i$ 内，故迹项的绝对值至多 $h_i\|\mathrm{D}a\|_{\op}$。这就证明了均方界，$h_i=0$ 时 \eqref{eq:stein} 两边直接为零。}
+{Only $v$ is differentiated here, with $P_i$ fixed. At most $2^{d-2}$ vectors of norm at most one specify the linear part of the coefficients. The derivative bounds above and $1+cX_{ii}\ge1$ bound $\|a\|$ and $\|\mathrm{D}a\|_{\op}$ uniformly. The image of $\mathrm{D}a$ lies in $E_i$, so the absolute trace term is at most $h_i\|\mathrm{D}a\|_{\op}$. This proves the mean-square estimate, with both sides of \eqref{eq:stein} zero when $h_i=0$.}
+
+\Bi{由 $t^2=\langle v,z_i\rangle$ 可得}
+{Since $t^2=\langle v,z_i\rangle$,}
+\begin{equation*}
+ \left|t^2-\frac{cX_{ii}}{1+cX_{ii}}\right|\le\|a\|,
+ \qquad \bigl|t-\|b_i\|\bigr|\le\|a\|.
+\end{equation*}
+\Bi{分别代入 \eqref{eq:radial}，前两种权给出}
+{Inserting \eqref{eq:radial} for the first two weights gives, respectively,}
+\begin{equation*}
+ \begin{aligned}
+  t^2\bigl(1-2c+(1+2c)t^2\bigr)&\le\otilt,\\
+  t(1+t)\bigl((1+c)t-c\bigr)&\le\otilt .
+ \end{aligned}
+\end{equation*}
+\Bi{在 $[0,1]$ 上，各左端在相应的 $\sigma(c)$ 以上严格为正，这包括 $c=1/2$ 的临界情形。第三种权直接给出 $t^2\le 2c/(1+2c)+\otilt$。由紧性及 $t-\|b_i\|=\otilt$ 即得结论。}
+{On $[0,1]$ each left side is strictly positive above its respective $\sigma(c)$, including at the critical parameter $c=1/2$. The third weight gives $t^2\le 2c/(1+2c)+\otilt$ directly. Compactness and $t-\|b_i\|=\otilt$ finish the proof.}
+\end{proof}

@@ -1,0 +1,83 @@
+\Opening
+
+\section*{\Bi{一个态能把多少纯度留在随机子系统中？}{How much purity can a random subsystem retain?}}
+
+\Bi{一个与外界无纠缠的模式可以保持纯态。若用所有 Majorana 方向的随机线性组合重新选取固定数目的模式，约化态通常接近最大混合态。关键问题是，在全部输入态中，哪一个最容易保留异常高的纯度？}
+{A mode unentangled with the rest of a system can remain pure. If we choose a fixed number of modes by random linear combinations of all Majorana directions, their reduced state is typically close to maximally mixed. Which input state is most likely to retain unusually high purity?}
+
+\Bi{取偶数 $N$ 个 Majorana 算符，固定任意输入态 $\omega$，包括混态。先将它与宇称共轭后的态平均，定宇称态因而不变。独立于输入态，均匀抽取一个有 $2m<N$ 列的正交单位标架 $U$，记所得 $m$ 个模式上的约化态为 $\rho_U$。归一化纯度 $D=2^m\Tr(\rho_U^2)$ 在最大混合态上为 $1$，在纯态上为 $2^m$。}
+{Take an even number $N$ of Majorana operators and fix any input state $\omega$, including a mixed state. Average it with its parity conjugate, leaving states of definite parity unchanged. Independently sample a uniform orthonormal frame $U$ of $2m<N$ directions and let $\rho_U$ denote the restriction to these $m$ modes. The normalized purity $D=2^m\Tr(\rho_U^2)$ equals $1$ at the maximally mixed state and $2^m$ at a pure state.}
+
+\noindent\Lead{\Bi{精确的上尾指数。}{An exact upper-tail exponent.}}
+\Bi{对每个固定 $m\ge1$ 和 $1<r<2^m$，论文定理 1.1 给出}
+{For each fixed $m\ge1$ and $1<r<2^m$, Theorem 1.1 of the paper gives}
+\begin{equation*}
+ \lim_{N\to\infty}\frac1N\log\sup_\omega\Prob_U\{D>r\}
+      =\frac m2\log(2-r^{1/m}).
+\end{equation*}
+\Bi{每个维数可重新选择输入态，但不能根据这次抽到的标架来选态。正宇称费米真空达到右端。最优性指对数概率的首项，对一般 $m$ 未断言真空在每个有限维数都给出最大概率。}
+{The input may change with dimension and must be chosen before this frame is drawn. The positive-parity fermionic vacuum attains the right side. Optimality concerns the leading logarithmic probability. For general $m$ this need not mean exact maximization at each finite dimension.}
+
+\subsection*{\Bi{同一标架上的三个偏差}{Three deviations on the same frame}}
+\Bi{令 $0<b<1$。在同一个标架上考虑归一化纯度、最大本征值和局部宇称 $P_{\mathrm{loc}}$。}
+{For $0<b<1$, consider the normalized purity, the largest eigenvalue and the local parity $P_{\mathrm{loc}}$ on the same frame.}
+\begin{equation*}
+ D>(1+b^2)^m,\qquad
+ 2^m\lambda_{\max}(\rho_U)>(1+b)^m,\qquad
+ |\Tr(\rho_U P_{\mathrm{loc}})|>b^m .
+\end{equation*}
+\Bi{每个单独事件、三者的并集及三者的交集，在所有输入态上的最坏概率指数均为 $\frac m2\log(1-b^2)$。例如，两个模式取 $b=1/2$，三个阈值依次为 $25/16,9/4,1/4$，真空同时越过它们的概率为 $(3/4)^{N+o(N)}$。}
+{Each individual event, their union and their intersection have the same worst-input probability exponent $\frac m2\log(1-b^2)$. For instance, with two modes and $b=1/2$ the thresholds are $25/16,9/4,1/4$. The vacuum exceeds all three with probability $(3/4)^{N+o(N)}$.}
+
+\subsection*{\Bi{一般态上界为何需要新的论证}{Why the general upper bound requires a separate argument}}
+\Bi{对纯费米高斯态，局部协方差奇异值及偶阶单项式期望平方的分布已有精确公式。一般态的高阶相关函数却不能从协方差读出。论文先用次指数多片叶子的测量树控制二次观测量方差，再在偏向大偏差的测度下分别替换两组互补方向。每组替换都保留一个合法局部态。把两份态放入同一个张量积估计，就能控制全部偶次系数的平方和，保住精确指数。}
+{For pure fermionic Gaussian states there are exact laws for local covariance singular values and for squared expectations of even monomials. In a general state the covariance need not determine higher correlations. A measurement tree with subexponentially many leaves controls quadratic variances. Under a measure favoring large deviations, two complementary sets of directions are then replaced separately. Each replacement gives a valid local state. A tensor-product estimate on these two states bounds the sum of squares of all even coefficients while retaining the sharp exponent.}
+
+{\small\color{quiet}\Bi{高斯态的先例见}{For the Gaussian case see} E.~Bianchi, L.~Hackl and M.~Kieburg, \arxiv{2103.05416v2}, \Bi{式}{Eq.}~(13), \Bi{以及}{and} X.~Turkeshi, P.~Sierant and P.~S.~Tarabunga, \arxiv{2609.15739v1}, \Bi{式}{Eq.}~(4.9).\par}
+
+\newpage
+\section*{\Bi{同一子系统上的正宇称 SYK 本征态}{Positive-parity SYK eigenstates on one fixed subsystem}}
+
+\Bi{取 $N=8k+2$、$k\ge1$、$n=N/2$。在 $n$ 个 Jordan--Wigner 自旋上，采用独立标准实高斯耦合 $J_I$ 的四次 Sachdev--Ye--Kitaev 哈密顿量}
+{Take $N=8k+2$, $k\ge1$, $n=N/2$. On $n$ Jordan--Wigner spins use the quartic Sachdev--Ye--Kitaev Hamiltonian with independent standard real Gaussian couplings $J_I$,}
+\begin{equation*}
+ H=-\binom{N}{4}^{-1/2}\sum_{|I|=4}J_I\prod_{a\in I}^{\uparrow}\gamma_a,
+ \qquad P=(-\ii)^n\gamma_1\cdots\gamma_N .
+\end{equation*}
+\Bi{在正宇称、闭能带 $[-1,1]$ 内的全部单位本征向量上，固定前 $m$ 个自旋作为子系统，取约化态的最大迹范数偏差}
+{For all unit eigenvectors of positive parity in the closed energy band $[-1,1]$, take the worst trace-norm deviation on the same first $m$ spins,}
+\begin{equation*}
+ \Delta_{N,m}=\sup_{\psi}\|\rho_{\psi,[m]}-2^{-m}\id\|_1,
+ \qquad \|B\|_1=\Tr\sqrt{B^*B}.
+\end{equation*}
+\Bi{空带记 $2$。这个定义保留每个简并空间的全部单位向量，先取上确界，再计算无序概率。}
+{An empty band has value $2$. This includes all unit vectors in any degenerate eigenspace. The supremum precedes the disorder probability.}
+
+\subsection*{\Bi{指数多本征态的代价}{The cost of an exponential number of states}}
+\Bi{旋转在四次耦合空间上的作用正交，保持真实系综的分布。正宇称谱几乎必然简单，因此可用同一次独立旋转同时检验 $2^{N/2-1}$ 个本征态。对固定 $m$ 和 $1<r<2^m$，论文定理 8.1 给出}
+{Rotations act orthogonally on the quartic couplings and preserve the ensemble law. The positive-parity spectrum is almost surely simple, so one independent rotation tests all $2^{N/2-1}$ eigenstates together. For fixed $m$ and $1<r<2^m$, Theorem 8.1 gives}
+\begin{equation*}
+ \limsup_{N\to\infty}\frac1N\log\Prob_J\{\Delta_{N,m}>\sqrt{r-1}\}
+ \le\frac{\log 2}{2}+\frac m2\log(2-r^{1/m}).
+\end{equation*}
+\Bi{空带概率已单独控制。取使上界严格为负的 $r$，再从上方逼近临界值，得到 $\Delta_{N,m}\le\sqrt{(2-2^{-1/m})^m-1}+o_{\Prob}(1)$。逐列保真度给出另一项上界。}
+{A separate estimate controls the empty-band probability. Approaching the critical $r$ from the side with negative exponent yields $\Delta_{N,m}\le\sqrt{(2-2^{-1/m})^m-1}+o_{\Prob}(1)$. A sequential fidelity argument gives another bound.}
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrr@{}}
+ \toprule
+ \Bi{上界常数（四舍五入）}{Threshold constants (rounded)} & $m=1$ & $m=2$ & $m=4$ & $m=8$\\
+ \midrule
+ \Bi{纯度，定理 8.1}{Purity, Theorem 8.1} & \textbf{0.7071} & 0.8195 & 0.8972 & 0.9447\\
+ \Bi{保真度，定理 9.3}{Fidelity, Theorem 9.3} & 0.7654 & \textbf{0.7871} & \textbf{0.7932} & \textbf{0.7956}\\
+ \bottomrule
+\end{tabular}
+\end{center}
+
+\Bi{只要 $4^{m_N}=o(N)$，保真度界给出统一常数 $2\sqrt{1-2^{-1/4}}\simeq0.7978$。对每个适用的上界常数，偏差超过它任意固定正量的概率都趋于零。}
+{If $4^{m_N}=o(N)$, fidelity gives the uniform threshold $2\sqrt{1-2^{-1/4}}\simeq0.7978$. The probability of exceeding any applicable threshold by a fixed positive amount tends to zero.}
+
+\subsection*{\Bi{强子系统热化仍有缺口}{The remaining gap to strong subsystem thermalization}}
+\Bi{在 $4^m=o(N)$ 下，若可测谱序选集对每个固定旋转几乎处处不变，期望大小为次指数，则所选态的最大偏差依概率趋零，空选集的最大值记零。整个中心带以高概率含有指数多个本征态。对固定 $m\ge2$，局部四次耦合使 $\Prob_J(\Delta_{N,m}\le x_N)\to0$ 对每个确定的 $0\le x_N=o(N^{-2})$ 成立。这与偏差趋零相容。正常数上界仍未解决《理论物理研究图谱》第 63 题。已有 Lean 编译记录覆盖单模式纯度指数和固定 $m$、选集大小几乎处处有确定次指数上限时的选态结论。整题未获 Comparator 验收。}
+{Suppose $4^m=o(N)$. For a measurable selection of spectral indices invariant almost surely under each fixed rotation and of subexponential expected size, the maximum deviation vanishes in probability. An empty selection has maximum zero. The central band typically contains exponentially many states. For fixed $m\ge2$, local quartic couplings imply $\Prob_J(\Delta_{N,m}\le x_N)\to0$ for each deterministic $0\le x_N=o(N^{-2})$. This allows the deviation to vanish. The positive upper bounds leave problem 63 of the \emph{Theoretical Physics Research Atlas} open. Lean builds cover the one-mode purity exponent and selection for fixed $m$ with an almost-sure deterministic subexponential size bound. There is no full-problem Comparator certification.}

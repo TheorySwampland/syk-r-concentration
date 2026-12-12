@@ -1,0 +1,173 @@
+\section{\Bi{逐列保真度界}{A sequential fidelity bound}}\label{sec:fidelity}
+
+\Bi{现在允许模式数 $m$ 随 $N$ 增长。逐列揭示标架时，新出现的全部系数都只依赖于新列在同一个子空间上的投影。投影越短，局部态的根保真度在这一步能下降的幅度就越小。记 $d=2m$、$q=d-1$，对 $u\ge 0$ 定义}
+{We now allow the number of modes $m$ to grow with $N$. As we reveal the frame one column at a time, all new coefficients depend on the projection of the new column onto a single subspace. A shorter projection limits the loss of root fidelity at that step. Write $d=2m$ and $q=d-1$. For $u\ge 0$ define}
+\begin{equation}\label{eq:fidelity-threshold}
+    C_{q}(u)=2\sqrt{1-\left(\frac{1+e^{-u/(2q)}}{2}\right)^{q}},
+    \qquad C_{\infty}(u)=2\sqrt{1-e^{-u/4}}.
+\end{equation}
+\Bi{这里 $u$ 是下文各列投影代价之和的阈值。由算术几何平均不等式，$C_{q}(u)\le C_{\infty}(u)$。}
+{Here $u$ is a threshold for the sum of the projection costs defined below. The arithmetic--geometric mean inequality gives $C_{q}(u)\le C_{\infty}(u)$.}
+
+\subsection{\Bi{一列引起的变化}{The effect of one column}}
+
+\Bi{固定任意输入态 $\omega$，沿用 \eqref{eq:expansion} 的宇称平均和归一化迹 $\tau_{m}$。在同一个 $2^{m}$ 维矩阵代数中令}
+{Fix any input state $\omega$, with the parity average and normalized trace $\tau_{m}$ of \eqref{eq:expansion}. In the same matrix algebra of size $2^{m}$ throughout, put}
+\begin{equation*}
+    A_{j}=\sum_{\substack{S\subseteq[j]\\2\mid |S|}}F_{S}\beta_{S},
+    \qquad 1\le j\le d,\qquad A_{1}=\id,\qquad A_{d}=2^{m}\rho_{U}^{\omega}.
+\end{equation*}
+\Bi{每个 $A_{j}$ 只依赖前 $j$ 列，且 $\tau_{m}(A_{j})=1$。对偶次单项式，$\beta_{j}$ 的共轭作用恰使含 $j$ 的项变号。因此当 $j\ge 2$ 时，$A_{j-1}=(A_{j}+\beta_{j}A_{j}\beta_{j})/2$。给定任意前缀，将其补成标架后从 $A_{d}\succeq 0$ 逐步回推，便知所有 $A_{j}$ 都半正定。}
+{Each $A_{j}$ depends only on the first $j$ columns and satisfies $\tau_{m}(A_{j})=1$. On even monomials, conjugation by $\beta_{j}$ reverses the sign precisely for terms containing $j$. Thus for $j\ge 2$ we have $A_{j-1}=(A_{j}+\beta_{j}A_{j}\beta_{j})/2$. Completing any initial segment to a frame and working backwards from $A_{d}\succeq 0$ proves positivity of all $A_{j}$.}
+
+\Bi{给定前 $j-1$ 列，$2\le j\le d$，令 $V_{j}$ 为它们的正交补，$n_{j}=N-j+1$ 为其维数。新出现的 $2^{j-2}$ 个系数都含有 $j$，它们是 $v_{j}\in V_{j}$ 的实线性泛函。记 $W_{j}$ 为它们的表示向量在 $V_{j}$ 中张成的子空间，令}
+{Given the first $j-1$ columns, with $2\le j\le d$, let $V_{j}$ be their orthogonal complement of dimension $n_{j}=N-j+1$. The $2^{j-2}$ new coefficients involving $j$ are real linear functionals of $v_{j}\in V_{j}$. Let $W_{j}$ be the span of their representing vectors in $V_{j}$ and set}
+\begin{equation}\label{eq:fidelity-cost}
+    t_{j}=\|\operatorname{proj}_{W_{j}}v_{j}\|,\qquad
+    L_{j}=-\log(1-t_{j}^{2}),\qquad L=\sum_{j=2}^{d}L_{j}.
+\end{equation}
+\Bi{投影长度可测，因为到该子空间的距离可对表示向量的有理线性组合作可数下确界。当 $t_{j}=1$ 时约定 $L_{j}=+\infty$。}
+{The projection length is measurable since distance to the subspace is a countable infimum over rational linear combinations of the representing vectors. If $t_{j}=1$, set $L_{j}=+\infty$.}
+
+\begin{lemma}\label{lem:fidelity-step}
+\Bi{只要 $L$ 有限，就有}
+{Whenever $L$ is finite,}
+\begin{equation*}
+    \|\rho_{U}^{\omega}-2^{-m}\id\|_{1}\le C_{q}(L).
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+\Bi{若 $t_{j}>0$，将 $v_{j}$ 换成它在 $W_{j}$ 上的归一化投影，所有新系数就同时乘以 $1/t_{j}$。这个方向及其反号都可作为第 $j$ 列。记归一化投影所产生的新项之和为 $B_{j}$。若 $t_{j}=0$，所有新系数均为零，取 $B_{j}=0$。由两个方向的正性，}
+{If $t_{j}>0$, replacing $v_{j}$ by its normalized projection onto $W_{j}$ multiplies all new coefficients by $1/t_{j}$. This direction and its negative are both admissible as column $j$. Let $B_{j}$ be the sum of the new terms for the normalized projection. If $t_{j}=0$, all new coefficients vanish and we set $B_{j}=0$. Positivity for the two directions gives}
+\begin{equation*}
+    A_{j}=A_{j-1}+t_{j}B_{j},\qquad
+    -A_{j-1}\preceq B_{j}\preceq A_{j-1},\qquad
+    \beta_{j}B_{j}\beta_{j}=-B_{j}.
+\end{equation*}
+\Bi{因 $t_{j}<1$，由 $A_{j}\succeq(1-t_{j})A_{j-1}$ 和 $A_{1}=\id$ 得到逐步可逆性。写 $A=A_{j-1}$、$T=A^{-1/2}B_{j}A^{-1/2}$，则 $T$ 是自伴收缩，且 $A_{j}=A^{1/2}(\id+t_{j}T)A^{1/2}$。在 $\beta_{j}$ 的共轭下，$A$ 不变而 $T$ 变号，故 $\tau_{m}(T\sqrt{A})=0$。}
+{Since $t_{j}<1$, the bound $A_{j}\succeq(1-t_{j})A_{j-1}$ and the initial value $A_{1}=\id$ give invertibility at every step. Write $A=A_{j-1}$ and $T=A^{-1/2}B_{j}A^{-1/2}$. Then $T$ is a self-adjoint contraction and $A_{j}=A^{1/2}(\id+t_{j}T)A^{1/2}$. Conjugation by $\beta_{j}$ fixes $A$ and negates $T$, so $\tau_{m}(T\sqrt{A})=0$.}
+
+\Bi{令 $\mathcal{F}(A)=\tau_{m}(\sqrt{A})$，即 $2^{-m}A$ 与最大混合态的根保真度。函数 $x\mapsto\sqrt{1+t_{j}x}$ 在 $[-1,1]$ 上位于端点弦线之上。将此不等式用于 $T$，再与 $\sqrt{A}$ 作迹配对，弦线的一次项消失。于是}
+{Let $\mathcal{F}(A)=\tau_{m}(\sqrt{A})$, the root fidelity of $2^{-m}A$ with the maximally mixed state. The graph of $x\mapsto\sqrt{1+t_{j}x}$ on $[-1,1]$ lies above the chord joining its endpoints. Applying this inequality to $T$ and pairing with $\sqrt{A}$ under the trace cancels the linear term of the chord. Thus}
+\begin{equation*}
+    \begin{aligned}
+        \mathcal{F}(A_{j})
+        &=2^{-m}\bigl\|\sqrt{\id+t_{j}T}\sqrt{A}\bigr\|_{1}\\
+        &\ge\tau_{m}\bigl(\sqrt{\id+t_{j}T}\sqrt{A}\bigr)
+        \ge \frac{\sqrt{1+t_{j}}+\sqrt{1-t_{j}}}{2}\,\mathcal{F}(A).
+    \end{aligned}
+\end{equation*}
+\Bi{第一式由迹范数的定义成立，无须两个因子对易。平方后逐列相乘，再对凸函数 $x\mapsto\log((1+e^{-x/2})/2)$ 使用 Jensen 不等式，得}
+{The first identity follows from the definition of the trace norm without any commutation assumption on the factors. Squaring, multiplying over the columns and applying Jensen's inequality to the convex function $x\mapsto\log((1+e^{-x/2})/2)$ gives}
+\begin{equation*}
+    \mathcal{F}(A_{d})^{2}
+    \ge\prod_{j=2}^{d}\frac{1+e^{-L_{j}/2}}{2}
+    \ge\left(\frac{1+e^{-L/(2q)}}{2}\right)^{q}.
+\end{equation*}
+\Bi{最后在 $A_{d}$ 的本征基内使用 Cauchy--Schwarz 不等式，并用 $\tau_{m}(A_{d})=1$，得到}
+{Finally, Cauchy--Schwarz in the eigenbasis of $A_{d}$ and $\tau_{m}(A_{d})=1$ give}
+\begin{align*}
+    \|\rho_{U}^{\omega}-2^{-m}\id\|_{1}
+    &=\tau_{m}\bigl(|\sqrt{A_{d}}-\id|(\sqrt{A_{d}}+\id)\bigr)\\
+    &\le 2\sqrt{1-\mathcal{F}(A_{d})^{2}}\le C_{q}(L).
+    \qedhere
+\end{align*}
+\end{proof}
+
+\subsection{\Bi{投影代价的有限维尾界}{A finite-dimensional tail bound for the projection cost}}
+
+\Bi{令 $U$ 为 Haar 标架。为统一处理各列可能变化的秩，取确定的偶数维数上界 $2\ell_{j}=\max\{2,2^{j-2}\}$，并记}
+{Let $U$ be a Haar frame. To handle the varying ranks of the projections, use deterministic even dimension bounds $2\ell_{j}=\max\{2,2^{j-2}\}$ and put}
+\begin{equation*}
+    \kappa=\sum_{j=2}^{d}\ell_{j}=2^{d-2},\qquad
+    h=\min_{2\le j\le d}(n_{j}-2\ell_{j})
+      =N-d+1-\max\{2,2^{d-2}\}.
+\end{equation*}
+
+\begin{lemma}\label{lem:fidelity-cost}
+\Bi{若 $h>0$，则对任意 $u$，只要 $z=hu/(2\kappa)>1$，就有}
+{If $h>0$, then for every $u$ with $z=hu/(2\kappa)>1$,}
+\begin{equation}\label{eq:fidelity-finite}
+    \sup_{\omega}\Prob_{U}\{\|\rho_{U}^{\omega}-2^{-m}\id\|_{1}>C_{q}(u)\}
+    \le\sup_{\omega}\Prob_{U}\{L>u\}
+    \le\exp\bigl(-\kappa(z-1-\log z)\bigr).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\Bi{给定前 $j-1$ 列，$v_{j}$ 在 $V_{j}$ 的单位球面上均匀分布。因 $\dim W_{j}\le 2\ell_{j}<n_{j}$，可将 $W_{j}$ 扩大到 $2\ell_{j}$ 维，投影长度只会增加。扩维后的投影长度平方服从 $\operatorname{Beta}(\ell_{j},n_{j}/2-\ell_{j})$ 分布。这可由标准高斯向量在两个正交子空间上的独立平方长度得到。特别地，所有 $t_{j}<1$ 几乎必然成立。}
+{Given the first $j-1$ columns, $v_{j}$ is uniform on the unit sphere of $V_{j}$. Since $\dim W_{j}\le 2\ell_{j}<n_{j}$, enlarging $W_{j}$ to dimension $2\ell_{j}$ can only increase the projection length. The squared length after enlargement has distribution $\operatorname{Beta}(\ell_{j},n_{j}/2-\ell_{j})$, by the independent squared lengths of a standard Gaussian vector in the two orthogonal subspaces. In particular, all $t_{j}<1$ almost surely.}
+
+\Bi{对 $0<s<h/2$，用 Beta 积分及 Gamma 函数递推公式得到}
+{For $0<s<h/2$, the beta integral and the gamma recurrence give}
+\begin{equation*}
+    \begin{aligned}
+        \E_{U}\bigl[e^{sL_{j}}\mid v_{1},\ldots,v_{j-1}\bigr]
+        &\le \frac{\mathrm{B}(\ell_{j},n_{j}/2-\ell_{j}-s)}
+                       {\mathrm{B}(\ell_{j},n_{j}/2-\ell_{j})}\\
+        &= \prod_{a=1}^{\ell_{j}}\frac{n_{j}-2a}{n_{j}-2a-2s}
+        \le (1-2s/h)^{-\ell_{j}}.
+    \end{aligned}
+\end{equation*}
+\Bi{最后一步用了 $n_{j}-2a\ge h$。逐列迭代条件期望得 $\E_{U}e^{sL}\le(1-2s/h)^{-\kappa}$。在指数 Markov 不等式中取 $s=(h/2)(1-1/z)$ 即得右侧界。左侧界由引理~\ref{lem:fidelity-step} 和 $C_{q}$ 的单调性得到。}
+{The last step uses $n_{j}-2a\ge h$. Iterating conditional expectations gives $\E_{U}e^{sL}\le(1-2s/h)^{-\kappa}$. Taking $s=(h/2)(1-1/z)$ in the exponential Markov inequality gives the right-hand bound. The left-hand bound follows from Lemma~\ref{lem:fidelity-step} and monotonicity of $C_{q}$.}
+\end{proof}
+
+\subsection{\Bi{随维数增长的子系统}{A growing subsystem}}
+
+\Bi{回到四次系综。对满足 \eqref{eq:ensemble-selection} 的选集 $\mathcal{J}$，沿用空选集最大值为零的约定，写}
+{Return to the quartic ensemble. For a selection $\mathcal{J}$ satisfying \eqref{eq:ensemble-selection}, keep the convention that an empty maximum is zero and write}
+\begin{equation*}
+    X_{\mathcal{J}}=\max_{j\in\mathcal{J}(J)}\|\rho_{j,[m]}(J)-2^{-m}\id\|_{1},
+    \qquad X_{\mathrm{all}}=X_{\{1,\ldots,D_{+}\}}.
+\end{equation*}
+
+\begin{theorem}\label{thm:fidelity}
+\Bi{设 $N=8k+2$，$m=m_{N}\ge 1$ 且 $4^{m}=o(N)$。对每个固定 $u>0$，}
+{Suppose $N=8k+2$, $m=m_{N}\ge 1$ and $4^{m}=o(N)$. For each fixed $u>0$,}
+\begin{equation}\label{eq:fidelity-rate}
+    \limsup_{N\to\infty}\frac{1}{N}\log
+    \Prob_{J}\bigl\{\max\{X_{\mathrm{all}},\Delta_{N,m}\}>C_{2m-1}(u)\bigr\}
+    \le\min\left\{0,\frac{\log 2-u}{2}\right\}.
+\end{equation}
+\Bi{因此对整个正宇称谱和空带记为 $2$ 的中心带，同时有}
+{Consequently, for the entire positive-parity spectrum and the central band with empty-band value $2$, we have simultaneously}
+\begin{equation*}
+    \max\{X_{\mathrm{all}},\Delta_{N,m}\}
+    \le C_{2m-1}(\log 2)+\oP
+    \le 2\sqrt{1-2^{-1/4}}+\oP .
+\end{equation*}
+\Bi{若 $\log(1+\E_{J}|\mathcal{J}(J)|)=o(N)$，则 $X_{\mathcal{J}}$ 依概率趋于零。}
+{If $\log(1+\E_{J}|\mathcal{J}(J)|)=o(N)$, then $X_{\mathcal{J}}$ converges to zero in probability.}
+\end{theorem}
+
+\begin{proof}
+\Bi{将引理~\ref{lem:transfer} 用于 \eqref{eq:fidelity-finite} 左端的局部态事件。在 $h>0$ 且 $z=hu/(2\kappa)>1$ 时，得到有限样本界}
+{Apply Lemma~\ref{lem:transfer} to the local state event on the left of \eqref{eq:fidelity-finite}. For $h>0$ and $z=hu/(2\kappa)>1$, the finite-sample bound is}
+\begin{equation*}
+    \Prob_{J}\{X_{\mathcal{J}}>C_{q}(u)\}
+    \le \E_{J}|\mathcal{J}(J)|\,\exp\bigl(-\kappa(z-1-\log z)\bigr).
+\end{equation*}
+\Bi{由 $4^{m}=o(N)$ 得 $\kappa=o(N)$ 和 $h/N\to1$。对固定 $u>0$，我们有 $z\to\infty$ 且}
+{The assumption $4^{m}=o(N)$ gives $\kappa=o(N)$ and $h/N\to1$. For fixed $u>0$ we have $z\to\infty$ and}
+\begin{equation*}
+    \frac{\kappa}{N}(z-1-\log z)
+    =\frac{hu}{2N}\left(1-\frac{1+\log z}{z}\right)\longrightarrow\frac{u}{2}.
+\end{equation*}
+\Bi{对全谱取 $|\mathcal{J}|=D_{+}=2^{N/2-1}$。在非空带上几乎必然有 $\Delta_{N,m}\le X_{\mathrm{all}}$，空带概率由引理~\ref{lem:band} 控制。再用概率至多为一即得 \eqref{eq:fidelity-rate}。}
+{For the full spectrum take $|\mathcal{J}|=D_{+}=2^{N/2-1}$. On a nonempty band we have $\Delta_{N,m}\le X_{\mathrm{all}}$ almost surely, and Lemma~\ref{lem:band} bounds the empty-band probability. Using also that a probability is at most one gives \eqref{eq:fidelity-rate}.}
+
+\Bi{对任意 $q\ge1$，$C_{q}(u)^{2}$ 对 $u$ 的导数位于 $[0,1]$，故 $C_{q}(\log 2+\eta)\le C_{q}(\log 2)+\sqrt{\eta}$ 对 $\eta>0$ 一致成立。取 $u=\log 2+\eta$ 即得所述常数。对期望大小为次指数的选集，任意固定 $u>0$ 都给出严格负的概率指数上界。因 $C_{q}(u)\le C_{\infty}(u)\to0$ 当 $u\downarrow0$，趋零结论随即成立。}
+{For every $q\ge1$ the derivative of $C_{q}(u)^{2}$ with respect to $u$ lies in $[0,1]$, so $C_{q}(\log 2+\eta)\le C_{q}(\log 2)+\sqrt{\eta}$ uniformly for $\eta>0$. Taking $u=\log 2+\eta$ gives the stated constant. For a selection of subexponential expected size, each fixed $u>0$ yields a strictly negative upper bound on the probability exponent. Since $C_{q}(u)\le C_{\infty}(u)\to0$ as $u\downarrow0$, this proves convergence to zero.}
+\end{proof}
+
+\begin{remark}
+\Bi{对固定 $m$，比较 \eqref{eq:preview} 的 $P_m$ 与逐列保真度界。单模式时纯度界更强，因为 $P_{1}^{2}=1/2<C_{1}(\log 2)^{2}=2-\sqrt{2}$。函数 $x\mapsto\log(2-e^{-x})$ 在非负半轴上严格凹且在零点取零，故 $m\log(2-2^{-1/m})$ 随 $m$ 严格增加。因此对所有 $m\ge 2$，保真度界更强，具体为}
+{For fixed $m$, compare $P_m$ in \eqref{eq:preview} with the sequential fidelity bound. For one mode the purity bound is stronger since $P_{1}^{2}=1/2<C_{1}(\log 2)^{2}=2-\sqrt{2}$. The function $x\mapsto\log(2-e^{-x})$ is strictly concave on the nonnegative half-line and vanishes at zero, so $m\log(2-2^{-1/m})$ increases strictly with $m$. Hence for all $m\ge 2$ the fidelity bound is stronger, with}
+\begin{equation*}
+    C_{2m-1}(\log 2)^{2}
+    \le 4(1-2^{-1/4})<\frac{2}{3}
+    <\frac{7}{2}-2\sqrt{2}=P_{2}^{2}\le P_{m}^{2}.
+\end{equation*}
+\end{remark}

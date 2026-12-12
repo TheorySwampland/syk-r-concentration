@@ -1,0 +1,97 @@
+\section{\Bi{全谱与中心带}{The spectrum and the central band}}\label{sec:band}
+
+\Bi{在 \eqref{eq:syk} 的系综上，用 $\mathcal S_+(J)$ 表示所有正宇称单位本征向量的集合，不限制能量。用 $\mathcal B_b(J)$ 表示存在 $\psi\in\mathcal S_+(J)$ 使下列三个不等式中至少一个成立的事件}
+{For the ensemble \eqref{eq:syk}, let $\mathcal S_+(J)$ be the set of all positive-parity unit eigenvectors with no energy restriction. Write $\mathcal B_b(J)$ for the event that some $\psi\in\mathcal S_+(J)$ satisfies at least one of the inequalities}
+\begin{equation*}
+ \begin{aligned}
+ 2^m\Tr(\rho_{\psi,[m]}^2)&>(1+b^2)^m,\\
+ 2^m\lambda_{\max}(\rho_{\psi,[m]})&>(1+b)^m,\\
+ |\langle\psi,\ii^m\gamma_1\cdots\gamma_{2m}\psi\rangle|&> b^m .
+ \end{aligned}
+\end{equation*}
+\Bi{这是在同一子系统上取的并事件。为看出可测性，令 $E=\langle\psi,H(J)\psi\rangle$ 消去本征方程中的能量，将每个严格阈值事件写成阈值增加 $1/\ell$ 后的闭阈值事件的可数并，再用单位球面的紧性。下面的指数界同时适用于该事件和原题中带有空带罚值的迹范数事件。}
+{This union concerns one and the same subsystem. For measurability, eliminate the energy in the eigenvalue equation by $E=\langle\psi,H(J)\psi\rangle$. Express each strict threshold event as a countable union of closed threshold events with the threshold raised by $1/\ell$, using compactness of the unit sphere. The next bound applies both to this event and to the trace-norm event with the stipulated empty-band penalty.}
+
+\begin{theorem}\label{thm:band}
+\Bi{令 $m\ge1$ 固定，$N=8k+2\to\infty$。对 $0<b<1$，}
+{Fix $m\ge1$ and let $N=8k+2\to\infty$. For $0<b<1$,}
+\begin{equation}\label{eq:band-rate}
+ \begin{aligned}
+ &\limsup_{N\to\infty}\frac1N\log\Prob_J\left(
+     \mathcal B_b(J)\cup
+     \left\{\Delta_{N,m}>\sqrt{(1+b^2)^m-1}\right\}\right)\\
+ &\hspace{30mm}\le \min\left\{0,\frac{\log 2}{2}-I_m(b)\right\}.
+ \end{aligned}
+\end{equation}
+\Bi{特别地，对 $1<r<2^m$，}
+{In particular, for $1<r<2^m$,}
+\begin{equation}\label{eq:syk-purity}
+ \begin{aligned}
+ &\limsup_{N\to\infty}\frac1N\log
+   \Prob_J\left\{\sup_{\psi\in\mathcal S_+(J)}
+                 2^m\Tr(\rho_{\psi,[m]}^2)>r\right\}\\
+ &\hspace{30mm}\le\frac{\log 2}{2}+\frac m2\log(2-r^{1/m}).
+ \end{aligned}
+\end{equation}
+\Bi{当 $r>(2-2^{-1/m})^m$ 时右端严格为负，并得到 \eqref{eq:preview}。}
+{The right side is strictly negative for $r>(2-2^{-1/m})^m$, yielding \eqref{eq:preview}.}
+\end{theorem}
+\begin{proof}
+\Bi{在 \lref{lem:transfer} 中选择全部 $D_+=2^{N/2-1}$ 个指标。由 \tref{thm:frame}，}
+{Select all $D_+=2^{N/2-1}$ indices in \lref{lem:transfer}. By \tref{thm:frame},}
+\begin{equation*}
+ \Prob_J(\mathcal B_b(J))\le D_+\exp\{-NI_m(b)+o(N)\}.
+\end{equation*}
+\Bi{迹范数和纯度的关系为}
+{The trace norm and purity satisfy}
+\begin{equation}\label{eq:trace-purity}
+  \|\rho-2^{-m}\id\|_1^2
+   \le 2^m\Tr\bigl((\rho-2^{-m}\id)^2\bigr)=2^m\Tr(\rho^2)-1 .
+\end{equation}
+\Bi{故非空带上的迹范数事件已包含在 $\mathcal B_b(J)$ 内。加上 \lref{lem:band} 的空带概率不改变尺度 $N$ 上的指数上界。再利用概率至多为一，即得 \eqref{eq:band-rate}。取 $b=\sqrt{r^{1/m}-1}$ 得 \eqref{eq:syk-purity}。方程 $I_m(b)=(\log 2)/2$ 的解为}
+{On a nonempty band the trace-norm event is therefore contained in $\mathcal B_b(J)$. Adding the probability of an empty band from \lref{lem:band} leaves the upper exponent unchanged at speed $N$. Bounding the probability also by one gives \eqref{eq:band-rate}. Take $b=\sqrt{r^{1/m}-1}$ for \eqref{eq:syk-purity}. The equation $I_m(b)=(\log 2)/2$ has solution}
+\begin{equation}\label{eq:critical}
+ b_*(m)=\sqrt{1-2^{-1/m}} .
+\end{equation}
+\Bi{令 $b$ 从上方趋于 $b_*(m)$，得到 \eqref{eq:preview}。又因 $1<2-2^{-1/m}<2^{1/m}$，确有 $0<P_m<1$。}
+{Letting $b$ approach $b_*(m)$ from above gives \eqref{eq:preview}. Since $1<2-2^{-1/m}<2^{1/m}$, indeed $0<P_m<1$.}
+\end{proof}
+
+\Bi{相同的论证还给出}
+{The same argument also gives}
+\begin{equation*}
+ \begin{aligned}
+  \sup_{\psi\in\mathcal S_+(J)}\lambda_{\max}(\rho_{\psi,[m]})
+    &\le 2^{-m}\bigl(1+\sqrt{1-2^{-1/m}}\bigr)^m+\oP,\\
+  \sup_{\psi\in\mathcal S_+(J)}
+     |\langle\psi,\ii^p\gamma_{a_1}\cdots\gamma_{a_{2p}}\psi\rangle|
+    &\le (1-2^{-1/p})^{p/2}+\oP .
+ \end{aligned}
+\end{equation*}
+\Bi{第二行对任意固定 $p\ge1$ 和预先指定的互异坐标成立。固定 $p$ 时，全部坐标选择也只有 $\binom{N}{2p}=\exp(o(N))$ 种，因而可同时控制。对同一 $m$ 个模式的纯度或迹范数，逐项估计后再求和会丢掉这些系数之间的约束。这正是 \eqref{eq:purity-step} 直接控制总和的用处。}
+{The second line holds for any fixed $p\ge1$ and prescribed distinct coordinates. At fixed $p$ there are only $\binom{N}{2p}=\exp(o(N))$ coordinate sets, so the bound holds for all of them simultaneously. For purity or trace norm on the same $m$ modes, estimating every term separately and then summing loses constraints among the coefficients. This is why \eqref{eq:purity-step} controls the sum directly.}
+
+\subsection{\Bi{单模式的有限维检验}{A finite-dimensional check for one mode}}
+\Bi{令 $m=1$。给定 $v_1$，第二列在 $N-1$ 维空间的单位球面上均匀分布，而且 $\Gamma v_1\perp v_1$。因此 $f^2$ 的条件分布为 $\|\Gamma v_1\|^2Y$，其中 $Y$ 是该球面上一个坐标的平方。$\|\Gamma v_1\|\le1$，真空恒取等号。用独立标准高斯 $G_1,\dots,G_N$ 表示 $Y$，可作如下比较}
+{Let $m=1$. Conditional on $v_1$, the second column is uniform on the unit sphere in dimension $N-1$, and $\Gamma v_1\perp v_1$. Thus the conditional law of $f^2$ is that of $\|\Gamma v_1\|^2Y$, where $Y$ is the square of a coordinate on that sphere. We have $\|\Gamma v_1\|\le1$, with equality everywhere for the vacuum. Using independent standard Gaussians $G_1,\dots,G_N$, couple $Y$ with a larger variable by}
+\begin{equation*}
+ Y=\frac{G_1^2}{\sum_{i=1}^{N-1}G_i^2}
+ \le \frac{G_1^2+G_N^2}{\sum_{i=1}^N G_i^2}.
+\end{equation*}
+\Bi{两边分别服从 $\operatorname{Beta}(1/2,n-1)$ 和 $\operatorname{Beta}(1,n-1)$ 分布。因此对 $1\le r<2$，}
+{The laws on the left and right are $\operatorname{Beta}(1/2,n-1)$ and $\operatorname{Beta}(1,n-1)$, respectively. Thus for $1\le r<2$,}
+\begin{equation*}
+ \sup_\omega\Prob_U\{D>r\}=\Prob\{Y>r-1\}\le (2-r)^{n-1}.
+\end{equation*}
+\Bi{因 $D=1+f^2$ 且单模式迹范数偏差为 $|f|$，\lref{lem:transfer} 给出真实系综上的有限样本界。对 $0\le u<1$，}
+{Since $D=1+f^2$ and the one-mode trace-norm defect is $|f|$, \lref{lem:transfer} gives finite-sample bounds in the actual ensemble. For $0\le u<1$,}
+\begin{equation}\label{eq:one}
+ \begin{aligned}
+  \Prob_J\left\{\sup_{\psi\in\mathcal S_+(J)}
+         2\Tr(\rho_{\psi,[1]}^2)>r\right\}
+   &\le [2(2-r)]^{n-1},\\
+  \Prob_J\{\Delta_{N,1}>u\}
+   &\le \Prob_J\{\mathcal E_N=\varnothing\}+[2(1-u^2)]^{n-1}.
+ \end{aligned}
+\end{equation}
+\Bi{这直接展示了阈值 $1/\sqrt2$ 的来源。}{This shows directly how the threshold $1/\sqrt2$ arises.}

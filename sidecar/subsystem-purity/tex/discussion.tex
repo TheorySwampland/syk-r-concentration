@@ -1,0 +1,32 @@
+\section{\Bi{角度估计能说明什么}{What the angular estimate tells us}}\label{sec:discussion}
+
+\Bi{对固定 $m$ 和 $s\ge0$，若选择规则满足 \eqref{eq:ensemble-selection} 且 $\E|\mathcal J|\le\exp(Ns+o(N))$，则 \lref{lem:transfer} 在指数上只付出 $s$。因而对所选本征态，归一化纯度的相应阈值为 $(2-e^{-2s/m})^m$。当 $s=0$ 时，阈值恰为最小纯度 $1$。当 $s=(\log 2)/2$ 时，\lref{lem:band} 表明即使只取中心带也要计入同一指数数量的本征态。}
+{For fixed $m$, if the selection satisfies \eqref{eq:ensemble-selection} and $\E|\mathcal J|\le\exp(Ns+o(N))$ with $s\ge0$, the loss in \lref{lem:transfer} is at most $s$ in the exponent. The corresponding normalized purity threshold for the selected states is $(2-e^{-2s/m})^m$. At $s=0$ it equals the minimum purity $1$. At $s=(\log 2)/2$, \lref{lem:band} shows that even restriction to the central band leaves the same exponential number of eigenstates.}
+
+\Bi{真空下界给出了这种推理的精确限制。当 $0<I_m(b)<(\log 2)/2$ 时，$D_+\sup_\omega\Prob_U(\mathcal D_b^\omega)$ 指数增长。仅改进统一单态估计再乘以 $D_+$，无法在该范围得到有用的纯度界。这里没有假设同一样本的本征态独立，也没有声称某个四次本征态能实现真空的偏差。实际本征态族可能满足更强的联合约束。从纯度到迹范数的 \eqref{eq:trace-purity} 也可能损失精度。}
+{The vacuum lower bound identifies a precise limitation of this argument. If $0<I_m(b)<(\log 2)/2$, then $D_+\sup_\omega\Prob_U(\mathcal D_b^\omega)$ grows exponentially. Improving a uniform single-state estimate and multiplying by $D_+$ cannot give a useful purity bound in this range. We have assumed no independence between eigenstates of a sample and exhibited no quartic eigenstate realizing a vacuum deviation. The actual family may satisfy stronger joint constraints. The passage from purity to trace norm in \eqref{eq:trace-purity} may also lose information.}
+
+\Bi{这一差别也影响与已有 SYK 结果的比较。Hunter-Jones、Liu 与 Zhou \cite{HLZ} 及 Saha \cite{Saha} 的数值研究考察了少体可观测量或高阶矩阵元关联。Benigni 与 Cipolloni \cite{BC} 建立了介观谱律和去局域化估计。其命题 3.1 还将两个任意单位向量之间固定偶阶 $s$ 的 Clifford 矩阵元模方在坐标集上的平均控制在 $O_s(N^{-s/2})$。He \cite{He} 利用自旋旋转得到确定方向上的近最优去局域化界。给定一个前 $m$ 位的基串，它对应的投影在正宇称块上的秩是 $2^{n-m-1}$。将单方向重叠的上界在这些向量上相加，不能确定该投影的权重是否接近 $2^{-m}$。}
+{This distinction matters when comparing existing SYK results. Numerical studies by Hunter-Jones, Liu and Zhou \cite{HLZ} and by Saha \cite{Saha} examine few-body observables or higher correlations of matrix elements. Benigni and Cipolloni \cite{BC} prove a mesoscopic spectral law and delocalization estimates. Their Proposition 3.1 also bounds the mean squared modulus of the matrix element between any two unit vectors, averaged over Clifford supports of fixed even size $s$, by $O_s(N^{-s/2})$. He \cite{He} uses spin rotations to obtain near-optimal delocalization in deterministic directions. A fixed basis string on the first $m$ spins defines a projection of rank $2^{n-m-1}$ in the positive-parity block. Summing upper bounds for overlaps with individual vectors in this range does not determine whether the weight of the projection is close to $2^{-m}$.}
+
+\Bi{Huang、Tan 与 Yao \cite{HTY} 研究占总系统固定比例的子系统的熵亏损。Cai、Zhan 与 Zlokapa \cite{CZZ} 研究高温 Gibbs 采样器的混合。这些结论与固定子系统上对孤立哈密顿量全部带内本征态的要求各有不同。要证明原题的强子系统本征态热化假设，还需要对任意小的固定 $\varepsilon>0$ 控制 \eqref{eq:defect} 中的同一个上确界。}
+{Huang, Tan and Yao \cite{HTY} study entropy deficits for subsystems occupying a fixed fraction of the whole system. Cai, Zhan and Zlokapa \cite{CZZ} study mixing of a high-temperature Gibbs sampler. These regimes differ from a fixed subsystem tested on every in-band eigenstate of the isolated Hamiltonian. Strong subsystem eigenstate thermalization in the specified sense still requires control of the same supremum in \eqref{eq:defect} for every arbitrarily small fixed $\varepsilon>0$.}
+
+\subsection{\Bi{与局部形式化的对应}{Relation to the partial formalization}}
+\Bi{两份态估计还有一个便于精确核对的形式。对未必正交的列 $u_i$，定义有序复系数}
+{An alternative form of the two-state estimate is useful for precise comparison. For columns $u_i$ that need not be orthogonal, define the ordered complex coefficient}
+\begin{equation*}
+ z_S(u)=\ii^{|S|/2}\omega_{\ev}\left(\prod_{i\in S}^{\uparrow}\gamma(u_i)\right)
+ \quad (|S|\ \Bi{\text{为偶数}}{\text{even}}).
+\end{equation*}
+\Bi{它在正交标架上等于 $F_S$，一般输入则未作反对称化。对两组列 $u,u'$，\lref{lem:weighted} 的乘积证明以 $\gamma(u_i)^2=\|u_i\|^2\id$ 代替对合条件，即得}
+{It equals $F_S$ on orthonormal frames and is not antisymmetrized on general inputs. For two lists $u,u'$ the product proof of \lref{lem:weighted}, using $\gamma(u_i)^2=\|u_i\|^2\id$ in place of the involution condition, gives}
+\begin{equation}\label{eq:raw}
+  \sum_S\operatorname{Re}\bigl(z_S(u) z_S(u')\bigr)
+   \le\prod_i\sqrt{1+\|u_i\|^2\|u'_i\|^2}.
+\end{equation}
+\Bi{若两个复系数都与 $F_S$ 相差至多 $\epsilon$，则以 $F_S^2$ 代替每个乘积实部的误差至多为 $\epsilon(2+\epsilon)$。要在此形式下使用逐列替换，必须对有序复乘积重作 \eqref{eq:tests} 的测试。它对 $g_i$ 实线性，模由各输入长度的乘积控制，所以可分别对实部、虚部用条件二阶矩界，再取同一类有限网。两组分别替换后，每个位置恰有一个原单位向量，另一列为 $b_i$，从而 \eqref{eq:raw} 也给出 \eqref{eq:purity-step} 的上界。}
+{If both complex coefficients differ from $F_S$ by at most $\epsilon$, replacing the real part of their product by $F_S^2$ costs at most $\epsilon(2+\epsilon)$ per term. To use the column replacements in this form one must repeat the tests in \eqref{eq:tests} for the ordered complex product. It is real-linear in $g_i$ and bounded in modulus by the product of the input lengths. Thus the conditional second moment estimate applies separately to its real and imaginary parts, followed by the same type of finite net. After the two separate replacements, each position has one original unit vector and one $b_i$, so \eqref{eq:raw} also gives the upper bound in \eqref{eq:purity-step}.}
+
+\Bi{随文的 Lean 源码和编译记录覆盖了 \eqref{eq:weighted} 所用的单侧不等式、\eqref{eq:raw} 及带误差假设的确定性替换步骤。对真实系综，\eqref{eq:selected-cap} 及固定 $m$、$\log(1+k_N)=o(N)$ 时的趋零结论也已编译。这里的 $k_N$ 是几乎处处成立的确定基数上限。单模式的纯度最优指数和 \eqref{eq:one} 已有独立编译记录。仅约束期望大小的推广、多模式共同最优指数及一般全带定理仍依据纸面证明。原题没有获得 Comparator 验收。}
+{The accompanying Lean source and build records cover the one-sided inequality used in \eqref{eq:weighted}, the bound \eqref{eq:raw} and deterministic replacement steps with explicit error hypotheses. For the actual ensemble they also cover \eqref{eq:selected-cap} and convergence to zero for fixed $m$ when $\log(1+k_N)=o(N)$. Here $k_N$ is a deterministic size bound holding almost surely. The sharp one-mode purity exponent and \eqref{eq:one} also have recorded builds. The extension using only the expected size, the sharp multi-mode exponent and the general full-band theorems rely on the mathematical proofs above. The original problem has no Comparator acceptance.}

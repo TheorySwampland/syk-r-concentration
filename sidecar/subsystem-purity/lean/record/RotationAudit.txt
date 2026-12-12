@@ -1,0 +1,147 @@
+Source   SYK/RotationAudit.lean
+SHA-256  3ec5967e39734db846b09094222b0633a06446912eae38291687269dadf01eae
+Log      verify-RotationAudit.log
+Status   Target built
+
+info: SYK/RotationAudit.lean:15:0: @SYK.weighted_anticommutator.{u_1, u_2,
+    u_3} : ∀ {A : Type u_1} {I : Type u_2} {J : Type u_3} [inst : Ring.{u_1} A] [inst_1 : Algebra.{0, u_1} ℝ A]
+  [inst_2 : Fintype.{u_2} I] [inst_3 : Fintype.{u_3} J] (a : I → A) (b : J → A) (v : I → ℝ) (w : J → ℝ),
+  Eq.{u_1 + 1}
+    (HAdd.hAdd.{u_1, u_1, u_1}
+      (HMul.hMul.{u_1, u_1, u_1} (∑ i : I, HSMul.hSMul.{0, u_1, u_1} (v i) (a i))
+        (∑ j : J, HSMul.hSMul.{0, u_1, u_1} (w j) (b j)))
+      (HMul.hMul.{u_1, u_1, u_1} (∑ j : J, HSMul.hSMul.{0, u_1, u_1} (w j) (b j))
+        (∑ i : I, HSMul.hSMul.{0, u_1, u_1} (v i) (a i))))
+    (∑ i : I,
+      ∑ j : J,
+        HSMul.hSMul.{0, u_1, u_1} (HMul.hMul.{0, 0, 0} (v i) (w j))
+          (HAdd.hAdd.{u_1, u_1, u_1} (HMul.hMul.{u_1, u_1, u_1} (a i) (b j)) (HMul.hMul.{u_1, u_1, u_1} (b j) (a i))))
+info: SYK/RotationAudit.lean:16:0: 'SYK.weighted_anticommutator' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:17:0: @SYK.gamma_car : ∀ {n : ℕ} (v w : SYK.V n),
+  Eq.{1}
+    (HAdd.hAdd.{0, 0, 0} (HMul.hMul.{0, 0, 0} (SYK.gamma v) (SYK.gamma w))
+      (HMul.hMul.{0, 0, 0} (SYK.gamma w) (SYK.gamma v)))
+    (HSMul.hSMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 (Inner.inner.{0, 0} ℝ v w)) 1)
+info: SYK/RotationAudit.lean:18:0: 'SYK.gamma_car' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:19:0: @SYK.gamma_mul_self : ∀ {n : ℕ} (v : SYK.V n),
+  Eq.{1} (HMul.hMul.{0, 0, 0} (SYK.gamma v) (SYK.gamma v))
+    (HSMul.hSMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} (Norm.norm.{0} v) 2) 1)
+info: SYK/RotationAudit.lean:20:0: 'SYK.gamma_mul_self' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:21:0: @SYK.norm_gamma : ∀ {n : ℕ} (v : SYK.V n), Eq.{1} (Norm.norm.{0} (SYK.gamma v)) (Norm.norm.{0} v)
+info: SYK/RotationAudit.lean:22:0: 'SYK.norm_gamma' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:23:0: @SYK.gamma_orthonormal.{u_1} : ∀ {n : ℕ} {ι : Type u_1} {v : ι → SYK.V n},
+  Orthonormal.{0, 0, u_1} ℝ v →
+    (∀ (i : ι), Matrix.IsHermitian.{0, 0} (SYK.gamma (v i))) ∧
+      (∀ (i : ι), Eq.{1} (HMul.hMul.{0, 0, 0} (SYK.gamma (v i)) (SYK.gamma (v i))) 1) ∧
+        ∀ (i j : ι),
+          Ne.{u_1 + 1} i j →
+            Eq.{1} (HMul.hMul.{0, 0, 0} (SYK.gamma (v i)) (SYK.gamma (v j)))
+              (Neg.neg.{0} (HMul.hMul.{0, 0, 0} (SYK.gamma (v j)) (SYK.gamma (v i))))
+info: SYK/RotationAudit.lean:24:0: 'SYK.gamma_orthonormal' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:25:0: @SYK.exists_pin_lift : ∀ {n : ℕ} (R : LinearIsometryEquiv.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n)),
+  ∃ (U : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+    SYK.IsPinLift R U
+info: SYK/RotationAudit.lean:26:0: 'SYK.exists_pin_lift' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:27:0: @SYK.exists_spin_lift : ∀ {n : ℕ} (R : LinearIsometryEquiv.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n)),
+  Eq.{1} (LinearMap.det.{0, 0} ↑(LinearIsometryEquiv.toLinearEquiv.{0, 0, 0, 0} R)) 1 →
+    ∃ (U : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+      Membership.mem.{0, 0} (Matrix.unitaryGroup.{0, 0} (ResearchAtlas.Foundation.SYK.Spin n) ℂ) U ∧
+        Eq.{1} (HMul.hMul.{0, 0, 0} U (SYK.parity n)) (HMul.hMul.{0, 0, 0} (SYK.parity n) U) ∧
+          ∀ (v : SYK.V n),
+            Eq.{1} (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} U (SYK.gamma v)) (Matrix.conjTranspose.{0, 0, 0} U))
+              (SYK.gamma (R v))
+info: SYK/RotationAudit.lean:28:0: 'SYK.exists_spin_lift' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:29:0: @SYK.IsPinLift.conjugate_parity : ∀ {n : ℕ}
+  {R : LinearIsometryEquiv.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n)}
+  {U : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ},
+  SYK.IsPinLift R U →
+    Eq.{1} (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} U (SYK.parity n)) (Matrix.conjTranspose.{0, 0, 0} U))
+      (HSMul.hSMul.{0, 0, 0} (LinearMap.det.{0, 0} ↑(LinearIsometryEquiv.toLinearEquiv.{0, 0, 0, 0} R)) (SYK.parity n))
+info: SYK/RotationAudit.lean:30:0: 'SYK.IsPinLift.conjugate_parity' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:31:0: @SYK.gradeSum_word : ∀ {n : ℕ} (s : Finset.{0} (Fin (HMul.hMul.{0, 0, 0} 2 n))),
+  Eq.{1} (SYK.gradeSum (SYK.word s)) (HSMul.hSMul.{0, 0, 0} (SYK.gradeEigen n (Finset.card.{0} s)) (SYK.word s))
+info: SYK/RotationAudit.lean:32:0: 'SYK.gradeSum_word' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:33:0: @SYK.IsPinLift.quartet_expansion : ∀ {n : ℕ}
+  {R : LinearIsometryEquiv.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n)} {U : SYK.SpinMat n},
+  SYK.IsPinLift R U →
+    ∀ (b : ResearchAtlas.Foundation.SYK.Quartet n),
+      Eq.{1}
+        (HSMul.hSMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} 2 n)
+          (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} U (SYK.quartetProduct b)) (Matrix.conjTranspose.{0, 0, 0} U)))
+        (∑ a : ResearchAtlas.Foundation.SYK.Quartet n,
+          HSMul.hSMul.{0, 0, 0}
+            (Matrix.trace.{0, 0}
+              (HMul.hMul.{0, 0, 0} (SYK.quartetProduct a)
+                (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} U (SYK.quartetProduct b))
+                  (Matrix.conjTranspose.{0, 0, 0} U))))
+            (SYK.quartetProduct a))
+info: SYK/RotationAudit.lean:34:0: 'SYK.IsPinLift.quartet_expansion' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:35:0: @SYK.trace_gammaProd_det : ∀ {n k : ℕ} (v w : Fin k → SYK.V n),
+  (Pairwise.{0} fun (i j : Fin k) => Eq.{1} (Inner.inner.{0, 0} ℝ (v i) (v j)) 0) →
+    Eq.{1}
+      (Matrix.trace.{0, 0} (HMul.hMul.{0, 0, 0} (Matrix.conjTranspose.{0, 0, 0} (SYK.gammaProd v)) (SYK.gammaProd w)))
+      (HMul.hMul.{0, 0, 0} (↑(Fintype.card.{0} (ResearchAtlas.Foundation.SYK.Spin n)))
+        (Matrix.det.{0, 0} (Matrix.of.{0, 0, 0} fun (i j : Fin k) => ↑(Inner.inner.{0, 0} ℝ (v i) (w j)))))
+info: SYK/RotationAudit.lean:36:0: 'SYK.trace_gammaProd_det' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:37:0: @SYK.quarticEntry_eq_det : ∀ {n : ℕ} (R : LinearIsometryEquiv.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n))
+  (a b : ResearchAtlas.Foundation.SYK.Quartet n),
+  Eq.{1} (SYK.quarticEntry R a b)
+    (Matrix.det.{0, 0}
+      (Matrix.of.{0, 0, 0} fun (i j : Fin 4) => WithLp.ofLp.{0} (R (EuclideanSpace.single.{0, 0} (↑b j) 1)) (↑a i)))
+info: SYK/RotationAudit.lean:38:0: 'SYK.quarticEntry_eq_det' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:39:0: @SYK.couplingRotation_eq_exterior : ∀ {n : ℕ}
+  (R : LinearIsometryEquiv.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n))
+  (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) (a : ResearchAtlas.Foundation.SYK.Quartet n),
+  Eq.{1} (SYK.couplingRotation R J a)
+    (∑ b : ResearchAtlas.Foundation.SYK.Quartet n,
+      HMul.hMul.{0, 0, 0}
+        (Matrix.det.{0, 0}
+          (Matrix.of.{0, 0, 0} fun (i j : Fin 4) => WithLp.ofLp.{0} (R (EuclideanSpace.single.{0, 0} (↑b j) 1)) (↑a i)))
+        (J b))
+info: SYK/RotationAudit.lean:40:0: 'SYK.couplingRotation_eq_exterior' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:41:0: @SYK.couplingRotation_dot : ∀ {n : ℕ} (R : LinearIsometryEquiv.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n))
+  (J K : ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+  Eq.{1}
+    (∑ a : ResearchAtlas.Foundation.SYK.Quartet n,
+      HMul.hMul.{0, 0, 0} (SYK.couplingRotation R J a) (SYK.couplingRotation R K a))
+    (∑ a : ResearchAtlas.Foundation.SYK.Quartet n, HMul.hMul.{0, 0, 0} (J a) (K a))
+info: SYK/RotationAudit.lean:42:0: 'SYK.couplingRotation_dot' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:43:0: @SYK.IsPinLift.hamiltonian_conjugate : ∀ {n : ℕ}
+  {R : LinearIsometryEquiv.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n)} {U : SYK.SpinMat n},
+  SYK.IsPinLift R U →
+    ∀ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+      Eq.{1} (ResearchAtlas.Foundation.SYK.hamiltonian n (SYK.couplingRotation R J))
+        (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} U (ResearchAtlas.Foundation.SYK.hamiltonian n J))
+          (Matrix.conjTranspose.{0, 0, 0} U))
+info: SYK/RotationAudit.lean:44:0: 'SYK.IsPinLift.hamiltonian_conjugate' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:45:0: @SYK.measurePreserving_couplingRotation : ∀ {n : ℕ}
+  (R : LinearIsometryEquiv.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n)),
+  MeasureTheory.MeasurePreserving.{0, 0} (SYK.couplingRotation R) (ResearchAtlas.Foundation.SYK.couplingLaw n)
+    (ResearchAtlas.Foundation.SYK.couplingLaw n)
+info: SYK/RotationAudit.lean:46:0: 'SYK.measurePreserving_couplingRotation' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:47:0: @SYK.measurable_couplingRotation.{u_1} : ∀ {n : ℕ} {G : Type u_1} [inst : MeasurableSpace.{u_1} G]
+  (R : G → LinearIsometryEquiv.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n)),
+  (∀ (v : SYK.V n), Measurable.{u_1, 0} fun (g : G) => (R g) v) →
+    Measurable.{u_1, 0} fun (p : Prod.{0, u_1} (ResearchAtlas.Foundation.SYK.Quartet n → ℝ) G) =>
+      SYK.couplingRotation (R p.2) p.1
+info: SYK/RotationAudit.lean:48:0: 'SYK.measurable_couplingRotation' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:49:0: @SYK.gammaProd_perm : ∀ {n k : ℕ} {v : Fin k → SYK.V n},
+  (Pairwise.{0} fun (i j : Fin k) => Eq.{1} (Inner.inner.{0, 0} ℝ (v i) (v j)) 0) →
+    ∀ (σ : Equiv.Perm.{1} (Fin k)),
+      Eq.{1} (SYK.gammaProd (Function.comp.{1, 1, 1} v ⇑σ))
+        (HSMul.hSMul.{0, 0, 0} (Equiv.Perm.sign.{0} σ) (SYK.gammaProd v))
+info: SYK/RotationAudit.lean:50:0: 'SYK.gammaProd_perm' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:51:0: @SYK.gammaAlt_eq_gammaProd : ∀ {n k : ℕ} {v : Fin k → SYK.V n},
+  (Pairwise.{0} fun (i j : Fin k) => Eq.{1} (Inner.inner.{0, 0} ℝ (v i) (v j)) 0) →
+    Eq.{1} ((SYK.gammaAlt n k) v) (SYK.gammaProd v)
+info: SYK/RotationAudit.lean:52:0: 'SYK.gammaAlt_eq_gammaProd' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:53:0: @SYK.norm_gammaAlt_le : ∀ {n k : ℕ} (v : Fin k → SYK.V n),
+  LE.le.{0} (Norm.norm.{0} ((SYK.gammaAlt n k) v)) (∏ i : Fin k, Norm.norm.{0} (v i))
+info: SYK/RotationAudit.lean:54:0: 'SYK.norm_gammaAlt_le' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationAudit.lean:55:0: @SYK.gammaAlt_sub_le : ∀ {n k : ℕ} (v w : Fin k → SYK.V n),
+  LE.le.{0} (Norm.norm.{0} (HSub.hSub.{0, 0, 0} ((SYK.gammaAlt n k) v) ((SYK.gammaAlt n k) w)))
+    (HMul.hMul.{0, 0, 0}
+      (HMul.hMul.{0, 0, 0} (↑k)
+        (HPow.hPow.{0, 0, 0} (Max.max.{0} (Norm.norm.{0} v) (Norm.norm.{0} w)) (HSub.hSub.{0, 0, 0} k 1)))
+      (Norm.norm.{0} (HSub.hSub.{0, 0, 0} v w)))
+info: SYK/RotationAudit.lean:56:0: 'SYK.gammaAlt_sub_le' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

@@ -1,0 +1,116 @@
+\section{\Bi{从局部态到最优指数}{From local states to the sharp exponent}}\label{sec:exponent}
+
+\subsection{\Bi{两份态的加权不等式}{A weighted inequality for two states}}
+\Bi{下式使用普通张量积。两份费米系统上的相关算符可追溯到 Bravyi \cite{Bravyi}，近期也见 \cite{Tarabunga}。这里让每一个方向有自己的权重。}
+{We use the ordinary tensor product. Related operators on two copies of a fermionic system go back to Bravyi \cite{Bravyi} and also appear in \cite{Tarabunga}. Here each direction has its own weight.}
+
+\begin{lemma}\label{lem:weighted}
+\Bi{设 $\sigma,\sigma'$ 是两个宇称不变的局部密度矩阵，$a_S=\Tr(\sigma\beta_S)$，$a'_S=\Tr(\sigma'\beta_S)$。对任意实数 $u_i$ 有}
+{Let $\sigma,\sigma'$ be two parity-invariant local density matrices, with $a_S=\Tr(\sigma\beta_S)$ and $a'_S=\Tr(\sigma'\beta_S)$. For real $u_i$,}
+\begin{equation}\label{eq:weighted}
+ \left|\sum_S a_S a'_S \prod_{i\in S}u_i\right|
+       \le\prod_{i=1}^{d}\sqrt{1+u_i^2}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+\Bi{在 $\sigma\otimes\sigma'$ 下取下列有序乘积的期望}
+{Take the expectation in $\sigma\otimes\sigma'$ of the ordered product}
+\begin{equation*}
+ \prod_{i=1}^{d}\bigl(\id+\ii u_i\beta_i\otimes\beta_i\bigr).
+\end{equation*}
+\Bi{每个因子是 $\sqrt{1+u_i^2}$ 乘以酉矩阵。展开后奇次项消失，偶集 $S$ 项的相位 $\ii^{|S|}$ 正好等于两份 $\beta_S$ 的相位之积。因此期望是左边绝对值中的和。取算符范数界即得结论。}
+{Each factor is a unitary times $\sqrt{1+u_i^2}$. The odd terms in the expansion vanish. For even $S$ the phase $\ii^{|S|}$ is exactly the product of the two phases in $\beta_S$. The expectation is therefore the sum inside the absolute value. The operator norm bound proves the claim.}
+\end{proof}
+
+\begin{lemma}\label{lem:typical}
+\Bi{在方差条件 \eqref{eq:variance} 下，对应三种倾斜测度分别有}
+{Under the variance condition \eqref{eq:variance}, the three respective tilted measures satisfy}
+\begin{equation}\label{eq:sharp-tilt}
+ \begin{aligned}
+  D &\le (1+\sigma_D(c)^2)^m+\otilt
+     =\max\left\{1,\frac{4c}{1+2c}\right\}^{m}+\otilt,\\
+  Z(U)&\le (1+\sigma_q(c))^m+\otilt
+     =\left(\frac{1+2c}{1+c}\right)^m+\otilt,\\
+  |f|&\le \sigma_\eta(c)^m+\otilt
+     =\left(\frac{2c}{1+2c}\right)^{m/2}+\otilt .
+ \end{aligned}
+\end{equation}
+\end{lemma}
+\begin{proof}
+\Bi{在 \lref{lem:two-states} 选出的坐标中计算。三个统计量均与原标架相同。对纯度，把 \eqref{eq:two-states} 中 $F_S$ 的两个表达式相乘。两组互补，每个方向的权重恰出现一次。由 \eqref{eq:weighted}，}
+{Use the coordinates chosen in \lref{lem:two-states}. All three statistics are unchanged. For purity multiply the two expressions for $F_S$ in \eqref{eq:two-states}. The complementary groups contribute each weight exactly once. By \eqref{eq:weighted},}
+\begin{equation}\label{eq:purity-step}
+ D=\sum_S a_S a'_S\prod_{i\in S}s_i+\otilt
+   \le\prod_{i=1}^{d}\sqrt{1+s_i^2}+\otilt .
+\end{equation}
+\Bi{由于系数及 $s_i$ 一致有界，项数固定，误差仍趋零。对顶阶单项式，只需取 \eqref{eq:two-states} 中任一个表达式，并用 $|a_{[d]}|\le1$。}
+{The coefficients and $s_i$ are bounded and the number of terms is fixed, so the error still vanishes. For the top monomial use either expression in \eqref{eq:two-states} and $|a_{[d]}|\le1$.}
+
+\Bi{对最大本征值，取任意局部单位向量 $w$，置 $h_S=\langle w,\beta_S w\rangle$，它也是 $w$ 的宇称平均态的偶次系数。令 $p_S=\prod_{i\in S}\sqrt{s_i}$。将前述乘积取绝对值再开方，得 $|F_S|\le p_S|a_S a'_S|^{1/2}+\otilt$，其中在零点也可用 $|\sqrt{x}-\sqrt{y}|\le\sqrt{|x-y|}$。以指数 $4,4,2$ 使用 Hölder 不等式，再分别对相同的两份态应用 \eqref{eq:weighted}，权取 $u_i=\sqrt{s_i}$，得到}
+{For the largest eigenvalue take any local unit vector $w$ and put $h_S=\langle w,\beta_S w\rangle$, also the even coefficients after parity averaging $w$. Set $p_S=\prod_{i\in S}\sqrt{s_i}$. Taking absolute values and square roots of the product above gives $|F_S|\le p_S|a_S a'_S|^{1/2}+\otilt$, using $|\sqrt{x}-\sqrt{y}|\le\sqrt{|x-y|}$ even at zero. Apply Hölder with exponents $4,4,2$, then use \eqref{eq:weighted} for identical copies of each state with $u_i=\sqrt{s_i}$. This yields}
+\begin{equation*}
+ \begin{aligned}
+ \langle w,Aw\rangle
+   &\le \left(\sum_S p_S a_S^2\right)^{1/4}
+      \left(\sum_S p_S (a'_S)^2\right)^{1/4}
+      \left(\sum_S p_S h_S^2\right)^{1/2}+\otilt\\
+   &\le\prod_{i=1}^{d}\sqrt{1+s_i}+\otilt.
+ \end{aligned}
+\end{equation*}
+\Bi{因 $|h_S|\le1$，误差对 $w$ 一致。取上确界，再用 $d=2m$ 和 \eqref{eq:sigma} 即证。}
+{Since $|h_S|\le1$, the error is uniform in $w$. Take the supremum and apply $d=2m$ and \eqref{eq:sigma}.}
+\end{proof}
+
+\subsection{\Bi{对数矩与参数选择}{Logarithmic moments and choice of parameter}}
+\Bi{先任取满足 \eqref{eq:variance} 的态序列。对 \eqref{eq:tilt} 的每一种 $T$，令}
+{First take any sequence of states satisfying \eqref{eq:variance}. For each $T$ of \eqref{eq:tilt} set}
+\begin{equation*}
+ \Lambda_N(c)=\frac1N\log\E_U e^{cNT},\qquad
+ \Lambda_N(0)=0,\qquad \Lambda_N'(c)=\E_{\nu_c}T .
+\end{equation*}
+\Bi{固定 $q$ 或 $\eta$ 后 $T$ 一致有界，故求导成立。在 $[0,c]$ 上对导数用反向 Fatou 引理，便可将上极限移入积分号内得到上界。结合 \lref{lem:typical}、估计 $\log Z(U)\le T_q\le\log Z(U)+m\log(2)/q$ 及指数 Markov 不等式，对 \eqref{eq:events} 中的同一个 $b$ 得到}
+{For fixed $q$ or $\eta$, uniform boundedness of $T$ justifies differentiation and passage of the upper limit under the integral of the derivative on $[0,c]$ by reverse Fatou. Apply \lref{lem:typical}, the bounds $\log Z(U)\le T_q\le\log Z(U)+m\log(2)/q$, and exponential Markov. For the common $b$ in \eqref{eq:events}, the three resulting bounds are}
+\begin{equation}\label{eq:moment-integral}
+ \begin{aligned}
+ \limsup_N\frac1N\log\Prob_U(\mathcal D_b)
+ &\le m\int_0^c \log\max\left\{1,\frac{4s}{1+2s}\right\}\dif s
+       -cm\log(1+b^2),\\
+ \limsup_N\frac1N\log\Prob_U(\mathcal Z_b)
+ &\le m\int_0^c\log\frac{1+2s}{1+s}\,\dif s
+       -cm\log(1+b)+\frac{cm\log 2}{q},\\
+ \limsup_N\frac1N\log\Prob_U(\mathcal F_b)
+ &\le \int_0^c\log\left(\eta+\left(\frac{2s}{1+2s}\right)^m\right)\dif s
+        -c\log(\eta+b^{2m}).
+ \end{aligned}
+\end{equation}
+\Bi{令第二式的 $q\to\infty$，第三式的 $\eta\downarrow0$。后一个积分的被积函数介于 $m\log(2s/(1+2s))$ 与 $\log 2$ 之间，前者在零点可积。这两个极限都在取 $N$ 的上极限之后进行。}
+{Send $q\to\infty$ in the second bound and $\eta\downarrow0$ in the third. The last integrand lies between $m\log(2s/(1+2s))$ and $\log 2$, and the former is integrable at zero. Both limits follow the upper limit in $N$.}
+
+\Bi{按公式的次序分别取}
+{In order, take}
+\begin{equation}\label{eq:optimizers}
+ c_D=\frac{1+b^2}{2(1-b^2)},\qquad
+ c_Z=\frac{b}{1-b},\qquad
+ c_f=\frac{b^2}{2(1-b^2)} .
+\end{equation}
+\Bi{这些取值使各右端关于 $c$ 的导数为零，且 $c_D>1/2$。为核对常数，代入后将右端除以 $m$，再对 $b$ 求导。由驻点条件，只剩下}
+{These choices annul the respective derivatives in $c$, with $c_D>1/2$. To check the constants, divide each optimized right side by $m$ and differentiate in $b$. By stationarity the only contributions are}
+\begin{equation*}
+ -c_D\frac{2b}{1+b^2}=-\frac{c_Z}{1+b}=-\frac{2c_f}{b}
+ =-\frac{b}{1-b^2}.
+\end{equation*}
+\Bi{当 $b\downarrow0$，三个值都趋零，对第三式用 $b^2\log b\to0$。故三条指数上界都等于 $\frac m2\log(1-b^2)$。}
+{All three values tend to zero as $b\downarrow0$, using $b^2\log b\to0$ in the last case. Thus all three exponential upper bounds equal $\frac m2\log(1-b^2)$.}
+
+\subsection{\Bi{上确界的次序}{Order of the supremum}}
+\Bi{上述证明对每一个满足方差条件的态序列成立。若在某维数概率上确界为正，选取概率至少为该上确界一半的态，这只引入 $N^{-1}\log2$ 的误差。故上界对满足方差条件的态一致，且对三个事件的并仍成立。}
+{The argument applies to every sequence obeying the variance condition. Whenever the probability supremum at a given dimension is positive, choose a state achieving at least half that supremum. This costs only $N^{-1}\log2$. The bounds are therefore uniform over such states and extend to the union of the three events.}
+
+\Bi{现在给定任意态，应用 \lref{lem:tree}。因为 $d$ 固定，系数误差在向量二范数及局部矩阵算符范数下均为 $O_m(N^{-1/8})$。由三角不等式、最大本征值的次可加性和权重和至多为一，对所有标架有}
+{Now apply \lref{lem:tree} to an arbitrary state. Since $d$ is fixed, the coefficient error gives an $O_m(N^{-1/8})$ error in Euclidean norm and in local matrix operator norm. By the triangle inequality, subadditivity of the largest eigenvalue and total weight at most one, for every frame we have}
+\begin{equation*}
+ V^\omega(U)\le\max_h V^{\omega_h}(U)+O_m(N^{-1/8})
+ \qquad\bigl(V=\sqrt D,\,Z,\,|f|\bigr).
+\end{equation*}
+\Bi{固定 $0<b'<b$。充分大 $N$ 时，原态在 $b$ 处的并事件蕴含至少一个保留叶子在 $b'$ 处的并事件。叶子与标架无关，个数的对数为 $o(N)$。先取并集界，再令 $b'\uparrow b$，得到 \tref{thm:frame} 的任意态上界。}
+{Fix $0<b'<b$. For large $N$ the union event at $b$ for the original state implies the union event at $b'$ for some retained leaf. The leaves are fixed before the frame is drawn and the logarithm of their number is $o(N)$. A union bound followed by $b'\uparrow b$ proves the arbitrary-state upper bound in \tref{thm:frame}.}

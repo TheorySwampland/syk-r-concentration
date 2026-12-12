@@ -1,0 +1,71 @@
+\section{\Bi{真空达到共同速率}{The vacuum attains the common rate}}\label{sec:vacuum}
+
+\Bi{取正宇称真空 $\Omega=|0\rangle^{\otimes n}$。记第 $a$ 个自旋上的 Pauli $Z$ 矩阵为 $Z_a$，则 $Z_a\Omega=\Omega$。由于 $\ii\gamma_{2a-1}\gamma_{2a}=-Z_a$，而来自不同模式的两个生成元的乘积会翻转自旋，真空的实协方差矩阵为}{Take the positive-parity vacuum $\Omega=|0\rangle^{\otimes n}$. Write $Z_a$ for the Pauli $Z$ matrix acting on spin $a$, so $Z_a\Omega=\Omega$. Since $\ii\gamma_{2a-1}\gamma_{2a}=-Z_a$ and a product of two generators from different modes flips spins, the real covariance matrix of the vacuum is}
+\begin{equation*}
+    \Gamma_{ab}=\frac{\ii}{2}\langle\Omega,[\gamma_a,\gamma_b]\Omega\rangle,
+    \qquad \Gamma=J_0^{\oplus N/2},
+    \qquad J_0=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\end{equation*}
+\Bi{特别地，$\Gamma$ 既斜对称又正交。对每个偶数基数的 $S\subseteq[d]$，有}{In particular, $\Gamma$ is both skew-symmetric and orthogonal. For every $S\subseteq[d]$ of even cardinality,}
+\begin{equation}\label{eq:vacuum-pfaffian}
+    F_S(U)=\Pf\bigl((U^{\mathsf{T}}\Gamma U)_{S,S}\bigr),
+    \qquad \Pf(\varnothing)=1.
+\end{equation}
+\Bi{由配对展开，右侧是所选各列的交替多线性函数。因此只须检验递增的坐标输入。若某个坐标的配对坐标缺失，则对应自旋被翻转，且协方差子矩阵有一行全零。若坐标全部成对出现，则每一对在两侧都贡献 $-1$。}{The pairing expansion makes the right-hand side alternating and multilinear in the selected columns. It thus suffices to check increasing lists of coordinate vectors. If a coordinate lacks its partner, the corresponding spin is flipped and the covariance submatrix has a zero row. If all coordinates occur in pairs, each pair contributes $-1$ on both sides.}
+
+\begin{lemma}\label{lem:vacuum-frame}
+\Bi{固定 $0<r<1$。存在标架事件 $\mathcal{G}_N(r)$，其概率满足}{For fixed $0<r<1$, there are frame events $\mathcal{G}_N(r)$ with}
+\begin{equation*}
+    \log\Prob_U\bigl(\mathcal{G}_N(r)\bigr)
+    =\frac{mN}{2}\log(1-r^2)+O_{m,r}(\log N).
+\end{equation*}
+\Bi{在这些事件上，$\|U^{\mathsf{T}}\Gamma U-rJ_0^{\oplus m}\|_{\op}=O_m(N^{-1/4})$。}{On these events, $\|U^{\mathsf{T}}\Gamma U-rJ_0^{\oplus m}\|_{\op}=O_m(N^{-1/4})$.}
+\end{lemma}
+
+\begin{proof}
+\Bi{按顺序逐对抽取标架列。记 $\eta=N^{-1/4}$。在第 $j$ 步，给定前 $2j-2$ 列，记其集合为 $\mathcal{W}$，令 $u=v_{2j-1}$、$v=v_{2j}$。第一列 $u$ 均匀分布在前列的正交补的单位球面上，该正交补的维数为 $k=N-2j+2$。先要求}{Draw the frame columns in successive pairs. Set $\eta=N^{-1/4}$. At step $j$, condition on the first $2j-2$ columns, denote their set by $\mathcal{W}$, and write $u=v_{2j-1}$, $v=v_{2j}$. The column $u$ is uniform on the unit sphere of the orthogonal complement of the earlier columns, of dimension $k=N-2j+2$. First require}
+\begin{equation*}
+    |\langle u,\Gamma w\rangle|\le\eta
+    \qquad (w\in\mathcal{W}).
+\end{equation*}
+\Bi{由旋转不变性，$u$ 沿正交补中各单位方向的条件二阶矩均为 $1/k$。因而上述每个内积的条件二阶矩至多为 $1/k$，故失败概率至多为 $(2j-2)/(k\eta^2)=O_m(N^{-1/2})$。令 $\Pi$ 为到 $\mathcal{W}\cup\{u\}$ 的正交补的正交投影。由 $\Gamma u\perp u$，}{By rotational invariance, the conditional second moment of $u$ in every unit direction of the complement equals $1/k$. Each inner product above thus has conditional second moment at most $1/k$, so the failure probability is at most $(2j-2)/(k\eta^2)=O_m(N^{-1/2})$. Let $\Pi$ project orthogonally onto the orthogonal complement of $\mathcal{W}\cup\{u\}$. Since $\Gamma u\perp u$,}
+\begin{equation*}
+    \|\Pi\Gamma u\|^2
+    =1-\sum_{w\in\mathcal{W}}\langle u,\Gamma w\rangle^2
+    \ge 1-(2j-2)\eta^2.
+\end{equation*}
+\Bi{因此对充分大的 $N$，单位向量 $h=\Pi\Gamma u/\|\Pi\Gamma u\|$ 满足 $\|h-\Gamma u\|=O_m(\eta)$。}{Thus for all sufficiently large $N$, the unit vector $h=\Pi\Gamma u/\|\Pi\Gamma u\|$ satisfies $\|h-\Gamma u\|=O_m(\eta)$.}
+
+\Bi{再给定 $u$，第二列 $v$ 均匀分布在 $\Pi$ 的像的单位球面上，环境维数为 $k-1$。写}{Conditional also on $u$, the column $v$ is uniform on the unit sphere in the range of $\Pi$, of dimension $k-1$. Write}
+\begin{equation*}
+    v=yh+\sqrt{1-y^2}\,z,
+    \qquad y=\langle v,h\rangle.
+\end{equation*}
+\Bi{在此参数化下，$z$ 的 $k-3$ 个切向长度因子均为 $\sqrt{1-y^2}$，沿 $y$ 的正交长度因子为 $1/\sqrt{1-y^2}$。因此 $y$ 的密度为 $c_k(1-y^2)^{(k-4)/2}$，条件于 $y$ 的 $z$ 均匀分布在 $\operatorname{im}(\Pi)\cap h^\perp$ 的单位球面上。对 $|y|\le k^{-1/2}$ 积分可得 $c_k\le C\sqrt{k}$，而 $c_k\ge1/2$。要求 $r\le y\le r+1/N$。对充分大的 $N$，此区间的条件概率 $p_{k,N}$ 满足}{This parametrization scales the $k-3$ tangent directions of $z$ by $\sqrt{1-y^2}$ and the orthogonal $y$ direction by $1/\sqrt{1-y^2}$. Thus $y$ has density $c_k(1-y^2)^{(k-4)/2}$. Given $y$, the vector $z$ is uniform on the unit sphere in $\operatorname{im}(\Pi)\cap h^\perp$. Integration over $|y|\le k^{-1/2}$ gives $c_k\le C\sqrt{k}$, while $c_k\ge1/2$. Require $r\le y\le r+1/N$. For all sufficiently large $N$, the conditional probability $p_{k,N}$ of this interval satisfies}
+\begin{equation*}
+    \frac{c_k}{N}\bigl(1-(r+1/N)^2\bigr)^{(k-4)/2}
+    \le p_{k,N}\le
+    \frac{c_k}{N}(1-r^2)^{(k-4)/2}.
+\end{equation*}
+\Bi{因 $k=N+O_m(1)$ 且 $r<1$ 固定，故 $\log p_{k,N}=(N/2)\log(1-r^2)+O_{m,r}(\log N)$。}{Since $k=N+O_m(1)$ and $r<1$ is fixed, $\log p_{k,N}=(N/2)\log(1-r^2)+O_{m,r}(\log N)$.}
+
+\Bi{最后要求所有 $w\in\mathcal{W}$ 都满足 $|\langle z,\Gamma w\rangle|\le\eta$。对区间内每个 $y$，同一二阶矩估计给出至多 $(2j-2)/((k-2)\eta^2)$ 的条件失败概率。由 $\langle\Gamma u,\Gamma w\rangle=0$ 得 $|\langle h,\Gamma w\rangle|=O_m(\eta)$，从而 $|\langle v,\Gamma w\rangle|=O_m(\eta)$。当前块的上三角元为}{Finally require $|\langle z,\Gamma w\rangle|\le\eta$ for all $w\in\mathcal{W}$. For every $y$ in the interval, the same second moment estimate bounds the conditional failure probability by $(2j-2)/((k-2)\eta^2)$. Since $\langle\Gamma u,\Gamma w\rangle=0$, we have $|\langle h,\Gamma w\rangle|=O_m(\eta)$ and hence $|\langle v,\Gamma w\rangle|=O_m(\eta)$. The upper off-diagonal entry of the current block is}
+\begin{equation*}
+    u^{\mathsf{T}}\Gamma v=-\langle\Gamma u,v\rangle
+    =-y\|\Pi\Gamma u\|=-r+O_m(N^{-1/2}).
+\end{equation*}
+\Bi{令 $\mathcal{G}_N(r)$ 为全部 $m$ 步都满足上述要求的事件。逐项误差给出所述算符范数界，因为 $m$ 固定。各步的条件成功概率都介于 $(1-C_m N^{-1/2})p_{k,N}$ 与 $p_{k,N}$ 之间，对既有标架一致。逐步迭代这两个界即得概率公式。}{Let $\mathcal{G}_N(r)$ be the event that all requirements hold at all $m$ steps. The entrywise errors imply the operator norm bound since $m$ is fixed. At each step the conditional probability of success lies between $(1-C_m N^{-1/2})p_{k,N}$ and $p_{k,N}$ uniformly in the earlier frame. Iterating these bounds proves the probability formula.}
+\end{proof}
+
+\Bi{现在固定 $0<b<r<1$。在 $\mathcal{G}_N(r)$ 上，由 \eqref{eq:vacuum-pfaffian}，若 $S$ 是 $q$ 个完整列对的并，则 $F_S=(-r)^q+o(1)$，其余非空偶数基数的 $S$ 均有 $F_S=o(1)$。这些误差在事件上一致。令 $T_a=\beta_{\{2a-1,2a\}}=\ii\beta_{2a-1}\beta_{2a}$。由局部基展开式 \eqref{eq:expansion}，}{Now fix $0<b<r<1$. On $\mathcal{G}_N(r)$, equation \eqref{eq:vacuum-pfaffian} gives $F_S=(-r)^q+o(1)$ if $S$ is a union of $q$ complete column pairs, and $F_S=o(1)$ for every other even set $S$. These errors are uniform on the event. Put $T_a=\beta_{\{2a-1,2a\}}=\ii\beta_{2a-1}\beta_{2a}$. The local basis expansion \eqref{eq:expansion} gives}
+\begin{equation*}
+    A=\prod_{a=1}^m(\id-rT_a)+o(1),
+    \qquad D=\sum_{q=0}^m\binom{m}{q}r^{2q}+o(1)=(1+r^2)^m+o(1).
+\end{equation*}
+\Bi{第一式的误差按算符范数计。各 $T_a$ 是局部的 $-Z_a$，在局部真空上的本征值均为 $-1$。因此 $Z(U)=(1+r)^m+o(1)$，同时 $f=(-r)^m+o(1)$。充分大的 $N$ 下，\eqref{eq:events} 中的三个严格不等式在同一事件上成立，故}{The first error is in operator norm. The $T_a$ are the local operators $-Z_a$ and all have eigenvalue $-1$ on the local vacuum. Thus $Z(U)=(1+r)^m+o(1)$ and $f=(-r)^m+o(1)$. For all sufficiently large $N$ the three strict inequalities in \eqref{eq:events} hold on the same event, so}
+\begin{equation*}
+    \liminf_{N\to\infty}\frac{1}{N}\log
+    \Prob_U\bigl(\mathcal{D}_b^{\Omega}\cap\mathcal{Z}_b^{\Omega}\cap\mathcal{F}_b^{\Omega}\bigr)
+    \ge -I_m(r).
+\end{equation*}
+\Bi{令 $r\downarrow b$，交事件的下界即为 $-I_m(b)$。与并事件的一致上界合并，便得到 \tref{thm:frame} 中的共同速率。}{Letting $r\downarrow b$ gives the lower bound $-I_m(b)$ for the intersection. Together with the uniform upper bound for the union, this proves the common rate in \tref{thm:frame}.}
