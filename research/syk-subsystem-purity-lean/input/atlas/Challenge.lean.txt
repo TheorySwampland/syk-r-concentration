@@ -1,0 +1,20 @@
+module
+
+public import ResearchAtlas.Atlas0063SykStrongSubsystemEth.Definition
+
+@[expose] public section
+
+open Filter ResearchAtlas.Foundation.SYK
+open scoped Topology
+
+namespace ResearchAtlas.Atlas0063SykStrongSubsystemEth
+
+/-- For each fixed nonempty subsystem the worst positive-parity central-band
+eigenstate approaches the infinite-temperature local state in probability. -/
+theorem central_band_strong_subsystem_eth :
+    ∀ m : ℕ, 1 ≤ m → ∀ ε : ℝ, 0 < ε →
+      Tendsto (fun j => couplingLaw (spinCount j)
+        {J | worstDefect m (spinCount j) J > ε}) atTop (𝓝 0) := by
+  sorry
+
+end ResearchAtlas.Atlas0063SykStrongSubsystemEth
