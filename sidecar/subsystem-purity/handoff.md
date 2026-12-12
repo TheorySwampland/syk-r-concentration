@@ -1,6 +1,6 @@
 # 私阅交接
 
-本页只作仓内续接，不在匿名清单中。交付入口为 [README](README.md)。稿件、译文、证据及上游归属均集中于本目录。只在本目录做路径提交，保留原同步机制。尚未公开、推送、上传或投稿，待审阅。
+本页只作仓内续接，不在匿名清单中。交付入口为 [README](README.md)。可直接解开[独立匿名私阅包](output/subsystem-purity.zip)，从内附的 `README.md` 开始。稿件、译文、证据及上游归属均集中于本目录。只在本目录做路径提交，保留原同步机制。尚未公开、推送、上传或投稿，待审阅。
 
 ## 固定来源
 
@@ -50,7 +50,7 @@ done
 uv run --no-project python -B script/check.py --compiled
 ```
 
-匿名审阅目录由本目录的 Git 树导出，`.gitattributes` 排除本页与仓内辅助规则。不要打包工作区的编译日志、SyncTeX、临时目录或版本历史。以下命令创建一个新的本地副本，不生成待发布的压缩包。
+匿名审阅目录由本目录的 Git 树导出，`.gitattributes` 排除本页、仓内辅助规则和外层私阅包。不要打包工作区的编译日志、SyncTeX、临时目录或版本历史。以下命令创建一个新的本地副本。
 
 ```sh
 mkdir -p tmp
@@ -58,3 +58,17 @@ review=$(mktemp -d ./tmp/review.XXXXXX)
 git -C ../.. archive HEAD:sidecar/subsystem-purity | tar -xf - -C "$review"
 uv run --no-project python -B "$review/script/check.py"
 ```
+
+## 匿名副本
+
+私阅包只取 `9e5e3e1ead9d6b02907d53e7ee94ccad4d9f7b18` 的本目录 Git 树，含 185 个清单项目和清单本身。已核对 ZIP 目录、时间戳、无注释及逐文件内容，并从解压后的副本运行校验。四份 PDF 和 TeX 与正文定稿一致。该 ZIP 的 SHA-256 为 `eb0892703c94017c4ecf472a4e0291ab117c62d84bd7bf793e3a33bd5ae422c4`，本机可如下复现。其他版本的 Git 或压缩库可能改变外层二进制摘要，内层文件仍按清单校验。
+
+```sh
+mkdir -p tmp
+TZ=UTC git -C ../.. archive --format=zip --prefix=subsystem-purity/ \
+    --mtime=2026-12-12T00:00:00Z \
+    9e5e3e1ead9d6b02907d53e7ee94ccad4d9f7b18:sidecar/subsystem-purity > tmp/subsystem-purity.zip
+shasum -a 256 tmp/subsystem-purity.zip
+```
+
+此后若改稿，应重新校验四份 PDF 及清单，再从所选提交的子树更新私阅包和本页。单凭编译记录仍不能声称整题已验收。
