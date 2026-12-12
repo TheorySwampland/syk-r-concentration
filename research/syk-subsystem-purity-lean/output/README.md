@@ -8,7 +8,7 @@ Use an isolated copy of this directory. Install the toolchain with elan. The com
 
 ```sh
 lake exe cache get
-LEAN_NUM_THREADS=1 lake build +SYK.TwoCopyAudit
+LEAN_NUM_THREADS=1 lake build +SYK.SelectedAudit
 ```
 
 The audit modules contain `#check @...` and `#print axioms` commands. Consult [the state file](../work/STATE.md) for which targets have actually passed. A pre-existing private comparator dependency of the original Atlas package is unused by the two copied modules and is omitted from this package. No code depends on the original directory structure.
