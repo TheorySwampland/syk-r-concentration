@@ -215,7 +215,7 @@ theorem colL_eq_contractionL (ρ : SpinMat n) {v : Fin (2*m) → V n}
       ((congrArg (fun u : Finset (Fin (2*m)) => insert j (insert i u)) hst).trans (recover t ht))
   · intro t ht
     obtain ⟨hi,hj,he⟩ := (mem_filter.mp ht).2
-    have hj' : j ∉ insert i t := by simp [hij.symm,hj]
+    have hj' : j ∉ insert i t := by simp [Ne.symm hij,hj]
     have he' : Even (insert j (insert i t)).card := by
       rw [card_insert_of_notMem hj', card_insert_of_notMem hi]
       exact he.add even_two

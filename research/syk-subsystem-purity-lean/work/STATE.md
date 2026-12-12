@@ -105,3 +105,8 @@
 05:01 UTC。`+SYK.ParsevalChangeAudit` 退出 0。新增正文 ParsevalPair 300 行和 PrefixChange 152 行，分别 1.6、1.5 秒。两份查询 60 行，[局部纯度](audit/ParsevalAudit.txt) 22 个类型、20 项公理，[标架变化](audit/ParsevalChangeAudit.txt) 3 个类型、3 项公理，均只见标准三项。任意局部正交变换的纯度不变性和单、双收缩的迹恒等式已通过。ParsevalPair 有未用节变量及战术风格提示。
 
 05:02 UTC。`+SYK.RotationResidualAudit` 退出 0。新增 RotationBivector、RotationResidualOperator、RotationGradient、RotationOrdered 共 1,198 行，增量分别为 6.9、2.7、1.7、1.1 秒，另有 84 行查询。[交替形式](audit/RotationFormAudit.txt) 5 项、[余项与置换](audit/RotationResidualAudit.txt) 24 项传递公理仅标准三项。部分文件有未用节变量及简化提示。对低方差态及 $k$ 个偶数个冻结方向，在含该组方向的正交族中余项平方和至多 $2N\delta_N+2k$。投影外的两项按行和列分别处理。已传至同一固定基的算子尾界，并证明换序后的符号和二次响应恒等式。
+
+05:04 UTC。核验两个交汇点。
+
+* `+SYK.ParsevalRotationAudit` 退出 0。ParsevalRotation 及 ParsevalGradient 共 537 行，增量 6.7、1.4 秒，查询 26 行 2.3 秒。[12 个类型、10 次传递公理](audit/ParsevalRotationAudit.txt) 仅列标准三项。小矩阵的协变及重复列为零的带序收缩已接至标架梯度。部分节变量和战术有提示。
+* `+SYK.TiltPairAudit` 退出 0。ColumnSurrogate、SurrogateTest 和 TiltPairTail 共 939 行，增量 1.3、1.8、1.7 秒，查询 28 行 0.952 秒。[11 项实录](audit/TiltPairAudit.txt) 仅标准三项。验证了实际标架上低方差条件下的双列残差尾界和 $L$ 的符号。测试的最终并集以及两份态组合仍待主端验收。

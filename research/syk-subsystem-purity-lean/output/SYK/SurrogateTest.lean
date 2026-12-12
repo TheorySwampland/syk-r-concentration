@@ -400,7 +400,7 @@ theorem Fibre.colProbe_tail (B : Fibre X i ρ R)
     norm_num
   have h := adaptive_residual_tail ρ.val (gammaLin n) ρ.property.1 ρ.property.2
     gamma_scaled_isometry (by norm_num : (1:ℝ) ≤ 4) hi K
-    (finrank_surrogateSpan ρ.val v i) hg (columnCost_nonneg hc) r J hJ hiJ v hv ε hε
+    (finrank_surrogateSpan ρ.val v i) hg (columnCost_nonneg hc) r J hJ hiJ hr v hv ε hε
   have he (g : Aux X i) : colProbe ρ.val (u g) (2*c) i s J =
       residualWord ρ.val (gammaLin n) s i G r J v g :=
     colProbe_update (2*c) i ρ.val v (R (draw X i hX g)) s J

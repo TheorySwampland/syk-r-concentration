@@ -8,7 +8,7 @@
 | --- | ---: | --- | ---: |
 | 有限维不变球面与二次倾斜 | 见下项合计 | [TiltAudit](../output/SYK/TiltAudit.lean) | 20 |
 | 实际混态、Haar 标架与单列长度 | 前两项共 1,773 | [TiltBoundAudit](../output/SYK/TiltBoundAudit.lean) | 20 |
-| 两列变分、实际余项与 $L$ | 336 | [TiltPairAudit](../draft/Tilt/SYK/TiltPairAudit.lean) | 11 |
+| 两列变分、实际余项与 $L$ | 336 | [TiltPairAudit](../output/SYK/TiltPairAudit.lean) | 11 |
 
 共 15 个正文文件 2,109 行，含注释、导入和下述 OpenAI 适配。另有 3 个审计文件 121 行。4 个上游查阅原件不计入新增正文。静态检查按本单元目录映射展开，3 个审计入口分别能找到 9、43、72 个 `SYK` 模块，计入口本身。未见缺失导入、循环或显式占位，51 对 `#check @...` 与 `#print axioms` 相互配套。静态检查不能判定 Lean 接受证明，也不能判定各声明实际依赖的公理。
 
@@ -49,7 +49,7 @@ $$
  \le 2^{2m-2} C\,\frac{(1+2c)^2}{\delta^4}.
 $$
 
-* [双列尾界](../draft/Tilt/SYK/TiltPairTail.lean) 额外要求 [`Quadratic.Good n ρ`](../output/SYK/MomentUpper.lean)。在固定 $i\ne j$ 和含 $j$ 的偶支撑 $S$ 上，取 $\epsilon>0$，`pairRemainder_tail` 的上界为
+* [双列尾界](../output/SYK/TiltPairTail.lean) 额外要求 [`Quadratic.Good n ρ`](../output/SYK/MomentUpper.lean)。在固定 $i\ne j$ 和含 $j$ 的偶支撑 $S$ 上，取 $\epsilon>0$，`pairRemainder_tail` 的上界为
 
 $$
  \nu_c\{\|R^S_{ji}g_i\|>\epsilon\}
@@ -57,18 +57,18 @@ $$
        \left(2N^{-1/8}+\frac{4m}N\right).
 $$
 
-当 $i\notin S$ 时变分恰为零。当 $i\in S$ 时，使用 [`slotOperator_frob`](../draft/Rotation/RotationResidualOperator.lean) 中 $2N\delta_N+2|S\setminus\{i,j\}|$ 的平方 Frobenius 界，其中 $\delta_N=N^{-1/8}$。含固定尾列的行和列均已包括。这里要求的低方差条件正是 [角度稿](../input/angular.md) 的二次观测量条件。`pairCost_tendsto` 只对固定 $m,c,\epsilon$ 取极限，概率不等式本身要求 $\epsilon>0$。
+当 $i\notin S$ 时变分恰为零。当 $i\in S$ 时，使用 [`slotOperator_frob`](../output/SYK/RotationResidualOperator.lean) 中 $2N\delta_N+2|S\setminus\{i,j\}|$ 的平方 Frobenius 界，其中 $\delta_N=N^{-1/8}$。含固定尾列的行和列均已包括。这里要求的低方差条件正是 [角度稿](../input/angular.md) 的二次观测量条件。`pairCost_tendsto` 只对固定 $m,c,\epsilon$ 取极限，概率不等式本身要求 $\epsilon>0$。
 
 ## 原稿对应
 
 | 原稿 | 候选源码及范围 |
 | --- | --- |
 | (3)–(5) | [TiltColumn](../output/SYK/TiltColumn.lean) 的 `colRep_inner` 给全空间 Riesz 表示，`colFixed_update` 给不变的 $A_i$。[TiltFibre](../output/SYK/TiltBound.lean) 的 `pull` 在冻结列的正交补上作投影，`column_fibre` 对所有新列输入给出质量、平方和、梯度和预测向量四个等式。用到了 `frame_column_le_half`。 |
-| (6)–(7) 与 (17) | [TiltPair](../draft/Tilt/SYK/TiltPairTail.lean) 复用 [双列置首](../draft/Rotation/RotationGradient.lean)。同一置换符号进入 `pairScale` 与余项，固定次序为 $j,i$。[TiltPairL](../draft/Tilt/SYK/TiltPairTail.lean) 的 `colL_eq_contractionL` 通过删除和重插两个下标得到 (7)，含 $L_{ii}=0$。 |
+| (6)–(7) 与 (17) | [TiltPair](../output/SYK/TiltPairTail.lean) 复用 [双列置首](../output/SYK/RotationGradient.lean)。同一置换符号进入 `pairScale` 与余项，固定次序为 $j,i$。[TiltPairL](../output/SYK/TiltPairTail.lean) 的 `colL_eq_contractionL` 通过删除和重插两个下标得到 (7)，含 $L_{ii}=0$。 |
 | (10)–(13) | 用球面分部积分直接得到 (11) 残差的二阶矩和 (12) 的有限尾界。没有形式化 (10) 再给定 $z_i$ 时的条件分布，也未重演 (13) 的 Laplace 极大点紧性论证。`Form.projection_error_tail` 可取 $P=\operatorname{im}M$。 |
 | (14)–(15) | `predictor_cone` 与 `predictor_inner_error` 给出推导 (15) 所需的两条确定性估计。`cutoff_identity` 给出 $1+Y=\max(1,4c/(1+2c))$。 |
 | 单列到全标架 | [TiltTransport](../output/SYK/TiltTransport.lean) 复用 `RightFrame.independent_integral`。对原权重先乘回归一化分母，积分 $1_S w-Cw$。只要求实际事件及权重联合可测。[TiltPurity](../output/SYK/TiltBound.lean) 的 `frameTilt_initial` 与 `tilted_column_event` 对齐 `samplePurity` 与原始正交 Haar 标架。 |
-| (16) 及以后 | `Fibre.residual_moment` 针对给定其余列的每个固定测试方向。`column_operator_tail` 要求算子不随新列变化且实际事件可测。应用到取决于新列的测试需要另证有限维张成或类似控制。后续 [固定测试](../draft/TwoCopy/SYK/FixedProbeTail.lean) 使用双列尾界和长度界。 |
+| (16) 及以后 | `Fibre.residual_moment` 针对给定其余列的每个固定测试方向。`column_operator_tail` 要求算子不随新列变化且实际事件可测。应用到取决于新列的测试需要另证有限维张成或类似控制。后续 [固定测试](../output/SYK/FixedProbeTail.lean) 使用双列尾界和长度界。 |
 
 以上估计没有断言各残差独立，也没有单独证明 (9)、任意态纯度最优尾率、全带推论或原题趋零目标。
 
@@ -78,7 +78,7 @@ $$
 * [GDM CoordinateByParts](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Probability/Moments/SphericalKhinchin/CoordinateByParts.lean) 处理单坐标及维数平移，不能直接覆盖有偏轴二次项的权重。[RotationAveraging](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Geometry/Sphere/RotationAveraging.lean) 可接球面测度，但会引入整条球面分布依赖，本分支直接使用已写入的 `haar_direction_map`。两文件均只查阅。对应 Lean 4.36.0，mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`，参见 [PaperLib Apache 2.0](../output/license/PaperLib)。Anthropic 及其它专业项目见 [单元查重记录](Upstream.md)。没有从外部导入候选定理、公理或题面。
 * 上列四个原文件在 [draft/Tilt](../draft/Tilt/) 中。从单元根目录运行 `shasum -a 256 -c draft/Tilt/SHA256SUMS` 已全部匹配。两份许可与本机固定版本索引副本逐字节一致。
 * 主端按 [入口](../ENTRY.md) 当前资源安排逐模块验收，先 `SYK.TiltAudit`，再 `SYK.TiltBoundAudit`。可单独从 `SYK.TiltRotation`、`SYK.TiltQuadratic` 定位求导接口问题。若正文统一转移至草稿区，在隔离副本中按文件名恢复到 `output/SYK/`。
-* 第三层额外恢复 [Rotation](Rotation.md) 所列 `RotationResidual`、`RotationBivector`、`RotationResidualGood`、`RotationFullResidual`、`RotationResidualOperator`、`RotationTilt`、`RotationGradient`，以及 [ColumnSurrogate](../draft/TwoCopy/SYK/ColumnSurrogate.lean)、[SurrogateBound](../draft/TwoCopy/SYK/SurrogateTest.lean)、[ParsevalPair](../output/SYK/ParsevalPair.lean) 和 [四个 TiltPair 文件](../draft/Tilt/SYK/)。这些文件按模块名共同放入 `output/SYK/` 后，`SYK.TiltPairAudit` 可作为拟验收入口。`SYK.TiltPairTail` 本身无需 `ParsevalPair`。上游查阅原件不进入 Lean 搜索路径。
+* 第三层额外恢复 [Rotation](Rotation.md) 所列 `RotationResidual`、`RotationBivector`、`RotationResidualGood`、`RotationFullResidual`、`RotationResidualOperator`、`RotationTilt`、`RotationGradient`，以及 [ColumnSurrogate](../output/SYK/ColumnSurrogate.lean)、[SurrogateBound](../output/SYK/SurrogateTest.lean)、[ParsevalPair](../output/SYK/ParsevalPair.lean) 和 [四个 TiltPair 文件](../draft/Tilt/SYK/)。这些文件按模块名共同放入 `output/SYK/` 后，`SYK.TiltPairAudit` 可作为拟验收入口。`SYK.TiltPairTail` 本身无需 `ParsevalPair`。上游查阅原件不进入 Lean 搜索路径。
 
 ## English proof note
 

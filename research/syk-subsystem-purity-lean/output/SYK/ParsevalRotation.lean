@@ -260,7 +260,7 @@ theorem contractionX_rotateColumns (h : m ≤ n) {v : Fin (2*m) → V n}
   rw [columnMatrix_congruence_apply, contractionX_trace _ hh' hp', frameReduction_rotateColumns h hv A hA hW]
   rw [halfComm_conjugate _ (column_intertwine hW i) (majorana_hermitian _) (gamma_hermitian _),
     halfComm_conjugate _ (column_intertwine hW j) (majorana_hermitian _) (gamma_hermitian _),
-    conjTranspose_mul, conjTranspose_mul, conjTranspose_conjTranspose, ← Matrix.mul_assoc,
+    conjTranspose_mul, conjTranspose_mul, conjTranspose_conjTranspose, ← Matrix.mul_assoc Wᴴ _ W,
     trace_conjugate_product _ hu, halfComm_gram_gamma, Finset.mul_sum]
   refine Finset.sum_congr rfl fun a _ => ?_
   rw [Finset.mul_sum]

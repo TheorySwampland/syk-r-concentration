@@ -91,7 +91,7 @@ theorem frameCoeff_update_front (ρ : SpinMat n) {v : Fin (2*m) → V n}
     rw [List.length_cons, Finset.length_sort, Finset.card_erase_add_one hi]
   rw [frameCoeff, ite_eq_left he, hp, Matrix.mul_smul, trace_smul,
     mul_smul_comm, Complex.smul_re, frontCoeff, orderedCoeff,
-    ite_eq_left ⟨hl.symm ▸ he, hn⟩, hl, List.map_cons, List.prod_cons, Function.comp_apply]
+    ite_eq_left ⟨hl.symm ▸ he, hn⟩, hl, List.map_cons, List.prod_cons, Function.comp_apply, smul_eq_mul]
 
 theorem colCoeff_update_fresh (ρ : SpinMat n) {v : Fin (2*m) → V n}
     (hv : Orthonormal ℝ v) {i j : Fin (2*m)} {s : Finset (Fin (2*m))}

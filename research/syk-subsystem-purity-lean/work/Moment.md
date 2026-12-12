@@ -39,8 +39,8 @@
     投影到上三角系数的映射是压缩，反向把 $U_{ab}/\sqrt2$ 放入上三角、负转置放入下三角即为等距右逆。因此全矩阵单位球和原稿上三角单位球产生完全相同的观测量。行三角不等式与 Cauchy–Schwarz 给 $\|Q(B)\|\le\|B\|_F/\sqrt2$。
 * [MomentCommutator](../output/SYK/MomentCommutator.lean) 与 [MomentObservable](../output/SYK/MomentUpper.lean) 用 CAR 先消去单个 $\gamma(v)$，剩下 $B$ 与 $B^{\mathsf T}$ 对 $v$ 的两次收缩，故交换子范数至多 $4\|v\|/\sqrt{2N}$。对另一个单位球内二次观测量的交换子范数至多 $8N^{-1/2}$，对 $2m$ 列中任意一个偶单项式至多 $8mN^{-1/2}$。空集和被宇称平均消除的奇项也包括在内。
 * [MomentQuadraticState](../output/SYK/MomentUpper.lean) 与 [MomentQuadraticTail](../output/SYK/MomentUpper.lean) 把上述单步界代入 $\delta=N^{-1/8}$ 的方差判据。均值扰动 $12N^{-1/2}$ 使得 $N^{1/4}\ge48$ 时可保证单步增益 $\delta^2/2$。累积纯度误差使用每步 $24m\cdot 2^{2m} N^{-1/2}$。结论 `uniform_purity_tail_of_good_tilt` 的剩余输入是好态上的倾斜集中 `GoodTilt m`。
-* [合成草稿](../draft/Moment/MomentAssembly.lean) 将好态的 `UniformResidualFrames` 条件代入 [ResidualCutoff](../output/SYK/ResidualCover.lean)，再经 [Consequence](../output/SYK/Consequence.lean) 连接最优率、全谱及全带。最优率还需匹配下界 `HaarLower`，全带正常数阈值还需空带消失 `EmptyBandVanishes`。所需好事件另见 [联合测试草稿](../draft/TwoCopy/SYK/GoodTilt.lean)，仅以实际构建和公理检查作为核验依据。
-* [投影备选](../draft/Moment/MomentAngularResidual.lean) 及其依赖给出前两槽的协方差与投影额外代价 $2\sqrt k$。[旋转与外幂路线](../draft/Rotation/RotationResidualOperator.lean) 有更强的平方界并能直接接入置换符号。
+* [合成草稿](../draft/Moment/MomentAssembly.lean) 将好态的 `UniformResidualFrames` 条件代入 [ResidualCutoff](../output/SYK/ResidualCover.lean)，再经 [Consequence](../output/SYK/Consequence.lean) 连接最优率、全谱及全带。最优率还需匹配下界 `HaarLower`，全带正常数阈值还需空带消失 `EmptyBandVanishes`。所需好事件另见 [联合测试草稿](../output/SYK/GoodTilt.lean)，仅以实际构建和公理检查作为核验依据。
+* [投影备选](../draft/Moment/MomentAngularResidual.lean) 及其依赖给出前两槽的协方差与投影额外代价 $2\sqrt k$。[旋转与外幂路线](../output/SYK/RotationResidualOperator.lean) 有更强的平方界并能直接接入置换符号。
 
 ## 上游
 
