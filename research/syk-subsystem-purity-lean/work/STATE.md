@@ -72,3 +72,5 @@
 * 计数细分调整。早期的 5,805 行选态正文中含 Prefix 整个文件 127 行，其中一个偏迹证明有 OpenAI 移植。为方便核对，将整文件单列后，选态入口是纯自写 5,678 行、混合改编 503 行、上游 798 行、Atlas 120 行及 46 行审计。GaussianTrace 和 TiltStein 亦归入混合改编。此调整不改变证明或总行数。
 
 04:44 UTC。`+SYK.EmptyBandSecondAudit` 退出 0。GaussianTrace 200 行为含上游适配的混合文件，EmptyBandSecond 自写 45 行，查询 14 行，增量 3.6、1.8、1.6 秒。模型中 $N>8$ 的归一化二阶迹满足 $\mathbb E(\tau H^2-1)^2=2/\binom{N}{4}$。[4 项实录](audit/EmptyBandSecondAudit.txt) 仅标准三项。GaussianTrace 有未用节变量和战术风格提示。
+
+04:45 UTC。`+SYK.QuarticAudit` 退出 0，QuarticMoment 545 行正文及查询 30 行，增量 2.4、1.5 秒。[11 项实录](audit/QuarticAudit.txt) 仅列标准三项。$N>8$ 时验证了四阶矩的交叉项精确公式、$3-32/N\le\mathbb E\tau H^4\le3$ 和 $\mathbb E\tau H^6\le15$，以及所有非负整数阶的可积性。交叉符号用正宇称四次对合的对易性定义。未将符号的交集奇偶公式计为本批结论。保留未用节变量、简化参数和旧引理名提示，无占位。

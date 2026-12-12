@@ -1,0 +1,56 @@
+Source   SYK/QuarticAudit.lean
+SHA-256  4e2681d9fd776f3693f580542902364fa32b1bdd0fd03a07b3445525a991336b
+Log      verify-QuarticAudit.log
+Status   Target built
+
+info: SYK/QuarticAudit.lean:9:0: @evenQuartic_comm_of_disjoint : ∀ {n : ℕ} {a b : ResearchAtlas.Foundation.SYK.Quartet n},
+  Disjoint (quarticSupport a) (quarticSupport b) → evenQuartic a * evenQuartic b = evenQuartic b * evenQuartic a
+info: SYK/QuarticAudit.lean:10:0: 'SYK.evenQuartic_comm_of_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/QuarticAudit.lean:11:0: @card_intersectingQuartets_scaled : ∀ {n : ℕ},
+  0 < 2 * n →
+    ∀ (a : ResearchAtlas.Foundation.SYK.Quartet n), 2 * n * (intersectingQuartets a).card ≤ 16 * (2 * n).choose 4
+info: SYK/QuarticAudit.lean:12:0: 'SYK.card_intersectingQuartets_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/QuarticAudit.lean:13:0: @sum_crossingSign_lower : ∀ {n : ℕ},
+  0 < 2 * n → ↑((2 * n).choose 4) ^ 2 * (1 - 32 / ↑(2 * n)) ≤ ∑ a, ∑ b, crossingSign a b
+info: SYK/QuarticAudit.lean:14:0: 'SYK.sum_crossingSign_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/QuarticAudit.lean:15:0: @Wick.prod_nonneg : ∀ {κ : Type u_1} {ι : Type u_2} [inst : Fintype κ] [DecidableEq κ] [DecidableEq ι] (s : Finset ι)
+  (f : ι → κ), 0 ≤ ∫ (x : κ → ℝ), ∏ j ∈ s, x (f j) ∂Wick.law κ
+info: SYK/QuarticAudit.lean:16:0: 'SYK.Wick.prod_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/QuarticAudit.lean:17:0: @Wick.trace_pow_integral_le : ∀ {κ : Type u_1} {σ : Type u_2} [inst : Fintype κ] [DecidableEq κ] [inst_2 : Fintype σ]
+  [inst_3 : DecidableEq σ] (A : κ → Matrix σ σ ℂ),
+  (∀ (a : κ), (A a).conjTranspose * A a = 1) →
+    ∀ (k : ℕ),
+      ∫ (x : κ → ℝ), ((∑ a, ↑(x a) • A a) ^ k).trace.re ∂Wick.law κ ≤
+        (∫ (x : κ → ℝ), (∑ a, x a) ^ k ∂Wick.law κ) * ↑(Fintype.card σ)
+info: SYK/QuarticAudit.lean:18:0: 'SYK.Wick.trace_pow_integral_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/QuarticAudit.lean:19:0: @Wick.trace_four_pairing : ∀ {κ : Type u_1} {σ : Type u_2} [inst : Fintype κ] [DecidableEq κ] [inst_2 : Fintype σ]
+  [inst_3 : DecidableEq σ] (A : κ → Matrix σ σ ℂ),
+  ∫ (x : κ → ℝ), ((∑ a, ↑(x a) • A a) ^ 4).trace.re ∂Wick.law κ =
+    ∑ a, ∑ b, ((A a * A a * A b * A b).trace.re + (A a * A b * A a * A b).trace.re + (A a * A b * A b * A a).trace.re)
+info: SYK/QuarticAudit.lean:20:0: 'SYK.Wick.trace_four_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/QuarticAudit.lean:21:0: @evenMoment_four_formula : ∀ {n : ℕ},
+  8 < 2 * n →
+    ∫ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ), evenMoment n 4 J ∂ResearchAtlas.Foundation.SYK.couplingLaw n =
+      2 + (∑ a, ∑ b, crossingSign a b) / ↑((2 * n).choose 4) ^ 2
+info: SYK/QuarticAudit.lean:22:0: 'SYK.evenMoment_four_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/QuarticAudit.lean:23:0: @evenMoment_four_bounds : ∀ {n : ℕ},
+  8 < 2 * n →
+    3 - 32 / ↑(2 * n) ≤
+        ∫ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+          evenMoment n 4 J ∂ResearchAtlas.Foundation.SYK.couplingLaw n ∧
+      ∫ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ), evenMoment n 4 J ∂ResearchAtlas.Foundation.SYK.couplingLaw n ≤
+        3
+info: SYK/QuarticAudit.lean:24:0: 'SYK.evenMoment_four_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/QuarticAudit.lean:25:0: @evenMoment_four_lower : ∀ {n : ℕ},
+  64 ≤ 2 * n →
+    5 / 2 ≤
+      ∫ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ), evenMoment n 4 J ∂ResearchAtlas.Foundation.SYK.couplingLaw n
+info: SYK/QuarticAudit.lean:26:0: 'SYK.evenMoment_four_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/QuarticAudit.lean:27:0: @evenMoment_six_upper : ∀ {n : ℕ},
+  8 < 2 * n →
+    ∫ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ), evenMoment n 6 J ∂ResearchAtlas.Foundation.SYK.couplingLaw n ≤
+      15
+info: SYK/QuarticAudit.lean:28:0: 'SYK.evenMoment_six_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/QuarticAudit.lean:29:0: evenMoment_integrable : ∀ (n k : ℕ),
+  MeasureTheory.Integrable (evenMoment n k) (ResearchAtlas.Foundation.SYK.couplingLaw n)
+info: SYK/QuarticAudit.lean:30:0: 'SYK.evenMoment_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]

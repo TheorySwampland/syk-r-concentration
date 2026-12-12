@@ -35,11 +35,11 @@ $$
 
 下列部分在 2026-12-12 04:01 UTC 仍待总端核验。此处记录手稿到源码的对应，避免把源码存在当作证明完成。
 
-* [QuarticCrossing](../draft/Pending/SYK/QuarticMoment.lean) 定义 `crossingSign`。任意两项对易或反对易，不相交时一定对易。固定第一项后，与之相交的四元组数至多 $4\binom{N-1}{3}$。因 $N\binom{N-1}{3}=4\binom N4$，相交比例至多 $16/N$，故平均符号至少 $1-32/N$。
-* [QuarticWick](../draft/Pending/SYK/QuarticMoment.lean) 用 `integral_eval_mul_prod_pi_gaussianReal` 保留重复指标的三类四阶配对。一般坐标乘积的期望由递推可知非负。逐项取酉矩阵有序乘积的迹实部上界，得到任意非交换酉矩阵高斯和的非负整数次迹矩上界，见 `Wick.trace_pow_integral_le`。六阶右侧在标量和上施用 `integral_clm_mul_prod_pi_gaussianReal` 三次得到 $15M^3$，再除以 $M^3$。
-* [QuarticMoment](../draft/Pending/SYK/QuarticMoment.lean) 中 `evenMoment_four_formula` 对应两个平面配对与一个交叉配对。`evenMoment_four_bounds` 的目标为 $3-32/N\le \mathbb E\tau H^4\le 3$。`evenMoment_four_lower` 取 $N\ge 64$，供空带论证使用 $5/2$ 的固定门槛。`evenMoment_six_upper` 的目标是 $\mathbb E\tau H^6\le15$。`evenMoment_integrable` 明示这些迹矩的可积性。
+* [QuarticCrossing](../output/SYK/QuarticMoment.lean) 定义 `crossingSign`。任意两项对易或反对易，不相交时一定对易。固定第一项后，与之相交的四元组数至多 $4\binom{N-1}{3}$。因 $N\binom{N-1}{3}=4\binom N4$，相交比例至多 $16/N$，故平均符号至少 $1-32/N$。
+* [QuarticWick](../output/SYK/QuarticMoment.lean) 用 `integral_eval_mul_prod_pi_gaussianReal` 保留重复指标的三类四阶配对。一般坐标乘积的期望由递推可知非负。逐项取酉矩阵有序乘积的迹实部上界，得到任意非交换酉矩阵高斯和的非负整数次迹矩上界，见 `Wick.trace_pow_integral_le`。六阶右侧在标量和上施用 `integral_clm_mul_prod_pi_gaussianReal` 三次得到 $15M^3$，再除以 $M^3$。
+* [QuarticMoment](../output/SYK/QuarticMoment.lean) 中 `evenMoment_four_formula` 对应两个平面配对与一个交叉配对。`evenMoment_four_bounds` 的目标为 $3-32/N\le \mathbb E\tau H^4\le 3$。`evenMoment_four_lower` 取 $N\ge 64$，供空带论证使用 $5/2$ 的固定门槛。`evenMoment_six_upper` 的目标是 $\mathbb E\tau H^6\le15$。`evenMoment_integrable` 明示这些迹矩的可积性。
 * [符号与极限补充稿](../draft/MajoranaOverlap.lean) 继续把矩阵定义的交换符号写为 $(-1)^{|I\cap K|}$，提出与手稿逐字对应的交叉项公式及期望趋于 3 的声明。此文件单独存放，未编译。
-* [QuarticAudit](../draft/Pending/SYK/QuarticAudit.lean) 是这三份增量的类型与公理检查入口。四次矩方差和从矩到空带概率的桥梁由独立的 EmptyBand 文件完成。
+* [QuarticAudit](../output/SYK/QuarticAudit.lean) 是这三份增量的类型与公理检查入口。四次矩方差和从矩到空带概率的桥梁由独立的 EmptyBand 文件完成。
 
 ## 核验记录
 
