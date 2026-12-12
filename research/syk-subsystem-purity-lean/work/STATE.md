@@ -103,3 +103,5 @@
 04:58 UTC。`+SYK.BlockAudit` 退出 0，含 [9 项签名与公理](audit/BlockAudit.txt)，仅标准三项。新增自写 SmallPair 247 行、查询 34 行、TauCeti 448 行。上游三个文件增量 3.1、1.9、3.1 秒，本地 1.9、1.1 秒。[两组标架](Block.md) 的斜零块与对称压缩对角化已通过。`paired_basis` 不假设两个算子对易。随后得到小矩阵对的有限基列表。
 
 05:01 UTC。`+SYK.ParsevalChangeAudit` 退出 0。新增正文 ParsevalPair 300 行和 PrefixChange 152 行，分别 1.6、1.5 秒。两份查询 60 行，[局部纯度](audit/ParsevalAudit.txt) 22 个类型、20 项公理，[标架变化](audit/ParsevalChangeAudit.txt) 3 个类型、3 项公理，均只见标准三项。任意局部正交变换的纯度不变性和单、双收缩的迹恒等式已通过。ParsevalPair 有未用节变量及战术风格提示。
+
+05:02 UTC。`+SYK.RotationResidualAudit` 退出 0。新增 RotationBivector、RotationResidualOperator、RotationGradient、RotationOrdered 共 1,198 行，增量分别为 6.9、2.7、1.7、1.1 秒，另有 84 行查询。[交替形式](audit/RotationFormAudit.txt) 5 项、[余项与置换](audit/RotationResidualAudit.txt) 24 项传递公理仅标准三项。部分文件有未用节变量及简化提示。对低方差态及 $k$ 个偶数个冻结方向，在含该组方向的正交族中余项平方和至多 $2N\delta_N+2k$。投影外的两项按行和列分别处理。已传至同一固定基的算子尾界，并证明换序后的符号和二次响应恒等式。

@@ -1,0 +1,282 @@
+Source   SYK/RotationResidualAudit.lean
+SHA-256  6702ff076dbffcec842133ba1e92e5b9c2dc24beca70386da3a1981100940c10
+Log      verify-RotationResidualAudit.log
+Status   Target built
+
+info: SYK/RotationResidualAudit.lean:15:0: @SYK.angularForm_eq_orderedCoeff.{u_1} : ∀ {ι : Type u_1} [inst : LinearOrder.{u_1} ι] {n : ℕ} (ρ : SYK.SpinMat n)
+  {f : ι → SYK.V n},
+  Orthonormal.{0, 0, u_1} ℝ f →
+    ∀ (l : List.{u_1} ι),
+      Eq.{1} ((SYK.angularForm ρ (List.length.{u_1} l)) (Function.comp.{1, u_1 + 1, 1} f (List.get.{u_1} l)))
+        (SYK.orderedCoeff.{u_1, 0} ρ (Function.comp.{u_1 + 1, 1, 1} SYK.gamma f) l)
+info: SYK/RotationResidualAudit.lean:16:0: 'SYK.angularForm_eq_orderedCoeff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:17:0: @SYK.angularForm_frontCoeff.{u_1} : ∀ {ι : Type u_1} [inst : LinearOrder.{u_1} ι] {n : ℕ} (ρ : SYK.SpinMat n)
+  {f : ι → SYK.V n},
+  Orthonormal.{0, 0, u_1} ℝ f →
+    ∀ (i : ι) (s : Finset.{u_1} ι),
+      have l := List.cons.{u_1} i (Finset.sort.{u_1} s fun (x1 x2 : ι) => LE.le.{u_1} x1 x2);
+      Eq.{1} ((SYK.angularForm ρ (List.length.{u_1} l)) (Function.comp.{1, u_1 + 1, 1} f (List.get.{u_1} l)))
+        (SYK.frontCoeff.{u_1, 0} ρ (Function.comp.{u_1 + 1, 1, 1} SYK.gamma f) i s)
+info: SYK/RotationResidualAudit.lean:18:0: 'SYK.angularForm_frontCoeff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:19:0: @SYK.angularForm_pairCoeff.{u_1} : ∀ {ι : Type u_1} [inst : LinearOrder.{u_1} ι] {n : ℕ} (ρ : SYK.SpinMat n)
+  {f : ι → SYK.V n},
+  Orthonormal.{0, 0, u_1} ℝ f →
+    ∀ (j i : ι) (s : Finset.{u_1} ι),
+      have l := List.cons.{u_1} j (List.cons.{u_1} i (Finset.sort.{u_1} s fun (x1 x2 : ι) => LE.le.{u_1} x1 x2));
+      Eq.{1} ((SYK.angularForm ρ (List.length.{u_1} l)) (Function.comp.{1, u_1 + 1, 1} f (List.get.{u_1} l)))
+        (SYK.pairCoeff.{u_1, 0} ρ (Function.comp.{u_1 + 1, 1, 1} SYK.gamma f) j i s)
+info: SYK/RotationResidualAudit.lean:20:0: 'SYK.angularForm_pairCoeff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:21:0: @SYK.Measurement.rightCov_sq_le_variance.{u_1} : ∀ {σ : Type u_1} [inst : Fintype.{u_1} σ]
+  [inst_1 : DecidableEq.{u_1 + 1} σ] {ρ A X : Matrix.{u_1, u_1, 0} σ σ ℂ},
+  Matrix.PosSemidef.{u_1, 0} ρ →
+    Eq.{1} (Matrix.trace.{u_1, 0} ρ) 1 →
+      Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} (Matrix.conjTranspose.{0, u_1, u_1} A) A) 1 →
+        Matrix.IsHermitian.{0, u_1} X →
+          LE.le.{0} (HPow.hPow.{0, 0, 0} ((SYK.Measurement.rightCov.{u_1} ρ A) X) 2)
+            (SYK.Measurement.variance.{u_1} ρ X)
+info: SYK/RotationResidualAudit.lean:22:0: 'SYK.Measurement.rightCov_sq_le_variance' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:23:0: @SYK.Measurement.sum_rightCov_sq_le.{u_1,
+    u_2} : ∀ {σ : Type u_1} {ι : Type u_2} [inst : Fintype.{u_1} σ] [inst_1 : DecidableEq.{u_1 + 1} σ]
+  [inst_2 : Fintype.{u_2} ι] {ρ A : Matrix.{u_1, u_1, 0} σ σ ℂ},
+  Matrix.PosSemidef.{u_1, 0} ρ →
+    Eq.{1} (Matrix.trace.{u_1, 0} ρ) 1 →
+      Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} (Matrix.conjTranspose.{0, u_1, u_1} A) A) 1 →
+        ∀ (Q : ι → Matrix.{u_1, u_1, 0} σ σ ℂ),
+          (∀ (i : ι), Matrix.IsHermitian.{0, u_1} (Q i)) →
+            ∀ {c : ℝ},
+              LE.le.{0} 0 c →
+                (∀ (b : ι → ℝ),
+                    LE.le.{0} (SYK.Measurement.variance.{u_1} ρ (∑ i : ι, HSMul.hSMul.{0, u_1, u_1} (b i) (Q i)))
+                      (HMul.hMul.{0, 0, 0} c (∑ i : ι, HPow.hPow.{0, 0, 0} (b i) 2))) →
+                  LE.le.{0} (∑ i : ι, HPow.hPow.{0, 0, 0} ((SYK.Measurement.rightCov.{u_1} ρ A) (Q i)) 2) c
+info: SYK/RotationResidualAudit.lean:24:0: 'SYK.Measurement.sum_rightCov_sq_le' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:25:0: @SYK.quadraticResidual_eq_slotResidual.{u_1} : ∀ {n k : ℕ} {ι : Type u_1} [Fintype.{u_1} ι] [inst : LinearOrder.{u_1} ι]
+  (ρ : SYK.SpinMat n) {K : Fin k → SYK.V n},
+  Even.{0} k →
+    Orthonormal.{0, 0, 0} ℝ K →
+      ∀ {E : ι → SYK.V n},
+        Orthonormal.{0, 0, u_1} ℝ E →
+          (∀ (i : ι) (j : Fin k), Eq.{1} (Inner.inner.{0, 0} ℝ (E i) (K j)) 0) →
+            ∀ (i j : ι),
+              Eq.{1} (SYK.quadraticResidual.{u_1} ρ (SYK.angularTail K) E i j) (SYK.slotResidual ρ K (E i) (E j))
+info: SYK/RotationResidualAudit.lean:26:0: 'SYK.quadraticResidual_eq_slotResidual' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:27:0: @SYK.minorTwo_inner : ∀ {n : ℕ} (x y z w : SYK.V n),
+  Eq.{1}
+    (∑ p : Prod.{0, 0} (Fin (HMul.hMul.{0, 0, 0} 2 n)) (Fin (HMul.hMul.{0, 0, 0} 2 n)),
+      HMul.hMul.{0, 0, 0} (SYK.upperMinorTwo x y p) (SYK.upperMinorTwo z w p))
+    (HSub.hSub.{0, 0, 0} (HMul.hMul.{0, 0, 0} (Inner.inner.{0, 0} ℝ x z) (Inner.inner.{0, 0} ℝ y w))
+      (HMul.hMul.{0, 0, 0} (Inner.inner.{0, 0} ℝ x w) (Inner.inner.{0, 0} ℝ y z)))
+info: SYK/RotationResidualAudit.lean:28:0: 'SYK.minorTwo_inner' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:29:0: @SYK.coordinate_variance_of_good : ∀ {n : ℕ},
+  LT.lt.{0} 0 n →
+    ∀ {ρ : SYK.Density n},
+      SYK.Quadratic.Good n ρ →
+        ∀ (b : Prod.{0, 0} (Fin (HMul.hMul.{0, 0, 0} 2 n)) (Fin (HMul.hMul.{0, 0, 0} 2 n)) → ℝ),
+          LE.le.{0}
+            (SYK.Measurement.variance.{0} (↑ρ)
+              (∑ p : Prod.{0, 0} (Fin (HMul.hMul.{0, 0, 0} 2 n)) (Fin (HMul.hMul.{0, 0, 0} 2 n)),
+                HSMul.hSMul.{0, 0, 0} (b p) (SYK.slotUpperQuadratic.{0} (SYK.coordinateVec n) p)))
+            (HMul.hMul.{0, 0, 0}
+              (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n)
+                (HPow.hPow.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n) (Neg.neg.{0} (1 / 8))))
+              (∑ p : Prod.{0, 0} (Fin (HMul.hMul.{0, 0, 0} 2 n)) (Fin (HMul.hMul.{0, 0, 0} 2 n)),
+                HPow.hPow.{0, 0, 0} (b p) 2))
+info: SYK/RotationResidualAudit.lean:30:0: 'SYK.coordinate_variance_of_good' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:31:0: @SYK.slotResidual_frob_of_good.{u_1} : ∀ {n k : ℕ} {ι : Type u_1} [inst : Fintype.{u_1} ι] [LinearOrder.{u_1} ι],
+  LT.lt.{0} 0 n →
+    ∀ {ρ : SYK.Density n},
+      SYK.Quadratic.Good n ρ →
+        ∀ {K : Fin k → SYK.V n},
+          Even.{0} k →
+            Orthonormal.{0, 0, 0} ℝ K →
+              ∀ {E : ι → SYK.V n},
+                Orthonormal.{0, 0, u_1} ℝ E →
+                  (∀ (i : ι) (j : Fin k), Eq.{1} (Inner.inner.{0, 0} ℝ (E i) (K j)) 0) →
+                    LE.le.{0} (∑ i : ι, ∑ j : ι, HPow.hPow.{0, 0, 0} (SYK.slotResidual (↑ρ) K (E i) (E j)) 2)
+                      (HMul.hMul.{0, 0, 0} 2
+                        (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n)
+                          (HPow.hPow.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n) (Neg.neg.{0} (1 / 8)))))
+info: SYK/RotationResidualAudit.lean:32:0: 'SYK.slotResidual_frob_of_good' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:33:0: @SYK.full_slotResidual_frob_of_good.{u_1} : ∀ {n k : ℕ} {ι : Type u_1} [inst : Fintype.{u_1} ι] [LinearOrder.{u_1} ι],
+  LT.lt.{0} 0 n →
+    ∀ {ρ : SYK.Density n},
+      SYK.Quadratic.Good n ρ →
+        ∀ {K : Fin k → SYK.V n},
+          Even.{0} k →
+            ∀ {E : ι → SYK.V n},
+              Orthonormal.{0, 0, u_1} ℝ (Sum.elim.{0, u_1, 1} K E) →
+                LE.le.{0}
+                  (∑ i : Sum.{0, u_1} (Fin k) ι,
+                    ∑ j : Sum.{0, u_1} (Fin k) ι,
+                      HPow.hPow.{0, 0, 0}
+                        (SYK.slotResidual (↑ρ) K (Sum.elim.{0, u_1, 1} K E i) (Sum.elim.{0, u_1, 1} K E j)) 2)
+                  (HAdd.hAdd.{0, 0, 0}
+                    (HMul.hMul.{0, 0, 0} 2
+                      (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n)
+                        (HPow.hPow.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n) (Neg.neg.{0} (1 / 8)))))
+                    (HMul.hMul.{0, 0, 0} 2 ↑k))
+info: SYK/RotationResidualAudit.lean:34:0: 'SYK.full_slotResidual_frob_of_good' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:35:0: @SYK.inner_slotOperator : ∀ {n k : ℕ} (ρ : SYK.SpinMat n) (K : Fin k → SYK.V n) (x y : SYK.V n),
+  Eq.{1} (Inner.inner.{0, 0} ℝ x ((SYK.slotOperator ρ K) y)) (SYK.slotResidual ρ K x y)
+info: SYK/RotationResidualAudit.lean:36:0: 'SYK.inner_slotOperator' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:37:0: @SYK.slotOperator_norm_le : ∀ {n k : ℕ} (ρ : SYK.SpinMat n),
+  Matrix.PosSemidef.{0, 0} ρ →
+    Eq.{1} (Matrix.trace.{0, 0} ρ) 1 →
+      ∀ {K : Fin k → SYK.V n}, Orthonormal.{0, 0, 0} ℝ K → LE.le.{0} (Norm.norm.{0} (SYK.slotOperator ρ K)) 2
+info: SYK/RotationResidualAudit.lean:38:0: 'SYK.slotOperator_norm_le' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:39:0: @SYK.slotOperator_frob : ∀ {n k : ℕ},
+  LT.lt.{0} 0 n →
+    ∀ {ρ : SYK.Density n},
+      SYK.Quadratic.Good n ρ →
+        ∀ {K : Fin k → SYK.V n},
+          Even.{0} k →
+            Orthonormal.{0, 0, 0} ℝ K →
+              ∃ (b :
+                OrthonormalBasis.{0, 0, 0} (Sum.{0, 0} (Fin k) (Fin (HSub.hSub.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 n) k)))
+                  ℝ (SYK.V n)),
+                LE.le.{0}
+                  (∑ i : Sum.{0, 0} (Fin k) (Fin (HSub.hSub.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 n) k)),
+                    HPow.hPow.{0, 0, 0}
+                      (Norm.norm.{0} ((ContinuousLinearMap.adjoint.{0, 0, 0} (SYK.slotOperator (↑ρ) K)) (b i))) 2)
+                  (HAdd.hAdd.{0, 0, 0}
+                    (HMul.hMul.{0, 0, 0} 2
+                      (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n)
+                        (HPow.hPow.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n) (Neg.neg.{0} (1 / 8)))))
+                    (HMul.hMul.{0, 0, 0} 2 ↑k))
+info: SYK/RotationResidualAudit.lean:40:0: 'SYK.slotOperator_frob' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:41:0: @SYK.slot_row_sum_eq.{u_1,
+    u_2} : ∀ {n : ℕ} {ι : Type u_1} {κ : Type u_2} [inst : Fintype.{u_1} ι] [inst_1 : Fintype.{u_2} κ]
+  (L : ContinuousLinearMap.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n))
+  (b : OrthonormalBasis.{u_1, 0, 0} ι ℝ (SYK.V n)) (c : OrthonormalBasis.{u_2, 0, 0} κ ℝ (SYK.V n)),
+  Eq.{1} (∑ i : ι, HPow.hPow.{0, 0, 0} (Norm.norm.{0} ((ContinuousLinearMap.adjoint.{0, 0, 0} L) (b i))) 2)
+    (∑ j : κ, HPow.hPow.{0, 0, 0} (Norm.norm.{0} (L (c j))) 2)
+info: SYK/RotationResidualAudit.lean:42:0: 'SYK.slot_row_sum_eq' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:43:0: @SYK.slotOperator_frob_in_basis.{u_1} : ∀ {n k : ℕ},
+  LT.lt.{0} 0 n →
+    ∀ {ρ : SYK.Density n},
+      SYK.Quadratic.Good n ρ →
+        ∀ {K : Fin k → SYK.V n},
+          Even.{0} k →
+            Orthonormal.{0, 0, 0} ℝ K →
+              ∀ {ι : Type u_1} [inst : Fintype.{u_1} ι] (b : OrthonormalBasis.{u_1, 0, 0} ι ℝ (SYK.V n)),
+                LE.le.{0}
+                  (∑ i : ι,
+                    HPow.hPow.{0, 0, 0}
+                      (Norm.norm.{0} ((ContinuousLinearMap.adjoint.{0, 0, 0} (SYK.slotOperator (↑ρ) K)) (b i))) 2)
+                  (HAdd.hAdd.{0, 0, 0}
+                    (HMul.hMul.{0, 0, 0} 2
+                      (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n)
+                        (HPow.hPow.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n) (Neg.neg.{0} (1 / 8)))))
+                    (HMul.hMul.{0, 0, 0} 2 ↑k))
+info: SYK/RotationResidualAudit.lean:44:0: 'SYK.slotOperator_frob_in_basis' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:45:0: @SYK.slotOperator_column_tail.{u_1} : ∀ {n k : ℕ} {Ω : Type u_1} [inst : MeasurableSpace.{u_1} Ω]
+  {μ : MeasureTheory.Measure.{u_1} Ω} [MeasureTheory.IsFiniteMeasure.{u_1} μ] {g : Ω → SYK.V n} {C η : ℝ},
+  SYK.ColumnSecondMoment.{0, u_1} μ g C →
+    LE.le.{0} 0 C →
+      LT.lt.{0} 0 η →
+        LT.lt.{0} 0 n →
+          ∀ {ρ : SYK.Density n},
+            SYK.Quadratic.Good n ρ →
+              ∀ {K : Fin k → SYK.V n},
+                Even.{0} k →
+                  Orthonormal.{0, 0, 0} ℝ K →
+                    LE.le.{0}
+                      (MeasureTheory.Measure.real.{u_1} μ
+                        (Set.ofPred.{u_1} fun (ω : Ω) => LT.lt.{0} η (Norm.norm.{0} ((SYK.slotOperator (↑ρ) K) (g ω)))))
+                      (HDiv.hDiv.{0, 0, 0}
+                        (HMul.hMul.{0, 0, 0} C
+                          (HAdd.hAdd.{0, 0, 0}
+                            (HMul.hMul.{0, 0, 0} 2
+                              (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n)
+                                (HPow.hPow.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n) (Neg.neg.{0} (1 / 8)))))
+                            (HMul.hMul.{0, 0, 0} 2 ↑k)))
+                        (HPow.hPow.{0, 0, 0} η 2))
+info: SYK/RotationResidualAudit.lean:46:0: 'SYK.slotOperator_column_tail' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:47:0: @SYK.Tilt.measurable_slot_apply.{u_1} : ∀ {n k : ℕ} {Ω : Type u_1} [inst : MeasurableSpace.{u_1} Ω] (ρ : SYK.Density n)
+  {K : Ω → Fin k → SYK.V n},
+  Measurable.{u_1, 0} K →
+    ∀ {y : Ω → SYK.V n}, Measurable.{u_1, 0} y → Measurable.{u_1, 0} fun (ω : Ω) => (SYK.slotOperator (↑ρ) (K ω)) (y ω)
+info: SYK/RotationResidualAudit.lean:48:0: 'SYK.Tilt.measurable_slot_apply' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:49:0: @SYK.Tilt.tilted_slotOperator_tail : ∀ {n k m : ℕ} (X : Fin (HMul.hMul.{0, 0, 0} 2 m) → SYK.V n)
+  (i : Fin (HMul.hMul.{0, 0, 0} 2 m)) (ρ : SYK.Density n),
+  LE.le.{0} 1 m →
+    LE.le.{0} m n →
+      Orthonormal.{0, 0, 0} ℝ X →
+        SYK.Quadratic.Good n ρ →
+          ∀ {c η : ℝ},
+            LE.le.{0} 0 c →
+              LT.lt.{0} 0 η →
+                Even.{0} k →
+                  ∀ (a : Fin k → Fin (HMul.hMul.{0, 0, 0} 2 m)),
+                    Function.Injective.{1, 1} a →
+                      (∀ (j : Fin k), Ne.{1} (a j) i) →
+                        LE.le.{0}
+                          (MeasureTheory.Measure.real.{0} (SYK.Tilt.frameTilt X ρ c)
+                            (Set.ofPred.{0} fun (R : SYK.Frame n) =>
+                              LT.lt.{0} η
+                                (Norm.norm.{0}
+                                  ((SYK.slotOperator (↑ρ) (Function.comp.{1, 1, 1} (Function.comp.{1, 1, 1} (⇑R) X) a))
+                                    (SYK.Tilt.colResidual (↑ρ) (Function.comp.{1, 1, 1} (⇑R) X)
+                                      (HMul.hMul.{0, 0, 0} 2 c) i)))))
+                          (HDiv.hDiv.{0, 0, 0}
+                            (HMul.hMul.{0, 0, 0} (SYK.Tilt.columnCost m n c)
+                              (HAdd.hAdd.{0, 0, 0}
+                                (HMul.hMul.{0, 0, 0} 2
+                                  (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n)
+                                    (HPow.hPow.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n) (Neg.neg.{0} (1 / 8)))))
+                                (HMul.hMul.{0, 0, 0} 2 ↑k)))
+                            (HPow.hPow.{0, 0, 0} η 2))
+info: SYK/RotationResidualAudit.lean:50:0: 'SYK.Tilt.tilted_slotOperator_tail' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:51:0: @SYK.Tilt.exists_front_order : ∀ {m : ℕ} {s : Finset.{0} (Fin (HMul.hMul.{0, 0, 0} 2 m))}
+  {i j : Fin (HMul.hMul.{0, 0, 0} 2 m)},
+  Membership.mem.{0, 0} s j →
+    Membership.mem.{0, 0} s i →
+      Ne.{1} i j →
+        have t := Finset.erase.{0} (Finset.erase.{0} s j) i;
+        ∃ (hcard : Eq.{1} (Finset.card.{0} s) (HAdd.hAdd.{0, 0, 0} (Finset.card.{0} t) 2)) (σ :
+          Equiv.Perm.{1} (Fin (HAdd.hAdd.{0, 0, 0} (Finset.card.{0} t) 2))),
+          Eq.{1} (⇑(Finset.orderEmbOfFin.{0} s hcard))
+            (Function.comp.{1, 1, 1} (SYK.Tilt.frontOrder j i ⇑(Finset.orderEmbOfFin.{0} t ⋯)) ⇑σ)
+info: SYK/RotationResidualAudit.lean:52:0: 'SYK.Tilt.exists_front_order' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:53:0: @SYK.Tilt.gammaResponse_inner : ∀ {n : ℕ} (ρ : SYK.SpinMat n) (x y : SYK.V n),
+  Eq.{1} (Inner.inner.{0, 0} ℝ (SYK.Tilt.gammaResponse ρ y) x) ((SYK.angularForm ρ 2) (SYK.prependPair x y 0))
+info: SYK/RotationResidualAudit.lean:54:0: 'SYK.Tilt.gammaResponse_inner' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:55:0: @SYK.Tilt.norm_gammaResponse_le : ∀ {n : ℕ} (ρ : SYK.Density n) (y : SYK.V n),
+  LE.le.{0} (Norm.norm.{0} (SYK.Tilt.gammaResponse (↑ρ) y)) (Norm.norm.{0} y)
+info: SYK/RotationResidualAudit.lean:56:0: 'SYK.Tilt.norm_gammaResponse_le' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:57:0: @SYK.Tilt.measurable_gammaResponse : ∀ {n : ℕ} (ρ : SYK.Density n), Measurable.{0, 0} (SYK.Tilt.gammaResponse ↑ρ)
+info: SYK/RotationResidualAudit.lean:58:0: 'SYK.Tilt.measurable_gammaResponse' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:59:0: @SYK.Tilt.colRep_inner_pair_front : ∀ {m n k : ℕ} {s : Finset.{0} (Fin (HMul.hMul.{0, 0, 0} 2 m))}
+  {i j : Fin (HMul.hMul.{0, 0, 0} 2 m)} (ρ : SYK.SpinMat n) (v : Fin (HMul.hMul.{0, 0, 0} 2 m) → SYK.V n),
+  Membership.mem.{0, 0} s j →
+    Ne.{1} i j →
+      ∀ (x y : SYK.V n) (a : Fin k → Fin (HMul.hMul.{0, 0, 0} 2 m)),
+        (∀ (t : Fin k), Ne.{1} (a t) i) →
+          (∀ (t : Fin k), Ne.{1} (a t) j) →
+            ∀ (hc : Eq.{1} (Finset.card.{0} s) (HAdd.hAdd.{0, 0, 0} k 2))
+              (σ : Equiv.Perm.{1} (Fin (HAdd.hAdd.{0, 0, 0} k 2))),
+              Eq.{1} (⇑(Finset.orderEmbOfFin.{0} s hc)) (Function.comp.{1, 1, 1} (SYK.Tilt.frontOrder j i a) ⇑σ) →
+                Eq.{1} (Inner.inner.{0, 0} ℝ (SYK.Tilt.colRep ρ (Function.update.{1, 1} v i y) j s) x)
+                  (HMul.hMul.{0, 0, 0} (↑↑(Equiv.Perm.sign.{0} σ))
+                    ((SYK.angularForm ρ (HAdd.hAdd.{0, 0, 0} k 2)) (SYK.prependPair x y (Function.comp.{1, 1, 1} v a))))
+info: SYK/RotationResidualAudit.lean:60:0: 'SYK.Tilt.colRep_inner_pair_front' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationResidualAudit.lean:61:0: @SYK.Tilt.colRep_change_front : ∀ {m n k : ℕ} {s : Finset.{0} (Fin (HMul.hMul.{0, 0, 0} 2 m))}
+  {i j : Fin (HMul.hMul.{0, 0, 0} 2 m)} (ρ : SYK.SpinMat n) (v : Fin (HMul.hMul.{0, 0, 0} 2 m) → SYK.V n),
+  Membership.mem.{0, 0} s j →
+    Ne.{1} i j →
+      ∀ (y : SYK.V n) (a : Fin k → Fin (HMul.hMul.{0, 0, 0} 2 m)),
+        (∀ (t : Fin k), Ne.{1} (a t) i) →
+          (∀ (t : Fin k), Ne.{1} (a t) j) →
+            ∀ (hc : Eq.{1} (Finset.card.{0} s) (HAdd.hAdd.{0, 0, 0} k 2))
+              (σ : Equiv.Perm.{1} (Fin (HAdd.hAdd.{0, 0, 0} k 2))),
+              Eq.{1} (⇑(Finset.orderEmbOfFin.{0} s hc)) (Function.comp.{1, 1, 1} (SYK.Tilt.frontOrder j i a) ⇑σ) →
+                have sign := ↑↑(Equiv.Perm.sign.{0} σ);
+                Eq.{1}
+                  (HSub.hSub.{0, 0, 0} (SYK.Tilt.colRep ρ v j s) (SYK.Tilt.colRep ρ (Function.update.{1, 1} v i y) j s))
+                  (HAdd.hAdd.{0, 0, 0}
+                    (HSMul.hSMul.{0, 0, 0}
+                      (HMul.hMul.{0, 0, 0} sign ((SYK.angularForm ρ k) (Function.comp.{1, 1, 1} v a)))
+                      (SYK.Tilt.gammaResponse ρ (HSub.hSub.{0, 0, 0} (v i) y)))
+                    (HSMul.hSMul.{0, 0, 0} sign
+                      ((SYK.slotOperator ρ (Function.comp.{1, 1, 1} v a)) (HSub.hSub.{0, 0, 0} (v i) y))))
+info: SYK/RotationResidualAudit.lean:62:0: 'SYK.Tilt.colRep_change_front' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

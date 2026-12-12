@@ -2,6 +2,7 @@ module
 
 public import SYK.RotationGradient
 public import SYK.RotationOrdered
+public import SYK.RotationFormAudit
 
 /-! Audit of the projected and full two-slot residual, order conventions and fibre estimate. -/
 

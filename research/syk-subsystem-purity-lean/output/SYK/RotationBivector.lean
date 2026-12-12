@@ -71,9 +71,8 @@ theorem rightCov_sq_le_variance {ρ A X : Matrix σ σ ℂ}
   have hpos := mean_nonneg hρ (posSemidef_conjTranspose_mul_self (B - t • A)).nonneg
   have hexp : (B - t • A)ᴴ * (B - t • A) =
       B * B - t • (B * A) - t • (Aᴴ * B) + t^2 • (1 : Matrix σ σ ℂ) := by
-    rw [conjTranspose_sub, hB, conjTranspose_smul, star_trivial, sub_mul,
-      mul_sub, mul_sub, Matrix.mul_smul, Matrix.smul_mul, Matrix.smul_mul,
-      Matrix.mul_smul, hA, smul_smul, sq]
+    rw [conjTranspose_sub, hB, conjTranspose_smul, star_trivial]
+    simp only [sub_mul, mul_sub, Matrix.mul_smul, Matrix.smul_mul, hA, smul_smul, sq]
     abel
   rw [hexp] at hpos
   simp only [map_add, map_sub, map_smul, smul_eq_mul, hb, hcross, hcross',
@@ -233,14 +232,15 @@ theorem angularForm_prependPair (ρ : SpinMat n) {x y : V n} {K : Fin k → V n}
   have hd : (k + 2) / 2 = k / 2 + 1 := by omega
   rw [angularForm_of_orthogonal ρ (orthogonal_prependPair hK hx hy hxy),
     ite_eq_left (hk.add even_two), gammaProd_prependPair, hd, pow_succ',
-    mean_apply, quadraticLetter, angularTail, Matrix.smul_mul, Matrix.mul_smul,
-    smul_smul, Matrix.mul_smul, Matrix.trace_smul, smul_eq_mul]
+    mean_apply, quadraticLetter, angularTail]
+  simp only [Matrix.smul_mul, Matrix.mul_smul, smul_smul, Matrix.trace_smul, smul_eq_mul]
+  rw [mul_comm Complex.I (Complex.I ^ (k/2))]
 
 theorem angularForm_pair (ρ : SpinMat n) {x y : V n} (hxy : inner ℝ x y = 0) :
     angularForm ρ 2 (prependPair x y (0 : Fin 0 → V n)) = mean ρ (quadraticLetter x y) := by
   have he : Pairwise (fun i j : Fin 0 => inner ℝ (0 : V n) (0 : V n) = 0) :=
     by intro i; exact Fin.elim0 i
-  have h := angularForm_prependPair ρ (K := (0 : Fin 0 → V n)) (even_zero) he
+  have h := angularForm_prependPair ρ (K := (0 : Fin 0 → V n)) (by decide : Even (0 : ℕ)) he
     (fun i => Fin.elim0 i) (fun i => Fin.elim0 i) hxy
   simpa only [angularTail, Nat.zero_div, pow_zero, gammaProd_zero, one_smul, mul_one] using h
 
@@ -363,7 +363,7 @@ theorem quadraticLetter_minor {x y : V n} (hxy : inner ℝ x y = 0) :
     · subst j
       rfl
     · unfold F
-      rw [minorTwo_skew x y i j, quadraticLetter_neg (he.2 h.symm), neg_smul, smul_neg,
+      rw [minorTwo_skew x y i j, quadraticLetter_neg (he.2 (Ne.symm h)), neg_smul, smul_neg,
         neg_neg]
   have hsum : ∑ i, ∑ j, F i j = quadraticLetter x y - quadraticLetter y x := by
     rw [quadraticLetter_expand x y, quadraticLetter_expand y x]
@@ -461,10 +461,12 @@ theorem minorTransport_pencil {E : ι → V n} (he : Orthonormal ℝ E) (b : ι 
   simp only [minorTransport, Finset.sum_smul]
   rw [Finset.sum_comm]
   refine Finset.sum_congr rfl fun r _ => ?_
-  simp only [minorRows, slotUpperQuadratic E]
+  rw [show slotUpperQuadratic E r =
+    (if r.1 < r.2 then quadraticLetter (E r.1) (E r.2) else 0) from rfl]
+  simp only [minorRows]
   split
   · next h =>
-    rw [quadraticLetter_minor (he.2 h), Finset.smul_sum]
+    rw [quadraticLetter_minor (he.2 h.ne), Finset.smul_sum]
     exact Finset.sum_congr rfl fun _ _ => (smul_smul _ _ _).symm
   · simp
 

@@ -322,7 +322,7 @@ theorem slotResidual_abs_le (ρ : SpinMat n) (hρ : ρ.PosSemidef) (ht : ρ.trac
     refine (abs_angularForm_le ρ hρ ht _).trans_eq ?_
     simp only [prependPair, Fin.prod_univ_succ, Fin.cons_zero, Fin.cons_succ,
       hK.1, Finset.prod_const_one, mul_one]
-  rw [slotResidual, ← Real.norm_eq_abs, two_mul]
+  rw [slotResidual, ← Real.norm_eq_abs, two_mul (‖x‖ * ‖y‖)]
   refine (norm_sub_le _ _).trans ?_
   rw [Real.norm_eq_abs, Real.norm_eq_abs, abs_mul]
   exact add_le_add hC ((mul_le_of_le_one_left (abs_nonneg _) hA).trans
