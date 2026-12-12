@@ -1,0 +1,53 @@
+\section{\Bi{径向涨落与二阶导数}{Radial fluctuation and the Hessian}}\label{sec:fluctuation}
+\Bi{直接对迹使用高斯集中，误差量级为 $|u|/\sqrt{M}$。这不足以推出式~\eqref{eq:cdf}。要取得额外的 $N^{-1}$，我们先扣去样本二阶矩的贡献，再控制二阶高斯导数。}
+{Direct Gaussian concentration for the trace gives errors on scale $|u|/\sqrt{M}$, insufficient for \eqref{eq:cdf}. To gain a further factor $N^{-1}$ we first remove the contribution of the sample second moment, then bound the second derivatives in the couplings.}
+
+\begin{lemma}\label{lem:hessian}
+\Bi{令 $a$ 如\lref{lem:short}。对每个固定 $q\ge2$，在 $|u|\le a\sqrt{N}$ 时，}
+{Let $a$ be as in Lemma~\ref{lem:short}. For each fixed $q\ge2$ and $|u|\le a\sqrt{N}$,}
+\begin{equation}\label{eq:hessian}
+ \left\|\Fhat(u)-\E\Fhat(u)+\frac{u^2}{2}e^{-u^2/2}r\right\|_{L^q(J)}
+ \le C_q N^{-3}u^2(1+|u|^8).
+\end{equation}
+\end{lemma}
+\begin{proof}
+\Bi{记范数内为 $R(u)$，有 $\E R=0$、$\E\nabla R=0$。第二个等式中，对每个四元组 $e$，翻转其中一个生成元及所有含此位置的耦合的符号，迹与高斯律不变，导数变号。由两次高斯 $L^q$ Poincaré 不等式，}
+{Denote the quantity inside the norm by $R(u)$. We have $\E R=0$ and $\E\nabla R=0$. For the second equality, for each quartet $e$ change the sign of one generator in it and of all couplings containing that site. The trace and the Gaussian law are invariant, while the corresponding derivative changes sign. Two applications of the Gaussian $L^q$ Poincaré inequality give}
+\begin{equation}\label{eq:rotation}
+ \|R\|_{L^q}\le C_q\big\|\,\|\nabla^2 R\|_{\mathrm{HS}}\,\big\|_{L^q}.
+\end{equation}
+\Bi{这里的 Hilbert--Schmidt 范数对两个耦合指标直接求和。为说明常数与维数无关，令 $J'$ 为独立副本，沿 $J_\theta=J\cos\theta+J'\sin\theta$ 在 $[0,\pi/2]$ 上积分。对标量或向量函数 $f$，由 Jensen 和积分三角不等式，}
+{The Hilbert--Schmidt norm here sums over both coupling indices without normalization. To see dimension independence let $J'$ be an independent copy and integrate along $J_\theta=J\cos\theta+J'\sin\theta$ on $[0,\pi/2]$. For scalar or vector functions $f$, Jensen and the integral triangle inequality give}
+\begin{equation*}
+ \|f-\E f\|_{L^q}
+ \le\|f(J)-f(J')\|_{L^q}
+ \le\int_0^{\pi/2}\|Df(J_\theta)\dot{J}_\theta\|_{L^q}\dd\theta .
+\end{equation*}
+\Bi{每个 $\theta$ 处的速度是与位置独立的标准高斯向量。固定矩阵作用在标准高斯向量上的 $L^q$ 范数至多为其 Hilbert--Schmidt 范数乘 $C_q$，这是对坐标平方用 $L^{q/2}$ 三角不等式的结果。先对 $R$，再对 $\nabla R$ 应用即得式~\eqref{eq:rotation}。}
+{At each $\theta$ the velocity is a standard Gaussian independent of the position. The $L^q$ norm of a fixed matrix applied to a standard Gaussian is bounded by $C_q$ times its Hilbert--Schmidt norm, by the $L^{q/2}$ triangle inequality for the squared coordinates. Apply this first to $R$ and then to $\nabla R$ to obtain \eqref{eq:rotation}.}
+
+\Bi{令 $U=e^{\ii uH}$。微分迹指数并用循环性得到}
+{Put $U=e^{\ii uH}$. Differentiating the traced exponential and using cyclicity gives}
+\begin{equation}\label{eq:entries}
+ (\nabla^2 R)_{el}=-\frac{u^2}{M}
+ \left(\tau Q_e\int_0^1 e^{\ii s uH}Q_l e^{\ii(1-s)uH}\dd s
+       -e^{-u^2/2}\delta_{el}\right).
+\end{equation}
+\Bi{对每个 $l$ 用两端点的平均替换积分。对矩阵值函数用梯形公式，在 $\|\cdot\|_{2,\tau}$ 下误差至多为 $C u^2\|\ad_H^2 Q_l\|_{2,\tau}$，因为二阶导数是双交换子左右乘酉矩阵再乘 $-u^2$。断言}
+{For each $l$ replace the integral by the average of its endpoint values. The trapezoidal rule for a matrix-valued function costs at most $C u^2\|\ad_H^2 Q_l\|_{2,\tau}$ in $\|\cdot\|_{2,\tau}$, since its second derivative is the double commutator between unitaries times $-u^2$. We claim}
+\begin{equation}\label{eq:doublecomm}
+ \big\|\,\|\ad_H^2 Q_l\|_{2,\tau}\,\big\|_{L^q}\le C_q N^{-1}.
+\end{equation}
+
+\Bi{先取 $q=2$。对两列长度为二的嵌套交换子作 Wick 配对，逐列按作用顺序考察。每个配对的首次出现必须碰到本列的当前支撑，其大小至多为六。于是每次首次出现有 $O(M/N)$ 种选择，两个配对共含系数 $M^{-2}$，迹和符号只贡献有界因子。这给出二阶矩 $O(N^{-2})$。每个 Clifford 系数是次数至多为二的高斯多项式，由高斯超收缩~\cite{Janson} 和对系数平方的 $L^{q/2}$ 三角不等式得式~\eqref{eq:doublecomm}。在式~\eqref{eq:entries} 中对 $e$ 用 Bessel 不等式，再对 $l$ 求和，梯形替换对式~\eqref{eq:rotation} 的代价至多为 $C_q u^4/(N\sqrt{M})$。}
+{First take $q=2$. Wick-pair the two lists of two nested commutators, processing each in application order. Each pair's first occurrence must hit the current support in its own list, of size at most six. There are $O(M/N)$ choices per first occurrence against a factor $M^{-2}$ for the two pairs together, while trace and signs cost bounded factors. This gives second moment $O(N^{-2})$. Each Clifford coefficient is a Gaussian polynomial of degree at most two. Gaussian hypercontractivity~\cite{Janson} and the $L^{q/2}$ triangle inequality on squared coefficients give \eqref{eq:doublecomm}. Apply Bessel in $e$ in \eqref{eq:entries}, then sum over $l$. The trapezoidal replacement costs at most $C_q u^4/(N\sqrt{M})$ in \eqref{eq:rotation}.}
+
+\Bi{余下的迹为 $\tau (Q_eQ_l+Q_lQ_e)U/2$。当 $e=l$ 时，减去比较项后为 $\Fhat(u)-e^{-u^2/2}$。由 $\partial_e\Fhat(u)=\ii u\,\tau Q_e U/\sqrt{M}$ 和 Bessel 不等式，梯度范数至多为 $|u|/\sqrt{M}$。用上面的旋转论证与\lref{lem:short} 的平均估计，得到}
+{The remaining trace is $\tau(Q_eQ_l+Q_lQ_e)U/2$. On the diagonal $e=l$ the difference from the comparison term is $\Fhat(u)-e^{-u^2/2}$. Since $\partial_e\Fhat(u)=\ii u\,\tau Q_e U/\sqrt{M}$, Bessel bounds the gradient length by $|u|/\sqrt{M}$. The rotation argument above and the mean estimate in Lemma~\ref{lem:short} give}
+\begin{equation*}
+ \|\Fhat(u)-e^{-u^2/2}\|_{L^q}
+ \le C_q |u|/\sqrt{M}+C N^{-1}u^4e^{-u^2/4}.
+\end{equation*}
+\Bi{对角部分在 Hessian 范数中还要乘 $u^2/\sqrt{M}$。非对角部分只有交数为零或二时保留，乘积分别为一个八次或四次单项式乘符号。每个八元集只有常数种表示，每个四元集至多有 $O(N^2)$ 种表示，因为还需选公共的一对位置和其余四个位置的分拆。由 Bessel 不等式，乘前因子前的全部非对角元素的模平方和至多为 $C N^2\tau U^*U=C N^2$。故这部分的代价为 $O(u^2 N/M)$。合并三项即得式~\eqref{eq:hessian}。}
+{The diagonal part has an additional factor $u^2/\sqrt{M}$ in the Hessian norm. Off the diagonal only intersections of size zero or two survive, giving signed monomials of grade eight or four respectively. An eight-set has only a constant number of representations. A four-set has at most $O(N^2)$, as one chooses a common pair and partitions the remaining four sites. By Bessel the sum of squared moduli off the diagonal before the prefactor is at most $C N^2\tau U^*U=C N^2$. This costs $O(u^2 N/M)$. Combining the three bounds proves \eqref{eq:hessian}.}
+\end{proof}

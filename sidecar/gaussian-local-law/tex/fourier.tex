@@ -1,0 +1,87 @@
+\section{\Bi{从迹到区间计数}{From traces to counts}}\label{sec:fourier}
+\Bi{取\lref{lem:short} 的 $a$，令 $t_0=a$，由\lref{lem:propagation} 得 $c_0$。以下在原始频率中取 $T=c_0 N^{5/2}$。}
+{Take $a$ from Lemma~\ref{lem:short} and use $t_0=a$ in Lemma~\ref{lem:propagation} to fix $c_0$. The cutoff in the original frequency is now $T=c_0 N^{5/2}$.}
+
+\begin{lemma}\label{lem:fourier}
+\Bi{对任意固定 $0<\epsilon<1/2$，以高概率有}
+{For any fixed $0<\epsilon<1/2$, with high probability,}
+\begin{equation}\label{eq:fourier}
+ \int_{-T}^T|\Fhat(u)-\widehat{g}_{N,J}(u)|(1+|u|^{-1})\dd u
+ \le N^{-3+\epsilon}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+\Bi{取 $L=C_A\sqrt{\log N}$。在 $|u|\le L$，由式~\eqref{eq:short} 和式~\eqref{eq:hessian}，左端在此段的 $L^q(J)$ 范数至多为 $C_{q,A}N^{-3}(1+L^{11})$。这是积分三角不等式，原点处的 $u^2$ 消去权重的奇性。固定 $A,\epsilon$ 后取 $q$ 充分大，Markov 不等式给出所需的失败概率。}
+{Put $L=C_A\sqrt{\log N}$. On $|u|\le L$, \eqref{eq:short} and \eqref{eq:hessian} bound the $L^q(J)$ norm of this part of the integral by $C_{q,A}N^{-3}(1+L^{11})$. This is the integral triangle inequality, with $u^2$ canceling the singular weight at zero. For fixed $A,\epsilon$ take $q$ large enough and apply Markov's inequality.}
+
+\Bi{在 $L\le|u|\le a\sqrt{N}$ 上用式~\eqref{eq:second}，在 $a\sqrt{N}\le|u|\le T$ 上用式~\eqref{eq:long}，其中 $t=u/\sqrt{N}$。由 Cauchy--Schwarz 与 $\E|r|\le\sqrt{2/M}$，取 $C_A$ 充分大，连同比较函数在内，这两段的积分期望为 $O(N^{-A-5})$。再用一次 Markov 不等式即得结论。这里只用了逐时间矩界。}
+{Use \eqref{eq:second} for $L\le|u|\le a\sqrt{N}$, and \eqref{eq:long} with $t=u/\sqrt{N}$ for $a\sqrt{N}\le|u|\le T$. By Cauchy--Schwarz and $\E|r|\le\sqrt{2/M}$, choosing $C_A$ large makes the expected integral over both ranges $O(N^{-A-5})$, including the comparison profile. Apply Markov's inequality once more. Only pointwise-in-time bounds on moments were used.}
+\end{proof}
+
+\begin{proof}[\Bi{定理~\ref{thm:radial} 的证明}{Proof of Theorem~\ref{thm:radial}}]
+\Bi{令 $\Delta$ 为式~\eqref{eq:cdf} 中的分布函数差，$D_*=\|\Delta\|_\infty$，$L_*=\|g_{N,J}\|_\infty$。比较函数积分为一。其原函数只需是 Lipschitz 函数。取非负偶 Schwartz 概率密度 $K$，$\operatorname{supp}\widehat{K}\subset[-1,1]$，例如将频带为 $[-1/2,1/2]$ 的非零实 Schwartz 函数平方后归一化。令 $K_T(v)=TK(Tv)$。由 Fourier 反演，}
+{Let $\Delta$ be the difference of distribution functions in \eqref{eq:cdf}, $D_*=\|\Delta\|_\infty$ and $L_*=\|g_{N,J}\|_\infty$. The signed comparison density has integral one. Its primitive need only be Lipschitz. Take a nonnegative even Schwartz probability density $K$ with $\operatorname{supp}\widehat{K}\subset[-1,1]$, for example the normalized square of a nonzero real Schwartz function with frequency support in $[-1/2,1/2]$. Set $K_T(v)=TK(Tv)$. By Fourier inversion,}
+\begin{equation*}
+ \|\Delta*K_T\|_\infty\le\frac{1}{2\pi}
+  \int_{-T}^T|\Fhat(u)-\widehat{g}_{N,J}(u)|\,\frac{\dd u}{|u|}.
+\end{equation*}
+\Bi{取 $R$ 使 $\int_{-R}^{R} K>3/4$。若 $\Delta(x)$ 接近 $D_*$，则在 $[x,x+2R/T]$ 上由经验分布函数的单调性，$\Delta\ge\Delta(x)-2RL_*/T$。在中点作卷积，区间外用下界 $-D_*$。若 $-\Delta(x)$ 接近 $D_*$，则用左侧区间。得到}
+{Choose $R$ with $\int_{-R}^{R} K>3/4$. If $\Delta(x)$ is close to $D_*$, monotonicity of the empirical distribution function gives $\Delta\ge\Delta(x)-2RL_*/T$ on $[x,x+2R/T]$. Convolve at the midpoint and use the lower bound $-D_*$ off that interval. When $-\Delta(x)$ is close to $D_*$ use the interval to the left. This gives}
+\begin{equation}\label{eq:smoothedcdf}
+ D_*\le2\|\Delta*K_T\|_\infty+C L_*/T .
+\end{equation}
+\Bi{由 $L_*\le C(1+|r|)$，在 $|r|\le1$ 上 $L_*$ 一致有界。补集概率由卡方尾界为 $O(e^{-cM})$。用式~\eqref{eq:fourier} 即得式~\eqref{eq:cdf}。在异常集用 $D_*\le 1+\|g_{N,J}\|_1\le C(1+|r|)$ 和 Cauchy--Schwarz，得到期望结论。}
+{Since $L_*\le C(1+|r|)$, the event $|r|\le1$ gives a uniform bound on $L_*$. The complement has probability $O(e^{-cM})$ by a chi-square tail. Applying \eqref{eq:fourier} proves \eqref{eq:cdf}. On the exception use $D_*\le 1+\|g_{N,J}\|_1\le C(1+|r|)$ and Cauchy--Schwarz for the expectation assertion.}
+\end{proof}
+
+\begin{proof}[\Bi{定理~\ref{thm:exact} 的证明}{Proof of Theorem~\ref{thm:exact}}]
+\Bi{由式~\eqref{eq:profile} 和 $k_6=O(N^{-2})$，有}
+{By \eqref{eq:profile} and $k_6=O(N^{-2})$,}
+\begin{equation}\label{eq:profilebound}
+ \|g_{N,J}-\rho\|_\infty+
+ \|g_{N,J}-\rho\|_1+
+ \|\widehat{g}_{N,J}-\widehat{\rho}\|_1
+ \le C(N^{-1}+|r|).
+\end{equation}
+\Bi{除概率小于任意固定逆幂的事件外，$|r|\le N^{-1}$。由式~\eqref{eq:cdf} 在区间两端取值，必要时取左极限，即得}
+{We have $|r|\le N^{-1}$ except with probability smaller than every fixed inverse power. Evaluate \eqref{eq:cdf} at both endpoints, using left limits when needed, to get}
+\begin{equation*}
+ |\nu_N(I)-\rho(I)|\le2D_*+C |I|(N^{-1}+|r|).
+\end{equation*}
+\Bi{这给出式~\eqref{eq:exactcount}，除以 $|I|\ge h_N$ 即得式~\eqref{eq:exactwindow}。}
+{This gives \eqref{eq:exactcount}. Divide by $|I|\ge h_N$ to obtain \eqref{eq:exactwindow}.}
+
+\Bi{令 $m_g$ 为 $g_{N,J}$ 的 Stieltjes 变换。要处理任意慢的 $yT\to\infty$，直接对 Fourier 尾取绝对值会多损失一个 $1/y$。这里改用局部质量界。由式~\eqref{eq:cdf}，在同一事件上 $\nu_N$ 和 $|g_{N,J}(v)|\dd v$ 在所有长 $1/T$ 区间上的质量都至多为 $C/T$。在下列公式及 $m_g$ 的对应公式中插入光滑截断 $\psi(u/T)$，其中 $\psi=1$ 于 $[0,1/2]$ 且 $\psi=0$ 于 $[1,\infty)$，}
+{Write $m_g$ for the Stieltjes transform of $g_{N,J}$. When $yT\to\infty$ arbitrarily slowly, estimating the Fourier tail in absolute value would lose a factor $1/y$. We use local mass instead. On the same event \eqref{eq:cdf} bounds the masses of $\nu_N$ and $|g_{N,J}(v)|\dd v$ by $C/T$ on every interval of length $1/T$. Insert a smooth cutoff $\psi(u/T)$, with $\psi=1$ on $[0,1/2]$ and $\psi=0$ on $[1,\infty)$, in the following formula and its counterpart for $m_g$,}
+\begin{equation*}
+ m_N(E+\ii y)=\ii\int_0^\infty e^{(\ii E-y)u}\Fhat(-u)\dd u .
+\end{equation*}
+\Bi{低频之差由式~\eqref{eq:fourier} 控制。若 $b=yT\ge1$，两次分部积分给出余下的核估计}
+{The low-frequency difference is controlled by \eqref{eq:fourier}. For $b=yT\ge1$, two integrations by parts give the complementary kernel estimate}
+\begin{equation*}
+ \left|T\int_0^\infty e^{-b v}(1-\psi(v))e^{\ii T v s}\dd v\right|
+ \le\frac{CT e^{-b/4}}{1+T^2s^2}.
+\end{equation*}
+\Bi{这是因为振幅及其二阶导数的 $L^1$ 范数至多为 $C(1+b)^2 e^{-b/2}$。取 $s=E-\lambda$，按 $Ts$ 的单位区间求和，即得全实轴上的一致估计}
+{Indeed the amplitude and its second derivative have $L^1$ norms at most $C(1+b)^2 e^{-b/2}$. Put $s=E-\lambda$ and sum over unit intervals in $Ts$ to obtain the uniform estimate on the line}
+\begin{equation}\label{eq:correctedresolvent}
+ \sup_E|m_N(E+\ii y)-m_g(E+\ii y)|
+ \le C(N^{-3+\epsilon}+e^{-yT/4})\qquad (yT\ge1).
+\end{equation}
+\Bi{若 $d_N\le y<1/T$，直接用式~\eqref{eq:cdf} 分部积分，误差至多为 $\pi D_*/y=O(1)$，而 $e^{-yT/4}$ 有正下界。结合式~\eqref{eq:profilebound} 中的 Fourier 界即得式~\eqref{eq:exactresolvent}。最后，}
+{For $d_N\le y<1/T$ integrate by parts using \eqref{eq:cdf}. The error is at most $\pi D_*/y=O(1)$ and $e^{-yT/4}$ is bounded below. Now the Fourier bound of \eqref{eq:profilebound} yields \eqref{eq:exactresolvent}. Finally,}
+\begin{equation*}
+ \sup_E|\Im m_\rho(E+\ii y)-\pi\rho(E)|
+ \le\int_0^\infty (1-e^{-uy})e^{-u^2/2}\dd u\le y .
+\end{equation*}
+\Bi{若 $h_N/d_N\to\infty$ 且 $h_N\le y\le r_N\to0$，这就给出式~\eqref{eq:exactpoisson}。由事件外的确定性界 $1/|I|$ 和 $1/y$，取失败幂次充分大即可得到所列期望结论。}
+{If $h_N/d_N\to\infty$ and $h_N\le y\le r_N\to0$, this proves \eqref{eq:exactpoisson}. The deterministic bounds $1/|I|$ and $1/y$ off the event, with the failure power taken large enough, give the stated expectation conclusions.}
+\end{proof}
+
+\begin{proof}[\Bi{定理~\ref{thm:fine} 的证明}{Proof of Theorem~\ref{thm:fine}}]
+\Bi{令 $K'$ 为 $K$ 的闭一邻域，$b=\min_{K'}\rho>0$。若 $I\subset K'$ 且 $|I|\ge L_Kd_N$，取 $L_K\ge1$ 足够大、再取 $N$ 充分大，式~\eqref{eq:exactcount} 的误差至多为 $b|I|/2$。这给出式~\eqref{eq:finecount}。}
+{Let $K'$ be the closed unit neighborhood of $K$ and $b=\min_{K'}\rho>0$. For $I\subset K'$ with $|I|\ge L_Kd_N$, choose $L_K\ge1$ sufficiently large and then take $N$ large. The error in \eqref{eq:exactcount} is at most $b|I|/2$, giving \eqref{eq:finecount}.}
+
+\Bi{对 $E\in K$ 和 $L_K d_N\le y\le1$，用 $p_N(E,y)\ge \nu_N([E-y,E+y])/(2\pi y)$。若 $d_N\le y\le y_0=L_K d_N$，则逐点比较 Poisson 核有 $p_N(E,y)\ge (y/y_0)p_N(E,y_0)$。因此下界对所有所述高度成立。上界由式~\eqref{eq:exactresolvent} 和高斯密度有界得到。取期望时同理。}
+{For $E\in K$ and $L_K d_N\le y\le1$ use $p_N(E,y)\ge\nu_N([E-y,E+y])/(2\pi y)$. For $d_N\le y\le y_0=L_K d_N$, pointwise comparison of Poisson kernels gives $p_N(E,y)\ge(y/y_0)p_N(E,y_0)$. This gives the lower bound at every stated height. The upper bound follows from \eqref{eq:exactresolvent} and the bounded Gaussian density. The expectation argument is identical.}
+\end{proof}

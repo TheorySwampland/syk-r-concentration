@@ -1,0 +1,79 @@
+\section{\Bi{问题与结论}{The local density problem}}\label{sec:statement}
+\Bi{固定阶 SYK 的整体谱趋于高斯。在一份样本中，能把能量窗口缩到多小，仍从计数中读出同一密度？这个问题有两种不同的尺度。矩阵维数随 Majorana 数 $N$ 指数增长，独立耦合数却只按四次多项式增长。谱宽度在样本间有 $N^{-2}$ 量级的随机涨落。本文在分布函数中分离这项涨落，进入比它更窄的窗口。}
+{The global spectrum of fixed-order SYK approaches a Gaussian. How small can an energy window be while counts in a single sample still reveal the same density? Two scales enter this question. The matrix dimension grows exponentially in the number $N$ of Majoranas, but the number of independent couplings grows only quartically. The spectral width fluctuates on scale $N^{-2}$ from one sample to another. We separate this fluctuation in the distribution function to examine windows narrower than that scale.}
+
+\subsection{\Bi{模型}{The ensemble}}
+\Bi{令 $N=8k+2$，$k=1,2,\ldots$。取 $\C^{2^{N/2}}$ 上的不可约 Hermitian Clifford 表示，满足 $\{\gamma_i,\gamma_j\}=2\delta_{ij}\Idm$。对递增排列的子集 $e$ 记 $\Gamma_e=\prod_{j\in e}^{\nearrow}\gamma_j$。令 $J_e$ 为独立的标准实高斯变量，定义}
+{Let $N=8k+2$ with $k=1,2,\ldots$. Take an irreducible Hermitian Clifford representation on $\C^{2^{N/2}}$ with $\{\gamma_i,\gamma_j\}=2\delta_{ij}\Idm$. For a set $e$ put $\Gamma_e=\prod_{j\in e}^{\nearrow}\gamma_j$ in increasing order. With independent standard real Gaussians $J_e$, set}
+\begin{equation}\label{eq:model}
+ M=\binom{N}{4},\qquad Q_e=-\Gamma_e\quad (|e|=4),\qquad
+ H=M^{-1/2}\sum_{|e|=4}J_e Q_e,\qquad
+ P=(-\ii)^{N/2}\Gamma_{[N]} .
+\end{equation}
+\Bi{每个 $Q_e$ 都是与 $P$ 对易的 Hermitian 对合。将 $H$ 限制在 $\ker(P-\Idm)$ 上，按重数列出其 $D=2^{N/2-1}$ 个本征值 $\lambda_j$。写}
+{Each $Q_e$ is a Hermitian involution commuting with $P$. List the $D=2^{N/2-1}$ eigenvalues $\lambda_j$ of the restriction of $H$ to $\ker(P-\Idm)$ with multiplicity. Write}
+\begin{equation}\label{eq:normalization}
+ \nu_N=\frac{1}{D}\sum_{j=1}^{D}\delta_{\lambda_j},\qquad
+ m_N(z)=\int_{\R}\frac{\nu_N(\dd v)}{v-z},\qquad
+ \rho(v)=\frac{e^{-v^2/2}}{\sqrt{2\pi}},\qquad
+ \rho(I)=\int_I\rho(v)\dd v .
+\end{equation}
+\Bi{取 $\Im z>0$，记 $p_N(E,y)=\pi^{-1}\Im m_N(E+\ii y)$。因 $\E H^2=\Idm$，这个归一化固定了高斯主项的方差。下文中的 $y$ 与区间长 $h$ 都用 $H$ 的能量单位。}
+{We take $\Im z>0$ and put $p_N(E,y)=\pi^{-1}\Im m_N(E+\ii y)$. The identity $\E H^2=\Idm$ fixes the variance of the Gaussian profile. Both $y$ and the interval length $h$ are measured in the energy units of $H$.}
+
+\Bi{下文设 $d_N=N^{-5/2}$。高概率估计指对每个固定 $A>0$，存在一个概率至少为 $1-N^{-A}$ 的事件，所列各式在其上对所有标明的参数同时成立。常数可依赖 $A$，不依赖所选能量和区间。}
+{Write $d_N=N^{-5/2}$. A high-probability estimate means that for each fixed $A>0$ there is an event of probability at least $1-N^{-A}$ on which the displayed bounds hold simultaneously for all indicated parameters. Constants may depend on $A$ and are independent of the chosen energies and intervals.}
+
+\begin{theorem}[\Bi{高斯局部律}{Gaussian local law}]\label{thm:exact}
+\Bi{令 $m_\rho$ 为标准高斯的 Stieltjes 变换。存在 $c>0$，使对充分大的 $N$，下列估计以高概率成立，}
+{Let $m_\rho$ be the Gaussian Stieltjes transform. There exists $c>0$ such that for all sufficiently large $N$ the following estimates hold with high probability,}
+\begin{align}
+ |\nu_N(I)-\rho(I)|&\le C\big(N^{-1}|I|+d_N\big)
+      &&(I\subset\R,\ |I|<\infty),\label{eq:exactcount}\\
+ |m_N(E+\ii y)-m_\rho(E+\ii y)|&\le C\big(N^{-1}+e^{-cy/d_N}\big)
+      &&(E\in\R,\ y\ge d_N).\label{eq:exactresolvent}
+\end{align}
+\Bi{其中 $I$ 为任意区间，端点可开可闭。将 $\nu_N,m_N$ 替换为 $\E\nu_N,\E m_N$ 也成立。特别地，对任意确定下限 $h_N$ 满足 $h_N/d_N\to\infty$，有}
+{Here $I$ denotes any interval, with either endpoint included or excluded. The bounds also hold when $\nu_N,m_N$ are replaced by $\E\nu_N,\E m_N$. In particular, for any deterministic lower cutoff $h_N$ with $h_N/d_N\to\infty$,}
+\begin{equation}\label{eq:exactwindow}
+ \sup_{h_N\le |I|<\infty}\frac{|\nu_N(I)-\rho(I)|}{|I|}=o(1).
+\end{equation}
+\Bi{若另有确定的 $r_N\to0$ 满足 $r_N\ge h_N$，则}
+{If also $r_N\to0$ is deterministic and $r_N\ge h_N$, then}
+\begin{equation}\label{eq:exactpoisson}
+ \sup_{\substack{E\in\R\\h_N\le y\le r_N}}
+ |p_N(E,y)-\rho(E)|=o(1).
+\end{equation}
+\Bi{这两个上确界以高概率受确定的趋零量控制，其期望也趋于零。区间计数本身不要求 $h_N\to0$。}
+{Both suprema are bounded by deterministic vanishing errors with high probability and tend to zero in expectation. The count estimate does not require $h_N\to0$.}
+\end{theorem}
+
+\Bi{全实轴上的式~\eqref{eq:exactwindow} 是除以长度的绝对误差估计。在任意固定紧区间 $K$ 上，因 $\min_K\rho>0$，它还给出相对误差。即使在观察能谱后才选区间，结论仍适用。例如取 $h=d_N\log N$，则中心窗 $[-h/2,h/2]$ 内的能级数以高概率为 $(1+o(1))Dh/\sqrt{2\pi}$。}
+{Equation~\eqref{eq:exactwindow} is an absolute error estimate per unit length on the whole line. On any fixed compact interval $K$, it gives a relative error estimate since $\min_K\rho>0$. The interval may be selected after seeing the spectrum. For instance, with $h=d_N\log N$ the central window $[-h/2,h/2]$ contains $(1+o(1))Dh/\sqrt{2\pi}$ levels with high probability.}
+
+\begin{theorem}[\Bi{固定倍数上的同阶界}{Order bounds at fixed multiples}]\label{thm:fine}
+\Bi{固定紧区间 $K$。存在 $c_K,C_K,L_K>0$，使对充分大的 $N$，以高概率同时有}
+{Fix a compact interval $K$. There are $c_K,C_K,L_K>0$ such that for all sufficiently large $N$, with high probability,}
+\begin{align}
+ c_K|I|\le\nu_N(I)\le C_K|I| &\qquad(I\subset K,\ |I|\ge L_Kd_N),\label{eq:finecount}\\
+ c_K\le p_N(E,y)\le C_K &\qquad(E\in K,\ d_N\le y\le1).\label{eq:finepoisson}
+\end{align}
+\Bi{两式在期望下亦成立。}
+{Both estimates also hold in expectation.}
+\end{theorem}
+
+\Bi{对每个固定 $\delta>0$，下限 $h_N=N^{-5/2+\delta}$ 都满足式~\eqref{eq:exactwindow} 的条件。当 $\delta=0$ 或 $h_N=C d_N$ 且 $C$ 固定时，式~\eqref{eq:exactcount} 除以窗长后含不趋零的项。尤其，式~\eqref{eq:finecount} 的下界要求固定倍数足够大。}
+{Every fixed $\delta>0$ gives an admissible $h_N=N^{-5/2+\delta}$ in \eqref{eq:exactwindow}. At $\delta=0$, or more generally for $h_N=C d_N$ with fixed $C$, dividing \eqref{eq:exactcount} by the window length leaves a nonvanishing term. In particular, the count lower bound in \eqref{eq:finecount} requires a sufficiently large fixed multiplier.}
+
+\subsection{\Bi{与已有工作的关系}{Relation to earlier work}}
+\Bi{Feng、Tian、Wei 用矩方法证明了整体极限，在固定四次时为标准高斯分布~\cite{FTW}。有限尺寸的 $Q$-Hermite 近似和矩修正见~\cite{GV,GJV}。Benigni 与 Cipolloni 的介观局部律适用于一系列偶数阶以及两个宇称块~\cite[定理 1.4，推论 1.7、1.8]{BC}。在 $q=4$ 时，他们的预解式定理取}
+{Feng, Tian and Wei established the global limit by moments, with a standard Gaussian law at fixed order four~\cite{FTW}. Finite-size $Q$-Hermite approximations and moment corrections were studied in~\cite{GV,GJV}. Benigni and Cipolloni proved a mesoscopic local law for a range of even interaction orders and both parity sectors~\cite[Theorem 1.4, Corollaries 1.7--1.8]{BC}. For $q=4$ their resolvent theorem takes}
+\begin{equation}\label{eq:bc}
+ y\ge(\log N)^\varepsilon\sqrt{\alpha_N},\qquad
+ \alpha_N=\frac{4\binom{N-4}{3}+4\binom{N-4}{1}}{\binom{N}{4}}\sim\frac{16}{N}.
+\end{equation}
+\Bi{这里 $0<\varepsilon<1/2$，$\alpha_N$ 为两个独立均匀四元组反对易的概率。该工作还给出高阶确定性修正和误差率。本文在固定的相互作用阶数和对称类中追踪主项，将分辨率推进到低于 $\sqrt{\alpha_N}$ 的多项式尺度。}
+{Here $0<\varepsilon<1/2$ and $\alpha_N$ is the probability of anticommutation for two independent uniform quartets. That work also gives higher deterministic corrections and rates. We keep the interaction order and symmetry class fixed and follow the leading term to polynomial scales below $\sqrt{\alpha_N}$.}
+
+\Bi{线性谱统计量的中心极限定理及低阶集体涨落已有研究~\cite{FTW2,JV}。本文将随机二阶矩和两个确定性累积量同时放进一个分布函数，控制未平滑谱与它的最大距离。方法使用 Clifford 次数来控制长时间迹。关于算符大小的动力学，见~\cite{Lucas}。高温混合问题中的虚时间 Jacobian 估计见~\cite{CZZ}。He 的确定方向去局域化、自由能与谱边缘定理~\cite{HeVector,HeEdge} 研究不同的可观测量。}
+{A central limit theorem for linear spectral statistics and the role of low-order collective fluctuations have been studied in~\cite{FTW2,JV}. Here we put the random second moment and two deterministic cumulants into one distribution function and control its maximum distance from the unsmoothed spectrum. The method uses Clifford grades to control the long-time trace. For dynamics of operator size see~\cite{Lucas}. Imaginary-time Jacobian estimates for high-temperature mixing appear in~\cite{CZZ}. The results of He on delocalization in deterministic directions, free energy and the spectral edge~\cite{HeVector,HeEdge} concern different observables.}

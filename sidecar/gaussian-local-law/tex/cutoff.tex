@@ -1,0 +1,89 @@
+\section{\Bi{移动截断与谱迹衰减}{A moving cutoff and trace decay}}\label{sec:cutoff}
+\Bi{取\lref{lem:conjugation} 的 $\beta$，令}
+{Use $\beta$ from Lemma~\ref{lem:conjugation} and set}
+\begin{equation*}
+ F(v)=\frac{1-\tanh(\beta v)}{2},\qquad
+ \chi(v)=\sqrt{\beta/2}\operatorname{sech}(\beta v),\qquad F'=-\chi^2.
+\end{equation*}
+\Bi{给定连续分段线性阈值 $\ell(t)$，令 $X=\mathcal{Y}-\ell(t)\Idm$，$v_t=\chi(X)\Psi_t$。考察}
+{For a continuous piecewise linear threshold $\ell(t)$ put $X=\mathcal{Y}-\ell(t)\Idm$ and $v_t=\chi(X)\Psi_t$. Consider}
+\begin{equation*}
+ \mathcal{B}(t)=\int\langle\Psi_t,F(X)\Psi_t\rangle\dd p .
+\end{equation*}
+\Bi{在式~\eqref{eq:transport} 中分部积分。$R_{V_e}$ 自伴且与 $X$ 的谱投影对易，而 $\partial_{p_e}X=L_{V_e}/\sqrt{N}$。在 $F$ 的一阶分差公式中可将右乘移入矩阵导数的输入。由 $\sum_e L_{V_e}R_{V_e}=P_4(Z)$，在阈值的每个线性区间上得到}
+{Integrate by parts in \eqref{eq:transport}. Each $R_{V_e}$ is self-adjoint and commutes with the spectral projections of $X$, while $\partial_{p_e}X=L_{V_e}/\sqrt{N}$. In the first divided-difference formula for $F$ the right multiplier can therefore be placed inside the argument of the matrix derivative. Since $\sum_e L_{V_e}R_{V_e}=P_4(Z)$, on each linear piece of the threshold we get}
+\begin{equation}\label{eq:moving}
+ \mathcal{B}'(t)=\ell'(t)\int \|v_t\|_{2,\tau}^2\dd p
+   +\int\langle\Psi_t,DF_X(P_4(Z))\Psi_t\rangle\dd p .
+\end{equation}
+\Bi{这个截断的关键是，对任意自伴 $X$ 有精确分解}
+{The key property of this cutoff is the exact factorization for any self-adjoint $X$,}
+\begin{equation}\label{eq:divided}
+ -DF_X(K)=
+ \chi(X)\left(\frac{1}{2}\int_{-1}^1e^{s\beta X}K e^{-s\beta X}\dd s\right)\chi(X).
+\end{equation}
+\Bi{在 $X$ 的本征基中，中间乘子为 $\sinh(\beta(x-y))/(\beta(x-y))$，乘以 $\chi(x)\chi(y)$ 恰为 $-F$ 的分差，在对角线上按连续延拓。由于 $\|\chi(X)e^{s\beta X}\|\le\sqrt{2\beta}$ 对 $|s|\le1$ 成立，得到全局界 $\|DF_X(K)\|\le2\beta\|K\|$。}
+{In an eigenbasis of $X$ the middle multiplier is $\sinh(\beta(x-y))/(\beta(x-y))$. Multiplying by $\chi(x)\chi(y)$ gives the divided difference of $-F$, continuously extended to the diagonal. Since $\|\chi(X)e^{s\beta X}\|\le\sqrt{2\beta}$ for $|s|\le1$, we have the global bound $\|DF_X(K)\|\le2\beta\|K\|$.}
+
+\Bi{式~\eqref{eq:divided} 中标量位移在共轭里相消。在 $\mathcal{R}$ 内用式~\eqref{eq:positivepoly}，在外部用全局界、$\|P_4(Z)\|\le1$ 和\lref{lem:region}。当 $\ell'$ 有界时，}
+{The scalar shift cancels in the conjugation in \eqref{eq:divided}. Use \eqref{eq:positivepoly} on $\mathcal{R}$, and the global bound, $\|P_4(Z)\|\le1$ and Lemma~\ref{lem:region} outside it. For bounded $\ell'$,}
+\begin{equation}\label{eq:keyderivative}
+ \mathcal{B}'(t)\le\int_{\mathcal{R}}
+ \left\{\left(\ell'(t)+C_*N^{-2}\right)\|v_t\|_{2,\tau}^2
+ -c_*\|Z^2 v_t\|_{2,\tau}^2\right\}\dd p+O(e^{-cN}).
+\end{equation}
+
+\subsection{\Bi{先推进，再缓慢回退}{Advance and slow retreat}}
+\Bi{取充分小的固定 $0<t_1\le t_0$。在 $0\le t\le t_1$，有}
+{Fix $0<t_1\le t_0$ sufficiently small. For $0\le t\le t_1$ we have}
+\begin{equation}\label{eq:initialgrade}
+ \int\left\|\one_{\{Z<3/4\}}\Psi_t\right\|_{2,\tau}^2\dd p\le C e^{-cN}.
+\end{equation}
+\Bi{事实上 $U_t$ 只有偶数次项。其指数级数中，次数超过 $N/8$ 至少需要 $N/32$ 个四次因子。由 $\E\tau H^{2l}\le(2l-1)!!$ 及 $L^2$ 三角不等式，这段尾项的均方根至多为 $\sum_{l\ge N/32}(C |t|\sqrt{N/l})^l$。取 $t_1$ 足够小，再用 Plancherel。保留的偶次项上 $Z\ge3/4$，这就给出式~\eqref{eq:initialgrade}。}
+{Only even grades occur in $U_t$. Grade above $N/8$ requires at least $N/32$ quartic factors in the exponential series. Using $\E\tau H^{2l}\le(2l-1)!!$ and the $L^2$ triangle inequality, the root mean square of this tail is at most $\sum_{l\ge N/32}(C|t|\sqrt{N/l})^l$. Take $t_1$ small and use Plancherel. The retained even grades have $Z\ge3/4$, giving \eqref{eq:initialgrade}.}
+
+\Bi{还须证明 $\chi(X)$ 不会使太多质量越出低次区域。令 $B_0$ 是式~\eqref{eq:region} 中 $\|\mathcal{Y}\|$ 的上界。在 $[-B_0,B_0]$ 上，对 $|\ell|\le1$，函数 $\chi(v-\ell)$ 可由次数至多 $\lfloor N/64\rfloor$ 的多项式一致逼近，误差为 $O(\beta^{3/2}e^{-c N/\beta})$。事实上令 $v=B_0\cos\theta$。所得偶周期函数在 $|\Im\theta|\le c'/\beta$ 上模至多为 $C\sqrt{\beta}$，因为取 $c'$ 充分小时，双曲正割自变量的虚部至多为 $\pi/4$。移动 Fourier 积分路径，得到第 $j$ 个系数的上界 $C\sqrt{\beta} e^{-c'|j|/\beta}$。截断余弦级数并求和尾项即可。}
+{We must also keep $\chi(X)$ from moving appreciable mass out of low grades. Let $B_0$ bound $\|\mathcal{Y}\|$ in \eqref{eq:region}. On $[-B_0,B_0]$, uniformly for $|\ell|\le1$, the function $\chi(v-\ell)$ is approximable by a polynomial of degree at most $\lfloor N/64\rfloor$ with error $O(\beta^{3/2}e^{-c N/\beta})$. Indeed put $v=B_0\cos\theta$. The resulting even periodic function has modulus at most $C\sqrt{\beta}$ on $|\Im\theta|\le c'/\beta$ since for small $c'$ the argument of the hyperbolic secant has imaginary part at most $\pi/4$ in modulus. Shifting the Fourier contour bounds the $j$th coefficient by $C\sqrt{\beta} e^{-c'|j|/\beta}$. Truncate the cosine series and sum its tail.}
+
+\Bi{这个多项式保持次数奇偶性，至多移动 $4\lfloor N/64\rfloor$ 次，因而不会将 $N/8$ 以下的次数移至 $N/4$ 以上。结合式~\eqref{eq:initialgrade}、$\|\chi\|_\infty\le\sqrt{\beta/2}$ 和 $\int\varrho_t=1$，得到}
+{This polynomial preserves grade parity and changes grade by at most $4\lfloor N/64\rfloor$, so it cannot move grades at most $N/8$ above $N/4$. Together with \eqref{eq:initialgrade}, $\|\chi\|_\infty\le\sqrt{\beta/2}$ and $\int\varrho_t=1$ this yields}
+\begin{equation}\label{eq:cutgrade}
+ \int_{\mathcal{R}}\|\one_{\{Z<1/2\}}v_t\|_{2,\tau}^2\dd p
+ \le C e^{-cN/\beta}\qquad(0\le t\le t_1).
+\end{equation}
+\Bi{取 $0<v_0<c_*/32$ 且 $v_0 t_1<1$。令}
+{Take $0<v_0<c_*/32$ with $v_0t_1<1$. Choose}
+\begin{equation}\label{eq:threshold}
+ \ell(t)=
+ \begin{cases}
+ -v_0 t_1/2+v_0t,&0\le t\le t_1,\\
+ v_0 t_1/2-C_*(t-t_1)/N^2,&t_1\le t\le c_0 N^2.
+ \end{cases}
+\end{equation}
+\Bi{选固定 $0<c_0\le1$ 充分小，使第二段 $\ell(t)\ge \ell_*:=v_0t_1/4>0$。第一段在 $Z\ge1/2$ 上有 $Z^4\ge1/16$，由式~\eqref{eq:keyderivative} 和式~\eqref{eq:cutgrade}，$\mathcal{B}'(t)\le C e^{-c N/\beta}$。第二段阈值斜率恰好抵消式~\eqref{eq:keyderivative} 的正误差，故 $\mathcal{B}'(t)\le C e^{-cN}$。这一步只允许一个固定的时间倍数。}
+{Choose a fixed $0<c_0\le1$ small enough that $\ell(t)\ge \ell_*:=v_0t_1/4>0$ on the second piece. On the first, $Z^4\ge1/16$ on $Z\ge1/2$, so \eqref{eq:keyderivative} and \eqref{eq:cutgrade} give $\mathcal{B}'(t)\le C e^{-c N/\beta}$. On the second piece the slope cancels the positive error in \eqref{eq:keyderivative}, giving $\mathcal{B}'(t)\le C e^{-cN}$. This step allows only a fixed multiple of the indicated time scale.}
+
+\subsection{\Bi{用标量迹检验传播}{Testing with the scalar trace}}
+\begin{proof}[\Bi{引理~\ref{lem:propagation} 的收尾}{Completion of the proof of Lemma~\ref{lem:propagation}}]
+\Bi{对 $p\in\mathcal{R}$，式~\eqref{eq:boolean} 与式~\eqref{eq:region} 给出 $\|Y_0\|_{2q,\tau}\le C(2q-1)^2/\sqrt{N}$。对每个固定 $a>0$，取 $q=\lfloor c_a N^{1/4}\rfloor$ 使右端至多为 $a/2$，便有}
+{For $p\in\mathcal{R}$, \eqref{eq:boolean} and \eqref{eq:region} give $\|Y_0\|_{2q,\tau}\le C(2q-1)^2/\sqrt{N}$. For each fixed $a>0$, take $q=\lfloor c_a N^{1/4}\rfloor$ so the right side is at most $a/2$. Then}
+\begin{equation}\label{eq:smalltrace}
+ \tau\one_{\{|Y_0|\ge a\}}\le C_a e^{-c'_a N^{1/4}} .
+\end{equation}
+\Bi{初始向量是 $\widehat{g}(p)\Idm$。在 $Y_0\ge-|\ell(0)|/2$ 上，$F(Y_0-\ell(0))\le e^{-\beta|\ell(0)|}$。其余谱用式~\eqref{eq:smalltrace}，区域外用\lref{lem:region}。因此 $\mathcal{B}(0)\le Ce^{-cN^{1/4}}$，由两段导数估计积分得到 $\sup_{0\le t\le c_0N^2}\mathcal{B}(t)\le Ce^{-c' N^{1/4}}$。}
+{The initial vector is $\widehat{g}(p)\Idm$. On $Y_0\ge-|\ell(0)|/2$ we have $F(Y_0-\ell(0))\le e^{-\beta|\ell(0)|}$. Use \eqref{eq:smalltrace} on the remaining spectrum and Lemma~\ref{lem:region} outside the region. Hence $\mathcal{B}(0)\le Ce^{-cN^{1/4}}$. Integrating the two derivative estimates gives $\sup_{0\le t\le c_0N^2}\mathcal{B}(t)\le Ce^{-c' N^{1/4}}$.}
+
+\Bi{对 $t_1\le t\le c_0N^2$，记 $P_*=\one_{\{Y_0>\ell_*\}}$。在相反的谱子空间上 $F\ge1/2$，故}
+{For $t_1\le t\le c_0N^2$ write $P_*=\one_{\{Y_0>\ell_*\}}$. On the complementary spectral subspace $F\ge1/2$, so}
+\begin{equation*}
+ \int\|(\Idm-P_*)\Psi_t\|_{2,\tau}^2\dd p\le 2\mathcal{B}(t),\qquad
+ |\tau(A P_*\Psi_t)|^2\le\tau(P_*)\|\Psi_t\|_{2,\tau}^2 .
+\end{equation*}
+\Bi{第二式是对任意压缩矩阵 $A$ 的 Cauchy--Schwarz 不等式。在 $\mathcal{R}$ 内用式~\eqref{eq:smalltrace} 控制 $\tau(P_*)$，区域外用式~\eqref{eq:finite}。由于 $A$ 确定，对标量函数 $g(z)\tau(AU_t(z))$ 用 Plancherel 得}
+{The second inequality is Cauchy--Schwarz for any contraction $A$. Bound $\tau(P_*)$ by \eqref{eq:smalltrace} on $\mathcal{R}$ and use \eqref{eq:finite} outside. Since $A$ is deterministic, Plancherel for the scalar function $g(z)\tau(AU_t(z))$ gives}
+\begin{equation*}
+ \E|\tau(AU_t)|^2=\int |\tau(A\Psi_t(p))|^2\dd p\le C e^{-cN^{1/4}} .
+\end{equation*}
+\Bi{减小指数中的常数并用 $J\mapsto-J$ 处理负时间即得式~\eqref{eq:long}。}
+{Reduce the constant in the exponent and use $J\mapsto-J$ for negative times to obtain \eqref{eq:long}.}
+\end{proof}

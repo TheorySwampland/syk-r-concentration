@@ -1,0 +1,69 @@
+\section{\Bi{归一化与证明思路}{Normalization and proof strategy}}\label{sec:strategy}
+\subsection{\Bi{从宇称块回到全空间}{Passing to the full space}}
+\Bi{令 $\tau=(2D)^{-1}\tr$ 表示全空间归一化迹。长时间估计在全矩阵空间上使用全部 Clifford 次数，因而先说明全迹与块迹的关系。}
+{Write $\tau=(2D)^{-1}\tr$ for the normalized full trace. The long-time argument uses all Clifford grades on the full matrix space, so we first relate the full and sector traces.}
+
+\begin{lemma}\label{lem:real}
+\Bi{存在一组共同基，使全部 $\gamma_i$ 都是实对称矩阵。对任意样本，两宇称块等谱。因而对每个有界 Borel 函数 $g$，有 $\nu_N(g)=\tau g(H)$。}
+{There is a common basis in which all $\gamma_i$ are real symmetric. The parity blocks are isospectral in every sample. Thus $\nu_N(g)=\tau g(H)$ for each bounded Borel function $g$.}
+\end{lemma}
+\begin{proof}
+\Bi{令 $n=N/2=4k+1$。在 Jordan--Wigner 表示中，奇、偶下标的矩阵分别为前面带有 $Z$ 乘积的 Pauli $X,Y$，故分别为实矩阵和纯虚矩阵。记复共轭为 $\mathcal{K}$。反酉算子}
+{Put $n=N/2=4k+1$. In the Jordan--Wigner representation the odd and even generators are Pauli $X,Y$ preceded by a string of $Z$'s, respectively real and purely imaginary. With complex conjugation $\mathcal{K}$, the antiunitary}
+\begin{equation*}
+ \mathcal{J}=\gamma_1\gamma_3\cdots\gamma_{2n-1}\mathcal{K}
+ \qquad\text{\Bi{满足}{satisfies}}\qquad
+ \mathcal{J}^2=(-1)^{n(n-1)/2}\Idm=\Idm .
+\end{equation*}
+\Bi{乘积与奇下标生成元对易，与偶下标生成元反对易。因此 $\mathcal{J}$ 与各 $\gamma_i$ 及 $H$ 对易，因 $n$ 为奇数而与 $P$ 反对易。取 $\mathcal{J}$ 不动空间的实正交基即可。任意不可约表示都酉等价于此表示。事实上每个非空单项式都能被某个生成元共轭成其负值，因此迹为零。于是 $2^N$ 个单项式在归一化迹下组成正交归一基，两表示之间逐单项式对应给出全矩阵代数的 $*$-同构，必由酉矩阵实现。}
+{The product commutes with odd-index generators and anticommutes with even-index generators. Hence $\mathcal{J}$ commutes with all $\gamma_i$ and with $H$, and anticommutes with $P$ since $n$ is odd. Use a real orthonormal basis of the fixed space of $\mathcal{J}$. Every irreducible representation here is unitarily equivalent to this one. Indeed every nonempty monomial is conjugate to its negative by a generator and has zero trace. Thus the $2^N$ monomials are an orthonormal basis for the normalized trace. Matching them gives a $*$-isomorphism of full matrix algebras, implemented by a unitary.}
+\end{proof}
+
+\Bi{记 $\|X\|_{p,\tau}=(\tau |X|^p)^{1/p}$，$\|X\|_{\op}$ 为算子范数。用 $\mathcal{H}$ 表示全矩阵空间，配内积 $\langle X,Y\rangle=\tau(X^*Y)$。写 $L_A X=AX$、$R_A X=XA$。下文用两种时间变量，}
+{Write $\|X\|_{p,\tau}=(\tau |X|^p)^{1/p}$ and let $\|X\|_{\op}$ denote the operator norm. Use $\mathcal{H}$ for the full matrix space with inner product $\langle X,Y\rangle=\tau(X^*Y)$. Put $L_A X=AX$, $R_A X=XA$. We will use two time variables,}
+\begin{equation}\label{eq:time}
+ U_t=e^{\ii t\sqrt{N} H},\qquad u=\sqrt{N} t,\qquad
+ \Fhat(u)=\tau e^{\ii uH}=\tau U_t .
+\end{equation}
+\Bi{这里的 $\sqrt{N}$ 使局部交换子的均方为常数量级。例如随机取一个位置 $i$，则 $\E\tau|[\sqrt{N} H,\gamma_i]|^2=16$，因为每个四元组以概率 $4/N$ 含该位置。能量窗长和 Poisson 高度始终在 $H$ 的单位下给出。}
+{The factor $\sqrt{N}$ makes local commutators of order one in mean square. For example, for a uniformly chosen site $i$, $\E\tau|[\sqrt{N} H,\gamma_i]|^2=16$, since a quartet contains that site with probability $4/N$. Window lengths and Poisson heights always refer to $H$.}
+
+\subsection{\Bi{误差从何而来}{Where the errors enter}}
+\Bi{为精确分离不同误差，记 $\mu_j=\E\tau H^j$，$\mathrm{He}_j=(-1)^j\rho^{(j)}/\rho$。引入有符号密度}
+{To separate the errors, let $\mu_j=\E\tau H^j$ and $\mathrm{He}_j=(-1)^j\rho^{(j)}/\rho$. Introduce the signed density}
+\begin{equation}\label{eq:profile}
+ \begin{aligned}
+ r&=\tau H^2-1=\|J\|^2/M-1,\qquad
+ k_4=\mu_4-3=-2\alpha_N,\quad k_6=\mu_6-15\mu_4+30,\\
+ g_{N,J}&=\rho\left(1+\tfrac{1}{2} r\,\mathrm{He}_2+
+        \tfrac{k_4}{24}\mathrm{He}_4+\tfrac{k_6}{720}\mathrm{He}_6+
+        \tfrac{k_4^2}{1152}\mathrm{He}_8\right).
+ \end{aligned}
+\end{equation}
+\Bi{其中 $k_4,k_6$ 是平均谱律的经典累积量，只有 $r$ 取自样本。由四阶矩的三个配对，两个非交叉配对各贡献一，交叉配对给 $1-2\alpha_N$。写 $\widehat{\lambda}(u)=\int e^{\ii u v}\lambda(\dd v)$，密度及相应测度共用符号。}
+{Here $k_4,k_6$ are classical cumulants of the averaged spectral law. Only $r$ depends on the sample. In the fourth moment each noncrossing pairing contributes one while the crossing pairing gives $1-2\alpha_N$. Use $\widehat{\lambda}(u)=\int e^{\ii u v}\lambda(\dd v)$, identifying a density with its measure.}
+
+\begin{theorem}[\Bi{带径向修正的谱分布}{The radial correction}]\label{thm:radial}
+\Bi{存在常数 $C$，使得以高概率有}
+{For some constant $C$, with high probability,}
+\begin{equation}\label{eq:cdf}
+ \sup_{v\in\R}\left|\nu_N((-\infty,v])-\int_{-\infty}^v g_{N,J}(s)\dd s\right|
+ \le C N^{-5/2}.
+\end{equation}
+\Bi{左端的期望满足同一上界。特别地，这一精度下，二阶矩的随机修正不可仅由其均值描述。}
+{The expectation of the left side obeys the same bound. In particular, at this precision the random second-moment correction cannot be represented by its mean alone.}
+\end{theorem}
+
+\Bi{事实上 $\Var r=2/M$，且 $\sqrt{M/2}\,r$ 渐近标准正态，而 $\int_{-\infty}^v\mathrm{He}_2\rho=-v\rho(v)$。例如在 $v=1$，这个随机项的典型大小为 $N^{-2}$，严格大于式~\eqref{eq:cdf} 的余项。它对窄窗质量的影响还要乘上窗长。}
+{Indeed $\Var r=2/M$ and $\sqrt{M/2}\,r$ is asymptotically standard normal, while $\int_{-\infty}^v\mathrm{He}_2\rho=-v\rho(v)$. At $v=1$, for example, the random term has typical size $N^{-2}$, strictly larger than the remainder in \eqref{eq:cdf}. Its effect on narrow-window mass comes with a further factor of the window length.}
+
+
+\subsection{\Bi{证明路线}{Proof outline}}
+\Bi{长时间估计对耦合变量作 Fourier 变换。\sref{sec:propagation} 证明矩阵值波的传播速度上界。\sref{sec:commutator} 利用 Clifford 次数分解，控制对偶变量中的能量算子与次数算子的高阶交换子。\sref{sec:cutoff} 用移动的谱截断将波的主要质量推到一个在归一化迹下极小的谱子空间。由标量 Plancherel 等式，归一化谱迹在 $t_0\le|t|\le c_0N^2$ 上的均方呈伸缩指数衰减。由式~\eqref{eq:time}，这给出 $u$ 的上限 $c_0N^{5/2}$。}
+{The long-time estimate starts with a Fourier transform in the couplings. Section~\ref{sec:propagation} bounds the speed of a matrix-valued wave. Section~\ref{sec:commutator} uses Clifford grades to control iterated commutators between an energy observable in the dual variables and an operator measuring grade. Section~\ref{sec:cutoff} moves a spectral cutoff to force most of the wave into a subspace of very small normalized trace. Scalar Plancherel then gives stretched exponential decay of the mean square trace for $t_0\le|t|\le c_0 N^2$. By \eqref{eq:time} this reaches $c_0N^{5/2}$ in the variable $u$.}
+
+\Bi{短时间部分直接在原能量的 Fourier 变量 $u$ 中计算。第~\ref{sec:chord}、\ref{sec:fluctuation}~节用连通配对与二阶导数界分离式~\eqref{eq:profile} 的确定项和随机项。\sref{sec:fourier} 拼接两段频率，先证式~\eqref{eq:cdf}，再证区间和预解式的估计。}
+{The short-time calculation works directly in the frequency $u$ of the original energy. Sections~\ref{sec:chord} and~\ref{sec:fluctuation} use connected pairings and a second derivative bound to separate the deterministic and random terms of \eqref{eq:profile}. Section~\ref{sec:fourier} joins the two frequency ranges, proves \eqref{eq:cdf}, and passes to intervals and resolvents.}
+
+\Bi{本文的传播方法沿用同一四次系综的双副本论证~\cite{DoubleNote}。该论证引入耦合的 Fourier 变量、关于动量线性的可观测量、对合平均的四次多项式和双曲正切截断，并在 $|t|\le N^{2-\epsilon}$ 的时间范围内导出局部律。该工作还用式~\eqref{eq:profile} 的同一修正得到了式~\eqref{eq:cdf} 左端的高概率界 $N^{-5/2+\epsilon}$，其中 $0<\epsilon<1/2$ 固定。本文采用单副本推导~\cite{SingleNote}，以标量 Plancherel 取代两份演化的比较，保留固定倍数的 $N^2$ 时间，因而撤去分布函数误差中的小幂损失。下文独立给出所需证明。}
+{The propagation method used here builds on a two-copy argument for the same quartic ensemble~\cite{DoubleNote}. That argument introduced the Fourier variables of the couplings, an observable linear in momentum, a quartic polynomial in averaged involutions, and the hyperbolic tangent cutoff. It led to a local law using the time range $|t|\le N^{2-\epsilon}$. With the same correction as in \eqref{eq:profile}, that work also bounds the left side of \eqref{eq:cdf} by $N^{-5/2+\epsilon}$ with high probability for fixed $0<\epsilon<1/2$. We use the single-copy derivation~\cite{SingleNote}, testing by scalar Plancherel in place of comparing two evolved copies and retaining a fixed multiple of $N^2$ in time. This removes the power loss in the distribution function estimate. We give the proofs required here in full.}

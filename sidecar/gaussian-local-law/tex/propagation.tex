@@ -1,0 +1,94 @@
+\section{\Bi{耦合空间中的传播}{Propagation in coupling space}}\label{sec:propagation}
+\Bi{下面的长时间估计只涉及一个矩阵值波。平方是在对标量迹应用 Plancherel 时出现的。}
+{The long-time estimate uses a single matrix-valued wave. The square enters when applying Plancherel to its scalar trace.}
+
+\begin{lemma}[\Bi{单副本传播}{Single-copy propagation}]\label{lem:propagation}
+\Bi{对每个固定 $t_0>0$，存在常数 $c_0,c_1>0$，使对充分大的 $N$ 有}
+{For each fixed $t_0>0$ there exist $c_0,c_1>0$ such that for all sufficiently large $N$,}
+\begin{equation}\label{eq:long}
+ \sup_{t_0\le |t|\le c_0N^2}\ \sup_{\|A\|_{\op}\le1}
+ \E|\tau(A U_t)|^2\le e^{-c_1 N^{1/4}} .
+\end{equation}
+\Bi{标记 $A$ 是确定矩阵，两个上确界均在期望之外。取 $A=\Idm$ 即为下文所需的形式。正宇称块的标记可在负块补零，块归一化迹等于相应全迹的两倍。}
+{The mark $A$ is deterministic. Both suprema are outside the expectation. We will use $A=\Idm$. A mark on the positive sector can be extended by zero on the negative sector, with sector trace twice the normalized full trace.}
+\end{lemma}
+
+\subsection{\Bi{最大速度}{A speed limit}}
+\Bi{记 $\mathcal{S}=\C^{2D}$，$V_e=Q_e/\sqrt{M}$，$H(z)=\sum_e z_e V_e$，这里 $z\in\R^M$。先用文献~\cite{DoubleNote} 中的双份态估计推导所需的四次 Clifford 范数界。相关的最优化与对易指标结果见~\cite{HO,ACKK}。对任意单位向量 $\psi$，在 $\psi\otimes\psi$ 上计算下列乘积的期望并取实部，}
+{Write $\mathcal{S}=\C^{2D}$, $V_e=Q_e/\sqrt{M}$ and $H(z)=\sum_e z_e V_e$ for $z\in\R^M$. We derive the quartic Clifford norm bound from the estimate on two copies of a state in~\cite{DoubleNote}. For related optimization and commutation index results see~\cite{HO,ACKK}. Evaluate the real part of the expectation of the following product in $\psi\otimes\psi$ for a unit vector $\psi$,}
+\begin{equation*}
+ \prod_{i=1}^N(\Idm+\ii r\,\gamma_i\otimes\gamma_i),\qquad r>0 .
+\end{equation*}
+\Bi{奇次项为纯虚数。偶次项的相位恰好补偿 $\Gamma_S^*=(-1)^{|S|/2}\Gamma_S$，贡献 $r^{|S|}|\langle\psi,\Gamma_S\psi\rangle|^2$。每个因子的范数为 $\sqrt{1+r^2}$。取 $r=N^{-1/2}$，得到}
+{Odd terms are purely imaginary. For even terms the phase compensates $\Gamma_S^*=(-1)^{|S|/2}\Gamma_S$, giving $r^{|S|}|\langle\psi,\Gamma_S\psi\rangle|^2$. Each factor has norm $\sqrt{1+r^2}$. Taking $r=N^{-1/2}$ gives}
+\begin{equation}\label{eq:velocity}
+ \sum_{|e|=4}|\langle\psi,Q_e\psi\rangle|^2\le e^{1/2}N^2,
+ \qquad \|H(z)\|_{\op}\le C N^{-1}\|z\|_2 .
+\end{equation}
+\Bi{第二式由变分原理和 Cauchy--Schwarz 不等式得到。}
+{The second bound follows by the variational principle and Cauchy--Schwarz.}
+
+\Bi{令 $p$ 为与耦合 $z$ 对偶的变量。用核 $(2\pi)^{-M/2}e^{-\ii p\cdot z}$ 定义酉 Fourier 变换 $\mathscr{F}$，取}
+{Use $p$ for the variable dual to $z$. With the unitary Fourier kernel $(2\pi)^{-M/2}e^{-\ii p\cdot z}$ for $\mathscr{F}$, set}
+\begin{equation}\label{eq:wave}
+ g(z)=(2\pi)^{-M/4}e^{-\|z\|^2/4},\quad
+ \Psi_t(p)=\mathscr{F}_z\big(g(z)U_t(z)\big)(p),\quad
+ Y_0(p)=H(p)/\sqrt{N},\quad \mathcal{Y}=L_{Y_0(p)} .
+\end{equation}
+\Bi{这里 $U_t(z)$ 用 $H(z)$ 定义。式~\eqref{eq:wave} 中的 $Y_0$ 是对偶变量的函数，其谱投影与原样本的能量投影不同。由 Duhamel 公式，固定 $N,t$ 时高斯加权的波为 Schwartz 函数。$\widehat{g}=\mathscr{F} g$ 满足 $|\widehat{g}(p)|^2\dd p=\mathcal{N}(0,\Idm_M/4)$。使用右乘写演化方程，}
+{Here $U_t(z)$ uses $H(z)$. The matrix $Y_0$ in \eqref{eq:wave} depends on the dual variable. Its spectral projections differ from the energy projections of the original sample. Duhamel's formula makes the Gaussian-weighted wave Schwartz at fixed $N,t$. The transform $\widehat{g}=\mathscr{F} g$ satisfies $|\widehat{g}(p)|^2\dd p=\mathcal{N}(0,\Idm_M/4)$. Right multiplication gives the evolution equation}
+\begin{equation}\label{eq:transport}
+ \partial_t\Psi_t=-\sqrt{N}\sum_e R_{V_e}\partial_{p_e}\Psi_t,\qquad
+ \Psi_0(p)=\widehat{g}(p)\Idm .
+\end{equation}
+\Bi{令 $\varrho_t=\|\Psi_t\|_{2,\tau}^2$，$j_e=\sqrt{N}\langle\Psi_t,R_{V_e}\Psi_t\rangle$。由自伴性及式~\eqref{eq:velocity}，有}
+{Set $\varrho_t=\|\Psi_t\|_{2,\tau}^2$, $j_e=\sqrt{N}\langle\Psi_t,R_{V_e}\Psi_t\rangle$. Self-adjointness and \eqref{eq:velocity} give}
+\begin{equation}\label{eq:continuity}
+ \int\varrho_t\dd p=1,\qquad
+ \partial_t\varrho_t+\operatorname{div}j=0,\qquad
+ |j|\le C N^{-1/2}\varrho_t .
+\end{equation}
+\Bi{最后一步对每个单位向量 $v$ 用 $\|\sum_e v_e V_e\|_{\op}=\|H(v)\|_{\op}$。对任意闭集 $\mathcal{G}$，用 $\operatorname{dist}(p,\mathcal{G})-Ct/\sqrt{N}$ 的有界光滑非减函数测试连续性方程，所得关于 $\varrho_t$ 的积分不增。距离函数为 Lipschitz，可先卷积光滑并在无穷远截断。取逼近正半轴指标函数的极限得}
+{For the last step use $\|\sum_e v_e V_e\|_{\op}=\|H(v)\|_{\op}$ for every unit vector $v$. For any closed set $\mathcal{G}$ test the continuity equation with a bounded smooth nondecreasing function of $\operatorname{dist}(p,\mathcal{G})-Ct/\sqrt{N}$. Its integral against $\varrho_t$ is nonincreasing. The Lipschitz distance function can first be mollified and one can cut off at infinity. Approximating the indicator of the positive half-line gives}
+\begin{equation}\label{eq:finite}
+ \int_{\operatorname{dist}(p,\mathcal{G})>CT/\sqrt{N}}\varrho_t(p)\dd p
+ \le\int_{\mathcal{G}^c}\varrho_0(p)\dd p\qquad(0\le t\le T).
+\end{equation}
+
+\subsection{\Bi{传播区域}{The propagation region}}
+\Bi{以 $\mathcal{P}_j$ 表示在 Clifford 单项式基中保留次数 $j$ 的正交投影。下面使用一个简单的矩比较。对 $V=\sum_{|S|=j}a_S\Gamma_S$ 和任意正整数 $q$，有}
+{Let $\mathcal{P}_j$ be orthogonal projection onto grade $j$ in the Clifford monomial basis. We will use a simple moment comparison. For $V=\sum_{|S|=j}a_S\Gamma_S$ and any positive integer $q$,}
+\begin{equation}\label{eq:boolean}
+ \tau |V|^{2q}\le\E_\varepsilon\left(\sum_{|S|=j}|a_S|\prod_{i\in S}\varepsilon_i\right)^{2q}
+ \le (2q-1)^{jq}\|V\|_{2,\tau}^{2q}.
+\end{equation}
+\Bi{第一步只保留每个位置出现偶数次的词，将存留项取绝对值即可用独立均匀符号 $\varepsilon_i$ 表示。第二步是布尔超收缩不等式~\cite{ODonnell}。}
+{Only words in which each site occurs evenly survive. Taking absolute values gives the first bound with independent uniform signs $\varepsilon_i$. The second is Boolean hypercontractivity~\cite{ODonnell}.}
+
+\begin{lemma}\label{lem:region}
+\Bi{存在常数 $C_0,C_1$ 及闭集 $\mathcal{G}$，使初始高斯质量 $\int_{\mathcal{G}^c}\varrho_0\dd p\le C e^{-cN}$，且在 $\mathcal{G}$ 上}
+{There are constants $C_0,C_1$ and a closed set $\mathcal{G}$ with $\int_{\mathcal{G}^c}\varrho_0\dd p\le C e^{-cN}$ such that on $\mathcal{G}$,}
+\begin{equation}\label{eq:initialregion}
+ \|p\|_2\le C_0 N^2,\qquad \|Y_0(p)\|_{\op}\le C_0,\qquad
+ \|\mathcal{P}_4(Y_0(p)^2)\|_{2,\tau}\le C_0 N^{-2}.
+\end{equation}
+\Bi{令 $\mathcal{R}$ 是 $\mathcal{G}$ 的 $C_1N^{3/2}$ 闭邻域。可选取 $C_1$ 使对 $0\le t\le N^2$，$\int_{\mathcal{R}^c}\varrho_t\dd p\le C e^{-cN}$。在 $\mathcal{R}$ 上}
+{Let $\mathcal{R}$ be the closed $C_1N^{3/2}$ neighborhood of $\mathcal{G}$. We can choose $C_1$ so that for $0\le t\le N^2$, $\int_{\mathcal{R}^c}\varrho_t\dd p\le C e^{-cN}$. Throughout $\mathcal{R}$,}
+\begin{equation}\label{eq:region}
+ \|p\|_2\le C N^2,\qquad \|Y_0\|_{\op}\le C,\qquad
+ \|Y_0\|_{2,\tau}\le C/\sqrt{N}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+\Bi{向量范数界由卡方尾界得到。初始高斯下，Wick 配对给 $\E_p\tau Y_0^{2N}\le(2N-1)!!/(4N)^N$，因为每个配对贡献至多一倍的归一化迹因子。乘以 $2D$ 再用 Markov 不等式，得算子范数界。平方中四次分量来自恰有两处交集的四元组对。平方范数的期望只剩两种交叉配对，故对独立均匀四元组 $e,f$，}
+{The vector bound follows from a chi-square tail. Under the initial Gaussian, Wick pairing gives $\E_p\tau Y_0^{2N}\le(2N-1)!!/(4N)^N$ since every trace factor has modulus at most one. Multiply by $2D$ and apply Markov's inequality for the operator bound. The quartic component of the square comes from quartets meeting in exactly two sites. Only two cross pairings remain in its expected squared norm, so for uniform independent quartets $e,f$,}
+\begin{equation*}
+ \E_p\|\mathcal{P}_4(Y_0^2)\|_{2,\tau}^2
+ =\frac{2}{16N^2}\Prob(|e\cap f|=2)=O(N^{-4}).
+\end{equation*}
+\Bi{在半径 $C_0 N^2$ 的球内，$p\mapsto\|\mathcal{P}_4(Y_0^2)\|_{2,\tau}$ 是 $O_{C_0}(N^{-3})$-Lipschitz 的。事实上 $\|Y_0(p)\|_{2,\tau}=\|p\|_2/\sqrt{NM}$，对两个平方的差用 $\|UV\|_{2,\tau}\le\|U\|_{4,\tau}\|V\|_{4,\tau}$ 和式~\eqref{eq:boolean} 即得。先将自变量投影到该球，Lipschitz 常数不增，且由矩估计和出球概率，延拓的中位数为 $O(N^{-2})$。高斯集中~\cite{BLM} 给出第三式，失败概率至多 $Ce^{-cN^2}$。球半径常数可以先固定，最后统一增大式~\eqref{eq:initialregion} 的常数。}
+{On the ball of radius $C_0 N^2$ the map $p\mapsto\|\mathcal{P}_4(Y_0^2)\|_{2,\tau}$ is $O_{C_0}(N^{-3})$-Lipschitz. Indeed $\|Y_0(p)\|_{2,\tau}=\|p\|_2/\sqrt{NM}$. Write the difference of squares as two ordered products and use $\|UV\|_{2,\tau}\le\|U\|_{4,\tau}\|V\|_{4,\tau}$ with \eqref{eq:boolean}. Projecting the argument onto that ball preserves the Lipschitz bound. By the moment estimate and the probability of leaving the ball, the extension has median $O(N^{-2})$. Gaussian concentration~\cite{BLM} gives the third bound with failure probability at most $Ce^{-cN^2}$. One can fix the ball radius constant first and enlarge the common constant in \eqref{eq:initialregion} at the end.}
+
+\Bi{在式~\eqref{eq:finite} 中取 $T=N^2$。对 $p=p_0+w$，$p_0\in\mathcal{G}$，$\|w\|\le C_1N^{3/2}$，式~\eqref{eq:velocity} 给出 $\|Y_0(w)\|_{\op}\le C$，而 $\|Y_0(w)\|_{2,\tau}\le C/N$。于是式~\eqref{eq:region} 成立。}
+{Apply \eqref{eq:finite} with $T=N^2$. For $p=p_0+w$, $p_0\in\mathcal{G}$, $\|w\|\le C_1N^{3/2}$, \eqref{eq:velocity} gives $\|Y_0(w)\|_{\op}\le C$ and $\|Y_0(w)\|_{2,\tau}\le C/N$. This proves \eqref{eq:region}.}
+\end{proof}

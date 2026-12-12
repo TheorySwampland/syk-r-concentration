@@ -1,0 +1,22 @@
+\section{\Bi{与微观问题的距离}{The microscopic question}}\label{sec:conclusion}
+\Bi{中心能量的介观结论尤其简洁。只要 $y_N\to0$ 且 $y_N N^{5/2}\to\infty$，就有 $\E p_N(0,y_N)\to 1/\sqrt{2\pi}$。在 $h_N$ 满足相同条件时，中心窗内以高概率有 $(1+o(1))D h_N/\sqrt{2\pi}$ 个能级，数量仍随 $N$ 指数增长。倒数时间截断 $1/T$ 正是式~\eqref{eq:smoothedcdf} 中的误差来源。取固定倍数的 $N^{-5/2}$ 时，这个误差与中心窗的高斯质量同阶。}
+{At the center the mesoscopic conclusion is particularly simple. Whenever $y_N\to0$ and $y_N N^{5/2}\to\infty$, one has $\E p_N(0,y_N)\to1/\sqrt{2\pi}$. Under the same conditions on $h_N$, a central window contains $(1+o(1))D h_N/\sqrt{2\pi}$ levels with high probability, still exponentially many in $N$. The reciprocal time cutoff $1/T$ enters the error through \eqref{eq:smoothedcdf}. At a fixed multiple of $N^{-5/2}$ that error has the same order as the Gaussian mass of the central window.}
+
+\Bi{修订后的中心普适性问题~\cite{Atlas} 首先要求对每个充分大的 $N$，在固定 $N$ 时证明下式，其中 $\tr_+$ 为正宇称块的通常矩阵迹。}
+{The revised central universality problem~\cite{Atlas} first requires a finite positive boundary value for every sufficiently large $N$. With $N$ held fixed and $\tr_+$ the unnormalized positive-sector trace, the requirement is}
+\begin{equation}\label{eq:boundary}
+ c_N=\lim_{y\downarrow0}\frac{1}{\pi D}
+      \E\tr_+\frac{y}{H_+^2+y^2\Idm}\ \in(0,\infty),
+ \qquad H_+=H|_{\ker(P-\Idm)} .
+\end{equation}
+\Bi{其次要求用同一确定常数展开谱点，在局部有限计数测度的模糊拓扑下有依分布收敛}
+{It then asks for convergence in distribution of the point measures unfolded by that same deterministic constant, in the vague topology on locally finite counting measures,}
+\begin{equation}\label{eq:pointprocess}
+ \sum_{j=1}^D\delta_{D c_N\lambda_j}\ \Longrightarrow\ \Sine_2,\qquad
+ K(x,y)=\frac{\sin(\pi(x-y))}{\pi(x-y)},\qquad K(x,x)=1 .
+\end{equation}
+\Bi{这里的目标是核为 $K$ 的单位强度行列式点过程。式~\eqref{eq:boundary} 不能从一列正高度的联合极限推出。即使另知 $c_N$ 为常数量级，式~\eqref{eq:pointprocess} 仍探测指数小的能量间隔 $1/(D c_N)$。未展开的双侧计数界不能识别这些关联。}
+{The target is the unit-intensity determinantal process with kernel $K$. A joint limit along positive heights does not imply \eqref{eq:boundary}. Even if $c_N$ were separately known to be of order one, \eqref{eq:pointprocess} would still probe exponentially small energy separations $1/(D c_N)$. Two-sided counts before unfolding cannot identify those correlations.}
+
+\Bi{SYK 的随机矩阵预测有数值支持~\cite{Cotler}。双标度模型的谱形状因子~\cite{Raz} 对应相互作用阶数也增长的极限。Bourgade 与 Huang 的圈方程判据~\cite[定理 1.9]{BH} 需要在微观尺度上对所有阶的相应误差作估计。独立 Wigner 矩阵的固定非复合多项式的体谱普适性~\cite[定理 1.4]{GHW} 也不直接适用于共享同一组 $M$ 个耦合的 Clifford 矩阵元。本文未证明或否证式~\eqref{eq:boundary} 对充分大尺寸的断言，也未证明或否证式~\eqref{eq:pointprocess}。}
+{The random matrix prediction for SYK has numerical support~\cite{Cotler}. The double-scaled form factor~\cite{Raz} concerns a limit with growing interaction order. The loop-equation criterion of Bourgade and Huang~\cite[Theorem 1.9]{BH} requires estimates at microscopic scales for the corresponding errors at all orders. Bulk universality for fixed noncomposite polynomials of independent Wigner matrices~\cite[Theorem 1.4]{GHW} likewise does not apply directly to Clifford matrix entries sharing the same $M$ couplings. Both the eventual assertion in \eqref{eq:boundary} and the process limit \eqref{eq:pointprocess} remain open within this analysis.}

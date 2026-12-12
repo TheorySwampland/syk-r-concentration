@@ -1,0 +1,128 @@
+\usepackage[a4paper,inner=27mm,outer=27mm,top=27mm,bottom=28mm,headheight=17pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{STIXTwoText-Regular.otf}[
+  BoldFont=STIXTwoText-Bold.otf,ItalicFont=STIXTwoText-Italic.otf,
+  BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[
+  BoldFont=LibertinusSans-Bold.otf,ItalicFont=LibertinusSans-Italic.otf]
+\ifChinese
+  \usepackage{xeCJK}
+  \setCJKmainfont{FandolSong-Regular.otf}[
+    BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf,
+    BoldItalicFont=FandolHei-Bold.otf,Script=Default]
+  \setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf,Script=Default]
+  \setCJKmonofont{FandolFang-Regular.otf}[Script=Default]
+  \xeCJKsetup{PunctStyle=kaiming,CheckSingle=true}
+  \newcommand{\Bi}[2]{#1}
+  \renewcommand{\refname}{参考文献}
+  \renewcommand{\contentsname}{目录}
+\else
+  \newcommand{\Bi}[2]{#2}
+\fi
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage{microtype,etoolbox,booktabs,tabularx,array,needspace}
+\usepackage{titlesec,fancyhdr,xcolor}
+\definecolor{primary}{HTML}{182B42}
+\definecolor{accent}{HTML}{086568}
+\definecolor{muted}{HTML}{495F70}
+\definecolor{rulegray}{HTML}{9CAEBA}
+\usepackage[unicode,bookmarksnumbered,colorlinks,linkcolor=accent,citecolor=accent,urlcolor=accent]{hyperref}
+\usepackage{bookmark}
+\newcommand{\PaperTitle}{\Bi{固定四次 SYK 模型的高斯介观局部律}{A mesoscopic Gaussian local law for the quartic SYK model}}
+\newcommand{\BriefTitle}{\Bi{重要性说明}{Significance}}
+\newcommand{\DocTitle}{\ifBrief\BriefTitle\space\textbar\space\fi\PaperTitle}
+\newcommand{\RunningTitle}{\Bi{四次 SYK 的高斯局部律}{A Gaussian local law for quartic SYK}}
+\hypersetup{pdftitle={\DocTitle},pdfsubject={\Bi{正宇称谱的介观密度与区间计数}{Mesoscopic density and interval counts in the positive parity sector}},pdfdisplaydoctitle=true,pdfauthor={},pdfcreator={XeLaTeX},pdfkeywords={}}
+\ifChinese\hypersetup{pdflang=zh-CN}\else\hypersetup{pdflang=en}\fi
+
+% The review copy requires only the standard theorem package.
+\InputIfFileExists{optional-theorem.tex}{}{
+  \usepackage{amsthm}
+  \newtheorem{definition}{Definition}[section]
+  \newtheorem{theorem}[definition]{Theorem}
+  \newtheorem{lemma}[definition]{Lemma}
+  \theoremstyle{remark}
+  \newtheorem*{remark}{Remark}
+  \newtheorem*{fact}{Fact}
+}
+\ifChinese
+  \patchcmd{\theorem}{{Theorem}}{{定理}}{}{\PackageError{article}{Theorem heading}{}}
+  \patchcmd{\lemma}{{Lemma}}{{引理}}{}{\PackageError{article}{Lemma heading}{}}
+  \patchcmd{\definition}{{Definition}}{{定义}}{}{\PackageError{article}{Definition heading}{}}
+  \patchcmd{\remark}{{Remark}}{{注}}{}{\PackageError{article}{Remark heading}{}}
+  \patchcmd{\fact}{{Fact}}{{事实}}{}{\PackageError{article}{Fact heading}{}}
+  \renewcommand{\proofname}{证明}
+\fi
+\numberwithin{equation}{section}
+\AddToHook{env/theorem/before}{\par\Needspace{5\baselineskip}\addvspace{4pt}}
+\AddToHook{env/lemma/before}{\par\Needspace{4\baselineskip}\addvspace{4pt}}
+\setlength{\parindent}{\Bi{2em}{1.25em}}
+\setlength{\parskip}{1.7pt plus 0.6pt minus 0.2pt}
+\setlength{\emergencystretch}{2em}
+\ifChinese\linespread{1.22}\else\linespread{1.075}\fi
+\ifBrief
+  \setlength{\parindent}{0pt}
+  \setlength{\parskip}{3.5pt plus 1pt}
+  \ifChinese\linespread{1.24}\else\linespread{1.055}\fi
+\fi
+\AtBeginDocument{%
+  \setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}%
+  \setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}%
+  \setlength{\abovedisplayshortskip}{3pt plus 2pt}%
+  \setlength{\belowdisplayshortskip}{5pt plus 2pt}%
+  \setlength{\jot}{4pt}%
+}
+\raggedbottom
+\widowpenalty=9500
+\clubpenalty=9500
+\displaywidowpenalty=8500
+\allowdisplaybreaks[1]
+\titleformat{\section}{\Large\bfseries\color{primary}}{\color{accent}\thesection}{0.65em}{}
+\titleformat{\subsection}{\large\bfseries\color{primary}}{\color{accent}\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{14pt plus 2pt minus 2pt}{6pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 1pt minus 1pt}{4pt}
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{1}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection\enspace #1}{}}
+\fancyhead[L]{\sffamily\small\color{muted}\RunningTitle}
+\fancyhead[R]{\sffamily\small\color{accent}\ifBrief\BriefTitle\else\nouppercase{\leftmark}\fi}
+\fancyfoot[C]{\small\color{primary}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\color{rulegray}\hrule width\headwidth height\headrulewidth\vskip-\headrulewidth}
+\fancypagestyle{opening}{\fancyhf{}\fancyfoot[C]{\small\color{primary}\thepage}\renewcommand{\headrulewidth}{0pt}}
+\newcommand{\Opening}{%
+  \thispagestyle{opening}
+  \pdfbookmark[0]{\DocTitle}{opening}
+  \begin{center}
+    \ifBrief{\sffamily\bfseries\large\color{accent}\BriefTitle\par}\vspace{5pt}\fi
+    {\fontsize{20.5}{25.5}\selectfont\color{primary}\bfseries
+    \Bi{\PaperTitle}{A mesoscopic Gaussian local law\\for the quartic SYK model}\par}
+    \vspace{5pt}\textcolor{accent}{\rule{22mm}{0.85pt}}
+  \end{center}\vspace{-3pt}}
+\newenvironment{Synopsis}{%
+  \begin{list}{}{\setlength{\leftmargin}{1.75em}\setlength{\rightmargin}{1.75em}\setlength{\topsep}{2pt}}
+  \item[]\small\textbf{\color{accent}\Bi{摘要}{Abstract}}\enspace
+}{\end{list}\vspace{2pt}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\dd}{\mathop{}\!\mathrm{d}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\ad}{\operatorname{ad}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Sine}{\mathrm{Sine}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\Idm}{\mathrm{I}}
+\newcommand{\Fhat}{\widehat{\nu}_{N}}
+\newcommand{\sref}[1]{\Bi{第~\ref{#1}~节}{Section~\ref{#1}}}
+\newcommand{\lref}[1]{\Bi{引理~\ref{#1}}{Lemma~\ref{#1}}}
+\newcommand{\tref}[1]{\Bi{定理~\ref{#1}}{Theorem~\ref{#1}}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}

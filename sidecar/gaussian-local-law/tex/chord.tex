@@ -1,0 +1,51 @@
+\section{\Bi{短时间的平均谱迹}{The mean trace at short times}}\label{sec:chord}
+\Bi{长时间估计从固定正的 $t_0$ 开始。要在原始时间 $u$ 上接到原点，先用连通配对同时控制退火特征函数和谱形状因子。}
+{The long-time estimate begins at a fixed positive $t_0$. To reach the origin in the original variable $u$, we first use connected pairings to control both the averaged characteristic function and the spectral form factor.}
+
+\begin{lemma}\label{lem:short}
+\Bi{存在绝对常数 $a,c,C>0$，使 $|u|\le a\sqrt{N}$ 时}
+{There are absolute $a,c,C>0$ such that for $|u|\le a\sqrt{N}$,}
+\begin{align}
+ \E|\Fhat(u)|^2&\le e^{-u^2/2},\label{eq:second}\\
+ |\E\Fhat(u)-\E\widehat{g}_{N,J}(u)|&\le C N^{-3}(|u|^8+|u|^{12})e^{-cu^2}.\label{eq:short}
+\end{align}
+\Bi{特别地 $k_6=O(N^{-2})$。}{In particular $k_6=O(N^{-2})$.}
+\end{lemma}
+
+\begin{proof}
+\Bi{在实轴上，$\E\Fhat(u)$ 与 $\E|\Fhat(u)|^2$ 是 $M^{-1/2}\sum_e J_e R_e$ 的平均谱律的特征函数，分别取}
+{On the real axis $\E\Fhat(u)$ and $\E|\Fhat(u)|^2$ are the characteristic functions of the mean spectral laws of $M^{-1/2}\sum_e J_e R_e$ with, respectively,}
+\begin{equation*}
+ R_e=Q_e,\qquad R_e=Q_e\otimes\Idm-\Idm\otimes Q_e
+\end{equation*}
+\Bi{及相应的归一化迹。两副本共用同一组高斯变量。均有 $\|R_e\|_{\op}\le2$，不交支撑上的乘积相互对易，迹也分解，因为在每一副本中，不交支撑的非空单项式无法相消。}
+{and the corresponding normalized traces. The two copies use the same Gaussians. In either case $\|R_e\|_{\op}\le2$, and products on disjoint supports commute and have factorized traces because nonempty monomials on disjoint supports cannot cancel in either copy.}
+
+\Bi{令 $\theta$ 为两个独立均匀四元组相交的概率，$\theta\le16/N$。对任一平均谱律的经典累积量，断言}
+{Let $\theta$ be the probability that two independent uniform quartets meet. Then $\theta\le16/N$. For the classical cumulants of either averaged law we claim}
+\begin{equation}\label{eq:treebound}
+ |\kappa_{2m}|\le(2m-1)!!\,4^m\,2^{m-1} m^{m-2}\theta^{m-1}
+ \qquad(m\ge2).
+\end{equation}
+\Bi{固定一次 Wick 配对，每根弦独立携带一个四元组。与这次配对相容的位置分割恰好对应于 $m$ 根弦的分割。作弦标号的相交图 $G_0$，在任一分割 $\pi$ 的每个块内取诱导子图的连通分量，得到加细分割 $\sigma$。对应的迹乘积只依赖 $\sigma$，模至多 $4^m$。固定 $\sigma$ 后，原分割等于把简单商图 $G_0/\sigma$ 分成独立集。因此系数 $(-1)^{|\pi|-1}(|\pi|-1)!$ 之和恰是该商图色多项式的一次项系数，这由下降阶乘展开即得。}
+{Fix a Wick pairing, assigning an independent uniform quartet to each chord. Position partitions admitting the pairing are precisely partitions of the $m$ chords. Form the intersection graph $G_0$ of their labels. Refine each block of a partition $\pi$ into connected components of its induced graph to obtain $\sigma$. The trace product depends only on $\sigma$ and has modulus at most $4^m$. For fixed $\sigma$ the original partitions are partitions into independent sets of the simple quotient $G_0/\sigma$. Thus the sum of $(-1)^{|\pi|-1}(|\pi|-1)!$ is the linear coefficient of its chromatic polynomial, by the falling factorial expansion.}
+
+\Bi{由容斥，这个一次项系数是连通生成子图的带符号和。其模至多为生成树数。给边固定全序，按 Kruskal 算法分类，生成同一树的子图构成布尔区间，因为额外边恰可任选那些晚于其树路径上所有边的边。每区间的带符号和的模至多一。再对 $\sigma$ 求和。在每个块内规范选一棵树，为商树每条边选一个代表，所得原图生成树只需标记块间边就能恢复分割和商树，故重数至多 $2^{m-1}$。每棵固定标号树出现的概率由逐叶求和为 $\theta^{m-1}$。乘上 Cayley 树数和配对数即得式~\eqref{eq:treebound}。}
+{Inclusion-exclusion expresses this coefficient as the signed sum over connected spanning subgraphs. Its modulus is at most the number of spanning trees. Order the edges and classify subgraphs by Kruskal's algorithm. Those yielding a given tree form a Boolean interval, since the optional edges are precisely those later than every edge of their tree path. Each interval has signed sum of modulus at most one. To sum over $\sigma$, choose a canonical tree in each block and a representative of each quotient-tree edge. Marking the interblock edges of the resulting tree recovers the partition and quotient tree, giving multiplicity at most $2^{m-1}$. Each fixed labelled tree occurs with probability $\theta^{m-1}$ by summing over leaves. Cayley's formula and the pairing count prove \eqref{eq:treebound}.}
+
+\Bi{两律对称，二阶累积量分别为 $1,2$。由式~\eqref{eq:treebound} 有 $|\kappa_{2m}|/(2m)!\le C^m N^{1-m}$。矩母函数由有限维高斯范数界知为整函数，在累积量级数的收敛圆内由解析延拓等于该级数的指数。取 $a>0$ 充分小，高于二阶的指数项之和在 $|u|\le a\sqrt{N}$ 上至多为 $C u^4/N\le u^2/4$，故}
+{Both laws are symmetric, with second cumulants $1,2$ respectively. Equation~\eqref{eq:treebound} gives $|\kappa_{2m}|/(2m)!\le C^m N^{1-m}$. The moment generating functions are entire by the finite-dimensional Gaussian norm bound and agree with the exponential of the cumulant series throughout its disk of convergence by analytic continuation. For small enough $a>0$ the terms above second order in the exponent are bounded by $C u^4/N\le u^2/4$ on $|u|\le a\sqrt{N}$. Consequently}
+\begin{equation*}
+ \E|\Fhat(u)|^2\le e^{-u^2/2},\qquad
+ |\E\Fhat(u)-e^{-u^2/2}|\le C N^{-1}u^4e^{-u^2/4}.
+\end{equation*}
+
+\Bi{对第一种谱律保留到六阶的累积量，式~\eqref{eq:treebound} 给出 $k_6=O(N^{-2})$，并得到}
+{Keeping cumulants through order six for the first law, \eqref{eq:treebound} gives $k_6=O(N^{-2})$ and}
+\begin{equation*}
+ \E\Fhat(u)=\exp\left(-u^2/2+k_4(\ii u)^4/24+
+                  k_6(\ii u)^6/720+O(N^{-3}|u|^8)\right).
+\end{equation*}
+\Bi{展开高于二阶的指数，保留四阶项、六阶项和四阶项平方的一半。因 $|u|^2/N\le a^2$，余项模至多为 $C N^{-3}(|u|^8+|u|^{10}+|u|^{12})e^{-cu^2}$。由 $\widehat{\mathrm{He}_j\rho}(u)=(\ii u)^j e^{-u^2/2}$ 和 $\E r=0$，留下的正是式~\eqref{eq:profile} 的平均 Fourier 变换，故得式~\eqref{eq:short}。}
+{Expand the part of the exponent above degree two, retaining the quartic and sextic terms and half the square of the quartic term. Since $|u|^2/N\le a^2$, the remainder is bounded by $C N^{-3}(|u|^8+|u|^{10}+|u|^{12})e^{-cu^2}$. By $\widehat{\mathrm{He}_j\rho}(u)=(\ii u)^j e^{-u^2/2}$ and $\E r=0$, the retained terms give exactly the mean Fourier transform of \eqref{eq:profile}, proving \eqref{eq:short}.}
+\end{proof}

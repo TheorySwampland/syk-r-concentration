@@ -1,0 +1,92 @@
+\section{\Bi{次数分解与交换子}{Graded commutators}}\label{sec:commutator}
+\Bi{本节始终取 $p\in\mathcal{R}$。在 $\mathcal{H}$ 上令 $\mathcal{N}$ 为次数算子，$D_i$ 为保留含位置 $i$ 的单项式的正交投影。若 $0\le r\le1$，则 $r^{\mathcal{N}}$ 在矩阵算子范数下为压缩。事实上它平均了独立的生成元符号变换，单个符号的均值为 $r$。每个变换都是 $*$-自同构。}
+{Throughout this section $p\in\mathcal{R}$. On $\mathcal{H}$ let $\mathcal{N}$ be the grade operator and $D_i$ the orthogonal projection retaining monomials containing site $i$. For $0\le r\le1$ the map $r^{\mathcal{N}}$ contracts matrix operator norm. Indeed it averages independent sign changes of the generators with each sign of mean $r$. Each change is a $*$-automorphism.}
+
+\begin{lemma}\label{lem:graded}
+\Bi{若 $X$ 为 $k$ 次齐次矩阵，则 $[Y_0,X]$ 只含次数 $k+2,k-2$，且}
+{For $X$ homogeneous of grade $k$, the commutator $[Y_0,X]$ has only grades $k+2,k-2$ and}
+\begin{equation}\label{eq:graded}
+ \sum_{\pm}\|\mathcal{P}_{k\pm2}[Y_0,X]\|_{\op}
+ \le C(k+1)^2N^{-1/2}\|X\|_{\op},
+\end{equation}
+\Bi{其中越界的投影取零。}{with out-of-range projections set to zero.}
+\end{lemma}
+\begin{proof}
+\Bi{两个 $k$ 元集的交数为 $k$ 减去其对称差大小的一半。逐项展开即得}
+{Two $k$-sets meet in $k$ minus half their symmetric difference size. Expanding term by term gives}
+\begin{equation}\label{eq:Di}
+ \sum_i (D_i X)^*D_i X
+   =k X^*X-\tfrac{1}{2}\mathcal{N}(X^*X),
+\end{equation}
+\Bi{反序的式子也成立。矩阵多项式 $r^{\mathcal{N}}(X^*X)$ 次数至多 $2k$，在 $[0,1]$ 上范数至多为 $\|X\|_{\op}^2$。对标量矩阵元使用 Markov 多项式不等式 $\sup_{[0,1]}|P'|\le2(\deg P)^2\sup_{[0,1]}|P|$，在 $r=1$ 求导，故式~\eqref{eq:Di} 的两边范数至多为 $C(k+1)^2\|X\|_{\op}^2$。}
+{The reverse-order formula holds as well. The matrix polynomial $r^{\mathcal{N}}(X^*X)$ has degree at most $2k$ and norm at most $\|X\|_{\op}^2$ on $[0,1]$. Apply Markov's polynomial inequality $\sup_{[0,1]}|P'|\le2(\deg P)^2\sup_{[0,1]}|P|$ to scalar matrix elements and differentiate at $r=1$. Thus the norm in \eqref{eq:Di} is at most $C(k+1)^2\|X\|_{\op}^2$.}
+
+\Bi{对 $Y_0$ 有更强的界，}
+{For $Y_0$ we have the stronger estimate}
+\begin{equation}\label{eq:Ydir}
+ \left\|\sum_i (D_iY_0)^2\right\|_{\op}
+ =\|4\tau(Y_0^2)\Idm+2\mathcal{P}_4(Y_0^2)\|_{\op}\le C/N .
+\end{equation}
+\Bi{等式用到四次平方的奇交数项相消，只剩次数 $0,4,8$。写 $p=p_0+w$ 如\lref{lem:region}。在 $p_0$ 处，四次分量的归一化 Hilbert--Schmidt 范数由式~\eqref{eq:initialregion} 控制为 $O(N^{-2})$，故由式~\eqref{eq:velocity} 对四次系数的界，算子范数为 $O(N^{-1})$。在 $w$ 处，$\|Y_0(w)\|_{2,\tau}=O(N^{-1})$，由式~\eqref{eq:boolean} 其平方的四次分量也满足所需的 $O(N^{-2})$ 界。分别对 Hermitian 矩阵 $D_iY_0(p_0),D_iY_0(w)$ 用 $(A+B)^2\le2A^2+2B^2$ 再求和，即得式~\eqref{eq:Ydir}。}
+{The equality uses cancellation of odd intersections in a quartic square, leaving only grades $0,4,8$. Write $p=p_0+w$ as in Lemma~\ref{lem:region}. At $p_0$ the normalized Hilbert--Schmidt norm of the grade-four part is $O(N^{-2})$ by \eqref{eq:initialregion}. Its operator norm is therefore $O(N^{-1})$ by the quartic coefficient bound in \eqref{eq:velocity}. At $w$ we have $\|Y_0(w)\|_{2,\tau}=O(N^{-1})$, so \eqref{eq:boolean} gives the required $O(N^{-2})$ bound for the grade-four part of its square as well. Apply $(A+B)^2\le2A^2+2B^2$ to the Hermitian matrices $D_iY_0(p_0),D_iY_0(w)$ and sum to get \eqref{eq:Ydir}.}
+
+\Bi{四元组与 $k$ 元集的交换子只有在交数为一或三时才非零。相应的次数为 $k+2,k-2$。按公共位置计数，}
+{A quartet commutes with a $k$-set unless they meet in one or three sites. The resulting grades are $k+2,k-2$, respectively. Counting common sites gives}
+\begin{equation*}
+ \sum_i[D_iY_0,D_iX]=\mathcal{P}_{k+2}[Y_0,X]+3\mathcal{P}_{k-2}[Y_0,X].
+\end{equation*}
+\Bi{由式~\eqref{eq:Di}、\eqref{eq:Ydir} 和分块行列的 Cauchy--Schwarz 不等式，左侧范数至多为 $C(k+1)N^{-1/2}\|X\|_{\op}$。若两种次数的项均出现，再施以压缩 $r^{\mathcal{N}}$，取 $r=e^{-1/(k+2)}$，两个乘子之差的绝对值至少为 $c/(k+1)$。解这两个线性方程得式~\eqref{eq:graded}。}
+{Apply Cauchy--Schwarz to the block rows and columns in this sum. By \eqref{eq:Di} and \eqref{eq:Ydir} this bounds the norm on the left by $C(k+1)N^{-1/2}\|X\|_{\op}$. If both grades occur, apply the contraction $r^{\mathcal{N}}$ with $r=e^{-1/(k+2)}$. The multipliers differ by at least $c/(k+1)$ in modulus. Solving these two linear equations gives \eqref{eq:graded}.}
+\end{proof}
+
+\subsection{\Bi{共轭后的四次多项式}{A conjugated quartic polynomial}}
+\Bi{记 $Z=N^{-1}\sum_i L_{\gamma_i}R_{\gamma_i}$。求和项为两两对易的 Hermitian 对合。在 $k$ 次单项式上，$Z$ 的特征值为 $(-1)^k(1-2k/N)$。对同时特征值 $\sigma_i\in\{\pm1\}$，取 $\prod_i(1+s\sigma_i)$ 的四次系数并除以 $M$，得到}
+{Put $Z=N^{-1}\sum_i L_{\gamma_i}R_{\gamma_i}$. Its summands are commuting Hermitian involutions. On grade $k$, $Z$ acts as $(-1)^k(1-2k/N)$. Taking the fourth coefficient of $\prod_i(1+s\sigma_i)$ for the joint signs $\sigma_i\in\{\pm1\}$ and dividing by $M$ gives}
+\begin{equation}\label{eq:channelpoly}
+ \frac{1}{M}\sum_e L_{Q_e}R_{Q_e}=P_4(Z),\qquad
+ P_4(z)=\frac{N^4z^4-(6N-8)N^2z^2+3N(N-2)}{N(N-1)(N-2)(N-3)} .
+\end{equation}
+\Bi{右乘的顺序反转不改变四个互异因子的乘积。若 $\mathcal{H}$ 上的算子 $K$ 保持次数奇偶性且至多移动 $b$ 次，将 $K$ 分解为至多 $2b+1$ 条块对角线。每条的范数至多为 $\|K\|$，同一条上的 $Z$ 特征值相差至多 $2b/N$。故}
+{Reversing the order of the right multipliers preserves a product of four distinct factors. If an operator $K$ on $\mathcal{H}$ preserves grade parity and changes grade by at most $b$, decompose $K$ into at most $2b+1$ block diagonals. Each has norm at most $\|K\|$, and the $Z$ eigenvalues it connects differ by at most $2b/N$. Therefore}
+\begin{equation}\label{eq:band}
+ \|[K,Z]\|\le C(b+1)^2\|K\|/N,\qquad
+ \|[\mathcal{Y},Z]\|\le C/N .
+\end{equation}
+\Bi{第二式用 $\mathcal{Y}$ 的次数带宽四和式~\eqref{eq:region}。此处无下标范数是 $\mathcal{H}$ 上的算子范数。}
+{The second bound uses the grade bandwidth four of $\mathcal{Y}$ and \eqref{eq:region}. Unsubscripted operator norms here are on $\mathcal{H}$.}
+
+\begin{lemma}\label{lem:conjugation}
+\Bi{取充分小的绝对常数 $b_0>0$，令 $\beta=b_0 N^{1/4}$。在 $\mathcal{R}$ 上对 $|s|\le1$ 一致有}
+{Take a sufficiently small absolute $b_0>0$ and put $\beta=b_0N^{1/4}$. Uniformly on $\mathcal{R}$ for $|s|\le1$,}
+\begin{equation}\label{eq:positivepoly}
+ \Re\big(e^{s\beta\mathcal{Y}}P_4(Z)e^{-s\beta\mathcal{Y}}\big)
+ \ge c_* Z^4-C_*N^{-2}\Idm .
+\end{equation}
+\Bi{这里 $\Re K=(K+K^*)/2$，$c_*,C_*>0$ 与 $N,s$ 无关。}
+{Here $\Re K=(K+K^*)/2$ and $c_*,C_*>0$ are independent of $N,s$.}
+\end{lemma}
+\begin{proof}
+\Bi{令 $D_s=e^{s\beta\mathcal{Y}}Ze^{-s\beta\mathcal{Y}}-Z$，写 $\ad_A X=AX-XA$。因为左右乘相互对易，}
+{Let $D_s=e^{s\beta\mathcal{Y}}Ze^{-s\beta\mathcal{Y}}-Z$ and write $\ad_A X=AX-XA$. Since left and right multiplications commute,}
+\begin{equation*}
+ \ad_{\mathcal{Y}}^n Z=\frac{1}{N}\sum_i L_{\ad_{Y_0}^n\gamma_i}R_{\gamma_i},\qquad
+ \|\ad_{\mathcal{Y}}^n Z\|\le (C/\sqrt{N})^n(n!)^2 .
+\end{equation*}
+\Bi{范数估计从次数一开始迭代式~\eqref{eq:graded}，每步对所有齐次分量的范数求和。第 $j$ 步之后次数至多为 $1+2j$。在指数级数中对一次项改用式~\eqref{eq:band}。对 $2\le n\le K_0\beta$，各项的上界为 $(C\beta/\sqrt{N})^n n!$。先取 $K_0$ 为足够大的固定数，使 $n>K_0\beta$ 的尾项由 $\|\ad_{\mathcal{Y}}^n Z\|\le(2\|\mathcal{Y}\|)^n$ 及指数级数的阶乘给出 $O(e^{-c\beta})$。再取 $b_0$ 足够小，使前述上界的相邻比至多为 $1/2$。}
+{For the norm bound start at grade one and iterate \eqref{eq:graded}, summing norms over homogeneous components at each step. The largest grade after step $j$ is at most $1+2j$. For the linear term in the exponential series use \eqref{eq:band} instead. For $2\le n\le K_0\beta$ the majorants are $(C\beta/\sqrt{N})^n n!$. First choose $K_0$ large enough that the tail for $n>K_0\beta$ is $O(e^{-c\beta})$ by $\|\ad_{\mathcal{Y}}^n Z\|\le(2\|\mathcal{Y}\|)^n$ and the exponential factorial. Then take $b_0$ small enough that the successive ratio of the indicated majorants is at most $1/2$.}
+
+\Bi{故 $\|D_s\|\le C(\beta/N+\beta^2/N)\le C N^{-1/2}$。每个 $n$ 次交换子至多移动 $4n$ 次，且保持次数的奇偶性。对前段再用式~\eqref{eq:band}，多出的 $(4n+1)^2$ 可对几何尾求和，后段仍指数小。于是}
+{Thus $\|D_s\|\le C(\beta/N+\beta^2/N)\le C N^{-1/2}$. Each $n$-fold commutator has grade bandwidth at most $4n$ and preserves grade parity. Apply \eqref{eq:band} again on the initial segment. The factor $(4n+1)^2$ is summable against the geometric majorant and the tail stays exponentially small. Therefore}
+\begin{equation}\label{eq:Dcommute}
+ \|D_s\|\le C N^{-1/2},\qquad
+ \|[D_s,Z]\|\le C N^{-3/2}.
+\end{equation}
+
+\Bi{共轭后的矩阵 $K=Z+D_s$ 一般并非正规矩阵。对 $\mathcal{H}$ 的单位向量 $v$ 置 $a=\|Z^2v\|$，则 $\|Zv\|\le\sqrt{a}$。用式~\eqref{eq:Dcommute} 将一个 $Z$ 移过 $D_s$，得到对任意 $\theta>0$，}
+{The conjugated operator $K=Z+D_s$ need not be normal. For a unit vector $v$ of $\mathcal{H}$ put $a=\|Z^2v\|$, so $\|Zv\|\le\sqrt{a}$. Commute one $Z$ past $D_s$ by \eqref{eq:Dcommute} to obtain, for each $\theta>0$,}
+\begin{equation*}
+ \|(K^2-Z^2)v\|\le C N^{-1/2}\sqrt{a}+C/N\le\theta a+C_\theta/N.
+\end{equation*}
+\Bi{同样的界适用于 $K^*$。在 $\langle v,K^4 v\rangle=\langle(K^*)^2v,K^2v\rangle$ 中两边都以 $Z^2v$ 为主项，取实部得到 $(1-C\theta)a^2-C_\theta/N^2$ 的下界。式~\eqref{eq:channelpoly} 的二次项代价至多为 $C(a+N^{-1})/N$，取 $\theta$ 小并用 Young 不等式吸收。由 $P_4(K)=e^{s\beta\mathcal{Y}}P_4(Z)e^{-s\beta\mathcal{Y}}$ 即得式~\eqref{eq:positivepoly}。}
+{The bound also holds for $K^*$. In $\langle v,K^4v\rangle=\langle(K^*)^2v,K^2v\rangle$ use $Z^2v$ as the leading term on each side. The real part is bounded below by $(1-C\theta)a^2-C_\theta/N^2$. The quadratic term of \eqref{eq:channelpoly} costs at most $C(a+N^{-1})/N$. Take $\theta$ small and absorb by Young's inequality. Since $P_4(K)=e^{s\beta\mathcal{Y}}P_4(Z)e^{-s\beta\mathcal{Y}}$, this proves \eqref{eq:positivepoly}.}
+\end{proof}

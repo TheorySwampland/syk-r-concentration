@@ -1,0 +1,48 @@
+\Opening
+\Bi{一份高斯四次 Sachdev--Ye--Kitaev 谱中，一个逐渐收窄的中心窗口应有多少个能级？令 $N=8k+2$，在正宇称块内按重数计数，取期望二阶谱矩为一的标准化。对 $h=N^{-5/2}\log N$，本文得到}
+{How many levels of a single Gaussian quartic Sachdev--Ye--Kitaev Hamiltonian lie in a shrinking window at the center? Take $N=8k+2$, count with multiplicity in the positive parity sector and normalize the expected second spectral moment to one. At $h=N^{-5/2}\log N$, the paper gives}
+\begin{equation*}
+ \#\{j:|\lambda_j|\le h/2\}
+   =(1+o(1))\,\frac{D h}{\sqrt{2\pi}},\qquad D=2^{N/2-1}.
+\end{equation*}
+\Bi{对每个固定 $A>0$，失败概率至多为 $N^{-A}$。同一事件还控制看过样本后选择的区间。以下计数界对期望也成立。}
+{For any fixed $A>0$ the failure probability is at most $N^{-A}$. The event covers intervals selected after seeing the spectrum. The count bounds also hold in expectation.}
+
+\subsection*{\Bi{高斯近似的分辨率}{Resolution of the Gaussian approximation}}
+\Bi{模型只有 $\binom{N}{4}$ 个独立实高斯耦合。指数维矩阵的许多矩阵元共享同一耦合，整体谱收敛并不足以控制上述窗口。Benigni 与 Cipolloni 在更广的相互作用阶数范围内给出了介观预解式定理及高阶修正。在固定四次时，他们的高度下限为 $(\log N)^\varepsilon\sqrt{\alpha_N}$，$\alpha_N\sim16/N$。本文的定理 1.1 将精确高斯主项推进到任意 $hN^{5/2}\to\infty$ 的尺度，Poisson 密度取 $y\to0$ 且 $yN^{5/2}\to\infty$。}
+{Only $\binom{N}{4}$ independent real Gaussians drive the model. Many entries of the exponentially large matrix share a coupling. Global convergence alone cannot control this window. Benigni and Cipolloni obtained a mesoscopic resolvent law and higher corrections for a wider range of interaction orders. At order four their lower height is $(\log N)^\varepsilon\sqrt{\alpha_N}$ with $\alpha_N\sim16/N$. Theorem 1.1 here reaches any $hN^{5/2}\to\infty$ for the Gaussian leading term. For the Poisson density one takes $y\to0$ with $yN^{5/2}\to\infty$.}
+
+\begingroup
+\small
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.325\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{\Bi{原能量单位下的窗长}{Length in original units}}&
+\textbf{\Bi{正宇称块的区间计数}{Counts in the positive parity sector}}\\
+\midrule
+$hN^{5/2}\to\infty$&
+\Bi{全轴上为 $D\int_I\rho+o(Dh)$，其中 $\rho$ 为标准高斯密度。}
+{On the whole line, $D\int_I\rho+o(Dh)$ with $\rho$ standard Gaussian.}\\
+$h=C N^{-5/2}$&
+\Bi{固定紧能区内，固定常数 $C$ 足够大时与 $Dh$ 同阶。}
+{Of order $Dh$ on compact energy sets for sufficiently large fixed $C$.}\\
+$h\asymp D^{-1}$&
+\Bi{未确定微观谱点的联合分布。}
+{No identification of the joint law of microscopic levels.}\\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+\subsection*{\Bi{为何能越过样本涨落的尺度}{Resolving windows below the sample fluctuation}}
+\Bi{二阶谱矩的随机波动通常为 $N^{-2}$，比开头的窗长更大。定理 2.2 把这一波动作为径向修正连同确定性累积量一起保留，得到 $O(N^{-5/2})$ 的分布函数一致误差。短时间的高斯二阶导数估计分离径向项。长时间部分把耦合变量作 Fourier 变换，在对偶空间中跟踪单个矩阵值波的运动。Clifford 次数控制截断的损失，标量 Plancherel 等式把传播界转成直至 $cN^{5/2}$ 原始时间的谱迹衰减。}
+{The second spectral moment typically fluctuates by order $N^{-2}$, larger than the window above. Theorem 2.2 retains this radial term alongside deterministic cumulants, achieving $O(N^{-5/2})$ uniform error for the distribution function. A Gaussian Hessian estimate isolates the radial term at short times. At long times the proof transforms the couplings and follows a single matrix-valued wave in the dual space. Clifford grades control the cutoff error, and scalar Plancherel gives trace decay up to time $cN^{5/2}$ in the original units.}
+
+\subsection*{\Bi{尚未跨越的尺度}{What remains open}}
+\Bi{上述中心窗口仍含指数多个能级。对每个充分大的固定 $N$，仍须证明零点处的平均 Poisson 密度在高度趋零时有有限正极限 $c_N$，再证明按 $D c_N$ 展开的谱点过程趋于 $\Sine_2$。}
+{The central window above still contains exponentially many levels. It remains to show that the mean Poisson density at zero has a finite positive limit $c_N$ as the height vanishes at each sufficiently large fixed $N$, and that unfolding by $D c_N$ gives the $\Sine_2$ process.}
+
+\par\smallskip
+{\small\color{muted}
+\Bi{比较依据为 Benigni 与 Cipolloni，\arxiv{2608.03771v3}，定理 1.4 及推论 1.7。}
+{For the comparison see Benigni and Cipolloni, \arxiv{2608.03771v3}, Theorem 1.4 and Corollary 1.7.}\par}
