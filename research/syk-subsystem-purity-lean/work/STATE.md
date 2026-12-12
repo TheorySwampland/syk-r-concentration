@@ -92,3 +92,5 @@
 * `uniform_purity_tail_of_good_tilt` 已将全部混态上界归约至 `GoodTilt m`。此条件要求对每个 $c,\varepsilon,\delta>0$，当 $n$ 足够大时，上述低方差类中的每个态在权重 $D^{cN}$ 归一化后的概率律下均满足 $\Pr\{D>\max(1,4c/(1+2c))^m+\varepsilon\}\le\delta$。条件的证明仍需单列估计、双列余项、替换与有限覆盖。MomentUpper 有战术风格提示。
 
 04:53 UTC。`+SYK.TiltAudit` 退出 0。[20 项实录](audit/TiltAudit.txt) 均只列标准三项。增量 TiltStein 301 行混合改编文件 2.7 秒，Tilt 391 行 3.9 秒，TiltTransport 389 行 5.0 秒及查询 46 行 1.5 秒。有未用节变量和战术风格提示。球面分部积分在任意正交不变的单位球面随机向量上成立，正收缩二次型的倾斜残差二阶矩方向界常数为 $(16+4(N+1-d))(1+k)/N$，这里 $d$ 是自由球面底空间的实维数、$k=2c$。接到实际 Majorana 列的步骤单独验收。
+
+04:55 UTC。`+SYK.AdaptiveAudit` 退出 0。AdaptiveTest、AdaptiveCover、ResidualCover 合计 563 行，增量 3.2、1.7、4.7 秒。查询 20 行，增量 2.3 秒。[实录](audit/AdaptiveAudit.txt) 含 8 个类型与 7 次公理查询，仅标准三项。固定残差测试在紧小矩阵列表上可同时成立时，`uniform_residual_frames_of_cover` 给逐样本见证。无需可测对角化器。再由 `uniform_tilted_cutoff_of_residual_frames` 得到倾斜截断。固定测试概率、真实小矩阵及右作用仍另验。

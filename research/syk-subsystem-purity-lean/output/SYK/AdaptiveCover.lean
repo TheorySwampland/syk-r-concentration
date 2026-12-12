@@ -63,11 +63,11 @@ theorem adaptive_good_event {Ω : Type*} [MeasurableSpace Ω]
     MeasurableSet.biUnion F.countable_toSet fun c _ => (hact c).measurable hG.compl
   refine ⟨Bᶜ, hm.compl, ?_, ?_⟩
   · rw [compl_compl]
-    refine (measureReal_biUnion_finset_le F bad).trans ?_
+    refine (measureReal_biUnion_finset_le F bad).trans_eq ?_
     calc
       _ = ∑ _c ∈ F, ν.real Gᶜ :=
         Finset.sum_congr rfl fun c _ => (hact c).measureReal_preimage hG.compl.nullMeasurableSet
-      _ = _ := by simp
+      _ = (F.card : ℝ) * ν.real Gᶜ := by rw [Finset.sum_const, nsmul_eq_mul]
   · intro ω hω
     obtain ⟨c, hc, hallow⟩ := hcover ω
     refine ⟨c, hallow, ?_⟩
