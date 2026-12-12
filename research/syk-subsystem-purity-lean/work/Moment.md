@@ -23,7 +23,7 @@
 * [MomentScale](../output/SYK/MomentScale.lean) 的 `purity_tail_of_variance_split` 使用 $B=2^m$、$C=1/2$、$d=(N^{-1/8})^2/2$、$e=K N^{-1/2}$、$k=\lceil N^{3/8}\rceil$。这里 $K$ 与尺寸无关。分别检查 $kd\to\infty$、$ke\to0$、$k/N\to0$。
 * [MomentLimit](../output/SYK/MomentLimit.lean) 的 `supPurityProbability_bounds_rpow` 以每个固定 $\sqrt{t-1}<b<1$ 上的单态下界为前提。令 $b$ 从右侧逼近 $\sqrt{t-1}$，得到先对确定态取概率、再在该尺寸取上确界的指数夹逼。下界保证最终严格正，之后可以使用 [Rate](../output/SYK/Rate.lean) 的 `log_rate_of_exp_sandwich`。
 * [MomentGain](../output/SYK/MomentGain.lean) 中的 `measurement_mean_gain` 与 `puritySplit_of_measurement` 给出从条件矩到单步纯度分裂的接口。令 $x,y,z$ 依次为原态和两个子态的二次均值向量，$b$ 是违反方差条件的单位球方向，$\mu=\langle b,x\rangle$，$p=(1+\mu)/2\in(0,1)$。两个带权位移在 $b$ 方向分别为 $V/2$ 和 $-V/2$。用 Cauchy–Schwarz 分别投影，条件增益下界为 $(V/2)^2(1/p+1/(1-p))=V^2/(1-\mu^2)$。只在原均值方向 $x$ 测量扰动，消耗至多 $2\epsilon$，没有随维数增长的分量数。
-* [MomentWitness](../draft/Pending/SYK/MomentWitness.lean) 对 $N=2n$ 的尺度处理 $C(2-a)^{mn}$ 的正前因子。取 $a=1+b^2$，即可供 [PairVacuum](../draft/Pending/SYK/PairVacuum.lean) 的真空见证使用。
+* [MomentWitness](../output/SYK/MomentWitness.lean) 对 $N=2n$ 的尺度处理 $C(2-a)^{mn}$ 的正前因子。取 $a=1+b^2$，即可供 [PairVacuum](../output/SYK/PairVacuum.lean) 的真空见证使用。
 
 ## 具体测量与矩阵
 

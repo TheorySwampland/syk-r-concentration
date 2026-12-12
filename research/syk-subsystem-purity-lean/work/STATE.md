@@ -52,3 +52,11 @@
 04:35 UTC。[模块索引](Module.md) 记录同一证明中短稿合并后的路径。新旧名称据此对照。原稿仓核到 `7baf7339`，相对 `4aa1bf58` 两篇主稿均无新修改。04:32 只读查询 codex1 周余额 85%。
 
 04:38 UTC。[单模上界](Sphere.md) 的 `+SYK.SphereOneAudit` 通过，新增已验正文 290 行及查询 24 行，[实录](audit/SphereOneAudit.txt) 8 项。真空二点函数所在 Vacuum 255 行也已增量通过，真空链公理待后续整合。依赖统计现同时读取成功单目标日志，避免将 Lake 按相同哈希复用的已核文件误列为待验。
+
+## 单模两侧匹配
+
+04:38 UTC。`+SYK.PairOneAudit` 退出 0，[7 项签名和公理](audit/PairOneAudit.txt) 仅列标准三项。连同真空基础，新增实编正文 537 行及查询 22 行，另重核 PairFrame。真空投影、空占据基向量和四分之一转动均在题面坐标中构造。
+
+* `one_mode_haar_rate` 无额外条件，对每个 $1<r<2$ 同时给最终正性和最坏角度率 $\frac12\log(2-r)$。
+* `one_mode_spectrum_finite` 无额外条件，对任意 Atlas 尺寸及 $1\le r<2$ 给全谱上界 $[2(2-r)]^{n-1}$。
+* `one_mode_band_finite` 对 $0\le u<1$ 给原全带超阈概率上界 $\Pr(\text{空带})+[2(1-u^2)]^{n-1}$。因此 `one_mode_band_of_empty` 只需要空带消失，阈值为 $\sqrt{1/2}+\varepsilon$。一般 $m$ 不能由此直接推出。
