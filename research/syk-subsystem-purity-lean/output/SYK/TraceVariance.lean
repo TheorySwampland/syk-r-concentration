@@ -290,9 +290,10 @@ theorem hasDerivAt_lin (A : ι → Mat σ) (i : ι) (x : ι → ℝ) (t : ℝ) :
     exact congrArg ((s • A i) + ·) (Finset.sum_congr rfl fun j hj ↦ by
       rw [Function.update_of_ne (Finset.mem_erase.mp hj).1])
   rw [he]
-  simpa only [one_smul] using
-    (((hasDerivAt_id' t).smul_const (A i)).add_const
-      (∑ j ∈ Finset.univ.erase i, x j • A j))
+  have hd := ((hasDerivAt_id' t).smul_const (A i)).add_const
+    (∑ j ∈ Finset.univ.erase i, x j • A j)
+  rw [one_smul] at hd
+  exact hd
 
 theorem partial_current (A : ι → Mat σ) (i : ι) :
     Partial i (current A i) (curvature A i) := by
@@ -426,6 +427,8 @@ theorem integral_quartic_centered {A : ι → Mat σ} {w : ι → ℝ}
       exact ae_of_all _ fun x ↦ by
         have hQ : diagQuad w x + (∑ j, w j) = ∑ j, w j * x j ^ 2 := by
           simp only [diagQuad, mul_sub, mul_one, Finset.sum_sub_distrib, sub_add_cancel]
+        change (∑ i, curvature A i x) * R x + 4 * P x =
+          (diagQuad w x * R x + (∑ j, w j) * R x) + 4 * P x
         rw [hc, ← hQ, add_mul]
     _ = _ := by
       have hi : Integrable (fun x ↦ diagQuad w x * R x + (∑ j, w j)*R x) (law ι) :=
@@ -469,7 +472,9 @@ theorem quartic_variance {A : ι → Mat σ} {k : ℝ} {s : ι → ι → ℝ}
       4 * (∫ x, P x ∂law ι) :=
     integral_quartic_centered (A := A) (w := w) (sum_curvature hg hs hc) rfl
   have hqr : 0 ≤ ∫ x, (diagQuad w x ^ 2 + R x ^ 2) - 2 * (diagQuad w x * R x) ∂law ι :=
-    integral_nonneg fun x ↦ by nlinarith only [sq_nonneg (diagQuad w x - R x)]
+    integral_nonneg fun x ↦ by
+      change 0 ≤ (diagQuad w x ^ 2 + R x ^ 2) - 2 * (diagQuad w x * R x)
+      nlinarith only [sq_nonneg (diagQuad w x - R x)]
   have hi : Integrable (fun x ↦ diagQuad w x ^ 2 + R x ^ 2) (law ι) :=
     (hQ.pow 2).integrable.add (hR.pow 2).integrable
   rw [integral_sub hi ((hQ.mul hR).integrable.const_mul 2),

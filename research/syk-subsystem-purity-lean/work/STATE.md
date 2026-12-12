@@ -76,3 +76,10 @@
 04:45 UTC。`+SYK.QuarticAudit` 退出 0，QuarticMoment 545 行正文及查询 30 行，增量 2.4、1.5 秒。[11 项实录](audit/QuarticAudit.txt) 仅列标准三项。$N>8$ 时验证了四阶矩的交叉项精确公式、$3-32/N\le\mathbb E\tau H^4\le3$ 和 $\mathbb E\tau H^6\le15$，以及所有非负整数阶的可积性。交叉符号用正宇称四次对合的对易性定义。未将符号的交集奇偶公式计为本批结论。保留未用节变量、简化参数和旧引理名提示，无占位。
 
 04:46 UTC。`+SYK.MomentMeasurementAudit` 退出 0。MomentMeasurement 312 行及查询 20 行，增量 4.1、0.975 秒。[7 项实录](audit/MomentMeasurementAudit.txt) 仅标准三项。一般有序 C* 代数中，$Q=Q^*$、$\|Q\|^2\le1/2$ 下，单个正平方根算符的对易子系数为 $3/4$，非选择性测量扰动系数为 $3/2$。矩阵上还给出归一化后态和均值方差关系。仅有未用节变量提示。
+
+## 空带与单模全带
+
+04:49 UTC。通过 `+SYK.BandFiniteAudit`。新增已验正文 698 行，含 TraceVariance、EmptyBandFourth、EmptyBandLimit、BandFinite，增量分别为 4.5、1.9、1.6、2.1 秒。另有 51 行审计，[14 项](audit/EmptyBandLimitAudit.txt) 和 [3 项](audit/BandFiniteAudit.txt) 只列标准三项。TraceVariance 有未用节变量提示。
+
+* [空带概率趋零和四阶方差](EmptyBand.md) 已在实际耦合律证明。单模全带阈值 $\sqrt{1/2}+\varepsilon$ 无额外假设。任意 $m$ 的无条件有限界由 `syk_band_finite` 给出，含显式角度上确界。
+* 余下主线已缩至 `HaarUpper m`。一旦对所有固定 $m\ge1$ 证明该上界，可直接用实际空带与真空结果闭合 (2)、(25)、(1)。这三条仍区别于 Atlas 趋零目标。

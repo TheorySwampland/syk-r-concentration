@@ -27,8 +27,6 @@ theorem lin_scaledQuartic (J : Quartet n → ℝ) :
   refine Finset.sum_congr rfl fun i _ ↦ ?_
   rw [scaledQuartic, smul_comm]
   congr 1
-  ext a b
-  simp only [Matrix.smul_apply, Complex.real_smul, smul_eq_mul]
 
 theorem quartic_eq_evenMoment (n : ℕ) :
     Gauss.quartic (scaledQuartic (n := n)) = evenMoment n 4 := by
@@ -66,8 +64,8 @@ theorem scaledQuartic_crossing (a b : Quartet n) :
       crossingSign a b • evenQuartic b := by
     unfold crossingSign
     split
-    · next h ↦ rw [h, mul_assoc, evenQuartic_sq, mul_one, one_smul]
-    · next h ↦
+    · next h => rw [h, mul_assoc, evenQuartic_sq, mul_one, one_smul]
+    · next h =>
         rw [(evenQuartic_comm_or_neg a b).resolve_left h, neg_mul, mul_assoc,
           evenQuartic_sq, mul_one, neg_one_smul]
   rw [scaledQuartic_product, Matrix.smul_mul, scaledQuartic, scaledQuartic,

@@ -74,18 +74,34 @@ For the alternative variance proof, set $P_i=\tau(V_iH^3)$ and $R=T_4-\mathbb E 
 
 | 模块 | 关键声明 | 数学内容 |
 | --- | --- | --- |
-| [EmptyBandCore](../draft/Pending/SYK/EmptyBand.lean) | `spectralMean_eq_trace`, `empty_spectral_inequality`, `measureReal_empty_of_moments` | 实迹与谱平均、逐点多项式估计、一般测度上的概率界 |
-| [EmptyBand](../draft/Pending/SYK/EmptyBand.lean) | `empty_band_moment_inequality`, `empty_band_bound`, `empty_band_tendsto_of_moments` | 真实谱，暂以 `EmptyBandMoments` 为显式条件 |
-| [GaussianTrace](../draft/Pending/SYK/GaussianTrace.lean) | `Gauss.integral_coord_mul`, `Gauss.integral_sq_diagQuad` | 原始高斯坐标乘积律、积分分部、对角二次型 |
-| [EmptyBandSecond](../draft/Pending/SYK/EmptyBandSecond.lean) | `evenMoment_second_l2` | $\mathbb E(T_2-1)^2=2/M$，使用 [QuarticTrace](../output/SYK/QuarticTrace.lean) |
-| [TraceAlgebra](../draft/Pending/SYK/TraceVariance.lean) | `Gauss.current_sum_sq_le`, `Gauss.sum_curvature`, `Gauss.sum_sq_divWeight` | Bessel 及对角化 |
-| [TraceCalculus](../draft/Pending/SYK/TraceVariance.lean) | `Gauss.partial_current`, `Gauss.partial_quartic` | 坐标导数、乘积和迹的可积性 |
-| [TraceVariance](../draft/Pending/SYK/TraceVariance.lean) | `Gauss.integral_quartic_centered`, `Gauss.quartic_variance` | 适用已给正交、缩放平方、共轭标量与六阶界的矩阵族 |
-| [EmptyBandFourth](../draft/Pending/SYK/EmptyBandFourth.lean) | `evenMoment_four_l2_of_sixth` | 接入四次 SYK 的实际归一化与符号规则 |
-| [EmptyBandLimit](../draft/Pending/SYK/EmptyBandLimit.lean) | `empty_band_moments`, `empty_band_vanishes`, `central_band_of_fullPurityRate` | 经 [QuarticMoment](../draft/Pending/SYK/QuarticMoment.lean) 提供的四、六阶期望接回全带。最后一项另要求全谱纯度上界。 |
+| [EmptyBandCore](../output/SYK/EmptyBand.lean) | `spectralMean_eq_trace`, `empty_spectral_inequality`, `measureReal_empty_of_moments` | 实迹与谱平均、逐点多项式估计、一般测度上的概率界 |
+| [EmptyBand](../output/SYK/EmptyBand.lean) | `empty_band_moment_inequality`, `empty_band_bound`, `empty_band_tendsto_of_moments` | 真实谱，暂以 `EmptyBandMoments` 为显式条件 |
+| [GaussianTrace](../output/SYK/GaussianTrace.lean) | `Gauss.integral_coord_mul`, `Gauss.integral_sq_diagQuad` | 原始高斯坐标乘积律、积分分部、对角二次型 |
+| [EmptyBandSecond](../output/SYK/EmptyBandSecond.lean) | `evenMoment_second_l2` | $\mathbb E(T_2-1)^2=2/M$，使用 [QuarticTrace](../output/SYK/QuarticTrace.lean) |
+| [TraceAlgebra](../output/SYK/TraceVariance.lean) | `Gauss.current_sum_sq_le`, `Gauss.sum_curvature`, `Gauss.sum_sq_divWeight` | Bessel 及对角化 |
+| [TraceCalculus](../output/SYK/TraceVariance.lean) | `Gauss.partial_current`, `Gauss.partial_quartic` | 坐标导数、乘积和迹的可积性 |
+| [TraceVariance](../output/SYK/TraceVariance.lean) | `Gauss.integral_quartic_centered`, `Gauss.quartic_variance` | 适用已给正交、缩放平方、共轭标量与六阶界的矩阵族 |
+| [EmptyBandFourth](../output/SYK/EmptyBandFourth.lean) | `evenMoment_four_l2_of_sixth` | 接入四次 SYK 的实际归一化与符号规则 |
+| [EmptyBandLimit](../output/SYK/EmptyBandLimit.lean) | `empty_band_moments`, `empty_band_vanishes`, `central_band_of_fullPurityRate` | 经 [QuarticMoment](../output/SYK/QuarticMoment.lean) 提供的四、六阶期望接回全带。最后一项另要求全谱纯度上界。 |
 
 ## 复用与核验
 
 * 使用 [TauCeti 一维积分分部](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/Probability/Distributions/Gaussian/IntegrationByParts/Basic.lean) 与 [坐标重抽样](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/Probability/Distributions/Gaussian/MomentRecursion.lean) 的本地最小移植，见 [代码](../output/TauCeti/Probability/Distributions/Gaussian/MomentRecursion.lean) 与 [许可](../output/license/TauCeti)。坐标分部恒等式推广到满足显式可积性条件的任意实值可微测试函数。
 * [TauCeti 的有界求导版本](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/Probability/Distributions/Gaussian/Poincare.lean) 不能直接用于四次多项式。[完整版本](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/Probability/Concentration/Poincare/Gaussian/Basic.lean) 依赖光滑截断、张量化与等距推前。[GDM GaussianMoments](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Probability/Moments/GaussianMoments.lean) 给欧氏范数四阶矩，但这里还需要有权对角形式的精确方差。上式的直接积分分部可共用已经引入的上游片段。
-* 截至 2026-12-12 03:59 UTC，上游 `MomentRecursion` 和 `SYK.QuarticTrace` 在批次 `1797047155241631000` 通过编译。该批 `EmptyBandCore` 报错两处，已补 `Pi.pow_apply` 与明确被积函数，尚待复编。其余新写的空带链尚未验收。[EmptyBandAudit](../draft/Pending/SYK/EmptyBandAudit.lean) 仅导入偏迹审计和带矩条件的空带极限。[EmptyBandSecondAudit](../draft/Pending/SYK/EmptyBandSecondAudit.lean) 单独检查二次型与二阶矩。[EmptyBandLimitAudit](../draft/Pending/SYK/EmptyBandLimitAudit.lean) 合并上述检查与最终候选链。后续只由主端按 Owner 的最新队列安排核验。所有未核验结论按稿件处理。
+* 截至 2026-12-12 03:59 UTC，上游 `MomentRecursion` 和 `SYK.QuarticTrace` 在批次 `1797047155241631000` 通过编译。该批 `EmptyBandCore` 报错两处，已补 `Pi.pow_apply` 与明确被积函数，尚待复编。其余新写的空带链尚未验收。[EmptyBandAudit](../output/SYK/EmptyBandAudit.lean) 仅导入偏迹审计和带矩条件的空带极限。[EmptyBandSecondAudit](../output/SYK/EmptyBandSecondAudit.lean) 单独检查二次型与二阶矩。[EmptyBandLimitAudit](../output/SYK/EmptyBandLimitAudit.lean) 合并上述检查与最终候选链。后续只由主端按 Owner 的最新队列安排核验。所有未核验结论按稿件处理。
+
+## 验收
+
+04:49 UTC，`+SYK.BandFiniteAudit` 退出 0。以下条目的传递公理仅为 `propext`、`Classical.choice`、`Quot.sound`。以下各步均已消去与它相应的条件。
+
+* [谱矩归约](audit/EmptyBandAudit.txt) 及 [二阶波动](audit/EmptyBandSecondAudit.txt) 给出空带上界和第一项 $2/(Mu^2)$。
+* [四阶与六阶矩](audit/QuarticAudit.txt) 给出第四矩期望的两个界和第六矩期望的上界 $15$。
+* [方差与实际空带](audit/EmptyBandLimitAudit.txt) 的 `Gauss.quartic_variance` 在方差恒等式中用 $2qr\le q^2+r^2$ 和 Bessel 不等式。`evenMoment_four_l2` 得 $138/M$，`evenMoment_four_bound` 恢复原文的 $240/M$。最终 `empty_band_finite` 给上文的有限尺寸界，`empty_band_vanishes` 证明题面尺寸序列的空带概率趋零，不含外部矩估计假设。
+* [有限样本与单模](audit/BandFiniteAudit.txt) 直接包含 `one_mode_central_band`。任意 $\varepsilon>0$ 时，原题 $m=1$ 的最坏缺陷超过 $\sqrt{1/2}+\varepsilon$ 的概率趋零。更一般地，$m<n$、$N\ge64$、$t\ge0$、$u>0$ 时，`syk_band_finite` 给出
+
+$$
+ \Pr\{\Delta>t\}\le \frac{2}{Mu^2}+\frac{960}{M}+15u+
+ 2^{n-1}\sup_\rho \Pr_R\{D(\rho,R)>1+t^2\}.
+$$
+
+用 $0\le t<1$ 及 $m=1$ 时，`one_mode_band_explicit` 将最后一项换为 $[2(1-t^2)]^{n-1}$。原题的空带罚值始终为二。没有主张空带概率具有指数率。
