@@ -1,0 +1,178 @@
+Source   SYK/PairAudit.lean
+SHA-256  fca7b2a06cec75f6d59727e21f001938c1dec383db8459fd21069a3c1e02190f
+Log      verify-VacuumLimitAudit.log
+Status   Target built
+
+info: SYK/PairAudit.lean:10:0: @Pair.gain : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] {K : Submodule ℝ E} (v : ↥Kᗮ)
+  {P Q : Set (E → E)},
+  MeasurableSet P →
+    MeasurableSet Q →
+      ∀ {c : ℝ},
+        (∀ (R : E ≃ₗᵢ[ℝ] E),
+            (fun z => R z) ∈ P →
+              c ≤ (orthogonalHaar ↥Kᗮ).real {S | (fun z => R ((columnReflection v (S.symm v)) z)) ∈ Q}) →
+          c * Pair.mass P ≤ Pair.mass Q
+info: SYK/PairAudit.lean:11:0: 'SYK.Pair.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/PairAudit.lean:12:0: @Pair.small_coordinates : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] {ι : Type u_2} (s : Finset ι)
+  (w : ι → E),
+  (∀ i ∈ s, ‖w i‖ ≤ 1) →
+    ∀ (v : E),
+      ‖v‖ = 1 →
+        1 ≤ Module.finrank ℝ E →
+          ∀ {δ : ℝ},
+            0 < δ →
+              1 - ↑s.card * (2 * Real.exp (-↑(Module.finrank ℝ E) * δ ^ 2 / 2)) ≤
+                (orthogonalHaar E).real {S | ∀ i ∈ s, |inner ℝ (w i) (S.symm v)| ≤ δ}
+info: SYK/PairAudit.lean:13:0: 'SYK.Pair.small_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/PairAudit.lean:14:0: @Pair.cap_mass : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] (v : E),
+  ‖v‖ = 1 →
+    ∀ {n : ℕ},
+      3 ≤ Module.finrank ℝ E →
+        Module.finrank ℝ E ≤ 2 * n →
+          ∀ {b a t : ℝ},
+            0 < b →
+              0 < a →
+                a < t →
+                  t < 1 →
+                    ∀ {w : E},
+                      b ≤ a * ‖w‖ →
+                        (t ^ 2 - a ^ 2) / 2 * (1 - t ^ 2) ^ n ≤ (orthogonalHaar E).real {S | b ≤ |inner ℝ w (S.symm v)|}
+info: SYK/PairAudit.lean:15:0: 'SYK.Pair.cap_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/PairAudit.lean:16:0: @Pair.one_pair : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] {n : ℕ},
+  2 ≤ n →
+    Module.finrank ℝ E = 2 * n →
+      ∀ (J : E ≃ₗᵢ[ℝ] E),
+        (∀ (x : E), inner ℝ (J x) x = 0) →
+          ∀ {u v : E},
+            ‖u‖ = 1 →
+              ‖v‖ = 1 →
+                inner ℝ u v = 0 →
+                  ∀ {b t : ℝ},
+                    0 < b →
+                      b < t →
+                        t < 1 →
+                          (t ^ 2 - b ^ 2) / 2 * (1 - t ^ 2) ^ n ≤
+                            (orthogonalHaar E).real {R | b ≤ |inner ℝ (J (R u)) (R v)|}
+info: SYK/PairAudit.lean:17:0: 'SYK.Pair.one_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/PairAudit.lean:18:0: @Pair.projection_loss : ∀ {E : Type u_1} {ι : Type u_2} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] {X : ι → E},
+  Orthonormal ℝ X →
+    ∀ (s : Finset ι) {w : E},
+      ‖w‖ = 1 →
+        ∀ {δ : ℝ}, (∀ i ∈ s, |inner ℝ w (X i)| ≤ δ) → 1 - ↑s.card * δ ≤ ‖(columnSpan X s)ᗮ.orthogonalProjectionOnto w‖
+info: SYK/PairAudit.lean:19:0: 'SYK.Pair.projection_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/PairAudit.lean:20:0: @Pair.add_guard : ∀ {E : Type u_1} {ι : Type u_2} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] {X : ι → E} {s : Finset ι}
+  {P : Set (E → E)},
+  Orthonormal ℝ X →
+    ∀ (J : E ≃ₗᵢ[ℝ] E) {i : ι},
+      i ∉ s →
+        MeasurableSet P →
+          Pair.Uses X s P →
+            ∀ {δ : ℝ},
+              0 < δ →
+                1 ≤ Module.finrank ℝ ↥(columnSpan X s)ᗮ →
+                  ↑s.card * (2 * Real.exp (-↑(Module.finrank ℝ ↥(columnSpan X s)ᗮ) * δ ^ 2 / 2)) ≤ 1 / 2 →
+                    1 / 2 * Pair.mass P ≤ Pair.mass (P ∩ Pair.guard X J s i δ)
+info: SYK/PairAudit.lean:21:0: 'SYK.Pair.add_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/PairAudit.lean:22:0: @Pair.add_hit : ∀ {E : Type u_1} {ι : Type u_2} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] {X : ι → E} {s : Finset ι}
+  {P : Set (E → E)},
+  Orthonormal ℝ X →
+    ∀ (J : E ≃ₗᵢ[ℝ] E) {i j : ι},
+      i ∈ s →
+        j ∉ s →
+          MeasurableSet P →
+            Pair.Uses X s P →
+              ∀ {δ b a t : ℝ},
+                0 < b →
+                  0 < a →
+                    a < t →
+                      t < 1 →
+                        b ≤ a * (1 - ↑s.card * δ) →
+                          (∀ (R : E ≃ₗᵢ[ℝ] E), (fun z => R z) ∈ P → ∀ l ∈ s, |inner ℝ (J (R (X i))) (R (X l))| ≤ δ) →
+                            ∀ {n : ℕ},
+                              3 ≤ Module.finrank ℝ ↥(columnSpan X s)ᗮ →
+                                Module.finrank ℝ ↥(columnSpan X s)ᗮ ≤ 2 * n →
+                                  (t ^ 2 - a ^ 2) / 2 * (1 - t ^ 2) ^ n * Pair.mass P ≤
+                                    Pair.mass (P ∩ Pair.hit X J i j b)
+info: SYK/PairAudit.lean:23:0: 'SYK.Pair.add_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/PairAudit.lean:24:0: @Pair.pair_probability : ∀ {m n : ℕ} {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] {X : Fin (2 * m) → E} {J : E ≃ₗᵢ[ℝ] E}
+  {b δ a t : ℝ},
+  Orthonormal ℝ X →
+    Module.finrank ℝ E = 2 * n →
+      2 * m + 3 ≤ n →
+        (∀ (w : E), inner ℝ (J w) w = 0) →
+          0 < b →
+            0 < a →
+              a < t →
+                t < 1 →
+                  0 < δ →
+                    b ≤ a * (1 - 2 * ↑m * δ) →
+                      Pair.guardCost m n δ ≤ 1 / 2 →
+                        ((t ^ 2 - a ^ 2) / 4) ^ m * (1 - t ^ 2) ^ (m * n) ≤
+                          (orthogonalHaar E).real
+                            {R |
+                              (∀ (j : Fin m), b ≤ |inner ℝ (J (R (X (evenIndex j)))) (R (X (oddIndex j)))|) ∧
+                                ∀ (j : Fin m), ∀ i < evenIndex j, |inner ℝ (J (R (X (evenIndex j)))) (R (X i))| ≤ δ}
+info: SYK/PairAudit.lean:25:0: 'SYK.Pair.pair_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/PairAudit.lean:26:0: @one_purity_lower : ∀ {t : ℝ},
+  1 < t → t < 2 → PurityWitnessLower frameLaw (samplePurity 1) (fun n => 2 * ↑n) 1 Filter.atTop t
+info: SYK/PairAudit.lean:27:0: 'SYK.one_purity_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/PairAudit.lean:28:0: @vacuum_purity_base : ∀ {m : ℕ},
+  1 ≤ m →
+    ∀ {t r : ℝ},
+      1 < t →
+        t < r →
+          r < 2 →
+            ∃ C,
+              0 < C ∧
+                ∀ᶠ (n : ℕ) in Filter.atTop,
+                  C * (2 - r) ^ (m * n) ≤ (frameLaw n).real {R | t ^ m < samplePurity m n (Pair.vacuumState n) R}
+info: SYK/PairAudit.lean:29:0: 'SYK.vacuum_purity_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/PairAudit.lean:30:0: @vacuum_purity_exp_lower : ∀ {m : ℕ},
+  1 ≤ m →
+    ∀ {t : ℝ},
+      1 < t →
+        t < 2 →
+          ∀ {η : ℝ},
+            0 < η →
+              ∀ᶠ (n : ℕ) in Filter.atTop,
+                Real.exp (2 * ↑n * (↑m / 2 * Real.log (2 - t) - η)) ≤
+                  (frameLaw n).real {R | t ^ m < samplePurity m n (Pair.vacuumState n) R}
+info: SYK/PairAudit.lean:31:0: 'SYK.vacuum_purity_exp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/PairAudit.lean:32:0: @vacuum_purity_witness : ∀ {m : ℕ},
+  1 ≤ m → ∀ {t : ℝ}, 1 < t → t < 2 → PurityWitnessLower frameLaw (samplePurity m) (fun n => 2 * ↑n) m Filter.atTop t
+info: SYK/PairAudit.lean:33:0: 'SYK.vacuum_purity_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+  LE.le.{0} 1 m →
+    ∀ {r : ℝ},
+      LT.lt.{0} 1 r →
+        LT.lt.{0} r (HPow.hPow.{0, 0, 0} 2 m) →
+          ∀ {η : ℝ},
+            LT.lt.{0} 0 η →
+              ∀ᶠ (n : ℕ) in Filter.atTop.{0},
+                LE.le.{0}
+                  (Real.exp
+                    (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n)
+                      (HSub.hSub.{0, 0, 0}
+                        (HMul.hMul.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} (↑m) 2)
+                          (Real.log (HSub.hSub.{0, 0, 0} 2 (HPow.hPow.{0, 0, 0} r (HDiv.hDiv.{0, 0, 0} 1 ↑m)))))
+                        η)))
+                  (SYK.vacuumProbability m n r)
+  LE.le.{0} 1 m →
+    SYK.HaarUpper m →
+      ∀ {r : ℝ},
+        LT.lt.{0} 1 r →
+          LT.lt.{0} r (HPow.hPow.{0, 0, 0} 2 m) →
+            (∀ᶠ (n : ℕ) in Filter.atTop.{0}, LT.lt.{0} 0 (SYK.vacuumProbability m n r)) ∧
+              Filter.Tendsto.{0, 0}
+                (fun (n : ℕ) => HDiv.hDiv.{0, 0, 0} (Real.log (SYK.vacuumProbability m n r)) (HMul.hMul.{0, 0, 0} 2 ↑n))
+                Filter.atTop.{0}
+                (nhds.{0}
+                  (HMul.hMul.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} (↑m) 2)
+                    (Real.log (HSub.hSub.{0, 0, 0} 2 (HPow.hPow.{0, 0, 0} r (HDiv.hDiv.{0, 0, 0} 1 ↑m))))))

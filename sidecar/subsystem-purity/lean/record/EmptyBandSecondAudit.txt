@@ -1,0 +1,23 @@
+Source   SYK/EmptyBandSecondAudit.lean
+SHA-256  2bcb735623d172ad29cba209cdbd63a89b9869cd81a631cfbfb9cfb4e2c9d5e7
+Log      verify-EmptyBandSecondAudit.log
+Status   Target built
+
+info: SYK/EmptyBandSecondAudit.lean:7:0: @Gauss.integral_coord_mul : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {i : ι} {f g : (ι → ℝ) → ℝ},
+  Gauss.Partial i f g →
+    MeasureTheory.Integrable (fun x => x i * f x) (Gauss.law ι) →
+      MeasureTheory.Integrable g (Gauss.law ι) → ∫ (x : ι → ℝ), x i * f x ∂Gauss.law ι = ∫ (x : ι → ℝ), g x ∂Gauss.law ι
+info: SYK/EmptyBandSecondAudit.lean:8:0: 'SYK.Gauss.integral_coord_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/EmptyBandSecondAudit.lean:9:0: @Gauss.integral_sq_diagQuad : ∀ {ι : Type u_1} [inst : Fintype ι] [DecidableEq ι] (w : ι → ℝ),
+  ∫ (x : ι → ℝ), Gauss.diagQuad w x ^ 2 ∂Gauss.law ι = 2 * ∑ i, w i ^ 2
+info: SYK/EmptyBandSecondAudit.lean:10:0: 'SYK.Gauss.integral_sq_diagQuad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/EmptyBandSecondAudit.lean:11:0: @evenMoment_second_l2 : ∀ {n : ℕ},
+  8 < 2 * n →
+    MeasureTheory.Integrable (fun J => (evenMoment n 2 J - 1) ^ 2) (ResearchAtlas.Foundation.SYK.couplingLaw n) ∧
+      ∫ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+          (evenMoment n 2 J - 1) ^ 2 ∂ResearchAtlas.Foundation.SYK.couplingLaw n =
+        2 / ↑((2 * n).choose 4)
+info: SYK/EmptyBandSecondAudit.lean:12:0: 'SYK.evenMoment_second_l2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/EmptyBandSecondAudit.lean:13:0: @evenMoment_second_bound : ∀ {n : ℕ},
+  8 < 2 * n → MeanSquareBound (ResearchAtlas.Foundation.SYK.couplingLaw n) (evenMoment n 2) 1 (2 / ↑((2 * n).choose 4))
+info: SYK/EmptyBandSecondAudit.lean:14:0: 'SYK.evenMoment_second_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
