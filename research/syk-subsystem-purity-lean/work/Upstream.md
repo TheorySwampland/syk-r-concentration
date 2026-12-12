@@ -12,3 +12,19 @@
 | [Qatlib](https://github.com/quantum-atlas-ai/qatlib/tree/5d52b36c7d971c91b333adb9fa74cdfd7024288c/Qatlib/Concepts/FermionAlgebra/CarJordanWigner) | 查对 WeightedModes 的加权反对易公式。最小适配至 Atlas Majorana 生成元。保留 [许可](../output/license/Qatlib)。 |
 
 Atlas、手稿与前序复核的固定版本见 [输入](../input/README.md)。公开索引按题名、标识符和接口查找有遗漏可能，对术语不同的等价结论不作排除。
+
+## 实际复用
+
+2026-12-12 05:25 UTC 再查 OpenAI math、Anthropic formal-math、Google DeepMind formal-papers、TauCeti 和 Qatlib 五个仓的默认分支，仍是上表五个版本。逐模块核查同时利用本机 `lean-feasibility-upstream.uPddSVc7Em` 索引、三家源码筛查记录和 [输入复核](../input/review/syk-update.md)。固定工具链、九个 Lake 包的实际提交与许可见 [依赖清单](../output/Dependency.md)。最终 [交付审计](audit/DeliveryAudit.txt) 覆盖实际使用的上游证明的传递公理。
+
+| 引入部分 | 形式与边界 |
+| --- | --- |
+| [正交群拓扑与紧性](../output/TauCeti/Analysis/Normed/Operator/LinearIsometryEquiv/) | TauCeti 两文件原样保留。对归一 Haar 群使用算子范数拓扑。 |
+| [斜矩阵与正交对](Block.md) | TauCeti 的正规形和正交对延拓，另裁取标量恒等式。分别对两组压缩对角化、有限测试表以及右作用由本单元完成。 |
+| [谱序及单谱](Spectrum.md) | 已有 Weyl 连续性推导裁取至 [SpectrumWeyl](../output/SYK/SpectrumWeyl.lean)。复用 [多项式零集](../output/TauCeti/MeasureTheory/Measure/MvPolynomialZeroLocus.lean)。[Spectrum](../output/SYK/Spectrum.lean) 针对固定次数改用结式。原模型还需正宇称的分离见证。 |
+| [倾斜矩](Moment.md)、[空带](EmptyBand.md) | [MomentTilted](../output/SYK/MomentTilted.lean) 取 TauCeti 较早版本。另从当前版本移植一维高斯分部积分及坐标重抽样，[GaussianTrace](../output/SYK/GaussianTrace.lean) 改为可积的可微测试函数。无需引入完整高斯 Poincaré 库。 |
+| [边际](Marginal.md)、[倾斜导数](Tilt.md) | [Prefix](../output/SYK/Prefix.lean) 采用 OpenAI 的偏迹对偶思路，换为布尔字前缀。[TiltStein](../output/SYK/TiltStein.lean) 复用平面旋转，对一般正交不变球面样本重新证明切向分部积分。 |
+| [球面](Sphere.md) | [Sphere](../output/SYK/Sphere.lean) 改写 GDM 的实部阶乘和级数估计。[SphereBeta](../output/SYK/SphereBeta.lean) 适配 TauCeti 的密度与积分，保留严格开区间所需常数。 |
+| [Majorana 旋转](Rotation.md) | [RotationWeight](../output/SYK/RotationWeight.lean) 引用 Qatlib 的加权反对易恒等式。原库奇生成元符号与 Atlas 不同，本单元独立在题面矩阵上验证 CAR。 |
+
+[公理索引](audit/Axiom.tsv) 仅列实际查询过的声明。上表未导入的外部结果不在验收范围。完整 Laplace 路线、外部 QFT 库及原 Comparator 的任何占位均未被用作假设。
