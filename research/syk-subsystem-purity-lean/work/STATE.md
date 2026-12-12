@@ -15,3 +15,12 @@
 * [两份态](../output/SYK/TwoCopy.lean) 与系数、相位、误差和有序词共 619 行自写。已构建 5 个模块及审计模块，实际 [11 项签名和公理](audit/TwoCopy.txt) 仅见 `propext`、`Classical.choice`、`Quot.sound`。原日志为 `1797046931189417000` 的 TwoCopyAudit 节选，同一 Lake 命令中其他模块当时有错误。
 * 纯度稿 (23) 在任意两个混态、两组 Hermitian 反对易对合、实权下成立。`twoCopy_raw_weighted_le` 还允许每列平方是非负标量乘单位、同一份中各列不正交、零列，取偶次复系数乘积的实部。对全部权同时取相反数后平均，奇项精确消去。`amplification_stable` 给 (24) 的显式误差 $2^{2m}δ(2+δ)$，要求两个复系数分别距目标实系数至多 $δ$。此步未断言 Haar 倾斜下该误差必趋零。
 * 随机选集转移、精确支撑数和极限、指数率与 Haar 概率共 599 行自写，已分别增量编译。待组合审计。另有多个在研模块，按后续条目更新。暂未证明完整任意态上界及无条件全带推论。
+
+## 模型及谱
+
+2026-12-12 04:02 UTC。03:50 起按 Owner 的降优先指令停发大批与整套重放，发生指令切换时已启动的批次 `1797047393971769000` 自然结束。子代理不再提交编译。此后主端只用入口所列单队列验收必要目标。本地周余额最后的共享读数为 03:55 的 46%。
+
+* [模型](Majorana.md)、[边际](Marginal.md)、[谱](Spectrum.md) 已通过独立增量编译，包括 `ae_simple_spinCount`、`measurable_worstDefect`、`allStates_eq_iUnion_orderedStates`、`orderedStates_image_of_intertwine`。这些结论同时保留闭带端点、重根时整条单位球面、谱序和正宇称。首轮公理记录见 [Majorana](../draft/MajoranaAudit.log) 和 [谱基础](../draft/Spectrum/audit.txt)。更高层审计另计。
+* [选集和速率转移](audit/Transfer.txt) 的 17 项公理检查通过。单样本的系数尾界是 `selected_finite_tail` 的显式前提。此步已把“逐个固定旋转几乎处处”接到 Tonelli，不要求统一零测集。
+* [双组替换](TwoCopy.md) 关联的新增审计见 [单步](audit/ReplacementAudit.txt)、[整组](audit/AtlasReplacementAudit.txt) 和 [残差](audit/ResidualAudit.txt)。局部有序复词测试足以推出纯度上界，仍需证明测试同时成立的高概率事件。正文量为 1,129 行，含首批 619 行。
+* 正宇称模型自写 780 行，边际 555 行，谱部分已过自写 865 行，另有 TauCeti 高斯递推 525 行及谱上游 556 行。具体模块和重核范围以分支记录为准。各审计仅说明其打印过的声明。
