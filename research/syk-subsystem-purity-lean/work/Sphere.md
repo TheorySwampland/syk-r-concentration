@@ -23,7 +23,7 @@
 
 * 截至 03:49 UTC，已实际构建的 5 个球面模块合计 1,024 行，含上述适配。各模块最近的成功构建分别为 SphereMoment 2.6 秒、Sphere 3.2 秒、SphereFrame 2.7 秒、SphereBeta 3.3 秒、SphereHaar 2.3 秒。包含其它请求的联合 Lake 进程均有失败，故不能称整批通过。原始输出节选见 [prior.log](../draft/Sphere/prior.log)。
 * 随后为锐尾抽出 `lastLinear_of_component`，并开放两条密度计算、加上 `beta_region_mass`。两份旧文件按本轮编辑逆推，见 [prior.patch](../draft/Sphere/prior.patch) 与 [prior.sha256](../draft/Sphere/prior.sha256)，仅用于区分先前构建与当前版本。补丁方向从本阶段源码回到早先版本，已逐行核对补丁上下文和目标 SHA-256。该哈希只核对还原文件，未在还原后另行运行 Lean。
-* 截至 04:01 UTC 共 1,473 行证明源码和 60 行核验入口，含原来的 5 模块、两个上游适配，无整文件外部源码拷贝计入。当前源码仍待核验。此前 `SphereCoefficient` 的复数偏序作用域与维数改写报错已据日志修改。新增锐尾和单模式尚未编译。Owner 暂缓子代理编译后未再提交任务，未取得完整类型及公理核验输出。[SphereAudit](../draft/Pending/SYK/SphereAudit.lean) 覆盖球面及 Clifford 上尾，[SphereOneAudit](../output/SYK/SphereOneAudit.lean) 覆盖锐尾与单模式。后续由主端按当时有效资源要求单次核验。本文不将计划审计视作已经通过。
+* 截至 04:01 UTC 共 1,473 行证明源码和 60 行核验入口，含原来的 5 模块、两个上游适配，无整文件外部源码拷贝计入。当前源码仍待核验。此前 `SphereCoefficient` 的复数偏序作用域与维数改写报错已据日志修改。新增锐尾和单模式尚未编译。Owner 暂缓子代理编译后未再提交任务，未取得完整类型及公理核验输出。[SphereAudit](../output/SYK/SphereAudit.lean) 覆盖球面及 Clifford 上尾，[SphereOneAudit](../output/SYK/SphereOneAudit.lean) 覆盖锐尾与单模式。后续由主端按当时有效资源要求单次核验。本文不将计划审计视作已经通过。
 * 本部分没有导入 Challenge。结果只涉及球面与 Haar 旋转，未处理闭带、简并及空带概率。不能独立交付 Atlas 全题或将单模式结论推广至全部固定模式数。
 
 ## Manuscript note

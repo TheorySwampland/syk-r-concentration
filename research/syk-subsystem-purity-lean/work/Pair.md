@@ -15,8 +15,8 @@
 | [PairOneVacuum](../output/SYK/PairOneVacuum.lean) | `SYK.one_purity_lower` 用真空双线性系数计算一个模式的下界。 |
 | [PairVacuum](../output/SYK/PairVacuum.lean) | `SYK.vacuum_purity_base` 含固定真空和正前因子。`vacuum_purity_exp_lower` 保留固定真空的指数下界。`vacuum_purity_witness` 接入 `PurityWitnessLower`。 |
 | [PairOneRate](../output/SYK/PairOneRate.lean) | 单模精确角度率，真实正宇称全谱指数界，含空带项的有限样本上界及假设 `EmptyBandVanishes` 的极限。 |
-| [PairBeta](../draft/Pending/SYK/PairBeta.lean) | `Pair.skew_square_law` 给任意 Borel 集的精确 Beta 概率。`one_mode_sup_beta` 结合 [VacuumMaximum](../draft/Pending/SYK/VacuumMaximum.lean) 的有限维随机序比较，得到整个单模尾函数。 |
-| [PairAudit](../output/SYK/PairAudit.lean)、[PairOneAudit](../output/SYK/PairOneAudit.lean)、[PairBetaAudit](../draft/Pending/SYK/PairBetaAudit.lean) | 多对几何、单模极限与有限维等式的独立类型与传递公理命令。待主端按在用的单队列规则检查。 |
+| [PairBeta](../output/SYK/PairBeta.lean) | `Pair.skew_square_law` 给任意 Borel 集的精确 Beta 概率。`one_mode_sup_beta` 结合 [VacuumMaximum](../output/SYK/VacuumMaximum.lean) 的有限维随机序比较，得到整个单模尾函数。 |
+| [PairAudit](../output/SYK/PairAudit.lean)、[PairOneAudit](../output/SYK/PairOneAudit.lean)、[PairBetaAudit](../output/SYK/PairBetaAudit.lean) | 多对几何、单模极限与有限维等式的独立类型与传递公理命令。待主端按在用的单队列规则检查。 |
 
 短编可先检查 `+SYK.Pair` 的前缀几何部分；`+SYK.PairAudit` 同时依赖 `SYK.Purity`、`SYK.VacuumPair` 和 `SYK.MomentWitness`。本页不把备好的 `#print axioms` 命令当作已取得的审计结果。
 

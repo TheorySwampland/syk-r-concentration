@@ -29,8 +29,10 @@ theorem vacuum_attains_one_purity (n : ℕ) (hn : 1 ≤ n) (r : ℝ) :
   apply IsGreatest.csSup_eq
   constructor
   · refine ⟨⟨vacuumDensity n, vacuumDensity_posSemidef n, vacuumDensity_trace n⟩, ?_⟩
+    dsimp only
     rw [samplePurity_of_le hn]
   · rintro _ ⟨ρ, rfl⟩
+    dsimp only
     rw [samplePurity_of_le hn]
     exact vacuum_one_domination ρ.val ρ.property.1 ρ.property.2 X hX r
 

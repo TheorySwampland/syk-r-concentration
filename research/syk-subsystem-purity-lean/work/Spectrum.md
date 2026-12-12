@@ -13,7 +13,7 @@
 | 真实 SYK 实例 | [SimpleEven](../output/SYK/SimpleEven.lean) 中的 `evenHamiltonian_eq_pencil`、`ae_simple_spinCount`、`orderedStates_nonempty`、`ae_orderedStates_phase_same` | 使用相邻 Majorana 成对的四元组分离正宇称字。索引为 `Fin (Fintype.card (EvenSpin n))`，从 0 开始，按能量非增排列。实高斯参数及归一化与题面相同。 |
 | 全空间与能带 | [SimpleBand](../output/SYK/SimpleBand.lean) 中的 `allStates_eq_iUnion_orderedStates`、`mem_bandStates_iff_ordered`、`bandStates_nonempty_iff_ordered`、`measurableSet_exists_ordered_gt`、`fullPurityBad_eq_iUnion_ordered` | 对每个样本逐点，重根处将整个单位球面计入每个同能量索引。闭带端点均保留。事件取存在量词，可测性不需可测地挑选向量。 |
 | 正宇称酉协变 | [SimpleCovariance](../output/SYK/SimpleCovariance.lean) 中的 `orderedEnergy_eq_of_intertwine`、`orderedStates_image_of_intertwine` | 任意保宇称的酉矩阵 $U$ 满足 $UH(J)=H(J')U$ 时，逐谱序能量保持且 $U$ 映上整个单位本征态集，含重根。 |
-| 能量规则 | [SimpleSelection](../draft/Pending/SYK/SimpleSelection.lean) 中的 `measurable_spectralSelection`、`invariant_spectralSelection`、`measurable_energyWindow`、`invariant_energyWindow` | 规则只需每个索引的入选事件 Borel。变换不变性允许每个固定变换各有零例外集。大小上界须另给，整条闭带的规模未受次指数选态结论控制。 |
+| 能量规则 | [SimpleSelection](../output/SYK/SimpleSelection.lean) 中的 `measurable_spectralSelection`、`invariant_spectralSelection`、`measurable_energyWindow`、`invariant_energyWindow` | 规则只需每个索引的入选事件 Borel。变换不变性允许每个固定变换各有零例外集。大小上界须另给，整条闭带的规模未受次指数选态结论控制。 |
 
 ## 证明细节
 
@@ -38,5 +38,5 @@ For $n=4(j+1)+1$, the principal submatrix on the computational words with $\prod
 
 * 2026-12-12 03:25–03:53 UTC，按原 proof.lock 规则已构建 `SYK.EvenSpace`、`SYK.Spectrum`、`SYK.SpectrumOrdered`、`SYK.SimpleWitness`、`SYK.SimpleEven`、`SYK.SimpleBand`、`SYK.SimpleCovariance`。这七个本地文件合计 865 行，含注释和极短的上游适配。另有原样上游零集模块 137 行和裁取的 `SYK.SpectrumWeyl` 419 行。按已编译的单模块计，合批中的其它任务有失败。
 * [基础审计](../output/SYK/SpectrumAudit.lean) 67 行，24 项类型和公理逐项核对，见 [Lean 记录](../draft/Spectrum/audit.txt)。这 24 项均只依赖 `propext`、`Classical.choice` 和 `Quot.sound`。该审计初次构建于批次 `1797047236683103000`，记录取自 `1797047393971769000` 的回放。
-* `SYK.SimpleSelection` 89 行待复验。批次 `1797047393971769000` 在 `mem_energyWindow` 的成员判别处留下一个目标。现已改用显式 `Finset.mem_filter`，未重新编译。[实例审计](../draft/Pending/SYK/SimpleAudit.lean) 116 行、52 项尚未验收，故上述实例的传递公理尚未计为已核。主端按当前单队列规则增量构建 `+SYK.SimpleAudit` 可覆盖上述范围。有完整 Lake 记录后在单元根目录运行 `uv run --no-project draft/SpectrumRecord.py` 可归并审计文本。
+* `SYK.SimpleSelection` 89 行待复验。批次 `1797047393971769000` 在 `mem_energyWindow` 的成员判别处留下一个目标。现已改用显式 `Finset.mem_filter`，未重新编译。[实例审计](../output/SYK/SimpleAudit.lean) 116 行、52 项尚未验收，故上述实例的传递公理尚未计为已核。主端按当前单队列规则增量构建 `+SYK.SimpleAudit` 可覆盖上述范围。有完整 Lake 记录后在单元根目录运行 `uv run --no-project draft/SpectrumRecord.py` 可归并审计文本。
 * 这组声明仅覆盖谱论与事件层，没有宣称原题收敛，也不匹配原题 Comparator 的完整目标。未给共享账号的总额度变动分摊任务成本。

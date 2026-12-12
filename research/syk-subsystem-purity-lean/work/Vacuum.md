@@ -2,7 +2,7 @@
 
 ## 核验状态
 
-2026-12-12 04:00 UTC。真空部分启动于 03:42 UTC。新增证明源码 814 行，另有审核入口 65 行，按物理文件计。仅有第一轮 [Vacuum.lean](../output/SYK/Vacuum.lean) 初编记录（批次 `1797047236683103000`，4.6 秒），因复数偏序、单元矩阵展开、定义可见性和改写位置等未通过，源码已修订。Owner 调整优先级后暂停提交构建。**修订版及其它模块均待实编、公理和声明核验，暂不计为通过。** 先核验 [VacuumAudit.lean](../output/SYK/VacuumAudit.lean) 的两份证明模块，再核验 [VacuumMaximumAudit.lean](../draft/Pending/SYK/VacuumMaximumAudit.lean) 的有限尺寸附加结论。单元锁与队列服从 Owner 最新指示。
+2026-12-12 04:00 UTC。真空部分启动于 03:42 UTC。新增证明源码 814 行，另有审核入口 65 行，按物理文件计。仅有第一轮 [Vacuum.lean](../output/SYK/Vacuum.lean) 初编记录（批次 `1797047236683103000`，4.6 秒），因复数偏序、单元矩阵展开、定义可见性和改写位置等未通过，源码已修订。Owner 调整优先级后暂停提交构建。**修订版及其它模块均待实编、公理和声明核验，暂不计为通过。** 先核验 [VacuumAudit.lean](../output/SYK/VacuumAudit.lean) 的两份证明模块，再核验 [VacuumMaximumAudit.lean](../output/SYK/VacuumMaximumAudit.lean) 的有限尺寸附加结论。单元锁与队列服从 Owner 最新指示。
 
 ## 确定性下界
 
@@ -19,9 +19,9 @@
 
 ## 单模补充
 
-[VacuumCompare](../draft/Pending/SYK/VacuumCompare.lean) 的 `haar_last_linear_domination` 对任意固定第一列比较两个线性泛函。一方 Riesz 向量长度至多一，另一方长度为一。对每一节，用反射把单位向量对齐后，由补空间 Haar 右不变性得到上尾支配。反射仅用于逐节的确定性比较。积分对象是原有柱事件的截面概率，避免可测选择对齐旋转。
+[VacuumCompare](../output/SYK/VacuumCompare.lean) 的 `haar_last_linear_domination` 对任意固定第一列比较两个线性泛函。一方 Riesz 向量长度至多一，另一方长度为一。对每一节，用反射把单位向量对齐后，由补空间 Haar 右不变性得到上尾支配。反射仅用于逐节的确定性比较。积分对象是原有柱事件的截面概率，避免可测选择对齐旋转。
 
-[VacuumOne](../draft/Pending/SYK/VacuumOne.lean) 的 `vacuum_one_domination` 处理每个有限 $n$ 和任意两列标准正交族。宇称平均后只剩空支撑和一项二阶系数。对任意混态，二阶系数对第二根列实线性，范数由酉矩阵期望界控制。对真空，Riesz 向量是第一根列的 $J$ 像的正负之一。故 [VacuumMaximum](../draft/Pending/SYK/VacuumMaximum.lean) 的 `vacuum_attains_one_purity` 目标为所有 $n\ge1$ 和 $r\in\mathbb R$ 有 $\sup_\rho \Pr_R\{D_{1,n}^\rho>r\}=\Pr_R\{D_{1,n}^{\rm vac}>r\}$。此项涉及角度分布。它不提供 SYK 异常本征态。
+[VacuumOne](../output/SYK/VacuumOne.lean) 的 `vacuum_one_domination` 处理每个有限 $n$ 和任意两列标准正交族。宇称平均后只剩空支撑和一项二阶系数。对任意混态，二阶系数对第二根列实线性，范数由酉矩阵期望界控制。对真空，Riesz 向量是第一根列的 $J$ 像的正负之一。故 [VacuumMaximum](../output/SYK/VacuumMaximum.lean) 的 `vacuum_attains_one_purity` 目标为所有 $n\ge1$ 和 $r\in\mathbb R$ 有 $\sup_\rho \Pr_R\{D_{1,n}^\rho>r\}=\Pr_R\{D_{1,n}^{\rm vac}>r\}$。此项涉及角度分布。它不提供 SYK 异常本征态。
 
 ## 复用核对
 

@@ -1,0 +1,270 @@
+Source   SYK/SphereAudit.lean
+SHA-256  459b5a237b8adf7243bf6c3c37c60743b8419c25fe1c340f3ee130cfda00a281
+Log      verify-PairBetaAudit.log
+Status   Target built
+
+info: SYK/SphereAudit.lean:9:0: @sphere_moment_recurrence : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω] [inst_1 : NormedAddCommGroup E]
+  [inst_2 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [inst_4 : MeasurableSpace E] [BorelSpace E]
+  (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] (U : Ω → E),
+  Measurable U →
+    (∀ (ω : Ω), ‖U ω‖ = 1) →
+      RadialEvenMoment μ U →
+        ∀ {u : E},
+          ‖u‖ = 1 →
+            ∀ (k : ℕ),
+              (2 * ↑k + ↑(Module.finrank ℝ E)) * ∫ (ω : Ω), inner ℝ u (U ω) ^ (2 * (k + 1)) ∂μ =
+                (2 * ↑k + 1) * ∫ (ω : Ω), inner ℝ u (U ω) ^ (2 * k) ∂μ
+info: SYK/SphereAudit.lean:10:0: 'SYK.sphere_moment_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:11:0: @sphere_moment_le : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω] [inst_1 : NormedAddCommGroup E]
+  [inst_2 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [inst_4 : MeasurableSpace E] [BorelSpace E]
+  (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] (U : Ω → E),
+  Measurable U →
+    (∀ (ω : Ω), ‖U ω‖ = 1) →
+      RadialEvenMoment μ U →
+        1 ≤ Module.finrank ℝ E →
+          ∀ {v : E},
+            ‖v‖ ≤ 1 →
+              ∀ (k : ℕ),
+                ∫ (ω : Ω), inner ℝ v (U ω) ^ (2 * k) ∂μ ≤
+                  ↑(2 * k).factorial / (2 ^ k * ↑k.factorial * ↑(Module.finrank ℝ E) ^ k)
+info: SYK/SphereAudit.lean:12:0: 'SYK.sphere_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:13:0: @sphere_tail : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω] [inst_1 : NormedAddCommGroup E]
+  [inst_2 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [inst_4 : MeasurableSpace E] [BorelSpace E]
+  (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] (U : Ω → E),
+  Measurable U →
+    (∀ (ω : Ω), ‖U ω‖ = 1) →
+      RadialEvenMoment μ U →
+        1 ≤ Module.finrank ℝ E →
+          ∀ {v : E},
+            ‖v‖ ≤ 1 →
+              ∀ {x : ℝ}, 0 < x → μ.real {ω | x < |inner ℝ v (U ω)|} ≤ 2 * Real.exp (-↑(Module.finrank ℝ E) * x ^ 2 / 2)
+info: SYK/SphereAudit.lean:14:0: 'SYK.sphere_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:15:0: @sphere_inner_sq_law : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω] [inst_1 : NormedAddCommGroup E]
+  [inst_2 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [inst_4 : MeasurableSpace E] [BorelSpace E]
+  (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] (U : Ω → E),
+  Measurable U →
+    (∀ (ω : Ω), ‖U ω‖ = 1) →
+      RadialEvenMoment μ U →
+        2 ≤ Module.finrank ℝ E →
+          ∀ {v : E},
+            ‖v‖ = 1 →
+              MeasureTheory.Measure.map (fun ω => inner ℝ v (U ω) ^ 2) μ =
+                ProbabilityTheory.betaMeasure (1 / 2) ((↑(Module.finrank ℝ E) - 1) / 2)
+info: SYK/SphereAudit.lean:16:0: 'SYK.sphere_inner_sq_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:17:0: @sphere_interval_mass : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω] [inst_1 : NormedAddCommGroup E]
+  [inst_2 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [inst_4 : MeasurableSpace E] [BorelSpace E]
+  (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] (U : Ω → E),
+  Measurable U →
+    (∀ (ω : Ω), ‖U ω‖ = 1) →
+      RadialEvenMoment μ U →
+        3 ≤ Module.finrank ℝ E →
+          ∀ {v : E},
+            ‖v‖ = 1 →
+              ∀ {a b : ℝ},
+                0 ≤ a →
+                  a < b →
+                    b < 1 →
+                      (b ^ 2 - a ^ 2) / 2 * (1 - b ^ 2) ^ (↑(Module.finrank ℝ E) / 2) ≤
+                        μ.real {ω | a < |inner ℝ v (U ω)| ∧ |inner ℝ v (U ω)| < b}
+info: SYK/SphereAudit.lean:18:0: 'SYK.sphere_interval_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:19:0: @RightFrame.radial : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω] [inst_1 : NormedAddCommGroup E]
+  [inst_2 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [inst_4 : MeasurableSpace E] [BorelSpace E]
+  {μ : MeasureTheory.Measure Ω} {R : Ω → E ≃ₗᵢ[ℝ] E},
+  RightFrame μ R → (∀ (x : E), Measurable fun ω => (R ω) x) → ∀ (v : E), RadialEvenMoment μ fun ω => (R ω).symm v
+info: SYK/SphereAudit.lean:20:0: 'SYK.RightFrame.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:21:0: @RightFrame.independent_integral : ∀ {Ω : Type u_1} {Ξ : Type u_2} {E : Type u_3} [inst : MeasurableSpace Ω]
+  [inst_1 : MeasurableSpace Ξ] [inst_2 : NormedAddCommGroup E] [inst_3 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [inst_5 : MeasurableSpace E] [BorelSpace E] {μ : MeasureTheory.Measure Ω} {R : Ω → E ≃ₗᵢ[ℝ] E}
+  [MeasureTheory.IsProbabilityMeasure μ] {T : Ξ → E ≃ₗᵢ[ℝ] E},
+  RightFrame μ R →
+    (∀ (z : E), Measurable fun ω => (R ω) z) →
+      ∀ (ν : MeasureTheory.Measure Ξ) [MeasureTheory.IsProbabilityMeasure ν],
+        (∀ (z : E), Measurable fun ξ => (T ξ) z) →
+          ∀ {g : (E → E) → ℝ},
+            Measurable g →
+              MeasureTheory.Integrable (fun ω => g fun z => (R ω) z) μ →
+                ∫ (ω : Ω), g fun z => (R ω) z ∂μ = ∫ (ω : Ω), ∫ (ξ : Ξ), g fun z => (R ω) ((T ξ) z) ∂ν ∂μ
+info: SYK/SphereAudit.lean:22:0: 'SYK.RightFrame.independent_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:23:0: @frame_tail_of_auxiliary_sphere : ∀ {Ω : Type u_1} {Ξ : Type u_2} {E : Type u_3} [inst : MeasurableSpace Ω]
+  [inst_1 : MeasurableSpace Ξ] [inst_2 : NormedAddCommGroup E] [inst_3 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [inst_5 : MeasurableSpace E] [BorelSpace E] {μ : MeasureTheory.Measure Ω} {R : Ω → E ≃ₗᵢ[ℝ] E} {K : Submodule ℝ E}
+  [MeasureTheory.IsProbabilityMeasure μ],
+  RightFrame μ R →
+    (∀ (z : E), Measurable fun ω => (R ω) z) →
+      ∀ {v : ↥Kᗮ},
+        ‖v‖ = 1 →
+          ∀ (ν : MeasureTheory.Measure Ξ) [MeasureTheory.IsProbabilityMeasure ν] (Y : Ξ → ↥Kᗮ),
+            Measurable Y →
+              (∀ (ξ : Ξ), ‖Y ξ‖ = 1) →
+                RadialEvenMoment ν Y →
+                  ∀ {f : (E → E) → ℝ},
+                    Measurable f →
+                      LastLinear R v f →
+                        ∀ {x : ℝ},
+                          0 < x →
+                            μ.real {ω | x < |f fun z => (R ω) z|} ≤ 2 * Real.exp (-↑(Module.finrank ℝ ↥Kᗮ) * x ^ 2 / 2)
+info: SYK/SphereAudit.lean:24:0: 'SYK.frame_tail_of_auxiliary_sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:25:0: @frame_tail_of_last_linear : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω] [inst_1 : NormedAddCommGroup E]
+  [inst_2 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [inst_4 : MeasurableSpace E] [BorelSpace E]
+  {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure μ] {R : Ω → E ≃ₗᵢ[ℝ] E},
+  RightFrame μ R →
+    (∀ (z : E), Measurable fun ω => (R ω) z) →
+      ∀ {K : Submodule ℝ E} {v : ↥Kᗮ},
+        ‖v‖ = 1 →
+          ∀ {f : (E → E) → ℝ},
+            Measurable f →
+              LastLinear R v f →
+                ∀ {x : ℝ},
+                  0 < x → μ.real {ω | x < |f fun z => (R ω) z|} ≤ 2 * Real.exp (-↑(Module.finrank ℝ ↥Kᗮ) * x ^ 2 / 2)
+info: SYK/SphereAudit.lean:26:0: 'SYK.frame_tail_of_last_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:27:0: @frame_tail_of_component : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω] [inst_1 : NormedAddCommGroup E]
+  [inst_2 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [inst_4 : MeasurableSpace E] [BorelSpace E]
+  {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure μ] {R : Ω → E ≃ₗᵢ[ℝ] E} {ι : Type u_3} {X : ι → E}
+  {s : Finset ι} {i : ι} [inst_7 : DecidableEq ι],
+  RightFrame μ R →
+    (∀ (z : E), Measurable fun ω => (R ω) z) →
+      Orthonormal ℝ X →
+        i ∈ s →
+          ∀ {G : (ι → E) → ℝ},
+            Measurable G →
+              (∀ (a b : ι → E), (∀ j ∈ s, a j = b j) → G a = G b) →
+                (∀ (a : ι → E), ∃ L, ∀ (y : E), G (Function.update a i y) = L y) →
+                  (∀ (a : ι → E), (∀ (j : ι), ‖a j‖ = 1) → (Orthonormal ℝ fun j => a ↑j) → |G a| ≤ 1) →
+                    ∀ {x : ℝ},
+                      0 < x →
+                        μ.real {ω | x < |G fun j => (R ω) (X j)|} ≤
+                          2 * Real.exp (-((↑(Module.finrank ℝ E) - ↑s.card + 1) * x ^ 2) / 2)
+info: SYK/SphereAudit.lean:28:0: 'SYK.frame_tail_of_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:29:0: @frame_multilinear_tail : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω] [inst_1 : NormedAddCommGroup E]
+  [inst_2 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [inst_4 : MeasurableSpace E] [BorelSpace E]
+  {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure μ] {R : Ω → E ≃ₗᵢ[ℝ] E} {ι : Type u_3} {X : ι → E}
+  [DecidableEq ι] [inst_8 : Fintype ι],
+  RightFrame μ R →
+    (∀ (z : E), Measurable fun ω => (R ω) z) →
+      Orthonormal ℝ X →
+        ∀ (i : ι) (G : (ι → E) →ₘₗ[ℝ] ℝ),
+          Measurable ⇑G →
+            (∀ (a : ι → E), Orthonormal ℝ a → |G a| ≤ 1) →
+              ∀ {x : ℝ},
+                0 < x →
+                  μ.real {ω | x < |G fun j => (R ω) (X j)|} ≤
+                    2 * Real.exp (-((↑(Module.finrank ℝ E) - ↑(Fintype.card ι) + 1) * x ^ 2) / 2)
+info: SYK/SphereAudit.lean:30:0: 'SYK.frame_multilinear_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:31:0: @haar_direction_map : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] (v : E) (T : E ≃ₗᵢ[ℝ] E),
+  MeasureTheory.Measure.map (fun g => T (g.symm v)) (orthogonalHaar E) =
+    MeasureTheory.Measure.map (fun g => g.symm v) (orthogonalHaar E)
+info: SYK/SphereAudit.lean:32:0: 'SYK.haar_direction_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:33:0: @frameCoeff_gamma_tail : ∀ {n : ℕ} {ι : Type u_1} [inst : LinearOrder ι] [Fintype ι]
+  (ρ : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+  ρ.PosSemidef →
+    ρ.trace = 1 →
+      ∀ (X : ι → V n),
+        Orthonormal ℝ X →
+          ∀ {s : Finset ι},
+            s ≠ ∅ →
+              ∀ {x : ℝ},
+                0 < x →
+                  (orthogonalHaar (V n)).real {R | x < |frameCoeff ρ (fun i => gamma (R (X i))) s|} ≤
+                    2 * Real.exp (-((2 * ↑n - ↑s.card + 1) * x ^ 2) / 2)
+info: SYK/SphereAudit.lean:34:0: 'SYK.frameCoeff_gamma_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereAudit.lean:35:0: @rotatedPrefix_tail : ∀ {n m : ℕ} (h : m ≤ n)
+  (ρ : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+  ρ.PosSemidef →
+    ρ.trace = 1 →
+      ∀ s ∈ supports m,
+        ∀ (x : ℝ),
+          0 < x →
+            (orthogonalHaar (V n)).real
+                {R | x < |frameCoeff ρ (fun i => gamma (R (EuclideanSpace.single (Fin.castLE ⋯ i) 1))) s|} ≤
+              2 * Real.exp (-((2 * ↑n - 2 * ↑m + 1) * x ^ 2) / 2)
+info: SYK/SphereAudit.lean:36:0: 'SYK.rotatedPrefix_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+  [inst_1 : InnerProductSpace.{0, u_1} ℝ E] [inst_2 : FiniteDimensional.{0, u_1} ℝ E] [inst_3 : MeasurableSpace.{u_1} E]
+  [BorelSpace.{u_1} E] (v b c : E),
+  LE.le.{0} (Norm.norm.{u_1} b) 1 →
+    Eq.{1} (Norm.norm.{u_1} c) 1 →
+      ∀ (r : ℝ),
+        LE.le.{0}
+          (MeasureTheory.Measure.real.{u_1} (SYK.orthogonalHaar.{u_1} E)
+            (Set.ofPred.{u_1} fun (S : LinearIsometryEquiv.{0, 0, u_1, u_1} (RingHom.id.{0} ℝ) E E) =>
+              LT.lt.{0} r
+                (HAdd.hAdd.{0, 0, 0} 1
+                  (HPow.hPow.{0, 0, 0} (Inner.inner.{0, u_1} ℝ b ((LinearIsometryEquiv.symm.{0, 0, u_1, u_1} S) v))
+                    2))))
+          (MeasureTheory.Measure.real.{u_1} (SYK.orthogonalHaar.{u_1} E)
+            (Set.ofPred.{u_1} fun (S : LinearIsometryEquiv.{0, 0, u_1, u_1} (RingHom.id.{0} ℝ) E E) =>
+              LT.lt.{0} r
+                (HAdd.hAdd.{0, 0, 0} 1
+                  (HPow.hPow.{0, 0, 0} (Inner.inner.{0, u_1} ℝ c ((LinearIsometryEquiv.symm.{0, 0, u_1, u_1} S) v))
+                    2))))
+  [inst_1 : InnerProductSpace.{0, u_1} ℝ E] [inst_2 : FiniteDimensional.{0, u_1} ℝ E] [inst_3 : MeasurableSpace.{u_1} E]
+  [BorelSpace.{u_1} E] {K : Submodule.{0, u_1} ℝ E} {v : ↥(Submodule.orthogonal.{0, u_1} K)},
+  Eq.{1} (Norm.norm.{u_1} v) 1 →
+    ∀ {f g : (E → E) → ℝ},
+      Measurable.{u_1, 0} f →
+        Measurable.{u_1, 0} g →
+          SYK.LastLinear.{u_1, u_1} (fun (R : LinearIsometryEquiv.{0, 0, u_1, u_1} (RingHom.id.{0} ℝ) E E) => R) v f →
+            (∀ (R : LinearIsometryEquiv.{0, 0, u_1, u_1} (RingHom.id.{0} ℝ) E E),
+                ∃ (c : ↥(Submodule.orthogonal.{0, u_1} K)),
+                  Eq.{1} (Norm.norm.{u_1} c) 1 ∧
+                    ∀ (T : LinearIsometryEquiv.{0, 0, u_1, u_1} (RingHom.id.{0} ℝ) E E),
+                      (∀ (z : E), Membership.mem.{u_1, u_1} K z → Eq.{u_1 + 1} (T z) z) →
+                        ∀ (y : ↥(Submodule.orthogonal.{0, u_1} K)),
+                          Eq.{u_1 + 1} (T ↑v) ↑y → Eq.{1} (g fun (z : E) => R (T z)) (Inner.inner.{0, u_1} ℝ c y)) →
+              ∀ (r : ℝ),
+                LE.le.{0}
+                  (MeasureTheory.Measure.real.{u_1} (SYK.orthogonalHaar.{u_1} E)
+                    (Set.ofPred.{u_1} fun (R : LinearIsometryEquiv.{0, 0, u_1, u_1} (RingHom.id.{0} ℝ) E E) =>
+                      LT.lt.{0} r (HAdd.hAdd.{0, 0, 0} 1 (HPow.hPow.{0, 0, 0} (f fun (z : E) => R z) 2))))
+                  (MeasureTheory.Measure.real.{u_1} (SYK.orthogonalHaar.{u_1} E)
+                    (Set.ofPred.{u_1} fun (R : LinearIsometryEquiv.{0, 0, u_1, u_1} (RingHom.id.{0} ℝ) E E) =>
+                      LT.lt.{0} r (HAdd.hAdd.{0, 0, 0} 1 (HPow.hPow.{0, 0, 0} (g fun (z : E) => R z) 2))))
+  (ρ : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+  Eq.{1} (Matrix.trace.{0, 0} ρ) 1 →
+    ∀ (x : Fin 2 → SYK.V n),
+      Eq.{1}
+        (∑ s : Finset.{0} (Fin 2),
+          HPow.hPow.{0, 0, 0} (SYK.frameCoeff.{0, 0} ρ (fun (i : Fin 2) => SYK.gamma (x i)) s) 2)
+        (HAdd.hAdd.{0, 0, 0} 1 (HPow.hPow.{0, 0, 0} (SYK.twoPointReal ρ (x 0) (x 1)) 2))
+  (ρ : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+  Matrix.PosSemidef.{0, 0} ρ →
+    Eq.{1} (Matrix.trace.{0, 0} ρ) 1 →
+      ∀ (X : Fin 2 → SYK.V n),
+        Orthonormal.{0, 0, 0} ℝ X →
+          ∀ (r : ℝ),
+            LE.le.{0}
+              (MeasureTheory.Measure.real.{0} (SYK.orthogonalHaar.{0} (SYK.V n))
+                (Set.ofPred.{0} fun (R : LinearIsometryEquiv.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n)) =>
+                  LT.lt.{0} r
+                    (∑ s : Finset.{0} (Fin 2),
+                      HPow.hPow.{0, 0, 0} (SYK.frameCoeff.{0, 0} ρ (fun (i : Fin 2) => SYK.gamma (R (X i))) s) 2)))
+              (MeasureTheory.Measure.real.{0} (SYK.orthogonalHaar.{0} (SYK.V n))
+                (Set.ofPred.{0} fun (R : LinearIsometryEquiv.{0, 0, 0, 0} (RingHom.id.{0} ℝ) (SYK.V n) (SYK.V n)) =>
+                  LT.lt.{0} r
+                    (∑ s : Finset.{0} (Fin 2),
+                      HPow.hPow.{0, 0, 0}
+                        (SYK.frameCoeff.{0, 0} (SYK.vacuumDensity n) (fun (i : Fin 2) => SYK.gamma (R (X i))) s) 2)))
+  Eq.{1} (SYK.supPurityProbability.{0, 0} (SYK.frameLaw n) (SYK.samplePurity 1 n) r)
+    (MeasureTheory.Measure.real.{0} (SYK.frameLaw n)
+      (Set.ofPred.{0} fun (R : SYK.Frame n) => LT.lt.{0} r (SYK.rotatedPurity hn (SYK.vacuumDensity n) R)))
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] {n : ℕ},
+  2 ≤ n →
+    Module.finrank ℝ E = 2 * n →
+      ∀ (J : E ≃ₗᵢ[ℝ] E),
+        (∀ (x : E), inner ℝ (J x) x = 0) →
+          ∀ {u v : E},
+            ‖u‖ = 1 →
+              ‖v‖ = 1 →
+                inner ℝ u v = 0 →
+                  ∀ {A : Set ℝ},
+                    MeasurableSet A →
+                      (orthogonalHaar E).real {R | inner ℝ (J (R u)) (R v) ^ 2 ∈ A} =
+                        (ProbabilityTheory.betaMeasure (1 / 2) (↑n - 1)).real A
+  2 ≤ n →
+    ∀ (r : ℝ),
+      (frameLaw n).real {R | r < samplePurity 1 n (Pair.vacuumState n) R} =
+        (ProbabilityTheory.betaMeasure (1 / 2) (↑n - 1)).real (Set.Ioi (r - 1))
+  2 ≤ n →
+    ∀ (r : ℝ),
+      supPurityProbability (frameLaw n) (samplePurity 1 n) r =
+        (ProbabilityTheory.betaMeasure (1 / 2) (↑n - 1)).real (Set.Ioi (r - 1))

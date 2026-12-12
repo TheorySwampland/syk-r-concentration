@@ -1,6 +1,8 @@
 module
 
 public import SYK.PairBeta
+public import SYK.VacuumMaximumAudit
+public import SYK.SphereAudit
 
 /-! Exact one-mode identity, independent of the full-spectrum reduction. -/
 

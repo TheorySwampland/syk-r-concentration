@@ -124,3 +124,12 @@
 * [Result](../output/SYK/Result.lean) 的 `haar_purity_extremum` 和 `vacuum_purity_rate` 分别给任意混态的最坏严格尾率与正宇称全零真空的相同极限，含最终正性。每个正整数 $m$、每个 $1<r<2^m$ 均无其他假设。
 * `syk_full_spectrum_rate` 和 `syk_full_spectrum_purity` 依次给全谱的最终指数上界、扩充对数的上极限。`syk_central_band_bound` 在原题耦合律与 `worstDefect` 上给 (1)，包括空带罚二和闭带全部单位本征态。`syk_central_band_constant` 直接给出常数严格位于零与一之间。
 * 这不是 Atlas 完整趋零命题，不与 Challenge 作 Comparator 同题比较。实际构建没有导入 Challenge。独立选态结果、无条件上界、真空和空带等各阶段按上列日志分别核。
+
+## 直接矩阵表述及有限维加强
+
+05:12 UTC。三个直接接口增量目标均退出 0，下面各组公理检查仅含标准三项。
+
+* `+SYK.PhysicalAudit` 通过，正文 102 行 2.4 秒、审计 20 行 0.967 秒。[6 项实录](audit/PhysicalAudit.txt) 包含 `haar_purity_trace_limit` 和 `syk_full_spectrum_sup`。前者对每个标架的任意酉实现都成立，且已证实现存在。直接显示正矩阵迹一的态空间与逐尺寸上确界。实际实现的纯度等于先宇称平均、再酉共轭和偏迹的矩阵平方迹乘 $2^m$，不假设实现随标架可测。后者展开所有单位正宇称本征向量及首子系统的 `marginal`，验证 (25) 的上确界表述。
+* `+SYK.PairBetaAudit` 通过，新增正文 409 行，增量分别为 1.7、1.9、1.4、1.6 秒。新增审计 71 行，[球面](audit/SphereAudit.txt)、[单模极大](audit/VacuumMaximumAudit.txt) 和 [Beta 精确律](audit/PairBetaAudit.txt) 共 22 项。对每个 $n\ge1$ 和每个实阈值，单模的有限尺寸上确界由全零真空达到。$n\ge2$ 时等于 $\mathrm{Beta}(1/2,n-1)$ 在 $(r-1,\infty)$ 的质量。多模只断言真空达到相同指数。
+* `+SYK.SimpleAudit` 通过，新增 SimpleSelection 89 行 1.2 秒、查询 116 行 1.0 秒。[谱基础](audit/SpectrumAudit.txt) 及 [实际能量表](audit/SimpleAudit.txt) 共 76 项，含闭带等于按能量窗选择后所有整条本征球面的并。
+* 05:10 对照 Atlas 仓 `7ef5dba1`，两份模型模块、原 Challenge 文本、工具链、Lake 配置与原依赖清单同封存输入逐字一致。无新增同题部分声明。05:07 共享周余量读数为 72%。

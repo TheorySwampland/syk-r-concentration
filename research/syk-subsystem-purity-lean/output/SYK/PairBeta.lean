@@ -44,8 +44,8 @@ theorem Pair.skew_square_law {E : Type*} [NormedAddCommGroup E] [InnerProductSpa
     linarith
   let Q := {L : E → E | ⟪J (L u), L v⟫^2 ∈ A}
   have hq : Measurable (fun L : E → E ↦ ⟪J (L u), L v⟫) :=
-    Measurable.inner (𝕜 := ℝ) (J.continuous.measurable.comp (measurable_pi_apply u))
-      (measurable_pi_apply v)
+    Measurable.inner (𝕜 := ℝ) (J.continuous.measurable.comp (measurable_pi_apply (X := fun _ : E => E) u))
+      (measurable_pi_apply (X := fun _ : E => E) v)
   have hQ : MeasurableSet Q := (hq.pow_const 2) hA
   let T : (Kᗮ ≃ₗᵢ[ℝ] Kᗮ) → E ≃ₗᵢ[ℝ] E := fun S ↦ columnReflection x (S.symm x)
   have hT : ∀ z, Measurable fun S ↦ T S z :=

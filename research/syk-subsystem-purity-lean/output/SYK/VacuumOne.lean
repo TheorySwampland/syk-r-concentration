@@ -2,7 +2,7 @@ module
 
 public import SYK.Vacuum
 public import SYK.VacuumCompare
-public import SYK.TwoCopy
+public import SYK.SphereCoefficient
 public import Mathlib.Topology.Instances.Matrix
 
 /-!
@@ -50,6 +50,27 @@ def twoPointLinear (ρ : Matrix (Spin n) (Spin n) ℂ) (u : V n) : V n →ₗ[�
     simp only [twoPointReal, gamma_smul, mul_smul_comm, trace_smul,
       Complex.smul_re, RingHom.id_apply]
 
+theorem pairCoeff_twoPoint (ρ : Matrix (Spin n) (Spin n) ℂ) (x : Fin 2 → V n) :
+    frameCoeff ρ (fun j => gamma (x j)) {0,1} = twoPointReal ρ (x 0) (x 1) := by
+  have hs : ({0,1} : Finset (Fin 2)).sort (· ≤ ·) = [0,1] := by
+    have hij : (0 : Fin 2) < 1 := by decide
+    rw [Finset.sort_insert (· ≤ ·) (by simpa using hij.le) (by simp [hij.ne])]
+    simp
+  rw [frameCoeff, hs, Finset.card_pair (by decide : (0 : Fin 2) ≠ 1), ite_eq_left even_two,
+    List.map_cons, List.map_cons, List.map_nil, List.prod_cons, List.prod_cons, List.prod_nil,
+    mul_one, show 2 / 2 = 1 by decide, pow_one]
+  rfl
+
+theorem measurable_twoPointReal (ρ : Matrix (Spin n) (Spin n) ℂ) (X : Fin 2 → V n) :
+    Measurable (fun L : V n → V n => twoPointReal ρ (L (X 0)) (L (X 1))) := by
+  have h : Measurable (fun L : V n → V n => L ∘ X) :=
+    Measurable.of_eval fun j => measurable_pi_apply (X := fun _ : V n => V n) (X j)
+  have h' : Measurable (fun L : V n → V n =>
+      frameCoeff ρ (fun j => gamma ((L ∘ X) j)) ({0,1} : Finset (Fin 2))) :=
+    (measurable_frameCoeff_gamma ρ _).comp h
+  simp_rw [pairCoeff_twoPoint] at h'
+  exact h'
+
 /-- One-mode identity on a pair of directions, with the empty word included. -/
 theorem one_frame_sum (ρ : Matrix (Spin n) (Spin n) ℂ)
     (htr : ρ.trace = 1) (x : Fin 2 → V n) :
@@ -60,13 +81,7 @@ theorem one_frame_sum (ρ : Matrix (Spin n) (Spin n) ℂ)
   have ho (i : Fin 2) :
       frameCoeff ρ (fun j => gamma (x j)) {i} = 0 :=
     frameCoeff_of_not_even _ _ (by simp)
-  have hp : frameCoeff ρ (fun j => gamma (x j)) {0,1} =
-      twoPointReal ρ (x 0) (x 1) := by
-    have hs : ({0,1} : Finset (Fin 2)).sort (· ≤ ·) = [0,1] := by decide
-    rw [frameCoeff, hs, Finset.card_pair (by decide : (0 : Fin 2) ≠ 1), ite_eq_left even_two,
-      List.map_cons, List.map_cons, List.map_nil, List.prod_cons, List.prod_cons, List.prod_nil,
-      mul_one, show 2 / 2 = 1 by decide, pow_one]
-    rfl
+  have hp := pairCoeff_twoPoint ρ x
   rw [hu]
   norm_num [ho, hp, htr]
 
@@ -84,15 +99,10 @@ theorem vacuum_one_domination (ρ : Matrix (Spin n) (Spin n) ℂ)
     (hX.2 (show (0 : Fin 2) ≠ 1 by decide))⟩
   let f : (V n → V n) → ℝ := fun L => twoPointReal ρ (L (X 0)) (L (X 1))
   let g : (V n → V n) → ℝ := fun L => ⟪vacuumDirection n (L (X 0)), L (X 1)⟫
-  have hf : Measurable f := by
-    have hc : Continuous fun p : V n × V n => twoPointReal ρ p.1 p.2 :=
-      Complex.continuous_re.comp (continuous_const.mul
-        (continuous_const.matrix_mul ((continuous_gamma.comp continuous_fst).matrix_mul
-          (continuous_gamma.comp continuous_snd))).matrix_trace)
-    exact hc.measurable.comp ((measurable_pi_apply (X 0)).prodMk (measurable_pi_apply (X 1)))
+  have hf : Measurable f := measurable_twoPointReal ρ X
   have hg : Measurable g :=
     Measurable.inner (𝕜 := ℝ) ((vacuumDirection n).continuous.measurable.comp
-      (measurable_pi_apply (X 0))) (measurable_pi_apply (X 1))
+      (measurable_pi_apply (X := fun _ : V n => V n) (X 0))) (measurable_pi_apply (X := fun _ : V n => V n) (X 1))
   have hlin : LastLinear (fun R : V n ≃ₗᵢ[ℝ] V n => R) v f := by
     intro R
     let L : Kᗮ →ₗ[ℝ] ℝ :=
