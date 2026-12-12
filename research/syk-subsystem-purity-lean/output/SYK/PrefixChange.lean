@@ -35,7 +35,7 @@ theorem rotateColumns_orthonormal {v : Fin (2 * m) → V n} (hv : Orthonormal �
   rw [hv.inner_sum]
   have he := O.inner_map_map (EuclideanSpace.single i 1) (EuclideanSpace.single j 1)
   rw [PiLp.inner_apply] at he
-  simpa [Real.inner_apply, EuclideanSpace.inner_single_left, PiLp.single_apply, eq_comm] using he
+  simpa [Real.inner_apply, EuclideanSpace.inner_single_left, PiLp.single_apply, eq_comm, mul_comm] using he
 
 /-- A local operator and its embedding into the full spin chain. -/
 def ActsOnPrefix (h : m ≤ n) (X : Matrix (Spin m) (Spin m) ℂ)

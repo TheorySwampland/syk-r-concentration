@@ -1,0 +1,36 @@
+Source   SYK/ParsevalChangeAudit.lean
+SHA-256  51aece22cffd16338a2d6c6ed1dbf87e83ff3b108d1a9dc042498f336763f7c7
+Log      verify-ParsevalChangeAudit.log
+Status   Target built
+
+info: SYK/ParsevalChangeAudit.lean:5:0: @SYK.frameReduction_rotateColumns : ∀ {m n : ℕ},
+  m ≤ n →
+    ∀ {v : Fin (2 * m) → SYK.V n},
+      Orthonormal ℝ v →
+        ∀ (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+          A.PosSemidef →
+            ∀ {O : SYK.V m ≃ₗᵢ[ℝ] SYK.V m}
+              {W : Matrix (ResearchAtlas.Foundation.SYK.Spin m) (ResearchAtlas.Foundation.SYK.Spin m) ℂ},
+              SYK.IsPinLift O W →
+                SYK.frameReduction A (SYK.gamma ∘ SYK.rotateColumns v O) =
+                  W.conjTranspose * SYK.frameReduction A (SYK.gamma ∘ v) * W
+info: SYK/ParsevalChangeAudit.lean:6:0: @SYK.sum_frameCoeff_sq_rotateColumns : ∀ {m n : ℕ},
+  m ≤ n →
+    ∀ {v : Fin (2 * m) → SYK.V n},
+      Orthonormal ℝ v →
+        ∀ (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+          A.PosSemidef →
+            ∀ (O : SYK.V m ≃ₗᵢ[ℝ] SYK.V m),
+              ∑ s, SYK.frameCoeff A (SYK.gamma ∘ SYK.rotateColumns v O) s ^ 2 =
+                ∑ s, SYK.frameCoeff A (SYK.gamma ∘ v) s ^ 2
+info: SYK/ParsevalChangeAudit.lean:7:0: @SYK.frontCoeff_halfComm : ∀ {m : ℕ}
+  (B : Matrix (ResearchAtlas.Foundation.SYK.Spin m) (ResearchAtlas.Foundation.SYK.Spin m) ℂ),
+  B.IsHermitian →
+    SYK.parity m * B = B * SYK.parity m →
+      ∀ (i : Fin (2 * m)) (s : Finset (Fin (2 * m))),
+        Complex.I ^ ((s.card + 1) / 2) *
+            (SYK.halfComm (ResearchAtlas.Foundation.SYK.majorana m i) B * SYK.word s).trace =
+          -↑(SYK.frontCoeff B (ResearchAtlas.Foundation.SYK.majorana m) i s)
+info: SYK/ParsevalChangeAudit.lean:9:0: 'SYK.frameReduction_rotateColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalChangeAudit.lean:10:0: 'SYK.sum_frameCoeff_sq_rotateColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalChangeAudit.lean:11:0: 'SYK.frontCoeff_halfComm' depends on axioms: [propext, Classical.choice, Quot.sound]

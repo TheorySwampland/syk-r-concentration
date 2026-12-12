@@ -197,7 +197,8 @@ theorem pairCoeff_swap (A : Matrix σ σ ℂ) (β : ι → Matrix σ σ ℂ)
   have he : β i * (β j * wordOf β s) = -(β j * (β i * wordOf β s)) := by
     rw [← Matrix.mul_assoc, hac i j hij, Matrix.neg_mul, Matrix.mul_assoc]
   unfold wordOf at he
-  simp [pairCoeff, orderedCoeff, hij, Ne.symm hij, hi, hj, he]
+  by_cases hpar : Even (s.card + 1 + 1) <;>
+    simp [pairCoeff, orderedCoeff, hij, Ne.symm hij, hi, hj, he, hpar, neg_sub]
 
 theorem contractionL_skew [Fintype ι] (A : Matrix σ σ ℂ) (β : ι → Matrix σ σ ℂ)
     (hac : ∀ i j, i ≠ j → β i * β j = -(β j * β i)) (i j : ι) :
@@ -233,14 +234,14 @@ theorem pairCoeff_halfAnti_halfComm (B : Matrix (Spin m) (Spin m) ℂ)
     rw [← Matrix.mul_assoc, majorana_anticommute hji, Matrix.neg_mul, Matrix.mul_assoc,
       generator_word_commute (show ¬(j ∈ s ↔ Even s.card) from fun e => hj (e.mpr he)),
       Matrix.mul_assoc]
-  have hl : Even (j :: i :: s.sort (· ≤ ·)).length := by simp [Nat.even_add_one, he]
+  have hl : Even (j :: i :: s.sort (· ≤ ·)).length := by simp [he]
   have hn : (j :: i :: s.sort (· ≤ ·)).Nodup := by simp [hi, hj, hji]
   have hd : (s.card + 1 + 1) / 2 = s.card / 2 + 1 := by omega
   rw [trace_halfComm_mul_neg B ha', pairCoeff,
     ofReal_orderedCoeff B _ hB majorana_hermitian (fun _ _ h => majorana_anticommute h) hl hn,
     List.length_cons, List.length_cons, Finset.length_sort, hd, pow_succ', List.map_cons,
     List.map_cons, List.prod_cons, List.prod_cons, ← mul_assoc Complex.I, ← mul_assoc Complex.I,
-    Complex.I_mul_I, neg_one_mul, mul_neg]
+    Complex.I_mul_I, neg_one_mul, mul_neg, neg_mul]
   <;> rfl
 
 /-- Conjugate-pair phase cancellation, valid without a reality hypothesis. -/

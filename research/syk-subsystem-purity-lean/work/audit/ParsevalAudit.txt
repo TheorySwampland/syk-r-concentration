@@ -1,0 +1,159 @@
+Source   SYK/ParsevalAudit.lean
+SHA-256  9bcb3faefa7edbd16f313ceee689e356412fb8516bb730e844bf66e445e15f5e
+Log      verify-ParsevalChangeAudit.log
+Status   Target built
+
+info: SYK/ParsevalAudit.lean:7:0: @SYK.trace_family_expansion : ∀ {ι : Type u_1} {σ : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι]
+  [inst_2 : Fintype σ] (W : ι → Matrix σ σ ℂ) {d : ℂ},
+  d ≠ 0 →
+    (∀ (i j : ι), ((W i).conjTranspose * W j).trace = if i = j then d else 0) →
+      Fintype.card ι = Fintype.card σ * Fintype.card σ →
+        ∀ (A : Matrix σ σ ℂ), d • A = ∑ i, ((W i).conjTranspose * A).trace • W i
+info: SYK/ParsevalAudit.lean:8:0: @SYK.word_expansion : ∀ {n : ℕ}
+  (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+  2 ^ n • A = ∑ s, ((SYK.word s).conjTranspose * A).trace • SYK.word s
+info: SYK/ParsevalAudit.lean:9:0: @SYK.word_parseval : ∀ {n : ℕ}
+  (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+  A.IsHermitian → 2 ^ n * (A * A).trace.re = ∑ s, Complex.normSq (A * SYK.word s).trace
+info: SYK/ParsevalAudit.lean:10:0: @SYK.word_joinSpin : ∀ {m n : ℕ} (h : m ≤ n) (s : Finset (Fin (2 * m))),
+  (SYK.wordOf (SYK.prefixMajorana h) s).submatrix ⇑(SYK.joinSpin h) ⇑(SYK.joinSpin h) =
+    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (SYK.word s) 1
+info: SYK/ParsevalAudit.lean:11:0: @SYK.trace_reduceSpin_mul_word : ∀ {m n : ℕ} (h : m ≤ n)
+  (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ) (s : Finset (Fin (2 * m))),
+  (SYK.reduceSpin m n h A * SYK.word s).trace = (A * SYK.wordOf (SYK.prefixMajorana h) s).trace
+info: SYK/ParsevalAudit.lean:12:0: @SYK.parityAverage : {n : ℕ} →
+  Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ →
+    Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ
+info: SYK/ParsevalAudit.lean:13:0: @SYK.trace_parityAverage_wordOf : ∀ {n : ℕ} {ι : Type u_1} [inst : LinearOrder ι]
+  (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ)
+  (β : ι → Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+  (∀ (i : ι), SYK.parity n * β i = -(β i * SYK.parity n)) →
+    ∀ (s : Finset ι),
+      (SYK.parityAverage A * SYK.wordOf β s).trace = if Even s.card then (A * SYK.wordOf β s).trace else 0
+info: SYK/ParsevalAudit.lean:14:0: @SYK.mixedLocalPurity_eq_sum_frameCoeff_sq : ∀ {m n : ℕ} (h : m ≤ n)
+  (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+  A.PosSemidef → SYK.mixedLocalPurity h A = ∑ s, SYK.frameCoeff A (SYK.prefixMajorana h) s ^ 2
+info: SYK/ParsevalAudit.lean:15:0: @SYK.localPurity_eq_sum_frameCoeff_sq : ∀ {m n : ℕ} (h : m ≤ n) (ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ),
+  (∀ (w : ResearchAtlas.Foundation.SYK.Spin n), (∏ j, ResearchAtlas.Foundation.SYK.zSign (w j)) * ψ w = ψ w) →
+    SYK.localPurity m n h ψ = ∑ s, SYK.frameCoeff (Matrix.vecMulVec ψ (star ψ)) (SYK.prefixMajorana h) s ^ 2
+info: SYK/ParsevalAudit.lean:16:0: @SYK.bandStates_localPurity_eq_sum_frameCoeff_sq : ∀ {m n : ℕ} (h : m ≤ n)
+  {J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ} {ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ},
+  ψ ∈ ResearchAtlas.Atlas0063SykStrongSubsystemEth.bandStates n J →
+    SYK.localPurity m n h ψ = ∑ s, SYK.frameCoeff (Matrix.vecMulVec ψ (star ψ)) (SYK.prefixMajorana h) s ^ 2
+info: SYK/ParsevalAudit.lean:17:0: @SYK.defect_sq_le_sum_frameCoeff_sq : ∀ {m n : ℕ} (h : m ≤ n) {ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ},
+  ∑ w, Complex.normSq (ψ w) = 1 →
+    (∀ (w : ResearchAtlas.Foundation.SYK.Spin n), (∏ j, ResearchAtlas.Foundation.SYK.zSign (w j)) * ψ w = ψ w) →
+      ResearchAtlas.Atlas0063SykStrongSubsystemEth.defect m n h ψ ^ 2 ≤
+        ∑ s ∈ {s | Even s.card}.erase ∅, SYK.frameCoeff (Matrix.vecMulVec ψ (star ψ)) (SYK.prefixMajorana h) s ^ 2
+info: SYK/ParsevalAudit.lean:18:0: @SYK.trace_majorana_purity_difference : ∀ {m n : ℕ} (h : m ≤ n)
+  (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+  A.PosSemidef →
+    ∀ (i : Fin (2 * m)),
+      2 ^ m *
+          (SYK.averagedReduction h A *
+                (ResearchAtlas.Foundation.SYK.majorana m i * SYK.averagedReduction h A *
+                  ResearchAtlas.Foundation.SYK.majorana m i)).trace.re =
+        SYK.mixedLocalPurity h A - 2 * ∑ s with i ∈ s, SYK.frameCoeff A (SYK.prefixMajorana h) s ^ 2
+info: SYK/ParsevalAudit.lean:19:0: @SYK.frameCoeff_intertwine : ∀ {ι : Type u_1} {σ : Type u_2} [inst : LinearOrder ι] [inst_1 : Fintype σ]
+  [inst_2 : DecidableEq σ] (A U : Matrix σ σ ℂ) (β γ : ι → Matrix σ σ ℂ),
+  U * U.conjTranspose = 1 →
+    (∀ (i : ι), U * β i = γ i * U) →
+      ∀ (s : Finset ι), SYK.frameCoeff A γ s = SYK.frameCoeff (U.conjTranspose * A * U) β s
+info: SYK/ParsevalAudit.lean:20:0: @SYK.frameReduction : {σ : Type u_1} →
+  [Fintype σ] →
+    [DecidableEq σ] →
+      {m : ℕ} →
+        Matrix σ σ ℂ →
+          (Fin (2 * m) → Matrix σ σ ℂ) →
+            Matrix (ResearchAtlas.Foundation.SYK.Spin m) (ResearchAtlas.Foundation.SYK.Spin m) ℂ
+info: SYK/ParsevalAudit.lean:21:0: @SYK.continuous_frameReduction : ∀ {σ : Type u_1} [inst : Fintype σ] [inst_1 : DecidableEq σ] {m : ℕ} {X : Type u_2}
+  [inst_2 : TopologicalSpace X] {A : X → Matrix σ σ ℂ} {β : X → Fin (2 * m) → Matrix σ σ ℂ},
+  Continuous A → (∀ (i : Fin (2 * m)), Continuous fun x => β x i) → Continuous fun x => SYK.frameReduction (A x) (β x)
+info: SYK/ParsevalAudit.lean:22:0: @SYK.continuous_frameCoeff : ∀ {ι : Type u_1} {σ : Type u_2} [inst : LinearOrder ι] [inst_1 : Fintype σ]
+  [inst_2 : DecidableEq σ] {X : Type u_3} [inst_3 : TopologicalSpace X] {A : X → Matrix σ σ ℂ}
+  {β : X → ι → Matrix σ σ ℂ},
+  Continuous A →
+    (∀ (i : ι), Continuous fun x => β x i) → ∀ (s : Finset ι), Continuous fun x => SYK.frameCoeff (A x) (β x) s
+info: SYK/ParsevalAudit.lean:23:0: @SYK.exists_rotation_of_frame : ∀ {m n : ℕ} (h : m ≤ n) {v : Fin (2 * m) → SYK.V n},
+  Orthonormal ℝ v → ∃ R, ∀ (i : Fin (2 * m)), R (EuclideanSpace.single (Fin.castLE ⋯ i) 1) = v i
+info: SYK/ParsevalAudit.lean:24:0: @SYK.IsPinLift.frameReduction_rotatedPrefix : ∀ {m n : ℕ} {R : SYK.V n ≃ₗᵢ[ℝ] SYK.V n}
+  {U : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ},
+  SYK.IsPinLift R U →
+    ∀ (h : m ≤ n) (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+      A.PosSemidef →
+        SYK.frameReduction A (SYK.rotatedPrefix h R) = SYK.reduceSpin m n h (U.conjTranspose * SYK.parityAverage A * U)
+info: SYK/ParsevalAudit.lean:25:0: @SYK.IsPinLift.frameReduction_pure : ∀ {m n : ℕ} {R : SYK.V n ≃ₗᵢ[ℝ] SYK.V n}
+  {U : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ},
+  SYK.IsPinLift R U →
+    ∀ (h : m ≤ n) (ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ),
+      (∀ (w : ResearchAtlas.Foundation.SYK.Spin n), (∏ j, ResearchAtlas.Foundation.SYK.zSign (w j)) * ψ w = ψ w) →
+        SYK.frameReduction (Matrix.vecMulVec ψ (star ψ)) (SYK.rotatedPrefix h R) =
+          ResearchAtlas.Atlas0063SykStrongSubsystemEth.marginal m n h (U.conjTranspose.mulVec ψ)
+info: SYK/ParsevalAudit.lean:26:0: @SYK.frameReduction_state : ∀ {m n : ℕ},
+  m ≤ n →
+    ∀ {v : Fin (2 * m) → SYK.V n},
+      Orthonormal ℝ v →
+        ∀ (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+          A.PosSemidef →
+            (SYK.frameReduction A (SYK.gamma ∘ v)).PosSemidef ∧ (SYK.frameReduction A (SYK.gamma ∘ v)).trace = A.trace
+info: SYK/ParsevalAudit.lean:27:0: @SYK.frameReduction_parseval : ∀ {m n : ℕ},
+  m ≤ n →
+    ∀ {v : Fin (2 * m) → SYK.V n},
+      Orthonormal ℝ v →
+        ∀ (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+          A.PosSemidef →
+            2 ^ m * (SYK.frameReduction A (SYK.gamma ∘ v) * SYK.frameReduction A (SYK.gamma ∘ v)).trace.re =
+              ∑ s, SYK.frameCoeff A (SYK.gamma ∘ v) s ^ 2
+info: SYK/ParsevalAudit.lean:28:0: @SYK.frame_column_le_half : ∀ {m n : ℕ},
+  m ≤ n →
+    ∀ {v : Fin (2 * m) → SYK.V n},
+      Orthonormal ℝ v →
+        ∀ (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+          A.PosSemidef →
+            ∀ (i : Fin (2 * m)),
+              2 * ∑ s with i ∈ s, SYK.frameCoeff A (SYK.gamma ∘ v) s ^ 2 ≤ ∑ s, SYK.frameCoeff A (SYK.gamma ∘ v) s ^ 2
+info: SYK/ParsevalAudit.lean:30:0: 'SYK.trace_family_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:31:0: 'SYK.word_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:32:0: 'SYK.word_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:33:0: 'SYK.word_joinSpin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:34:0: 'SYK.trace_reduceSpin_mul_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:35:0: 'SYK.trace_parityAverage_wordOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:36:0: 'SYK.mixedLocalPurity_eq_sum_frameCoeff_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:37:0: 'SYK.localPurity_eq_sum_frameCoeff_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:38:0: 'SYK.bandStates_localPurity_eq_sum_frameCoeff_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:39:0: 'SYK.defect_sq_le_sum_frameCoeff_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:40:0: 'SYK.trace_majorana_purity_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:41:0: 'SYK.frameCoeff_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:42:0: 'SYK.continuous_frameReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:43:0: 'SYK.continuous_frameCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:44:0: 'SYK.exists_rotation_of_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:45:0: 'SYK.IsPinLift.frameReduction_rotatedPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:46:0: 'SYK.IsPinLift.frameReduction_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:47:0: 'SYK.frameReduction_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:48:0: 'SYK.frameReduction_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/ParsevalAudit.lean:49:0: 'SYK.frame_column_le_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+  m ≤ n →
+    ∀ {v : Fin (2 * m) → SYK.V n},
+      Orthonormal ℝ v →
+        ∀ (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+          A.PosSemidef →
+            ∀ {O : SYK.V m ≃ₗᵢ[ℝ] SYK.V m}
+              {W : Matrix (ResearchAtlas.Foundation.SYK.Spin m) (ResearchAtlas.Foundation.SYK.Spin m) ℂ},
+              SYK.IsPinLift O W →
+                SYK.frameReduction A (SYK.gamma ∘ SYK.rotateColumns v O) =
+                  W.conjTranspose * SYK.frameReduction A (SYK.gamma ∘ v) * W
+  m ≤ n →
+    ∀ {v : Fin (2 * m) → SYK.V n},
+      Orthonormal ℝ v →
+        ∀ (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+          A.PosSemidef →
+            ∀ (O : SYK.V m ≃ₗᵢ[ℝ] SYK.V m),
+              ∑ s, SYK.frameCoeff A (SYK.gamma ∘ SYK.rotateColumns v O) s ^ 2 =
+                ∑ s, SYK.frameCoeff A (SYK.gamma ∘ v) s ^ 2
+  (B : Matrix (ResearchAtlas.Foundation.SYK.Spin m) (ResearchAtlas.Foundation.SYK.Spin m) ℂ),
+  B.IsHermitian →
+    SYK.parity m * B = B * SYK.parity m →
+      ∀ (i : Fin (2 * m)) (s : Finset (Fin (2 * m))),
+        Complex.I ^ ((s.card + 1) / 2) *
+            (SYK.halfComm (ResearchAtlas.Foundation.SYK.majorana m i) B * SYK.word s).trace =
+          -↑(SYK.frontCoeff B (ResearchAtlas.Foundation.SYK.majorana m) i s)
