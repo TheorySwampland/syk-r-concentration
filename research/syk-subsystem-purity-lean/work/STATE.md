@@ -116,3 +116,11 @@
 05:05 UTC。`+SYK.GoodTiltAudit` 退出 0。新增 FixedProbeTail、GoodTilt 正文 589 行，增量 1.9、2.1 秒，另有 73 行查询。[小矩阵接合](audit/BlockDataAudit.txt) 12 项、[倾斜与混态](audit/GoodTiltAudit.txt) 11 项传递公理均只列标准三项。少量战术风格提示见本地日志。
 
 `SYK.Tilt.goodTilt` 现已证明，前提仅为正整数模式数。`SYK.Tilt.haar_purity_upper` 对 $m\ge1$、$1<r<2^m$、$\eta>0$，在所有充分大 $n$ 同时量化所有密度矩阵，给 $\exp(2n[(m/2)\log(2-r^{1/m})+\eta])$ 的概率上界。没有低方差或未知极限前提。局部两组与小矩阵传递代码见 [GoodTilt](../output/SYK/GoodTilt.lean)。
+
+## 主定理验收
+
+2026-12-12 05:05 UTC，启动约 104 分钟。`+SYK.ResultAudit` 在原工作目录用单锁、nice 12、单线程增量执行，退出 0。新增 Result 66 行正文 1.1 秒，查询 25 行 0.898 秒。[最终 6 个完整类型和传递公理](audit/ResultAudit.txt) 逐条核对通过，仅 `propext`、`Classical.choice`、`Quot.sound`。该次入口与已验选态取本地依赖并集，共 117 个模块，保守纯自写 18,110 行、混合改编 1,279 行、外部 1,835 行、原 Atlas 120 行、这两个入口查询 71 行。均含说明与空行，已扣除重复依赖。仍按低优先级政策，不作整套重放。
+
+* [Result](../output/SYK/Result.lean) 的 `haar_purity_extremum` 和 `vacuum_purity_rate` 分别给任意混态的最坏严格尾率与正宇称全零真空的相同极限，含最终正性。每个正整数 $m$、每个 $1<r<2^m$ 均无其他假设。
+* `syk_full_spectrum_rate` 和 `syk_full_spectrum_purity` 依次给全谱的最终指数上界、扩充对数的上极限。`syk_central_band_bound` 在原题耦合律与 `worstDefect` 上给 (1)，包括空带罚二和闭带全部单位本征态。`syk_central_band_constant` 直接给出常数严格位于零与一之间。
+* 这不是 Atlas 完整趋零命题，不与 Challenge 作 Comparator 同题比较。实际构建没有导入 Challenge。独立选态结果、无条件上界、真空和空带等各阶段按上列日志分别核。

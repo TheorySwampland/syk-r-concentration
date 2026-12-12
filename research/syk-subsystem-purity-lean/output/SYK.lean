@@ -1,21 +1,7 @@
-import SYK.Haar
-import SYK.SelectionRate
-import SYK.SimpleBand
-import SYK.SimpleCovariance
-import SYK.AtlasReplacement
-import SYK.ResidualTest
-import SYK.MomentGain
-import SYK.SphereFrame
-import SYK.Selected
-import SYK.Consequence
-import SYK.LogSpectrum
-import SYK.SphereOne
-import SYK.PairOneRate
-import SYK.EmptyBand
-import SYK.VacuumLimit
-import SYK.QuarticMoment
-import SYK.EmptyBandSecond
-import SYK.BandFinite
-import SYK.MomentUpper
-import SYK.TiltBound
-import SYK.ResidualCover
+module
+
+public import SYK.Result
+public import SYK.Selected
+public import SYK.BandFinite
+
+/-! Main results for rotating a fixed subsystem and for the Atlas SYK law. -/
