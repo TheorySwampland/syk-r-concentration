@@ -29,7 +29,7 @@ def vacuumProbability (m n : ℕ) (r : ℝ) : ℝ :=
 
 theorem vacuum_lower (hm : 1 ≤ m) {r : ℝ} (hr : 1 < r) (hr' : r < (2 : ℝ)^m)
     {η : ℝ} (hη : 0 < η) :
-    ∀ᶠ n in atTop, exp (2 * (n : ℝ) *
+    ∀ᶠ n : ℕ in atTop, exp (2 * (n : ℝ) *
         ((m : ℝ)/2 * log (2 - r ^ (1 / (m : ℝ))) - η)) ≤ vacuumProbability m n r := by
   obtain ⟨ht, ht', he⟩ := admissible_root hm hr hr'
   have hv := vacuum_purity_exp_lower hm ht ht' hη

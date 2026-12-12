@@ -62,3 +62,11 @@
 * `one_mode_band_finite` 对 $0\le u<1$ 给原全带超阈概率上界 $\Pr(\text{空带})+[2(1-u^2)]^{n-1}$。因此 `one_mode_band_of_empty` 只需要空带消失，阈值为 $\sqrt{1/2}+\varepsilon$。一般 $m$ 不能由此直接推出。
 
 04:41 UTC。`+SYK.EmptyBandAudit` 退出 0，通过 238 行空带多项式归约及 140 行查询。实编 MarginalAudit 3.8 秒、EmptyBand 4.2 秒、EmptyBandAudit 1.1 秒。按 [边际及全带](audit/MarginalAudit.txt) 的 53 项和 [谱矩归约](audit/EmptyBandAudit.txt) 的 7 项实录，传递公理均仅标准三项。尤其 `measurable_worstDefect` 对所有 $m,n$ 成立。由二、四、六阶矩假设已推出空带趋零。模型中的这些矩假设另验。
+
+## 固定模式真空下界
+
+04:43 UTC。`+SYK.VacuumLimitAudit` 退出 0，包括 [真空](audit/VacuumAudit.txt) 17 项、[逐对事件](audit/PairAudit.txt) 12 项、[极限](audit/VacuumLimitAudit.txt) 3 项，传递公理均仅标准三项。新增通过的正文 818 行及查询 96 行。VacuumPair、Pair、PairVacuum、VacuumLimit 的增量时间分别为 2.4、3.8、1.7、4.1 秒。
+
+* 对固定 $m\ge1$、$1<r<2^m$、$\eta>0$，充分大 $n$ 时，题面全零正宇称真空的严格超阈概率至少为 $\exp(2n[(m/2)\log(2-r^{1/m})-\eta])$。此为无条件的 `vacuum_lower`。态不依赖于标架或能谱。
+* `haar_lower` 提供 `HaarLower`。闭合 (2) 和给出真空的同一精确极限仍要 `HaarUpper`。双语证明稿已同步代码的有限损失 $2^m4m^2\xi$ 及每对条件概率下界。
+* 计数细分调整。早期的 5,805 行选态正文中含 Prefix 整个文件 127 行，其中一个偏迹证明有 OpenAI 移植。为方便核对，将整文件单列后，选态入口是纯自写 5,678 行、混合改编 503 行、上游 798 行、Atlas 120 行及 46 行审计。GaussianTrace 和 TiltStein 亦归入混合改编。此调整不改变证明或总行数。

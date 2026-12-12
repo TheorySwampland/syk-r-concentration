@@ -9,14 +9,14 @@
 | 模块 | 主要声明和证明用途 |
 | --- | --- |
 | [PairFrame](../output/SYK/PairFrame.lean) | `SYK.Pair.gain` 以右乘不变性和 Tonelli 做事件截面。`small_coordinates` 用有限并集，`cap_mass` 处理非单位投影方向。 |
-| [PairOne](../draft/Pending/SYK/PairOne.lean) | `SYK.Pair.one_pair` 给出 $n\ge2$ 的一对列下界，斜像本来就在第一列正交补内。 |
-| [PairStep](../draft/Pending/SYK/PairStep.lean) | `projection_loss`、`add_guard`、`add_hit` 保留先前列，依次加入新约束。 |
-| [Pair](../draft/Pending/SYK/Pair.lean) | `pair_step`、`pair_probability` 按前缀长度归纳。斜等距 $J$ 可任取，要求 $\langle Jw,w\rangle=0$。 |
-| [PairOneVacuum](../draft/Pending/SYK/PairOneVacuum.lean) | `SYK.one_purity_lower` 用真空双线性系数计算一个模式的下界。 |
-| [PairVacuum](../draft/Pending/SYK/PairVacuum.lean) | `SYK.vacuum_purity_base` 含固定真空和正前因子。`vacuum_purity_exp_lower` 保留固定真空的指数下界。`vacuum_purity_witness` 接入 `PurityWitnessLower`。 |
-| [PairOneRate](../draft/Pending/SYK/PairOneRate.lean) | 单模精确角度率，真实正宇称全谱指数界，含空带项的有限样本上界及假设 `EmptyBandVanishes` 的极限。 |
+| [PairOne](../output/SYK/PairOne.lean) | `SYK.Pair.one_pair` 给出 $n\ge2$ 的一对列下界，斜像本来就在第一列正交补内。 |
+| [PairStep](../output/SYK/Pair.lean) | `projection_loss`、`add_guard`、`add_hit` 保留先前列，依次加入新约束。 |
+| [Pair](../output/SYK/Pair.lean) | `pair_step`、`pair_probability` 按前缀长度归纳。斜等距 $J$ 可任取，要求 $\langle Jw,w\rangle=0$。 |
+| [PairOneVacuum](../output/SYK/PairOneVacuum.lean) | `SYK.one_purity_lower` 用真空双线性系数计算一个模式的下界。 |
+| [PairVacuum](../output/SYK/PairVacuum.lean) | `SYK.vacuum_purity_base` 含固定真空和正前因子。`vacuum_purity_exp_lower` 保留固定真空的指数下界。`vacuum_purity_witness` 接入 `PurityWitnessLower`。 |
+| [PairOneRate](../output/SYK/PairOneRate.lean) | 单模精确角度率，真实正宇称全谱指数界，含空带项的有限样本上界及假设 `EmptyBandVanishes` 的极限。 |
 | [PairBeta](../draft/Pending/SYK/PairBeta.lean) | `Pair.skew_square_law` 给任意 Borel 集的精确 Beta 概率。`one_mode_sup_beta` 结合 [VacuumMaximum](../draft/Pending/SYK/VacuumMaximum.lean) 的有限维随机序比较，得到整个单模尾函数。 |
-| [PairAudit](../draft/Pending/SYK/PairAudit.lean)、[PairOneAudit](../draft/Pending/SYK/PairOneAudit.lean)、[PairBetaAudit](../draft/Pending/SYK/PairBetaAudit.lean) | 多对几何、单模极限与有限维等式的独立类型与传递公理命令。待主端按在用的单队列规则检查。 |
+| [PairAudit](../output/SYK/PairAudit.lean)、[PairOneAudit](../output/SYK/PairOneAudit.lean)、[PairBetaAudit](../draft/Pending/SYK/PairBetaAudit.lean) | 多对几何、单模极限与有限维等式的独立类型与传递公理命令。待主端按在用的单队列规则检查。 |
 
 短编可先检查 `+SYK.Pair` 的前缀几何部分；`+SYK.PairAudit` 同时依赖 `SYK.Purity`、`SYK.VacuumPair` 和 `SYK.MomentWitness`。本页不把备好的 `#print axioms` 命令当作已取得的审计结果。
 
@@ -48,7 +48,7 @@ $$
 
 在 $n\ge 2$ 时，真空的 $D-1$ 条件于首列精确服从 $\operatorname{Beta}(1/2,n-1)$。因为 $Ju_0$ 在首列的正交补中已经是单位向量，其坐标平方是 $2n-1$ 维欧氏空间的球面坐标平方。任意态只能缩短同一坐标的测试向量，故对每个实数 $r$，所有混态中最大的单模尾概率恰为该 Beta 律在 $(r-1,\infty)$ 上的质量。此结论保留严格不等号。它进一步给出任意态一致的单模角度率 $\tfrac12\log(2-r)$，$1<r<2$。
 
-[PairOneRate](../draft/Pending/SYK/PairOneRate.lean) 的角度极限直接使用 [SphereOne](../draft/Pending/SYK/SphereOne.lean) 和单对区间下界；有限维 Beta 等式单独成支。对 $N=8k+2$、$n=N/2$，取 $1\le r<2$ 和 $0\le u<1$，候选有限样本界为
+[PairOneRate](../output/SYK/PairOneRate.lean) 的角度极限直接使用 [SphereOne](../output/SYK/SphereOne.lean) 和单对区间下界；有限维 Beta 等式单独成支。对 $N=8k+2$、$n=N/2$，取 $1\le r<2$ 和 $0\le u<1$，候选有限样本界为
 
 $$
 \begin{aligned}

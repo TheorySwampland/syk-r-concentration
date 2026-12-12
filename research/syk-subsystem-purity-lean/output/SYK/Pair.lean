@@ -241,7 +241,6 @@ theorem uses_past (j : Fin m) : Uses X (Finset.Iio (evenIndex j)) (past X J δ b
   have he (k) (hk : k < evenIndex j) := hAB k (Finset.mem_Iio.mpr hk)
   constructor
   · intro k hk
-    change |⟪J (B (X (evenIndex i))), B (X k)⟫| ≤ δ
     rw [he _ hie, he k ((Finset.mem_Iio.mp hk).trans hie)]
     exact hg k hk
   · change b ≤ |⟪J (B (X (evenIndex i))), B (X (oddIndex i))⟫|
@@ -258,7 +257,6 @@ theorem uses_guarded_past (j : Fin m) :
     he k ((Finset.mem_Iio.mp hk).trans (even_lt_odd j))
   refine ⟨uses_past j A B h' hA.1, ?_⟩
   intro k hk
-  change |⟪J (B (X (evenIndex j))), B (X k)⟫| ≤ δ
   rw [he _ (even_lt_odd j), h' k hk]
   exact hA.2 k hk
 
@@ -326,7 +324,8 @@ theorem pair_step (hx : Orthonormal ℝ X) (hE : Module.finrank ℝ E = 2*n)
       (by simp [s']) hQ (uses_guarded_past j) hb ha hat ht hloss ?_ hr hr'
     intro R hR k hk
     have hh : k ≤ evenIndex j := by
-      have hk' : k.val < 2*j.val+1 := Finset.mem_Iio.mp hk
+      have hlt : k < oddIndex j := Finset.mem_Iio.mp hk
+      have hk' : k.val < 2*j.val+1 := hlt
       exact show k.val ≤ 2*j.val by omega
     rcases lt_or_eq_of_le hh with huv|huv
     · exact hR.2 k (Finset.mem_Iio.mpr huv)

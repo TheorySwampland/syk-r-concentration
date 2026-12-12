@@ -15,7 +15,7 @@
   $$
   D\ge (1+b^2)^m-2^m\,4m^2\delta.
   $$
-  其它支撑的平方贡献非负。取 $b>\sqrt{r^{1/m}-1}$ 后可先固定充分小的 $\delta>0$ 再令体积趋向无穷。[PairVacuum](../draft/Pending/SYK/PairVacuum.lean) 负责对应的抽列概率和渐近接口。
+  其它支撑的平方贡献非负。取 $b>\sqrt{r^{1/m}-1}$ 后可先固定充分小的 $\delta>0$ 再令体积趋向无穷。[PairVacuum](../output/SYK/PairVacuum.lean) 负责对应的抽列概率和渐近接口。
 
 ## 单模补充
 

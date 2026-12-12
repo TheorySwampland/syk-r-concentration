@@ -145,11 +145,18 @@ Let $\Lambda_N(c)=N^{-1}\log\mathbb E D^{cN}$. For $0\le a<c$, if $\nu_c(\log D\
 $\Lambda_N(c)-\Lambda_N(a)\le(c-a)z+N^{-1}\log 2$.
 On a fixed partition of $[0,c]$, take $z$ just above the log cutoff at each right endpoint. Pass first to the upper limit in $N$, then let the slack and mesh vanish. The bound is $m\int_0^c\log\max\{1,4s/(1+2s)\}\,ds$. For $r=t^m$, $1<t<2$, use $c=t/[2(2-t)]$ and subtract $cm\log t$ by Markov's inequality. This gives $(m/2)\log(2-t)$. Apply the good-state cover and let its threshold increase to $r$.
 
-For the all-zero vacuum let $J$ rotate each coordinate pair by a quarter turn, the first axis going to the second. Then $(\gamma(u)+i\gamma(Ju))|0\rangle=0$. Choose successive pairs $(u_j,v_j)$ with $\sqrt{t-1}<a<b<1$ and require
-$|\langle Ju_j,v_j\rangle|\ge a$ and $|\langle Ju_j,x\rangle|\le\xi$ for every earlier column $x$.
-The latter restrictions for each first column have conditional probability $1-O_m(1/(N\xi^2))$. The allowed projection of $Ju_j$ then has length at least $\sqrt{1-d\xi^2}$. Choose $\xi$ small enough that $a/\sqrt{1-d\xi^2}<b$. The second column's absolute coordinate along the normalized projection can lie in a fixed interval between these endpoints. The spherical coordinate density gives a lower bound $C_{a,b,m,\xi}(1-b^2)^{N/2}$ per pair with $C_{a,b,m,\xi}>0$ independent of dimension.
+For the all-zero vacuum let $J$ rotate each coordinate pair by a quarter turn, sending the first axis to the second. Choose $\sqrt{t-1}<b<a<s<1$ and $\xi>0$ with $b\le a(1-2m\xi)$. For each successive pair $(u_j,v_j)$ require $|\langle Ju_j,v_j\rangle|\ge b$ and $|\langle Ju_j,x\rangle|\le\xi$ for every earlier column $x$.
 
-Keep only supports composed of whole coordinate pairs. Move the first generator of the last pair to the left end and use the vacuum bra to replace it by half of $\gamma(u_j)+i\gamma(Ju_j)$. Move this annihilator back to the right. The last contraction has absolute value at least $a$, all earlier contractions cost at most $d\xi$ in total, and the rightmost annihilator kills the vacuum. Induction gives absolute coefficients at least $a^k-O_m(\xi)$ for $k$ pairs. Thus $D\ge(1+a^2)^m-O_m(\xi)>t^m$ for small enough $\xi$. Multiply the conditional probabilities and send $b$ down to $\sqrt{t-1}$. This also proves eventual strict positivity of the probability used in the logarithm.
+For $n\ge2m+3$ the restrictions on each first column fail with conditional probability at most $4m\exp(-n\xi^2/2)$, eventually at most $1/2$. As $Ju_j$ is perpendicular to $u_j$, its projection on the remaining free space has length at least $1-2m\xi$. Restrict the absolute coordinate of the second column along this normalized projection to the interval between $a$ and $s$. The beta law of the squared coordinate gives a joint lower bound $(s^2-a^2)(1-s^2)^n/4$ per pair. Right averaging over transformations fixing the previous columns implements this argument without choosing versions of conditional distributions.
+
+Keep only supports composed of whole pairs. Set $C(u)=\gamma(Ju)+i\gamma(u)$. Then $\langle0|C(u)=0$ and $C(u)|0\rangle=2i\gamma(u)|0\rangle$. For the last pair $(u,v)$ and the earlier ordered word $A$, move $C(u)$ to the left across the preceding columns. Each anticommutation contributes a scalar of absolute value at most $2\xi$ times a unitary word. Hence
+
+$$
+ |\langle A\gamma(u)\gamma(v)\rangle-i\langle Ju,v\rangle\langle A\rangle|
+ \le d\xi.
+$$
+
+Induction bounds the absolute coefficient for $k$ pairs below by $b^k-2mk\xi$. Taking squares with the corresponding additive error and summing gives $D\ge(1+b^2)^m-2^m4m^2\xi>t^m$ for small enough $\xi$. Multiply the per-pair lower bounds and let $s\downarrow\sqrt{t-1}$. This proves eventual strict positivity of the probability inside the logarithm.
 
 ## The disorder and the selection
 

@@ -1,5 +1,6 @@
 module
 public import SYK.VacuumLimit
+public import SYK.PairAudit
 
 set_option pp.universes true
 set_option pp.funBinderTypes true

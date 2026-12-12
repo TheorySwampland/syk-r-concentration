@@ -1,6 +1,7 @@
 module
 
 public import SYK.PairVacuum
+public import SYK.VacuumAudit
 
 /-! Reproducible checks for the probability part of the vacuum lower bound. -/
 
