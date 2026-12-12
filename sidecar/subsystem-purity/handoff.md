@@ -29,9 +29,36 @@
 
 ## 形式化快照
 
-本仓 `research/syk-subsystem-purity-lean/` 在 `287c3577424d8fbd22578b6fb9a7fb5898b0a9c7` 给出原式 (6) 的实际系综定理。`60b101ad4193d1f0b5f6225ff5a956ff86f2f219` 给出全谱转移及全带条件推论。`bbf0bda6528a7bfc5fa15697f447905ef6b28359` 给出单模式锐率、真空下界和有限样本全谱与全带推论。`c512fe32c8b2ad64b92669c3542cd4300d0afe78` 包括全体本征球面事件的可测性与由矩估计推出空带消失的条件引理。`d186288d25910927f80cfaedc657e036e201b588` 已接入任意固定模式数的真空纯度下界。`d2881f39b2c9a13492e9e23546213847905a893d` 覆盖二阶迹的均方与四、六阶期望。`0b2ddb442874361c267fd217415240336ee38740` 给出单次测量的扰动和均值关系。`425334c370f3b5e339039da7719b18af284257cd` 含四阶迹方差、空带概率趋零、多模式保留角度上确界的有限界和单模式无条件正常数全带上界。`31686a1683fc40f7f8a768055115501432d85a0d` 把纯度上界归约到 `GoodTilt m`，实际二次观测量的分裂已编译。采用 `bab1c048a1a110d39fe6200e9124bb35f299b441` 的 `output/` 和 `work/audit/`，新增球面正收缩二次型的残差估计。119 个源码模块是二十三个已存档目标的本地导入闭包，附 286 条公理输出。Lake 配置去掉不用的入口和库，其余锁文件、源码与历史输出按字节保留。多模式三个观测量的交事件、整组标架的倾斜集中和超指数带内质量估计均未计为 Lean 成果。要续接时先查正式提交和实际输出，不能把 `draft/` 中已写出的目标当作完成。
+已与形式化主笔直接交接，本仓 `research/syk-subsystem-purity-lean/` 的数学定稿固定为 `4d1de96db67f5b2de3bd6b906a8a253f723b0650`，不追踪未提交材料。本版 `lean/` 保留完整 `SYK` 入口、实际 Lake 配置与工具链，正文导入闭包 131 个模块，另有 46 个独立审计模块。只有在本版所得结论对应的编译记录内才作已形式化表述。
 
-正文定稿于 `0fcb568477a3e6d127d1c250d8d1243512d78c7b`。四份入口在本机默认配置及独立 TeX Live 副本中均已实际编译。300 组双语片段、83 个编号标签和 19 条引文已核对。长稿只核日志、缺字、溢出、引文与双语一致性。独立副本不加载用户 TeX 树，使用 amsthm 回退。未启动 Lean 编译或内核重放。追加了上游 Qatlib 原始 NOTICE 和 Kitware 源许可。私有定义可在此私阅本内独立读取。公开前需确认署名、题面及解答对外许可范围。
+* `f00a6e5f13c6030a39d9a12f2cb5d7a4c17bee95` 证明 `Tilt.goodTilt`，消去旧版的一般态倾斜截断假设。`9cb17a8b3713cabf411439d493795e1af835b87b` 无条件证明纯度极值率、真空等率、实际正宇称全谱上率和原闭带的正常数界。`d6c3fda185b823a75b0eddcac291588d0d9bef23` 核准任意自旋实现下的实际偏迹、全部正宇称单位本征向量的量词和单模有限维 Beta 精确律。
+* `15e6013c3927174b54add1bd2376f8cfa2f341ac` 给出选集基数依概率受控的插值、选态分位界和四次交叉符号。空选集取零，闭带为空取二。`4d1de96` 的 [单入口查询](lean/SYK/DeliveryAudit.lean) 只导入 `SYK`，有 [20 个完整类型及传递公理输出](lean/record/DeliveryAudit.txt)。上述声明没有对应的 Comparator 验收。原题仍开放。
+* [依赖记录](lean/Dependency.md) 来自 `9d322d546792d5120e644d69213115be23f83a67`。逐字核对其中 177 个 Lean 模块、3 个配置及 15 份原始许可，与该版的源摘要一致。另保留 Kitware 许可及 Qatlib 原始 NOTICE。原始说明含包外路径，另写匿名说明。题面和共享定义沿用私阅权限，不能根据移植代码的许可推定整包可向外分发。
+* 记录固定为 `ea19aa576e2ff05208a429976b9283c427ab7a24`。该提交补入主入口的 [原始构建日志](lean/record/Delivery.log) 和三张索引，修正 11 份早期摘录中误拼入的相邻模块续行。本版采用修正后的 46 份摘录，正文源码、查询源码和 `DeliveryAudit.txt` 与 `4d1de96` 逐字一致。主入口日志 SHA-256 为 `3ce6461ae075e86f36ee1ed87402d5d8f22cab19a6816bbd54b3d1269fb74c25`，20 项记录 SHA-256 为 `71f1372d0d8feb50110872451255090947fd918cf4e0c4ba9b93037c09c5723d`。历史构建有风格和弃用提示，单入口成功。该记录与本次静态比对分开。后续说明 `9f7d99ce18a5b4b96037dca8716419b598c7f35f` 的双语证明与交付记录已对照，球面多项式测试、代用列截断及四阶方差差异已写入映射。`56774cb80f8f69491c4f531716819a510a673f38` 仍未改变上述证明源码和审计记录。
+* 纸面部分包括多模式最大本征值和最高次单项式指数、同一标架三事件的交与并、式 (8.1) 及超指数带内质量界、有限式直接换成期望基数的推广、第 9 节和第 10 节。Lean 用有序复词、有限基列表及两份态的单侧界完成纯度证明，不能据此称正文极分解等各步全部逐式通过。
+
+本次仅变更 `tex/discussion.tex` 和 `tex/significance.tex` 两份 TeX 源文件。第 11 节补上选集大小的依概率控制与截断证明。前十节、文献、入口、版式及定理编号保持原样。四份文档均用单文档锁和本机配置编译，中文论文 24 页、英文论文 26 页，两份说明各 2 页。304 组双语段落、83 个编号标签和 19 条引文相符。本次长稿只核日志、缺字、溢出、引文和文字差异。上一版已核过独立 TeX Live 的 `amsthm` 分支，本版保留该分支，解压回读时只运行静态校验。未启动 Lean、内核重放或 Comparator。
+
+## 首版追溯
+
+首版正文 `0fcb568477a3e6d127d1c250d8d1243512d78c7b`，核验范围固定至 `bab1c048a1a110d39fe6200e9124bb35f299b441`，归档树 `9e5e3e1ead9d6b02907d53e7ee94ccad4d9f7b18`，私阅包提交 `fdd2fd9284cf11d3bb0e692b3387b42158b44e2a`。旧清单的 SHA-256 为 `81b4d59932bfeac5223ff7193f45b251531ae5609953956f5d89cf04b675ad10`，旧包的 SHA-256 为 `eb0892703c94017c4ecf472a4e0291ab117c62d84bd7bf793e3a33bd5ae422c4`。旧稿和当时的较弱证明范围仍可从该提交独立取回，以下命令不覆盖当前交付。
+
+```sh
+mkdir -p tmp
+git -C ../.. show fdd2fd9284cf11d3bb0e692b3387b42158b44e2a:sidecar/subsystem-purity/output/subsystem-purity.zip > tmp/first-review.zip
+shasum -a 256 tmp/first-review.zip
+```
+
+## 单语入口
+
+四份 PDF 各自单语。源文件合写，宏 `\Bi{中文}{English}` 在 `tex/style.tex` 由 `\ifChinese` 选择首个或第二个实参。两种语文共享显示公式、标签和文献。分离时应由指定入口处理嵌套实参，保留 `tex/style.tex` 的中英文定理环境、标题、页眉、PDF 语言和字体分支。中文稿的学者姓名、术语与原文文献照录。
+
+| 文种 | 入口 | 语言、文种与内容 | 交付 PDF |
+| --- | --- | --- | --- |
+| 中文论文 | `tex/paper-zh.tex` | `\Chinesetrue`、`\Brieffalse`、`\input{paper}` | `output/pdf/paper-zh.pdf` |
+| 英文论文 | `tex/paper-en.tex` | `\Chinesefalse`、`\Brieffalse`、`\input{paper}` | `output/pdf/paper-en.pdf` |
+| 中文重要性说明 | `tex/significance-zh.tex` | `\Chinesetrue`、`\Brieftrue`、`\input{significance}` | `output/pdf/significance-zh.pdf` |
+| 英文重要性说明 | `tex/significance-en.tex` | `\Chinesefalse`、`\Brieftrue`、`\input{significance}` | `output/pdf/significance-en.pdf` |
 
 ## 恢复
 
@@ -50,7 +77,7 @@ done
 uv run --no-project python -B script/check.py --compiled
 ```
 
-匿名审阅目录由本目录的 Git 树导出，`.gitattributes` 排除本页、仓内辅助规则和外层私阅包。不要打包工作区的编译日志、SyncTeX、临时目录或版本历史。以下命令创建一个新的本地副本。
+匿名审阅目录由本目录的 Git 树导出，`.gitattributes` 排除本页、仓内辅助规则和外层私阅包。除明确列入清单的历史证明日志外，不要打包构建日志、SyncTeX、临时目录或版本历史。以下命令创建一个新的本地副本。
 
 ```sh
 mkdir -p tmp
@@ -59,16 +86,16 @@ git -C ../.. archive HEAD:sidecar/subsystem-purity | tar -xf - -C "$review"
 uv run --no-project python -B "$review/script/check.py"
 ```
 
-## 匿名副本
+## 本版匿名副本
 
-私阅包只取 `9e5e3e1ead9d6b02907d53e7ee94ccad4d9f7b18` 的本目录 Git 树，含 185 个清单项目和清单本身。已核对 ZIP 目录、时间戳、无注释及逐文件内容，并从解压后的副本运行校验。四份 PDF 和 TeX 与正文定稿一致。该 ZIP 的 SHA-256 为 `eb0892703c94017c4ecf472a4e0291ab117c62d84bd7bf793e3a33bd5ae422c4`，本机可如下复现。其他版本的 Git 或压缩库可能改变外层二进制摘要，内层文件仍按清单校验。
+[更新后的匿名包](output/subsystem-purity.zip) 由 `afcfea9a07b2515d462a1aa7eaca868ea8e0a00f` 的本目录 Git 树生成，含 281 个清单项目和清单本身。ZIP 的 SHA-256 为 `918bd0fb8a84290aef37c8bdcd3ca964db4945cc2e32df51577274ed3c494409`，内部清单为 `af3246d3e95d5f6e737640176c1382f834334429d4852888e165e2fa7b06bbfc`。已检查包内路径、时间戳、无注释、无软链接、原始日志与来源摘要，且在解压副本中通过离线校验。内层不带交接页、版本历史、机器配置、外层 ZIP 或个人信息，原有学术引用和上游版权署名保留。
 
 ```sh
 mkdir -p tmp
 TZ=UTC git -C ../.. archive --format=zip --prefix=subsystem-purity/ \
     --mtime=2026-12-12T00:00:00Z \
-    9e5e3e1ead9d6b02907d53e7ee94ccad4d9f7b18:sidecar/subsystem-purity > tmp/subsystem-purity.zip
+    afcfea9a07b2515d462a1aa7eaca868ea8e0a00f:sidecar/subsystem-purity > tmp/subsystem-purity.zip
 shasum -a 256 tmp/subsystem-purity.zip
 ```
 
-此后若改稿，应重新校验四份 PDF 及清单，再从所选提交的子树更新私阅包和本页。单凭编译记录仍不能声称整题已验收。
+固定归档时间与首版相同，其他版本的 Git 或压缩库可能改变外层摘要。源码授权和原始证据按字节保留，`lean/license/Lean` 的末空行和 `lean/record/Delivery.log` 中三处行末空格均与上游原件相同。复现时以包内清单为准。
