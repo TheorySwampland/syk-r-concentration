@@ -1,0 +1,483 @@
+\section{\bi{Divisibility by linear factors and exterior multiplication}{线性因子的整除性与外乘}}\label{sec:division}
+
+\bi{%
+Exterior multiplication by a fixed form preserves divisibility by every linear factor.
+If a linear map preserves this property up to a small rank error in each direction, a single exterior multiplication approximates it on the whole domain.
+}{%
+用固定形式作外乘会保持每个线性因子的整除性。
+如果一个线性映射在每个方向上都能以小秩误差保持这种整除性，就能用同一个外乘算子在整个定义域上逼近它。
+}
+
+\begin{theorem}\label{thm:division}
+\bi{%
+Let $U$ be a complex vector space of dimension $n$, let $d,s$ be nonnegative integers with $d+s\le n$, and let $F\colon E^{d}U\to E^{d+s}U$ be linear.
+Write $\pi_{v}$ for the quotient map on exterior powers induced by $U\to U/\CC v$.
+Suppose that for some $\delta\ge 0$ and general $v\in U$ we have
+}{%
+设 $U$ 是 $n$ 维复向量空间，$d,s$ 是满足 $d+s\le n$ 的非负整数，$F\colon E^{d}U\to E^{d+s}U$ 是线性映射。
+用 $\pi_{v}$ 表示 $U\to U/\CC v$ 在外幂上诱导的商映射。
+假设存在 $\delta\ge 0$，使得对一般的 $v\in U$ 有
+}
+\begin{equation}\label{eq:division-condition}
+    \rank\bigl(
+        v\wedge E^{d-1}U
+        \xrightarrow{F} E^{d+s}U
+        \xrightarrow{\pi_{v}} E^{d+s}(U/\CC v)
+    \bigr)\le \delta.
+\end{equation}
+\bi{Then there is a form $c\in E^{s}U$ such that}{则存在 $c\in E^{s}U$ 使得}
+\begin{equation*}
+    \rank(F-c\wedge -)\le 2n^{2}\binom{n}{s}\delta.
+\end{equation*}
+\end{theorem}
+
+\bi{%
+For $d=0$ take $c=F(1)$, so we may assume $d\ge 1$.
+For $v\ne 0$ the kernel of $\pi_{v}$ equals the kernel of exterior multiplication by $v$, as one sees in a basis beginning with $v$.
+Thus the rank in \eqref{eq:division-condition} equals the rank of
+}{%
+当 $d=0$ 时取 $c=F(1)$ 即可，以下设 $d\ge 1$。
+对 $v\ne 0$，取以 $v$ 开头的基可见，$\pi_{v}$ 的核与外乘 $v$ 的核相同。
+因此 \eqref{eq:division-condition} 中的秩等于下列映射的秩
+}
+\begin{equation*}
+    E^{d-1}U\longrightarrow E^{d+s+1}U,
+    \qquad x\longmapsto v\wedge F(v\wedge x).
+\end{equation*}
+\bi{%
+Its minors are polynomials in $v$, so the rank bound holds for every $v$, including $v=0$.
+}{%
+该映射的矩阵子式都是 $v$ 的多项式，故秩上界对所有 $v$ 成立，包括 $v=0$。
+}
+
+\subsection{\bi{Coordinate projections of a graph}{图空间的坐标投影}}
+
+\bi{%
+Fix an ordered basis $e_{1},\ldots,e_{n}$ of $U$ and write $e_{J}$ for the exterior monomial with index set $J$ in increasing order.
+On each exterior power let $P_{i}$ be the coordinate projection onto the monomials containing $e_{i}$.
+On a direct sum, $P_{i}$ acts on both summands.
+Set
+}{%
+固定 $U$ 的有序基 $e_{1},\ldots,e_{n}$，记 $e_{J}$ 为按指标集 $J$ 的递增次序排列的外积单项式。
+在每个外幂上，令 $P_{i}$ 为保留含 $e_{i}$ 的单项式的坐标投影。
+在直和上也用 $P_{i}$ 表示各分量同时作此投影。
+记
+}
+\begin{equation*}
+    X=E^{d}U,\qquad Y=E^{d+s}U,\qquad
+    a=\dim X=\binom{n}{d},\qquad b=\dim P_{i}X=\binom{n-1}{d-1}.
+\end{equation*}
+
+\begin{lemma}\label{lem:division-graph}
+\bi{%
+Let $G\subset X\oplus Y$ be the graph of a linear map $A\colon X\to Y$.
+Choose $a$ coordinate functionals of $X\oplus Y$ whose restrictions to $G$ form a basis of $G^{*}$.
+Let $h$ count those chosen from $Y$ and $a_{i}$ count those from either summand whose index set contains $i$.
+Then
+}{%
+设 $G\subset X\oplus Y$ 是线性映射 $A\colon X\to Y$ 的图。
+从 $X\oplus Y$ 的坐标泛函中选出 $a$ 个，使其在 $G$ 上的限制构成 $G^{*}$ 的一组基。
+记其中来自 $Y$ 的个数为 $h$，来自任一分量且指标集含 $i$ 的个数为 $a_{i}$。
+则
+}
+\begin{align*}
+    b-\rank\bigl((I-P_{i})A P_{i}\bigr)
+    &\le a_{i}\le b+\rank\bigl(P_{i}A(I-P_{i})\bigr),\\
+    \sum_{i=1}^{n}a_{i}&=da+sh.
+\end{align*}
+\bi{%
+For any fixed $j$ one can make the upper bound on $a_{j}$ an equality.
+Another choice gives $h=\rank A$.
+}{%
+对任一指定的 $j$，可以选基使 $a_{j}$ 取到上界。
+另行选基还可以使 $h=\rank A$。
+}
+\end{lemma}
+
+\begin{proof}
+\bi{%
+Evaluation in the chosen coordinates is injective on $G$.
+On $G\cap\operatorname{im}P_{i}$ only the $a_{i}$ coordinates containing $i$ can be nonzero.
+Their restrictions to $G$ are independent and factor through $P_{i}G$.
+It follows that
+}{%
+所选坐标在 $G$ 上给出单射。
+在 $G\cap\operatorname{im}P_{i}$ 上，只有含 $i$ 的 $a_{i}$ 个坐标可能非零。
+这些坐标在 $G$ 上的限制线性无关，且都经由 $P_{i}G$ 分解。
+于是
+}
+\begin{equation*}
+    \dim(G\cap\operatorname{im}P_{i})\le a_{i}\le \dim P_{i}G.
+\end{equation*}
+\bi{%
+The intersection consists of $(x,Ax)$ with $x\in P_{i}X$ and $(I-P_{i})Ax=0$, giving the asserted lower bound.
+Projection of $P_{i}G$ onto the first coordinate space has image $P_{i}X$ and kernel $\{0\}\oplus P_{i}A(I-P_{i})X$, giving the upper bound.
+The sum counts $d$ indices for each input coordinate and $d+s$ for each output coordinate.
+}{%
+交空间由满足 $x\in P_{i}X$ 且 $(I-P_{i})Ax=0$ 的 $(x,Ax)$ 组成，给出所述下界。
+将 $P_{i}G$ 投影到第一分量，像为 $P_{i}X$，核为 $\{0\}\oplus P_{i}A(I-P_{i})X$，这就给出上界。
+求和时，每个输入坐标贡献 $d$ 个指标，每个输出坐标贡献 $d+s$ 个指标。
+}
+
+\bi{%
+The coordinates containing $j$ span a space of dimension $\dim P_{j}G$ on $G$, and the output coordinates span one of dimension $\rank A$.
+Taking a maximal independent subset of the desired family first and then completing it to a basis gives the two choices.
+}{%
+限制到 $G$ 后，含 $j$ 的坐标张成的空间维数为 $\dim P_{j}G$，输出坐标张成的空间维数为 $\rank A$。
+分别从这两族坐标中先选出极大线性无关组，再扩充为基，就得到所需的两种选择。
+}
+\end{proof}
+
+\subsection{\bi{Commutators in equal degree}{同次数的交换子}}
+
+\bi{%
+Suppose $s=0$ and apply Lemma~\ref{lem:division-graph} with $A=F$.
+By \eqref{eq:division-condition} at $v=e_{i}$ we have $\rank((I-P_{i})FP_{i})\le\delta$, so every choice of coordinates gives $a_{i}\ge b-\delta$.
+For a fixed $j$ choose coordinates attaining the upper bound on $a_{j}$.
+Since $\sum_{i}a_{i}=da=nb$, we obtain
+}{%
+设 $s=0$，对 $A=F$ 应用引理~\ref{lem:division-graph}。
+在 \eqref{eq:division-condition} 中取 $v=e_{i}$ 得 $\rank((I-P_{i})FP_{i})\le\delta$，故任意选基都有 $a_{i}\ge b-\delta$。
+固定 $j$，选取使 $a_{j}$ 达到上界的坐标。
+由 $\sum_{i}a_{i}=da=nb$ 得
+}
+\begin{equation*}
+    b+\rank\bigl(P_{j}F(I-P_{j})\bigr)
+    =a_{j}\le nb-(n-1)(b-\delta)=b+(n-1)\delta.
+\end{equation*}
+\bi{%
+The commutator $[F,P_{j}]=(I-P_{j})FP_{j}-P_{j}F(I-P_{j})$ therefore has rank at most $n\delta$.
+For $g$ diagonal in the chosen basis with entries $\lambda_{j}$, its action on $X$ is
+}{%
+因此交换子 $[F,P_{j}]=(I-P_{j})FP_{j}-P_{j}F(I-P_{j})$ 的秩至多为 $n\delta$。
+若 $g$ 在所选基下为对角矩阵，对角元为 $\lambda_{j}$，则它在 $X$ 上的作用为
+}
+\begin{equation*}
+    \rho(g)=E^{d}g=\prod_{j=1}^{n}\bigl(I+(\lambda_{j}-1)P_{j}\bigr).
+\end{equation*}
+\bi{%
+Expanding by $[F,AB]=[F,A]B+A[F,B]$ and using rank subadditivity gives
+}{%
+用 $[F,AB]=[F,A]B+A[F,B]$ 展开并利用秩的次可加性，得到
+}
+\begin{equation}\label{eq:division-commutator}
+    \rank[F,\rho(g)]\le n^{2}\delta.
+\end{equation}
+\bi{%
+The basis was arbitrary, so \eqref{eq:division-commutator} holds for every diagonalizable $g$.
+It extends to all of $\mathrm{GL}(U)$ by polynomiality of the minors and density of matrices with distinct eigenvalues.
+}{%
+由于基可以任取，\eqref{eq:division-commutator} 对所有可对角化的 $g$ 成立。
+矩阵子式是多项式，而具有互异特征值的矩阵稠密，故此界推广到整个 $\mathrm{GL}(U)$。
+}
+
+\subsection{\bi{Balancing the two copies of the domain}{定义域两个副本的平衡}}
+
+\begin{lemma}\label{lem:division-scalar}
+\bi{%
+Let $X$ be a complex inner product space of dimension $a>0$.
+Let $K$ be a compact group of unitary operators on $X$ and suppose every operator commuting with $K$ is scalar.
+If $F\in\operatorname{End}(X)$ satisfies $\rank[F,g]\le\varepsilon$ for all $g\in K$, then $\rank(F-\lambda I_{X})\le 2\varepsilon$ for some $\lambda\in\CC$.
+}{%
+设 $X$ 是维数为 $a>0$ 的复内积空间。
+设 $K$ 是作用在 $X$ 上的酉算子紧群，且与 $K$ 中所有算子对易的线性算子都是标量算子。
+若 $F\in\operatorname{End}(X)$ 对所有 $g\in K$ 都满足 $\rank[F,g]\le\varepsilon$，则存在 $\lambda\in\CC$ 使得 $\rank(F-\lambda I_{X})\le 2\varepsilon$。
+}
+\end{lemma}
+
+\begin{proof}
+\bi{%
+Write $\mathrm{d}g$ for Haar probability measure on $K$.
+For every $A\in\operatorname{End}(X)$ the average of its conjugates commutes with $K$ and has trace $\tr A$, so
+}{%
+记 $K$ 上的 Haar 概率测度为 $\mathrm{d}g$。
+对任意 $A\in\operatorname{End}(X)$，其共轭平均与 $K$ 对易且迹为 $\tr A$，故
+}
+\begin{equation}\label{eq:division-average}
+    \int_{K}gAg^{*}\,\mathrm{d}g=\frac{\tr A}{a}I_{X}.
+\end{equation}
+\bi{%
+For orthogonal projections $P_{L},P_{M}$ onto subspaces $L,M$ of a common inner product space we have $\tr(P_{L}P_{M})\ge\dim(L\cap M)$.
+Indeed, extend an orthonormal basis of $L\cap M$ to one of $L$.
+The trace equals $\sum_{u}\|P_{M}u\|^{2}$, where $u$ runs through the resulting basis vectors.
+}{%
+设 $P_{L},P_{M}$ 是同一内积空间中到子空间 $L,M$ 的正交投影，则 $\tr(P_{L}P_{M})\ge\dim(L\cap M)$。
+事实上，将 $L\cap M$ 的一组标准正交基扩充为 $L$ 的标准正交基。
+这个迹就是 $\sum_{u}\|P_{M}u\|^{2}$，其中 $u$ 遍历所得基向量。
+}
+
+\bi{%
+We may assume $2\varepsilon<a$, since otherwise any $\lambda$ works.
+Suppose an eigenspace $L=\ker(F-\lambda I_{X})$ has dimension $m\ge a/2$.
+Each $g\in K$ maps $L\cap\ker[F,g]$ injectively into $L\cap gL$.
+The projection inequality and \eqref{eq:division-average} give
+}{%
+可设 $2\varepsilon<a$，否则任意 $\lambda$ 都满足结论。
+先设某个特征空间 $L=\ker(F-\lambda I_{X})$ 的维数 $m\ge a/2$。
+每个 $g\in K$ 都将 $L\cap\ker[F,g]$ 单射到 $L\cap gL$ 中。
+由投影的迹不等式及 \eqref{eq:division-average} 得
+}
+\begin{equation*}
+    m-\varepsilon
+    \le \int_{K}\tr(P_{L}gP_{L}g^{*})\,\mathrm{d}g
+    =\frac{m^{2}}{a}.
+\end{equation*}
+\bi{Thus $\rank(F-\lambda I_{X})=a-m\le a\varepsilon/m\le 2\varepsilon$.}{于是 $\rank(F-\lambda I_{X})=a-m\le a\varepsilon/m\le 2\varepsilon$。}
+
+\bi{%
+Suppose now that every eigenspace has dimension strictly less than $a/2$.
+Identify the graph $G$ of $F$ with a subspace of $X\oplus X=X\otimes\CC^{2}$.
+For every line $\ell\subset\CC^{2}$ we have
+}{%
+现设每个特征空间的维数都严格小于 $a/2$。
+将 $F$ 的图 $G$ 视为 $X\oplus X=X\otimes\CC^{2}$ 的子空间。
+对每条直线 $\ell\subset\CC^{2}$ 都有
+}
+\begin{equation}\label{eq:division-line}
+    \dim\bigl(G\cap(X\otimes\ell)\bigr)<a/2.
+\end{equation}
+\bi{%
+For $\ell=\CC(0,1)$ the intersection is zero, and for $\ell=\CC(1,\lambda)$ the first projection identifies the intersection with $\ker(F-\lambda I_{X})$.
+Since $(gx,gFx)$ belongs to $G$ precisely when $[F,g]x=0$, we also have
+}{%
+当 $\ell=\CC(0,1)$ 时交空间为零，当 $\ell=\CC(1,\lambda)$ 时第一投影将交空间同构地映到 $\ker(F-\lambda I_{X})$ 上。
+又因 $(gx,gFx)$ 属于 $G$ 当且仅当 $[F,g]x=0$，故
+}
+\begin{equation}\label{eq:division-intersection}
+    \dim\bigl(G\cap(g\otimes I_{2})G\bigr)=\dim\ker[F,g]\ge a-\varepsilon.
+\end{equation}
+\bi{%
+This dimension is unchanged when we replace $G$ by $(I_{X}\otimes h)G$ for any invertible $h$, since the two tensor factors act independently.
+}{%
+两个张量因子上的作用对易，故对任意可逆的 $h$，将 $G$ 换成 $(I_{X}\otimes h)G$ 都保持这个交空间的维数。
+}
+
+\bi{%
+Choose $0\ne w\in E^{a}G$ and equip the exterior power with its induced Hermitian norm.
+Consider the function
+}{%
+取 $0\ne w\in E^{a}G$，在外幂上使用诱导的 Hermitian 范数。
+考虑函数
+}
+\begin{equation*}
+    \Phi(h)=\bigl\|E^{a}(I_{X}\otimes h)w\bigr\|,
+    \qquad h\in\mathrm{SL}_{2}(\CC).
+\end{equation*}
+\bi{%
+We claim that $\Phi$ attains a minimum.
+Write a singular value decomposition $h=u\operatorname{diag}(t,t^{-1})v$ with $t\ge 1$ and $u,v$ unitary.
+Decompose the rotated vector orthogonally according to the number $r$ of factors from the first copy,
+}{%
+我们先证明 $\Phi$ 能取到极小值。
+作奇异值分解 $h=u\operatorname{diag}(t,t^{-1})v$，其中 $t\ge 1$，$u,v$ 为酉矩阵。
+按取自第一个副本的因子数 $r$ 将旋转后的向量正交分解为
+}
+\begin{equation*}
+    E^{a}(I_{X}\otimes v)w=\sum_{r=0}^{a}w_{r}(v),
+    \qquad w_{r}(v)\in E^{r}X\otimes E^{a-r}X.
+\end{equation*}
+\bi{%
+Apply \eqref{eq:division-line} to $\ell=v^{-1}\CC(0,1)$.
+The projection of $(I_{X}\otimes v)G$ onto the first copy has kernel of dimension less than $a/2$, hence rank $m>a/2$.
+Choose a basis $(x_{i},y_{i})$ of this subspace whose last $a-m$ vectors span that kernel.
+The only term of the basis wedge with $m$ factors from the first copy is
+}{%
+在 \eqref{eq:division-line} 中取 $\ell=v^{-1}\CC(0,1)$。
+将 $(I_{X}\otimes v)G$ 投影到第一个副本，核的维数小于 $a/2$，故投影的秩 $m>a/2$。
+在这个子空间中取基 $(x_{i},y_{i})$，使最后 $a-m$ 个基向量张成投影的核。
+在基向量的外积中，恰取 $m$ 个第一分量的项只有一项，即
+}
+\begin{equation*}
+    \left(\bigwedge_{i=1}^{m}x_{i}\right)
+    \otimes
+    \left(\bigwedge_{i=m+1}^{a}y_{i}\right)\ne 0.
+\end{equation*}
+\bi{%
+The rotated vector is a nonzero multiple of this basis wedge, so $w_{m}(v)\ne 0$.
+Consequently $\sum_{r>a/2}\|w_{r}(v)\|^{2}$ is continuous and strictly positive on the compact unitary group, with a positive lower bound $\kappa$.
+The left unitary factor preserves the norm, whence
+}{%
+旋转后的向量是这一组基的外积的非零倍数，故 $w_{m}(v)\ne 0$。
+因此 $\sum_{r>a/2}\|w_{r}(v)\|^{2}$ 在紧酉群上连续且处处为正，有一致正下界 $\kappa$。
+左侧酉因子保持范数，从而
+}
+\begin{equation*}
+    \Phi(h)^{2}=\sum_{r=0}^{a} t^{2(2r-a)}\|w_{r}(v)\|^{2}
+    \ge \kappa t^{2}.
+\end{equation*}
+\bi{%
+Thus the sublevel sets of $\Phi$ are closed and bounded in the matrix space, and a minimizer $h_{0}$ exists.
+}{%
+故 $\Phi$ 的次水平集在矩阵空间中闭且有界，极小点 $h_{0}$ 存在。
+}
+
+\bi{%
+Put $G'=(I_{X}\otimes h_{0})G$, let the columns of $Q$ be an orthonormal basis of $G'$, and set $P=QQ^{*}$.
+For any traceless Hermitian $2\times 2$ matrix $H$ the curve $\exp(uH)h_{0}$ lies in $\mathrm{SL}_{2}(\CC)$ for real $u$.
+The squared norm of a wedge is its Gram determinant, so
+}{%
+记 $G'=(I_{X}\otimes h_{0})G$，取矩阵 $Q$ 的列为 $G'$ 的一组标准正交基，令 $P=QQ^{*}$。
+对任意无迹 $2\times 2$ Hermitian 矩阵 $H$ 和实数 $u$，$\exp(uH)h_{0}$ 都位于 $\mathrm{SL}_{2}(\CC)$ 中。
+外积的范数平方等于 Gram 行列式，故
+}
+\begin{equation*}
+    \frac{\Phi(\exp(uH)h_{0})^{2}}{\Phi(h_{0})^{2}}
+    =\det\bigl(Q^{*}(I_{X}\otimes\exp(2uH))Q\bigr).
+\end{equation*}
+\bi{%
+Writing $P=(P_{ij})_{i,j=1}^{2}$ in blocks on $X$, define the partial trace $\tr_{X}P=(\tr P_{ij})_{i,j=1}^{2}$.
+Logarithmic differentiation at $u=0$, where the matrix inside the determinant is the identity, gives
+}{%
+写成分块形式 $P=(P_{ij})_{i,j=1}^{2}$，每个块都作用在 $X$ 上，定义偏迹 $\tr_{X}P=(\tr P_{ij})_{i,j=1}^{2}$。
+在 $u=0$ 处，行列式中的矩阵为单位矩阵，此时取对数导数得到
+}
+\begin{equation*}
+    0=\left.\frac{\mathrm{d}}{\mathrm{d}u}\log\Phi(\exp(uH)h_{0})\right|_{u=0}
+    =\tr\bigl(P(I_{X}\otimes H)\bigr)
+    =\tr\bigl((\tr_{X}P)H\bigr).
+\end{equation*}
+\bi{%
+The Hermitian matrix $\tr_{X}P$ is therefore scalar, and $\tr P=a$ gives $\tr_{X}P=(a/2)I_{2}$.
+Applying \eqref{eq:division-average} to each block gives
+}{%
+因此 Hermitian 矩阵 $\tr_{X}P$ 是标量矩阵，又由 $\tr P=a$ 得 $\tr_{X}P=(a/2)I_{2}$。
+逐块应用 \eqref{eq:division-average} 得
+}
+\begin{equation*}
+    \int_{K}(g\otimes I_{2})P(g^{*}\otimes I_{2})\,\mathrm{d}g
+    =\frac{I_{X}}{a}\otimes\tr_{X}P
+    =\frac{1}{2}I_{X\otimes\CC^{2}}.
+\end{equation*}
+\bi{%
+Using \eqref{eq:division-intersection} for $G'$ and the projection inequality now yields
+}{%
+对 $G'$ 使用 \eqref{eq:division-intersection} 和投影的迹不等式，得到
+}
+\begin{equation*}
+    a-\varepsilon\le
+    \int_{K}\tr\bigl(P(g\otimes I_{2})P(g^{*}\otimes I_{2})\bigr)\,\mathrm{d}g
+    =\frac{a}{2}.
+\end{equation*}
+\bi{This contradicts $2\varepsilon<a$.}{这与 $2\varepsilon<a$ 矛盾。}
+\end{proof}
+
+\bi{%
+Returning to $X=E^{d}U$, give $U$ a Hermitian inner product and take $K$ to be the image of its unitary group under $\rho$.
+In an orthonormal basis, diagonal unitaries act on distinct monomials by distinct characters, so every operator commuting with $K$ is diagonal.
+Permutation matrices act transitively on the monomial lines, forcing all diagonal entries to agree.
+Lemma~\ref{lem:division-scalar} with $\varepsilon=n^{2}\delta$ from \eqref{eq:division-commutator} proves Theorem~\ref{thm:division} for $s=0$.
+}{%
+回到 $X=E^{d}U$，在 $U$ 上取 Hermitian 内积，令 $K$ 为其酉群在 $\rho$ 下的像。
+在标准正交基下，对角酉矩阵在不同单项式上按不同的特征标作用，故与 $K$ 对易的算子必为对角矩阵。
+置换矩阵在单项式张成的直线上传递作用，故对角元全相等。
+由 \eqref{eq:division-commutator} 取 $\varepsilon=n^{2}\delta$ 应用引理~\ref{lem:division-scalar}，即得定理~\ref{thm:division} 的 $s=0$ 情形。
+}
+
+\subsection{\bi{Raising the degree}{升次}}
+
+\bi{%
+Fix the ordered basis again.
+For $B\subseteq\{1,\ldots,n\}$ with $|B|\le s$, let $V_{B}$ be the span of the $e_{i}$ with $i\notin B$.
+For each degree $k$ write
+}{%
+重新固定有序基。
+对 $B\subseteq\{1,\ldots,n\}$ 且 $|B|\le s$，记 $V_{B}$ 为所有 $i\notin B$ 的 $e_{i}$ 张成的空间。
+在每个次数 $k$ 上作分解
+}
+\begin{equation*}
+    E^{k}U=\bigoplus_{J\subseteq B}e_{J}\wedge E^{k-|J|}V_{B}.
+\end{equation*}
+\bi{%
+Let $\tau_{B}$ extract the coefficient of $e_{B}$ in this decomposition, so that $\tau_{B}(e_{B}\wedge y)=y$ for $y\in E^{k-|B|}V_{B}$.
+For any linear map $A\colon E^{d}U\to E^{d+s}U$ define
+}{%
+用 $\tau_{B}$ 提取此分解中 $e_{B}$ 的系数，即对 $y\in E^{k-|B|}V_{B}$ 有 $\tau_{B}(e_{B}\wedge y)=y$。
+对任意线性映射 $A\colon E^{d}U\to E^{d+s}U$ 定义
+}
+\begin{equation*}
+    A_{B}=\tau_{B}\circ A|_{E^{d}V_{B}}\colon
+    E^{d}V_{B}\longrightarrow E^{d+s-|B|}V_{B}.
+\end{equation*}
+
+\begin{lemma}\label{lem:division-raise}
+\bi{Every such $A$ satisfies}{每个这样的 $A$ 都满足}
+\begin{equation*}
+    \rank A\le\sum_{|B|=s}\rank A_{B}.
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+\bi{%
+The case $s=0$ is immediate from $A_{\varnothing}=A$.
+For $s>0$ choose the coordinates of Lemma~\ref{lem:division-graph} with $h=\rank A$.
+Since $da=nb$, the upper bounds on $a_{i}$ give
+}{%
+当 $s=0$ 时，结论直接来自 $A_{\varnothing}=A$。
+当 $s>0$ 时，在引理~\ref{lem:division-graph} 中选取使 $h=\rank A$ 的坐标。
+由 $da=nb$ 和各 $a_{i}$ 的上界得
+}
+\begin{equation*}
+    s\rank A=\sum_{i=1}^{n}(a_{i}-b)
+    \le\sum_{i=1}^{n}\rank\bigl(P_{i}A(I-P_{i})\bigr)
+    =\sum_{i=1}^{n}\rank A_{\{i\}}.
+\end{equation*}
+\bi{%
+The last equality uses the isomorphism $y\mapsto e_{i}\wedge y$ from $E^{d+s-1}V_{\{i\}}$ onto $P_{i}Y$.
+For $i\notin B$, extracting $i$ after $B$ gives $(A_{B})_{\{i\}}=\pm A_{B\cup\{i\}}$, with the sign determined by the order of $e_{B}\wedge e_{i}$.
+Apply the preceding inequality to each $A_{B}$ with $|B|=j<s$ and sum to get
+}{%
+最后一个等号用到同构 $y\mapsto e_{i}\wedge y$，它将 $E^{d+s-1}V_{\{i\}}$ 映到 $P_{i}Y$ 上。
+若 $i\notin B$，则先提取 $B$ 再提取 $i$ 得到 $(A_{B})_{\{i\}}=\pm A_{B\cup\{i\}}$，符号由 $e_{B}\wedge e_{i}$ 的排列次序决定。
+对每个 $|B|=j<s$ 的 $A_{B}$ 应用上一不等式并求和，得到
+}
+\begin{equation*}
+    (s-j)\sum_{|B|=j}\rank A_{B}
+    \le\sum_{|B|=j}\sum_{i\notin B}\rank A_{B\cup\{i\}}
+    =(j+1)\sum_{|C|=j+1}\rank A_{C}.
+\end{equation*}
+\bi{%
+Each $C$ occurs $j+1$ times, once for every choice of its last extracted index.
+Iterating from $j=0$ to $s-1$ gives the assertion because $\prod_{j=0}^{s-1}\frac{j+1}{s-j}=1$.
+}{%
+每个 $C$ 的最后一个提取指标有 $j+1$ 种选法。
+从 $j=0$ 到 $s-1$ 逐次代入，因 $\prod_{j=0}^{s-1}\frac{j+1}{s-j}=1$ 即得结论。
+}
+\end{proof}
+
+\begin{proof}[\bi{Proof of Theorem~\ref{thm:division}}{定理~\ref{thm:division} 的证明}]
+\bi{%
+It remains to treat $d\ge 1$ and $s>0$.
+Fix $B$ of size $s$.
+For $v\in V_{B}$ we have $\tau_{B}(v\wedge z)=(-1)^{s}v\wedge\tau_{B}(z)$.
+Thus $\tau_{B}$ induces a map on quotients by $v$.
+The map in \eqref{eq:division-condition} for $F_{B}$ is obtained by restricting the original source to $v\wedge E^{d-1}V_{B}$ and composing on the target with this induced map.
+The bound holds for every $v\in V_{B}$, so the equal-degree case in dimension $n-s$ gives a scalar $c_{B}$ with
+}{%
+只需处理 $d\ge 1$ 且 $s>0$ 的情形。
+固定大小为 $s$ 的集合 $B$。
+对 $v\in V_{B}$ 有 $\tau_{B}(v\wedge z)=(-1)^{s}v\wedge\tau_{B}(z)$。
+因此 $\tau_{B}$ 在模 $v$ 的商空间上诱导映射。
+将 \eqref{eq:division-condition} 的定义域限制到 $v\wedge E^{d-1}V_{B}$，再在靶空间复合这个诱导映射，就得到 $F_{B}$ 对应的映射。
+秩上界对每个 $v\in V_{B}$ 都成立，故在维数 $n-s$ 上应用同次数情形，得到标量 $c_{B}$ 满足
+}
+\begin{equation*}
+    \rank(F_{B}-c_{B}I)\le 2(n-s)^{2}\delta.
+\end{equation*}
+\bi{%
+Set $c=\sum_{|B|=s}c_{B}e_{B}$ and $A=F-c\wedge -$.
+For $x\in E^{d}V_{B}$ all indices in $B$ occurring in $c\wedge x$ must come from $c$.
+Hence $\tau_{B}(c\wedge x)=c_{B}x$ and $A_{B}=F_{B}-c_{B}I$.
+Lemma~\ref{lem:division-raise} now gives
+}{%
+令 $c=\sum_{|B|=s}c_{B}e_{B}$，$A=F-c\wedge -$。
+当 $x\in E^{d}V_{B}$ 时，$c\wedge x$ 中属于 $B$ 的指标只能来自 $c$。
+故 $\tau_{B}(c\wedge x)=c_{B}x$，从而 $A_{B}=F_{B}-c_{B}I$。
+现在由引理~\ref{lem:division-raise} 得
+}
+\begin{equation*}
+    \rank A\le\sum_{|B|=s}\rank A_{B}
+    \le 2(n-s)^{2}\binom{n}{s}\delta
+    \le 2n^{2}\binom{n}{s}\delta.
+    \qedhere
+\end{equation*}
+\end{proof}

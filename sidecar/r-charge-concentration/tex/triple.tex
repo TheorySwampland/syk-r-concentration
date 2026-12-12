@@ -1,0 +1,560 @@
+\section{\bi{A deformation of three blocks}{三个块的形变}}\label{sec:three}
+
+\begin{lemma}\label{lem:three}
+\bi{For $i=1,2,3$ let $\dim V_{i}=2m_{i}+3$ and suppose that $C_{i}\in E^{5}V_{i}$ has cohomology supported in $[m_{i},m_{i}+3]$.
+Denote its four successive groups by $A_{i},J_{i},K_{i},T_{i}$.
+In each block take quadratics $L_{i},M_{i}$, a cubic $P_{i}$ and linear forms $v_{i},w_{i},x_{i}$.
+Put}
+{对 $i=1,2,3$，设 $\dim V_{i}=2m_{i}+3$，且 $C_{i}\in E^{5}V_{i}$ 的上同调支撑在 $[m_{i},m_{i}+3]$ 中。
+依次记这四次的上同调群为 $A_{i},J_{i},K_{i},T_{i}$。
+在每一块中取二次形式 $L_{i},M_{i}$、三次形式 $P_{i}$ 与一次形式 $v_{i},w_{i},x_{i}$。
+记}
+\[
+    B_{i}=\ker(L_{i}\colon J_{i}\to T_{i}),\qquad
+    W_{i}=\ker(P_{i}\colon A_{i}\to T_{i}).
+\]
+\bi{Assume that in every block the following maps are injective}
+{假设在每一块中下列映射均为单射}
+\begin{equation}\label{eq:three-input}
+\begin{gathered}
+    L_{i}\colon A_{i}\to K_{i},\qquad
+    (L_{i},M_{i})\colon J_{i}\to T_{i}^{\oplus 2},\qquad
+    M_{i}\colon W_{i}\to K_{i}/L_{i}A_{i},\\
+    W_{i}^{\oplus 3}\longrightarrow T_{i},\qquad
+    (\xi_{1},\xi_{2},\xi_{3})\longmapsto L_{i}(v_{i}\xi_{1}+w_{i}\xi_{2}+x_{i}\xi_{3}).
+\end{gathered}
+\end{equation}
+\bi{Assume also that}{并假设}
+\begin{equation}\label{eq:three-size}
+    \max\{\dim B_{i},3\dim W_{i}\}+\dim W_{i}\le\dim A_{i}.
+\end{equation}
+\bi{Set $m=m_{1}+m_{2}+m_{3}$ and $V=V_{1}\oplus V_{2}\oplus V_{3}\oplus\CC z_{0}$.
+Then $N=\dim V=2m+10$, and the cohomology of a general quintic on $V$ is supported in}
+{令 $m=m_{1}+m_{2}+m_{3}$，$V=V_{1}\oplus V_{2}\oplus V_{3}\oplus\CC z_{0}$。
+则 $N=\dim V=2m+10$，且 $V$ 上一般五次形式的上同调支撑在下列区间内}
+\begin{equation*}
+    [m+3,m+7]=[N/2-2,N/2+2].
+\end{equation*}
+\end{lemma}
+
+\bi{We first describe the cohomology on which the perturbation will act.
+For $\Omega=C_{1}+C_{2}+C_{3}$, exterior product in the displayed order induces}
+{先描述扰动所作用的上同调空间。
+令 $\Omega=C_{1}+C_{2}+C_{3}$，按下列次序作外积给出同构}
+\begin{equation*}
+    H_{\Omega}^{\bullet}\simeq
+    H_{C_{1}}^{\bullet}\otimes H_{C_{2}}^{\bullet}\otimes H_{C_{3}}^{\bullet}
+    \otimes E^{\bullet}(\CC z_{0}).
+\end{equation*}
+\bi{Indeed each complex splits into cohomology representatives and two-term complexes with invertible differential.
+A tensor summand containing one such pair contracts by the inverse on that pair with the Koszul sign.
+In relative degree $r$ write $H[r]=H_{\Omega}^{m+r}$, which vanishes outside $0\le r\le 10$.
+By Lemma~\ref{lem:deform} and duality it suffices to find one quintic inducing injections $H[r]\to H[r+5]$ for $r=0,1,2$.}
+{事实上，每个复形都可分解成上同调代表元空间与若干微分可逆的两项复形。
+凡是含有这种两项复形的张量积分量，都可用该因子上的逆映射配以 Koszul 符号作收缩。
+在相对次数 $r$ 上记 $H[r]=H_{\Omega}^{m+r}$，它在 $0\le r\le 10$ 之外消失。
+由引理~\ref{lem:deform} 和对偶性，只须找到同一个五次形式，使其对 $r=0,1,2$ 都诱导单射 $H[r]\to H[r+5]$。}
+
+\bi{We describe the required coordinates in one block, temporarily omitting $i$.
+Duality gives $\dim T=\dim A$ and makes $L\colon J\to T$ surjective.
+Choose decompositions}
+{先说明一块中的坐标选取，暂略下标 $i$。
+由对偶性，$\dim T=\dim A$，且 $L\colon J\to T$ 为满射。
+取分解}
+\[
+    A=A^{+}\oplus W,\qquad
+    T=PA\oplus T^{-},\qquad
+    K=LA\oplus D,\qquad MW\subseteq D.
+\]
+\bi{The last requirement is possible by injectivity into $K/LA$.
+Choose $T^{-}$ so that projection $\pi\colon T\to PA$ along it is injective separately on $MB$ and $L(vW+wW+xW)$.
+Indeed these spaces have dimensions $\dim B$ and $3\dim W$ by \eqref{eq:three-input}.
+By \eqref{eq:three-size}, meeting each space trivially and complementing $PA$ are nonempty open conditions on the Grassmannian of subspaces of $T$ of dimension $\dim W$.
+They hold simultaneously by irreducibility.}
+{由到 $K/LA$ 的单射性，最后一个要求可以实现。
+选取 $T^{-}$ 使沿它的投影 $\pi\colon T\to PA$ 分别在 $MB$ 和 $L(vW+wW+xW)$ 上单射。
+由 \eqref{eq:three-input}，这两个空间的维数分别为 $\dim B$ 和 $3\dim W$。
+由 \eqref{eq:three-size}，与这两个空间各自交零以及与 $PA$ 互补，在 $T$ 的 $\dim W$ 维子空间所成的 Grassmann 簇上分别是非空开条件。
+由不可约性，这些条件可以同时满足。}
+
+\bi{Extend $P|_{A^{+}}$ to an isomorphism $I\colon A\to T$ by mapping $W$ isomorphically onto $T^{-}$.
+Choose $s\colon A\to J$ with $Ls=I$.
+Restoring indices, write the four groups as}
+{将 $W$ 同构地映到 $T^{-}$，把 $P|_{A^{+}}$ 延拓成同构 $I\colon A\to T$。
+取 $s\colon A\to J$ 使 $Ls=I$。
+恢复下标后将四个群写为}
+\begin{equation}\label{eq:three-splitting}
+    A_{i},\qquad e_{i}A_{i}\oplus B_{i},\qquad
+    f_{i}A_{i}\oplus D_{i},\qquad e_{i}f_{i}A_{i}.
+\end{equation}
+\bi{The formal symbols $e_{i},f_{i}$ have relative degrees one and two, both square to zero, and mean}
+{形式符号 $e_{i},f_{i}$ 的相对次数分别为一和二，平方均为零，约定}
+\[
+    e_{i}u=s_{i}u,\qquad f_{i}u=L_{i}u,\qquad e_{i}f_{i}u=I_{i}u.
+\]
+\bi{Call the four copies of $A_{i}^{+}$ the positive part and the four copies of $W_{i}$ the negative part.
+On both parts $L_{i}$ acts by $f_{i}$.
+The action of $P_{i}$ is $e_{i}f_{i}$ on the positive part and zero on the negative part.
+Both forms kill $B_{i}$ and $D_{i}$.
+The coefficient maps}
+{称 $A_{i}^{+}$ 的四个副本为正部，$W_{i}$ 的四个副本为负部。
+在正负两部上 $L_{i}$ 都按乘以 $f_{i}$ 作用。
+$P_{i}$ 在正部按乘以 $e_{i}f_{i}$ 作用，在负部为零。
+两个形式都消去 $B_{i}$ 和 $D_{i}$。
+下列系数映射}
+\[
+    \mu_{i}=I_{i}^{-1}\pi_{i}M_{i}|_{B_{i}},\qquad
+    \nu_{i}(y)=I_{i}^{-1}\pi_{i}L_{i}y|_{W_{i}}
+       \quad(y=v_{i},w_{i},x_{i})
+\]
+\bi{are injective into $A_{i}^{+}$, and the three images of $\nu_{i}(y)$ form a direct sum.
+They give the positive coordinates of $M_{i}B_{i}$ in $T_{i}$ and $yW_{i}$ in $J_{i}$, respectively, since $L_{i}s_{i}=I_{i}$ and $L_{i}B_{i}=0$.}
+{均单射到 $A_{i}^{+}$ 中，且三个 $\nu_{i}(y)$ 的像成直和。
+由于 $L_{i}s_{i}=I_{i}$ 且 $L_{i}B_{i}=0$，这些映射分别给出 $M_{i}B_{i}$ 在 $T_{i}$ 中和 $yW_{i}$ 在 $J_{i}$ 中的正部坐标。}
+
+\bi{For every odd form $Y_{i}$ on block $i$ use the representatives}
+{对第 $i$ 块中的每个奇次形式 $Y_{i}$，采用下列代表元}
+\begin{equation}\label{eq:three-sign}
+    \widehat{Y}_{i}=(-1)^{\sum_{h<i}m_{h}}Y_{i},
+    \qquad \widehat{z}=(-1)^{m}z_{0}.
+\end{equation}
+\bi{Moving $Y_{i}$ past factors of degrees $m_{h}+r_{h}$ contributes $(-1)^{\sum_{h<i}(m_{h}+r_{h})}$.
+The correction leaves $(-1)^{\sum_{h<i}r_{h}}$, and the same rule applies to the last factor, denoted by $z$ in relative coordinates.
+Thus all Koszul signs use relative degrees, with $B_{i}$ odd and $D_{i}$ even.
+Even forms require no correction.}
+{将 $Y_{i}$ 移过次数为 $m_{h}+r_{h}$ 的因子时产生符号 $(-1)^{\sum_{h<i}(m_{h}+r_{h})}$。
+修正后只剩 $(-1)^{\sum_{h<i}r_{h}}$，最后一个因子也遵循此规则，在相对坐标中记为 $z$。
+因此所有 Koszul 符号均按相对次数计算，$B_{i}$ 为奇，$D_{i}$ 为偶。
+偶次形式无需修正。}
+
+\subsection{\bi{The kernel in the three lowest degrees}{最低三次中的核}}
+
+\bi{Use distinct block indices $i,j,k$ throughout.
+Take $d_{12}=3$, $d_{13}=6$, $d_{23}=1$, with $d_{ji}=d_{ij}$, and put}
+{以下块指标 $i,j,k$ 互异。
+取 $d_{12}=3$、$d_{13}=6$、$d_{23}=1$，约定 $d_{ji}=d_{ij}$，令}
+\begin{equation}\label{eq:three-primary}
+    F_{0}=\sum_{i<j}\bigl(\widehat{P}_{i}L_{j}
+         +L_{i}\widehat{P}_{j}+d_{ij}\widehat{z}L_{i}L_{j}\bigr).
+\end{equation}
+\bi{Fix in each block its positive part, negative part, $B_{i}$ or $D_{i}$.
+The map $\bar{F}_{0}$ preserves these choices.
+Set $\sigma_{i}=1$ on the positive part and $\sigma_{i}=0$ on the negative part.
+Suppressing coefficient spaces, $\bar{F}_{0}$ acts by}
+{在每块中固定选取正部、负部、$B_{i}$ 或 $D_{i}$。
+映射 $\bar{F}_{0}$ 保持这些选择。
+在正部令 $\sigma_{i}=1$，在负部令 $\sigma_{i}=0$。
+略去系数空间后，$\bar{F}_{0}$ 的作用是乘以}
+\[
+    \sum_{i<j} f_{i}f_{j}\ell_{ij},\qquad
+    \ell_{ij}=\sigma_{i}e_{i}+\sigma_{j}e_{j}+d_{ij}z,
+\]
+\bi{omitting pairs that meet a block in $B_{i}$ or $D_{i}$.
+We compute the kernels on $H[r]$ for $0\le r\le 2$.}
+{其中略去涉及 $B_{i}$ 或 $D_{i}$ 所在块的项。
+下面计算 $0\le r\le 2$ 时它在 $H[r]$ 上的核。}
+
+\bi{First take only positive or negative parts and set $U=\langle e_{1},e_{2},e_{3},z\rangle$.
+An input in $E^{r}U$ lies in the kernel precisely when it is killed by all three $\ell_{ij}$.
+If these span a space of dimension $h$, extend a basis of that space to one of $U$.
+Each monomial of a kernel vector must contain all $h$ initial basis vectors.
+The only other inputs, the $f_{i}$ in degree two, map to $f_{1}f_{2}f_{3}\ell_{jk}$.
+These images have one more even factor and their relations are precisely those among the $\ell_{jk}$.}
+{先只取正部或负部，令 $U=\langle e_{1},e_{2},e_{3},z\rangle$。
+$E^{r}U$ 中的输入在核内当且仅当三个 $\ell_{ij}$ 都将它消去。
+若它们张成的空间维数为 $h$，将该空间的一组基扩充成 $U$ 的基。
+核向量的每个单项式都须包含最前面的 $h$ 个基向量。
+其余输入只有二次的 $f_{i}$，它们映到 $f_{1}f_{2}f_{3}\ell_{jk}$。
+这些像多含一个偶次因子，且它们的关系恰为各 $\ell_{jk}$ 之间的关系。}
+
+\bi{With all three blocks positive the forms are independent modulo $z$.
+If only block $k$ is negative, the forms are independent in $U$ since $\ell_{ij}-\ell_{ik}-\ell_{jk}=(d_{ij}-d_{ik}-d_{jk})z\ne 0$ and $\ell_{ik},\ell_{jk}$ are independent modulo $z$.
+With just block $i$ positive their span is $\langle e_{i},z\rangle$.
+This gives $e_{i}z$ in the kernel and one relation among the images of the $f_{h}$.
+Its $f_{i}$ coefficient is nonzero since $\ell_{ij},\ell_{ik}$ are independent.
+With all three blocks negative the span is $\CC z$, giving $z$ in degree one, the three $e_{i}z$ in degree two and two relations among the images of the $f_{h}$.
+Denote the direct sum of all these relation spaces, with their coefficient factors, by $\mathcal{G}$.}
+{三块全正时，三个一次形式模 $z$ 后仍线性无关。
+仅第 $k$ 块为负时，三者在 $U$ 中线性无关，因为 $\ell_{ij}-\ell_{ik}-\ell_{jk}=(d_{ij}-d_{ik}-d_{jk})z\ne 0$ 且 $\ell_{ik},\ell_{jk}$ 模 $z$ 后仍线性无关。
+仅第 $i$ 块为正时，它们张成 $\langle e_{i},z\rangle$。
+此时核中有 $e_{i}z$，各 $f_{h}$ 的像之间还有一条独立关系。
+由于 $\ell_{ij},\ell_{ik}$ 线性无关，关系中 $f_{i}$ 的系数非零。
+三块全负时，所张成的空间为 $\CC z$，得到一次核中的 $z$、二次核中的三个 $e_{i}z$，以及各 $f_{h}$ 的像之间的两条独立关系。
+将上述所有关系空间连同各自的系数因子取直和，记为 $\mathcal{G}$。}
+
+\bi{With a single $B_{i}$ the remaining variables are $e_{j},e_{k},z$ and the action reduces to multiplication by $\ell_{jk}$ up to a sign and the factor $f_{j}f_{k}$.
+Its kernel on scalars is zero and on linear forms is $\CC\ell_{jk}$.
+A single $D_{i}$ leaves only scalars and gives no kernel.
+Two complementary factors must both have degree one, and every term kills their product.}
+{仅有一个 $B_{i}$ 时，剩余变量为 $e_{j},e_{k},z$，略去符号与因子 $f_{j}f_{k}$ 后，作用化为乘以 $\ell_{jk}$。
+它在标量上的核为零，在一次形式上的核为 $\CC\ell_{jk}$。
+单个 $D_{i}$ 只留下标量，不产生核。
+若有两个补空间因子，则两者都只能为一次，且每项都将其乘积映为零。}
+
+\bi{We henceforth write products of spaces for their tensor summands.
+The kernel on $H[0]$ is zero and on $H[1]$ it is $zW_{1}W_{2}W_{3}$.
+In degree two combine the $e_{i}z$ terms with $B_{i}\ell_{jk}$ when $j,k$ are both negative.
+Since then $\ell_{jk}=d_{jk}z$, these give $\mathcal{Z}_{i}=zJ_{i}W_{j}W_{k}$.
+The kernel on $H[2]$ is the direct sum of $\mathcal{G}$ and the spaces}
+{以下用空间的乘积表示相应的张量积直和项。
+在 $H[0]$ 上核为零，在 $H[1]$ 上核为 $zW_{1}W_{2}W_{3}$。
+在二次中，将各 $e_{i}z$ 项与 $j,k$ 均负时的 $B_{i}\ell_{jk}$ 合并。
+此时 $\ell_{jk}=d_{jk}z$，故合并后得到 $\mathcal{Z}_{i}=zJ_{i}W_{j}W_{k}$。
+在 $H[2]$ 上，核为 $\mathcal{G}$ 与下列空间的直和}
+\begin{equation}\label{eq:three-kernel}
+    \mathcal{Z}_{i},\qquad
+    R_{i}=B_{i}\ell_{jk},\qquad T'_{ij}=B_{i}B_{j}A_{k}\quad(i<j).
+\end{equation}
+\bi{In $R_{i}$ the suppressed factors are chosen from $A_{j}^{+},W_{j}$ and $A_{k}^{+},W_{k}$ with at least one positive choice.
+We write the $B_{i}$ factor first in $R_{i}$ and order the two $B$ factors in $T'_{ij}$ by increasing index.}
+{在 $R_{i}$ 中，略去的两个因子分别从 $A_{j}^{+},W_{j}$ 和 $A_{k}^{+},W_{k}$ 中选取，且至少一块为正。
+在 $R_{i}$ 中将 $B_{i}$ 因子写在最左边，在 $T'_{ij}$ 中将两个 $B$ 因子按指标递增排列。}
+
+\subsection{\bi{Four projections on the cokernel}{余核上的四类投影}}
+
+\bi{For scalars $c,\eta$, use the quintic}
+{对标量 $c,\eta$，取五次形式}
+\begin{equation}\label{eq:three-repair}
+\begin{aligned}
+    F_{1}={}&\widehat{z}\sum_{\mathrm{cyc}} M_{i}L_{j}
+           +c\,\widehat{z}\sum_{i<j}M_{i}M_{j}\\
+        &+\eta\sum_{i<j}\bigl(M_{i}L_{j}\widehat{v}_{k}
+            +L_{i}M_{j}\widehat{w}_{k}+cM_{i}M_{j}\widehat{x}_{k}\bigr).
+\end{aligned}
+\end{equation}
+\bi{Here the cyclic pairs are $12,23,31$, and in the last sum $k$ is the remaining index.
+On the kernel in $H[1]$ project the output in $H[6]$ onto}
+{这里的循环指标对为 $12,23,31$，最后一项求和中的 $k$ 是余下的指标。
+对 $H[1]$ 中的核，将 $H[6]$ 中的输出投影到}
+\[
+    zf_{1}W_{1}D_{2}e_{3}A_{3}^{+}.
+\]
+\bi{The image of $\bar{F}_{0}$ has no $D_{2}$ here, since $H[1]$ has no such factor.
+Only $\eta L_{1}M_{2}\widehat{w}_{3}$ contributes, giving an injection for $\eta\ne 0$ by the three injections on $W_{1},W_{2},W_{3}$.}
+{由于 $H[1]$ 中没有 $D_{2}$ 因子，$\bar{F}_{0}$ 的像在此投影下为零。
+只有 $\eta L_{1}M_{2}\widehat{w}_{3}$ 有贡献，由 $W_{1},W_{2},W_{3}$ 上的三个单射可知，$\eta\ne 0$ 时所得映射单射。}
+
+\bi{For the kernel in $H[2]$ use the following projections of $H[7]$.
+Write $\ell^{+}_{ij}=e_{i}+e_{j}+d_{ij}z$ and $U_{ij}=\langle e_{i},e_{j},z\rangle$.}
+{对 $H[2]$ 中的核，使用 $H[7]$ 上的下列投影。
+记 $\ell^{+}_{ij}=e_{i}+e_{j}+d_{ij}z$，$U_{ij}=\langle e_{i},e_{j},z\rangle$。}
+
+\bi{\textbf{I.} Keep the three positive blocks with exactly two even symbols.
+Suppressing $\mathcal{A}^{+}=A_{1}^{+}A_{2}^{+}A_{3}^{+}$, take the quotient by the image of}
+{\textbf{I.} 保留三块全正且恰含两个偶次符号的部分。
+略去 $\mathcal{A}^{+}=A_{1}^{+}A_{2}^{+}A_{3}^{+}$，模去下列映射的像}
+\begin{equation}\label{eq:three-quotient}
+    \Psi\colon E^{2}U\longrightarrow\bigoplus_{i<j} f_{i}f_{j}E^{3}U,
+    \qquad u\longmapsto\sum_{i<j}f_{i}f_{j}\ell^{+}_{ij}u.
+\end{equation}
+
+\bi{\textbf{II}$_{k}$. Keep $B_{k}$ and the two positive parts with $f_{i}f_{j}$.
+On the remaining $E^{2}U_{ij}$ take the quotient by $\ell^{+}_{ij}U_{ij}$, equivalently multiply by $\ell^{+}_{ij}$.}
+{\textbf{II}$_{k}$。保留 $B_{k}$ 及含 $f_{i}f_{j}$ 的另外两块正部。
+在余下的 $E^{2}U_{ij}$ 上模去 $\ell^{+}_{ij}U_{ij}$，等价于再乘以 $\ell^{+}_{ij}$。}
+
+\bi{\textbf{III}$_{i}$. Keep $zf_{i}A_{i}D_{j}D_{k}$, with both signs of $A_{i}$.}
+{\textbf{III}$_{i}$。保留 $zf_{i}A_{i}D_{j}D_{k}$，其中 $A_{i}$ 含正负两部。}
+
+\bi{\textbf{IV}$_{ij}$. For each ordered pair keep $zT_{i}D_{j}e_{k}A_{k}^{+}$, with both signs of $T_{i}$.}
+{\textbf{IV}$_{ij}$。对每个有序指标对保留 $zT_{i}D_{j}e_{k}A_{k}^{+}$，其中 $T_{i}$ 含正负两部。}
+
+\bi{All four projections kill $\bar{F}_{0}H[2]$.
+For I and II this follows from the quotients, and III requires two $D$ factors.
+For IV a term preserving $D_{j}$ must contain $f_{i}f_{k}$ and hence misses $e_{k}A_{k}^{+}$.}
+{四类投影均消去 $\bar{F}_{0}H[2]$。
+对 I 与 II，这是取商的结果，而 III 要求两个 $D$ 因子。
+对 IV，保持 $D_{j}$ 的项必含 $f_{i}f_{k}$，故其在 $e_{k}A_{k}^{+}$ 上的分量为零。}
+
+\subsection{\bi{Separation and scaling}{分离与缩放}}
+
+\bi{On $\mathcal{G}$ the output of $\bar{F}_{1}$ is zero in I, II and IV.
+Indeed a surviving term containing $z$ lands in three $K$ factors.
+For a term without $z$ the linear form must act on the existing $K$ factor, giving one $T$ and two $K$ factors.
+Such a term has three even symbols whenever all parts are positive, and has neither a $B$ factor nor $z$.}
+{在 $\mathcal{G}$ 上，$\bar{F}_{1}$ 在 I、II 和 IV 中的输出均为零。
+事实上，含 $z$ 的非零项落入三个 $K$ 因子中。
+不含 $z$ 的项必须将一次形式作用到已有的 $K$ 因子上，因而给出一个 $T$ 和两个 $K$ 因子。
+这样的项若三块全正就带有三个偶次符号，且没有 $B$ 因子也不含 $z$。}
+
+\bi{For $c\ne 0$ projection III is injective on $\mathcal{G}$.
+Only $c\,\widehat{z}M_{j}M_{k}$ acting on an input with $f_{i}$ can reach III$_{i}$, since both $D_{j},D_{k}$ must be produced.
+Its positive $f_{i}A_{i}^{+}$ component detects the relation with only block $i$ positive.
+The $f_{i}$ coefficient of that relation is nonzero, and $M_{j},M_{k}$ are injective on $W_{j},W_{k}$ with images in $D_{j},D_{k}$.
+Once these three relations have been separated, the negative components of III$_{i}$ detect each $f_{i}$ coefficient in the all-negative case.}
+{当 $c\ne 0$ 时，投影 III 在 $\mathcal{G}$ 上给出单射。
+由于必须同时产生 $D_{j},D_{k}$，只有 $c\,\widehat{z}M_{j}M_{k}$ 作用在带 $f_{i}$ 的输入上才能进入 III$_{i}$。
+其中 $f_{i}A_{i}^{+}$ 的正部分量检测仅第 $i$ 块为正的关系。
+该关系的 $f_{i}$ 系数非零，且 $M_{j},M_{k}$ 在 $W_{j},W_{k}$ 上单射，像分别包含于 $D_{j},D_{k}$。
+分离出这三条关系后，各 III$_{i}$ 的负部分量再分别检测三块全负时的每个 $f_{i}$ 系数。}
+
+\bi{It therefore suffices to prove injectivity from \eqref{eq:three-kernel} into I, II and IV.
+We set aside both $\mathcal{G}$ and the entire output III before scaling.
+Other inputs may reach III through a linear form taking $B_{i}$ into $K_{i}$ with a $D_{i}$ component.}
+{因此只须证明从 \eqref{eq:three-kernel} 到 I、II 和 IV 的单射性。
+缩放之前先将 $\mathcal{G}$ 和整个输出 III 一同移出。
+其他输入中，一次形式可以将 $B_{i}$ 送入 $K_{i}$ 并产生 $D_{i}$ 分量，因而也可能进入 III。}
+
+\bi{Split $\mathcal{Z}_{i}=\mathcal{Z}_{i}^{A}\oplus\mathcal{Z}_{i}^{B}$ according to $J_{i}=e_{i}A_{i}\oplus B_{i}$.
+For $c\ne 0$ divide the columns of every $T'_{ij}$ and every $\mathcal{Z}_{i}^{B}$ by $c$, and multiply every output II$_{k}$ by $c$.
+All other columns and outputs stay unchanged.
+These operations preserve injectivity.
+On the retained outputs the scaled matrix has the form}
+{按照 $J_{i}=e_{i}A_{i}\oplus B_{i}$，分解 $\mathcal{Z}_{i}=\mathcal{Z}_{i}^{A}\oplus\mathcal{Z}_{i}^{B}$。
+当 $c\ne 0$ 时，将所有 $T'_{ij}$ 与 $\mathcal{Z}_{i}^{B}$ 的列除以 $c$，并将所有输出 II$_{k}$ 乘以 $c$。
+其余列和输出保持不变。
+这些操作保持单射性。
+在保留的输出上，缩放后的矩阵具有如下形式}
+\begin{equation}\label{eq:three-scaled}
+    D'_{0}+\eta D'_{1}+cH(c,\eta),
+    \qquad H_{ab}(c,\eta)\in\CC[c,\eta].
+\end{equation}
+
+\bi{To see that the entries are polynomial, examine the terms independent of $c$ on each column divided by $c$.
+For $T'_{ij}$ a term $\widehat{z}M_{h}L_{\ell}$ can remove only one $B$ factor and thus contributes at most to II, whose output scaling cancels the division.
+In a surviving term proportional to $\eta$ the two $B$ factors must receive $M$ and a linear form, leaving $L$ for the bottom factor.
+This gives one $T$ and two $K$ factors without $z$, outside the retained projections.}
+{为验证多项式性，对每组被除以 $c$ 的列考察其中与 $c$ 无关的项。
+对 $T'_{ij}$，形如 $\widehat{z}M_{h}L_{\ell}$ 的项至多消去一个 $B$ 因子，故只可能进入 II，而输出的缩放恰好抵消除法。
+含 $\eta$ 的非零项必须将 $M$ 和一次形式分别作用于两个 $B$ 因子，余下的 $L$ 作用于底层因子。
+所得为不含 $z$ 的一个 $T$ 和两个 $K$ 因子，在保留的投影下均为零。}
+
+\bi{For $\mathcal{Z}_{i}^{B}=zB_{i}W_{j}W_{k}$ a second $z$ gives zero.
+If the linear form acts on $B_{i}$, the output has three $K$ factors and $z$.
+If $M_{i}$ acts on $B_{i}$, one remaining factor is $L_{j}W_{j}=f_{j}W_{j}$ or its analogue in block $k$.
+This negative factor lies outside $D_{j}$ or $D_{k}$, respectively.
+Neither case contributes to I, II or IV, and $L_{i}B_{i}=0$.
+This proves \eqref{eq:three-scaled}.
+On undivided columns the output factor $c$ removes II at the limit, so $D'_{1}$ has zero II component on the entire source.}
+{对 $\mathcal{Z}_{i}^{B}=zB_{i}W_{j}W_{k}$，再乘一个 $z$ 得零。
+若一次形式作用于 $B_{i}$，输出含有三个 $K$ 因子及 $z$。
+若 $M_{i}$ 作用于 $B_{i}$，则余下的一个因子为 $L_{j}W_{j}=f_{j}W_{j}$ 或第 $k$ 块的相应因子。
+这个负部因子分别与 $D_{j}$ 或 $D_{k}$ 交零。
+这两种情形都不进入 I、II 或 IV，且 $L_{i}B_{i}=0$。
+这就证明了 \eqref{eq:three-scaled}。
+在未作除法的列上，输出因子 $c$ 使 II 在极限中消失，故 $D'_{1}$ 在整个定义域上的 II 分量都为零。}
+
+\bi{We next determine the kernel of $D'_{0}$.
+Abbreviate the odd symbols $e_{1},e_{2},e_{3}$ to $e,f,g$, keeping subscripts on all even symbols $f_{i}$.
+The following table gives the contributions to I with positive bottom factors.
+Each entry suppresses $f_{i}f_{j}$ in the indicated row, applies $\mu_{h}$ to every $B_{h}$ and keeps the remaining coefficients unchanged.}
+{下面确定 $D'_{0}$ 的核。
+将奇次符号 $e_{1},e_{2},e_{3}$ 简记为 $e,f,g$，所有偶次符号 $f_{i}$ 保留下标。
+下表给出底层因子都为正时对 I 的贡献。
+每项都略去所在行的 $f_{i}f_{j}$，在各 $B_{h}$ 上使用 $\mu_{h}$，其余系数保持不变。}
+\begin{equation}\label{eq:three-leading}
+    \begin{array}{c|cc|cc}
+        \bi{\text{Row}}{\text{行}} &
+        \bi{\text{Source}}{\text{来源}} & \bi{\text{Factor}}{\text{因子}} &
+        \bi{\text{Source}}{\text{来源}} & \bi{\text{Factor}}{\text{因子}}\\ \hline
+        12 & T'_{12} & zef & R_{1} & ze(f+g)\\
+        13 & T'_{13} & zeg & R_{3} & zg(e+f)\\
+        23 & T'_{23} & zfg & R_{2} & zf(e+g)
+    \end{array}
+\end{equation}
+\bi{Indeed a $T'_{ij}$ column must use both $M_{i},M_{j}$ and an $R_{i}$ column must use $M_{i}$ and the next $L$ in cyclic order.
+Thus any negative bottom factor remains negative and cannot contribute to I.
+The $\mathcal{Z}_{i}$ columns already contain $z$.}
+{事实上，$T'_{ij}$ 的列必须同时使用 $M_{i},M_{j}$，而 $R_{i}$ 的列必须使用 $M_{i}$ 和循环次序中的下一个 $L$。
+因此负底层因子仍留在负部，无法进入 I。
+各 $\mathcal{Z}_{i}$ 的列本身已含 $z$。}
+
+\bi{The six positions in \eqref{eq:three-leading} are independent modulo $\operatorname{im}\Psi$.
+If every row of $\Psi(u)$ contains $z$, reducing modulo $z$ gives $u\in zU$ because the three pairwise sums of $e,f,g$ are independent.
+In the nine-dimensional space of rows divisible by $z$, first factor out the three $T'$ positions.
+For each pair $ij$ the relation $\Psi(ze_{k})$ now has only row $ij$ left, with factor $-z(e_{i}+e_{j})e_{k}$.
+The $R$ entry in that row retains just one of the two monomials, up to sign.
+These three independent relations therefore leave all three $R$ classes independent and have no combination supported only on the $T'$ positions.}
+{表 \eqref{eq:three-leading} 的六个位置模 $\operatorname{im}\Psi$ 后线性无关。
+若 $\Psi(u)$ 的每行都含 $z$，则因 $e,f,g$ 的三种两两之和线性无关，模去 $z$ 即得 $u\in zU$。
+在各行都能被 $z$ 整除的九维空间中，先模去三个 $T'$ 位置。
+对每一对 $ij$，关系 $\Psi(ze_{k})$ 此时只剩第 $ij$ 行，因子为 $-z(e_{i}+e_{j})e_{k}$。
+该行的 $R$ 项略去符号后恰好只剩其中一个单项式。
+故这三条独立关系仍使三个 $R$ 类线性无关，且它们没有仅支撑在三个 $T'$ 位置上的非零线性组合。}
+
+\bi{In II only the $T'$ columns divided by $c$ survive in $D'_{0}$.
+For cyclic $(i,j,k)$, the term $\widehat{z}M_{i}L_{j}$ on $T'_{ik}$ leaves $B_{k}$ and gives $ze_{i}$ up to sign when the $j$ factor is positive.
+Multiplication by $\ell^{+}_{ij}$ gives $e_{i}e_{j}z$ up to sign.
+The three choices land in distinct II$_{k}$, detecting separately the three $T'$ summands whose bottom factor is positive.
+Here and below the indices of $T'$ can be written in either order.}
+{在 II 中，$D'_{0}$ 只保留被除以 $c$ 的 $T'$ 各列。
+对循环次序的 $(i,j,k)$，在 $T'_{ik}$ 上作用 $\widehat{z}M_{i}L_{j}$ 保留 $B_{k}$，当第 $j$ 个因子为正时，略去符号得到 $ze_{i}$。
+再乘 $\ell^{+}_{ij}$ 得到 $e_{i}e_{j}z$，至多差一个符号。
+三种选择落入不同的 II$_{k}$，分别检测底层为正的三个 $T'$ 分量。
+这里及下文允许以任一次序书写 $T'$ 的两个下标。}
+
+\bi{The IV component of $D'_{0}$ is zero.
+On $R_{h}$ a term either leaves $B_{h}$ or uses $M_{h}$ to remove it, leaving no way to produce a $D$ factor.
+On $T'$ a surviving double $M$ term either produces two $T$ factors or leaves a $B$ factor.
+All $\mathcal{Z}_{i}$ terms vanish under multiplication by $z$.}
+{在 IV 中，$D'_{0}$ 的分量为零。
+在 $R_{h}$ 上，一项或是留下 $B_{h}$，或是用 $M_{h}$ 消去它，此后无法产生 $D$ 因子。
+在 $T'$ 上，保留的双 $M$ 项或是产生两个 $T$ 因子，或是留下一个 $B$ 因子。
+所有 $\mathcal{Z}_{i}$ 项乘以 $z$ 后均为零。}
+
+\bi{Write $(W_{k})$ after a space to specify that block $k$ is negative and every other bottom factor is positive.
+The kernel of $D'_{0}$ is exactly the sum of the three $\mathcal{Z}_{i}$ and the nine direct summands}
+{在空间后加 $(W_{k})$ 表示第 $k$ 块为负，其余底层因子均为正。
+$D'_{0}$ 的核恰为三个 $\mathcal{Z}_{i}$ 与下列九个分量的直和}
+\begin{equation}\label{eq:three-nine}
+    T'_{ij}(W_{k}),\qquad R_{i}(W_{k}),\qquad R_{j}(W_{k})
+    \qquad (i<j,\ \{i,j,k\}=\{1,2,3\}).
+\end{equation}
+
+\subsection{\bi{Independence in the quotient}{商空间中的线性无关性}}
+
+\begin{proof}[\bi{Proof of Lemma~\ref{lem:three}}{引理~\ref{lem:three} 的证明}]
+\bi{Let $\xi\in\ker D'_{0}$ and suppose $D'_{1}\xi=D'_{0}\zeta$.
+We show $\xi=0$.
+The II component of $D'_{1}$ is zero, so every $T'$ component of $\zeta$ with a positive bottom factor vanishes.
+In I it suffices to annihilate the three $R$ entries in \eqref{eq:three-leading} together with $\operatorname{im}\Psi$.}
+{取 $\xi\in\ker D'_{0}$ 并设 $D'_{1}\xi=D'_{0}\zeta$。
+下面证明 $\xi=0$。
+因 $D'_{1}$ 的 II 分量为零，$\zeta$ 没有底层为正的 $T'$ 分量。
+在 I 中，除了 $\operatorname{im}\Psi$，只须再消去表 \eqref{eq:three-leading} 中的三个 $R$ 项。}
+
+\bi{For each row use the ordered basis $efg,zef,zeg,zfg$ with indices $0,1,2,3$.
+For arbitrary scalars $X,Y,Z$ define a functional $\lambda$ by the following coefficients of $2\lambda$ on rows $12,13,23$, denoted by $\alpha,\beta,\gamma$ respectively.
+Both tables below use this same factor of two.}
+{在每行采用有序基 $efg,zef,zeg,zfg$，依次编号为 $0,1,2,3$。
+对任意标量 $X,Y,Z$，由下表定义泛函 $\lambda$，其中 $2\lambda$ 在 $12,13,23$ 行的系数依次记为 $\alpha,\beta,\gamma$。
+下列两表都采用这一倍数。}
+\begin{equation}\label{eq:three-functional}
+    \begin{array}{c|rrrr}
+        2\lambda & efg & zef & zeg & zfg\\ \hline
+        \alpha & 9X-Z & Z-X & X-Z & -2X\\
+        \beta  & 3X+7Y & -2Y & X+Y & -X-Y\\
+        \gamma & 6Y-4Z & Z-Y & -2Z & Z-Y
+    \end{array}
+\end{equation}
+\bi{For completeness the values of $2\lambda\Psi$ on $ze,zf,zg$ are}
+{具体而言，$2\lambda\Psi$ 在 $ze,zf,zg$ 上的值依次为}
+\[
+    \alpha_{1}+\beta_{2}+\gamma_{1}+\gamma_{2},\quad
+    -\alpha_{1}-\beta_{1}+\beta_{3}+\gamma_{3},\quad
+    -\alpha_{2}-\alpha_{3}-\beta_{2}-\gamma_{3}.
+\]
+\bi{On $ef,eg,fg$ the values are}
+{在 $ef,eg,fg$ 上的值依次为}
+\[
+\begin{aligned}
+      &\beta_{0}+\gamma_{0}+3\alpha_{1}+6\beta_{1}+\gamma_{1},\\
+      &-\alpha_{0}-\gamma_{0}+3\alpha_{2}+6\beta_{2}+\gamma_{2},\\
+      &\alpha_{0}+\beta_{0}+3\alpha_{3}+6\beta_{3}+\gamma_{3}.
+\end{aligned}
+\]
+\bi{Substitution gives zero in all six cases and also gives $\alpha_{1}+\alpha_{2}=-\gamma_{1}+\gamma_{3}=-\beta_{2}-\beta_{3}=0$ for $R_{1},R_{2},R_{3}$.
+Thus $2\lambda$ applied to I kills $D'_{0}\zeta$.}
+{代入表中系数可知这六个值均为零，对 $R_{1},R_{2},R_{3}$ 还有 $\alpha_{1}+\alpha_{2}=-\gamma_{1}+\gamma_{3}=-\beta_{2}-\beta_{3}=0$。
+故在 I 上应用 $2\lambda$ 即可消去 $D'_{0}\zeta$。}
+
+\bi{In \eqref{eq:three-nine} only a linear form acting on $W_{k}$ can give a positive output there, since $L_{k}W_{k}=f_{k}W_{k}$ and $M_{k}W_{k}\subseteq D_{k}$.
+For the three summands in the indicated order, $D'_{1}$ therefore contributes only to row $ij$ of I, with maps $\nu_{k}(x_{k}),\nu_{k}(v_{k}),\nu_{k}(w_{k})$ on block $k$.
+The maps in blocks $i,j$ are respectively $\mu_{i}\otimes\mu_{j}$, $\mu_{i}\otimes 1$ and $1\otimes\mu_{j}$.
+The leftmost odd multiplier $e_{k}$ crosses two odd factors with positive sign, giving}
+{对 \eqref{eq:three-nine}，由于 $L_{k}W_{k}=f_{k}W_{k}$ 且 $M_{k}W_{k}\subseteq D_{k}$，只有一次形式作用于 $W_{k}$ 才能在该块得到正部输出。
+因此按所列三项的次序，$D'_{1}$ 在 I 中只对第 $ij$ 行有贡献，第 $k$ 块的映射依次为 $\nu_{k}(x_{k}),\nu_{k}(v_{k}),\nu_{k}(w_{k})$。
+第 $i,j$ 块上的映射依次为 $\mu_{i}\otimes\mu_{j}$、$\mu_{i}\otimes 1$ 和 $1\otimes\mu_{j}$。
+最左边的奇次乘子 $e_{k}$ 移过两个奇次因子时符号为正，得到}
+\[
+    e_{i}e_{j}e_{k},\qquad
+    e_{i}(e_{j}+d_{jk}z)e_{k},\qquad
+    e_{j}(e_{i}+d_{ik}z)e_{k}.
+\]
+\bi{Taking the coefficients of $X,Y,Z$ after applying $2\lambda$ yields}
+{应用 $2\lambda$ 后依次读出 $X,Y,Z$ 的系数，得到}
+\begin{equation}\label{eq:three-positions}
+    \begin{array}{c|ccc}
+        k & T'_{ij}(W_{k}) & R_{i}(W_{k}) & R_{j}(W_{k})\\ \hline
+        3 & (9,0,-1) & (8,0,0) & (3,0,1)\\
+        2 & (-3,-7,0) & (-3,-5,0) & (0,4,0)\\
+        1 & (0,6,-4) & (0,0,2) & (0,-6,-2)
+    \end{array}
+\end{equation}
+\bi{For instance at $k=3$ the last two entries come from $efg-zeg$ and $-efg-6zfg$ in row $12$.
+The $\mathcal{Z}_{i}$ contribute nothing to I because a single linear form can move at most one of their two negative bottom factors into a positive part.}
+{例如在 $k=3$ 时，后两项来自第 $12$ 行的 $efg-zeg$ 和 $-efg-6zfg$。
+各 $\mathcal{Z}_{i}$ 对 I 没有贡献，因为一个一次形式至多将其两个负底层因子中的一个送入正部。}
+
+\bi{Any choice of one vector from each row of \eqref{eq:three-positions} gives independent vectors.
+With the rows in the indicated order, the determinant has only two terms.}
+{从表 \eqref{eq:three-positions} 的每行任选一个向量，三个向量总是线性无关。
+按表中次序排列三行，所得行列式只有两项。}
+\[
+    \begin{vmatrix}a&0&b\\u&d&0\\0&h&s\end{vmatrix}
+         =ads+buh,\qquad
+     |ads|\ge 3\cdot4\cdot2=24,\qquad
+     |buh|\le 1\cdot3\cdot6=18 .
+\]
+
+\bi{For each $k$ decompose $A_{k}^{+}$ as the three images of $\nu_{k}(x_{k}),\nu_{k}(v_{k}),\nu_{k}(w_{k})$ in direct sum with a complement.
+Tensor the three decompositions.
+In any resulting summand of $\mathcal{A}^{+}$ at most one column of each row in \eqref{eq:three-positions} contributes.
+Independence forces each projected coefficient to vanish.
+Reassembling the summands and using the injectivity of each coefficient map eliminates all nine inputs in \eqref{eq:three-nine}.}
+{对每个 $k$，将 $A_{k}^{+}$ 分解成 $\nu_{k}(x_{k}),\nu_{k}(v_{k}),\nu_{k}(w_{k})$ 的三个像与一个补空间的直和。
+将三组分解作张量积。
+在 $\mathcal{A}^{+}$ 所得的每个直和项中，表 \eqref{eq:three-positions} 的每行至多有一列贡献。
+由线性无关性，每个投影系数都须为零。
+合并所有直和项，再由各系数映射的单射性，便消去了 \eqref{eq:three-nine} 中的九份输入。}
+
+\bi{Only the $\mathcal{Z}_{i}$ remain.
+For each $i$ fix the order $j,k$ of the other two blocks and inspect IV$_{ij}$.
+Only $\mathcal{Z}_{i}$ can reach $T_{i}$ since the other inputs start in the bottom group of block $i$.
+Reaching $D_{j}$ requires $M_{j}$, and reaching $e_{k}A_{k}^{+}$ requires a linear form on block $k$.
+Let $u_{k}=w_{k}$ if $i<j$ and $u_{k}=v_{k}$ if $i>j$.
+After scaling, the two contributions of $D'_{1}$ to this projection come from}
+{只剩各个 $\mathcal{Z}_{i}$。
+对每个 $i$，固定另外两块的次序 $j,k$，考察 IV$_{ij}$。
+只有 $\mathcal{Z}_{i}$ 能到达 $T_{i}$，因为其余输入在第 $i$ 块都从底层出发。
+要到达 $D_{j}$ 必须使用 $M_{j}$，要到达 $e_{k}A_{k}^{+}$ 必须在第 $k$ 块使用一次形式。
+当 $i<j$ 时令 $u_{k}=w_{k}$，当 $i>j$ 时令 $u_{k}=v_{k}$。
+缩放后 $D'_{1}$ 对这一投影的两项贡献分别来自}
+\[
+\begin{aligned}
+    \mathcal{Z}_{i}^{A}=ze_{i}A_{i}W_{j}W_{k}
+       &\xrightarrow{\ L_{i}M_{j}\widehat{u}_{k}\ } zT_{i}D_{j}e_{k}A_{k}^{+},\\
+    \mathcal{Z}_{i}^{B}=zB_{i}W_{j}W_{k}
+       &\xrightarrow{\ M_{i}M_{j}\widehat{x}_{k}\ } zT_{i}D_{j}e_{k}A_{k}^{+}.
+\end{aligned}
+\]
+\bi{The second line uses the cancellation of $c$ against the column divisor.
+In block $i$ the maps are $I_{i}$ and $M_{i}|_{B_{i}}$, both injective.
+In block $j$ both use the injection $M_{j}|_{W_{j}}$.
+In block $k$ the injections $\nu_{k}(u_{k})$ and $\nu_{k}(x_{k})$ have images that intersect trivially.
+Since $D'_{0}$ has zero IV component, both inputs vanish for every $i$.
+This proves $\xi=0$, hence $D'_{1}$ induces an injection $\ker D'_{0}\to\operatorname{coker}D'_{0}$.}
+{第二行用到了因子 $c$ 与列缩放的抵消。
+在第 $i$ 块，两个映射分别为 $I_{i}$ 与 $M_{i}|_{B_{i}}$，均为单射。
+在第 $j$ 块，两者都用到单射 $M_{j}|_{W_{j}}$。
+在第 $k$ 块，两个单射 $\nu_{k}(u_{k})$ 与 $\nu_{k}(x_{k})$ 的像交零。
+因为 $D'_{0}$ 的 IV 分量为零，故每个 $i$ 对应的两份输入都为零。
+这就证明了 $\xi=0$，即 $D'_{1}$ 诱导单射 $\ker D'_{0}\to\operatorname{coker}D'_{0}$。}
+
+\bi{By Lemma~\ref{lem:deform}, choose a general $\eta\ne 0$ so that $D'_{0}+\eta D'_{1}$ is injective.
+With $\eta$ fixed, a nonzero minor of full column order at $c=0$ in \eqref{eq:three-scaled} remains nonzero for general $c\ne 0$.
+Undo the scalings.
+Projections I, II and IV now detect all inputs in \eqref{eq:three-kernel}, even in the presence of $\mathcal{G}$, and III then detects $\mathcal{G}$.
+Since all these projections vanish on $\bar{F}_{0}H[2]$, the map $\partial\bar{F}_{1}$ from the kernel to the cokernel of $\bar{F}_{0}$ is injective in relative degree two.}
+{由引理~\ref{lem:deform} 取一般的 $\eta\ne 0$，使 $D'_{0}+\eta D'_{1}$ 单射。
+固定 $\eta$ 后，\eqref{eq:three-scaled} 在 $c=0$ 处有一个与列数同阶的非零子式，对一般的 $c\ne 0$ 它仍非零。
+撤去缩放。
+此时即使有 $\mathcal{G}$ 分量，投影 I、II、IV 仍能检测 \eqref{eq:three-kernel} 的全部输入，再用 III 检测 $\mathcal{G}$。
+由于这些投影都消去 $\bar{F}_{0}H[2]$，故相对二次中从 $\bar{F}_{0}$ 的核到余核的诱导映射 $\partial\bar{F}_{1}$ 为单射。}
+
+\bi{The same parameters work in relative degrees zero and one.
+Applying Lemma~\ref{lem:deform} again gives injectivity of $\bar{F}_{0}+t\bar{F}_{1}$ on $H[0],H[1],H[2]$ simultaneously for general $t$.
+Finally, for general $\epsilon$, the quintic}
+{同一组参数也适用于相对零次和一次。
+再用引理~\ref{lem:deform}，可知对一般的 $t$，$\bar{F}_{0}+t\bar{F}_{1}$ 在 $H[0],H[1],H[2]$ 上同时为单射。
+最后，对一般的 $\epsilon$，五次形式}
+\[
+    \Omega+\epsilon(F_{0}+tF_{1})
+\]
+\bi{has zero cohomology in degrees $m,m+1,m+2$ by the quintic assertion of the same lemma.
+Vanishing below $m$ persists by openness and duality gives vanishing above $m+7$.
+Equation \eqref{eq:dimension} gives the same support for a general quintic on $V$.}
+{由同一引理中关于五次形式的结论可知，它在 $m,m+1,m+2$ 次的上同调消失。
+低于 $m$ 次的消失性由开性保持，再由对偶性得到高于 $m+7$ 次的消失性。
+由 \eqref{eq:dimension}，同一支撑界对 $V$ 上的一般五次形式成立。}
+\end{proof}

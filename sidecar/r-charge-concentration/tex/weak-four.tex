@@ -1,0 +1,367 @@
+\section{\bi{A fourth block with noninjective cubic multiplication}{三次外乘有核的第四块}}\label{sec:weak-four}
+
+\begin{lemma}\label{lem:weak-four}
+\bi{For $q=5$ and each of $N=62,63$, a single nonempty Zariski open set of quintics in that dimension satisfies \eqref{eq:window} and \eqref{eq:profile} simultaneously.}
+{对 $q=5$ 及 $N=62,63$ 中的每个维数，在该维数的五次形式空间中都有一个非空 Zariski 开集，使 \eqref{eq:window} 与 \eqref{eq:profile} 同时成立。}
+\end{lemma}
+
+\bi{Use three blocks of dimension $15$ and one of dimension $17$.
+In the notation of Lemma~\ref{lem:four} we have $\Omega=\sum_{i=1}^{4}C_{i}$, $m=6+6+6+7=25$ and $H[r]=H_{\Omega}^{m+r}$.
+In the first three blocks Lemmas~\ref{lem:seed} and~\ref{lem:linear} give the cubic isomorphism, the injection $\mu_{i}=P_{i}^{-1}M_{i}|_{B_{i}}$ and an isomorphism $r_{i}=\rho_{i}(v_{i})\colon B_{i}\to D_{i}$.
+Indeed $\dim B_{i}=\dim D_{i}$ by duality.}
+{取三个 $15$ 维块和一个 $17$ 维块。
+按引理~\ref{lem:four} 的记号，有 $\Omega=\sum_{i=1}^{4}C_{i}$，$m=6+6+6+7=25$，$H[r]=H_{\Omega}^{m+r}$。
+在前三块中，由引理~\ref{lem:seed} 和~\ref{lem:linear} 得到三次同构、单射 $\mu_{i}=P_{i}^{-1}M_{i}|_{B_{i}}$ 及同构 $r_{i}=\rho_{i}(v_{i})\colon B_{i}\to D_{i}$。
+这里由对偶性有 $\dim B_{i}=\dim D_{i}$。}
+
+\bi{For the last block apply Lemma~\ref{lem:seventeen} and the splitting \eqref{eq:three-splitting}, now with index $4$.
+Indeed $\dim A_{4}=13125$, $\dim B_{4}=8125$ and $\dim W\le1375$ for $W=\ker(P_{4}|_{A_{4}})$, so \eqref{eq:three-size} holds.
+Write $A_{4}=A_{4}^{+}\oplus W$ and choose the complement $D_{4}$ to contain $M_{4}W$.
+Projection of $M_{4}B_{4}$ onto $T_{4}^{+}=P_{4}A_{4}$ gives an injection from $B_{4}$.
+Write $u_{1},u_{2},u_{3}$ for the three linear forms on block $4$.
+Their positive coefficient maps $\theta_{h}\colon W\to A_{4}^{+}$ are injective with images in direct sum.
+For $\xi\in W$ the positive components of $u_{h}\xi$ and $u_{h}f_{4}\xi$ are}
+{对末块应用引理~\ref{lem:seventeen} 与分解 \eqref{eq:three-splitting}，将下标改为 $4$。
+事实上，$\dim A_{4}=13125$，$\dim B_{4}=8125$，而 $W=\ker(P_{4}|_{A_{4}})$ 满足 $\dim W\le1375$，故 \eqref{eq:three-size} 成立。
+写 $A_{4}=A_{4}^{+}\oplus W$，选取补空间 $D_{4}$ 使之包含 $M_{4}W$。
+将 $M_{4}B_{4}$ 投到 $T_{4}^{+}=P_{4}A_{4}$ 上，得到以 $B_{4}$ 为源的单射。
+记第 $4$ 块上的三个一次形式为 $u_{1},u_{2},u_{3}$。
+它们的正部系数映射 $\theta_{h}\colon W\to A_{4}^{+}$ 均为单射且像成直和。
+对 $\xi\in W$，$u_{h}\xi$ 和 $u_{h}f_{4}\xi$ 的正部分量依次为}
+\[
+    e_{4}\theta_{h}\xi,\qquad e_{4}f_{4}\theta_{h}\xi,
+\]
+\bi{since $L_{4}$ commutes with $u_{h}$ and kills $B_{4}$.
+As in \eqref{eq:three-sign} all odd forms are corrected for relative parity.
+In particular $\widehat{u}_{h}=(-1)^{m_{1}+m_{2}+m_{3}}u_{h}$ for all three $h$.}
+{因为 $L_{4}$ 与 $u_{h}$ 对易且消去 $B_{4}$。
+与 \eqref{eq:three-sign} 一样，所有奇次形式均按相对次数的奇偶性修正。
+特别地，对三个 $h$ 都有 $\widehat{u}_{h}=(-1)^{m_{1}+m_{2}+m_{3}}u_{h}$。}
+
+\subsection{\bi{Additional kernel summands}{新增的核分量}}
+
+\bi{Take $F_{0}$ from \eqref{eq:four-primary} with the fixed coefficients}
+{取 \eqref{eq:four-primary} 中的 $F_{0}$，固定系数为}
+\begin{equation}\label{eq:weak-four-weights}
+    \alpha_{12}=\alpha_{23}=\alpha_{31}=2,\qquad
+    \alpha_{ij}=1\quad\bi{\text{otherwise}}{\text{其余情形}}.
+\end{equation}
+\bi{Every triangle is independent because its determinant is, up to sign, a sum of two positive products.
+For distinct $i,j,k,l$ the other condition in Lemma~\ref{lem:four} holds since $\alpha_{jk}\alpha_{il}-\alpha_{jl}\alpha_{ik}=\pm 1$.
+Call a summand positive if each active block is positive, allowing the specified complementary factors.
+On these summands the kernel through relative degree three is still \eqref{eq:four-kernel}, with each active bottom factor taken positive.
+Denote the sums of these spaces by $R$ and $T'$.
+On the negative part of block $4$ replace only $\ell_{i4}$ by $\ell^{-}_{i4}=\alpha_{i4}e_{i}$ and keep $\ell^{-}_{ij}=\ell_{ij}$ for $i,j\le3$.
+We claim that the additional kernel is concentrated in $H[3]$ and equals $\mathcal{H}\oplus\bigoplus_{h=1}^{3}\mathcal{G}_{h}$, where}
+{每个三角形的三条一次形式都线性无关，因为行列式略去整体符号后是两个正数乘积之和。
+对互异的 $i,j,k,l$，有 $\alpha_{jk}\alpha_{il}-\alpha_{jl}\alpha_{ik}=\pm 1$，故引理~\ref{lem:four} 的另一条件也成立。
+以下称所有活动块均为正的直和项为正部，允许其中出现指定的补空间因子。
+在这些分量上，直到相对三次的核仍由 \eqref{eq:four-kernel} 给出，其中每个活动底层因子都取正部。
+两类空间的直和分别记作 $R$ 与 $T'$。
+在第 $4$ 块的负部上，只将 $\ell_{i4}$ 换为 $\ell^{-}_{i4}=\alpha_{i4}e_{i}$，对 $i,j\le3$ 保持 $\ell^{-}_{ij}=\ell_{ij}$。
+我们断言新增的核集中在 $H[3]$ 中，等于 $\mathcal{H}\oplus\bigoplus_{h=1}^{3}\mathcal{G}_{h}$，其中}
+\begin{equation}\label{eq:weak-four-kernel}
+\begin{aligned}
+    \mathcal{H}&=J_{1}J_{2}J_{3}W,\\
+    \mathcal{G}_{h}&=B_{h}(p_{i}f_{i}+p_{l}f_{l}+p_{4}f_{4})A_{i}A_{l}W,
+    \qquad \{h,i,l\}=\{1,2,3\}.
+\end{aligned}
+\end{equation}
+\bi{For each $h$ use the nonzero relation}
+{对每个 $h$，取下列非零关系}
+\[
+    p_{i}\ell^{-}_{l4}+p_{l}\ell^{-}_{i4}+p_{4}\ell_{il}=0,
+    \qquad (p_{i},p_{l},p_{4})=(-\alpha_{li},-\alpha_{il},1).
+\]
+\bi{These three forms span $\langle e_{i},e_{l}\rangle$ and any two are independent, so every coefficient is nonzero.}
+{这三个一次形式张成 $\langle e_{i},e_{l}\rangle$，且任意两个线性无关，故每个系数都非零。}
+
+\bi{For inputs without an $f$ factor, every active block among the first three must supply its odd symbol, by the edge joining it to block $4$.
+Together with the complementary factors this costs at least three degrees, and more if a $D$ occurs.
+Equality gives precisely $\mathcal{H}$.
+With one $f$ and a complementary factor only $B_{h}$ is possible, giving the relation above.
+With all blocks active, the scalar inputs $\sum_{i}p_{i}f_{i}$ are detected first by triangle $123$ and then by any triangle containing $4$.}
+{对不含 $f$ 因子的输入，前三块中每个活动块都必须提供它的奇次符号，因为该块与第 $4$ 块之间的边要将输入消去。
+加上补空间因子，所需次数至少为三，若有 $D$ 则更高。
+取等号恰好得到 $\mathcal{H}$。
+含一个 $f$ 和一个补空间因子时，后者只能是 $B_{h}$，得到上述关系。
+当四块都活动时，标量输入 $\sum_{i}p_{i}f_{i}$ 先由三角形 $123$ 检测前三项，再由任一含 $4$ 的三角形检测最后一项。}
+
+\bi{It remains to exclude a nonzero kernel vector $\sum_{i}f_{i}y_{i}$ with $y_{i}=\sum_{s}y_{is}e_{s}$.
+Its equations are \eqref{eq:four-triangle} with $\ell^{-}$ in place of $\ell$.}
+{还须排除形如 $\sum_{i}f_{i}y_{i}$ 的非零核向量，其中 $y_{i}=\sum_{s}y_{is}e_{s}$。
+其方程由 \eqref{eq:four-triangle} 中的 $\ell$ 换成 $\ell^{-}$ 得到。}
+\bi{The terms containing $e_{4}$ in triangle $123$ give $y_{14}=y_{24}=y_{34}=0$.
+The other triangles then give $y_{44}=0$.
+Put $d_{i}=y_{ii}$ and $z_{s}=y_{4s}$ for indices at most three.
+For distinct $i,k,s$ there, the $e_{i}e_{s}$ coefficient in triangle $ik4$ gives $y_{ks}=-\alpha_{ik}z_{s}$.
+If $s$ follows $i$ cyclically, comparing $e_{i}e_{s}$ in $is4$ and $123$, respectively, gives}
+{三角形 $123$ 中含 $e_{4}$ 的项给出 $y_{14}=y_{24}=y_{34}=0$。
+其余三角形再给出 $y_{44}=0$。
+对不超过三的指标记 $d_{i}=y_{ii}$、$z_{s}=y_{4s}$。
+在其中取互异的 $i,k,s$，由三角形 $ik4$ 中 $e_{i}e_{s}$ 的系数得 $y_{ks}=-\alpha_{ik}z_{s}$。
+若 $s$ 是循环次序中 $i$ 的后继，分别比较 $is4$ 和 $123$ 中 $e_{i}e_{s}$ 的系数，得到}
+\[
+    d_{s}+2z_{s}=d_{i}+z_{i},\qquad
+    d_{s}-2z_{s}=2(d_{i}-z_{i}).
+\]
+\bi{Thus each step on the column $(d_{i},z_{i})^{\mathsf{T}}$ has matrix}
+{故列向量 $(d_{i},z_{i})^{\mathsf{T}}$ 的每步转移矩阵为}
+\[
+    \begin{pmatrix}3/2&-1/2\\-1/4&3/4\end{pmatrix}.
+\]
+\bi{Its characteristic polynomial $\lambda^{2}-9\lambda/4+1$ has no cube root of unity as a root.
+After three steps only the zero vector can return to itself.
+All $y_{is}$ therefore vanish, proving \eqref{eq:weak-four-kernel}.}
+{其特征多项式 $\lambda^{2}-9\lambda/4+1$ 的根中没有三次单位根。
+经过三步后能回到自身的只有零向量。
+故所有 $y_{is}$ 都为零，从而得到 \eqref{eq:weak-four-kernel}。}
+
+\subsection{\bi{Two perturbations and the positive components}{两个扰动与正部分量}}
+
+\bi{For scalars $c,t,\delta$ put $F_{1}=F_{A}+tF_{B}$.
+Define $F_{A}=\sum_{j=1}^{3}\widehat{v}_{j}(S_{j}+cQ_{j})$ by the table}
+{取标量 $c,t,\delta$，令 $F_{1}=F_{A}+tF_{B}$。
+按下表定义 $F_{A}=\sum_{j=1}^{3}\widehat{v}_{j}(S_{j}+cQ_{j})$}
+\begin{equation}\label{eq:weak-four-A}
+    \begin{array}{c|cc}
+        j & S_{j} & Q_{j}\\ \hline
+        1 & M_{4}L_{2} & M_{2}M_{3}+M_{2}M_{4}+M_{3}M_{4}\\
+        2 & M_{1}L_{4}+M_{4}L_{3}+M_{3}L_{1} & M_{3}M_{4}\\
+        3 & M_{1}L_{4}+M_{4}L_{2} & 0
+    \end{array}
+\end{equation}
+\bi{and set}{并取}
+\begin{equation}\label{eq:weak-four-B}
+\begin{aligned}
+   F_{B}={}&\widehat{u}_{1}(M_{1}L_{2}+L_{2}L_{3})
+        +\widehat{u}_{2}M_{2}L_{3}\\
+        &+\widehat{u}_{3}(L_{1}M_{3}+\delta M_{2}M_{3}).
+\end{aligned}
+\end{equation}
+\bi{We use four projections of $H[8]$, each followed by the quotient by the corresponding projected image of $\bar{F}_{0}H[3]$.
+The first two are as follows.}
+{我们使用 $H[8]$ 上的四类投影，每次都再模去 $\bar{F}_{0}H[3]$ 在相应投影下的像。
+先取以下两类。}
+
+\bi{For $\Pi^{+}$ use the three projections $\Pi_{j}$ of \eqref{eq:four-quotient} for $j=1,2,3$, keeping $D_{j}$, the other three blocks active and positive, and exactly two $f$ factors.
+For $\Pi^{(3)}$ take all four blocks active and positive, with three $f$ factors and two odd symbols.
+With $S=\langle e_{1},e_{2},e_{3},e_{4}\rangle$ the rows of the latter quotient are indexed by triples, each carrying $E^{2}S$.
+Its relations come from the map}
+{对 $\Pi^{+}$，取 \eqref{eq:four-quotient} 的三个投影 $\Pi_{j}$，其中 $j=1,2,3$，保留 $D_{j}$，要求其余三块都活动且为正，并恰含两个 $f$ 因子。
+对 $\Pi^{(3)}$，要求四块都活动且为正，并有三个 $f$ 因子和两个奇次符号。
+记 $S=\langle e_{1},e_{2},e_{3},e_{4}\rangle$，后一商空间的行以三元集为指标，每行带有 $E^{2}S$。
+其关系由下列映射给出}
+\begin{equation}\label{eq:weak-four-image}
+    S^{\oplus4}\longrightarrow\bigoplus_{i<j<k} E^{2}S,\qquad
+    (y_{r})_{r=1}^{4}\longmapsto
+    \bigl(\ell_{jk}y_{i}+\ell_{ik}y_{j}+\ell_{ij}y_{k}\bigr)_{i<j<k}.
+\end{equation}
+\bi{Indeed only positive inputs $\sum_{r}f_{r}y_{r}$ can contribute here.
+In these two quotients $\bar{F}_{A}$ vanishes on $\mathcal{H}$ and every $\mathcal{G}_{h}$.
+In block $4$ the identity and $L_{4}$ preserve the negative part, $M_{4}W\subseteq D_{4}$ and $M_{4}f_{4}W=0$.
+Also $\bar{F}_{B}$ on $\mathcal{H}$ produces two $T$ and two $J$ factors, giving neither a $D$ factor nor three $f$ factors.
+Thus $\bar{F}_{1}\mathcal{H}$ projects to zero in both quotients for all parameters.}
+{事实上，只有正部输入 $\sum_{r}f_{r}y_{r}$ 能对这里有贡献。
+在这两个商中，$\bar{F}_{A}$ 在 $\mathcal{H}$ 和所有 $\mathcal{G}_{h}$ 上都为零。
+这是因为在第 $4$ 块中，恒等映射和 $L_{4}$ 保持负部，且 $M_{4}W\subseteq D_{4}$、$M_{4}f_{4}W=0$。
+此外，$\bar{F}_{B}$ 在 $\mathcal{H}$ 上产生两个 $T$ 和两个 $J$ 因子，既没有 $D$ 因子，也没有三个 $f$ 因子。
+因此对所有参数，$\bar{F}_{1}\mathcal{H}$ 在这两个商中的投影都为零。}
+
+\bi{First consider $\Pi^{+}\bar{F}_{A}$ on $R\oplus T'$.
+After projection divide the $T'$ columns by $c$ and pass to $c=0$ as in \eqref{eq:four-scale}.
+This is legitimate because a term of $S_{j}\widehat{v}_{j}$ leaves at least one of three $B$ factors or vanishes.
+On $R_{ij}$ a surviving term at endpoint $j$ must use $M_{i}$ on $B_{i}$ and $\widehat{v}_{j}$ on $B_{j}$.
+If that term is $M_{i}L_{k}\widehat{v}_{j}$, its square coefficient is $\pm\alpha_{ki}\alpha_{lk}$ for the remaining index $l$.
+The square entries of the three projections, in the order of the terms of $S_{j}$, detect}
+{先考察 $\Pi^{+}\bar{F}_{A}$ 在 $R\oplus T'$ 上的作用。
+仿照 \eqref{eq:four-scale}，投影后将 $T'$ 的列除以 $c$，再令 $c=0$。
+这是可行的，因为 $S_{j}\widehat{v}_{j}$ 的每一项在三个 $B$ 因子上或是留下至少一个，或是为零。
+在 $R_{ij}$ 上，端点 $j$ 处能保留的项必须在 $B_{i}$ 上用 $M_{i}$，在 $B_{j}$ 上用 $\widehat{v}_{j}$。
+若该项为 $M_{i}L_{k}\widehat{v}_{j}$，其平方项系数即为 $\pm\alpha_{ki}\alpha_{lk}$，其中 $l$ 是余下的指标。
+按 $S_{j}$ 中的项次序，三个投影的平方项分别检测}
+\[
+    j=1\colon R_{14},\qquad
+    j=2\colon R_{12},R_{24},R_{23},\qquad
+    j=3\colon R_{13},R_{34}.
+\]
+\bi{In each projection the edges $ik$ are distinct.
+The $Q_{j}$ terms contribute only independent mixed positions by \eqref{eq:four-mixed}, detecting $T'_{123},T'_{124},T'_{134}$ at $j=1$ and $T'_{234}$ at $j=2$.
+Their coefficient maps use $r_{j}$ and the injections induced by $M$ on the other $B$ factors, including the positive projection in block $4$.
+Thus $\Pi^{+}\bar{F}_{A}$ is injective on $R\oplus T'$ for general nonzero $c$.}
+{在同一投影中，各边 $ik$ 互异。
+由 \eqref{eq:four-mixed}，$Q_{j}$ 的项只给出线性无关的混合位置，在 $j=1$ 处检测 $T'_{123},T'_{124},T'_{134}$，在 $j=2$ 处检测 $T'_{234}$。
+相应的系数映射由 $r_{j}$ 及其余 $B$ 因子上 $M$ 诱导的单射给出，其中第 $4$ 块还要投到正部。
+故对一般的非零 $c$，$\Pi^{+}\bar{F}_{A}$ 在 $R\oplus T'$ 上单射。}
+
+\bi{Now set $\delta=0$ and take $i$ to be the cyclic successor of $h$ among $1,2,3$, with $l$ the remaining index.
+Among the terms of $F_{B}$ on $\mathcal{G}_{h}$ only $\widehat{u}_{h}M_{h}L_{i}$ can remove $B_{h}$.
+It gives zero in $\Pi^{+}$ because it produces no $D_{j}$.
+In $\Pi^{(3)}$ the $f_{i}$ term is killed by $L_{i}$.
+The two surviving entries of $\bar{F}_{B}$ before taking the quotient are, up to a common sign,}
+{现取 $\delta=0$，令 $i$ 为 $h$ 在 $1,2,3$ 中的循环后继，$l$ 为余下的指标。
+在 $\mathcal{G}_{h}$ 上，$F_{B}$ 中只有 $\widehat{u}_{h}M_{h}L_{i}$ 能消去 $B_{h}$。
+它不产生 $D_{j}$，故在 $\Pi^{+}$ 中为零。
+在 $\Pi^{(3)}$ 中，$f_{i}$ 项被 $L_{i}$ 消去。
+于是取商前 $\bar{F}_{B}$ 仅剩的两项略去共同符号后为}
+\[
+    hil\ \longmapsto\ p_{l}e_{h}e_{4},\qquad
+    hi4\ \longmapsto\ p_{4}e_{h}e_{4}.
+\]
+\bi{Both have the same coefficient injection, with $\mu_{h}$ on $B_{h}$ and $\theta_{h}$ on $W$, since all $f$ factors are even and $u_{h}$ commutes with $L_{4}$.}
+{两项的系数单射相同，在 $B_{h}$ 上为 $\mu_{h}$，在 $W$ 上为 $\theta_{h}$，因为所有 $f$ 因子都是偶次且 $u_{h}$ 与 $L_{4}$ 对易。}
+
+\bi{To check that these entries survive the quotient, suppose they are in the image of \eqref{eq:weak-four-image}.
+Write $y_{r}=\sum_{s}y_{rs}e_{s}$.
+For each $s\le3$, the row omitting $s$ has no $e_{s}$ term.
+Independence on that triangle gives $y_{rs}=0$ for every $r\ne s$.
+In row $123$ the terms without $e_{4}$ give $y_{ss}=2y_{rr}$ for successive $r,s$ in cyclic order by \eqref{eq:weak-four-weights}.
+Hence $y_{11}=y_{22}=y_{33}=0$, leaving $y_{r}=y_{r4}e_{4}$.}
+{为验证这两项在商中仍非零，设它们属于 \eqref{eq:weak-four-image} 的像。
+写 $y_{r}=\sum_{s}y_{rs}e_{s}$。
+对每个 $s\le3$，略去 $s$ 的那一行没有含 $e_{s}$ 的项。
+由该三角形上的线性无关性，对每个 $r\ne s$ 有 $y_{rs}=0$。
+在 $123$ 行，由 \eqref{eq:weak-four-weights}，不含 $e_{4}$ 的各项对循环相邻的 $r,s$ 给出 $y_{ss}=2y_{rr}$。
+故 $y_{11}=y_{22}=y_{33}=0$，只剩 $y_{r}=y_{r4}e_{4}$。}
+
+\bi{Comparing $e_{i}e_{4}$ in $hi4$ and $e_{l}e_{4}$ in $hl4$ gives}
+{比较 $hi4$ 行的 $e_{i}e_{4}$ 和 $hl4$ 行的 $e_{l}e_{4}$，得到}
+\[
+    \alpha_{ih}y_{44}+y_{h4}=0,\qquad
+    \alpha_{lh}y_{44}+y_{h4}=0.
+\]
+\bi{The two coefficients of $y_{44}$ are distinct, so $y_{44}=y_{h4}=0$.
+Row $il4$ then gives $y_{i4}=y_{l4}=0$, contradicting the nonzero entries.
+The three images $\theta_{h}W$ are in direct sum, so the quotient separates all three $\mathcal{G}_{h}$ simultaneously.}
+{两个 $y_{44}$ 的系数不同，故 $y_{44}=y_{h4}=0$。
+再由 $il4$ 行得 $y_{i4}=y_{l4}=0$，与所给两项非零矛盾。
+由于三个像 $\theta_{h}W$ 成直和，取商后仍能同时区分三个 $\mathcal{G}_{h}$。}
+
+\bi{At $\delta=0$, choose $c$ as above and then $t\ne0$ general.
+The first projection remains injective on $R\oplus T'$ by openness at $t=0$ and receives nothing from $\bigoplus_{h}\mathcal{G}_{h}$.
+After eliminating $R,T'$ the second projection detects the remaining three spaces.
+The combined projection is therefore injective on $R\oplus T'\oplus\bigoplus_{h}\mathcal{G}_{h}$ on a nonempty open set of $(c,t,\delta)$, by a nonzero minor.
+This last argument permits additional cross terms when $\delta\ne0$.}
+{在 $\delta=0$ 时，先按上述要求选取 $c$，再取一般的 $t\ne0$。
+由 $t=0$ 处的开性，第一投影在 $R\oplus T'$ 上仍单射，且不接收 $\bigoplus_{h}\mathcal{G}_{h}$ 的贡献。
+消去 $R,T'$ 后，第二投影检测余下三个空间。
+故由一个非零子式，联合投影在 $(c,t,\delta)$ 的一个非空开集上对 $R\oplus T'\oplus\bigoplus_{h}\mathcal{G}_{h}$ 单射。
+最后这一步允许 $\delta\ne0$ 时出现额外的交叉项。}
+
+\subsection{\bi{The eight summands of the middle groups}{中间层的八个分量}}
+
+\begin{proof}[\bi{Proof of Lemma~\ref{lem:weak-four}}{引理~\ref{lem:weak-four} 的证明}]
+\bi{Since both preceding projections annihilate $\bar{F}_{1}\mathcal{H}$, it remains to test $\mathcal{H}=J_{1}J_{2}J_{3}W$.
+Use three digits to specify its summands, with $0$ for $e_{i}A_{i}$ and $1$ for $B_{i}$ in block $i$.
+Project onto the positive part with two $f$ factors and all four odd symbols.
+There is one row per edge, and the relations are}
+{由于前两个投影都消去 $\bar{F}_{1}\mathcal{H}$，只需检验 $\mathcal{H}=J_{1}J_{2}J_{3}W$。
+用三位数字标记其各分量，第 $i$ 块中以 $0$ 表示 $e_{i}A_{i}$，以 $1$ 表示 $B_{i}$。
+投到含两个 $f$ 因子和全部四个奇次符号的正部。
+每条边对应一行，关系为}
+\[
+    (\ell_{ij}y)_{i<j},\qquad y\in E^{3}S.
+\]
+\bi{Any two of the rows $12,13,23$ are independent in this quotient.
+After deleting them the remaining edges include a triangle and connect the remaining vertex to it, so their forms span $S$.
+Vanishing of those entries forces $y=0$ by the top pairing.}
+{在此商中，$12,13,23$ 三行中任意两行都线性无关。
+删去这两行后，余下的边包含一个三角形，且将余下的顶点连到这个三角形上，故相应的一次形式张成 $S$。
+由顶次配对，这些位置全为零就迫使 $y=0$。}
+
+\bi{Here $\bar{F}_{A}$ cannot move $W$ to the positive part.
+For $\bar{F}_{B}$ the outputs in block $4$ lie in the three independent coefficient spaces $\theta_{h}W$.
+For each $h$ at most two of the indicated edges occur.
+Thus if $t\delta\ne0$ and the projected output is zero, each term in the following table has zero coefficient separately.
+The last column lists every input summand that can contribute.}
+{在这里，$\bar{F}_{A}$ 无法将 $W$ 送入正部。
+对 $\bar{F}_{B}$，第 $4$ 块的输出落在三个成直和的系数空间 $\theta_{h}W$ 中。
+对每个 $h$ 至多出现上述边中的两条。
+因此若 $t\delta\ne0$ 且投影为零，则下表各项的系数分别为零。
+末列列出了所有可能有贡献的输入分量。}
+\begin{equation}\label{eq:weak-four-middle}
+    \begin{array}{c|c|c|l}
+        h & \bi{\text{Term paired with }\widehat{u}_{h}}{\text{与 }\widehat{u}_{h}\text{ 配对的项}}
+        & \bi{\text{Edge}}{\text{边}} & \bi{\text{Inputs}}{\text{输入}}\\ \hline
+        1 & L_{2}L_{3}        & 23 & 000\\
+        1 & M_{1}L_{2}        & 12 & 000,\ 100\\
+        2 & M_{2}L_{3}        & 23 & 000,\ 010\\
+        3 & L_{1}M_{3}        & 13 & 000,\ 001\\
+        3 & \delta M_{2}M_{3} & 23 & 000,\ 001,\ 010,\ 011
+    \end{array}
+\end{equation}
+\bi{Indeed the untouched block must be active, $L$ kills $B$, and $M$ is injective on $B$.
+The first row eliminates $000$ since $L_{i}$ maps $e_{i}A_{i}$ isomorphically onto $T_{i}$.
+The next three rows eliminate $100,010,001$ and the last eliminates $011$.}
+{事实上，未受作用的块必须处于活动部分，$L$ 消去 $B$，且 $M$ 在 $B$ 上单射。
+由于 $L_{i}$ 将 $e_{i}A_{i}$ 同构地映到 $T_{i}$，首行消去 $000$。
+接下来三行消去 $100,010,001$，最后一行消去 $011$。}
+
+\bi{Only $110,101,111$ remain.
+For each $j\le3$ let $i,l$ be the other two indices among $1,2,3$.
+Project onto $D_{j}$, positive parts in $i,l$ and the negative part in block $4$, with two $f$ factors and odd factor $e_{i}e_{l}$.
+Thus terms containing $e_{4}$ are discarded.
+In the three rows $il,i4,l4$ the projected image of $\bar{F}_{0}$ is}
+{只剩 $110,101,111$。
+对每个 $j\le3$，记 $1,2,3$ 中其余两个指标为 $i,l$。
+保留 $D_{j}$、第 $i,l$ 块的正部与第 $4$ 块的负部，要求含两个 $f$ 因子且奇次因子为 $e_{i}e_{l}$。
+这样就舍去了含 $e_{4}$ 的项。
+在 $il,i4,l4$ 三行上，$\bar{F}_{0}$ 投影后的像为}
+\[
+    (\ell_{il}y,\ell^{-}_{i4}y,\ell^{-}_{l4}y),
+    \qquad y\in\langle e_{i},e_{l}\rangle .
+\]
+\bi{The three forms are pairwise independent, so vanishing in any two rows implies $y=0$.
+Consequently a nonzero entry supported in a single row survives in the quotient.}
+{这三个一次形式两两线性无关，故任意两行为零就有 $y=0$。
+因此仅在一行非零的向量取商后仍非零。}
+
+\bi{The map $\bar{F}_{B}$ produces no $D_{j}$ on $\mathcal{H}$.
+For $\bar{F}_{A}$ divide only the $111$ columns by $c$ after projection.
+Every $S_{j}\widehat{v}_{j}$ leaves at least one of the three $B$ factors or vanishes, so the scaled matrix is polynomial in $c$.
+At $c=0$ its complete list of surviving entries is}
+{在 $\mathcal{H}$ 上，$\bar{F}_{B}$ 不产生 $D_{j}$。
+对 $\bar{F}_{A}$，在投影后只将 $111$ 的列除以 $c$。
+每个 $S_{j}\widehat{v}_{j}$ 在三个 $B$ 因子上或是留下至少一个，或是为零，故缩放后的矩阵关于 $c$ 为多项式。
+在 $c=0$ 处，全部保留项如下}
+\begin{equation}\label{eq:weak-four-last}
+    \begin{array}{c|c|c|c|c}
+        \bi{\text{Input}}{\text{输入}} & D_{j}
+        & \bi{\text{Term}}{\text{作用项}} & \bi{\text{Row}}{\text{行}}
+        & \bi{\text{Odd factor}}{\text{奇次因子}}\\ \hline
+        110 & D_{2} & M_{1}L_{4}\widehat{v}_{2} & 14 & e_{1}e_{3}\\
+        101 & D_{3} & M_{1}L_{4}\widehat{v}_{3} & 14 & e_{1}e_{2}\\
+        111 & D_{1} & M_{2}M_{3}\widehat{v}_{1} & 23 & e_{2}e_{3}
+    \end{array}
+\end{equation}
+\bi{To check the list, discard all terms with $M_{4}$ since $M_{4}W\subseteq D_{4}$.
+Also $M_{3}L_{1}\widehat{v}_{2}$ vanishes since all three inputs contain $B_{1}$.
+For $110,101$ the remaining terms must remove both $B$ factors, using $M_{1}$ on $B_{1}$ and the linear form on the other one.
+For $111$ all three $B$ factors must be acted on, leaving only $M_{2}M_{3}\widehat{v}_{1}$ after division.
+Each row in the table gives a tensor product of injections, up to sign, using $r_{j}$ on the indicated complementary factor.
+The three $D_{j}$ projections are distinct, so a full column minor is nonzero at the limit and remains nonzero for general $c\ne0$.}
+{核对时，因 $M_{4}W\subseteq D_{4}$，先舍去所有含 $M_{4}$ 的项。
+又因三个输入都含 $B_{1}$，$M_{3}L_{1}\widehat{v}_{2}$ 为零。
+对 $110,101$，余下的项必须同时消去两个 $B$ 因子，即在 $B_{1}$ 上用 $M_{1}$，在另一个因子上用一次形式。
+对 $111$，必须同时作用于三个 $B$ 因子，除法后只剩 $M_{2}M_{3}\widehat{v}_{1}$。
+表中每行略去符号后都是单射的张量积，其中指定的补空间因子上使用 $r_{j}$。
+三个 $D_{j}$ 投影互异，故极限处有一个与列数同阶的非零子式，对一般的 $c\ne0$ 仍非零。}
+
+\bi{Intersect the open conditions on $(c,t,\delta)$, including $ct\delta\ne 0$.
+The first two quotients eliminate $R,T'$ and all $\mathcal{G}_{h}$, then \eqref{eq:weak-four-middle} and \eqref{eq:weak-four-last} eliminate $\mathcal{H}$.
+Thus $\bar{F}_{1}$ induces an injection from the kernel to the cokernel of $\bar{F}_{0}$ in relative degree three.
+Lemma~\ref{lem:deform} gives a common general $\tau$ for which $F=F_{0}+\tau F_{1}$ induces injections on $H[0],H[1],H[2],H[3]$, the first three already holding at $\tau=0$.}
+{将 $(c,t,\delta)$ 上的开条件取交，包括 $ct\delta\ne 0$。
+前两个商先消去 $R,T'$ 及所有 $\mathcal{G}_{h}$，再由 \eqref{eq:weak-four-middle} 和 \eqref{eq:weak-four-last} 消去 $\mathcal{H}$。
+故在相对三次中，$\bar{F}_{1}$ 诱导从 $\bar{F}_{0}$ 的核到其余核的单射。
+由引理~\ref{lem:deform}，对同一个一般的 $\tau$，$F=F_{0}+\tau F_{1}$ 在 $H[0],H[1],H[2],H[3]$ 上均诱导单射，其中前三处在 $\tau=0$ 时已成立。}
+
+\bi{Applying that lemma to $\Omega+\epsilon F$ for general $\epsilon$ removes degrees $25$ through $28$.
+Vanishing below $25$ persists by openness, so duality gives support in $[29,33]$ in dimension $62$.
+Adding one variable by \eqref{eq:propagation} gives support in $[29,34]$ in dimension $63$.
+In each dimension \eqref{eq:dimension} transfers \eqref{eq:window} to the common open set of maximal ranks, and Lemma~\ref{lem:center} with \eqref{eq:euler} gives \eqref{eq:profile} there.}
+{对一般的 $\epsilon$，将该引理用于 $\Omega+\epsilon F$，消去 $25$ 至 $28$ 次的上同调。
+低于 $25$ 次的消失性由开性保持，故由对偶性，$62$ 维时上同调支撑在 $[29,33]$。
+按 \eqref{eq:propagation} 增添一个变量，得到 $63$ 维时的支撑区间 $[29,34]$。
+在每个维数中，\eqref{eq:dimension} 将 \eqref{eq:window} 推广到各秩同时最大的公共开集，再由引理~\ref{lem:center} 与 \eqref{eq:euler} 在该开集上得到 \eqref{eq:profile}。}
+\end{proof}

@@ -1,0 +1,107 @@
+\section{\bi{The concentration interval}{集中区间}}\label{sec:interval}
+
+\bi{The index of a supersymmetric system is a signed count. If two zero-energy states occur at fermion numbers $p$ and $p+q$ with $q$ odd, they cancel in that count. Can a generic supercharge leave such a pair in a sector with nonzero index?}
+{超对称系统的指标是带符号的计数。若两个零能态的费米子数分别为 $p$ 与 $p+q$，其中 $q$ 为奇数，它们在指标中恰好相消。对于指标非零的扇区，一般的超荷是否还会留下这样的配对？}
+\bi{We answer this question for an interval of finite sizes in the standard one-flavor supersymmetric SYK model \cite{fgms,ccsy}. The first dimension beyond the previously reported uniform range already requires a new vanishing theorem in degree $q+1$.}
+{本文对标准单味超对称 SYK 模型 \cite{fgms,ccsy} 在一段有限维数范围内回答这个问题。刚一越过已有报告的统一区间，就需要在 $q+1$ 次证明新的消失定理。}
+
+\subsection{\bi{The complex and its charge}{复形与荷}}
+
+\bi{Fix an odd integer $q\ge 3$ and an integer $N\ge q$. For a complex vector space $U$ put $E^{p}U=\Lambda^{p}U$, with exterior powers and binomial coefficients zero outside their natural ranges. Juxtaposition denotes exterior multiplication.}
+{模型中的 $q\ge 3$ 始终为奇数，$N\ge q$ 为整数。对复向量空间 $U$ 记 $E^{p}U=\Lambda^{p}U$，越界的外幂和二项式系数均取零。并置表示外乘。}
+\bi{Choose a basis of $V_N=\CC^N$. In the exterior Fock space, creation in mode $i$ is left multiplication by the corresponding basis vector. A homogeneous supercharge of order $q$ therefore has the form}
+{取 $V_N=\CC^N$ 的一组基。在外代数给出的 Fock 空间中，第 $i$ 个模式的产生算子是相应基向量的左外乘。因此 $q$ 阶齐次超荷具有如下形式}
+\begin{equation}\label{eq:differential}
+  d_C\colon E^{p}V_N\longrightarrow E^{p+q}V_N,\qquad
+  d_C(\alpha)=C\wedge\alpha,\qquad C\in E^{q}V_N .
+\end{equation}
+\bi{Since $q$ is odd, $C^2=0$. Write}
+{由 $q$ 的奇性有 $C^2=0$。记}
+\begin{equation}\label{eq:cohomology}
+  H_C^p=\frac{\ker(d_C|_{E^{p}V_N})}{C E^{p-q}V_N},
+  \qquad h_C^p=\dim_{\CC}H_C^p,\qquad
+  \RRcharge(p)=\frac{p-N/2}{q}.
+\end{equation}
+\bi{With the wedge basis orthonormal, the Hamiltonian $d_Cd_C^\dagger+d_C^\dagger d_C$ has expectation $\lVert d_C^\dagger u\rVert^2+\lVert d_Cu\rVert^2$ in a unit vector $u$. Thus a zero-energy state is a cycle perpendicular to the boundaries. Orthogonal projection gives exactly one such representative in each cohomology class, so $h_C^p$ counts the BPS states of fermion number $p$ and charge $\RRcharge(p)$.}
+{令外积基标准正交。哈密顿量 $d_Cd_C^\dagger+d_C^\dagger d_C$ 在单位向量 $u$ 上的期望是 $\lVert d_C^\dagger u\rVert^2+\lVert d_Cu\rVert^2$。因此零能态就是与边界正交的循环。正交投影为每个上同调类给出唯一这样的代表元，故 $h_C^p$ 等于费米子数为 $p$、荷为 $\RRcharge(p)$ 的 BPS 态数。}
+
+\bi{The differential preserves $p\bmod q$. For an integer $0\le a<q$, let $I_a=\{p\in\mathbb{Z}\mid 0\le p\le N,\ p\equiv a\pmod{q}\}$ and put}
+{微分保持 $p\bmod q$。对整数 $0\le a<q$，令 $I_a=\{p\in\mathbb{Z}\mid 0\le p\le N,\ p\equiv a\pmod{q}\}$，并记}
+\begin{equation}\label{eq:index}
+  \chi_a(N,q)=\sum_{p\in I_a}(-1)^{(p-a)/q}\binom{N}{p},
+  \qquad \Cent_{N,q}(a)=\argmin_{p\in I_a}|2p-N|.
+\end{equation}
+\bi{Here $\chi_a$ is the Euler index, starting with a positive sign at $a$. The fermion-parity index is $(-1)^a\chi_a$.}
+{这里的 Euler 指标 $\chi_a$ 在 $a$ 次取正号。费米子宇称指标为 $(-1)^a\chi_a$。}
+
+\subsection{\bi{Main result}{主结果}}
+
+\bi{For odd $q\ge 300$ and integers $0\le s\le\lfloor q/100\rfloor$ set $p=q+s$, $n=2p+q$ and}
+{对奇数 $q\ge 300$ 和整数 $0\le s\le\lfloor q/100\rfloor$，置 $p=q+s$、$n=2p+q$，定义}
+\begin{equation}\label{eq:test}
+  \input{criterion}
+\end{equation}
+\bi{The separate provision for $s=0,1$ comes from a stronger estimate for these two steps. The maximum in \eqref{eq:test} describes a sufficient condition.}
+{对 $s=0,1$ 这两步有更强的估计，因而无需检验指数不等式。式 \eqref{eq:test} 中的最大值给出充分条件。}
+
+\begin{theorem}[\bi{Finite-size concentration}{有限维集中}]\label{thm:main}
+\bi{For each integer pair $(q,N)$ in either range}
+{对以下任一范围内的每对整数 $(q,N)$，}
+\begin{equation}\label{eq:range}
+  \begin{array}{ll}
+     q\ge 300,\ \ q\ \bi{\text{odd}}{\text{为奇数}}, & q\le N\le 3q+2s_0(q)+2,\\
+     q=5, & 40\le N\le63\ \bi{\text{or}}{\text{或}}\ N\in\{65,67,69,71,73,75\},
+  \end{array}
+\end{equation}
+\bi{there exists a nonempty dense Zariski open set $\mathcal{U}_{N,q}$ in the full space $\Lambda^q\CC^N$. For every $C\in\mathcal{U}_{N,q}$,}
+{在全空间 $\Lambda^q\CC^N$ 中存在非空的 Zariski 稠密开集 $\mathcal{U}_{N,q}$。对每个 $C\in\mathcal{U}_{N,q}$，有}
+\begin{equation}\label{eq:window}
+  H_C^p=0\qquad\bi{\text{whenever}}{\text{只要}}\qquad |2p-N|>q .
+\end{equation}
+\bi{On this same set, simultaneously for every $0\le a<q$ with $\chi_a(N,q)\ne0$, one has $\Cent_{N,q}(a)=\{p_a\}$ and}
+{在同一开集上，对所有满足 $\chi_a(N,q)\ne0$ 的 $0\le a<q$，同时有 $\Cent_{N,q}(a)=\{p_a\}$ 且}
+\begin{equation}\label{eq:profile}
+  h_C^p=
+  \begin{cases}
+    |\chi_a(N,q)|,&p=p_a,\\
+    0,&p\ne p_a
+  \end{cases}
+  \qquad(p\in I_a).
+\end{equation}
+\bi{In the first range of \eqref{eq:range}, the upper endpoint is at least $3q+4$ for every odd $q\ge300$. For odd $q\ge 1250$ it is $3q+2\lfloor q/100\rfloor+2$.}
+{在式 \eqref{eq:range} 的第一个范围内，对每个奇数 $q\ge300$，上界至少为 $3q+4$。对奇数 $q\ge 1250$，该上界为 $3q+2\lfloor q/100\rfloor+2$。}
+\end{theorem}
+
+\bi{The open set may depend on $(N,q)$. It can be taken to be the nonvanishing set of a single nonzero polynomial. In particular the conclusion holds almost surely for any distribution absolutely continuous on the full complex coefficient space. No genericity assertion on a prescribed sparse subspace follows from this argument.}
+{开集可依赖于 $(N,q)$，并可取为单个非零多项式的非消失集。因此对全复系数空间上任意绝对连续的分布，结论几乎必然成立。这一论证不保证在预先指定的稀疏子空间内也有相同的一般性结论。}
+
+\begin{theorem}[\bi{Vanishing in larger dimensions}{更大维数中的消失}]\label{thm:low}
+\bi{For every odd $q\ge 300$ and every $N\ge q$, a single nonempty dense Zariski open subset of $E^qV_N$ gives}
+{对每个奇数 $q\ge 300$ 和每个 $N\ge q$，在 $E^qV_N$ 的同一个非空 Zariski 稠密开集上有}
+\begin{equation}\label{eq:low}
+  H_C^j=H_C^{N-j}=0
+  \quad\bi{\text{for all}}{\text{对所有}}\quad
+  0\le j\le q+s_0(q),\qquad 2j+q+1\le N .
+\end{equation}
+\end{theorem}
+
+\bi{An earlier report \cite{prior} covers $q\le N\le 3q+2$ for all odd $q\ge 3$. For odd $q\ge300$ our extension begins at $3q+3$. For odd $q\ge1250$ it contains $2\lfloor q/100\rfloor$ further dimensions. At a fixed $q$, Theorem~\ref{thm:low} continues to apply after the end of this interval, when it no longer controls every degree below the window.}
+{此前的报告 \cite{prior} 已覆盖所有奇数 $q\ge 3$ 的 $q\le N\le 3q+2$。对奇数 $q\ge300$，本文的增量从 $3q+3$ 开始。对奇数 $q\ge1250$，它包含新增的 $2\lfloor q/100\rfloor$ 个维数。固定 $q$ 后，定理~\ref{thm:low} 在该区间以外仍然适用，此时它已不能控制窗口下方的全部次数。}
+
+\input{interval}
+
+\bi{At $q=5$ the earlier coverage table \cite{coverage} goes through $N=41$ and includes $43,45,47,49,51,53,55$. Relative to that table our additions are all even $N$ from $42$ through $62$ and all odd $N$ from $57$ through $75$. Sections~\ref{sec:quintic}--\ref{sec:scope} prove the entire second range of \eqref{eq:range} without using the earlier table as a premise.}
+{在 $q=5$ 时，已有覆盖表 \cite{coverage} 的连续范围到 $N=41$，并包括 $43,45,47,49,51,53,55$。相较该表，本文新增从 $42$ 到 $62$ 的所有偶数 $N$，以及从 $57$ 到 $75$ 的所有奇数 $N$。第~\ref{sec:quintic} 至~\ref{sec:scope} 节独立证明 \eqref{eq:range} 的第二个范围，无需以旧表为前提。}
+
+\subsection{\bi{How a rank estimate decides exactness}{如何由秩估计判定正合性}}
+
+\bi{The two ranges use the same rank principle in opposite directions. For large $q$, a hypothetical class in one more dimension would force a cycle of impossibly low rank one dimension down. For $q=5$, we build a complex with controlled cohomology and use a perturbation to force the required increase in rank.}
+{两个区间的证明从相反方向运用同一秩原理。对大 $q$，若增加一维后仍有非零的上同调类，降回一维就会得到外乘秩低到不可能存在的循环。对 $q=5$，先构造可控制其上同调的复形，再用扰动迫使秩增加到所需大小。}
+
+\bi{In the first argument let $n=2p+q$, $p=q+s$. A cycle in degree $p$ in dimension $n+1$ projects to the kernel of a square matrix in dimension $n$. Estimating this kernel leaves a difficulty. It includes all incoming boundaries, and a bound on its dimension says little about any one representative. Lemma~\ref{lem:descent} changes that representative by a single boundary so that its multiplication rank $t$ can be bounded in terms of the kernel size. Theorem~\ref{thm:division} supplies the common multiplier that makes this change possible.}
+{在第一种论证中，设 $n=2p+q$、$p=q+s$。将 $n+1$ 维中的 $p$ 次循环投影到 $n$ 维，它就落在一个方阵的核中。单靠估计这个核还存在困难。核中包含全部入射边界，其维数界对某个具体代表元的信息很少。引理~\ref{lem:descent} 通过减去一个边界换取代表元，使其外乘秩 $t$ 受核维数控制。定理~\ref{thm:division} 给出实施这一步所需的公共乘子。}
+\bi{Two estimates can then be used independently. Theorem~\ref{thm:kernel} makes the square kernel exponentially small as a fraction of the ambient space. Theorem~\ref{thm:rank} forces every nonzero cycle to have large multiplication rank. Their incompatibility for the new representative is exactly what the sufficient condition \eqref{eq:test} measures.}
+{此后可分别证明两个估计。定理~\ref{thm:kernel} 给出方阵核所占比例的指数小上界。定理~\ref{thm:rank} 迫使每个非零循环都有很大的外乘秩。充分条件 \eqref{eq:test} 刻画了何时这两个估计无法在新代表元上同时成立。}
+
+\bi{For $q=5$ the spaces on which we start are much smaller. Their cohomology occupies four consecutive degrees. A quintic perturbation on a tensor product of these spaces must carry the classes below the window injectively to classes five degrees higher. By Lemma~\ref{lem:deform}, each such injection guarantees the entire rank increase required in that degree. The problem becomes one of separating the images of several summands of a kernel. In particular the obstruction to an invertible cubic in dimension $17$ dictates the extra projections in Sections~\ref{sec:three} and~\ref{sec:weak-four}.}
+{对 $q=5$，出发点是维数小得多的空间。其上同调只占连续四个次数。我们在这些空间的张量积上构造五次扰动，将窗口下方的类单射到高五次的类中。由引理~\ref{lem:deform}，这样的单射恰好保证该次所需的秩增量。问题由此归结为如何分开核中若干直和分量的像。特别地，$17$ 维时三次外乘不可能可逆，这正是第~\ref{sec:three}、\ref{sec:weak-four} 节需要额外投影的原因。}

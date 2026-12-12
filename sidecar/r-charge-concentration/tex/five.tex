@@ -1,0 +1,284 @@
+\section{\bi{Five blocks in odd dimension}{奇维的五块构造}}\label{sec:five}
+
+\bi{With five blocks we need injectivity through relative degree four.
+In the new degree, every summand of the kernel will contain at least three factors of type $B$.
+Keeping one of them fixed lets us apply the four-block calculation to the other factors.}
+{采用五块时，需要将单射性证明到相对四次。
+在这个新增的次数上，核的每个直和分量都将含有至少三个 $B$ 型因子。
+保留其中一个因子，就能对其余因子应用四块构造中的计算。}
+
+\begin{lemma}\label{lem:five}
+\bi{For $1\le i\le 5$ let $\dim V_{i}=2m_{i}+3$.
+Assume that each block has a quintic $C_{i}$ with cohomology supported in $[m_{i},m_{i}+3]$ and forms $L_{i},M_{i},N_{i},P_{i},v_{i},w_{i}$ satisfying the local hypotheses of Lemma~\ref{lem:four}, including \eqref{eq:four-linear}.
+Put}
+{对 $1\le i\le 5$，设 $\dim V_{i}=2m_{i}+3$。
+假设每一块中都有上同调支撑在 $[m_{i},m_{i}+3]$ 中的五次形式 $C_{i}$，并有满足引理~\ref{lem:four} 中各项局部假设的形式 $L_{i},M_{i},N_{i},P_{i},v_{i},w_{i}$，其中包括 \eqref{eq:four-linear}。
+令}
+\begin{equation*}
+    V=\bigoplus_{i=1}^{5}V_{i},\qquad
+    m=\sum_{i=1}^{5}m_{i},\qquad N=\dim V=2m+15.
+\end{equation*}
+\bi{The cohomology of a general quintic on $V$ is supported in}
+{则 $V$ 上一般五次形式的上同调支撑在}
+\begin{equation*}
+    [m+5,m+10]=\left[\frac{N-5}{2},\frac{N+5}{2}\right].
+\end{equation*}
+\bi{In particular, \eqref{eq:window} and \eqref{eq:profile} hold for $q=5$ in dimension $N$ on a common nonempty Zariski open set.}
+{特别地，对 $q=5$ 和维数 $N$，\eqref{eq:window} 与 \eqref{eq:profile} 在同一个非空 Zariski 开集上成立。}
+\end{lemma}
+
+\bi{Set $\Omega=\sum_{i=1}^{5}C_{i}$ and $H[r]=H_{\Omega}^{m+r}$.
+The tensor product decomposition in Lemma~\ref{lem:four} gives $H[r]=0$ outside $0\le r\le 15$.
+We use the same active parts, complementary spaces $B_{i},D_{i}$ and signs $\widehat{Y}_{i}=(-1)^{\sum_{h<i}m_{h}}Y_{i}$ for odd forms.
+Our goal is a single quintic inducing injections $H[r]\to H[r+5]$ for $0\le r\le 4$.}
+{置 $\Omega=\sum_{i=1}^{5}C_{i}$，$H[r]=H_{\Omega}^{m+r}$。
+由引理~\ref{lem:four} 中的张量积分解，在 $0\le r\le 15$ 以外均有 $H[r]=0$。
+沿用其中的活动部分、补空间 $B_{i},D_{i}$ 及奇次形式的符号修正 $\widehat{Y}_{i}=(-1)^{\sum_{h<i}m_{h}}Y_{i}$。
+我们的目标是找出同一个五次形式，使其对 $0\le r\le 4$ 都诱导单射 $H[r]\to H[r+5]$。}
+
+\subsection{\bi{The kernel in relative degree four}{相对四次的核}}
+
+\bi{Use the main quintic $F_{0}$ of \eqref{eq:four-primary} with all five indices and take}
+{在 \eqref{eq:four-primary} 的主五次形式 $F_{0}$ 中对五个指标求和，取}
+\begin{equation*}
+    \alpha_{ij}=i^{j-1}\quad (i\ne j),\qquad
+    \ell_{ij}=\alpha_{ij}e_{i}+\alpha_{ji}e_{j}.
+\end{equation*}
+\bi{On each triangle the determinant of the three forms is, up to sign, a sum of two strictly positive products.
+For four distinct indices with $s<t$ and $a<b$ we have}
+{在每个三角形上，三条一次形式的行列式略去整体符号后是两个严格为正的乘积之和。
+对满足 $s<t$ 和 $a<b$ 的四个互异指标，有}
+\begin{equation}\label{eq:five-minor}
+    \Delta_{ab}^{st}
+    =\alpha_{sa}\alpha_{tb}-\alpha_{sb}\alpha_{ta}
+    =(st)^{a-1}\bigl(t^{b-a}-s^{b-a}\bigr)>0.
+\end{equation}
+\bi{Thus the conditions used for \eqref{eq:four-primary} hold on every four-element subset of the original labels.}
+{所以在原标号的每个四元子集上，\eqref{eq:four-primary} 所需的条件都成立。}
+
+\bi{Suppose first that all five blocks are active.
+Work one coordinate at a time in $\bigotimes_{i=1}^{5}A_{i}$, so the coefficients below are complex scalars.
+Multiplication by $\sum_{i<j}f_{i}f_{j}\ell_{ij}$ adds exactly two $f$ factors to every surviving monomial.
+We can treat inputs with zero, one and two such factors separately.
+If an input without $f$ factors lies in the kernel, every $\ell_{ij}$ annihilates it.
+These forms span all five odd directions, so a nonzero common annihilator would have degree at least five.}
+{先设五块都活动。
+在 $\bigotimes_{i=1}^{5}A_{i}$ 中逐坐标计算，所以下面的系数均为复标量。
+乘以 $\sum_{i<j}f_{i}f_{j}\ell_{ij}$ 后，每个非零的单项式都恰好多出两个 $f$ 因子。
+因此可分别考察含零个、一个和两个这类因子的输入。
+若不含 $f$ 因子的输入在核中，则每个 $\ell_{ij}$ 都将它消去。
+这些形式张成全部五个奇方向，故被它们同时消去的非零元至少是五次。}
+
+\bi{For an input $\sum_{i}f_{i}u_{i}$, each triple of distinct indices gives the equation}
+{对输入 $\sum_{i}f_{i}u_{i}$，每个互异的指标三元组都给出方程}
+\begin{equation}\label{eq:five-triangle}
+    \ell_{jk}u_{i}+\ell_{ik}u_{j}+\ell_{ij}u_{k}=0.
+\end{equation}
+\bi{For $u_{i}$ of degree zero or one, restrict the equations to any four indices by setting the omitted odd symbol to zero.
+The argument for \eqref{eq:four-triangle} gives zero on each restriction, and every coefficient occurs on some restriction.
+If the $u_{i}$ have degree two, let $s,t$ be the two indices outside $\{i,j,k\}$.
+The terms containing both $e_{s}$ and $e_{t}$ in \eqref{eq:five-triangle} give a linear relation among the three forms of the triangle.
+Their independence forces the $e_{s}e_{t}$ coefficients of $u_{i},u_{j},u_{k}$ to vanish.
+Varying the triangle shows that $u_{i}=e_{i}\sum_{t\ne i}h_{it}e_{t}$.
+For fixed distinct $i,j,t$, comparing the coefficient of $e_{i}e_{j}e_{t}$ gives}
+{当 $u_{i}$ 为零次或一次时，任取四个指标，令遗漏的奇符号为零，考察这四个指标上的方程。
+由 \eqref{eq:four-triangle} 的论证，每次限制都只得到零解，而每个系数都出现在某次限制中。
+若 $u_{i}$ 为二次，令 $s,t$ 为 $\{i,j,k\}$ 之外的两个指标。
+式 \eqref{eq:five-triangle} 中同时含 $e_{s}$ 和 $e_{t}$ 的各项给出三角形上三条一次形式的一个线性关系。
+由线性无关性，$u_{i},u_{j},u_{k}$ 的 $e_{s}e_{t}$ 系数都为零。
+遍历三角形可知 $u_{i}=e_{i}\sum_{t\ne i}h_{it}e_{t}$。
+固定互异的 $i,j,t$，比较 $e_{i}e_{j}e_{t}$ 的系数，得}
+\begin{equation*}
+    \alpha_{jk}h_{it}=\alpha_{ik}h_{jt}
+    \qquad (k\notin\{i,j,t\}).
+\end{equation*}
+\bi{The two choices of $k$ give independent equations by \eqref{eq:five-minor}, so all $h_{it}$ vanish.}
+{由 \eqref{eq:five-minor}，两种 $k$ 的选取给出两个独立方程，故全部 $h_{it}$ 为零。}
+
+\bi{An input with two even factors is $\sum_{a<b}f_{a}f_{b}b_{ab}$, with the subscripts on $b_{ab}$ unordered.
+For a triangle $a<b<c$ write $s<t$ for the two remaining labels.
+Taking the coefficient of $f_{a}f_{b}f_{c}f_{r}e_{r}$ for $r=s,t$ gives}
+{含两个偶因子的输入为 $\sum_{a<b}f_{a}f_{b}b_{ab}$，其中 $b_{ab}$ 的下标不分次序。
+对三角形 $a<b<c$，将其余两个标号记为 $s<t$。
+依次取 $r=s,t$，比较 $f_{a}f_{b}f_{c}f_{r}e_{r}$ 的系数，得}
+\begin{equation*}
+    \begin{pmatrix}
+        \alpha_{sa}&\alpha_{sb}&\alpha_{sc}\\
+        \alpha_{ta}&\alpha_{tb}&\alpha_{tc}
+    \end{pmatrix}
+    \begin{pmatrix}
+        b_{bc}\\ b_{ac}\\ b_{ab}
+    \end{pmatrix}=0.
+\end{equation*}
+\bi{By \eqref{eq:five-minor} the kernel is the complex line spanned by}
+{由 \eqref{eq:five-minor}，这个矩阵的核是下列向量张成的复直线}
+\begin{equation*}
+    \bigl(\Delta_{bc}^{st},-\Delta_{ac}^{st},\Delta_{ab}^{st}\bigr).
+\end{equation*}
+\bi{For the two distinct positive parameters $s<t$, the ratio of the second coordinate to the third in any nonzero kernel vector is strictly negative real, independently of the common complex multiplier.
+If any edge coefficient is nonzero, all three coefficients on every triangle containing that edge are nonzero.
+Since each pair of incident edges belongs to a triangle, this propagates to all edges.
+The triangles $123,134,124$ would then give}
+{对两个不同的正参数 $s<t$，任一非零核向量的第二坐标与第三坐标之比都是严格的负实数，与共同的复倍数无关。
+若某条边的系数非零，则包含这条边的每个三角形上，三个系数都非零。
+任意两条有公共顶点的边都在某个三角形中，因此全部边的系数都非零。
+对 $123,134,124$ 三个三角形应用上述比值结论，便有}
+\begin{equation*}
+    \frac{b_{13}}{b_{12}}<0,\qquad
+    \frac{b_{14}}{b_{13}}<0,\qquad
+    \frac{b_{14}}{b_{12}}<0.
+\end{equation*}
+\bi{This is impossible because the first two ratios multiply to the third.
+This proves injectivity on the active part.}
+{前两个比值的乘积等于第三个，故这三个不等式不能同时成立。
+这就证明了活动部分上的单射性。}
+
+\bi{As in the four-block construction, $\bar{F}_{0}$ preserves the choice of active and complementary parts.
+One complementary factor leaves four active blocks in degree at most three, and two leave three active blocks in degree at most two.
+The active calculations in Lemma~\ref{lem:four} give injectivity in both cases.
+With three complementary factors, only the edge between the remaining two blocks acts.
+Its action is injective on scalars, the only possible inputs on that edge if any complementary factor is a $D$.
+Three $B$ factors also allow an input of degree one on the edge, where the kernel is the span of the edge form.
+Four complementary factors must all be of type $B$ and leave no active pair.}
+{与四块构造相同，$\bar{F}_{0}$ 保持活动部分和补空间的选择。
+一个补空间因子留下次数至多三的四个活动块，两个则留下次数至多二的三个活动块。
+引理~\ref{lem:four} 中对活动部分的计算给出这两种情形下的单射性。
+若有三个补空间因子，则只剩连接其余两块的那条边起作用。
+这条边在标量上单射，而只要某个补空间因子为 $D$，边上就只能有标量输入。
+三个 $B$ 因子还允许边上有一次输入，此时核由该边的一次形式张成。
+四个补空间因子只能全为 $B$ 型，此时已没有活动的指标对。}
+
+\bi{Thus $\bar{F}_{0}$ is injective on $H[0],\ldots,H[3]$.
+Its kernel $\mathcal{K}$ on $H[4]$ is the direct sum of the following ten and five spaces, respectively, with unordered subscripts and all five labels distinct}
+{所以 $\bar{F}_{0}$ 在 $H[0],\ldots,H[3]$ 上单射。
+它在 $H[4]$ 上的核 $\mathcal{K}$ 是下列两类空间的直和，分别有十个和五个，其中下标不分次序，五个标号互异}
+\begin{equation}\label{eq:five-kernel}
+\begin{aligned}
+    R_{ijk}
+       &=(B_{i}\otimes B_{j}\otimes B_{k}\otimes A_{l}\otimes A_{s})\ell_{ls},\\
+    T'_{ijkl}
+       &=B_{i}\otimes B_{j}\otimes B_{k}\otimes B_{l}\otimes A_{s}.
+\end{aligned}
+\end{equation}
+
+\subsection{\bi{Retaining one complementary factor}{保留一个补空间因子}}
+
+\begin{proof}[\bi{Proof of Lemma~\ref{lem:five}}{引理~\ref{lem:five} 的证明}]
+\bi{For each ordered triple $(i,j,k)$ of distinct labels allow the following terms, with a separate scalar coefficient for every term}
+{对每个由互异标号组成的有序三元组 $(i,j,k)$，允许使用下列各项，每项各配一个独立的标量系数}
+\begin{equation*}
+\begin{aligned}
+    F_{R}&=\sum_{i,j,k}
+       \bigl(c_{ijk}M_{i}L_{k}\widehat{v}_{j}
+             +c'_{ijk}N_{i}L_{k}\widehat{w}_{j}\bigr),\\
+    F_{T}&=\sum_{i,j,k}
+       \bigl(d_{ijk}M_{i}M_{k}\widehat{v}_{j}
+             +d'_{ijk}N_{i}M_{k}\widehat{w}_{j}\bigr),\\
+    F_{1}&=F_{R}+\delta F_{T}.
+\end{aligned}
+\end{equation*}
+\bi{In the first term of $F_{T}$ take only $i<k$ to count each product once.
+Write $\theta$ for the tuple of all coefficients $c_{ijk},c'_{ijk},d_{ijk},d'_{ijk}$.
+On any four labels this family includes every choice made in \eqref{eq:four-perturb}.}
+{在 $F_{T}$ 的第一项中只取 $i<k$，使每个乘积只出现一次。
+用 $\theta$ 表示全体系数 $c_{ijk},c'_{ijk},d_{ijk},d'_{ijk}$ 组成的参数。
+在任意四个标号上，这族形式包含 \eqref{eq:four-perturb} 中所作的全部选择。}
+
+\bi{Fix a label $h$.
+Let $\mathcal{K}_{h}\subseteq\mathcal{K}$ be the sum of the summands in \eqref{eq:five-kernel} containing $B_{h}$, and let $\mathcal{K}^{(h)}$ denote the kernel in \eqref{eq:four-kernel} for the other four blocks.
+Moving $B_{h}$ to the front with the relative Koszul sign identifies}
+{固定标号 $h$。
+令 $\mathcal{K}_{h}\subseteq\mathcal{K}$ 为 \eqref{eq:five-kernel} 中含 $B_{h}$ 的各直和项之和，用 $\mathcal{K}^{(h)}$ 表示其余四块在 \eqref{eq:four-kernel} 中的核。
+将 $B_{h}$ 按相对次数的 Koszul 符号移到最前，得到}
+\begin{equation*}
+    \mathcal{K}_{h}\simeq B_{h}\otimes\mathcal{K}^{(h)}.
+\end{equation*}
+\bi{On $H[9]$ define $\Pi^{(h)}$ by keeping $B_{h}$ in the indicated block and applying the four-block quotient projections \eqref{eq:four-quotient} to the rest.
+More explicitly, for each $j\ne h$ we keep $D_{j}$ and require the remaining three blocks to be active with exactly two $f$ factors.
+On those three blocks the odd part has degree two.
+We divide out the triples $(Xz,Yz,Zz)$, where $X,Y,Z$ are the three edge forms and $z$ ranges over their span.
+Indeed the only inputs reaching this projection under $\bar{F}_{0}$ have the same $B_{h},D_{j}$ factors and one odd symbol on the active triangle.
+Thus $\Pi^{(h)}$ annihilates the image of $\bar{F}_{0}$ from $H[4]$.}
+{在 $H[9]$ 上定义 $\Pi^{(h)}$，保留指定块中的 $B_{h}$，对其余四块应用 \eqref{eq:four-quotient} 的商投影。
+具体地，对每个 $j\ne h$ 保留 $D_{j}$，并要求剩下三块都活动且恰含两个 $f$ 因子。
+这三块的奇符号部分为二次。
+把三条边对应的一次形式记作 $X,Y,Z$，模去所有 $(Xz,Yz,Zz)$，其中 $z$ 遍历这三条一次形式张成的空间。
+事实上，在 $\bar{F}_{0}$ 下能到达此投影的输入只能带有同样的 $B_{h},D_{j}$ 因子，并在活动三角形上带有一个奇符号。
+所以 $\Pi^{(h)}$ 消去 $\bar{F}_{0}$ 从 $H[4]$ 出发的像。}
+
+\bi{Apply all five projections to $\bar{F}_{1}|_{\mathcal{K}}$.
+On a $T'$ summand, each term of $F_{R}$ leaves at least two of the four $B$ factors whenever it is nonzero, since $L$ annihilates $B$.
+All projections discard these outputs.
+We may therefore divide the projected $T'$ columns by $\delta$ for $\delta\ne0$, as in \eqref{eq:four-scale}.
+The resulting matrix is polynomial in $\delta$.
+Its value at zero uses just $F_{R}$ on the $R$ summands and $F_{T}$ on the $T'$ summands.
+Write $\Phi_{h}(\theta)$ for the component of this limiting matrix in the projection $\Pi^{(h)}$.}
+{将全部五个投影用于 $\bar{F}_{1}|_{\mathcal{K}}$。
+在 $T'$ 直和项上，由于 $L$ 消去 $B$，$F_{R}$ 的每个非零贡献都至少保留四个 $B$ 因子中的两个。
+所有投影都舍去这些输出。
+因此与 \eqref{eq:four-scale} 一样，当 $\delta\ne0$ 时可将投影后的 $T'$ 列除以 $\delta$。
+所得矩阵的各项都是 $\delta$ 的多项式。
+在零点只剩 $F_{R}$ 对 $R$ 各项的作用和 $F_{T}$ 对 $T'$ 各项的作用。
+将这个极限矩阵在投影 $\Pi^{(h)}$ 中的分量记为 $\Phi_{h}(\theta)$。}
+
+\bi{For an $R$ input to contribute to $\Phi_{h}(\theta)$, two of its three $B$ factors must leave their complementary spaces.
+One must receive $M$ or $N$ and the other a linear form, since $L$ must act on an active block.
+The $M$ or $N$ output lies in $T$, while the linear form must contribute the selected $D_{j}$.
+For a $T'$ input, all three factors of a term of $F_{T}$ must act on three distinct $B$ factors, again with the linear form supplying $D_{j}$.
+In either case the unique surviving $B_{h}$ is an original factor untouched by the term.
+In particular $\Phi_{h}(\theta)$ vanishes on every summand outside $\mathcal{K}_{h}$.}
+{要使 $R$ 中的输入对 $\Phi_{h}(\theta)$ 有贡献，原来的三个 $B$ 因子中必须有两个离开各自的补空间。
+由于 $L$ 必须作用在活动块上，这两个因子之一须由 $M$ 或 $N$ 作用，另一个须由一次形式作用。
+$M$ 或 $N$ 的输出属于 $T$，一次形式必须给出所选的 $D_{j}$。
+对 $T'$ 中的输入，$F_{T}$ 每项的三个因子都须作用在三个不同的 $B$ 因子上，也由一次形式给出 $D_{j}$。
+两种情形下，唯一留下的 $B_{h}$ 都是原有且未被该项作用的因子。
+特别地，$\Phi_{h}(\theta)$ 在 $\mathcal{K}_{h}$ 以外的每个直和项上都是零。}
+
+\bi{For this fixed $h$, specialize the coefficients of terms avoiding $h$ as in \eqref{eq:four-perturb} on the other four labels, setting unused coefficients to zero.
+Use the choice of $\lambda$ in the proof of Lemma~\ref{lem:four} and denote the resulting parameters by $\theta_{h}$.
+Write $Q^{(h)}$ for the right-hand matrix of \eqref{eq:four-scale} on those four blocks at $\delta=0$.
+Moving $B_{h}$ to the front in both source and target gives}
+{对固定的 $h$，按其余四个标号上的 \eqref{eq:four-perturb} 特化避开 $h$ 的各项系数，未用的系数置零。
+采用引理~\ref{lem:four} 证明中对 $\lambda$ 的选取，将所得参数记为 $\theta_{h}$。
+记这四块在 \eqref{eq:four-scale} 右端取 $\delta=0$ 时所得的矩阵为 $Q^{(h)}$。
+在源和靶中都将 $B_{h}$ 移到最前，得到}
+\begin{equation*}
+    \Phi_{h}(\theta_{h})|_{\mathcal{K}_{h}}
+       =-\operatorname{id}_{B_{h}}\otimes Q^{(h)}.
+\end{equation*}
+\bi{The minus sign comes from passing the odd factor $B_{h}$ once with each quintic.
+Since $Q^{(h)}$ is injective, this gives injectivity on $\mathcal{K}_{h}$.}
+{负号来自每个五次形式都要越过一次奇因子 $B_{h}$。
+由于 $Q^{(h)}$ 单射，这就给出了 $\mathcal{K}_{h}$ 上的单射性。}
+
+\bi{Consequently each of the five requirements that $\Phi_{h}(\theta)|_{\mathcal{K}_{h}}$ be injective holds on a nonempty Zariski open subset of the same affine coefficient space.
+The space is irreducible, so we can choose one $\theta$ in their intersection.
+A vector killed by every $\Phi_{h}(\theta)$ has zero component in $\mathcal{K}_{h}$ for each $h$.
+Every summand of \eqref{eq:five-kernel} occurs in at least one such space, so the limiting matrix is injective.}
+{因此，要求 $\Phi_{h}(\theta)|_{\mathcal{K}_{h}}$ 单射的五个条件，各自在同一个仿射系数空间的非空 Zariski 开集上成立。
+由于该空间不可约，可以在这些开集的交集中选取同一个 $\theta$。
+若一个向量被全部 $\Phi_{h}(\theta)$ 消去，则对每个 $h$，它在 $\mathcal{K}_{h}$ 中的分量都为零。
+式 \eqref{eq:five-kernel} 的每一项都出现在至少一个这样的空间中，故极限矩阵单射。}
+
+\bi{A full column minor stays nonzero for general $\delta\ne0$.
+Undoing the column scaling gives injectivity of the projected map and hence of the map induced by $\bar{F}_{1}$ from the kernel to the cokernel of $\bar{F}_{0}$ in relative degree four.
+By Lemma~\ref{lem:deform}, $F=F_{0}+tF_{1}$ induces an injection in that degree for general $t$.
+The four lower degrees were already injective at $t=0$, so a single $t$ works for all five degrees.}
+{对一般的 $\delta\ne0$，某个阶数等于列数的子式仍非零。
+撤销列缩放后，投影所得的映射仍单射，故在相对四次，$\bar{F}_{1}$ 诱导从 $\bar{F}_{0}$ 的核到其余核的单射。
+由引理~\ref{lem:deform}，对一般的 $t$，$F=F_{0}+tF_{1}$ 在该次诱导单射。
+更低的四个次数在 $t=0$ 时已有单射性，因此同一个 $t$ 可兼顾全部五个次数。}
+
+\bi{Apply Lemma~\ref{lem:deform} once more to $\Omega+\epsilon F$.
+For general $\epsilon$ the cohomology vanishes from degree $m$ through $m+4$, and vanishing below $m$ persists by openness.
+Duality gives vanishing above $m+10$.
+By \eqref{eq:dimension} this proves \eqref{eq:window} on a nonempty open set in the full coefficient space.
+The two endpoints belong to one residue of index zero.
+Lemma~\ref{lem:center} and \eqref{eq:euler} give \eqref{eq:profile} for all residues of nonzero index on the same open set.}
+{再将引理~\ref{lem:deform} 用于 $\Omega+\epsilon F$。
+对一般的 $\epsilon$，从 $m$ 次到 $m+4$ 次的上同调都消失，低于 $m$ 次的消失性由开性保持。
+对偶性给出高于 $m+10$ 次的消失。
+由 \eqref{eq:dimension}，这就在全系数空间的非空开集上证明了 \eqref{eq:window}。
+两个端点属于同一个指标为零的剩余类。
+由引理~\ref{lem:center} 及 \eqref{eq:euler}，全部非零指标类在同一开集上满足 \eqref{eq:profile}。}
+\end{proof}

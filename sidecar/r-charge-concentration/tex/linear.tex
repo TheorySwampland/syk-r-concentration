@@ -1,0 +1,55 @@
+\subsection{\bi{Linear forms on the complementary space}{补空间上的一次外乘}}\label{sec:lin}
+
+\bi{There is another way to raise the dimension. With four blocks, a quadratic and a cubic on their own leave a kernel in the third relative degree. To remove it we use the actual action of a linear form between two complementary spaces.}
+{还可以另用一种方法升维。拼接四个块时，单用二次形式与三次形式，会在相对次数三留下一个核。为消去这个核，下面利用一次形式在两个补空间之间诱导的实际作用。}
+
+\begin{lemma}\label{lem:linear}
+\bi{Use the forms in \eqref{eq:coeff} for $n=13,15$. Write $B=\ker(L\colon J\to T)$ and define}
+{对 $n=13,15$，使用 \eqref{eq:coeff} 中的形式。记 $B=\ker(L\colon J\to T)$，定义}
+\begin{equation}\label{eq:rho}
+     \rho(y)\colon B\longrightarrow K/LA,\qquad
+     b\longmapsto yb\bmod LA,\qquad
+     U=\ker\rho(v).
+\end{equation}
+\bi{Then $\dim U\le1$ for $n=13$, and $U=0$ for $n=15$. With $N_0=Q(2,-1,73)$, both maps below are injective.}
+{当 $n=13$ 时有 $\dim U\le1$，当 $n=15$ 时有 $U=0$。取 $N_0=Q(2,-1,73)$，则下列两个映射都是单射。}
+\begin{equation}\label{eq:linear}
+  \rho(u)|_U\colon U\longrightarrow K/LA,\qquad
+  U\oplus U\longrightarrow T,\qquad (b,b')\longmapsto Mb+N_0b'.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\bi{Represent a class in $U$ by a cycle $b\in E^{m+1}$, using $a\in E^m$, $h\in E^{m-2}$, $k\in E^{m-3}$ as auxiliary variables. Consider}
+{用循环 $b\in E^{m+1}$ 表示 $U$ 中的一个类，取 $a\in E^m$、$h\in E^{m-2}$、$k\in E^{m-3}$ 为辅助变量，考察}
+\begin{equation}\label{eq:kernel-test}
+   \Phi(b,a,h,k)=(Cb,Ca,Lb+Ch,vb+La+Ck).
+\end{equation}
+\bi{The map $(b,a,h,k)\mapsto[b]$ from $\ker\Phi$ onto $U$ is surjective by definition. In its kernel $b$ is a boundary, so $La$ is a boundary and injectivity of $L$ on $A$ makes $a$ a boundary. Conversely any such pair of boundaries works and uniquely determines $h,k$, by low-degree injectivity of $C$. Thus the excess dimension of $\ker\Phi$ over $U$ is}
+{由定义，映射 $(b,a,h,k)\mapsto[b]$ 将 $\ker\Phi$ 满射到 $U$。在它的核中，$b$ 为边界，故 $La$ 也是边界，由 $L$ 在 $A$ 上单射知 $a$ 为边界。反过来，任取两个这样的边界都满足要求，且因 $C$ 在低次单射而唯一确定 $h,k$。所以 $\ker\Phi$ 比 $U$ 多出的维数为}
+\[
+   d_n=\binom{n}{m-4}+\binom{n}{m-5},\qquad d_{13}=14,\qquad d_{15}=120.
+\]
+
+\bi{For the first map of \eqref{eq:linear} append to $\Phi$ the outputs $(Ca',ub+La'+Ck')$ with new inputs $a',k'$ of the same degrees as $a,k$. Call this system $\Phi_1$. The second map requires two independent copies of $\Phi$ followed by the output $Mb+N_0b'+Ch_0$ with a fresh variable $h_0\in E^{m-2}$, giving $\Phi_2$. In this notation $b'$ is the first input of the second copy. The two systems have kernel dimensions equal to the respective nullities in \eqref{eq:linear} plus $d_n+\binom{n}{m-5}$ and $2d_n$. Indeed the additional $a'$ must be a boundary when $[b]=0$, and the auxiliary preimages of boundaries are unique.}
+{对 \eqref{eq:linear} 的第一个映射，在 $\Phi$ 后添入输出 $(Ca',ub+La'+Ck')$，新输入 $a',k'$ 与 $a,k$ 分别同次，记此系统为 $\Phi_1$。第二个映射要求两份独立的 $\Phi$，再添入输出 $Mb+N_0b'+Ch_0$，其中 $h_0\in E^{m-2}$ 是新变量，所得系统记为 $\Phi_2$。这里 $b'$ 是第二份的首个输入。两个系统的核维数分别等于 \eqref{eq:linear} 中相应映射的核维数加上 $d_n+\binom{n}{m-5}$ 与 $2d_n$。这是因为当 $[b]=0$ 时，新增的 $a'$ 也必为边界，而每个作为辅助变量的边界原像都唯一。}
+
+\bi{Use the minor rule of Lemma~\ref{lem:seed}. In each copy of $\Phi$ all four inputs have the same weight. If the first weight is $r$, the extra inputs of $\Phi_1$ have weight $r+1$. In $\Phi_2$ the second copy has weight $r+2$ and the final input has weight $r+1$.}
+{使用引理~\ref{lem:seed} 中的子式计算规则。每份 $\Phi$ 的四个输入同权。设第一份的权为 $r$，则 $\Phi_1$ 的新增输入权为 $r+1$。在 $\Phi_2$ 中，第二份的权为 $r+2$，最后一个输入的权为 $r+1$。}
+\begin{center}
+  \small
+  \renewcommand{\arraystretch}{1.10}
+  \begin{tabular*}{0.96\linewidth}{@{\extracolsep{\fill}}rlrrrr@{}}
+    \toprule
+    $n$ & \bi{Test}{检验} & \bi{Columns}{列数} & \bi{Order}{阶数} & \bi{Residue}{余数} & \bi{Block}{分块}\\
+    \midrule
+    $13$ & $\Phi$ & $3367$ & $3352$ & $82$ & $259\times259$\\
+         & $\Phi_1$ & $4732$ & $4717$ & $301$ & $413\times364$\\
+         & $\Phi_2$ & $7020$ & $6992$ & $928$ & $617\times540$\\
+    $15$ & $\Phi$ & $13260$ & $13140$ & $228$ & $886\times886$\\
+    \bottomrule
+  \end{tabular*}
+\end{center}
+\bi{The bounds on $\dim U$ follow by subtracting $d_n$. For $n=13$ the column deficits for $\Phi_1,\Phi_2$ are exactly $15,28$, exhausting the boundary dimensions. For $n=15$ both assertions in \eqref{eq:linear} are vacuous.}
+{减去 $d_n$ 即得 $\dim U$ 的上界。当 $n=13$ 时，$\Phi_1,\Phi_2$ 的列数减去所列子式阶数恰为 $15,28$，全由边界占尽。当 $n=15$ 时，\eqref{eq:linear} 中两项的源空间都为零。}
+\end{proof}

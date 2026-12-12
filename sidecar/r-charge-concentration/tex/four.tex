@@ -1,0 +1,401 @@
+\section{\bi{A deformation of four blocks}{四个块的形变}}\label{sec:four}
+
+\begin{lemma}\label{lem:four}
+\bi{For $1\le i\le4$ let $\dim V_{i}=2m_{i}+3$ and let $C_{i}\in E^{5}V_{i}$ have cohomology supported in $[m_{i},m_{i}+3]$.
+Write $A_{i},J_{i},K_{i},T_{i}$ for its four successive groups.
+In each block take quadratics $L_{i},M_{i},N_{i}$, a cubic $P_{i}$ and linear forms $v_{i},w_{i}$.
+Assume that}
+{对 $1\le i\le4$，设 $\dim V_{i}=2m_{i}+3$，且 $C_{i}\in E^{5}V_{i}$ 的上同调支撑在 $[m_{i},m_{i}+3]$ 中。
+依次记这四次的上同调群为 $A_{i},J_{i},K_{i},T_{i}$。
+在每一块中取二次形式 $L_{i},M_{i},N_{i}$、三次形式 $P_{i}$ 和一次形式 $v_{i},w_{i}$。
+假设}
+\begin{equation*}
+    L_{i}\colon A_{i}\hookrightarrow K_{i},\qquad
+    (L_{i},M_{i})\colon J_{i}\hookrightarrow T_{i}^{\oplus 2},\qquad
+    P_{i}\colon A_{i}\xrightarrow{\sim}T_{i}.
+\end{equation*}
+\bi{For $y\in V_{i}$ define}{对 $y\in V_{i}$ 定义}
+\begin{equation*}
+\begin{aligned}
+    B_{i}&=\ker(L_{i}\colon J_{i}\to T_{i}),&
+    \bar{D}_{i}&=K_{i}/L_{i}A_{i},\\
+    \rho_{i}(y)&\colon B_{i}\to\bar{D}_{i},\quad b\mapsto yb\bmod L_{i}A_{i},&
+    U_{i}&=\ker\rho_{i}(v_{i}).
+\end{aligned}
+\end{equation*}
+\bi{Suppose the following two maps are injective in each block}
+{假设每一块中的下列两个映射都为单射}
+\begin{equation}\label{eq:four-linear}
+    (\rho_{i}(v_{i}),\rho_{i}(w_{i}))\colon B_{i}\to\bar{D}_{i}^{\oplus 2},
+    \qquad
+    U_{i}^{\oplus 2}\to T_{i},\quad (b,b')\mapsto M_{i}b+N_{i}b'.
+\end{equation}
+\bi{Set $m=\sum_{i=1}^{4}m_{i}$ and $V=\bigoplus_{i=1}^{4}V_{i}$.
+Then $N=\dim V=2m+12$, and the cohomology of a general quintic on $V$ is supported in}
+{令 $m=\sum_{i=1}^{4}m_{i}$，$V=\bigoplus_{i=1}^{4}V_{i}$。
+则 $N=\dim V=2m+12$，且 $V$ 上一般五次形式的上同调支撑在}
+\begin{equation*}
+    [m+4,m+8]=[N/2-2,N/2+2].
+\end{equation*}
+\bi{In particular, for $q=5$ and each of the dimensions $N$ and $N+1$, there is a nonempty dense Zariski open set in the full coefficient space on which \eqref{eq:window} and \eqref{eq:profile} hold simultaneously.}
+{特别地，当 $q=5$ 时，在 $N$ 和 $N+1$ 两个维数的全系数空间中各有一个非空 Zariski 稠密开集，使 \eqref{eq:window} 与 \eqref{eq:profile} 同时成立。}
+\end{lemma}
+
+\bi{Put $\Omega=\sum_{i=1}^{4}C_{i}$.
+Exterior product in block order identifies $H_{\Omega}^{\bullet}$ with $\bigotimes_{i=1}^{4}H_{C_{i}}^{\bullet}$.
+Indeed each complex splits into representatives and contractible pairs, and any tensor summand containing such a pair contracts by the signed inverse on that pair.
+Thus $H[r]=H_{\Omega}^{m+r}$ vanishes outside $0\le r\le12$.
+By Lemma~\ref{lem:deform} and duality, it suffices to construct a single quintic inducing injections $H[r]\to H[r+5]$ for $0\le r\le3$.}
+{令 $\Omega=\sum_{i=1}^{4}C_{i}$。
+按块的次序作外积，将 $H_{\Omega}^{\bullet}$ 与 $\bigotimes_{i=1}^{4}H_{C_{i}}^{\bullet}$ 等同。
+事实上，每个复形都分裂为代表元空间与若干可缩的两项复形，任何含有这种两项复形的张量积分量都可用对应的逆映射配以符号作收缩。
+因此 $H[r]=H_{\Omega}^{m+r}$ 在 $0\le r\le12$ 之外消失。
+由引理~\ref{lem:deform} 及对偶性，只需构造同一个五次形式，使其对 $0\le r\le3$ 都诱导单射 $H[r]\to H[r+5]$。}
+
+\bi{The transpose of $L_{i}$ on $A_{i}$ gives a surjection $L_{i}\colon J_{i}\to T_{i}$.
+Choose $s_{i}\colon A_{i}\to J_{i}$ with $L_{i}s_{i}=P_{i}$, and take a complement $D_{i}$ of $L_{i}A_{i}$ in $K_{i}$ to represent $\bar{D}_{i}$.
+Using odd symbols $e_{i}$ of degree one and even symbols $f_{i}$ of degree two, write the four layers in relative degrees as}
+{由 $L_{i}$ 在 $A_{i}$ 上的转置得到满射 $L_{i}\colon J_{i}\to T_{i}$。
+取 $s_{i}\colon A_{i}\to J_{i}$ 使 $L_{i}s_{i}=P_{i}$，并取 $L_{i}A_{i}$ 在 $K_{i}$ 中的补空间 $D_{i}$ 表示 $\bar{D}_{i}$。
+引入一次奇符号 $e_{i}$ 和二次偶符号 $f_{i}$，将四层按相对次数写成}
+\begin{equation*}
+    A_{i},\qquad e_{i}A_{i}\oplus B_{i},\qquad
+    f_{i}A_{i}\oplus D_{i},\qquad e_{i}f_{i}A_{i}.
+\end{equation*}
+\bi{Here $e_{i}a=s_{i}a$, $f_{i}a=L_{i}a$ and $e_{i}f_{i}a=P_{i}a$.
+On these four copies of $A_{i}$, called the active part, $L_{i}$ and $P_{i}$ multiply by $f_{i}$ and $e_{i}f_{i}$, respectively, with $e_{i}^{2}=f_{i}^{2}=0$.
+Both forms annihilate $B_{i}$ and $D_{i}$.
+The coefficient maps used below are}
+{这里 $e_{i}a=s_{i}a$，$f_{i}a=L_{i}a$，$e_{i}f_{i}a=P_{i}a$。
+称这四个 $A_{i}$ 的副本为活动部分，其上 $L_{i}$ 和 $P_{i}$ 分别按乘以 $f_{i}$ 和 $e_{i}f_{i}$ 作用，其中 $e_{i}^{2}=f_{i}^{2}=0$。
+两个形式都消去 $B_{i}$ 和 $D_{i}$。
+下文用到的系数映射为}
+\begin{equation*}
+    \mu_{i}=P_{i}^{-1}M_{i}|_{B_{i}},\qquad
+    \nu_{i}=P_{i}^{-1}N_{i}|_{B_{i}},\qquad
+    r_{i}=\rho_{i}(v_{i}),\qquad r'_{i}=\rho_{i}(w_{i}).
+\end{equation*}
+\bi{Thus $\mu_{i}$ is injective on $B_{i}$, $r'_{i}$ is injective on $U_{i}$, and $\mu_{i},\nu_{i}$ restrict to injections on $U_{i}$ whose images intersect trivially.
+For each odd form $Y_{i}$ used in the perturbations put $\widehat{Y}_{i}=(-1)^{\sum_{h<i}m_{h}}Y_{i}$.
+Moving it past preceding blocks of degrees $m_{h}+d_{h}$ now gives the sign $(-1)^{\sum_{h<i}d_{h}}$.
+All subsequent permutations therefore use relative parity, with $B_{i}$ odd and $D_{i}$ even.}
+{因此 $\mu_{i}$ 在 $B_{i}$ 上单射，$r'_{i}$ 在 $U_{i}$ 上单射，且 $\mu_{i},\nu_{i}$ 限制到 $U_{i}$ 后均为单射，两像交零。
+对扰动中用到的每个奇次形式 $Y_{i}$，置 $\widehat{Y}_{i}=(-1)^{\sum_{h<i}m_{h}}Y_{i}$。
+将它移过次数为 $m_{h}+d_{h}$ 的前置各块后，所得符号为 $(-1)^{\sum_{h<i}d_{h}}$。
+因此下文换序均按相对次数的奇偶性计算，$B_{i}$ 为奇，$D_{i}$ 为偶。}
+
+\subsection{\bi{The kernel in relative degree three}{相对三次的核}}
+
+\bi{Choose nonzero scalars $\alpha_{ij}$ for $i\ne j$ and put}
+{对 $i\ne j$ 取非零标量 $\alpha_{ij}$，置}
+\begin{equation}\label{eq:four-primary}
+    F_{0}=\sum_{i<j}\bigl(\alpha_{ij}\widehat{P}_{i}L_{j}
+              +\alpha_{ji}L_{i}\widehat{P}_{j}\bigr),\qquad
+    \ell_{ij}=\ell_{ji}=\alpha_{ij}e_{i}+\alpha_{ji}e_{j}.
+\end{equation}
+\bi{Require the three edge forms $\ell$ on every triangle to be independent and, for distinct $i,j,k,l$, require}
+{要求每个三角形的三条边所对应的 $\ell$ 线性无关，并对互异的 $i,j,k,l$ 要求}
+\begin{equation*}
+    \alpha_{jk}\alpha_{il}\ne\alpha_{jl}\alpha_{ik}.
+\end{equation*}
+\bi{Each is a nonempty open condition on the scalars.
+For triangle independence one may take all coefficients equal to one, and the two monomials in each inequality are distinct.
+The finite intersection is nonempty.}
+{每个要求都给出标量空间中的非空开条件。
+三角形的独立性可由全部系数取一实现，而每条不等式中的两个单项式互异。
+这些开集的有限交非空。}
+
+\bi{The induced map $\bar{F}_{0}$ preserves each choice of active and complementary factors.
+Its action is multiplication by $\sum_{i<j}f_{i}f_{j}\ell_{ij}$ with the sum restricted to active pairs.
+First suppose all four blocks are active and suppress their bottom coefficient spaces.
+An input without an $f$ factor must be annihilated by every $\ell_{ij}$ to lie in the kernel.
+The $\ell_{ij}$ span all four odd directions, since a triangle spans three and any edge to the fourth vertex supplies the last one.
+Every surviving monomial would have to contain all four odd symbols, which is impossible in degrees at most three.}
+{诱导映射 $\bar{F}_{0}$ 保持各块的活动部分与补空间的选择。
+其作用为乘以 $\sum_{i<j}f_{i}f_{j}\ell_{ij}$，求和只取两个块都活动的指标对。
+先设四块都活动，略去各块的底层系数空间。
+不含 $f$ 因子的输入若在核中，就必须被每个 $\ell_{ij}$ 消去。
+这些 $\ell_{ij}$ 中，一个三角形的三条边张成三个奇方向，再取任意一条通向第四个顶点的边便得到全部四个方向。
+因此非零单项式必须含全部四个奇符号，这在次数至多三时不可能。}
+
+\bi{The remaining inputs are $\sum_{i}f_{i}u_{i}$ with each $u_{i}$ scalar or of degree one.
+Their images have three $f$ factors, separating them from the preceding images.
+The coefficient of $f_{i}f_{j}f_{k}$ must satisfy}
+{余下的输入为 $\sum_{i}f_{i}u_{i}$，其中各 $u_{i}$ 为标量或一次元。
+它们的像含三个 $f$ 因子，因而与前面的像分属不同直和项。
+比较 $f_{i}f_{j}f_{k}$ 的系数得}
+\begin{equation}\label{eq:four-triangle}
+    \ell_{jk}u_{i}+\ell_{ik}u_{j}+\ell_{ij}u_{k}=0.
+\end{equation}
+\bi{For scalars, triangle independence gives zero.
+For linear $u_{i}$, apply the same independence to the terms containing $e_{l}$, where $l$ is the omitted vertex.
+This kills the $e_{l}$ coefficients of $u_{i},u_{j},u_{k}$.
+Varying $l$ leaves $u_{i}=c_{i}e_{i}$.
+Comparing $e_{i}e_{j}$ in \eqref{eq:four-triangle} and in the equation with $k$ replaced by $l$ gives}
+{若各 $u_{i}$ 为标量，三角形的独立性即给出零解。
+若为一次元，取三角形外的顶点 $l$，对含 $e_{l}$ 的项使用同一独立性。
+于是 $u_{i},u_{j},u_{k}$ 的 $e_{l}$ 系数均消失。
+遍历 $l$ 后只剩 $u_{i}=c_{i}e_{i}$。
+在 \eqref{eq:four-triangle} 及将 $k$ 换为 $l$ 的方程中比较 $e_{i}e_{j}$ 的系数得}
+\begin{equation*}
+    \alpha_{jk}c_{i}=\alpha_{ik}c_{j},\qquad
+    \alpha_{jl}c_{i}=\alpha_{il}c_{j}.
+\end{equation*}
+\bi{The choice of scalars forces $c_{i}=c_{j}=0$.}
+{由标量的选取可知 $c_{i}=c_{j}=0$。}
+
+\bi{One complementary factor leaves an active triangle in degree at most two.
+Its three independent forms annihilate no common nonzero input of degree at most two without an $f$, and distinguish the three single-$f$ inputs by \eqref{eq:four-triangle}.
+With two complementary factors, only the opposite edge $kl$ acts.
+It is injective on scalars, the only possibility if a $D$ occurs.
+With $B_{i},B_{j}$ there is also degree one on the opposite edge, where the kernel is $\CC\ell_{kl}$.
+With three complementary factors they must all be of type $B$, leaving no active pair.
+Consequently $\bar{F}_{0}$ is injective on $H[0],H[1],H[2]$.
+Its kernel on $H[3]$ is the direct sum of the six $R_{ij}$ and the four $T'_{ijk}$ given by}
+{一个补空间因子留下次数至多二的活动三角形。
+三条独立的一次形式在不含 $f$ 的至多二次输入上没有非零公共核，而由 \eqref{eq:four-triangle} 又能区分三个只含一个 $f$ 的输入。
+若有两个补空间因子，仅对边 $kl$ 起作用。
+它在标量上单射，出现 $D$ 时也只可能剩下标量。
+若两因子为 $B_{i},B_{j}$，对边还可有一次输入，此时核为 $\CC\ell_{kl}$。
+三个补空间因子只能全是 $B$，此时已无活动的指标对。
+因此 $\bar{F}_{0}$ 在 $H[0],H[1],H[2]$ 上单射。
+它在 $H[3]$ 上的核为六个 $R_{ij}$ 和四个 $T'_{ijk}$ 的直和，其中}
+\begin{equation}\label{eq:four-kernel}
+\begin{aligned}
+    R_{ij}&=(B_{i}\otimes B_{j}\otimes A_{k}\otimes A_{l})\ell_{kl},\\
+    T'_{ijk}&=B_{i}\otimes B_{j}\otimes B_{k}\otimes A_{l}.
+\end{aligned}
+\end{equation}
+\bi{The subscripts denote unordered sets.
+The four indices are distinct and tensor factors are restored to block order with their Koszul signs.}
+{下标表示无序指标集。
+四个指标互异，张量因子按 Koszul 符号恢复到各块的原次序。}
+
+\subsection{\bi{A quotient for each block}{每个块对应的商空间}}
+
+\bi{Fix $j$ and project $H[8]$ onto the summand with $D_{j}$ in block $j$, the other three blocks active and exactly two $f$ factors.
+Choose a cyclic order on these other blocks, with successor map $\sigma_{j}$.
+For the coordinate calculation alone, call the fixed block $*$ and number the other blocks $1,2,3$ in this cyclic order.
+The signs in the actual forms always use the original block order.
+In the temporary numbering set}
+{固定 $j$，将 $H[8]$ 投到第 $j$ 块为 $D_{j}$、其余三块都活动且恰含两个 $f$ 因子的直和项。
+在其余三块上选定一个循环次序，后继映射记为 $\sigma_{j}$。
+仅在计算坐标时，将固定的块记为 $*$，其余三块按此循环次序临时编号为 $1,2,3$。
+实际形式的符号始终按原来的块次序确定。
+在临时编号下记}
+\begin{equation*}
+    X=\ell_{12}=a e_{1}+b e_{2},\qquad
+    Y=\ell_{13}=c e_{1}+d e_{3},\qquad
+    Z=\ell_{23}=f e_{2}+g e_{3}.
+\end{equation*}
+\bi{The six letters $a,b,c,d,f,g$ are scalars, and $adf+bcg\ne0$ by triangle independence.
+Let $S=\langle e_{1},e_{2},e_{3}\rangle$ and let $\tau$ extract the coefficient of $e_{1}e_{2}e_{3}$ in this order.
+Suppress the coefficient space $D_{*}\otimes A_{1}\otimes A_{2}\otimes A_{3}$.
+The three output rows, indexed by $X,Y,Z$, carry $f_{1}f_{2},f_{1}f_{3},f_{2}f_{3}$, respectively, and each has odd part in $E^{2}S$.
+Only a source with the same $D_{*}$ and one odd symbol contributes under $\bar{F}_{0}$.
+Its image consists of the triples}
+{六个字母 $a,b,c,d,f,g$ 均为标量，由三角形的独立性有 $adf+bcg\ne0$。
+令 $S=\langle e_{1},e_{2},e_{3}\rangle$，用 $\tau$ 提取按此次序排列的 $e_{1}e_{2}e_{3}$ 的系数。
+略去系数空间 $D_{*}\otimes A_{1}\otimes A_{2}\otimes A_{3}$。
+以 $X,Y,Z$ 标记的三行输出分别带有 $f_{1}f_{2},f_{1}f_{3},f_{2}f_{3}$，每行的奇符号部分属于 $E^{2}S$。
+在 $\bar{F}_{0}$ 的作用下，只有带同一个 $D_{*}$ 和一个奇符号的输入能到达此处。
+其像由下列三元组组成}
+\begin{equation*}
+    (Xh,Yh,Zh),\qquad h\in S .
+\end{equation*}
+
+\bi{The perfect top pairing with the basis $X,Y,Z$ gives coordinates $(\tau(Xu),\tau(Yu),\tau(Zu))$ for $u\in E^{2}S$.
+For rows $(u_{X},u_{Y},u_{Z})$ the matrix entry in row $Q$ and column $R$ is $\tau(Ru_{Q})$.
+On the displayed image it equals $\tau(RQh)$, giving a skew-symmetric matrix.
+All such matrices occur, since $h\mapsto(Xh,Yh,Zh)$ is injective and both dimensions are three.
+Writing $x_{X}=x,x_{Y}=y,x_{Z}=z$ for commuting indeterminates, we thus represent the quotient by}
+{利用完美的顶次配对，取 $u\in E^{2}S$ 与基 $X,Y,Z$ 的配对值 $(\tau(Xu),\tau(Yu),\tau(Zu))$ 为坐标。
+对三行 $(u_{X},u_{Y},u_{Z})$，矩阵第 $Q$ 行第 $R$ 列的元素为 $\tau(Ru_{Q})$。
+在上述像上，该元素为 $\tau(RQh)$，因而矩阵反对称。
+由于 $h\mapsto(Xh,Yh,Zh)$ 单射，且两边维数均为三，所有反对称矩阵都能得到。
+引入交换未定元 $x_{X}=x,x_{Y}=y,x_{Z}=z$，即可用下式表示这个商空间}
+\begin{equation}\label{eq:four-quotient}
+    \sum_{Q,R\in\{X,Y,Z\}}\tau(Ru_{Q})\,x_{Q}x_{R}.
+\end{equation}
+\bi{Indeed its kernel consists exactly of skew-symmetric matrices.
+Write $\Pi_{j}$ for the projection followed by this quotient, restoring the coefficient factors.
+Then $\Pi=(\Pi_{1},\Pi_{2},\Pi_{3},\Pi_{4})$ annihilates $\operatorname{im}\bar{F}_{0}$ in $H[8]$.}
+{事实上，此式的核恰由反对称矩阵组成。
+恢复系数因子，将先投影再取上述商的映射记为 $\Pi_{j}$。
+于是 $\Pi=(\Pi_{1},\Pi_{2},\Pi_{3},\Pi_{4})$ 消去 $H[8]$ 中的 $\operatorname{im}\bar{F}_{0}$。}
+
+\bi{The mixed monomials of \eqref{eq:four-quotient} will separate three inputs.
+In the temporary order put $e_{1}e_{2}$ in row $X$, $e_{1}e_{3}$ in row $Y$, or $e_{2}e_{3}$ in row $Z$, with the other rows zero in each case.
+Their three polynomials are, respectively,}
+{式 \eqref{eq:four-quotient} 中的混合单项式可区分三个输入。
+按临时次序，分别在 $X$ 行放入 $e_{1}e_{2}$，在 $Y$ 行放入 $e_{1}e_{3}$，或在 $Z$ 行放入 $e_{2}e_{3}$，每次其余两行均取零。
+所得三个多项式依次为}
+\begin{equation}\label{eq:four-mixed}
+    x(dy+gz),\qquad -y(bx+fz),\qquad z(ax+cy).
+\end{equation}
+\bi{Their coefficient rows in the order $xy,xz,yz$ have determinant}
+{将系数按 $xy,xz,yz$ 的次序排成行，行列式为}
+\begin{equation*}
+    \det\begin{pmatrix}d&g&0\\-b&0&-f\\0&a&c\end{pmatrix}
+    =adf+bcg\ne0.
+\end{equation*}
+
+\bi{Return to the original indices.
+For $i\ne j$ put $k=\sigma_{j}(i)$ and $l=\sigma_{j}(k)$.
+In the local coordinates for $\Pi_{j}$, put $e_{i}\ell_{kl}$ in the row indexed by $\ell_{ik}$.
+Its square coefficient is}
+{恢复原指标。
+对 $i\ne j$，置 $k=\sigma_{j}(i)$，$l=\sigma_{j}(k)$。
+在 $\Pi_{j}$ 的局部坐标中，将 $e_{i}\ell_{kl}$ 放入 $\ell_{ik}$ 所标记的行。
+其对应的平方项系数为}
+\begin{equation*}
+    \tau(\ell_{ik}e_{i}\ell_{kl})
+       =\alpha_{ki}\alpha_{lk}\,\tau(e_{k}e_{i}e_{l})\ne0 .
+\end{equation*}
+\bi{Here $\tau$ still uses the chosen local order.
+As $i$ runs through the three indices different from $j$, the edges $\{i,\sigma_{j}(i)\}$ occur once each.
+Hence the three square monomials distinguish these three rows.}
+{这里 $\tau$ 仍按选定的局部次序取顶次系数。
+当 $i$ 遍历 $j$ 以外的三个指标时，三条边 $\{i,\sigma_{j}(i)\}$ 各出现一次。
+因此三个平方单项式恰好区分这三行。}
+
+\subsection{\bi{A simultaneous perturbation}{同时扰动}}
+
+\begin{proof}[\bi{Proof of Lemma~\ref{lem:four}}{引理~\ref{lem:four} 的证明}]
+\bi{Let $\mathcal{P}$ consist of one ordering $(i,j)$ of each unordered pair of indices.
+Let $\mathcal{Q}$ consist of all triples $(i,j,k)$ of distinct indices with $i<k$.
+For each three-element set, its three entries in $\mathcal{Q}$ distinguish the three possible choices of the middle index $j$.
+Choose one of them for each set to form $\mathcal{Q}_{0}$.
+With independent scalars $\lambda,\delta$ take the quintics}
+{对每个无序指标对选取一种次序 $(i,j)$，组成集合 $\mathcal{P}$。
+令 $\mathcal{Q}$ 为所有指标互异且 $i<k$ 的三元组 $(i,j,k)$ 所成的集合。
+每个三元集在 $\mathcal{Q}$ 中对应三个三元组，分别以三个不同指标为中间指标 $j$。
+对每个三元集选取其中一个三元组，组成 $\mathcal{Q}_{0}$。
+用两个独立标量 $\lambda,\delta$ 取五次形式}
+\begin{equation}\label{eq:four-perturb}
+\begin{aligned}
+    F_{R}(\lambda)
+        &=\sum_{i\ne j}M_{i}L_{\sigma_{j}(i)}\widehat{v}_{j}
+           +\lambda\sum_{(i,j)\in\mathcal{P}}N_{i}L_{\sigma_{j}(i)}\widehat{w}_{j},\\
+    F_{T}(\lambda)
+        &=\sum_{(i,j,k)\in\mathcal{Q}}M_{i}M_{k}\widehat{v}_{j}
+           +\lambda\sum_{(i,j,k)\in\mathcal{Q}_{0}}N_{i}M_{k}\widehat{w}_{j},\\
+    F_{1}(\lambda,\delta)&=F_{R}(\lambda)+\delta F_{T}(\lambda).
+\end{aligned}
+\end{equation}
+
+\bi{Restrict $\bar{F}_{1}$ to \eqref{eq:four-kernel} and apply $\Pi$.
+Every term of $F_{R}$ acting on $T'_{ijk}$ either vanishes or leaves at least one $B$ factor, since $L$ kills $B$.
+Such an output is discarded by all four projections.
+Thus with the $R$ columns first and the $T'$ columns second, the projected matrix and its rescaling are}
+{将 $\bar{F}_{1}$ 限制到 \eqref{eq:four-kernel}，再施以 $\Pi$。
+由于 $L$ 消去 $B$，$F_{R}$ 的每一项作用在 $T'_{ijk}$ 上时，所得结果或为零，或至少留下一个 $B$ 因子。
+四个投影都舍去这类输出。
+因此将 $R$ 列排在前面、$T'$ 列排在后面，投影后的矩阵及其缩放为}
+\begin{equation}\label{eq:four-scale}
+    \bigl[A(\lambda)+\delta B(\lambda),\ \delta C(\lambda)\bigr]
+    \ \longmapsto\
+    \bigl[A(\lambda)+\delta B(\lambda),\ C(\lambda)\bigr].
+\end{equation}
+\bi{Only after projection do we divide the $T'$ columns by $\delta$.
+For $\delta\ne0$ this preserves rank, and the resulting matrix has no negative powers of $\delta$.
+At $\delta=0$ it retains just $F_{R}$ on $R$ and $F_{T}$ on $T'$.}
+{只在投影之后才将 $T'$ 列除以 $\delta$。
+当 $\delta\ne0$ 时，这一操作保持秩，所得矩阵没有 $\delta$ 的负幂。
+取 $\delta=0$ 后，只剩 $F_{R}$ 对 $R$ 的作用和 $F_{T}$ 对 $T'$ 的作用。}
+
+\bi{On $R_{ij}$ a surviving term of $F_{R}$ has to act on both $B$ factors.
+One receives $M$ or $N$, and the other a linear form whose output is projected to $D$.
+In particular the selected $D$ cannot come from a previously active block.
+For the projection $\Pi_{j}$ put $k=\sigma_{j}(i)$ and $l=\sigma_{j}(k)$.
+Then $M_{i}L_{k}\widehat{v}_{j}$ contributes $e_{i}\ell_{kl}$ in row $\ell_{ik}$, with coefficient map $\mu_{i}\otimes r_{j}$.
+The term with $N_{i},\widehat{w}_{j}$ has the same position and coefficient map $\nu_{i}\otimes r'_{j}$.
+We omit unchanged bottom factors and a common sign from permuting odd factors.
+In particular the two terms have the same sign, since the degrees on each block agree.}
+{在 $R_{ij}$ 上，$F_{R}$ 中能留下贡献的项必须同时作用于两个 $B$ 因子。
+一处用 $M$ 或 $N$，另一处用一次形式并将其输出投到 $D$。
+特别地，所选的 $D$ 不可能来自原先活动的块。
+对投影 $\Pi_{j}$，取 $k=\sigma_{j}(i)$，$l=\sigma_{j}(k)$。
+则 $M_{i}L_{k}\widehat{v}_{j}$ 在 $\ell_{ik}$ 行给出 $e_{i}\ell_{kl}$，系数映射为 $\mu_{i}\otimes r_{j}$。
+用 $N_{i},\widehat{w}_{j}$ 的项落在同一位置，系数映射为 $\nu_{i}\otimes r'_{j}$。
+这里略去不变的底层因子及交换奇因子产生的整体符号。
+两项在各块上的次数一致，因而符号也相同。}
+
+\bi{On $T'_{ijk}$ a surviving term of $F_{T}$ must act on precisely those three $B$ factors.
+At $\Pi_{j}$ the term $M_{i}M_{k}\widehat{v}_{j}$ gives $e_{i}e_{k}$ in row $\ell_{ik}$, with coefficient map $\mu_{i}\otimes r_{j}\otimes\mu_{k}$.
+Replacing $M_{i},\widehat{v}_{j}$ by $N_{i},\widehat{w}_{j}$ gives $\nu_{i}\otimes r'_{j}\otimes\mu_{k}$ in the same position.
+These positions are exactly \eqref{eq:four-mixed}, up to the signs of the local ordering.
+They have no square coefficients.
+We can therefore first test the six $R$ inputs separately by the squares at their two indices.
+Once those inputs vanish, the three independent mixed directions at each $j$ test each $T'$ input separately at its three indices.}
+{在 $T'_{ijk}$ 上，$F_{T}$ 中能留下贡献的项必须恰好作用于这三个 $B$ 因子。
+在 $\Pi_{j}$ 中，$M_{i}M_{k}\widehat{v}_{j}$ 在 $\ell_{ik}$ 行给出 $e_{i}e_{k}$，系数映射为 $\mu_{i}\otimes r_{j}\otimes\mu_{k}$。
+把 $M_{i},\widehat{v}_{j}$ 换成 $N_{i},\widehat{w}_{j}$ 后，在同一位置得到 $\nu_{i}\otimes r'_{j}\otimes\mu_{k}$。
+计入局部换序的符号后，这些位置恰为 \eqref{eq:four-mixed}，均无平方项。
+因此可先用每个指标对两端的平方项分别检验六份 $R$ 输入。
+待这些输入消失后，在每个 $j$ 处用三个独立的混合方向，就能在每个三元集的三个指标处分别检验对应的 $T'$ 输入。}
+
+\bi{For $(i,j)\in\mathcal{P}$, after dividing out the nonzero square coefficients, the tests at $i,j$ on $B_{i}\otimes B_{j}$ are}
+{对 $(i,j)\in\mathcal{P}$，除去非零的平方项系数后，$B_{i}\otimes B_{j}$ 在 $i,j$ 两处的检验映射为}
+\begin{equation*}
+    r_{i}\otimes\mu_{j},\qquad
+    \mu_{i}\otimes r_{j}+\lambda\,\nu_{i}\otimes r'_{j}.
+\end{equation*}
+\bi{At $\lambda=0$ their joint kernel is $U_{i}\otimes U_{j}$.
+The derivative acts only at $j$ and is injective on this kernel.
+If a derivative output lies in the image at zero, a preimage must vanish under the test at $i$, hence belong to $U_{i}\otimes B_{j}$.
+Its output at $j$ then lies in $\mu_{i}U_{i}\otimes D_{j}$, whereas the derivative takes values in $\nu_{i}U_{i}\otimes D_{j}$.
+The two spaces meet only at zero by \eqref{eq:four-linear}.
+The derivative is thus injective from the kernel to the cokernel.}
+{在 $\lambda=0$ 处，两个映射的联合核为 $U_{i}\otimes U_{j}$。
+导数只作用在 $j$ 处，且在此核上单射。
+若导数的输出属于零参数处的像，则其原像必须被 $i$ 处的检验映射消去，因而属于 $U_{i}\otimes B_{j}$。
+该原像在 $j$ 处的输出属于 $\mu_{i}U_{i}\otimes D_{j}$，而导数取值于 $\nu_{i}U_{i}\otimes D_{j}$。
+由 \eqref{eq:four-linear}，这两个空间交零。
+故导数从核到余核单射。}
+
+\bi{For $(i,j,k)\in\mathcal{Q}_{0}$ the three tests, in the factor order $i,j,k$, are}
+{对 $(i,j,k)\in\mathcal{Q}_{0}$，按因子次序 $i,j,k$ 写出的三个检验映射为}
+\begin{equation*}
+\begin{aligned}
+    &r_{i}\otimes\mu_{j}\otimes\mu_{k},\\
+    &\mu_{i}\otimes r_{j}\otimes\mu_{k}
+       +\lambda\,\nu_{i}\otimes r'_{j}\otimes\mu_{k},\\
+    &\mu_{i}\otimes\mu_{j}\otimes r_{k}.
+\end{aligned}
+\end{equation*}
+\bi{The kernel at zero is $U_{i}\otimes U_{j}\otimes U_{k}$.
+A preimage at zero of a derivative output must lie in $U_{i}\otimes B_{j}\otimes U_{k}$ by the first and third tests.
+These kernel identities hold for arbitrary tensors by splitting each $B_{h}$ into $U_{h}$ and a complement and using injectivity of $\mu_{h}$.
+At $j$ the possible output lies in $\mu_{i}U_{i}\otimes D_{j}\otimes A_{k}$, which meets $\nu_{i}U_{i}\otimes D_{j}\otimes A_{k}$ only at zero.
+Since $\nu_{i}\otimes r'_{j}\otimes\mu_{k}$ is injective on the kernel, the derivative again gives an injection into the cokernel.}
+{零参数处的核为 $U_{i}\otimes U_{j}\otimes U_{k}$。
+由第一项和第三项检验，导数输出在零参数处的原像必须属于 $U_{i}\otimes B_{j}\otimes U_{k}$。
+将每个 $B_{h}$ 分解为 $U_{h}$ 与一个补空间的直和，再用 $\mu_{h}$ 的单射性可见，这些核等式对任意张量都成立。
+因此在 $j$ 处，可能的输出属于 $\mu_{i}U_{i}\otimes D_{j}\otimes A_{k}$，该空间与 $\nu_{i}U_{i}\otimes D_{j}\otimes A_{k}$ 交零。
+又因 $\nu_{i}\otimes r'_{j}\otimes\mu_{k}$ 在核上单射，导数再次给出到余核的单射。}
+
+\bi{Lemma~\ref{lem:deform} gives one general $\lambda$ for which all the tests are injective.
+The right-hand matrix of \eqref{eq:four-scale} is then injective at $\delta=0$, so a full column minor stays nonzero for general $\delta\ne0$.
+As $\Pi$ kills the image of $\bar{F}_{0}$, $\bar{F}_{1}$ induces an injection from the kernel to the cokernel of $\bar{F}_{0}$ in relative degree three.
+By the same lemma, $F=F_{0}+tF_{1}$ induces an injection there for general $t$.
+Injectivity in the three lower degrees holds already at $t=0$, so we can choose one $t$ for all four degrees.}
+{由引理~\ref{lem:deform}，可取同一个一般的 $\lambda$ 使各项检验都为单射。
+此时 \eqref{eq:four-scale} 右端矩阵在 $\delta=0$ 处单射，故某个阶数等于列数的子式对一般的 $\delta\ne0$ 仍非零。
+由于 $\Pi$ 消去 $\bar{F}_{0}$ 的像，$\bar{F}_{1}$ 在相对三次诱导从 $\bar{F}_{0}$ 的核到其余核的单射。
+再用同一引理，$F=F_{0}+tF_{1}$ 在此次数对一般的 $t$ 诱导单射。
+更低的三个次数在 $t=0$ 时已有单射性，故可取同一个 $t$ 兼顾四个次数。}
+
+\bi{Applying Lemma~\ref{lem:deform} to $\Omega+\epsilon F$ gives vanishing in degrees $m$ through $m+3$ for general $\epsilon$.
+Vanishing below $m$ persists by openness, and duality gives vanishing above $m+8$.
+Equation \eqref{eq:dimension} transfers this support bound to general quintics on $V$.
+Adding one variable by \eqref{eq:propagation} gives a witness with support in $[m+4,m+9]$ in dimension $N+1$.
+The two intervals give precisely the integer degrees in the respective closed windows.
+Taking the common maximal-rank open set in each and using Lemma~\ref{lem:center} and \eqref{eq:euler} gives the asserted multiplicities.}
+{将引理~\ref{lem:deform} 用于 $\Omega+\epsilon F$，可得对一般的 $\epsilon$，从 $m$ 次到 $m+3$ 次的上同调都消失。
+低于 $m$ 次的消失性由开性保持，对偶性又给出高于 $m+8$ 次的消失性。
+由 \eqref{eq:dimension}，同一支撑界推广到 $V$ 上的一般五次形式。
+按 \eqref{eq:propagation} 增添一个变量，即在 $N+1$ 维得到支撑包含于 $[m+4,m+9]$ 的见证。
+这两个区间中的整数恰为相应维数下闭窗口中的次数。
+在每个维数中取各秩同时最大的开集，再用引理~\ref{lem:center} 与 \eqref{eq:euler} 即得所述重数。}
+\end{proof}

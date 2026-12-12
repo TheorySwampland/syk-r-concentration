@@ -1,0 +1,68 @@
+\section{\bi{The index and the first new degree}{指标与首个新增的次数}}\label{sec:index}
+
+\subsection{\bi{The center of a residue class}{剩余类的中心}}
+
+\bi{The following index calculation is included to separate the combinatorics from exactness. We use the walk argument of \cite{finite}. The relation between walks and supercharge ranks is also studied in \cite[Appendix~A]{cv}.}
+{以下指标计算用来区分组合计数与复形正合性。我们采用文献 \cite{finite} 中的游走论证。文献 \cite[附录~A]{cv} 也研究了游走与超荷秩的关系。}
+
+\begin{lemma}\label{lem:center}
+\bi{For every odd $q\ge 3$ and $N\ge q$, a residue $a$ has zero index exactly when $N$ is odd and $a\equiv(N-q)/2\pmod{q}$. In that case the nearest degrees are $(N-q)/2$ and $(N+q)/2$. Otherwise the nearest degree $p_a=a+j_aq$ is unique and $(-1)^{j_a}\chi_a>0$.}
+{对每个奇数 $q\ge 3$ 和 $N\ge q$，剩余类 $a$ 的指标为零当且仅当 $N$ 为奇数且 $a\equiv(N-q)/2\pmod{q}$。此时有两个最近次数 $(N-q)/2$ 与 $(N+q)/2$。其余情形下最近次数 $p_a=a+j_aq$ 唯一，且 $(-1)^{j_a}\chi_a>0$。}
+\end{lemma}
+
+\begin{proof}
+\bi{The closed interval $[(N-q)/2,(N+q)/2]$ lies in $[0,N]$ and has length $q$. Each residue meets it once, except when both endpoints are integers and form a tied pair in one residue. Pick a nearest degree $p_a=a+j_aq$ and put $x=2p_a-N$.}
+{闭区间 $[(N-q)/2,(N+q)/2]$ 包含于 $[0,N]$，长度为 $q$。每个剩余类在其中恰有一个次数，唯一的例外是两端点均为整数，且在同一个剩余类中并列最近。选取一个最近次数 $p_a=a+j_aq$，置 $x=2p_a-N$。}
+\bi{Let $u_m(y)$ count walks of $m$ steps of size $\pm1$ from $0$ to $y$, so it equals $\binom{m}{(m+y)/2}$ when the lower entry is integral and is zero otherwise. Reindexing the sum gives}
+{记 $u_m(y)$ 为从 $0$ 出发、每步取 $\pm1$、经 $m$ 步到达 $y$ 的游走数。下标为整数时它等于 $\binom{m}{(m+y)/2}$，否则为零。对指标求和换标可得}
+\begin{equation}\label{eq:walk}
+    (-1)^{j_a}\chi_a(N,q)=F_N(x),\qquad
+    F_m(y)=\sum_{k\in\mathbb{Z}}(-1)^k u_m(y+2kq).
+\end{equation}
+\bi{Symmetry of $u_m$ pairs $k$ with $-1-k$ at $y=q$ and pairs $k$ with $1-k$ at $y=-q$, giving zero at both boundaries. In the interior, $F_0$ is the point mass at zero and $F_{m+1}(y)=F_m(y-1)+F_m(y+1)$. These initial and boundary data identify $F_m$ with the count of walks staying in $(-q,q)$. If $|x|<q$, take $(N-|x|)/2$ excursions $0,1,0$ and then move monotonically to $x$. This gives a positive count.}
+{利用 $u_m$ 的对称性，在 $y=q$ 处将 $k$ 与 $-1-k$ 配对，在 $y=-q$ 处将 $k$ 与 $1-k$ 配对，两个边界值均为零。在内部，$F_0$ 是原点处的单位质量，且 $F_{m+1}(y)=F_m(y-1)+F_m(y+1)$。由初值和边界值，$F_m$ 正好计数始终留在 $(-q,q)$ 中的游走。当 $|x|<q$ 时，先做 $(N-|x|)/2$ 次 $0,1,0$ 往返，再单调走到 $x$，故计数为正。}
+\end{proof}
+
+\bi{For any $C$, cancellation of the two occurrences of every differential rank gives}
+{对任意 $C$，每个微分的秩在交错和中出现两次并相消，故}
+\begin{equation}\label{eq:euler}
+    \chi_a(N,q)=\sum_{p\in I_a}(-1)^{(p-a)/q}h_C^p .
+\end{equation}
+\bi{Consequently \eqref{eq:window} implies \eqref{eq:profile}. For odd $N$, \eqref{eq:window} still allows cohomology at the two tied degrees. Their multiplicities agree by duality, and the index does not determine their common value.}
+{因此 \eqref{eq:window} 蕴含 \eqref{eq:profile}。当 $N$ 为奇数时，\eqref{eq:window} 仍允许在两个并列最近的次数上有上同调。对偶性保证两者重数相等，指标无法确定其共同取值。}
+
+\subsection{\bi{What changes at the next dimension}{增添一个维数带来的变化}}
+
+\bi{At $N=3q+2$ the degrees $q+1$ and $2q+1$ are exactly the two endpoints. The residue $1$ has zero index. At $N=3q+3$ the same residue has a unique center $2q+1$. Its index is now}
+{当 $N=3q+2$ 时，$q+1$ 与 $2q+1$ 恰为两个端点，剩余类 $1$ 的指标为零。当 $N=3q+3$ 时，同一剩余类的唯一中心变成 $2q+1$，其指标变为}
+\begin{equation}\label{eq:first}
+\begin{aligned}
+  \chi_1
+    &=N-\binom{N}{q+1}+\binom{N}{2q+1}-\binom{N}{3q+1}\\
+    &=N-\binom{N}{2}+\frac{q}{q+2}\binom{N}{q+1}>0 .
+\end{aligned}
+\end{equation}
+\bi{The sign follows from Lemma~\ref{lem:center}, or directly from $\binom{N}{q+1}\ge\binom{N}{3}$ and $N=3q+3$. Thus even the assertion restricted to nonzero indices requires $H_C^{q+1}=0$ in this next dimension. In particular it requires the precise kernel}
+{正号可由引理~\ref{lem:center} 得出，也可直接用 $\binom{N}{q+1}\ge\binom{N}{3}$ 和 $N=3q+3$ 验证。因此即便只考虑非零指标类，在这一维数也必须有 $H_C^{q+1}=0$。这要求精确确定下列核}
+\begin{equation}\label{eq:first-kernel}
+   \ker\bigl(C\wedge -\colon E^{q+1}V_N\longrightarrow E^{2q+1}V_N\bigr)
+   = C V_N .
+\end{equation}
+\bi{The right side already has dimension $N$ for general $C$, by low-degree injectivity proved below. A small nullity estimate by itself would leave room for extra cycles.}
+{由下文的低次单射性，一般的 $C$ 已使右端维数等于 $N$。单纯估计核维数很小，仍可能漏掉额外的循环。}
+
+\subsection{\bi{Relation to earlier work}{与先行工作的关系}}
+
+\bi{The finite question in \cite{finite,atlas} asks for \eqref{eq:profile} for all odd $q\ge3$ and all $N\ge q$. Chang, Chen, Sia and Yang \cite[Sections~1.1 and~1.2]{ccsy} explain the generic-rank argument and propose a broader supercharge-chaos conjecture involving a macroscopic index at large Hilbert-space dimension. Chryssanthacopoulos and Vegh \cite[Conjecture~A.1]{cv} use a conjectural block-rank formula to relate cohomology to walks. Here the walk count evaluates the index alone until exactness has been proved.}
+{文献 \cite{finite,atlas} 中的有限维问题要求 \eqref{eq:profile} 对所有奇数 $q\ge3$、所有 $N\ge q$ 成立。Chang、Chen、Sia 与 Yang \cite[第~1.1、1.2 节]{ccsy} 阐明了一般秩论证，并在 Hilbert 空间维数很大、指标为宏观量时提出了更广的超荷混沌猜想。Chryssanthacopoulos 与 Vegh \cite[猜想~A.1]{cv} 借助猜想中的分块秩公式联系上同调与游走。在本文中，游走计数在证出正合性之前只用于求指标。}
+
+\bi{For an algebraic comparison, write $A_C(z)$ for the Hilbert series of $\Lambda^\bullet V_N/(C)$ and $P_C(z)=\sum_p h_C^p z^p$. If $r_p$ is the rank in degree $p$, then $[z^p]A_C=\binom{N}{p}-r_{p-q}$ and $h_C^p=[z^p]A_C-r_p$. Elimination gives}
+{从代数角度看，令 $A_C(z)$ 为 $\Lambda^\bullet V_N/(C)$ 的 Hilbert 级数，$P_C(z)=\sum_p h_C^p z^p$。设 $r_p$ 为 $p$ 次微分的秩，则 $[z^p]A_C=\binom{N}{p}-r_{p-q}$ 且 $h_C^p=[z^p]A_C-r_p$。消去秩得}
+\begin{equation}\label{eq:hilbert}
+   (1+z^q)A_C(z)=(1+z)^N+z^q P_C(z).
+\end{equation}
+\bi{Lundqvist and Nicklasson \cite[Propositions~4.4--4.5 and Section~5]{ln} give low-dimensional results and an obstruction to a stronger Hilbert-series prediction. Their example $(q,N,p)=(11,21,5)$ lies at a tied endpoint. It is compatible with \eqref{eq:profile}. For related questions see \cite[Question~6.3 and Remark~6.4]{mmr}. The two quadratic generators treated in \cite[Section~5]{bl} lead to a different quotient.}
+{Lundqvist 与 Nicklasson \cite[命题~4.4--4.5 及第~5 节]{ln} 给出了低维结果，并指出一个更强的 Hilbert 级数预言遇到的障碍。他们的例子 $(q,N,p)=(11,21,5)$ 位于并列最近的端点，与 \eqref{eq:profile} 相容。相关问题见文献 \cite[问题~6.3 及注~6.4]{mmr}。文献 \cite[第~5 节]{bl} 处理的两个二次生成元给出的是另一种商代数。}
+
+\bi{We take the earlier low-degree argument \cite{injectivity} as the starting point and reproduce it in Lemma~\ref{lem:injectivity}. For odd $q\ge300$ our induction treats the step $p=q$ as well. The proof of that range is independent of the earlier degree-$q$ theorem \cite{prior} and of finite rank certificates. The quintic argument uses small integer minors given in Section~\ref{sec:quintic}.}
+{我们沿用此前的低次论证 \cite{injectivity}，并在引理~\ref{lem:injectivity} 中给出完整证明。对奇数 $q\ge300$，归纳也包含 $p=q$ 这一步，因此该范围的证明无需调用此前的 $q$ 次定理 \cite{prior} 或有限秩证书。五次情形所用的小型整数子式见第~\ref{sec:quintic} 节。}

@@ -1,0 +1,49 @@
+\section{\bi{Rational bounds for the constants}{常数的有理数界}}\label{sec:arithmetic}
+\renewcommand{\sectionmark}[1]{\markboth{\bi{Appendix}{附录}~\thesection}{}}
+\sectionmark{}
+
+\bi{All terminating decimals in the inequalities are exact rationals. The logarithm estimates in Sections~\ref{sec:resolvent} and~\ref{sec:proof} can be verified with the same short series. For $1\le y\le 2$, put $w=(y-1)/(y+1)$, so $0\le w\le 1/3$. Integrating the geometric series for $2/(1-w^2)$ gives}
+{不等式中所有有限小数均表示精确有理数。第~\ref{sec:resolvent}、\ref{sec:proof} 节的对数估计可以用同一个短级数验证。对 $1\le y\le 2$，令 $w=(y-1)/(y+1)$，于是 $0\le w\le 1/3$。对 $2/(1-w^2)$ 的几何级数积分得}
+\begin{equation}\label{eq:log}
+   0\le\log y-2\sum_{i=0}^{11}\frac{w^{2i+1}}{2i+1}
+        \le\frac{2w^{25}}{25(1-w^2)} .
+\end{equation}
+\bi{Write $x=2^m y$, $1\le y<2$, and apply \eqref{eq:log} to $2$ and $y$ separately. The entries below are the integers $b$ for which $b<10^6\log x<b+1$.}
+{写 $x=2^m y$，其中 $1\le y<2$，对 $2$ 与 $y$ 分别应用 \eqref{eq:log}。下表给出满足 $b<10^6\log x<b+1$ 的整数 $b$。}
+\begin{center}
+  \small
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabular*}{0.91\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+    \toprule
+    $x$ & $b$ & $x$ & $b$ & $x$ & $b$\\
+    \midrule
+    $2$ & $693147$ & $240$ & $5480638$ & $906$ & $6809039$\\
+    $201/101$ & $688184$ & $302$ & $5710427$ & $3775$ & $8236155$\\
+    $1510/109$ & $2628517$ & $2.02$ & $703097$ & $10$ & $2302585$\\
+    $27/4$ & $1909542$ & $11$ & $2397895$ & $11\cdot32^5$ & $19726574$\\
+    \bottomrule
+  \end{tabular*}
+\end{center}
+\bi{In particular \eqref{eq:comparison} gives}
+{特别地，由 \eqref{eq:comparison} 得}
+\begin{align*}
+ L(1250)&<19.726575+8\cdot 8.236156
+       +1250(0.068+0.03\cdot0.703098-0.16)<-3,\\
+ L'(q)&\le 8/1250+0.068+0.03\log 2.02-0.16<-0.064
+       \quad(q\ge1250).
+\end{align*}
+
+\bi{For the examples in Section~\ref{sec:interval}, use the rational product \eqref{eq:ratio} to form $A_q(s)$ and set $\Delta_q(s)=\log A_q(s)-0.16q$. The same bounds give}
+{对第~\ref{sec:interval} 节的例子，用有理数乘积 \eqref{eq:ratio} 计算 $A_q(s)$，置 $\Delta_q(s)=\log A_q(s)-0.16q$。用相同方法得到}
+\[
+ \begin{array}{c@{\quad}c@{\quad}c}
+   (q,s)&\Delta_q(s)&\Delta_q(s+1)\\
+   \hline
+   (301,1)&(34.91,34.92)&(43.13,43.14)\\
+   (701,3)&(-3.79,-3.78)&(4.57,4.58)\\
+   (1001,8)&(-6.17,-6.16)&(1.74,1.75)\\
+   (1251,12)&(-10.68,-10.67)&\bi{\text{outside the test}}{\text{超出判据范围}}
+ \end{array}
+\]
+\bi{Each entry in the last two columns is an enclosing interval. The first row uses the separate $s=1$ bound. In the last row $12=\lfloor1251/100\rfloor$, so testing $s=13$ would exceed the stipulated range.}
+{后两列给出的区间包含相应的数值。首行使用了 $s=1$ 的单独估计。末行中 $12=\lfloor1251/100\rfloor$，故 $s=13$ 已超出判据规定的范围。}

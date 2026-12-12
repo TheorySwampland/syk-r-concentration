@@ -1,0 +1,153 @@
+% Shared typography for the two languages. All four entry points select XeLaTeX.
+\ifChinese
+  \newcommand{\bi}[2]{#2}
+\else
+  \newcommand{\bi}[2]{#1}
+\fi
+\usepackage[a4paper,left=27mm,right=27mm,top=27mm,bottom=27mm,headheight=17pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{STIXTwoText-Regular.otf}[
+  BoldFont=STIXTwoText-Bold.otf,
+  ItalicFont=STIXTwoText-Italic.otf,
+  BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[
+  BoldFont=LibertinusSans-Bold.otf,
+  ItalicFont=LibertinusSans-Italic.otf]
+\setmonofont{LibertinusMono-Regular.otf}[Scale=MatchLowercase]
+\ifChinese
+  \usepackage{xeCJK}
+  \setCJKmainfont{FandolSong-Regular.otf}[
+    BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf,
+    BoldItalicFont=FandolHei-Bold.otf,Script=Default]
+  \setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf,Script=Default]
+  \setCJKmonofont{FandolFang-Regular.otf}[Script=Default]
+  \xeCJKsetup{PunctStyle=kaiming,CheckSingle=true}
+\fi
+\usepackage{amsmath,amssymb}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage{etoolbox,booktabs,tabularx,array}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{172E47}
+\definecolor{accent}{HTML}{13605E}
+\definecolor{slate}{HTML}{43596D}
+\definecolor{ruleink}{HTML}{A3B6BD}
+\usepackage{fancyhdr,titlesec,needspace}
+\usepackage{microtype}
+\usepackage[unicode,bookmarksnumbered=true,colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent]{hyperref}
+\usepackage{bookmark}
+\hypersetup{
+  pdftitle={\TitleText},
+  pdfauthor={},
+  pdfsubject={\SubjectText},
+  pdfkeywords={},
+  pdfcreator={XeLaTeX},
+  pdflang={\bi{en}{zh-CN}},
+  pdfdisplaydoctitle=true
+}
+\renewcommand{\refname}{\bi{References}{参考文献}}
+\renewcommand{\tablename}{\bi{Table}{表}}
+\renewcommand{\figurename}{\bi{Figure}{图}}
+
+% Use the installed theorem package. A standard TeX Live installation can
+% reproduce the same logical numbering without a private package tree.
+\IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{%
+  \usepackage{amsthm}
+  \newtheorem{definition}{Definition}[section]
+  \newtheorem{lemma}[definition]{Lemma}
+  \newtheorem{theorem}[definition]{Theorem}
+  \newtheorem{statement}[definition]{Statement}
+  \theoremstyle{remark}
+  \newtheorem*{remark}{Remark}
+  \newtheorem*{fact}{Fact}
+}
+\ifdefined\derivation\else
+  \newenvironment{derivation}[1][Derivation]{\begin{proof}[#1]}{\end{proof}}
+\fi
+\ifChinese
+  \patchcmd{\theorem}{{Theorem}}{{定理}}{}{\PackageError{article}{Theorem localization failed}{}}
+  \patchcmd{\lemma}{{Lemma}}{{引理}}{}{\PackageError{article}{Lemma localization failed}{}}
+  \patchcmd{\definition}{{Definition}}{{定义}}{}{\PackageError{article}{Definition localization failed}{}}
+  \patchcmd{\statement}{{Statement}}{{命题}}{}{\PackageError{article}{Statement localization failed}{}}
+  \patchcmd{\remark}{{Remark}}{{注}}{}{\PackageError{article}{Remark localization failed}{}}
+  \patchcmd{\fact}{{Fact}}{{事实}}{}{\PackageError{article}{Fact localization failed}{}}
+  \renewcommand{\proofname}{证明}
+\fi
+\newcommand{\claimspace}{\par\Needspace{4\baselineskip}\addvspace{5pt}}
+\AddToHook{env/theorem/before}{\claimspace}
+\AddToHook{env/lemma/before}{\claimspace}
+\AddToHook{env/definition/before}{\claimspace}
+\makeatletter
+\renewcommand{\proof}[1][\proofname]{\par\pushQED{\qed}\normalfont
+  \topsep=3pt plus 2pt\relax
+  \trivlist\item[\hskip\labelsep{\bfseries\color{ink}#1\ifChinese 。\else\@addpunct{.}\fi}]\ignorespaces}
+\makeatother
+\numberwithin{equation}{section}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.9pt plus 0.8pt minus 0.6pt}
+\setlength{\emergencystretch}{1.5em}
+\ifChinese
+  \linespread{1.19}
+\else
+  \linespread{1.055}
+\fi
+\AtBeginDocument{%
+  \setlength{\abovedisplayskip}{6.5pt plus 2pt minus 2pt}%
+  \setlength{\belowdisplayskip}{6.5pt plus 2pt minus 2pt}%
+  \setlength{\abovedisplayshortskip}{3pt plus 2pt}%
+  \setlength{\belowdisplayshortskip}{5pt plus 1pt minus 1pt}%
+  \setlength{\jot}{4pt}%
+}
+\raggedbottom
+\clubpenalty=9000
+\widowpenalty=9000
+\displaywidowpenalty=8000
+\allowdisplaybreaks[1]
+\titleformat{\section}{\Large\bfseries\color{ink}}{\textcolor{accent}{\thesection}}{0.63em}{}
+\titleformat{\subsection}{\large\bfseries\color{ink}}{\textcolor{accent}{\thesubsection}}{0.63em}{}
+\titlespacing*{\section}{0pt}{12pt plus 3pt minus 2pt}{5pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 2pt minus 1pt}{3pt}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{2}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{slate}\RunningTitle}
+\fancyhead[R]{\small\sffamily\color{accent}\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\color{ink}\thepage}
+\renewcommand{\sectionmark}[1]{\markboth{\bi{Section~}{第~}\thesection\bi{}{~节}}{}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\color{ruleink}\hrule width \headwidth height \headrulewidth\vskip-\headrulewidth}
+\fancypagestyle{opening}{%
+  \fancyhf{}
+  \fancyfoot[C]{\small\color{ink}\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+\newcommand{\opentitle}[1]{%
+  \thispagestyle{opening}%
+  \pdfbookmark[0]{\TitleText}{title}%
+  {\centering\color{ink}\bfseries\fontsize{21}{26}\selectfont #1\par}%
+  \vspace{2pt}%
+  {\centering\color{accent}\rule{27mm}{0.85pt}\par}%
+  \vspace{4pt}%
+}
+\newenvironment{summarytext}{%
+  \begin{list}{}{\setlength{\leftmargin}{1.3em}\setlength{\rightmargin}{1.3em}%
+    \setlength{\topsep}{1pt}\setlength{\parsep}{3pt}}\item[]\small
+    \textbf{\color{accent}\bi{Abstract}{摘要}}\enspace
+}{\end{list}\vspace{2pt}}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1}\enspace}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\EE}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\codim}{codim}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\newcommand{\Cent}{\operatorname{Cent}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\RRcharge}{\mathcal{R}}

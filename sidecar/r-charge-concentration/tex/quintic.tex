@@ -1,0 +1,123 @@
+\section{\bi{Building blocks for a quintic supercharge}{五次超荷的构造单元}}\label{sec:quintic}
+
+\bi{For $q=5$ we build a witness by perturbing a tensor product. We first isolate the four cohomology groups of a smaller complex on which the perturbation acts. Three such complexes with one extra mode will give dimensions $40$ through $53$. Four complexes give dimensions $52$ through $61$, and a fourth block with a nontrivial cubic kernel extends this to $63$. Five complexes will cover the remaining odd dimensions through $75$. All numerical input reduces to exterior algebras on thirteen and fifteen generators.}
+{当 $q=5$ 时，我们通过扰动张量积来构造见证。先确定小复形中扰动所作用的四个上同调群。三个小复形再添一个模式将给出 $40$ 到 $53$ 维的结论。四个小复形给出 $52$ 到 $61$ 维的结论，允许第四块的三次外乘有非零核就能延伸到 $63$ 维。五个小复形则覆盖后续直到 $75$ 的奇数维。全部数值输入都归结为十三个和十五个生成元的外代数。}
+
+\begin{lemma}[\bi{First-order deformation}{一阶形变}]\label{lem:deform}
+\bi{Let $D_0,D_1\colon X\to Y$ be linear maps of finite-dimensional complex vector spaces. Write $\partial D_1$ for $D_1$ restricted to $\ker D_0$ and projected to $\operatorname{coker}D_0$. Then, for general $t\in\CC$,}
+{设 $D_0,D_1\colon X\to Y$ 是有限维复向量空间之间的线性映射。将 $D_1$ 限制到 $\ker D_0$ 再投影到 $\operatorname{coker}D_0$，记所得映射为 $\partial D_1$。则对一般的 $t\in\CC$ 有}
+\begin{equation}\label{eq:deform}
+  \rank(D_0+tD_1)\ \ge\ \rank D_0+\rank(\partial D_1).
+\end{equation}
+\bi{In particular $D_0+tD_1$ is generically injective if $\partial D_1$ is injective. For quintics $C,F$, if $\bar{F}\colon H_C^j\to H_C^{j+5}$ is injective, then $H_{C+tF}^j=0$ for general $t$.}
+{特别地，若 $\partial D_1$ 单射，则一般的 $D_0+tD_1$ 单射。对五次形式 $C,F$，若 $\bar{F}\colon H_C^j\to H_C^{j+5}$ 单射，则对一般的 $t$ 有 $H_{C+tF}^j=0$。}
+\end{lemma}
+
+\begin{proof}
+\bi{Choose bases in which $D_0$ has an identity block of size $\rank D_0$ and zeros elsewhere. Extend this block by rows and columns of a nonvanishing minor of $\partial D_1$ of size $r=\rank(\partial D_1)$. In the resulting determinant of $D_0+tD_1$ the coefficient of $t^r$ is that minor.}
+{选基使 $D_0$ 具有大小为 $\rank D_0$ 的单位块，其余元素均为零。取 $\partial D_1$ 的一个非零子式，阶数为 $r=\rank(\partial D_1)$，并将相应行列添到单位块。所得 $D_0+tD_1$ 的子式中，$t^r$ 的系数就是所选非零子式。}
+\bi{For exterior multiplication, $CF=-FC$ implies that $F$ takes cycles to cycles and boundaries to boundaries. The map from the outgoing kernel to the outgoing cokernel factors through $H_C^j$, with image in $H_C^{j+5}$ inside that cokernel. Its rank is exactly $\rank\bar{F}$. If $\bar{F}$ is injective, the outgoing rank gains at least $h_C^j$ while the incoming rank is generically at least its old value. Now apply \eqref{eq:dimension}.}
+{对外乘而言，$CF=-FC$ 保证 $F$ 将循环映为循环、边界映为边界。从出射映射之核到其余核的映射经 $H_C^j$ 分解，像落在该余核所含的 $H_C^{j+5}$ 中。其秩恰为 $\rank\bar{F}$。若 $\bar{F}$ 单射，则出射秩至少增加 $h_C^j$，而一般的入射秩不低于旧值。应用 \eqref{eq:dimension} 即得结论。}
+\end{proof}
+
+\subsection{\bi{Four consecutive cohomology groups}{连续四次的上同调}}
+
+\bi{Let $n=2m+3$ and suppose $C$ has cohomology supported in $[m,m+3]$. Write}
+{设 $n=2m+3$，且 $C$ 的上同调支撑在 $[m,m+3]$ 中，记}
+\begin{equation}\label{eq:four}
+   A=H_C^m,\qquad J=H_C^{m+1},\qquad K=H_C^{m+2},\qquad T=H_C^{m+3}.
+\end{equation}
+\bi{Multiplication by any homogeneous form acts on cohomology by graded commutativity. We use the same letter for the form and the induced map. The top pairing descends to perfect pairings $A\times T$ and $J\times K$, since the annihilator of the cycles in complementary degree is the space of boundaries.}
+{由分次交换律，任意齐次形式的外乘均在上同调上诱导映射，仍用原形式的字母表示。顶次配对下降为 $A\times T$ 和 $J\times K$ 上的完美配对，因为互补次数循环空间的零化子恰为边界空间。}
+
+\begin{lemma}[\bi{Finite input}{有限维输入}]\label{lem:seed}
+\bi{For each $n=13,15$ there are a quintic $C$ with the support in \eqref{eq:four}, quadratics $L,M$ and a cubic $P$ such that}
+{对 $n=13,15$ 中的每个维数，均存在满足 \eqref{eq:four} 所述支撑条件的五次形式 $C$、二次形式 $L,M$ 和三次形式 $P$，使得}
+\begin{equation}\label{eq:seed}
+    L\colon A\hookrightarrow K,\qquad
+    (L,M)\colon J\hookrightarrow T\oplus T,\qquad
+    P\colon A\xrightarrow{\sim} T .
+\end{equation}
+\bi{For $n=15$ the same forms can be chosen with three linear forms $v,w,u$ such that both of the following maps are injective}
+{在 $n=15$ 时，还可同时选取三个一次形式 $v,w,u$，使得下列两个映射都为单射}
+\begin{equation}\label{eq:two-source}
+  A^{\oplus2}\longrightarrow K\oplus T,\qquad
+  (a,b)\longmapsto\bigl(La+Mb,\ L(va+ub)\bigr),
+\end{equation}
+\begin{equation}\label{eq:four-source}
+\begin{aligned}
+  A^{\oplus4}&\longrightarrow K^{\oplus2}\oplus T^{\oplus2},\\
+  (a,b,c,d)&\longmapsto
+       \bigl(La+Mb,\ Lc+Md,\ L(va+wc),\ L(vb+wd)\bigr).
+\end{aligned}
+\end{equation}
+\end{lemma}
+
+\bi{The cubic isomorphisms in \eqref{eq:seed} were obtained earlier \cite{ports}. We supply direct integer witnesses for all of the conditions together. This keeps the proof independent of the previous constructions.}
+{式 \eqref{eq:seed} 中的三次同构已有先行论证 \cite{ports}。下面给出同时实现全部条件的直接整数见证，使证明无需依赖此前的构造。}
+
+\begin{proof}
+\bi{Index the basis by $0,\ldots,n-1$. For a subset $S$ set}
+{以 $0,\ldots,n-1$ 为基的指标。对任意子集 $S$ 置}
+\[
+   \omega(S)=\sum_{i\in S}i\pmod{n},\qquad b(S)=\sum_{i\in S}2^i .
+\]
+\bi{List the degree-$d$ monomials of weight $u$ by increasing $b(S)$, starting at position $j=0$. Let $Q(d,u,h)$ have coefficient $(j+h)^{11}\bmod 1009$ at that position, as an integer in $[0,1008]$, and be zero elsewhere. Use}
+{在次数 $d$、权 $u$ 的单项式中按 $b(S)$ 递增排列，从序号 $j=0$ 开始。令 $Q(d,u,h)$ 在相应位置的系数为 $(j+h)^{11}\bmod 1009$ 在 $[0,1008]$ 内的整数代表，其他位置系数为零。取}
+\begin{equation}\label{eq:coeff}
+\begin{aligned}
+   C&=Q(5,0,2), & L&=Q(2,0,27), & M&=Q(2,1,41),\\
+   P&=Q(3,0,73), & v&=e_0,\quad u=e_1, & w&=e_2 .
+\end{aligned}
+\end{equation}
+
+\bi{Write $C_j$ for the degree-$j$ multiplication map. The first test is $C_{m-1}$. For each of the three maps in \eqref{eq:seed} take the indicated list $(D_i)$ of forms of common degree $d$ and use the matrix}
+{以 $C_j$ 表示 $j$ 次的外乘映射。第一项检验为 $C_{m-1}$。对 \eqref{eq:seed} 中的三个映射，分别取所列的同次形式组 $(D_i)$，记其次数为 $d$，考察矩阵}
+\begin{equation}\label{eq:stack}
+  (\alpha,(y_i)_i)\longmapsto\bigl(C\alpha,(D_i\alpha+Cy_i)_i\bigr),
+  \qquad \alpha\in E^j,\qquad y_i\in E^{j+d-5}.
+\end{equation}
+\bi{Here $E^j=E^j\CC^n$ and $j$ is the source degree. Use $(L)$, $(L,M)$ and $(P)$ in that order. For \eqref{eq:two-source} and \eqref{eq:four-source} take two or four inputs in $E^6$. Start the output with $Ca,Cb$ or $Ca,Cb,Cc,Cd$, respectively. Append the indicated expressions, adding an independent $Cy_i$ to each, with $y_i$ of degrees $3,4$ or $3,3,4,4$, respectively.}
+{这里 $E^j=E^j\CC^n$，$j$ 是源的次数。依次使用 $(L)$、$(L,M)$、$(P)$。检验 \eqref{eq:two-source} 和 \eqref{eq:four-source} 时，在 $E^6$ 中取两个或四个输入。输出先列出 $Ca,Cb$ 或 $Ca,Cb,Cc,Cd$，随后列出式中各项，各加一个独立的 $Cy_i$，其中 $y_i$ 的次数分别为 $3,4$ 或 $3,3,4,4$。}
+
+\bi{The following table gives the total column count, the order of a nonzero minor, its residue modulo $1009$ in pivot order, and the largest block size. The column count includes the incoming boundaries.}
+{下表列出总列数、非零子式的阶数、该子式按主元顺序计算的模 $1009$ 余数，以及最大分块的大小。总列数包括尚未模去的边界。}
+\begin{center}
+  \small
+  \renewcommand{\arraystretch}{1.10}
+  \begin{tabular*}{0.96\linewidth}{@{\extracolsep{\fill}}rlrrrr@{}}
+    \toprule
+    $n$ & \bi{Test}{检验} & \bi{Columns}{列数} & \bi{Order}{阶数} & \bi{Residue}{余数} & \bi{Block}{分块}\\
+    \midrule
+    $13$ & $C_4$ & $715$ & $715$ & $838$ & $55\times55$\\
+         & $L$ & $1365$ & $1364$ & $962$ & $154\times105$\\
+         & $(L,M)$ & $2288$ & $2275$ & $519$ & $204\times176$\\
+         & $P$ & $1573$ & $1572$ & $272$ & $121\times121$\\
+    \midrule
+    $15$ & $C_5$ & $3003$ & $3002$ & $685$ & $201\times201$\\
+         & $L$ & $5460$ & $5445$ & $472$ & $520\times366$\\
+         & $(L,M)$ & $9165$ & $9060$ & $628$ & $699\times611$\\
+         & $P$ & $6370$ & $6355$ & $252$ & $426\times426$\\
+         & \eqref{eq:two-source} & $11830$ & $11800$ & $963$ & $946\times790$\\
+         & \eqref{eq:four-source} & $23660$ & $23600$ & $231$ & $1890\times1579$\\
+    \bottomrule
+  \end{tabular*}
+\end{center}
+
+\bi{Here are precise rules to reproduce the finite calculation. In each direct summand, order the basis by $b(S)$. For a form $D$, the entry with input $S$ and output $T'$ is zero if $S\not\subseteq T'$. For $S\subseteq T'$ it is}
+{下面给出复算规则。在各直和分量内按 $b(S)$ 排列基。对形式 $D$，输入 $S$、输出 $T'$ 的矩阵元在 $S\not\subseteq T'$ 时为零，在 $S\subseteq T'$ 时为}
+\[
+   (-1)^{\#\{(i,k)\in(T'\setminus S)\times S\,\mid\, i>k\}}\ D_{T'\setminus S}.
+\]
+\bi{For input weight $r$ in \eqref{eq:stack}, give $y_i$ weight $r+\omega(D_i)$, where $\omega(D_i)$ is the common weight of the monomials in $D_i$. In \eqref{eq:two-source} the inputs have weights $r,r-1$ and the auxiliary weights are $r,r$. In \eqref{eq:four-source} the four input weights are $r,r-1,r-2,r-3$, and the auxiliary weights are $r,r-2,r,r-1$. Output weights are determined by these equations. All weights are taken modulo $n$.}
+{对 \eqref{eq:stack} 中的输入权 $r$，给 $y_i$ 赋权 $r+\omega(D_i)$，其中 $\omega(D_i)$ 为 $D_i$ 的单项式的共同权。在 \eqref{eq:two-source} 中，输入权为 $r,r-1$，辅助变量权为 $r,r$。在 \eqref{eq:four-source} 中，四个输入权为 $r,r-1,r-2,r-3$，辅助变量权为 $r,r-2,r,r-1$。输出权由各式确定，所有权均模 $n$。}
+
+\bi{In each block scan the columns from left to right. Swap the first remaining row with nonzero entry in the current column into the next pivot position, skip the column if there is no such row, and subtract multiples of the pivot row to clear the entries below it. The order in the table is the number of pivots summed over the $n$ blocks. The residue is the product of all pivots before normalization. In the order in which the pivot rows and columns were selected, this is a minor of the original block sum. The accompanying program \texttt{quintic.c} implements these rules.}
+{每块从左到右扫描各列，将剩余行中当前列首个非零元所在行换到下一个主元位置。若没有这样的行则跳过此列，否则减去主元行的适当倍数，消去其下方的元素。表中阶数为 $n$ 个块的主元总数，余数为归一化前各主元之积。按选取主元行列的顺序排列，这个积就是原矩阵各块直和的一个子式。配套程序 \texttt{quintic.c} 实现了上述规则。}
+
+\bi{A nonzero minor modulo the prime $1009$ is a nonzero integer minor. Thus the displayed orders are lower bounds for complex ranks. In dimension $13$, $C_4$ is injective. In dimension $15$, the kernel of $C_5$ is exactly the line spanned by $C$, since $C\ne0$ and $C^2=0$. In either case, if a nonzero element of degree $i<m-1$ were in the kernel, multiplying by monomials of degree $m-1-i$ disjoint from its leading monomial would produce at least $\binom{n-i}{m-1-i}>1$ independent kernel vectors in degree $m-1$. The leading terms are distinct as in Lemma~\ref{lem:inc-cover}. All lower maps are therefore injective, and duality gives the asserted support.}
+{模素数 $1009$ 非零的子式是非零整数子式，故表中阶数给出复数域上秩的下界。在 $13$ 维时，$C_4$ 单射。在 $15$ 维时，由 $C\ne0$ 及 $C^2=0$，$C_5$ 的核恰为 $C$ 张成的直线。两种情形下，若低次 $i<m-1$ 存在非零的核向量，将其乘以所有与主项不交的 $m-1-i$ 次单项式，就会得到至少 $\binom{n-i}{m-1-i}>1$ 个线性无关的 $m-1$ 次核向量。它们的主项如引理~\ref{lem:inc-cover} 中所示互异。因此更低次的映射全部单射，再由对偶性得到所述支撑。}
+
+\bi{All the maps $y_i\mapsto Cy_i$ in the remaining tests are injective. Thus projecting the kernel to the original inputs gives exactly the closed representatives of the kernel on cohomology. Its dimension equals the incoming boundary dimension plus the dimension of that cohomological kernel. The boundary dimensions in the three tests are $1,13,1$ and $15,105,15$, respectively. For \eqref{eq:two-source} and \eqref{eq:four-source} they sum to $2\cdot15=30$ and $4\cdot15=60$. These equal the column counts less the minor orders, forcing every cohomological kernel to vanish. The top pairing gives $\dim A=\dim T$, so $P$ is an isomorphism.}
+{其余检验中，所有 $y_i\mapsto Cy_i$ 都是单射。因此将方程组的核投到原始输入，恰好得到上同调映射之核的全部闭代表。其维数等于入射边界维数加上该上同调映射的核维数。两种维数下三项检验的边界维数分别是 $1,13,1$ 与 $15,105,15$。对 \eqref{eq:two-source} 和 \eqref{eq:four-source}，边界维数之和分别为 $2\cdot15=30$ 和 $4\cdot15=60$。这些数恰等于总列数减去子式阶数，迫使每个上同调映射的核都为零。顶次配对给出 $\dim A=\dim T$，故 $P$ 是同构。}
+\end{proof}

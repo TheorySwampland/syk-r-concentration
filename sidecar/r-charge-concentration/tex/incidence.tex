@@ -1,0 +1,414 @@
+\section{\bi{Incidence and disjoint sets}{关联与不交集合}}\label{sec:incidence}
+
+\bi{Changing a cycle by a boundary can change the rank of exterior multiplication by that cycle.
+The induction will require a lower bound valid for every nonzero representative.
+For $\alpha\in E^{p}U$ write}{给循环加上一个边界后，该循环所定义的外乘映射的秩可能改变。
+归纳论证需要一个适用于每个非零代表元的秩下界。
+给定 $\alpha\in E^{p}U$，记}
+\begin{equation*}
+    A_{d}(\alpha)\colon E^{d}U\longrightarrow E^{p+d}U,
+    \qquad u\longmapsto\alpha\wedge u.
+\end{equation*}
+\bi{We measure the rank of $A_{q}(\alpha)$ on the full exterior power $E^{q}U$. For odd $q$, the cycles under consideration include all nonzero boundaries.}{我们在整个外幂空间 $E^{q}U$ 上计算 $A_{q}(\alpha)$ 的秩。当 $q$ 为奇数时，所考虑的循环包括全部非零边界。}
+
+\begin{theorem}\label{thm:rank}
+\bi{Let $q\ge 300$, $p=q+s$, $0\le s\le q/100$, and set}{设 $q\ge 300$，$p=q+s$，$0\le s\le q/100$，并记}
+\begin{equation*}
+    n=\dim U=2p+q,\qquad M=\binom{n}{p},\qquad a=\binom{n}{q}.
+\end{equation*}
+\bi{For general $\beta\in E^{q}U$, take any nonzero $\alpha\in E^{p}U$ with $\beta\wedge\alpha=0$.
+Then $t=\rank A_{q}(\alpha)$ satisfies}{对一般的 $\beta\in E^{q}U$，任取满足 $\beta\wedge\alpha=0$ 的非零 $\alpha\in E^{p}U$。
+则 $t=\rank A_{q}(\alpha)$ 满足}
+\begin{equation}\label{eq:inc-uniform}
+    \frac{t}{M}\ge (32n)^{-5}\left(\frac{M}{a}\right)^{-3}.
+\end{equation}
+\bi{For $s\in\{0,1\}$ one also has}{当 $s\in\{0,1\}$ 时，还有}
+\begin{equation}\label{eq:inc-constant}
+    \frac{t}{M}>10^{-5}.
+\end{equation}
+\end{theorem}
+
+\bi{We use the rank stratum and leading monomial argument of \cite{injectivity} and give the full proof of the resulting low-degree injectivity below.
+At $n=2p+q$ the same argument reduces the rank bound to estimates for the joint occurrence of two events in a random partition.}{我们采用文献 \cite{injectivity} 中的秩分层与主项计数方法，下面完整证明由此得到的低次单射性。
+当 $n=2p+q$ 时，同一论证将秩下界问题归结为估计随机分拆中两个事件同时发生的概率。}
+
+\subsection{\bi{A covering condition from the rank stratum}{由秩分层得到的覆盖条件}}
+
+\bi{For now let $p+q\le n=\dim U$, put $\ell=n-p-q$, and write $\Omega_{d}$ for the family of $d$-element subsets of $[n]=\{1,\ldots,n\}$.
+For each integer $t$ consider the locus}{暂设 $p+q\le n=\dim U$，令 $\ell=n-p-q$，用 $\Omega_{d}$ 表示 $[n]=\{1,\ldots,n\}$ 的所有 $d$ 元子集组成的集合族。
+对每个整数 $t$，考虑集合}
+\begin{equation*}
+    \mathcal{B}_{t}
+    =\{\beta\in E^{q}U\mid
+      \exists\,0\ne\alpha\in E^{p}U,\,
+      \beta\wedge\alpha=0,\ \rank A_{q}(\alpha)=t\}.
+\end{equation*}
+\bi{Whenever $\mathcal{B}_{t}$ is nonempty, $t\ge 1$.
+Indeed, choose a monomial with nonzero coefficient in $\alpha$ and multiply by a $q$-fold monomial on disjoint indices.
+Only the chosen term contributes to the coefficient indexed by the union.}{只要 $\mathcal{B}_{t}$ 非空，就有 $t\ge 1$。
+事实上，在 $\alpha$ 中取一个系数非零的单项式，再乘上一个指标与之不交的 $q$ 次单项式。
+只有选出的那一项对并集所对应的系数有贡献。}
+
+\begin{lemma}\label{lem:inc-cover}
+\bi{If $\mathcal{B}_{t}$ is Zariski dense in $E^{q}U$, there are families}{若 $\mathcal{B}_{t}$ 在 $E^{q}U$ 中 Zariski 稠密，则存在集合族}
+\begin{equation*}
+    \mathcal{F}_{0}\subseteq\Omega_{p},\qquad
+    \mathcal{D}\subseteq\Omega_{q},\qquad
+    \mathcal{E}\subseteq\Omega_{\ell},
+    \qquad
+    |\mathcal{F}_{0}|\ge t+1,\quad
+    |\mathcal{D}|=|\mathcal{E}|=t
+\end{equation*}
+\bi{such that every ordered partition $[n]=P\sqcup Q\sqcup J$ of sizes $(p,q,\ell)$ satisfies}{使得每个大小依次为 $(p,q,\ell)$ 的有序分拆 $[n]=P\sqcup Q\sqcup J$ 都满足}
+\begin{equation}\label{eq:inc-cover}
+    P\in\mathcal{F}_{0}
+    \quad\Longrightarrow\quad
+    (Q\in\mathcal{D})\ \lor\ (J\in\mathcal{E}).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\bi{In $\mathbb{P}(E^{p}U)$ take the locally closed stratum where $A_{q}(\alpha)$ has rank $t$.
+Over each irreducible component $X$ of this stratum the incidence variety}{在 $\mathbb{P}(E^{p}U)$ 中取 $A_{q}(\alpha)$ 的秩恰为 $t$ 的局部闭层。
+在这一层的每个不可约分支 $X$ 上，关联簇}
+\begin{equation*}
+    I_{X}=\{([\alpha],\beta)\in X\times E^{q}U\mid\alpha\wedge\beta=0\}
+\end{equation*}
+\bi{is a vector bundle of rank $a-t$, where $a=\binom{n}{q}$.
+On a projective chart one can solve for $t$ coordinates of $\beta$ wherever a chosen minor of order $t$ is nonzero.
+The finitely many images of $I_{X}$ under the second projection cover $\mathcal{B}_{t}$.
+Since $E^{q}U$ is irreducible, some $I_{X}$ projects dominantly to $E^{q}U$, giving}{是秩为 $a-t$ 的向量丛，其中 $a=\binom{n}{q}$。
+在射影坐标图中，选定一个 $t$ 阶子式，在它非零的开集上就能解出 $\beta$ 的 $t$ 个坐标。
+这些 $I_{X}$ 在第二个投影下的像只有有限个，且覆盖 $\mathcal{B}_{t}$。
+由于 $E^{q}U$ 不可约，必有一个 $I_{X}$ 到 $E^{q}U$ 的投影是支配的，从而}
+\begin{equation*}
+    a\le\dim I_{X}=\dim X+a-t.
+\end{equation*}
+\bi{Let $Y$ be the inverse image of this $X$ in $E^{p}U\setminus\{0\}$.
+Restoring the scalar coordinate gives $\dim Y=\dim X+1\ge t+1$.}{令 $Y$ 为这个 $X$ 在 $E^{p}U\setminus\{0\}$ 中的原像。
+恢复标量坐标后得到 $\dim Y=\dim X+1\ge t+1$。}
+
+\bi{At a smooth point $\alpha$ of $Y$ set}{在 $Y$ 的一个光滑点 $\alpha$ 处记}
+\begin{equation*}
+    L=\ker A_{q}(\alpha),\qquad R=\ker A_{\ell}(\alpha),\qquad
+    LR=\operatorname{span}\{u\wedge v\mid u\in L,\ v\in R\}.
+\end{equation*}
+\bi{The perfect pairings into $E^{n}U$ identify the two multiplication maps as transposes up to sign, so both kernels have codimension $t$.
+Extend any $u\in L$ to a local regular kernel section $u(\alpha')$ using the same minor construction.
+Differentiating $\alpha'\wedge u(\alpha')=0$ along $h\in T_{\alpha}Y$ gives}{取值于 $E^{n}U$ 的完美配对使两个外乘映射互为带符号的转置，故两个核的余维均为 $t$。
+用同样的子式构造将任意 $u\in L$ 延拓为局部正则核截面 $u(\alpha')$。
+沿 $h\in T_{\alpha}Y$ 对 $\alpha'\wedge u(\alpha')=0$ 求导，得到}
+\begin{equation*}
+    h\wedge u+\alpha\wedge \mathrm{d}u_{\alpha}(h)=0.
+\end{equation*}
+\bi{Taking the exterior product with any $v\in R$ makes the second term vanish since $\alpha\wedge v=0$.
+Thus $T_{\alpha}Y$ annihilates $LR$ under the perfect pairing of degrees $p$ and $n-p$, and}{再与任意 $v\in R$ 作外积，由 $\alpha\wedge v=0$ 可知第二项消失。
+于是 $T_{\alpha}Y$ 在次数 $p$ 与 $n-p$ 的完美配对下零化 $LR$，故}
+\begin{equation*}
+    t+1\le\dim T_{\alpha}Y\le\codim_{E^{n-p}U}(LR).
+\end{equation*}
+
+\bi{Fix an ordered basis of $U$ and order its exterior monomials by the weight $w(S)=\sum_{i\in S}2^{i-1}$, taking the largest weight as the leading term.
+Echelon bases of $L$ and $R$ have distinct leading monomials within each basis.
+Let $\mathcal{D}$ and $\mathcal{E}$ be the omitted indices in $\Omega_{q}$ and $\Omega_{\ell}$, respectively, so both families have size $t$.
+If two leading indices $Q,J$ are disjoint, the product of the basis elements has leading index $Q\cup J$.
+Indeed the leading product survives, and additivity of the weight makes every other surviving product strictly smaller.
+Selecting one product for each distinct union therefore gives a linearly independent subset of $LR$.
+Take $\mathcal{F}_{0}$ to consist of the $P$ whose complements are missing from these unions.
+It satisfies \eqref{eq:inc-cover} by construction, and its size is at least $\binom{n}{p}-\dim(LR)\ge t+1$.}{固定 $U$ 的一个有序基，以权重 $w(S)=\sum_{i\in S}2^{i-1}$ 排列外代数单项式，取权重最大的一项为主项。
+分别为 $L$ 和 $R$ 取阶梯形基，每组基内的主项互异。
+记 $\Omega_{q}$ 和 $\Omega_{\ell}$ 中未成为主项的指标族分别为 $\mathcal{D}$ 和 $\mathcal{E}$，则两族的大小均为 $t$。
+若两个主项指标 $Q,J$ 不交，则相应基向量的乘积以 $Q\cup J$ 为主项指标。
+这是因为两个主项的乘积非零，而权重的可加性保证其余非零乘积的权重都严格较小。
+因此对每个不同的并集选取一个乘积，便得到 $LR$ 中的一个线性无关组。
+令 $\mathcal{F}_{0}$ 由补集未在这些并集中出现的所有 $P$ 组成。
+由构造可知它满足 \eqref{eq:inc-cover}，且大小至少为 $\binom{n}{p}-\dim(LR)\ge t+1$。}
+\end{proof}
+
+\begin{lemma}\label{lem:injectivity}
+\bi{If $0\le p<q$ and $\dim U=2p+q+1$, multiplication by a general $\beta\in E^{q}U$ is injective on $E^{p}U$.}{若 $0\le p<q$ 且 $\dim U=2p+q+1$，则一般的 $\beta\in E^{q}U$ 在 $E^{p}U$ 上的外乘映射为单射。}
+\end{lemma}
+
+\begin{proof}
+\bi{If the assertion fails, some $\mathcal{B}_{t}$ is dense, since the possible ranks form a finite set.
+Here $\ell=p+1$.
+Choose an ordered partition of the indicated sizes uniformly, so each part is uniform on its own layer.
+By Lemma~\ref{lem:inc-cover} and the union bound,}{若命题不成立，则因秩只有有限种取值，必有某个 $\mathcal{B}_{t}$ 稠密。
+此时 $\ell=p+1$。
+在指定大小的有序分拆中均匀抽取一个分拆，则每一部分都在相应的集合层上均匀分布。
+由引理~\ref{lem:inc-cover} 和并集界可得}
+\begin{equation*}
+    \frac{t+1}{\binom{n}{p}}\le
+    \frac{t}{\binom{n}{q}}+\frac{t}{\binom{n}{p+1}}
+    \le\frac{2t}{\binom{n}{p+1}},
+\end{equation*}
+\bi{where $p+1\le q\le n-(p+1)$ gives the last inequality.
+Since $\binom{n}{p}/\binom{n}{p+1}=(p+1)/(p+q+1)\le 1/2$, this would give $t+1\le t$.}{最后一步用到了 $p+1\le q\le n-(p+1)$。
+由于 $\binom{n}{p}/\binom{n}{p+1}=(p+1)/(p+q+1)\le 1/2$，这将推出 $t+1\le t$，矛盾。}
+\end{proof}
+
+\subsection{\bi{Independent coloring and conditioning}{独立着色与条件概率}}
+
+\bi{Return to the hypotheses of Theorem~\ref{thm:rank}, so $\ell=p$, and suppose that $\mathcal{B}_{t}$ is dense.
+Choose exactly $t$ members of $\mathcal{F}_{0}$ in Lemma~\ref{lem:inc-cover} to form $\mathcal{F}$.
+Write $x=t/M>0$ and $\rho=M/a\ge 1$, using $q\le p\le n/2$.
+The densities of $\mathcal{F},\mathcal{D},\mathcal{E}$ in their respective layers are $x,\rho x,x$.
+Let $\PP_{*}$ denote the uniform law on ordered partitions of sizes $(p,q,p)$.
+Intersecting both alternatives in \eqref{eq:inc-cover} with the event $P\in\mathcal{F}$ gives}{回到定理~\ref{thm:rank} 的假设，此时 $\ell=p$，并设 $\mathcal{B}_{t}$ 稠密。
+在引理~\ref{lem:inc-cover} 的 $\mathcal{F}_{0}$ 中恰取 $t$ 个成员组成 $\mathcal{F}$。
+记 $x=t/M>0$，又因 $q\le p\le n/2$，有 $\rho=M/a\ge 1$。
+集合族 $\mathcal{F},\mathcal{D},\mathcal{E}$ 在各自层上的密度依次为 $x,\rho x,x$。
+用 $\PP_{*}$ 表示大小依次为 $(p,q,p)$ 的有序分拆上的均匀分布。
+将 \eqref{eq:inc-cover} 中的两种可能分别与事件 $P\in\mathcal{F}$ 取交，得到}
+\begin{equation}\label{eq:inc-joint}
+    x\le\PP_{*}(P\in\mathcal{F},Q\in\mathcal{D})
+       +\PP_{*}(P\in\mathcal{F},J\in\mathcal{E}).
+\end{equation}
+
+\bi{To bound these joint probabilities, first assign each element independently to $P,Q,J$ with probabilities $p/n,q/n,p/n$.
+Write $\PP$ for this law and take all $L^{r}$ norms with respect to the corresponding marginal distributions.}{为估计这两个联合概率，先将每个元素独立地按概率 $p/n,q/n,p/n$ 分配给 $P,Q,J$。
+记此分布为 $\PP$，各 $L^{r}$ 范数均相对于相应的边缘分布计算。}
+
+\begin{lemma}\label{lem:inc-product}
+\bi{Let $X,Y$ be the indicator vectors of two distinct colors and let $r=5/3$.
+For any nonnegative functions $f,g$,}{设 $X,Y$ 为两种不同颜色的指示向量，取 $r=5/3$。
+对任意非负函数 $f,g$，有}
+\begin{equation*}
+    \EE[f(X)g(Y)]\le\lVert f(X)\rVert_{r}\,\lVert g(Y)\rVert_{r}.
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+\bi{Consider first a single coordinate, with color indicators $X_{1},Y_{1}$ of means $u,v$.
+Each of the two values of either variable has probability at least $1/3.02$, since $q\le p\le 1.01q$.
+The colors are mutually exclusive, so the absolute correlation is}{先考虑一个坐标，记两种颜色的指示变量为 $X_{1},Y_{1}$，均值分别为 $u,v$。
+由 $q\le p\le 1.01q$，每个变量的两个取值的概率均至少为 $1/3.02$。
+两种颜色互斥，故相关系数的绝对值为}
+\begin{equation*}
+    \sqrt{\frac{uv}{(1-u)(1-v)}}
+    \le \frac{p}{n-p}\le \frac{1.01}{2.01}<0.503.
+\end{equation*}
+\bi{Every centered function of a nonconstant Bernoulli variable is proportional to that variable minus its mean.
+Consequently the absolute covariance of $f(X_{1})$ and $g(Y_{1})$ is at most $0.503$ times the product of their standard deviations.}{非常数 Bernoulli 变量的任意中心化函数都与该变量减去均值后的结果成正比。
+因此 $f(X_{1})$ 和 $g(Y_{1})$ 的协方差的绝对值至多为两者标准差之积的 $0.503$ 倍。}
+
+\bi{For a positive function $f$ of either variable put $w=f-\EE f$, $f_{\tau}=\EE f+\tau w$, and $N_{\tau}=\lVert f_{\tau}\rVert_{r}$ for $0\le\tau\le 1$.
+Differentiating $N_{\tau}^{2}=(\EE f_{\tau}^{r})^{2/r}$ gives}{取任一变量的正值函数 $f$，令 $w=f-\EE f$，$f_{\tau}=\EE f+\tau w$，$N_{\tau}=\lVert f_{\tau}\rVert_{r}$，其中 $0\le\tau\le 1$。
+对 $N_{\tau}^{2}=(\EE f_{\tau}^{r})^{2/r}$ 求导得}
+\begin{equation*}
+    \begin{aligned}
+    \frac{\mathrm{d}^{2}}{\mathrm{d}\tau^{2}}N_{\tau}^{2}
+       &=2(2-r)N_{\tau}^{2-2r}\bigl(\EE[f_{\tau}^{r-1}w]\bigr)^{2}
+         +2(r-1)N_{\tau}^{2-r}\EE[f_{\tau}^{r-2}w^{2}]\\
+       &\ge 2c\Var(f),
+       \qquad c=(r-1)(3.02)^{-(2-r)/r}
+       =\frac{2}{3}(3.02)^{-1/5}>0.53.
+    \end{aligned}
+\end{equation*}
+\bi{Indeed $f_{\tau}\le (3.02)^{1/r}N_{\tau}$ pointwise by the lower bound on the atom probabilities, and $r-2<0$.
+The first derivative vanishes at zero since $\EE w=0$.
+Integrating twice, and then applying the result to $f+\varepsilon$ and letting $\varepsilon\downarrow 0$ to include nonnegative functions, yields}{由每个原子的概率下界，逐点有 $f_{\tau}\le (3.02)^{1/r}N_{\tau}$，且 $r-2<0$，故上式成立。
+因 $\EE w=0$，一阶导数在零点消失。
+积分两次，再将所得结论用于 $f+\varepsilon$ 并令 $\varepsilon\downarrow 0$，可得对所有非负函数都成立的估计}
+\begin{equation*}
+    \lVert f\rVert_{r}^{2}\ge(\EE f)^{2}+c\Var(f).
+\end{equation*}
+\bi{Apply Cauchy--Schwarz to the two vectors $(\EE f,\sqrt{c\Var(f)})$ and $(\EE g,\sqrt{c\Var(g)})$.
+Since $c>0.503$, the covariance bound makes their inner product an upper bound for $\EE[f(X_{1})g(Y_{1})]$, proving the one-coordinate inequality.}{对向量 $(\EE f,\sqrt{c\Var(f)})$ 与 $(\EE g,\sqrt{c\Var(g)})$ 应用 Cauchy--Schwarz 不等式。
+由于 $c>0.503$，由协方差估计可知这两个向量的内积是 $\EE[f(X_{1})g(Y_{1})]$ 的上界，单坐标情形得证。}
+
+\bi{We now induct on the number of independent copies of this pair, keeping the one-coordinate law fixed.
+Fix the remaining coordinates $X',Y'$ and apply the inequality in the first coordinate.
+The two factors on the right are functions $F(X')$ and $G(Y')$ given by the respective $L^{r}$ norms in that coordinate.
+Apply induction to their product and use independence across coordinates to obtain}{现在固定单个坐标上的分布，对这对变量的独立副本个数作归纳。
+固定其余坐标 $X',Y'$，在第一个坐标上应用刚证的不等式。
+右端两个因子分别是在该坐标上取 $L^{r}$ 范数得到的函数 $F(X')$ 和 $G(Y')$。
+对它们的乘积应用归纳假设，再利用不同坐标的独立性便有}
+\begin{equation*}
+    \EE[f(X)g(Y)]
+    \le\EE[F(X')G(Y')]
+    \le\lVert F\rVert_{r}\,\lVert G\rVert_{r}
+    =\lVert f\rVert_{r}\,\lVert g\rVert_{r}.
+\end{equation*}
+\end{proof}
+
+\bi{Let $\mathcal{C}$ be the event $|P|=p$, $|Q|=q$, which also forces $|J|=p$.
+The law of $|P|$ is $\operatorname{Bin}(n,p/n)$, and given $|P|=p$ the law of $|Q|$ is $\operatorname{Bin}(n-p,q/(n-p))$.
+Both prescribed values are integer means, so Lemma~\ref{lem:mode} gives}{令 $\mathcal{C}$ 为 $|P|=p$ 且 $|Q|=q$ 的事件，此时必有 $|J|=p$。
+随机变量 $|P|$ 服从 $\operatorname{Bin}(n,p/n)$ 分布，在 $|P|=p$ 的条件下，$|Q|$ 服从 $\operatorname{Bin}(n-p,q/(n-p))$ 分布。
+指定的两个取值都是相应分布的整数均值，故由引理~\ref{lem:mode} 得}
+\begin{equation*}
+    \PP(\mathcal{C})\ge
+    \frac{1}{4\sqrt{n}}\frac{1}{4\sqrt{n-p}}\ge\frac{1}{16n}.
+\end{equation*}
+\bi{All partitions of these sizes have equal probability, hence $\PP_{*}=\PP(\,\cdot\mid\mathcal{C})$.
+Under $\PP$, membership of a color class in a family on a single layer has probability equal to the density in that layer times the probability of the layer.
+Thus the three marginal probabilities are at most $x,\rho x,x$.
+Using $\PP_{*}(A)\le 16n\PP(A)$ in \eqref{eq:inc-joint} and applying Lemma~\ref{lem:inc-product} to the indicator functions gives}{具有这些大小的分拆等概率，因而 $\PP_{*}=\PP(\,\cdot\mid\mathcal{C})$。
+在 $\PP$ 下，某一颜色的集合属于指定单层集合族的概率，等于该族的层内密度乘以该层的概率。
+因此三个边缘概率分别至多为 $x,\rho x,x$。
+在 \eqref{eq:inc-joint} 中使用 $\PP_{*}(A)\le 16n\PP(A)$，再将引理~\ref{lem:inc-product} 用于指示函数，得到}
+\begin{equation*}
+    x\le 16n x^{3/5}\bigl((\rho x)^{3/5}+x^{3/5}\bigr)
+      \le 32n\rho^{3/5}x^{6/5}.
+\end{equation*}
+\bi{Dividing by $x$ and taking fifth powers proves \eqref{eq:inc-uniform} for every $t$ with dense $\mathcal{B}_{t}$.}{除以 $x$ 再取五次方，即对每个使 $\mathcal{B}_{t}$ 稠密的 $t$ 证明了 \eqref{eq:inc-uniform}。}
+
+\subsection{\bi{Disjoint sets of fixed sizes}{固定大小的不交集合}}
+
+\bi{For $s=0,1$ we can avoid the loss from conditioning by working directly under $\PP_{*}$.
+The two terms in \eqref{eq:inc-joint} both involve a uniform ordered pair of disjoint sets of sizes $p$ and $b$, where $b=q$ or $p$.
+Below, expectations refer to this uniform pair and the real function spaces carry the resulting uniform measures on their respective layers.}{当 $s=0,1$ 时，直接在 $\PP_{*}$ 下计算可避免取条件概率带来的损失。
+式 \eqref{eq:inc-joint} 的两项都涉及均匀选取的有序不交集合对，大小分别为 $p$ 和 $b$，其中 $b=q$ 或 $p$。
+以下期望均针对这一均匀选取的集合对，实函数空间配备各层上相应的均匀概率测度。}
+
+\begin{lemma}\label{lem:inc-fixed}
+\bi{Let $(P,B)$ be such a pair, and let $f$ on $\Omega_{p}$ and $g$ on $\Omega_{b}$ be indicator functions of means $x$ and $y$, respectively.
+Then}{设 $(P,B)$ 为这样的集合对，$f$ 和 $g$ 分别是 $\Omega_{p}$ 和 $\Omega_{b}$ 上均值为 $x$ 和 $y$ 的指示函数。
+则}
+\begin{equation*}
+    \EE[f(P)g(B)]
+    \le xy+0.51\cdot 5x^{3/4}\sqrt{y}+0.51^{2}\sqrt{xy}.
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+\bi{Consider the conditional averaging operator}{考虑条件平均算子}
+\begin{equation*}
+    K g(P)=\EE[g(B)\mid P]
+      =\binom{n-p}{b}^{-1}
+       \sum_{\substack{B\in\Omega_{b}\\ B\cap P=\varnothing}}g(B).
+\end{equation*}
+\bi{The identity $\langle f,Kg\rangle=\EE[f(P)g(B)]$ shows that $K^{*}$ is the conditional average in the other direction.
+For $d=p,b$ and $0\le i\le d$, let $V_{i}(d)$ be the span on $\Omega_{d}$ of the functions $e_{S}^{d}(A)=\mathbf{1}_{\{S\subseteq A\}}$ with $|S|=i$.
+They form an increasing filtration since for $|S|=i<d$ one has}{由 $\langle f,Kg\rangle=\EE[f(P)g(B)]$ 可知，$K^{*}$ 是反方向的条件平均算子。
+对 $d=p,b$ 及 $0\le i\le d$，令 $V_{i}(d)$ 为 $\Omega_{d}$ 上所有 $|S|=i$ 的函数 $e_{S}^{d}(A)=\mathbf{1}_{\{S\subseteq A\}}$ 张成的空间。
+这些空间构成递增过滤，因为当 $|S|=i<d$ 时有}
+\begin{equation*}
+    \sum_{j\notin S}e_{S\cup\{j\}}^{d}=(d-i)e_{S}^{d}.
+\end{equation*}
+\bi{With $V_{-1}(d)=0$, the orthogonal differences $W_{i}(d)=V_{i}(d)\cap V_{i-1}(d)^{\perp}$ sum to the full space because $V_{d}(d)$ contains every point indicator.}{约定 $V_{-1}(d)=0$，则各正交差空间 $W_{i}(d)=V_{i}(d)\cap V_{i-1}(d)^{\perp}$ 的直和是全空间，因为 $V_{d}(d)$ 包含每个单点的指示函数。}
+
+\bi{Write $(z)_{\underline{i}}=\prod_{j=0}^{i-1}(z-j)$.
+For $|S|=i\le b$, first count the choices of $B$ containing $S$ and then use inclusion-exclusion to get}{记 $(z)_{\underline{i}}=\prod_{j=0}^{i-1}(z-j)$。
+对 $|S|=i\le b$，先数出包含 $S$ 的 $B$ 的选法，再用容斥原理，得到}
+\begin{equation*}
+    \begin{aligned}
+    K e_{S}^{b}(P)
+    &=\frac{\binom{n-p-i}{b-i}}{\binom{n-p}{b}}
+      \mathbf{1}_{\{S\cap P=\varnothing\}}\\
+    &=\frac{(b)_{\underline{i}}}{(n-p)_{\underline{i}}}
+      \sum_{T\subseteq S}(-1)^{|T|}e_{T}^{p}(P).
+    \end{aligned}
+\end{equation*}
+\bi{Modulo $V_{i-1}(p)$ only $T=S$ remains, and $K^{*}$ obeys the same formula with $p,b$ interchanged.
+Thus $KK^{*}$ preserves $V_{i}(p)$ and acts on $V_{i}(p)/V_{i-1}(p)$ by the scalar}{模去 $V_{i-1}(p)$ 后只剩 $T=S$ 一项，交换 $p,b$ 即得 $K^{*}$ 的相应公式。
+因此 $KK^{*}$ 保持 $V_{i}(p)$，并在商空间 $V_{i}(p)/V_{i-1}(p)$ 上作用为标量}
+\begin{equation*}
+    \sigma_{i}^{2}
+    =\frac{(b)_{\underline{i}}(p)_{\underline{i}}}
+           {(n-p)_{\underline{i}}(n-b)_{\underline{i}}},
+    \qquad \sigma_{i}\ge 0.
+\end{equation*}
+\bi{Self-adjointness makes $W_{i}(p)$ invariant, so the same scalar acts there.
+For $i>b$ the range of $K$ lies in $V_{b}(p)\subseteq V_{i-1}(p)$, hence $K^{*}$ vanishes on $W_{i}(p)$ and we set $\sigma_{i}=0$.
+Since $b\le p<n-p$, each ratio of corresponding factors in the falling factorials is at most $p/(n-p)$.
+It follows for $h\in W_{i}(p)$ that}{由自伴性，$W_{i}(p)$ 也是不变子空间，故其上的作用为同一标量。
+对 $i>b$，$K$ 的像包含于 $V_{b}(p)\subseteq V_{i-1}(p)$，故 $K^{*}$ 在 $W_{i}(p)$ 上为零，此时取 $\sigma_{i}=0$。
+由于 $b\le p<n-p$，下降阶乘中分子与分母对应因子的比均至多为 $p/(n-p)$。
+于是对 $h\in W_{i}(p)$ 有}
+\begin{equation*}
+    \lVert K^{*}h\rVert_{2}
+      =\sigma_{i}\lVert h\rVert_{2}
+      \le\left(\frac{p}{n-p}\right)^{i}\lVert h\rVert_{2}
+      \le 0.51^{i}\lVert h\rVert_{2}.
+\end{equation*}
+
+\bi{We next use the fourth moment on $W_{1}(p)$ to improve the estimate for the projection $f_{1}$ of $f$ onto this space.
+Every unit vector $H$ in $W_{1}(p)$ has the form}{接下来利用 $W_{1}(p)$ 上的四阶矩加强对 $f$ 在该空间上的投影 $f_{1}$ 的估计。
+任意 $W_{1}(p)$ 中的单位向量 $H$ 均可写成}
+\begin{equation*}
+    H(P)=\sum_{j\in P}c_{j},\qquad
+    \sum_{j=1}^{n}c_{j}=0,
+\end{equation*}
+\bi{where the last equality expresses orthogonality to constants.
+Set $S_{k}=\sum_{j=1}^{n}c_{j}^{k}$ and $a_{k}=(p)_{\underline{k}}/(n)_{\underline{k}}$, the probability that $P$ contains $k$ specified distinct indices.
+Since $\sum_{i\ne j}c_{i}c_{j}=-S_{2}$,}{最后一个等式表示与常数函数正交。
+记 $S_{k}=\sum_{j=1}^{n}c_{j}^{k}$，并用 $a_{k}=(p)_{\underline{k}}/(n)_{\underline{k}}$ 表示 $P$ 包含指定的 $k$ 个不同指标的概率。
+由 $\sum_{i\ne j}c_{i}c_{j}=-S_{2}$ 得}
+\begin{equation*}
+    1=\EE H^{2}=(a_{1}-a_{2})S_{2}
+     =\frac{p(n-p)}{n(n-1)}S_{2},
+    \qquad S_{2}\le 5,
+\end{equation*}
+\bi{using $1/3\le p/n\le 2/5$.}{这里用到了 $1/3\le p/n\le 2/5$。}
+
+\bi{For the fourth moment, group the four indices according to multiplicity.
+The sums for multiplicities $(3,1)$, $(2,2)$, and $(2,1,1)$, before including permutation factors, are}{计算四阶矩时，按四个指标的重数分组。
+在计入排列因子之前，重数为 $(3,1)$、$(2,2)$ 和 $(2,1,1)$ 的三组和分别为}
+\begin{equation*}
+    \begin{aligned}
+    \sum_{i\ne j} c_{i}^{3}c_{j}&=-S_{4},\\
+    \sum_{i<j} c_{i}^{2}c_{j}^{2}&=(S_{2}^{2}-S_{4})/2,\\
+    \sum_{i} c_{i}^{2}\!
+    \sum_{\substack{j<k\\j,k\ne i}} c_{j}c_{k}
+      &=\sum_{i}c_{i}^{2}(c_{i}^{2}-S_{2}/2)
+       =S_{4}-S_{2}^{2}/2.
+    \end{aligned}
+\end{equation*}
+\bi{Their permutation factors are $4,6,12$, respectively.
+Subtract these weighted sums and the all-equal term $S_{4}$ from $(\sum_{i}c_{i})^{4}=0$ to obtain $3S_{2}^{2}-6S_{4}$ for the ordered quadruples of distinct indices.
+Weighting each group by the probability that $P$ contains its distinct indices now gives}{对应的排列因子分别是 $4,6,12$。
+从 $(\sum_{i}c_{i})^{4}=0$ 中减去计入排列因子后的三组和以及四个指标全相同时的 $S_{4}$，可得四个指标互异的有序四元组之和为 $3S_{2}^{2}-6S_{4}$。
+再按各组不同指标同时属于 $P$ 的概率加权，得到}
+\begin{equation*}
+    \begin{aligned}
+    \EE H^{4}
+      &=(a_{1}-7a_{2}+12a_{3}-6a_{4})S_{4}
+         +3(a_{2}-2a_{3}+a_{4})S_{2}^{2}\\
+      &\le 13 S_{4}+6 S_{2}^{2}
+       \le 19\cdot 25<5^{4},
+    \end{aligned}
+\end{equation*}
+\bi{since $0\le a_{k}\le 1$ and $S_{4}\le S_{2}^{2}$.
+Taking the supremum over such $H$ in Hölder's inequality yields}{这里利用了 $0\le a_{k}\le 1$ 及 $S_{4}\le S_{2}^{2}$。
+在 Hölder 不等式中对这样的 $H$ 取上确界，得到}
+\begin{equation*}
+    \lVert f_{1}\rVert_{2}
+    =\sup_{H}|\langle f,H\rangle|
+    \le 5\lVert f\rVert_{4/3}=5x^{3/4}.
+\end{equation*}
+
+\bi{Finally write $f=x+f_{1}+f_{\ge 2}$, with $\lVert f_{\ge 2}\rVert_{2}\le\sqrt{x}$.
+Since $KK^{*}$ acts by a scalar on each $W_{i}(p)$, the images of the $W_{i}(p)$ under $K^{*}$ are pairwise orthogonal.
+Using $\lVert g-y\rVert_{2}\le\sqrt{y}$ gives}{最后写出 $f=x+f_{1}+f_{\ge 2}$，其中 $\lVert f_{\ge 2}\rVert_{2}\le\sqrt{x}$。
+由于 $KK^{*}$ 在每个 $W_{i}(p)$ 上都作用为标量，各个 $W_{i}(p)$ 在 $K^{*}$ 下的像两两正交。
+利用 $\lVert g-y\rVert_{2}\le\sqrt{y}$，可得}
+\begin{equation*}
+    \begin{aligned}
+    \EE[f(P)g(B)]-xy
+       &=\langle K^{*}(f_{1}+f_{\ge 2}),g-y\rangle\\
+       &\le \bigl(0.51\lVert f_{1}\rVert_{2}
+               +0.51^{2}\lVert f_{\ge 2}\rVert_{2}\bigr)\sqrt{y},
+    \end{aligned}
+\end{equation*}
+\bi{which proves the lemma.}{引理得证。}
+\end{proof}
+
+\begin{proof}[\bi{Proof of Theorem~\ref{thm:rank}}{定理~\ref{thm:rank} 的证明}]
+\bi{We have proved \eqref{eq:inc-uniform} whenever $\mathcal{B}_{t}$ is dense.
+For $s=0$ we have $\rho=1$, and for $s=1$ we have $\rho=(n-q)/(q+1)=2$.
+In \eqref{eq:inc-joint} apply Lemma~\ref{lem:inc-fixed} with $f=\mathbf{1}_{\mathcal{F}}$ and successively $g=\mathbf{1}_{\mathcal{D}},\mathbf{1}_{\mathcal{E}}$, of means $\rho x,x$.
+Dividing by $x>0$ yields}{当 $\mathcal{B}_{t}$ 稠密时，前面已证得 \eqref{eq:inc-uniform}。
+当 $s=0$ 时有 $\rho=1$，当 $s=1$ 时有 $\rho=(n-q)/(q+1)=2$。
+在 \eqref{eq:inc-joint} 中应用引理~\ref{lem:inc-fixed}，令 $f=\mathbf{1}_{\mathcal{F}}$，依次取 $g=\mathbf{1}_{\mathcal{D}},\mathbf{1}_{\mathcal{E}}$，其均值依次为 $\rho x,x$。
+除以 $x>0$ 得到}
+\begin{equation*}
+    1\le 3x+(\sqrt{2}+1)\bigl(2.55x^{1/4}+0.51^{2}\bigr).
+\end{equation*}
+\bi{For $x\le 10^{-5}$, the bounds $x^{1/4}<0.057$ and $\sqrt{2}<1.415$ make the right side less than $0.98$, proving \eqref{eq:inc-constant}.}{若 $x\le 10^{-5}$，则由 $x^{1/4}<0.057$ 和 $\sqrt{2}<1.415$ 可知右端小于 $0.98$，故 \eqref{eq:inc-constant} 成立。}
+
+\bi{For each rank $t$ violating an applicable bound, the closure of $\mathcal{B}_{t}$ is therefore a proper closed subset of $E^{q}U$.
+Removing the finitely many such closures leaves a nonempty Zariski open set on which the bounds hold simultaneously for all nonzero cycles.}{因此，对每个违反相应下界的秩 $t$，$\mathcal{B}_{t}$ 的闭包都是 $E^{q}U$ 的真闭子集。
+去掉这有限多个闭包，余下的非空 Zariski 开集上，所有非零循环同时满足相应的秩下界。}
+\end{proof}

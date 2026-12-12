@@ -1,0 +1,106 @@
+\section{\bi{Descent by one fermion}{减少一个费米子模式的降维法}}\label{sec:descent}
+
+\bi{We prove vanishing in order of increasing degree $p$. For each degree, the smallest dimension required by \eqref{eq:low} is $2p+q+1$. One dimension lower, a square multiplication block can have a kernel, including all incoming boundaries. We will use its size to constrain any class that survives the addition of a fermion.}
+{我们按次数 $p$ 递增的顺序证明消失性。对每个次数，\eqref{eq:low} 要求的最小维数是 $2p+q+1$。降低一维后，外乘映射的方阵块可以有核，其中包括全部入射边界。这个核的大小将限制增添一个费米子模式后仍能存在的上同调类。}
+
+\subsection{\bi{Rank conditions and propagation}{秩条件与增维}}
+
+\bi{A statement about a general form means that it holds on a nonempty Zariski open subset of the full space of forms. Each matrix in \eqref{eq:differential} depends linearly on the coefficients. If its maximal rank is $r$, choose an $r$-rowed minor that is nonzero somewhere, using $1$ when $r=0$. For finitely many matrices the product of the chosen minors is a nonzero polynomial. On its nonvanishing locus all the ranks are maximal. In particular}
+{关于一般形式的命题，是指该命题在全部形式空间的某个非空 Zariski 开集上成立。式 \eqref{eq:differential} 中每个矩阵都线性依赖于系数。若其最大秩为 $r$，选取一个不恒为零的 $r$ 阶子式，$r=0$ 时用 $1$。对有限多个矩阵，所选子式之积是非零多项式。在该多项式的非消失集上，所有秩同时最大。特别地，}
+\begin{equation}\label{eq:dimension}
+    h_C^p=\binom{N}{p}-r_p(C)-r_{p-q}(C),
+    \qquad r_j(C)=\rank(d_C|_{E^jV_N}),
+\end{equation}
+\bi{is then minimal in every degree. Thus a single witness for the vanishing of a group suffices, and the witnesses for different groups need not coincide.}
+{在各次同时取最小值。因此证明一个群消失只需给出一个见证，不同群可以使用不同的见证。}
+
+\begin{lemma}\label{lem:propagation}
+\bi{Suppose generic vanishing in degree $p-1$ holds in every dimension at least $2(p-1)+q+1$, with negative degrees understood to vanish. If $H_C^p$ vanishes for a general form in dimension $2p+q+1$, it does so in every larger dimension.}
+{假设在所有不小于 $2(p-1)+q+1$ 的维数中，一般形式的 $p-1$ 次上同调消失，负次数约定为零。若维数 $2p+q+1$ 中一般形式的 $H_C^p$ 消失，则在所有更大的维数中也有同一消失性。}
+\end{lemma}
+
+\begin{proof}
+\bi{Choose a form on $V_N$ for which both groups vanish, and regard it as a form on $V_N\oplus\CC e$ with no term containing $e$. The two summands of the exterior algebra are subcomplexes, with the differential changing sign in the second. Hence in degree $p$ the new cohomology is}
+{在 $V_N$ 上选择使这两个群同时消失的形式，将它视为 $V_N\oplus\CC e$ 上没有含 $e$ 项的形式。外代数的两个直和分量都是子复形，第二个分量上的微分变号。新空间的 $p$ 次上同调因而为}
+\begin{equation}\label{eq:propagation}
+    H_C^p(V_N)\ \oplus\ e\wedge H_C^{p-1}(V_N)=0.
+\end{equation}
+\bi{Apply \eqref{eq:dimension} in the enlarged coefficient space and iterate.}
+{在扩大的系数空间中应用 \eqref{eq:dimension}，再迭代即可。}
+\end{proof}
+
+\subsection{\bi{From a cohomology class to a small multiplication rank}{从上同调类到低秩外乘}}
+
+\bi{For $p<q$ the starting case will be Lemma~\ref{lem:injectivity}. For $p\ge q$ the incoming map in \eqref{eq:dimension} must be retained. The next lemma produces a representative whose multiplication rank is small before passing to any quotient. Its proof uses only the division theorem of Section~\ref{sec:division}, which is independent of the induction.}
+{当 $p<q$ 时，以引理~\ref{lem:injectivity} 为起点。当 $p\ge q$ 时，必须保留 \eqref{eq:dimension} 中的入射映射。下一个引理选出的代表元，在取任何商之前外乘秩就很小。证明所用的第~\ref{sec:division} 节除法定理与归纳无关。}
+
+\begin{lemma}[\bi{Change of representative}{更换代表元}]\label{lem:descent}
+\bi{Let $p=q+s$ with $s\ge0$ and $n=2p+q$. Assume generic vanishing in degree $p-1$ in dimensions $n-1$ and $n$. Suppose $H_C^p\ne0$ for general $C$ in dimension $n+1$. Let $\dim U=n$. For general $\beta\in E^qU$ write}
+{设 $p=q+s$，其中 $s\ge0$，且 $n=2p+q$。假设在 $n-1$ 和 $n$ 维时，一般形式的 $p-1$ 次上同调均消失。再假设在 $n+1$ 维时一般的 $C$ 满足 $H_C^p\ne0$。令 $\dim U=n$，对一般的 $\beta\in E^qU$，记}
+\begin{equation}\label{eq:delta}
+    Z=\ker(\beta\wedge -\colon E^pU\to E^{p+q}U),\qquad
+    k=\dim Z,\qquad \delta=k+\binom{n}{s-1}.
+\end{equation}
+\bi{There exists $\alpha'\in Z\setminus\beta E^sU$ such that}
+{存在 $\alpha'\in Z\setminus\beta E^sU$ 满足}
+\begin{equation}\label{eq:small}
+   t=\rank(\alpha'\wedge -\colon E^qU\longrightarrow E^{p+q}U)
+      \le n\left(k+2n^2\binom{n}{s}\delta\right).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\bi{Use $V_{n+1}=U\oplus\CC e$ and write $C=\beta+e\gamma$ with $\gamma\in E^{q-1}U$. The two components are free parameters. Denote the quotient on exterior powers induced by $U\to U/\CC v$ by $\pi_v$. Fix a general $\beta$. We may impose $H_\beta^{p-1}=0$, minimality of $k$, and}
+{取 $V_{n+1}=U\oplus\CC e$，写成 $C=\beta+e\gamma$，其中 $\gamma\in E^{q-1}U$。两个分量均为自由参数。记 $U\to U/\CC v$ 诱导的外幂商映射为 $\pi_v$。固定一般的 $\beta$，可以同时要求 $H_\beta^{p-1}=0$、$k$ 取最小值，并且}
+\begin{equation}\label{eq:reduction}
+   H_{\pi_v\beta}^{p-1}(U/\CC v)=0
+   \qquad\bi{\text{for general }v\in U}{\text{对一般的 }v\in U}.
+\end{equation}
+\bi{Indeed, for one fixed $v_0\ne0$ the map $\pi_{v_0}\colon E^q U\to E^q(U/\CC v_0)$ is surjective, and $n-1=2(p-1)+q+1$. Hence a general $\beta$ works at $v_0$. With this $\beta$ fixed, choose a complement to $\CC v_0$. Near $v_0$ the same complement identifies the quotients, with entries regular after inverting a nonzero coordinate of $v$. The rank conditions persist on an open neighborhood of $v_0$.}
+{事实上，对固定的 $v_0\ne0$，映射 $\pi_{v_0}\colon E^q U\to E^q(U/\CC v_0)$ 满射，且 $n-1=2(p-1)+q+1$。故一般的 $\beta$ 在 $v_0$ 处满足要求。固定这样的 $\beta$，取 $\CC v_0$ 的补空间。在 $v_0$ 附近用同一补空间识别各商空间，所需坐标只须将 $v$ 的一个非零分量取逆，因而是正则的。秩条件遂在 $v_0$ 的一个开邻域中保持。}
+
+\bi{We may also choose $\gamma$ general so that $(\beta,\gamma)$ lies in the open set where the incoming and outgoing maps at degree $p$ in dimension $n+1$ simultaneously have maximal rank. To see the quantifiers, choose a nonzero defining polynomial for a principal open inside that set and expand in $\gamma$. At least one coefficient is a nonzero polynomial in $\beta$. On its nonvanishing locus the fiber contains a nonempty open in $\gamma$.}
+{在 $n+1$ 维中，考虑 $p$ 次的入射、出射映射同时达到最大秩的开集。我们还可选取一般的 $\gamma$ 使 $(\beta,\gamma)$ 落在这个开集内。为看清这里的量词，在该开集中选一个非空主开集，将其定义多项式按 $\gamma$ 展开。至少有一个系数是关于 $\beta$ 的非零多项式。在此系数的非消失集上，纤维中包含关于 $\gamma$ 的非空开集。}
+
+\bi{Take a nonboundary cycle $\alpha+e b$ of degree $p$ at such a pair. The identity $\beta e=-e\beta$ gives}
+{在这样的一对参数处取一个非边界的 $p$ 次循环 $\alpha+e b$。由 $\beta e=-e\beta$ 得}
+\begin{equation}\label{eq:cycle}
+   \beta\alpha=0,\qquad \gamma\alpha=\beta b .
+\end{equation}
+\bi{If $\alpha=\beta c_0$, subtract $C c_0$ to leave $e(b-\gamma c_0)$. Now $b-\gamma c_0$ is a $\beta$-cycle of degree $p-1$, hence equals $\beta u$ by hypothesis. But $e\beta u=-C(eu)$, a contradiction. Thus $\alpha\notin\beta E^s U$.}
+{若 $\alpha=\beta c_0$，减去 $C c_0$ 后只剩 $e(b-\gamma c_0)$。此时 $b-\gamma c_0$ 是 $p-1$ 次的 $\beta$ 循环，由假设等于某个 $\beta u$。但 $e\beta u=-C(eu)$，矛盾。因此 $\alpha\notin\beta E^s U$。}
+
+\bi{Keep $\beta$ fixed. On the open set of constant rank in $\gamma$, the kernel of the cycle equations admits a regular local frame, obtained by solving for the pivot variables of a nonzero maximal minor. A constant combination of this frame extends the chosen cycle to a regular local section. Differentiating \eqref{eq:cycle} in a direction $D\in E^{q-1}U$ gives}
+{固定 $\beta$。在关于 $\gamma$ 的常秩开集上，借助一个非零的最大阶子式解出主元变量，即得循环方程之核的正则局部标架。取标架的常系数线性组合，可将选定循环延拓为正则局部截面。沿 $D\in E^{q-1}U$ 对 \eqref{eq:cycle} 微分得到}
+\begin{equation}\label{eq:differentiation}
+   \alpha_D\in Z,\qquad D\alpha=\beta b_D-\gamma\alpha_D .
+\end{equation}
+\bi{Modulo $\beta E^{p-1}U$, the image of $D\mapsto D\alpha$ is contained in the image of $\gamma Z$. It follows that}
+{模去 $\beta E^{p-1}U$ 后，$D\mapsto D\alpha$ 的像包含于 $\gamma Z$ 的像。因此}
+\begin{equation}\label{eq:K}
+   K=\{D\in E^{q-1}U\mid D\alpha\in\beta E^{p-1}U\},
+   \qquad \codim K\le k .
+\end{equation}
+
+\bi{Choose a linear right inverse to multiplication by $\beta$ on its image. Applied to $D\alpha$ for $D\in K$, this gives a linear map which we extend arbitrarily to $F\colon E^{q-1}U\to E^{p-1}U$. Thus $\beta F(D)=D\alpha$ on $K$. For $D\in K\cap v E^{q-2}U$, the image of $F(D)$ modulo $v$ is a cycle. By \eqref{eq:reduction}, lifting its primitive gives}
+{在外乘 $\beta$ 的像上选取一个线性右逆。将它作用于 $D\in K$ 时的 $D\alpha$，再任意线性延拓为 $F\colon E^{q-1}U\to E^{p-1}U$。于是 $K$ 上有 $\beta F(D)=D\alpha$。若 $D\in K\cap v E^{q-2}U$，则 $F(D)$ 模 $v$ 的像是循环。由 \eqref{eq:reduction}，将其原像提升后可得}
+\[
+   F(D)\in v E^{p-2}U+\beta E^{s-1}U .
+\]
+\bi{For $s=0$ the second summand is zero. Allowing all $D\in vE^{q-2}U$ adds at most $k$ dimensions to the image modulo $v$, so its rank is at most $\delta$. Theorem~\ref{thm:division} with $d=q-1$ now gives one $c\in E^sU$ with}
+{当 $s=0$ 时，第二项为零。允许 $D\in vE^{q-2}U$ 任意取值，模 $v$ 后的像至多增加 $k$ 维，故秩至多为 $\delta$。对 $d=q-1$ 应用定理~\ref{thm:division}，得到一个 $c\in E^sU$，使得}
+\[
+    \rank(F-c\wedge -)\le 2n^2\binom{n}{s}\delta .
+\]
+
+\bi{Set $\alpha'=\alpha-\beta c$. This is a nonboundary cycle. On $K$, evenness of $q-1$ gives}
+{令 $\alpha'=\alpha-\beta c$，它仍是非边界循环。在 $K$ 上，由 $q-1$ 为偶数得}
+\[
+   D\alpha'=\beta\bigl(F(D)-cD\bigr).
+\]
+\bi{Returning to all of $E^{q-1}U$ costs at most $\codim K\le k$ in rank. Every element of $E^qU$ is a sum of products of the $n$ basis vectors with elements of $E^{q-1}U$. Multiplying the last rank bound by $n$ proves \eqref{eq:small}.}
+{回到整个 $E^{q-1}U$，秩至多增加 $\codim K\le k$。$E^qU$ 中的每个元素都能写成 $n$ 个基向量分别与 $E^{q-1}U$ 中元素的乘积之和。将上一步的秩上界乘以 $n$，即得 \eqref{eq:small}。}
+\end{proof}
+
+\bi{The three estimates that follow have distinct roles. Section~\ref{sec:division} supplies the single correction $c$ for all directions. Section~\ref{sec:resolvent} bounds $k$ relative to $\binom{n}{p}$. Section~\ref{sec:incidence} gives a lower bound for $t$ for every nonzero cycle at a general $\beta$. Section~\ref{sec:proof} compares the two bounds and completes the induction.}
+{接下来的三个估计各有分工。第~\ref{sec:division} 节给出所有方向共用的修正项 $c$。第~\ref{sec:resolvent} 节控制 $k$ 相对于 $\binom{n}{p}$ 的大小。第~\ref{sec:incidence} 节对一般 $\beta$ 的每个非零循环给出 $t$ 的下界。第~\ref{sec:proof} 节比较上下界，完成归纳。}

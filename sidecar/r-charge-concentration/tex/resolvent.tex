@@ -1,0 +1,351 @@
+\section{\bi{A resolvent bound for the kernel at the endpoint}{端点核维数的预解式估计}}\label{sec:resolvent}
+
+\bi{At $n=2p+q$ the source and target of exterior multiplication have the same dimension.}{在 $n=2p+q$ 时，外乘映射的定义域和目标空间维数相同。}
+\bi{The top exterior product identifies the target with the dual of the source.}{通过顶次外积可将目标空间与定义域的对偶空间等同。}
+\bi{Each coefficient of the form occurs in several entries of the square matrix, with signs determined by the exterior product.}{在所得方阵中，形式的每个系数都出现多次，符号由外积决定。}
+\bi{We compute the spectrum of the operator that records these repetitions in Gaussian integration by parts.}{高斯分部积分把这些重复出现的系数汇集到一个算子中，本节将计算它的谱。}
+
+\bi{For positive integers $p,q$ put}{给定正整数 $p,q$，记}
+\begin{equation*}
+    n=2p+q,\qquad M=\binom{n}{p},\qquad a=\binom{n}{q},\qquad
+    D=\binom{p+q}{q},\qquad B=\binom{2p}{p}.
+\end{equation*}
+\bi{Take $U=\CC^{n}$ and let $k$ be the kernel dimension of $\beta\wedge -\colon E^{p}U\to E^{p+q}U$ for general $\beta\in E^{q}U$.}{取 $U=\CC^{n}$，记 $k$ 为外乘映射 $\beta\wedge -\colon E^{p}U\to E^{p+q}U$ 在一般的 $\beta\in E^{q}U$ 处的核维数。}
+\bi{Since a nonzero minor detects maximal rank, $k$ is the minimum kernel dimension.}{最大秩可由非零子式检出，故 $k$ 是核维数的最小值。}
+\bi{The estimate holds for even and odd $q$.}{本节的估计对奇数和偶数 $q$ 都成立。}
+\bi{For odd $q$ this kernel includes the entire space of boundaries $\beta\wedge E^{p-q}U$.}{当 $q$ 为奇数时，核包含整个边界空间 $\beta\wedge E^{p-q}U$。}
+
+\begin{theorem}\label{thm:kernel}
+\bi{Set}{令}
+\begin{equation*}
+    \lambda_{r}=\frac{\binom{p+q-r}{q}}{D}\quad (0\le r\le p),
+    \qquad \lambda_{p+1}=0,\qquad
+    S_{h}=\frac{1}{a}\sum_{\substack{1\le r\le h\\ 2\nmid r}}
+        \binom{n}{r}^{2}\lambda_{r}.
+\end{equation*}
+\bi{For every integer $0\le h\le p$ and every real $\eta>0$,}{对任意整数 $0\le h\le p$ 及实数 $\eta>0$，有}
+\begin{equation}\label{eq:kernel-cutoff}
+    \frac{k}{M}\le \eta+\lambda_{h+1}+\frac{S_{h}}{\eta^{2}}.
+\end{equation}
+\bi{In particular, if $q\ge 300$ and $q\le p\le 1.01q$, then}{特别地，当 $q\ge 300$ 且 $q\le p\le 1.01q$ 时，}
+\begin{equation}\label{eq:kernel-exp}
+    \frac{k}{M}\le 3\exp(-0.16q).
+\end{equation}
+\end{theorem}
+
+\subsection{\bi{Gaussian integration by parts}{高斯分部积分}}
+
+\bi{Write $e_{I}$ for the wedge of the standard basis vectors indexed by $I\subseteq [n]$ in increasing order.}{用 $e_{I}$ 表示按 $I\subseteq [n]$ 中下标的递增顺序取标准基向量所得的外积。}
+\bi{Let $\operatorname{top}$ extract the coefficient of $e_{[n]}$.}{令 $\operatorname{top}$ 取出 $e_{[n]}$ 的系数。}
+\bi{For each $q$-element set $A$ define a real matrix $L_{A}$ with rows and columns indexed by $p$-element sets.}{对每个 $q$ 元集 $A$，定义以 $p$ 元集为行列下标的实矩阵 $L_{A}$。}
+\bi{Its entries are}{其矩阵元为}
+\begin{equation*}
+    (L_{A})_{IJ}=\operatorname{top}(e_{I}\wedge e_{A}\wedge e_{J}).
+\end{equation*}
+\bi{Exchanging the two $p$-element sets gives the sign $(-1)^{p^{2}+2pq}=(-1)^{p}$.}{交换两个 $p$ 元集给出符号 $(-1)^{p^{2}+2pq}=(-1)^{p}$。}
+\bi{An entry is nonzero precisely when $I,A,J$ partition $[n]$, in which case it is $\pm1$.}{矩阵元非零当且仅当 $I,A,J$ 构成 $[n]$ 的分拆，此时取值为 $\pm1$。}
+\bi{Thus the $L_{A}$ have pairwise disjoint supports, and each is a signed partial permutation matrix with $B$ nonzero entries.}{故各 $L_{A}$ 的支撑两两不交，且每个矩阵都是有 $B$ 个非零元的带符号部分置换矩阵。}
+\bi{Each row and each column occurs for exactly $D$ choices of $A$, so}{对每一行或每一列，恰有 $D$ 个 $A$ 使其非零，故}
+\begin{equation}\label{eq:res-normalization}
+    L_{A}^{\mathsf{T}}=(-1)^{p}L_{A},\qquad
+    \sum_{A} L_{A}^{*}L_{A}=\sum_{A} L_{A}L_{A}^{*}=D I_{M},
+    \qquad aB=MD.
+\end{equation}
+
+\bi{Take independent standard real Gaussian variables $x_{A},y_{A}$ and set}{取相互独立的标准实高斯变量 $x_{A},y_{A}$，令}
+\begin{align*}
+    g_{A}&=\frac{x_{A}+\mathrm{i}y_{A}}{\sqrt{2}},&
+    X&=\frac{1}{\sqrt{D}}\sum_{A}g_{A}L_{A},&
+    R&=(X^{*}X+\eta^{2}I_{M})^{-1},\\
+    F&=\eta R,& \tau(H)&=\frac{1}{M}\tr(H),& m&=\EE\tau(F).
+\end{align*}
+\bi{The matrix $X$ represents exterior multiplication by $D^{-1/2}\sum_{A}g_{A}e_{A}$ under the top pairing.}{在顶次配对下，$X$ 表示以 $D^{-1/2}\sum_{A}g_{A}e_{A}$ 作外乘的映射。}
+\bi{A singular value $\sigma$ contributes $\eta^{2}/(\sigma^{2}+\eta^{2})$ to $\eta\tr(F)$.}{每个奇异值 $\sigma$ 对 $\eta\tr(F)$ 的贡献为 $\eta^{2}/(\sigma^{2}+\eta^{2})$。}
+\bi{For every realization, $X$ has at least $k$ zero singular values, each contributing one, so}{每个样本的 $X$ 都有至少 $k$ 个零奇异值，每个贡献一，因此}
+\begin{equation}\label{eq:res-nullity}
+    \frac{k}{M}\le\eta m.
+\end{equation}
+
+\bi{For a diagonal unitary or a permutation matrix $W$ on $U$, write $W_{d}=\Lambda^{d}W$.}{设 $W$ 是 $U$ 上的对角酉矩阵或置换矩阵，记 $W_{d}=\Lambda^{d}W$。}
+\bi{Replacing the coefficient vector $g$ by $W_{q}g$ preserves its law.}{将系数向量 $g$ 换成 $W_{q}g$ 保持其分布。}
+\bi{The top pairing gives $W_{p}^{\mathsf{T}}X(W_{q}g)W_{p}=(\det W)X(g)$, hence $F(W_{q}g)=W_{p}F(g)W_{p}^{*}$.}{由顶次配对得 $W_{p}^{\mathsf{T}}X(W_{q}g)W_{p}=(\det W)X(g)$，从而 $F(W_{q}g)=W_{p}F(g)W_{p}^{*}$。}
+\bi{The diagonal characters on distinct $e_{I}$ are distinct, and permutations act transitively on the $p$-element sets.}{对角酉矩阵在不同 $e_{I}$ 上的特征标互异，置换在 $p$ 元集上传递作用。}
+\bi{It follows that $\EE F=mI_{M}$.}{因此 $\EE F=mI_{M}$。}
+
+\bi{Give $\mathcal{H}=\operatorname{Mat}_{M}(\CC)$ the Hilbert--Schmidt inner product $\langle H,K\rangle=\tr(H^{*}K)$.}{在 $\mathcal{H}=\operatorname{Mat}_{M}(\CC)$ 上取 Hilbert--Schmidt 内积 $\langle H,K\rangle=\tr(H^{*}K)$。}
+\bi{Define $Y=F-mI_{M}$, its covariance operator $\Sigma$, and a complex linear operator $T$ by}{记 $Y=F-mI_{M}$，定义它的协方差算子 $\Sigma$ 和复线性算子 $T$ 为}
+\begin{equation}\label{eq:res-operators}
+    \Sigma(H)=\EE\bigl[Y\langle Y,H\rangle\bigr],\qquad
+    T(H)=\frac{1}{D}\sum_{A} L_{A}^{*}H^{\mathsf{T}}L_{A}.
+\end{equation}
+\bi{We use $\tr_{\mathcal{H}}$ for the trace of an operator on $\mathcal{H}$.}{以 $\tr_{\mathcal{H}}$ 表示 $\mathcal{H}$ 上算子的迹。}
+
+\begin{lemma}\label{lem:res-identity}
+\bi{The mean resolvent satisfies the identity}{预解式的均值满足恒等式}
+\begin{equation}\label{eq:res-identity}
+    1-\eta m=m^{2}+\frac{1}{M}\tr_{\mathcal{H}}(T\Sigma).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\bi{Since $X^{\mathsf{T}}=(-1)^{p}X$, we have $(X^{*}X)^{\mathsf{T}}=XX^{*}$ and hence}{由 $X^{\mathsf{T}}=(-1)^{p}X$ 得 $(X^{*}X)^{\mathsf{T}}=XX^{*}$，从而}
+\begin{equation*}
+    I_{M}-XRX^{*}=\eta^{2}(XX^{*}+\eta^{2}I_{M})^{-1}=\eta^{2}R^{\mathsf{T}}.
+\end{equation*}
+\bi{Real Gaussian integration by parts in $x_{A}$ and $y_{A}$ gives $\EE[\overline{g_{A}}f]=\EE[\partial_{g_{A}}f]$ with $\partial_{g_{A}}=(\partial_{x_{A}}-\mathrm{i}\partial_{y_{A}})/\sqrt{2}$.}{分别对 $x_{A}$ 和 $y_{A}$ 作实高斯分部积分，得到 $\EE[\overline{g_{A}}f]=\EE[\partial_{g_{A}}f]$，其中 $\partial_{g_{A}}=(\partial_{x_{A}}-\mathrm{i}\partial_{y_{A}})/\sqrt{2}$。}
+\bi{This derivative annihilates $X^{*}$, so differentiating the inverse yields}{在这个偏导数下 $X^{*}$ 的导数为零，故对逆矩阵求导得}
+\begin{equation*}
+    \partial_{g_{A}}(XR)
+    =\frac{1}{\sqrt{D}}(I_{M}-XRX^{*})L_{A}R
+    =\frac{1}{\sqrt{D}}F^{\mathsf{T}}L_{A}F.
+\end{equation*}
+\bi{At fixed $\eta>0$, the bound $\|R\|_{\mathrm{op}}\le\eta^{-2}$ gives polynomial growth for the entries and derivatives used here.}{固定 $\eta>0$ 后，$\|R\|_{\mathrm{op}}\le\eta^{-2}$ 保证所用矩阵元及其导数至多按多项式增长。}
+\bi{Applying the formula entrywise and using cyclicity of the trace, we obtain}{逐项应用分部积分公式，再用迹的循环性，得到}
+\begin{align*}
+    1-\eta m
+    &=\EE\tau(X^{*}XR)
+      =\frac{1}{\sqrt{D}}\sum_{A}\EE\tau\bigl(L_{A}^{*}\partial_{g_{A}}(XR)\bigr)\\
+    &=\EE\tau\bigl(F T(F)\bigr)
+      =m^{2}+\frac{1}{M}\EE\langle Y,T(Y)\rangle.
+\end{align*}
+\bi{The last equality uses $T(I_{M})=I_{M}$ from \eqref{eq:res-normalization}, $\EE Y=0$ and $Y^{*}=Y$.}{最后一步用了由 \eqref{eq:res-normalization} 得到的 $T(I_{M})=I_{M}$、$\EE Y=0$ 及 $Y^{*}=Y$。}
+\bi{By \eqref{eq:res-operators} the last expectation equals $\tr_{\mathcal{H}}(T\Sigma)$.}{由 \eqref{eq:res-operators}，最后一个期望等于 $\tr_{\mathcal{H}}(T\Sigma)$。}
+\end{proof}
+
+\subsection{\bi{The signed disjointness matrix}{带符号的不交矩阵}}
+
+\begin{lemma}\label{lem:res-spectrum}
+\bi{The operator $T$ is self-adjoint on $\mathcal{H}$.}{算子 $T$ 在 $\mathcal{H}$ 上自伴。}
+\bi{Its eigenvalues lie in $\{(-1)^{r}\lambda_{r}:0\le r\le p\}$, and the multiplicity of $(-1)^{r}\lambda_{r}$ is at most $\binom{n}{r}^{2}$.}{它的特征值属于 $\{(-1)^{r}\lambda_{r}:0\le r\le p\}$，其中 $(-1)^{r}\lambda_{r}$ 的重数至多为 $\binom{n}{r}^{2}$。}
+\end{lemma}
+
+\begin{proof}
+\bi{Fix the ordered differences $A_{1}=I\setminus J$ and $A_{2}=J\setminus I$, each of size $j$.}{固定有序差集 $A_{1}=I\setminus J$ 和 $A_{2}=J\setminus I$，两者大小均为 $j$。}
+\bi{Then $I=A_{1}\sqcup S$ and $J=A_{2}\sqcup S$, where $S$ ranges over the $(p-j)$-element subsets of $\Omega=[n]\setminus(A_{1}\sqcup A_{2})$.}{于是 $I=A_{1}\sqcup S$，$J=A_{2}\sqcup S$，其中 $S$ 遍历 $\Omega=[n]\setminus(A_{1}\sqcup A_{2})$ 的所有 $(p-j)$ 元子集。}
+\bi{In the $(I,J)$ entry of $T(H)$ only sets $A$ disjoint from $I\cup J$ contribute.}{在 $T(H)$ 的 $(I,J)$ 元中，仅与 $I\cup J$ 不交的 $A$ 有贡献。}
+\bi{Writing $S'=\Omega\setminus(S\sqcup A)$, the two factors from $L_{A}$ are}{记 $S'=\Omega\setminus(S\sqcup A)$，则来自 $L_{A}$ 的两个因子是}
+\begin{equation*}
+    (L_{A})_{A_{2}\sqcup S',\,I}\qquad\text{\bi{and}{和}}\qquad
+    (L_{A})_{A_{1}\sqcup S',\,J}.
+\end{equation*}
+\bi{The transpose in \eqref{eq:res-operators} therefore selects $H_{A_{1}\sqcup S',\,A_{2}\sqcup S'}$.}{因此 \eqref{eq:res-operators} 中的转置恰好选取 $H_{A_{1}\sqcup S',\,A_{2}\sqcup S'}$。}
+\bi{This gives an invariant block for each ordered pair $(A_{1},A_{2})$.}{每个有序对 $(A_{1},A_{2})$ 由此给出一个不变块。}
+\bi{Every $S'$ disjoint from $S$ of the prescribed size occurs once, with $A=\Omega\setminus(S\sqcup S')$.}{与 $S$ 不交且大小符合要求的每个 $S'$ 恰出现一次，对应 $A=\Omega\setminus(S\sqcup S')$。}
+
+\bi{Let $\chi(S)$ be the product of the signs that sort the concatenated lists $(A_{1},S)$ and $(A_{2},S)$ into increasing order, with each constituent list already increasing.}{令 $\chi(S)$ 为将拼接序列 $(A_{1},S)$ 和 $(A_{2},S)$ 分别整理成递增顺序所用的两个符号之积，各段内部已按递增顺序排列。}
+\bi{After extracting $\chi(S)\chi(S')$, the two signs are those of the lists}{提出 $\chi(S)\chi(S')$ 后，余下的两个符号来自序列}
+\begin{equation*}
+    (A_{2},S',A,A_{1},S),\qquad (A_{1},S',A,A_{2},S).
+\end{equation*}
+\bi{Exchanging the two $j$-element lists uses $j$ transpositions of corresponding positions.}{交换两个 $j$ 元序列只需将相应位置对换 $j$ 次。}
+\bi{Thus the entry of this block is}{因此该块的矩阵元为}
+\begin{equation*}
+    \frac{(-1)^{j}}{D}\chi(S)\chi(S')\,\mathbf{1}_{\{S\cap S'=\varnothing\}}.
+\end{equation*}
+\bi{Conjugating by the diagonal signs $\chi(S)$ leaves $(-1)^{j}/D$ times the real symmetric disjointness matrix $K$.}{用对角符号 $\chi(S)$ 共轭后，该块即实对称不交矩阵 $K$ 的 $(-1)^{j}/D$ 倍。}
+\bi{For $j=p$ the sole subset is $\varnothing$, which is disjoint from itself, so $K=(1)$.}{当 $j=p$ 时，唯一的子集 $\varnothing$ 与自身不交，故 $K=(1)$。}
+
+\bi{For $0\le b\le p-j$ let $V_{b}$ be the span of the functions $f_{R}(S)=\mathbf{1}_{\{R\subseteq S\}}$ with $R\subseteq\Omega$ and $|R|=b$, and put $V_{-1}=0$.}{对 $0\le b\le p-j$，令 $V_{b}$ 为函数 $f_{R}(S)=\mathbf{1}_{\{R\subseteq S\}}$ 张成的空间，其中 $R\subseteq\Omega$ 且 $|R|=b$，另置 $V_{-1}=0$。}
+\bi{The spaces form an increasing filtration, since for $|R|=b<p-j$,}{这些空间构成递增过滤，因为当 $|R|=b<p-j$ 时，}
+\begin{equation*}
+    \sum_{i\in\Omega\setminus R} f_{R\cup\{i\}}=(p-j-b)f_{R}.
+\end{equation*}
+\bi{The final space $V_{p-j}$ is the full function space.}{末层 $V_{p-j}$ 是整个函数空间。}
+\bi{Counting the choices of $S'$ containing $R$ and disjoint from $S$, then applying inclusion-exclusion, gives}{计数包含 $R$ 且与 $S$ 不交的 $S'$，再用容斥原理，得到}
+\begin{align*}
+    (Kf_{R})(S)
+    &=\binom{p+q-j-b}{q}\mathbf{1}_{\{R\cap S=\varnothing\}}\\
+    &=\binom{p+q-j-b}{q}\sum_{Q\subseteq R}(-1)^{|Q|}f_{Q}(S).
+\end{align*}
+\bi{Modulo $V_{b-1}$ only $Q=R$ remains.}{模去 $V_{b-1}$ 后仅余 $Q=R$ 一项。}
+\bi{By symmetry $K$ preserves $V_{b}\cap V_{b-1}^{\perp}$ and acts there by the corresponding scalar.}{由对称性，$K$ 保持 $V_{b}\cap V_{b-1}^{\perp}$，并在其上按相应的标量作用。}
+\bi{Restoring the factor $(-1)^{j}/D$ gives $(-1)^{r}\lambda_{r}$ with $r=j+b$.}{恢复因子 $(-1)^{j}/D$ 后便得到 $(-1)^{r}\lambda_{r}$，其中 $r=j+b$。}
+
+\bi{Bounding each such dimension by the number of generators of $V_{b}$ and summing over the blocks gives the multiplicity bound}{以 $V_{b}$ 的生成元个数估计每个正交差的维数，再对各块求和，得到重数上界}
+\begin{equation*}
+    \sum_{j=0}^{r}\binom{n}{j}\binom{n-j}{j}\binom{n-2j}{r-j}
+    =\binom{n}{r}^{2}.
+\end{equation*}
+\bi{The equality counts ordered pairs of $r$-element sets by their two differences and their intersection.}{等式两边都在计数有序的 $r$ 元集对，左边依次选取两个差集及交集。}
+\end{proof}
+
+\subsection{\bi{Covariance of the resolvent}{预解式的协方差}}
+
+\begin{lemma}\label{lem:res-covariance}
+\bi{The positive semidefinite operator $\Sigma$ satisfies}{半正定算子 $\Sigma$ 满足}
+\begin{equation}\label{eq:res-covariance}
+    \tr_{\mathcal{H}}(\Sigma)\le\frac{Mm}{\eta},
+    \qquad
+    \|\Sigma\|_{\mathrm{op}}\le\frac{B}{D}\frac{m}{\eta^{3}}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\bi{Since $0\le F\le\eta^{-1}I_{M}$, we have $F^{2}\le F/\eta$ and hence}{由 $0\le F\le\eta^{-1}I_{M}$ 得 $F^{2}\le F/\eta$，故}
+\begin{equation*}
+    \tr_{\mathcal{H}}(\Sigma)
+    =\EE\|Y\|_{\mathrm{HS}}^{2}
+    =\EE\tr(F^{2})-Mm^{2}\le\frac{Mm}{\eta}.
+\end{equation*}
+
+\bi{For the second bound in \eqref{eq:res-covariance} we first verify the Gaussian Poincaré inequality with its constant.}{为证 \eqref{eq:res-covariance} 中的第二个界，先用插值确定高斯 Poincaré 不等式的常数。}
+\bi{Let $G,G'$ be independent standard real Gaussian vectors and $G_{t}=tG+\sqrt{1-t^{2}}G'$.}{设 $G,G'$ 为独立标准实高斯向量，$G_{t}=tG+\sqrt{1-t^{2}}G'$。}
+\bi{For a smooth bounded real function $f$ with bounded first and second derivatives put $P(t)=\EE[f(G)f(G_{t})]$.}{对一、二阶导数均有界的光滑有界实函数 $f$，令 $P(t)=\EE[f(G)f(G_{t})]$。}
+\bi{For $0<t<1$ we have}{当 $0<t<1$ 时，}
+\begin{align*}
+    P'(t)
+    &=\sum_{\ell}\EE\left[f(G)\partial_{\ell}f(G_{t})
+          \left(G_{\ell}-\frac{tG'_{\ell}}{\sqrt{1-t^{2}}}\right)\right]\\
+    &=\EE\langle\nabla f(G),\nabla f(G_{t})\rangle.
+\end{align*}
+\bi{Indeed, integration by parts in $G_{\ell}$ and $G'_{\ell}$ produces second derivative terms with coefficients $t$ and $-t$.}{事实上，分别对 $G_{\ell}$ 和 $G'_{\ell}$ 作分部积分后，二阶导数项的系数为 $t$ 和 $-t$，恰好相消。}
+\bi{Since $G_{t}$ has the law of $G$, Cauchy--Schwarz gives $|P'(t)|\le\EE\|\nabla f(G)\|^{2}$.}{由于 $G_{t}$ 与 $G$ 同分布，Cauchy--Schwarz 不等式给出 $|P'(t)|\le\EE\|\nabla f(G)\|^{2}$。}
+\bi{Continuity at both endpoints now gives}{利用两端点处的连续性即得}
+\begin{equation*}
+    \Var f(G)=P(1)-P(0)\le\EE\|\nabla f(G)\|^{2}.
+\end{equation*}
+
+\bi{Now take $G=(x_{A},y_{A})_{A}$, let $H$ be Hermitian and set $f(G)=\tr(HF)$.}{现在取 $G=(x_{A},y_{A})_{A}$，设 $H$ 为 Hermitian 矩阵，令 $f(G)=\tr(HF)$。}
+\bi{Introduce the Hermitian block matrix and its resolvent}{引入 Hermitian 分块矩阵及其预解式}
+\begin{equation*}
+    \mathcal{X}=\begin{pmatrix}0&X^{*}\\ X&0\end{pmatrix},
+    \qquad
+    \widehat{R}=(\mathcal{X}-\mathrm{i}\eta I_{2M})^{-1},
+    \qquad
+    \widehat{H}=\begin{pmatrix}H&0\\0&0\end{pmatrix}.
+\end{equation*}
+\bi{The identity $\widehat{R}=(\mathcal{X}+\mathrm{i}\eta I_{2M})(\mathcal{X}^{2}+\eta^{2}I_{2M})^{-1}$ shows that its upper left block is $\mathrm{i}F$.}{由 $\widehat{R}=(\mathcal{X}+\mathrm{i}\eta I_{2M})(\mathcal{X}^{2}+\eta^{2}I_{2M})^{-1}$ 知其左上块为 $\mathrm{i}F$。}
+\bi{Since $\|\widehat{R}\|_{\mathrm{op}}\le\eta^{-1}$ and $\mathcal{X}$ is linear in $G$, differentiating the inverse shows that $f$ and its first two derivatives are bounded.}{由于 $\|\widehat{R}\|_{\mathrm{op}}\le\eta^{-1}$ 且 $\mathcal{X}$ 关于 $G$ 线性，逆矩阵求导公式保证 $f$ 及其一、二阶导数有界。}
+\bi{In particular,}{特别地，}
+\begin{equation*}
+    \mathrm{d}f=\mathrm{i}\tr\bigl(\widehat{R}\widehat{H}\widehat{R}\,\mathrm{d}\mathcal{X}\bigr),
+    \qquad
+    \|\mathrm{d}\mathcal{X}\|_{\mathrm{HS}}^{2}
+    =2\|\mathrm{d}X\|_{\mathrm{HS}}^{2}
+    =\frac{B}{D}\|\mathrm{d}G\|^{2}.
+\end{equation*}
+\bi{The last equality uses disjoint supports and the factor $1/\sqrt{2}$ in $g_{A}$.}{最后一步用了各矩阵支撑不交及 $g_{A}$ 中的因子 $1/\sqrt{2}$。}
+\bi{Estimating one resolvent in operator norm gives}{对其中一个预解式取算子范数，得到}
+\begin{equation*}
+    \|\nabla f(G)\|^{2}
+    \le\frac{B}{D}\|\widehat{R}\widehat{H}\widehat{R}\|_{\mathrm{HS}}^{2}
+    \le\frac{B}{D\eta^{2}}\|\widehat{R}\widehat{H}\|_{\mathrm{HS}}^{2}.
+\end{equation*}
+\bi{The upper left block of $\widehat{R}^{*}\widehat{R}=(\mathcal{X}^{2}+\eta^{2}I_{2M})^{-1}$ is $R=F/\eta$.}{矩阵 $\widehat{R}^{*}\widehat{R}=(\mathcal{X}^{2}+\eta^{2}I_{2M})^{-1}$ 的左上块为 $R=F/\eta$。}
+\bi{Its expectation is $(m/\eta)I_{M}$, so}{其期望为 $(m/\eta)I_{M}$，故}
+\begin{equation*}
+    \EE\|\widehat{R}\widehat{H}\|_{\mathrm{HS}}^{2}
+    =\EE\tr(HRH)=\frac{m}{\eta}\|H\|_{\mathrm{HS}}^{2}.
+\end{equation*}
+\bi{Poincaré's inequality thus bounds $\langle H,\Sigma(H)\rangle=\EE|\langle H,Y\rangle|^{2}$ by $(B/D)(m/\eta^{3})\|H\|_{\mathrm{HS}}^{2}$.}{由 Poincaré 不等式，$\langle H,\Sigma(H)\rangle=\EE|\langle H,Y\rangle|^{2}$ 至多为 $(B/D)(m/\eta^{3})\|H\|_{\mathrm{HS}}^{2}$。}
+\bi{For general $H=H_{1}+\mathrm{i}H_{2}$ with Hermitian $H_{1},H_{2}$, both $\langle H_{j},Y\rangle$ are real.}{对一般矩阵写 $H=H_{1}+\mathrm{i}H_{2}$，其中 $H_{1},H_{2}$ 为 Hermitian 矩阵，则两个 $\langle H_{j},Y\rangle$ 都是实数。}
+\bi{The squared absolute values add, as do the squared Hilbert--Schmidt norms since $\tr(H_{1}H_{2})$ is real.}{故绝对值的平方可相加，而 $\tr(H_{1}H_{2})$ 为实数，Hilbert--Schmidt 范数的平方也可相加。}
+\bi{This proves the operator norm bound.}{这就证明了算子范数界。}
+\end{proof}
+
+\subsection{\bi{Spectral truncation and the exponential bound}{谱截断与指数上界}}
+
+\bi{We will use the following elementary point probability bound both for $a$ and for conditioning on prescribed subset sizes.}{下述二项分布的单点概率界既用于估计 $a$，也用于对指定的集合大小作条件化。}
+
+\begin{lemma}\label{lem:mode}
+\bi{Let $Z$ have the binomial distribution with $d\ge 1$ trials and success probability $\theta$.}{设 $Z$ 服从试验次数为 $d\ge 1$、成功概率为 $\theta$ 的二项分布。}
+\bi{If $z=d\theta$ is an integer, then}{若 $z=d\theta$ 为整数，则}
+\begin{equation*}
+    \PP(Z=z)=\max_{\ell}\PP(Z=\ell)\ge\frac{1}{4\sqrt{d}}.
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+\bi{For $\theta=0,1$ the claim is immediate.}{当 $\theta=0,1$ 时结论显然。}
+\bi{Otherwise the ratio of the masses at $\ell+1$ and $\ell$ is $(d-\ell)\theta/((\ell+1)(1-\theta))$ for $0\le\ell<d$.}{其余情形下，对 $0\le\ell<d$，在 $\ell+1$ 和 $\ell$ 处的概率之比为 $(d-\ell)\theta/((\ell+1)(1-\theta))$。}
+\bi{This ratio exceeds one for $\ell<z$ and is less than one for $\ell\ge z$.}{当 $\ell<z$ 时该比值大于一，当 $\ell\ge z$ 时小于一。}
+\bi{Since $\Var Z=d\theta(1-\theta)\le d/4$, Chebyshev's inequality puts at least $3/4$ of the mass within distance $\sqrt{d}$ of $z$.}{由 $\Var Z=d\theta(1-\theta)\le d/4$ 及 Chebyshev 不等式，至少 $3/4$ 的概率落在距 $z$ 不超过 $\sqrt{d}$ 的区间内。}
+\bi{There are at most $2\sqrt{d}+1\le 3\sqrt{d}$ integers in this interval.}{其中至多有 $2\sqrt{d}+1\le 3\sqrt{d}$ 个整数。}
+\end{proof}
+
+\begin{proof}[\bi{Proof of Theorem~\ref{thm:kernel}}{定理~\ref{thm:kernel} 的证明}]
+\bi{For $0\le r\le p$ let $P_{r}$ project orthogonally onto the $(-1)^{r}\lambda_{r}$ eigenspace of $T$ and define}{对 $0\le r\le p$，令 $P_{r}$ 为到 $T$ 的 $(-1)^{r}\lambda_{r}$ 特征空间的正交投影，并定义}
+\begin{equation*}
+    w_{r}=M^{-1}\tr_{\mathcal{H}}(P_{r}\Sigma).
+\end{equation*}
+\bi{Cyclicity of the trace allows us to replace $P_{r}\Sigma$ here by $P_{r}\Sigma P_{r}$, so $w_{r}\ge0$ regardless of whether $T$ and $\Sigma$ commute.}{由迹的循环性，可在迹中将 $P_{r}\Sigma$ 换为 $P_{r}\Sigma P_{r}$，故无论 $T$ 与 $\Sigma$ 是否交换，均有 $w_{r}\ge0$。}
+\bi{Lemmas~\ref{lem:res-spectrum} and~\ref{lem:res-covariance}, together with $B/D=M/a$, give}{由引理~\ref{lem:res-spectrum} 和~\ref{lem:res-covariance} 及 $B/D=M/a$，得}
+\begin{equation*}
+    \sum_{r=0}^{p}w_{r}\le\frac{m}{\eta},\qquad
+    w_{r}\le\frac{\rank(P_{r})}{M}\|\Sigma\|_{\mathrm{op}}
+    \le\binom{n}{r}^{2}\frac{m}{a\eta^{3}}.
+\end{equation*}
+\bi{In \eqref{eq:res-identity}, only odd $r$ can increase the upper bound on $m^{2}$.}{在 \eqref{eq:res-identity} 中，仅奇数 $r$ 对应的项会增大 $m^{2}$ 的上界。}
+\bi{Using individual estimates for $r\le h$ and the total bound for the remaining terms, together with the monotonicity of $\lambda_{r}$, we get}{对 $r\le h$ 逐项估计，对其余项利用 $\lambda_{r}$ 递减及总和的上界，得到}
+\begin{align*}
+    m^{2}
+    &=1-\eta m-\sum_{r=0}^{p}(-1)^{r}\lambda_{r}w_{r}\\
+    &\le 1+\sum_{\substack{1\le r\le h\\ 2\nmid r}}\lambda_{r}w_{r}
+          +\lambda_{h+1}\sum_{r>h}w_{r}
+    \le 1+m\left(\frac{S_{h}}{\eta^{3}}+\frac{\lambda_{h+1}}{\eta}\right).
+\end{align*}
+\bi{For $h=0$ the first sum is empty, and for $h=p$ the tail is empty.}{当 $h=0$ 时第一项求和为空，当 $h=p$ 时尾和为空。}
+\bi{If $m^{2}\le 1+cm$ with $c\ge0$, then $m\le1+c$.}{若 $m^{2}\le 1+cm$ 且 $c\ge0$，则 $m\le1+c$。}
+\bi{Multiplying by $\eta$ and using \eqref{eq:res-nullity} proves \eqref{eq:kernel-cutoff}.}{两边乘以 $\eta$ 再用 \eqref{eq:res-nullity}，即得 \eqref{eq:kernel-cutoff}。}
+
+\bi{Assume now that $q\ge 300$ and $q\le p\le 1.01q$, and take}{以下设 $q\ge 300$ 且 $q\le p\le 1.01q$，取}
+\begin{equation*}
+    h=\lfloor 0.218q\rfloor,\qquad \eta=\exp(-0.16q).
+\end{equation*}
+\bi{To control the tail, set $L(x)=\log((p-x)/(p+q-x))$ for $0\le x<p$.}{为控制尾和，令 $L(x)=\log((p-x)/(p+q-x))$，其中 $0\le x<p$。}
+\bi{Appendix~\ref{sec:arithmetic} gives the logarithm bounds used here and below.}{这里及下文用到的对数界见附录~\ref{sec:arithmetic}。}
+\bi{From $\log(201/101)>0.687$ we obtain}{由 $\log(201/101)>0.687$ 得}
+\begin{equation*}
+    L(0)\le\log\frac{101}{201}<-0.687,\qquad
+    L'(x)=-\frac{q}{(p-x)(p+q-x)}\le-\frac{1}{1.01\cdot 2.01q}<-\frac{0.492}{q}.
+\end{equation*}
+\bi{Consequently, for $1\le r\le p$,}{因此，对 $1\le r\le p$，}
+\begin{equation}\label{eq:res-lambda}
+    \log\lambda_{r}=\sum_{i=0}^{r-1} L(i)
+    \le -0.687r-0.246\frac{r(r-1)}{q}.
+\end{equation}
+\bi{Since $h+1>0.218q$ and $0.687\cdot 0.218+0.246\cdot 0.218^{2}>0.16145$, we get}{因 $h+1>0.218q$ 且 $0.687\cdot 0.218+0.246\cdot 0.218^{2}>0.16145$，得}
+\begin{equation*}
+    \log\lambda_{h+1}\le -0.16145q+0.054<-0.16q.
+\end{equation*}
+
+\bi{For the low levels write $A_{r}=\binom{n}{r}^{2}\lambda_{r}$.}{为处理低层，记 $A_{r}=\binom{n}{r}^{2}\lambda_{r}$。}
+\bi{For $1\le r\le h$ the ratio satisfies}{当 $1\le r\le h$ 时，}
+\begin{equation*}
+    \frac{A_{r-1}}{A_{r}}
+    =\left(\frac{r}{n-r+1}\right)^{2}\left(1+\frac{q}{p-r+1}\right)
+    \le\left(\frac{0.218}{3-0.218}\right)^{2}\left(1+\frac{1}{1-0.218}\right)
+    <\frac{1}{2}.
+\end{equation*}
+\bi{Thus $aS_{h}\le\sum_{r=0}^{h}A_{r}\le 2A_{h}$, including when $h$ is even.}{故 $aS_{h}\le\sum_{r=0}^{h}A_{r}\le 2A_{h}$，这也包括 $h$ 为偶数的情形。}
+\bi{Put $x=h/n$ and use the binomial expansion at $z=x/(1-x)$ to get}{令 $x=h/n$，在 $z=x/(1-x)$ 处应用二项式展开，得到}
+\begin{align*}
+    \log\binom{n}{h}&\le n\log(1+z)-h\log z\\
+    &=-n\bigl(x\log x+(1-x)\log(1-x)\bigr)\\
+    &\le h\log\frac{\mathrm{e}n}{h}-\frac{h^{2}}{2n}.
+\end{align*}
+\bi{The last step follows by integrating $\log(1-t)\le -t$ from zero to $x$.}{最后一步来自对 $\log(1-t)\le -t$ 从零到 $x$ 积分。}
+\bi{Combining this with \eqref{eq:res-lambda} and $n\le 3.02q$, and writing $u=h/q$, gives}{结合 \eqref{eq:res-lambda} 与 $n\le 3.02q$，记 $u=h/q$，得}
+\begin{align*}
+    \log A_{h}&\le q\Phi(u)+0.246u,\\
+    \Phi(u)&=2u\log\frac{3.02\mathrm{e}}{u}
+       -\frac{u^{2}}{3.02}-0.687u-0.246u^{2}.
+\end{align*}
+\bi{The derivative $\Phi'(u)=2\log(3.02/u)-2u/3.02-0.687-0.492u$ is decreasing.}{导数 $\Phi'(u)=2\log(3.02/u)-2u/3.02-0.687-0.492u$ 递减。}
+\bi{Using $2.628<\log(1510/109)<2.6286$ at $u=0.218$ gives $\Phi'(0.218)>4$ and $\Phi(0.218)<1.405$.}{在 $u=0.218$ 处利用 $2.628<\log(1510/109)<2.6286$，得 $\Phi'(0.218)>4$ 及 $\Phi(0.218)<1.405$。}
+\bi{Hence $\log A_{h}\le1.405q+0.054$.}{故 $\log A_{h}\le1.405q+0.054$。}
+
+\bi{Lemma~\ref{lem:mode} with $d=3q$ and $\theta=1/3$ gives}{在引理~\ref{lem:mode} 中取 $d=3q$ 及 $\theta=1/3$，得}
+\begin{equation*}
+    a\ge\binom{3q}{q}\ge\frac{(27/4)^{q}}{4\sqrt{3q}}.
+\end{equation*}
+\bi{As $\log(27/4)>1.909$, we conclude that}{由 $\log(27/4)>1.909$，可得}
+\begin{equation*}
+    \frac{S_{h}}{\eta^{3}}\le\frac{2A_{h}}{a\eta^{3}}
+    \le8\sqrt{3q}\exp(0.054-0.024q)<1.
+\end{equation*}
+\bi{At $q=300$, the bound $\log 240<6$ puts the logarithm of the last expression at $\log 240+0.054-7.2<0$.}{在 $q=300$ 处，由 $\log 240<6$ 知最后一个表达式的对数为 $\log 240+0.054-7.2<0$。}
+\bi{Its logarithmic derivative is $1/(2q)-0.024<0$ thereafter.}{此后其对数导数为 $1/(2q)-0.024<0$。}
+\bi{Thus $\lambda_{h+1}<\eta$ and $S_{h}/\eta^{2}<\eta$.}{至此有 $\lambda_{h+1}<\eta$ 及 $S_{h}/\eta^{2}<\eta$。}
+\bi{Substitution in \eqref{eq:kernel-cutoff} proves \eqref{eq:kernel-exp}.}{代入 \eqref{eq:kernel-cutoff} 即得 \eqref{eq:kernel-exp}。}
+\end{proof}

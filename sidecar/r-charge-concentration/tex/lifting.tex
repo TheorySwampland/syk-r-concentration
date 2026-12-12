@@ -1,0 +1,80 @@
+\subsection{\bi{A block in seventeen dimensions}{十七维块}}\label{sec:lift}
+
+\bi{The next two modes lead to a parity constraint. In dimension $17$ the bottom group in \eqref{eq:four} has odd dimension $13125$. The pairing induced on it by a cubic is alternating because the two inputs have degree $7$. A cubic isomorphism is therefore impossible. We retain its kernel and separate three copies of that kernel by multiplication.}
+{再增添两个模式会遇到奇偶性限制。在 $17$ 维时，\eqref{eq:four} 的底层维数 $13125$ 为奇数。由于两个输入都是 $7$ 次，三次形式在底层诱导的配对为交替型，因而三次同构不可能存在。我们保留这个核，再用外乘将它的三个副本分开。}
+
+\begin{lemma}\label{lem:seventeen}
+\bi{In dimension $17$ one can choose a quintic supported in cohomological degrees $7$ through $10$ and quadratics $L_3,M_3$ satisfying both quadratic conditions in \eqref{eq:seed}. There are also a cubic $P_3$ and linear forms $v,w,x$ such that, for $W=\ker(P_3\colon A_3\to T_3)$,}
+{在 $17$ 维时，可选取上同调支撑在 $7$ 到 $10$ 次的五次形式，以及满足 \eqref{eq:seed} 中两条二次条件的 $L_3,M_3$。还可同时选取三次形式 $P_3$ 和一次形式 $v,w,x$，使得对 $W=\ker(P_3\colon A_3\to T_3)$，}
+\begin{equation}\label{eq:strengthened}
+    W^{\oplus3}\longrightarrow T_3,\qquad
+    (\xi_1,\xi_2,\xi_3)\longmapsto L_3(v\xi_1+w\xi_2+x\xi_3)
+\end{equation}
+\bi{is injective. One may also require that}
+{为单射。还可同时满足}
+\begin{equation}\label{eq:quotient}
+    M_3\colon W\hookrightarrow K_3/L_3 A_3,\qquad \dim W\le 1375 .
+\end{equation}
+\bi{The subscript $3$ distinguishes the new spaces from the fifteen-dimensional input.}
+{下标 $3$ 用于区别新增空间与十五维输入。}
+\end{lemma}
+
+\begin{proof}
+\bi{Use the fifteen-dimensional forms of Lemma~\ref{lem:seed}, with cohomology $A,J,K,T$ of dimensions $3625,5875,5875,3625$ in degrees $6,7,8,9$. These numbers follow directly from \eqref{eq:euler} and the support already proved. Adjoin two basis vectors $X,Y$ and put}
+{采用引理~\ref{lem:seed} 的十五维形式。由 \eqref{eq:euler} 及已证的支撑条件，$6,7,8,9$ 次上同调 $A,J,K,T$ 的维数依次为 $3625,5875,5875,3625$。添入两个基向量 $X,Y$，置}
+\[
+   C_t=C+tXYP,\qquad
+   L_3=L+XY,\qquad M'_3=M+\lambda XY,\qquad
+   P_3=XL+YM,\qquad x=Y .
+\]
+\bi{Choose $\lambda$ such that $M-\lambda L$ is injective on $A$. Such a choice is possible because a maximal minor of $L$ gives a nonzero leading coefficient.}
+{选择 $\lambda$ 使 $M-\lambda L$ 在 $A$ 上单射。这是可行的，因为 $L$ 的一个最大阶子式给出非零首项系数。}
+
+\bi{At $t=0$ the cohomology splits according to the monomials $1,X,Y,XY$ and occupies degrees $6$ through $11$. The induced map $XYP$ carries the bottom $A$ isomorphically to the top $XYT$. By Lemma~\ref{lem:deform} and duality the two extreme groups disappear for general $t$. Vanishing outside degrees $6$ through $11$ persists by openness. Scaling $X$ identifies all nonzero parameters as far as $C_t$ is concerned.}
+{在 $t=0$ 处，上同调按单项式 $1,X,Y,XY$ 分解，支撑在 $6$ 到 $11$ 次。诱导映射 $XYP$ 将底层 $A$ 同构地映到顶层 $XYT$。由引理~\ref{lem:deform} 和对偶性，两个极端次数的群对一般的 $t$ 消失。由开性，$6$ 到 $11$ 次以外的上同调仍然消失。就 $C_t$ 本身而言，缩放 $X$ 可将所有非零参数相互等同。}
+\bi{The four middle groups have dimensions $13125,21250,21250,13125$ at zero and for nonzero $t$, since each is alone in its residue throughout this six-degree support. We can therefore check the required maps on the following spaces at $t=0$}
+{中间四层在零点和非零的 $t$ 处维数均为 $13125,21250,21250,13125$，因为在这六个连续次数中，每个中间次数都是其剩余类中的唯一次数。因此可在 $t=0$ 处的下列空间上检验所需映射}
+\begin{equation}\label{eq:middle}
+\begin{aligned}
+ A_3&=J\oplus XA\oplus YA,&
+ J_3&=K\oplus XJ\oplus YJ\oplus XYA,\\
+ K_3&=T\oplus XK\oplus YK\oplus XYJ,&
+ T_3&=XT\oplus YT\oplus XYK .
+\end{aligned}
+\end{equation}
+\bi{Indeed, constant cohomology dimension forces both adjacent ranks to be constant near zero by \eqref{eq:dimension}, since neither rank can drop there after shrinking the neighborhood. Choosing pivot minors gives local frames of the cycle and boundary spaces and their quotients. Injectivity on these quotients is then open.}
+{事实上，由 \eqref{eq:dimension}，上同调维数恒定就保证两个相邻的秩在零点附近恒定，因为缩小邻域后两者都不会比零点处的秩低。选取主元子式便得到循环空间、边界空间及其商的局部标架，商上的单射条件因而是开条件。}
+
+\bi{On $A_3$, the $XYJ$ component of $L_3$ detects $J$, and $L$ is injective on $A$. On $J_3$, the $X,Y$ components of $(L_3,M'_3)$ detect $XJ,YJ$ by \eqref{eq:seed}. The remaining map sends $k+XYa$ to the pair of $XY$ coefficients $(k+La,\lambda k+Ma)$. Our choice of $\lambda$ makes it injective.}
+{在 $A_3$ 上，$L_3$ 的 $XYJ$ 分量检测 $J$，而 $L$ 在 $A$ 上单射。在 $J_3$ 上，由 \eqref{eq:seed}，$(L_3,M'_3)$ 的 $X,Y$ 分量分别检测 $XJ,YJ$。剩余映射将 $k+XYa$ 送到一对 $XY$ 系数 $(k+La,\lambda k+Ma)$，由 $\lambda$ 的选取知其单射。}
+
+\bi{On $J$ the map $P_3$ is injective by the joint condition, and its image meets $XYK$ only at zero. Hence at zero}
+{由联合单射条件，$P_3$ 在 $J$ 上单射，且像与 $XYK$ 交零。因此在零点有}
+\[
+  W=\{Xa+Yb\mid a,b\in A,\ Lb-Ma=0\}.
+\]
+\bi{For $\xi_i=Xa_i+Yb_i\in W$, the three components of \eqref{eq:strengthened}, up to a common minus sign, are}
+{将 $\xi_i=Xa_i+Yb_i\in W$ 代入 \eqref{eq:strengthened}，其三个分量略去共同的负号后为}
+\[
+   X L(va_1+wa_2),\qquad Y L(vb_1+wb_2),\qquad XYLa_3 .
+\]
+\bi{If these vanish, \eqref{eq:four-source} applied to $(b_1,-a_1,b_2,-a_2)$ gives $\xi_1=\xi_2=0$. Then $La_3=0$ gives $a_3=0$, and $Lb_3=Ma_3$ gives $b_3=0$.}
+{若它们为零，对 $(b_1,-a_1,b_2,-a_2)$ 应用 \eqref{eq:four-source} 得 $\xi_1=\xi_2=0$。再由 $La_3=0$ 得 $a_3=0$，由 $Lb_3=Ma_3$ 得 $b_3=0$。}
+
+\bi{The dual of $(L,M)\colon J\to T^{\oplus2}$ is $[L\ M]\colon A^{\oplus2}\to K$ under the top pairings. The latter is surjective, so at zero $\dim W=2\cdot3625-5875=1375$. To obtain the quotient injection in \eqref{eq:quotient} use a second choice $M''_3=Xv+Yu$. For $\xi=Xa+Yb\in W$,}
+{在顶次配对下，$(L,M)\colon J\to T^{\oplus2}$ 的对偶为 $[L\ M]\colon A^{\oplus2}\to K$。后者满射，故在零点有 $\dim W=2\cdot3625-5875=1375$。为得到 \eqref{eq:quotient} 中的商空间单射，另取 $M''_3=Xv+Yu$。对 $\xi=Xa+Yb\in W$ 有}
+\[
+      M''_3\xi=-XY(vb-ua).
+\]
+\bi{If this equals $L_3 h$ with $h=j+Xr+Ys\in A_3$, comparison of the components at $1$ and $XY$ gives $Lj=0$ and $j=-(vb-ua)$. Apply \eqref{eq:two-source} to $(b,-a)$ to get $\xi=0$. Since $L_3$ is injective on $A_3$, the map}
+{若该式等于 $L_3 h$，其中 $h=j+Xr+Ys\in A_3$，比较 $1$ 和 $XY$ 分量即得 $Lj=0$ 及 $j=-(vb-ua)$。对 $(b,-a)$ 应用 \eqref{eq:two-source} 可得 $\xi=0$。由于 $L_3$ 在 $A_3$ 上单射，映射}
+\[
+   A_3^{\oplus2}\longrightarrow T_3\oplus K_3,\qquad
+    (\xi,h)\longmapsto(P_3\xi,M_3\xi-L_3h)
+\]
+\bi{is injective for $M_3=M''_3$. On the line from $M'_3$ to $M''_3$ each of this condition and injectivity of $(L_3,M_3)$ on $J_3$ holds on a nonempty open set. Choose $M_3$ in the intersection.}
+{在 $M_3=M''_3$ 时为单射。沿 $M'_3$ 与 $M''_3$ 的连线，这一条件和 $(L_3,M_3)$ 在 $J_3$ 上的单射条件各自都成立于非空开集。取交集中的 $M_3$。}
+
+\bi{Finally, combine \eqref{eq:strengthened} with the three outputs $P_3\xi_i$ for $i=1,2,3$ to test injectivity on $A_3^{\oplus3}$. As in the preceding map on $A_3^{\oplus2}$, all inputs and outputs now belong to the four constant-dimensional groups. The rank of $P_3$ can only increase near zero. Thus the injectivity conditions and the upper bound on $\dim W$ hold simultaneously for general nonzero $t$.}
+{最后，将 \eqref{eq:strengthened} 的输出与 $i=1,2,3$ 对应的三个 $P_3\xi_i$ 合并，检验在 $A_3^{\oplus3}$ 上的单射性。与前面 $A_3^{\oplus2}$ 上的映射一样，此时全部输入输出都属于维数恒定的四层。在零点附近，$P_3$ 的秩只可能增加。因此各项单射条件与 $\dim W$ 的上界对一般的非零 $t$ 同时成立。}
+\end{proof}

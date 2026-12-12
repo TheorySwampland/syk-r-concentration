@@ -1,0 +1,88 @@
+\section{\bi{Comparison of the rank bounds}{秩界的比较}}\label{sec:proof}
+
+\subsection{\bi{The admissible degrees form an interval}{允许的次数构成区间}}
+
+\bi{Keep $q\ge300$ odd, write $p=q+s$, $n=3q+2s$, $M=\binom{n}{p}$ and $a=\binom{n}{q}$, where $a$ now denotes a dimension. For $0\le s\le\lfloor q/100\rfloor$,}
+{固定奇数 $q\ge300$，记 $p=q+s$、$n=3q+2s$、$M=\binom{n}{p}$、$a=\binom{n}{q}$，此处 $a$ 表示维数。当 $0\le s\le\lfloor q/100\rfloor$ 时，}
+\begin{equation}\label{eq:ratio}
+    \frac{M}{a}
+       =\prod_{i=1}^{s}\frac{2q+2s-i+1}{q+i}
+       \le (2.02)^s .
+\end{equation}
+\bi{When $s$ increases by one, the old factors increase and the new factor exceeds one. Also $\binom{3q+2s}{s}$ increases, since increasing the upper argument and then the lower argument stays on the increasing side of the binomial row. Hence $A_q(s)$ is increasing. Every integer from $0$ through $s_0(q)$ satisfies the disjunction in \eqref{eq:test}.}
+{当 $s$ 增加一时，原有因子都增大，新因子大于一。又 $\binom{3q+2s}{s}$ 递增，因为先增大上标、再增大下标时仍在二项式系数行的递增侧。故 $A_q(s)$ 递增。从 $0$ 到 $s_0(q)$ 的每个整数都满足 \eqref{eq:test} 中的两个条件之一。}
+
+\bi{We shall use the estimates}
+{以下用到估计}
+\begin{equation}\label{eq:growth}
+   \binom{n}{s-1}\le\binom{n}{s}\le e^{0.068q},
+   \qquad M\ge\binom{2q}{q}\ge\frac{4^q}{2q+1}.
+\end{equation}
+\bi{Indeed $\binom{n}{s}\le (en/s)^s$ for $s>0$, by bounding the coefficient of $z^s$ in $(1+z)^n$ at $z=s/n$. The function $x\log(en/x)$ increases for $0<x\le n$. Use $n\le3.02q$ and $0.01(1+\log 302)<0.068$. At $s=0$ the bound is immediate. The central binomial coefficient is at least the row average, and $q\le p<n/2$.}
+{当 $s>0$ 时，在 $z=s/n$ 处估计 $(1+z)^n$ 的 $z^s$ 项得 $\binom{n}{s}\le (en/s)^s$。函数 $x\log(en/x)$ 在 $0<x\le n$ 上递增，故可用 $n\le3.02q$ 与 $0.01(1+\log 302)<0.068$。当 $s=0$ 时结论显然。中心二项式系数不小于该行的平均值，且 $q\le p<n/2$。}
+
+\subsection{\bi{The incompatible ranks}{两个秩界的矛盾}}
+
+\begin{proof}[\bi{Proof of Theorem~\ref{thm:low}}{定理~\ref{thm:low} 的证明}]
+\bi{In increasing order of $p$, prove $H_C^p=0$ generically in all dimensions $N\ge 2p+q+1$, until $p=q+s_0(q)$. By Lemma~\ref{lem:propagation} it suffices at each step to treat the smallest dimension. For $0\le p<q$ this is Lemma~\ref{lem:injectivity}.}
+{从小到大对 $p$ 归纳，证明在所有 $N\ge 2p+q+1$ 的维数中一般有 $H_C^p=0$，直至 $p=q+s_0(q)$。由引理~\ref{lem:propagation}，每一步只需处理最小维数。当 $0\le p<q$ 时结论来自引理~\ref{lem:injectivity}。}
+
+\bi{Suppose the assertion fails at $p=q+s$, $0\le s\le s_0(q)$. Its generic cohomology dimension at $N=n+1$ must then be positive. The induction hypothesis applies in degree $p-1$ at both $n-1$ and $n$. We may therefore choose a single $\beta$ satisfying Lemma~\ref{lem:descent} and Theorems~\ref{thm:kernel} and~\ref{thm:rank}, since the required open subsets of $E^qU$ have nonempty intersection.}
+{设断言在 $p=q+s$、$0\le s\le s_0(q)$ 这一步失效。此时在 $N=n+1$ 维的一般上同调维数必为正。归纳假设在 $n-1$ 和 $n$ 维均适用于 $p-1$ 次。因为 $E^qU$ 中所需开集的交非空，我们可以选取同一个 $\beta$ 满足引理~\ref{lem:descent} 以及定理~\ref{thm:kernel} 和~\ref{thm:rank}。}
+
+\bi{Theorem~\ref{thm:kernel} gives $k/M\le 3e^{-0.16q}$. By \eqref{eq:growth},}
+{由定理~\ref{thm:kernel} 有 $k/M\le 3e^{-0.16q}$。由 \eqref{eq:growth}，}
+\[
+    \frac{\binom{n}{s-1}}{M}
+       \le (2q+1)\exp\bigl((0.068-\log 4)q\bigr)\le e^{-0.16q}.
+\]
+\bi{For the last inequality, $2q+1\le e^q$ for $q\ge300$ and $\log4>1.38$. Thus $\delta/M\le4e^{-0.16q}$. Lemma~\ref{lem:descent} supplies a nonzero cycle $\alpha'$ of multiplication rank $t$ satisfying}
+{最后一个不等式用到了 $q\ge300$ 时 $2q+1\le e^q$ 及 $\log4>1.38$。于是 $\delta/M\le4e^{-0.16q}$。引理~\ref{lem:descent} 给出一个非零循环 $\alpha'$，其外乘秩 $t$ 满足}
+\begin{equation}\label{eq:upper}
+   \frac{t}{M}
+      \le\left(3n+8n^3\binom{n}{s}\right)e^{-0.16q}
+      \le 11n^3\binom{n}{s} e^{-0.16q}.
+\end{equation}
+
+\bi{If $s\le1$, the last expression is at most $11(3.02q)^4 e^{-0.16q}<10^{-5}$. Its logarithm at $300$ is $\log 11+4\log 906-48<-18$, with derivative $4/q-0.16<0$ thereafter. This contradicts \eqref{eq:inc-constant}.}
+{若 $s\le1$，最后一项至多为 $11(3.02q)^4 e^{-0.16q}<10^{-5}$。其对数在 $300$ 处为 $\log 11+4\log 906-48<-18$，此后的导数为 $4/q-0.16<0$。这与 \eqref{eq:inc-constant} 矛盾。}
+\bi{If $s\ge2$, combining \eqref{eq:inc-uniform} with \eqref{eq:upper} forces}
+{若 $s\ge2$，将 \eqref{eq:inc-uniform} 与 \eqref{eq:upper} 合并，便有}
+\[
+   e^{0.16q}\le 11\cdot32^5 n^8\binom{n}{s}(M/a)^3=A_q(s),
+\]
+\bi{contrary to \eqref{eq:test}. This completes the induction for the low degrees.}
+{与 \eqref{eq:test} 矛盾。低次归纳完成。}
+
+\bi{The top exterior product pairs $E^jV_N$ perfectly with $E^{N-j}V_N$. Moving $C$ across the pairing gives the transpose differential up to sign, so $r_j(C)=r_{N-j-q}(C)$. Substitution in \eqref{eq:dimension} gives $h_C^j=h_C^{N-j}$. For fixed $(q,N)$ take the finite product of nonzero maximal minors described in Section~\ref{sec:descent}. On this single principal open all the asserted vanishings hold.}
+{顶次外积使 $E^jV_N$ 与 $E^{N-j}V_N$ 完美配对。把 $C$ 移到配对的另一侧，得到相差至多一个符号的转置微分，故 $r_j(C)=r_{N-j-q}(C)$。代入 \eqref{eq:dimension} 可得 $h_C^j=h_C^{N-j}$。对固定的 $(q,N)$，取第~\ref{sec:descent} 节所述有限多个非零最大阶子式之积。所有消失结论在这同一个主开集上成立。}
+\end{proof}
+
+\subsection{\bi{From vanishing to multiplicity}{从消失性到重数}}
+
+\begin{proof}[\bi{Proof of Theorem~\ref{thm:main} for odd $q\ge300$}{定理~\ref{thm:main} 对奇数 $q\ge300$ 的证明}]
+\bi{Under \eqref{eq:range}, if $2j<N-q$ then $2j+q+1\le N$ and $j\le q+s_0(q)$ for every nonnegative $j$. Theorem~\ref{thm:low} therefore excludes all cohomology outside the closed window, on both sides. Lemma~\ref{lem:center} leaves just $p_a$ in the window in each nonzero-index residue. Equation \eqref{eq:euler} gives the multiplicity $|\chi_a|$ there. No further restriction on $C$ has been imposed.}
+{在 \eqref{eq:range} 下，对每个非负的 $j$，若 $2j<N-q$，则 $2j+q+1\le N$ 且 $j\le q+s_0(q)$。定理~\ref{thm:low} 因而排除了闭窗口两侧的全部上同调。由引理~\ref{lem:center}，每个非零指标类在窗口内只剩 $p_a$。式 \eqref{eq:euler} 给出该次重数 $|\chi_a|$，整个过程无需再限制 $C$。}
+
+\bi{It remains to justify the uniform endpoints. We have $s_0(q)\ge1$. By \eqref{eq:ratio} and \eqref{eq:growth}, for all $s\le\lfloor q/100\rfloor$ in the test,}
+{还需验证两个统一上界。首先 $s_0(q)\ge1$。由 \eqref{eq:ratio} 与 \eqref{eq:growth}，对判据中所有 $s\le\lfloor q/100\rfloor$ 都有}
+\begin{equation}\label{eq:comparison}
+\begin{aligned}
+   \log A_q(s)-0.16q
+    &\le L(q),\\
+   L(q)&=\log(11\cdot32^5)+8\log(3.02q)
+        +(0.068+0.03\log 2.02-0.16)q .
+\end{aligned}
+\end{equation}
+\bi{The estimates in Appendix~\ref{sec:arithmetic} give $L(1250)<-3$ and $L'(q)<-0.064$ for $q\ge1250$. Hence $s_0(q)=\lfloor q/100\rfloor$ throughout this range.}
+{附录~\ref{sec:arithmetic} 的估计给出 $L(1250)<-3$，且 $q\ge1250$ 时 $L'(q)<-0.064$。因此在此范围内 $s_0(q)=\lfloor q/100\rfloor$。}
+\end{proof}
+
+\bi{This argument also identifies the blocks below the window that enter the rank formulation of \cite{ccsy,cv}. For $(q,N)$ in the range of Theorem~\ref{thm:main} and $C\in\mathcal{U}_{N,q}$, the recurrence $r_p(C)=\binom{N}{p}-r_{p-q}(C)$ from \eqref{eq:dimension} holds at every degree strictly below the window. Iterating down to negative degrees gives}
+{上述论证也确定了文献 \cite{ccsy,cv} 的秩表述中位于窗口下方的矩阵块。对定理~\ref{thm:main} 范围内的 $(q,N)$ 以及 $C\in\mathcal{U}_{N,q}$，由 \eqref{eq:dimension} 得到的递推式 $r_p(C)=\binom{N}{p}-r_{p-q}(C)$ 对严格低于窗口的每个次数都成立。迭代到负次数即可得到}
+\begin{equation}\label{eq:rank-profile}
+  r_p(C)=\sum_{i=0}^{\lfloor p/q\rfloor}(-1)^i\binom{N}{p-iq}
+  \qquad(0\le p<(N-q)/2).
+\end{equation}
+\bi{For $p>(N-q)/2$, use $r_p(C)=r_{N-p-q}(C)$, with negative indices giving zero. Thus the only block left out by this calculation is the square block at $2p+q=N$, when such an integer $p$ exists.}
+{若 $p>(N-q)/2$，则用 $r_p(C)=r_{N-p-q}(C)$，其中负下标的秩为零。因此这项计算只略去了 $2p+q=N$ 时的方阵块，前提是存在这样的整数 $p$。}

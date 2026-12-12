@@ -1,0 +1,43 @@
+\section{\bi{Completion of the interval and remaining cases}{区间的收尾与未解范围}}\label{sec:scope}
+
+\begin{proof}[\bi{Completion of Theorem~\ref{thm:main} for $q=5$}{定理~\ref{thm:main} 中 $q=5$ 情形的收尾}]
+\bi{First take three blocks, each of dimension $13,15$ or $17$. For $13,15$ use Lemma~\ref{lem:seed} with $W=0$. For $17$ use Lemma~\ref{lem:seventeen}. These give every injection in \eqref{eq:three-input}. To check \eqref{eq:three-size}, use $\dim B=\dim J-\dim A$ and the Euler sums \eqref{eq:euler}.}
+{先取三个块，维数分别可为 $13,15$ 或 $17$。对 $13,15$ 维，采用引理~\ref{lem:seed} 给出的 $W=0$ 的情形。对 $17$ 维，采用引理~\ref{lem:seventeen}。这样即可得到 \eqref{eq:three-input} 的全部单射。用 $\dim B=\dim J-\dim A$ 与 Euler 和 \eqref{eq:euler} 检验 \eqref{eq:three-size}。}
+\[
+\begin{array}{c|rrr|rr}
+  n& \dim A & \dim J & \dim B &\dim W &
+     \max\{\dim B,3\dim W\}+\dim W\\
+  \hline
+  13&1000&1625&625&0&625\\
+  15&3625&5875&2250&0&2250\\
+  17&13125&21250&8125&\le1375&\le9500
+\end{array}
+\]
+\bi{The sum of three integers from $\{13,15,17\}$ takes every odd value from $39$ through $51$. Including one more mode, Lemma~\ref{lem:three} thus gives the closed window in every even dimension from $40$ through $52$.}
+{从 $\{13,15,17\}$ 中可重复地选三个数，其和遍历从 $39$ 到 $51$ 的全部奇数。再添一个模式，引理~\ref{lem:three} 即在从 $40$ 到 $52$ 的全部偶数维给出闭窗口。}
+
+\bi{For four blocks take each dimension in $\{13,15\}$. Use \eqref{eq:seed} and in each block take $(v_i,w_i,N_i)=(v,u,N_0)$ from Lemma~\ref{lem:linear}. Injectivity of $\rho(u)$ on $\ker\rho(v)$ gives the first condition in \eqref{eq:four-linear}, and the second is precisely the other injection in \eqref{eq:linear}. By Lemma~\ref{lem:four} this covers all even dimensions $52$ through $60$.}
+{对四个块，令每块的维数属于 $\{13,15\}$。采用 \eqref{eq:seed} 并在每块中取引理~\ref{lem:linear} 的 $(v_i,w_i,N_i)=(v,u,N_0)$。由 $\rho(u)$ 在 $\ker\rho(v)$ 上单射得 \eqref{eq:four-linear} 的第一条，第二条正是 \eqref{eq:linear} 的另一个单射。由引理~\ref{lem:four}，这就覆盖了 $52$ 到 $60$ 的全部偶数维。}
+
+\bi{The choice $15,15,15,17$ adds $N=62$ by Lemma~\ref{lem:weak-four}. For the first three blocks $\rho(v)$ is an isomorphism by Lemma~\ref{lem:linear} and equality of the dimensions of $B$ and $K/LA$. The fourth block meets \eqref{eq:three-input} and \eqref{eq:three-size} as verified above.}
+{采用 $15,15,15,17$ 的选择，由引理~\ref{lem:weak-four} 可再得 $N=62$。对前三个块，由引理~\ref{lem:linear} 以及 $B$ 和 $K/LA$ 维数相等，$\rho(v)$ 为同构。对第四个块，前面已验证了 \eqref{eq:three-input} 和 \eqref{eq:three-size}。}
+
+\bi{For each such even $N$, the support $[N/2-2,N/2+2]$ is the integral part of the closed window. Adding a variable as in \eqref{eq:propagation} gives support in}
+{对上述每个偶数 $N$，支撑区间 $[N/2-2,N/2+2]$ 正好给出闭窗口中的整数部分。按 \eqref{eq:propagation} 添一个变量，所得支撑包含在}
+\[
+    [N/2-2,N/2+3]=[(N+1-5)/2,(N+1+5)/2].
+\]
+\bi{This proves the window assertion for $40\le N\le63$. Finally, take five blocks of dimension $13$ or $15$ with the same inputs as for Lemma~\ref{lem:four}. By Lemma~\ref{lem:five} these give all odd dimensions from $65$ to $75$. For each dimension obtained the common open set of maximal ranks from \eqref{eq:dimension} gives \eqref{eq:window}. Lemma~\ref{lem:center} and \eqref{eq:euler} give \eqref{eq:profile} simultaneously for every nonzero-index class on that same set.}
+{这样就证明了 $40\le N\le63$ 的窗口结论。最后，取五个 $13$ 或 $15$ 维的块，沿用引理~\ref{lem:four} 的输入。由引理~\ref{lem:five} 可得从 $65$ 到 $75$ 的全部奇数维。对得到的每个维数，在 \eqref{eq:dimension} 中各秩同时最大的公共开集上有 \eqref{eq:window}。由引理~\ref{lem:center} 与 \eqref{eq:euler}，在同一个开集上，所有非零指标类同时满足 \eqref{eq:profile}。}
+\end{proof}
+
+\subsection{\bi{What remains open}{未解范围}}
+
+\bi{For odd $q\ge300$, the next dimension after our interval is $N=3q+2s_0(q)+3$. It requires vanishing at $j=q+s_0(q)+1$. In the preceding dimension this same $j$ is a tied endpoint, so adding a mode as in \eqref{eq:propagation} could retain cohomology there. For larger $s$ one still needs to control the loss $\binom{n}{s}$ in division and the factor $(M/a)^3$ in the rank comparison. Failure of the sufficient test gives no counterexample.}
+{对奇数 $q\ge300$，所证区间后的第一个维数是 $N=3q+2s_0(q)+3$，此时还需证明 $j=q+s_0(q)+1$ 次的消失性。在前一维数中，同一个 $j$ 是并列最近的端点，故按 \eqref{eq:propagation} 增添一个模式可能保留该次上同调。对更大的 $s$，仍需控制除法中的损失 $\binom{n}{s}$ 和秩比较中的因子 $(M/a)^3$。充分判据失效并不提供反例。}
+
+\bi{For $q=5$ the first gap above the interval is $N=64$, where degree $29$ is just outside the window. Going from $63$ to $64$ can retain a class at that degree. Conversely, the conclusion for $65$ is a generic statement and need not hold after restriction to a prescribed subspace. The odd dimensions in Lemma~\ref{lem:five} leave the intervening even dimensions open.}
+{对 $q=5$，区间上方的首个缺口是 $N=64$，此时 $29$ 次刚好在窗口外。从 $63$ 维增至 $64$ 维可能保留该次的上同调类。反过来，$65$ 维的结论针对一般系数，限制到指定的子空间后未必成立。引理~\ref{lem:five} 所得奇维结论仍留下其间的偶维未决。}
+
+\bi{The all-parameter question remains open here, including $(q,N)=(11,36)$. Within the stated ranges the result fixes the full cohomology profile at even $N$. At odd $N$ it does not prescribe the common multiplicity at the two tied endpoints. It makes no assertion about a positive-energy gap or level statistics.}
+{本文仍未解决全参数问题，包括 $(q,N)=(11,36)$。在所证范围内，偶数 $N$ 时全部上同调重数已确定，定理对奇数 $N$ 时并列最近的两个端点的共同重数未作规定。本文也不对正能隙或能级统计作出断言。}

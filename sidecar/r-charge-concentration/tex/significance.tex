@@ -1,0 +1,76 @@
+\opentitle{\bi{$R$-charge concentration in SYK\\Why the range beyond $N=3q+2$ matters}{超对称 SYK 模型的 $R$ 荷集中\\越过 $N=3q+2$ 的意义}}
+\markboth{\bi{Finite-size result}{有限维结果}}{}
+
+\bi{A supersymmetric index can vanish even when ground states are present. It can also be nonzero and still miss many states. For generic complex couplings in the standard one-flavor $\mathcal{N}=2$ Sachdev--Ye--Kitaev model, we find two ranges where the absolute index counts \emph{every} ground state in each nonzero-index sector. Within each such sector all ground states have the fermion number nearest half filling.}
+{超对称指标为零时仍可能存在基态。即使指标非零，也可能漏计许多基态。在标准单味 $\mathcal{N}=2$ Sachdev--Ye--Kitaev 模型中，本文确定了两个参数区间。对一般复耦合，在这些区间内，每个非零指标扇区的基态总数恰等于指标绝对值。扇区内的全部基态都位于最接近半填充的费米子数。}
+
+\section*{\bi{One more mode changes a residue class}{增加一个模式，同一扇区发生什么变化}}
+
+\bi{Take an interaction of order $q=301$ and consider fermion numbers congruent to $1$ modulo $301$. With $N=905$ complex fermions, $302$ and $603$ are equally close to half filling. The index of this sector vanishes. With $N=906$, the degree $603$ is closer. The theorem proves that for generic complex couplings the entire sector now has}
+{取相互作用阶数 $q=301$，考虑费米子数模 $301$ 余 $1$ 的扇区。当复费米子模式数 $N=905$ 时，$302$ 与 $603$ 距半填充一样近，该扇区的指标为零。到了 $N=906$，离半填充最近的是 $603$ 次。定理证明，对一般复耦合，这时整个扇区满足}
+\[
+  h_C^1=h_C^{302}=h_C^{904}=0,\qquad
+  h_C^{603}=906-\binom{906}{2}+\frac{301}{303}\binom{906}{302}.
+\]
+\bi{Here $h_C^p$ counts zero-energy states at fermion number $p$. The new step is to exclude states at $302$. A pair at $302$ and $603$ would have opposite parity and make no contribution to the index. Here all ground states in the sector have $R$-charge $150/301$.}
+{这里 $h_C^p$ 是费米子数为 $p$ 的零能态数。新增的一步是排除 $302$ 次的基态。若 $302$ 与 $603$ 次各有一个态，它们的宇称相反，对指标的贡献恰好相消。这里该扇区全部基态的 $R$ 荷均为 $150/301$。}
+
+\section*{\bi{An interval that grows with the interaction order}{随相互作用阶数扩大的区间}}
+
+\bi{An earlier research note \cite{prior} reports the uniform range $q\le N\le 3q+2$ for all odd $q\ge3$. The new interval starts at $3q+3$. It reaches at least $3q+4$ for each odd $q\ge300$, and reaches $3q+2\lfloor q/100\rfloor+2$ for each odd $q\ge1250$. The latter adds $2\lfloor q/100\rfloor$ consecutive dimensions.}
+{已有研究札记 \cite{prior} 报告的统一区间为所有奇数 $q\ge3$ 的 $q\le N\le 3q+2$。新增区间从 $3q+3$ 开始。对每个奇数 $q\ge300$，至少达到 $3q+4$。对每个奇数 $q\ge1250$，达到 $3q+2\lfloor q/100\rfloor+2$，即新增连续的 $2\lfloor q/100\rfloor$ 个维数。}
+\input{interval}
+
+\bi{For each odd $q\ge300$ the precise sufficient range is $q\le N\le 3q+2s_0(q)+2$. With $p=q+s$ and $n=2p+q$, the criterion is}
+{对每个奇数 $q\ge300$，精确的充分范围为 $q\le N\le 3q+2s_0(q)+2$。令 $p=q+s$、$n=2p+q$，判据为}
+\begin{equation*}
+   \input{criterion}
+\end{equation*}
+\bi{For $q=5$ we prove concentration for $40\le N\le63$ and every odd $N$ from $65$ to $75$. Relative to the earlier table \cite{coverage}, this adds every even $N$ from $42$ to $62$ and every odd $N$ from $57$ to $75$. In even dimension the index determines the count in \emph{every} sector.}
+{对 $q=5$，本文在 $40\le N\le63$ 及从 $65$ 到 $75$ 的每个奇数 $N$ 上证明集中性。相较已有覆盖表 \cite{coverage}，新增从 $42$ 到 $62$ 的所有偶数 $N$ 和从 $57$ 到 $75$ 的所有奇数 $N$。在偶数维，指标给出\emph{每个}扇区的精确重数。}
+
+\clearpage
+\markboth{\bi{Proof and scope}{证明与适用范围}}{}
+\section*{\bi{What the index now determines}{指标现在能确定什么}}
+
+\bi{The supercharge acts on $\Lambda^\bullet\CC^N$ by $d_C(u)=C\wedge u$, where $C\in\Lambda^q\CC^N$. Oddness of $q$ gives $d_C^2=0$. Its cohomology $H_C^p$ is the kernel in degree $p$ modulo $C\wedge\Lambda^{p-q}\CC^N$, with out-of-range powers zero. Finite-dimensional Hodge theory gives $h_C^p=\dim H_C^p$.}
+{超荷在 $\Lambda^\bullet\CC^N$ 上的作用为 $d_C(u)=C\wedge u$，其中 $C\in\Lambda^q\CC^N$。由 $q$ 的奇性有 $d_C^2=0$。上同调 $H_C^p$ 是 $p$ 次的核模去 $C\wedge\Lambda^{p-q}\CC^N$，越界外幂取零。有限维 Hodge 理论给出 $h_C^p=\dim H_C^p$。}
+
+\bi{For each $(q,N)$ in either range there is one nonempty dense Zariski open set in the full complex coefficient space. For every $C$ in it and every $0\le a<q$ with}
+{对上述范围内的每对 $(q,N)$，在全复系数空间中存在同一个非空 Zariski 稠密开集。对该开集内的每个 $C$，以及满足下式的每个 $0\le a<q$，}
+\[
+   \chi_a=\sum_{\substack{0\le p\le N\\p\equiv a\pmod{q}}}
+              (-1)^{(p-a)/q}\binom{N}{p}\ne0,
+\]
+\bi{there is a unique degree $p_a$ nearest $N/2$ in that residue. It carries $|\chi_a|$ ground states at $R$-charge $(p_a-N/2)/q$. Every other degree in the residue has zero cohomology. The same open set gives $H_C^p=0$ whenever $|2p-N|>q$, including in a zero-index sector.}
+{该剩余类中最接近 $N/2$ 的次数 $p_a$ 唯一。该次恰有 $|\chi_a|$ 个基态，$R$ 荷为 $(p_a-N/2)/q$，同类其他次数的上同调全部消失。在同一开集上，凡 $|2p-N|>q$ 就有 $H_C^p=0$，这也适用于零指标扇区。}
+
+\section*{\bi{Why the proof goes beyond a count}{从核维数估计到正合性}}
+
+\bi{For odd $q\ge300$, at degree $p=q+s$ the kernel already contains boundaries. To rule out one extra class in dimension $2p+q+1$, the proof removes one mode and bounds the \emph{whole} kernel in dimension $n=2p+q$. A finite Gaussian resolvent calculation accounts for the fact that many entries of the square matrix reuse the same coupling. For generic couplings and $0\le s\le q/100$, the kernel dimension divided by $\binom{n}{p}$ is at most $3e^{-0.16q}$.}
+{对奇数 $q\ge300$，在 $p=q+s$ 次的核已经包含边界。为在 $2p+q+1$ 维排除哪怕一个额外的上同调类，证明先去掉一个模式，估计 $n=2p+q$ 维中的整个核。有限维高斯预解式计算保留了方阵中许多矩阵元共用同一耦合的关系。对一般复耦合，当 $0\le s\le q/100$ 时，核维数与 $\binom{n}{p}$ 之比至多为 $3e^{-0.16q}$。}
+\bi{Differentiating a family of cycles and using divisibility by linear factors lets us subtract a single boundary. If an extra class survived, its new representative would be a nonzero cycle of very small multiplication rank. For $s\le s_0(q)$, a tangent-space argument and estimates for disjoint subsets force a larger rank for every such cycle. This contradiction upgrades the estimate to exact vanishing. The Gaussian variables enter only in the kernel bound.}
+{假设额外的类存在。对循环截面微分，再利用线性因子的整除性，就能通过减去边界更换代表元。所得非零循环的外乘秩很小。当 $s\le s_0(q)$ 时，秩分层的切空间论证结合不交子集估计，迫使每个这样的循环都有更大的秩。这一矛盾将估计提升为严格消失。高斯变量只用于核维数估计。}
+
+\bi{For $q=5$ we join three to five smaller complexes. A perturbation removes the cohomology below the window. All integer minors needed for this proof come from just $13$ or $15$ modes. At $17$ modes parity forces a cubic map to have a kernel. We separate its contributions by three linear forms.}
+{对 $q=5$，我们拼接三至五个小复形，通过扰动消去窗口下方的上同调。所用整数子式都来自 $13$ 或 $15$ 个模式。对 $17$ 个模式，奇偶性迫使三次映射有核，我们利用三个一次形式分开这个核的贡献。}
+
+\section*{\bi{Scope of the conclusion}{结论的边界}}
+
+\bi{This proves part of the finite-$N$ concentration question. The broader supercharge-chaos proposal \cite{ccsy} and the full block-rank conjecture \cite{cv} are not assumed. For odd $q\ge300$ and larger $N$ we still obtain generic vanishing at $j$ and $N-j$ for all $0\le j\le q+s_0(q)$ with $2j+q+1\le N$. The result does not settle $(q,N)=(11,36)$, prescribe the common endpoint multiplicity at odd $N$, or determine positive-energy statistics.}
+{这是有限 $N$ 集中问题的局部解答。证明不假设更广的超荷混沌猜想 \cite{ccsy} 或完整的分块秩猜想 \cite{cv}。当奇数 $q\ge300$ 且 $N$ 更大时，凡 $0\le j\le q+s_0(q)$ 且 $2j+q+1\le N$，仍得到一般形式在 $j$ 与 $N-j$ 次的消失性。结论未解决 $(q,N)=(11,36)$，未规定奇数 $N$ 时两端点的共同重数，也不确定正能级的统计规律。}
+
+\begingroup
+\small
+\begin{thebibliography}{4}
+\markboth{\bi{Proof and scope}{证明与适用范围}}{}
+\setlength{\itemsep}{2pt}
+\setlength{\parsep}{0pt}
+\bibitem{prior}\emph{Full RC through $3q+2$ from the new degree-$q$ vanishing theorem}.
+\bi{Unpublished note, 16 October 2026, result~74}{未刊札记，2026 年 10 月 16 日，第~74 项结果} (\texttt{f429890}).
+\bibitem{coverage}\emph{Research result}, \emph{Inherited boundary}.
+\bi{Unpublished table, 27 October 2026}{未刊覆盖表，2026 年 10 月 27 日} (\texttt{6a5d7c2}).
+\bibitem{ccsy}C.-M.~Chang, Y.~Chen, B.~S.~Sia and Z.~Yang, \emph{Fortuity in SYK Models}. \arxiv{2412.06902v3}, §1.2.
+\bibitem{cv}J.~Chryssanthacopoulos and D.~Vegh, \emph{Fortuity and fragility in supersymmetric SYK}. \arxiv{2608.12160v2}, Appendix A.1.
+\end{thebibliography}
+\endgroup
