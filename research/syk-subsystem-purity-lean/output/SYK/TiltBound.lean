@@ -53,6 +53,7 @@ lemma frozen_projection (hX : Orthonormal ℝ X) (w : V n) :
   have he : frozen X i ≤ (ℝ ∙ (w-p))ᗮ := by
     refine Submodule.span_le.mpr ?_
     rintro _ ⟨j,rfl⟩
+    change X j.val ∈ (ℝ ∙ (w-p))ᗮ
     rw [Submodule.mem_orthogonal_singleton_iff_inner_left, inner_sub_right]
     exact sub_eq_zero.mpr (hX.inner_right_sum a j.property).symm
   exact Submodule.eq_starProjection_of_mem_of_inner_eq_zero hm
@@ -129,7 +130,7 @@ lemma rowSum_eq (hX : Orthonormal ℝ X) (x : (frozen X i)ᗮ) :
   unfold colH pull
   rw [map_sum, map_sum]
   refine Finset.sum_congr rfl fun s _ => ?_
-  rw [map_smul, map_smul, row_inner, insertColumn, colRep_update] <;> rfl
+  rw [map_smul, map_smul, row_inner, insertColumn, colRep_update]; rfl
 
 /-- The entire family of identities used for a fixed original frame.
 The subspace `P` is kept as a witness, with an explicit cardinality bound. -/
@@ -239,7 +240,7 @@ theorem frameTilt_initial (h : m ≤ n) (c : ℝ) :
     frameTilt (initial h) ρ c = purityTilt (frameLaw n) (samplePurity m n ρ) (2*n) c := by
   have he : (fun R : Frame n => colMass ρ.val (R ∘ initial h)) = samplePurity m n ρ := by
     funext R
-    rw [colMass_eq _ _ ((initial_orthonormal h).comp_linearIsometryEquiv R), samplePurity_of_le h] <;> rfl
+    rw [colMass_eq _ _ ((initial_orthonormal h).comp_linearIsometryEquiv R), samplePurity_of_le h]; rfl
   rw [frameTilt, he]
 
 /-- Data present on each section before the independent column draw. -/
@@ -305,7 +306,7 @@ theorem tilted_column_event (X : Fin (2*m) → V n) (i : Fin (2*m)) (ρ : Densit
   refine ⟨B.A, B.Q, B.Apos, ?_, ?_⟩
   · intro g
     unfold L
-    rw [hf, B.mass_eq] <;> rfl
+    rw [hf, B.mass_eq]; rfl
   · have hset : {g : Aux X i | (fun x => R (splice (fresh X i hX) g x)) ∈ eval ⁻¹' S} =
         {g | insertColumn X i R (draw X i hX g) ∈ S} := by
       ext g
@@ -346,7 +347,7 @@ theorem ColumnSecondMoment.isometry {Ω E F : Type*} [MeasurableSpace Ω]
     change ‖⟪v,T x⟫‖ ≤ _
     rw [Real.norm_eq_abs]
     exact (abs_real_inner_le_norm _ _).trans_eq (by rw [T.norm_map])
-  simpa only [L, ContinuousLinearMap.comp_apply, toDual_apply_apply] using h.real_test hC L hL
+  simpa only [L, ContinuousLinearMap.comp_apply, toDual_apply_apply, LinearIsometry.coe_toContinuousLinearMap] using h.real_test hC L hL
 
 namespace Tilt
 

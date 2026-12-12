@@ -17,3 +17,5 @@ import SYK.QuarticMoment
 import SYK.EmptyBandSecond
 import SYK.BandFinite
 import SYK.MomentUpper
+import SYK.TiltBound
+import SYK.ResidualCover

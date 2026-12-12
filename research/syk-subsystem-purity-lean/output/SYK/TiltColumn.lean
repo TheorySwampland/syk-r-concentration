@@ -88,7 +88,7 @@ theorem colVar_eq (hv : Orthonormal ℝ v) :
   let f := fun s => frameCoeff ρ (gamma ∘ v) s ^ 2
   unfold colVar
   simp_rw [colCoeff_eq ρ v hv]
-  have he := Finset.sum_subtype (p := p) (Finset.univ.filter p)
+  have he := Finset.sum_subtype (p := p) (F := inferInstanceAs (Fintype (Active i))) (Finset.univ.filter p)
     (fun s => by simp) f
   refine he.symm.trans ?_
   refine Finset.sum_subset (fun s hs => Finset.mem_filter.mpr
@@ -96,7 +96,7 @@ theorem colVar_eq (hv : Orthonormal ℝ v) :
   intro s hs hn
   have ho : ¬Even s.card := fun hh => hn (Finset.mem_filter.mpr
     ⟨Finset.mem_univ _,(Finset.mem_filter.mp hs).2,hh⟩)
-  simp [f, frameCoeff_of_not_even _ _ ho]
+  simp [f, frameCoeff_of_not_even ρ (gamma ∘ v) ho]
 
 theorem colFixed_one_le (hv : Orthonormal ℝ v) (ht : ρ.trace = 1) :
     1 ≤ colFixed ρ v i := by
@@ -119,7 +119,7 @@ theorem colFixed_update (x : V n) :
   by_cases he : Even s.val.card
   · have hn : i ∉ s.val := fun hi => s.property ⟨hi,he⟩
     have hne : ∀ j, s.val.orderEmbOfFin rfl j ≠ i :=
-      fun j hij => hn (hij ▸ s.val.orderEmbOfFin_mem rfl j)
+      fun j hij => hn ((congrArg (fun a => a ∈ s.val) hij).mp (s.val.orderEmbOfFin_mem rfl j))
     simp only [colCoeff, Function.update_comp_eq_of_forall_ne v x hne]
   · simp only [colCoeff, angularForm_apply, ite_eq_right he]
 
@@ -206,7 +206,7 @@ theorem continuous_colGr (hρ : ρ.PosSemidef) (htr : ρ.trace = 1) :
     Continuous fun w : Fin (2*m) → V n => colGr ρ w i := by
   have hc := continuous_colH ρ i hρ htr
   exact hc.sub <| continuous_finsetSum _ fun j _ =>
-    ((continuous_apply j).inner hc).smul (continuous_apply j)
+    ((continuous_apply j).inner (𝕜 := ℝ) hc).smul (continuous_apply j)
 
 /-- No denominator is evaluated at a nonphysical frame in any sampled
 event, but measurability holds on the entire space of tuples. -/
