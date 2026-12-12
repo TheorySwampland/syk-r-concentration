@@ -74,3 +74,5 @@
 04:44 UTC。`+SYK.EmptyBandSecondAudit` 退出 0。GaussianTrace 200 行为含上游适配的混合文件，EmptyBandSecond 自写 45 行，查询 14 行，增量 3.6、1.8、1.6 秒。模型中 $N>8$ 的归一化二阶迹满足 $\mathbb E(\tau H^2-1)^2=2/\binom{N}{4}$。[4 项实录](audit/EmptyBandSecondAudit.txt) 仅标准三项。GaussianTrace 有未用节变量和战术风格提示。
 
 04:45 UTC。`+SYK.QuarticAudit` 退出 0，QuarticMoment 545 行正文及查询 30 行，增量 2.4、1.5 秒。[11 项实录](audit/QuarticAudit.txt) 仅列标准三项。$N>8$ 时验证了四阶矩的交叉项精确公式、$3-32/N\le\mathbb E\tau H^4\le3$ 和 $\mathbb E\tau H^6\le15$，以及所有非负整数阶的可积性。交叉符号用正宇称四次对合的对易性定义。未将符号的交集奇偶公式计为本批结论。保留未用节变量、简化参数和旧引理名提示，无占位。
+
+04:46 UTC。`+SYK.MomentMeasurementAudit` 退出 0。MomentMeasurement 312 行及查询 20 行，增量 4.1、0.975 秒。[7 项实录](audit/MomentMeasurementAudit.txt) 仅标准三项。一般有序 C* 代数中，$Q=Q^*$、$\|Q\|^2\le1/2$ 下，单个正平方根算符的对易子系数为 $3/4$，非选择性测量扰动系数为 $3/2$。矩阵上还给出归一化后态和均值方差关系。仅有未用节变量提示。

@@ -1,0 +1,52 @@
+Source   SYK/MomentMeasurementAudit.lean
+SHA-256  3cd733cf46e5ef1d00bd015c6dc1c8291b127e9a8f536faac29ed74fb991b142
+Log      verify-MomentMeasurementAudit.log
+Status   Target built
+
+info: SYK/MomentMeasurementAudit.lean:7:0: @Measurement.kraus_sq : ∀ {A : Type u_1} [inst : CStarAlgebra A] [inst_1 : PartialOrder A] [inst_2 : StarOrderedRing A]
+  {Q : A}, IsSelfAdjoint Q → ‖Q‖ ^ 2 ≤ 1 / 2 → Measurement.kraus Q * Measurement.kraus Q = Measurement.effect Q
+info: SYK/MomentMeasurementAudit.lean:8:0: 'SYK.Measurement.kraus_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentMeasurementAudit.lean:9:0: @Measurement.norm_kraus_commutator_le : ∀ {A : Type u_1} [inst : CStarAlgebra A] [inst_1 : PartialOrder A]
+  [inst_2 : StarOrderedRing A] {Q : A},
+  IsSelfAdjoint Q →
+    ‖Q‖ ^ 2 ≤ 1 / 2 → ∀ (X : A), ‖Measurement.kraus Q * X - X * Measurement.kraus Q‖ ≤ 3 / 4 * ‖Q * X - X * Q‖
+info: SYK/MomentMeasurementAudit.lean:10:0: 'SYK.Measurement.norm_kraus_commutator_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentMeasurementAudit.lean:11:0: @Measurement.norm_kraus_disturbance_le : ∀ {A : Type u_1} [inst : CStarAlgebra A] [inst_1 : PartialOrder A]
+  [inst_2 : StarOrderedRing A] {Q : A},
+  IsSelfAdjoint Q →
+    ‖Q‖ ^ 2 ≤ 1 / 2 →
+      ∀ (X : A),
+        ‖Measurement.kraus Q * X * Measurement.kraus Q + Measurement.kraus (-Q) * X * Measurement.kraus (-Q) - X‖ ≤
+          3 / 2 * ‖Q * X - X * Q‖
+info: SYK/MomentMeasurementAudit.lean:12:0: 'SYK.Measurement.norm_kraus_disturbance_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentMeasurementAudit.lean:13:0: @Measurement.post_density : ∀ {σ : Type u_1} [inst : Fintype σ] [inst_1 : DecidableEq σ] {ρ Q : Matrix σ σ ℂ},
+  ρ.PosSemidef →
+    ρ.trace = 1 → Q.IsHermitian → ‖Q‖ ^ 2 ≤ 1 / 2 → (Measurement.post ρ Q).PosSemidef ∧ (Measurement.post ρ Q).trace = 1
+info: SYK/MomentMeasurementAudit.lean:14:0: 'SYK.Measurement.post_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentMeasurementAudit.lean:15:0: @Measurement.plus_shift : ∀ {σ : Type u_1} [inst : Fintype σ] [inst_1 : DecidableEq σ] {ρ Q : Matrix σ σ ℂ},
+  ρ.PosSemidef →
+    ρ.trace = 1 →
+      Q.IsHermitian →
+        ‖Q‖ ^ 2 ≤ 1 / 2 →
+          Measurement.weight ρ Q * ((Measurement.mean (Measurement.post ρ Q)) Q - (Measurement.mean ρ) Q) =
+            Measurement.variance ρ Q / 2
+info: SYK/MomentMeasurementAudit.lean:16:0: 'SYK.Measurement.plus_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentMeasurementAudit.lean:17:0: @Measurement.minus_shift : ∀ {σ : Type u_1} [inst : Fintype σ] [inst_1 : DecidableEq σ] {ρ Q : Matrix σ σ ℂ},
+  ρ.PosSemidef →
+    ρ.trace = 1 →
+      Q.IsHermitian →
+        ‖Q‖ ^ 2 ≤ 1 / 2 →
+          (1 - Measurement.weight ρ Q) * ((Measurement.mean (Measurement.post ρ (-Q))) Q - (Measurement.mean ρ) Q) =
+            -Measurement.variance ρ Q / 2
+info: SYK/MomentMeasurementAudit.lean:18:0: 'SYK.Measurement.minus_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentMeasurementAudit.lean:19:0: @Measurement.mean_disturbance : ∀ {σ : Type u_1} [inst : Fintype σ] [inst_1 : DecidableEq σ] {ρ Q X : Matrix σ σ ℂ},
+  ρ.PosSemidef →
+    ρ.trace = 1 →
+      Q.IsHermitian →
+        ‖Q‖ ^ 2 ≤ 1 / 2 →
+          X.IsHermitian →
+            |(Measurement.mean ρ) X -
+                  (Measurement.weight ρ Q * (Measurement.mean (Measurement.post ρ Q)) X +
+                    (1 - Measurement.weight ρ Q) * (Measurement.mean (Measurement.post ρ (-Q))) X)| ≤
+              3 / 2 * ‖Q * X - X * Q‖
+info: SYK/MomentMeasurementAudit.lean:20:0: 'SYK.Measurement.mean_disturbance' depends on axioms: [propext, Classical.choice, Quot.sound]
