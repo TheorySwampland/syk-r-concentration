@@ -132,28 +132,3 @@ info: SYK/ParsevalAudit.lean:46:0: 'SYK.IsPinLift.frameReduction_pure' depends o
 info: SYK/ParsevalAudit.lean:47:0: 'SYK.frameReduction_state' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: SYK/ParsevalAudit.lean:48:0: 'SYK.frameReduction_parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: SYK/ParsevalAudit.lean:49:0: 'SYK.frame_column_le_half' depends on axioms: [propext, Classical.choice, Quot.sound]
-  m ≤ n →
-    ∀ {v : Fin (2 * m) → SYK.V n},
-      Orthonormal ℝ v →
-        ∀ (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
-          A.PosSemidef →
-            ∀ {O : SYK.V m ≃ₗᵢ[ℝ] SYK.V m}
-              {W : Matrix (ResearchAtlas.Foundation.SYK.Spin m) (ResearchAtlas.Foundation.SYK.Spin m) ℂ},
-              SYK.IsPinLift O W →
-                SYK.frameReduction A (SYK.gamma ∘ SYK.rotateColumns v O) =
-                  W.conjTranspose * SYK.frameReduction A (SYK.gamma ∘ v) * W
-  m ≤ n →
-    ∀ {v : Fin (2 * m) → SYK.V n},
-      Orthonormal ℝ v →
-        ∀ (A : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
-          A.PosSemidef →
-            ∀ (O : SYK.V m ≃ₗᵢ[ℝ] SYK.V m),
-              ∑ s, SYK.frameCoeff A (SYK.gamma ∘ SYK.rotateColumns v O) s ^ 2 =
-                ∑ s, SYK.frameCoeff A (SYK.gamma ∘ v) s ^ 2
-  (B : Matrix (ResearchAtlas.Foundation.SYK.Spin m) (ResearchAtlas.Foundation.SYK.Spin m) ℂ),
-  B.IsHermitian →
-    SYK.parity m * B = B * SYK.parity m →
-      ∀ (i : Fin (2 * m)) (s : Finset (Fin (2 * m))),
-        Complex.I ^ ((s.card + 1) / 2) *
-            (SYK.halfComm (ResearchAtlas.Foundation.SYK.majorana m i) B * SYK.word s).trace =
-          -↑(SYK.frontCoeff B (ResearchAtlas.Foundation.SYK.majorana m) i s)

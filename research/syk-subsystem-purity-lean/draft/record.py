@@ -31,14 +31,15 @@ def extract(module):
         if not re.search(r'(?:Built|Replayed) SYK\.' + module + r'\b', content):
             continue
         msgs = []
+        active = False
         for ln in content.splitlines():
             if ln.startswith(f'info: SYK/{module}.lean:'):
                 msgs.append(ln)
-            elif (ln.startswith(' ') or ln == '') and msgs:
+                active = True
+            elif active and (ln.startswith(' ') or ln == ''):
                 msgs[-1] += '\n' + ln
-            elif ln.startswith(('trace:', 'warning:', 'error:')):
-                if len(msgs) >= len(expected) + len(names):
-                    break
+            else:
+                active = False
         checks = [x for x in msgs if 'depends on axioms:' in x or 'does not depend on any axioms' in x]
         if len(checks) != len(names) or len(msgs) != len(names) + len(expected):
             continue

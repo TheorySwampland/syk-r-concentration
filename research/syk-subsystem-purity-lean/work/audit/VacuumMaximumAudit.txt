@@ -81,24 +81,3 @@ info: SYK/VacuumMaximumAudit.lean:18:0: SYK.vacuum_attains_one_purity : ∀ (n :
     (MeasureTheory.Measure.real.{0} (SYK.frameLaw n)
       (Set.ofPred.{0} fun (R : SYK.Frame n) => LT.lt.{0} r (SYK.rotatedPurity hn (SYK.vacuumDensity n) R)))
 info: SYK/VacuumMaximumAudit.lean:19:0: 'SYK.vacuum_attains_one_purity' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
-  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] {n : ℕ},
-  2 ≤ n →
-    Module.finrank ℝ E = 2 * n →
-      ∀ (J : E ≃ₗᵢ[ℝ] E),
-        (∀ (x : E), inner ℝ (J x) x = 0) →
-          ∀ {u v : E},
-            ‖u‖ = 1 →
-              ‖v‖ = 1 →
-                inner ℝ u v = 0 →
-                  ∀ {A : Set ℝ},
-                    MeasurableSet A →
-                      (orthogonalHaar E).real {R | inner ℝ (J (R u)) (R v) ^ 2 ∈ A} =
-                        (ProbabilityTheory.betaMeasure (1 / 2) (↑n - 1)).real A
-  2 ≤ n →
-    ∀ (r : ℝ),
-      (frameLaw n).real {R | r < samplePurity 1 n (Pair.vacuumState n) R} =
-        (ProbabilityTheory.betaMeasure (1 / 2) (↑n - 1)).real (Set.Ioi (r - 1))
-  2 ≤ n →
-    ∀ (r : ℝ),
-      supPurityProbability (frameLaw n) (samplePurity 1 n) r =
-        (ProbabilityTheory.betaMeasure (1 / 2) (↑n - 1)).real (Set.Ioi (r - 1))

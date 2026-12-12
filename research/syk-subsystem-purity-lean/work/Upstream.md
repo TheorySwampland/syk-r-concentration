@@ -24,6 +24,7 @@ Atlas、手稿与前序复核的固定版本见 [输入](../input/README.md)。�
 | [谱序及单谱](Spectrum.md) | 已有 Weyl 连续性推导裁取至 [SpectrumWeyl](../output/SYK/SpectrumWeyl.lean)。复用 [多项式零集](../output/TauCeti/MeasureTheory/Measure/MvPolynomialZeroLocus.lean)。[Spectrum](../output/SYK/Spectrum.lean) 针对固定次数改用结式。原模型还需正宇称的分离见证。 |
 | [倾斜矩](Moment.md)、[空带](EmptyBand.md) | [MomentTilted](../output/SYK/MomentTilted.lean) 取 TauCeti 较早版本。另从当前版本移植一维高斯分部积分及坐标重抽样，[GaussianTrace](../output/SYK/GaussianTrace.lean) 改为可积的可微测试函数。无需引入完整高斯 Poincaré 库。 |
 | [边际](Marginal.md)、[倾斜导数](Tilt.md) | [Prefix](../output/SYK/Prefix.lean) 采用 OpenAI 的偏迹对偶思路，换为布尔字前缀。[TiltStein](../output/SYK/TiltStein.lean) 复用平面旋转，对一般正交不变球面样本重新证明切向分部积分。 |
+| [迹范数](Marginal.md) 与 [正交基](Parseval.md) | [Marginal](../output/SYK/Marginal.lean) 在 Gram 矩阵上改写 GDM `TraceNormDuality` 的函数演算。[ParsevalBasis](../output/SYK/ParsevalBasis.lean) 推广 GDM `PauliBasis` 的系数检验和维数计数。两文件均在净新增量中保守扣除。 |
 | [球面](Sphere.md) | [Sphere](../output/SYK/Sphere.lean) 改写 GDM 的实部阶乘和级数估计。[SphereBeta](../output/SYK/SphereBeta.lean) 适配 TauCeti 的密度与积分，保留严格开区间所需常数。 |
 | [Majorana 旋转](Rotation.md) | [RotationWeight](../output/SYK/RotationWeight.lean) 引用 Qatlib 的加权反对易恒等式。原库奇生成元符号与 Atlas 不同，本单元独立在题面矩阵上验证 CAR。 |
 
