@@ -24,3 +24,7 @@
 * [选集和速率转移](audit/Transfer.txt) 的 17 项公理检查通过。单样本的系数尾界是 `selected_finite_tail` 的显式前提。此步已把“逐个固定旋转几乎处处”接到 Tonelli，不要求统一零测集。
 * [双组替换](TwoCopy.md) 关联的新增审计见 [单步](audit/ReplacementAudit.txt)、[整组](audit/AtlasReplacementAudit.txt) 和 [残差](audit/ResidualAudit.txt)。局部有序复词测试足以推出纯度上界，仍需证明测试同时成立的高概率事件。正文量为 1,129 行，含首批 619 行。
 * 正宇称模型自写 780 行，边际 555 行，谱部分已过自写 865 行，另有 TauCeti 高斯递推 525 行及谱上游 556 行。具体模块和重核范围以分支记录为准。各审计仅说明其打印过的声明。
+
+## 旋转核验
+
+2026-12-12 04:13 UTC。[四阶外幂与保律](Rotation.md) 的 `+SYK.RotationAudit` 短验收成功。正文 1,100 行，含 Qatlib 原样 18 行。[21 项完整类型及实际公理](audit/RotationAudit.txt) 仅列标准三项。原稿尚未解决的测量、残差与空带环节另核。选态的 [转移说明](Orbit.md) 与双语证明稿（[中](Proof.zh.md)、[英](Proof.en.md)）已写，纸面内容不直接计入 Lean 结论。后续提交至 `6efcf5b` 未改变既有角度稿或纯度稿。04:04 只读查询 codex1 周余量 98%，已发生共享额度重置。
