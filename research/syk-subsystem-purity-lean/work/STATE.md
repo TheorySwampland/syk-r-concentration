@@ -70,3 +70,5 @@
 * 对固定 $m\ge1$、$1<r<2^m$、$\eta>0$，充分大 $n$ 时，题面全零正宇称真空的严格超阈概率至少为 $\exp(2n[(m/2)\log(2-r^{1/m})-\eta])$。此为无条件的 `vacuum_lower`。态不依赖于标架或能谱。
 * `haar_lower` 提供 `HaarLower`。闭合 (2) 和给出真空的同一精确极限仍要 `HaarUpper`。双语证明稿已同步代码的有限损失 $2^m4m^2\xi$ 及每对条件概率下界。
 * 计数细分调整。早期的 5,805 行选态正文中含 Prefix 整个文件 127 行，其中一个偏迹证明有 OpenAI 移植。为方便核对，将整文件单列后，选态入口是纯自写 5,678 行、混合改编 503 行、上游 798 行、Atlas 120 行及 46 行审计。GaussianTrace 和 TiltStein 亦归入混合改编。此调整不改变证明或总行数。
+
+04:44 UTC。`+SYK.EmptyBandSecondAudit` 退出 0。GaussianTrace 200 行为含上游适配的混合文件，EmptyBandSecond 自写 45 行，查询 14 行，增量 3.6、1.8、1.6 秒。模型中 $N>8$ 的归一化二阶迹满足 $\mathbb E(\tau H^2-1)^2=2/\binom{N}{4}$。[4 项实录](audit/EmptyBandSecondAudit.txt) 仅标准三项。GaussianTrace 有未用节变量和战术风格提示。
