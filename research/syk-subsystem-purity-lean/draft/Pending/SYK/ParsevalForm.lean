@@ -1,6 +1,6 @@
 module
 
-public import SYK.TiltQuadratic
+public import SYK.Tilt
 public import Mathlib.Analysis.InnerProductSpace.LinearMap
 public import Mathlib.LinearAlgebra.Dimension.Constructions
 public import Mathlib.Data.Nat.Choose.Sum

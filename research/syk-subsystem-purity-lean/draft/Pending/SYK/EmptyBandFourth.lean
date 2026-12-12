@@ -1,7 +1,7 @@
 module
 
 public import SYK.TraceVariance
-public import SYK.QuarticCrossing
+public import SYK.QuarticMoment
 
 /-!
 # Applying the fourth-trace variance identity to the actual SYK block

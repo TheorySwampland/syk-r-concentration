@@ -1,6 +1,6 @@
 module
 
-public import SYK.TiltCutoff
+public import SYK.TiltTransport
 
 /-! Exact types and transitive axiom checks for this stage. -/
 

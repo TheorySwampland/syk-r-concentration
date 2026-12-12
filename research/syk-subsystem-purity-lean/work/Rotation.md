@@ -30,7 +30,7 @@
 
 ## 两个自由输入
 
-2026-12-12 04:02 UTC 续写。以下均在 `draft/Rotation`，尚未编译或检查传递公理。依赖顺序为 [RotationResidual](../draft/Rotation/RotationResidual.lean)、[RotationBivector](../draft/Rotation/RotationBivector.lean)、[RotationResidualGood](../draft/Rotation/RotationResidualGood.lean)。最后一项依赖 `MomentUpper` 中的 `Quadratic.good_iff_upper`。其预期目标是 `angular.md` 式 (6) 在正交补上的版本。还须把自由槽移回原位并核对符号、证明 `purity.md` 式 (6) 中丢去投影的低秩代价，以及接入倾斜积分。
+2026-12-12 04:02 UTC 续写。以下均在 `draft/Rotation`，尚未编译或检查传递公理。依赖顺序为 [RotationResidual](../draft/Rotation/RotationBivector.lean)、[RotationBivector](../draft/Rotation/RotationBivector.lean)、[RotationResidualGood](../draft/Rotation/RotationResidualOperator.lean)。最后一项依赖 `MomentUpper` 中的 `Quadratic.good_iff_upper`。其预期目标是 `angular.md` 式 (6) 在正交补上的版本。还须把自由槽移回原位并核对符号、证明 `purity.md` 式 (6) 中丢去投影的低秩代价，以及接入倾斜积分。
 
 * 对 $k$ 个已固定的正交单位方向 $K$（$k$ 偶），记 $A=i^{k/2}\Gamma(K)$ 为带相位的有序积。令 $\mu(X)=\operatorname{Re}\operatorname{Tr}(\rho X)$，$t(X)=\mu(XA)-\mu(X)\mu(A)$。以 $B=X-\mu(X)I$ 代入 $\mu((B-t(X)A)^*(B-t(X)A))\ge0$，因 $A^*A=I$、$X=X^*$ 且 $\mu(Y^*)=\mu(Y)$，得 $t(X)^2\le\operatorname{Var}_\rho(X)$。这一步只需尾部算子酉。
 * 取正交补内任意正交单位向量族 $E_i$ 与 $Q_{ij}=i\gamma(E_i)\gamma(E_j)$（$i<j$）。置 $R_{ij}=t(Q_{ij})$，延拓为实斜矩阵。按定义，$R_{ij}=F_{k+2}(E_i,E_j,K)-F_k(K)F_2(E_i,E_j)$。交替性保证对角为零。原顺序与自由输入移到最前的顺序相差一个共同置换符号。
@@ -38,7 +38,7 @@
 
 ### 投影还原
 
-2026-12-12 04:07 UTC 续写。前一阶段未接入的投影代价与条件二阶矩现在有 [满空间草稿](../draft/Rotation/RotationFullResidual.lean)、[算子草稿](../draft/Rotation/RotationResidualOperator.lean)，仍未编译。六个草稿合计约 940 行。
+2026-12-12 04:07 UTC 续写。前一阶段未接入的投影代价与条件二阶矩现在有 [满空间草稿](../draft/Rotation/RotationResidualOperator.lean)、[算子草稿](../draft/Rotation/RotationResidualOperator.lean)，仍未编译。六个草稿合计约 940 行。
 
 令 $K$ 有 $k$ 个方向，把 $K$ 延拓为正交基。交替性使 $F_{k+2}(x,y,K)$ 在 $x$ 或 $y$ 为某个 $K_i$ 时为零。对每个 $K_i$，映射 $y\mapsto F_2(K_i,y)$ 和 $x\mapsto F_2(x,K_i)$ 是范数不超过一的实线性泛函，故它们在任意正交单位族上的平方和不超过一。又 $|F_k(K)|\le1$。先取 $K$ 所占的全部 $k$ 行，再取剩余行中 $K$ 所占的 $k$ 列，最后剩下正交补的矩形块。这样不重复计数，并得到下列估计。
 
@@ -47,7 +47,7 @@ $$
  \lVert R\rVert_F^2\le 2N\delta_N+2k.
 $$
 
-算子稿按 $\langle x,Ry\rangle=F_{k+2}(x,y,K)-F_k(K)F_2(x,y)$ 定义 $R$，用实 Riesz 定理组装连续线性算子。置换两根自由槽的顺序须同步改变 $F_{k+2}$ 与 $F_k$ 前的符号。对于固定在条件数据上的 $K$ 和 $R$，如果 $g$ 满足 `ColumnSecondMoment μ g C`，则 [TiltResidual](../draft/Pending/SYK/TiltResidual.lean) 的 `linear_image_tail` 将上式送到
+算子稿按 $\langle x,Ry\rangle=F_{k+2}(x,y,K)-F_k(K)F_2(x,y)$ 定义 $R$，用实 Riesz 定理组装连续线性算子。置换两根自由槽的顺序须同步改变 $F_{k+2}$ 与 $F_k$ 前的符号。对于固定在条件数据上的 $K$ 和 $R$，如果 $g$ 满足 `ColumnSecondMoment μ g C`，则 [TiltResidual](../draft/Pending/SYK/TiltTransport.lean) 的 `linear_image_tail` 将上式送到
 
 $$
  \mu\{\lVert Rg\rVert>\eta\}\le C(2N\delta_N+2k)/\eta^2.
@@ -55,7 +55,7 @@ $$
 
 ### 倾斜与置换
 
-2026-12-12 04:14 UTC 续写。增加 [条件倾斜草稿](../draft/Rotation/RotationTilt.lean) 和 [梯度草稿](../draft/Rotation/RotationGradient.lean)。本目录截至 04:20 UTC 有 8 份证明草稿 1208 行，另有 61 行[核验入口](../draft/Rotation/RotationResidualAudit.lean)，全部未编译。按上述依赖顺序恢复至 `output/SYK/` 后，`RotationGradient` 是算子链最后一个构建目标。`RotationOrdered` 独立依赖 `ParsevalContraction`，与这条链可分开核验。
+2026-12-12 04:14 UTC 续写。增加 [条件倾斜草稿](../draft/Rotation/RotationGradient.lean) 和 [梯度草稿](../draft/Rotation/RotationGradient.lean)。本目录截至 04:20 UTC 有 8 份证明草稿 1208 行，另有 61 行[核验入口](../draft/Rotation/RotationResidualAudit.lean)，全部未编译。按上述依赖顺序恢复至 `output/SYK/` 后，`RotationGradient` 是算子链最后一个构建目标。`RotationOrdered` 独立依赖 `ParsevalContraction`，与这条链可分开核验。
 
 * `tilted_slotOperator_tail` 针对给定 $i$ 和删去 $i$ 的任意有序无重复尾部，先用固定标准正交基逐分量证明坏事件可测。利用 `slot_row_sum_eq` 将延拓基给出的平方和转移到同一固定基，再由 `SYK.Tilt.column_operator_tail` 和 `ColumnSecondMoment` 还原 $C=\mathrm{columnCost}(m,n,c)$ 的倾斜概率估计。保留 $1\le m\le n$、$c\ge0$、$\eta>0$、$\mathrm{Good}$ 与尾部长为偶数的条件。
 * `exists_front_order` 对固定支撑集 $s$ 和不同的 $j,i\in s$，将递增顺序写成 $(j,i,K)\circ\sigma$，其中 $K$ 按 $s\setminus\{j,i\}$ 递增。`colRep_inner_pair_front` 把置换符号 $\operatorname{sgn}(\sigma)$ 明确移到交替形式前。`gammaResponse` 满足 $\langle\Gamma y,x\rangle=F_2(x,y)$，并有连续线性版本、可测性与 $\lVert\Gamma y\rVert\le\lVert y\rVert$。

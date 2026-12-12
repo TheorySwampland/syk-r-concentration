@@ -53,7 +53,7 @@ $$
 
 [符号核验](../draft/ParsevalCheck.py) 在 $m=1,2,3$ 的确定性半正定混合输入上逐项比较迹和有序系数和。2026-12-12 03:58 UTC 本机运行通过，$X$、$L$ 各比对 56 个有序元素，同时检查 $D$、$x_i$ 与式 (5)。此为相位约定的有限检验。
 
-[ParsevalContraction](../draft/Pending/SYK/ParsevalContraction.lean) 处理单指标，双指标及矩阵换基的待验收草稿为 [ParsevalPair](../draft/ParsevalPair.lean)、[ParsevalCovariance](../draft/ParsevalCovariance.lean)、[ParsevalRotation](../draft/ParsevalRotation.lean)。[ParsevalInsertion](../draft/ParsevalInsertion.lean) 和 [ParsevalGradient](../draft/ParsevalGradient.lean) 还将 $X_{ji}$ 接到 $\langle v_j,H_i\rangle$。把 $S$ 的升序列表写成 $u$、$i$、$w$ 三段。设 $K=S\setminus\{i\}$，若 $j\notin K$，将 $i$ 或替代它的 $j$ 提到首位都越过同一段 $u$，故两符号相乘为 $1$。若 $j\in K$，交替性及前置系数的重复约定同时给零。由 $S\leftrightarrow K$ 的双射求和，得到 $\langle v_j,H_i\rangle=X_{ji}$，进而 $X_{ii}=x_i$。正交投影减去的是全部其它列的这组系数。草稿间使用预期正式模块 `SYK.ParsevalPair` 等名称。迁入 `output/SYK/` 后可用 [ParsevalRotationAudit](../draft/ParsevalRotationAudit.lean) 查看全部假设与公理。未过构建前只作推导记录。
+[ParsevalContraction](../draft/ParsevalPair.lean) 处理单指标，双指标及矩阵换基的待验收草稿为 [ParsevalPair](../draft/ParsevalPair.lean)、[ParsevalCovariance](../draft/ParsevalRotation.lean)、[ParsevalRotation](../draft/ParsevalRotation.lean)。[ParsevalInsertion](../draft/ParsevalGradient.lean) 和 [ParsevalGradient](../draft/ParsevalGradient.lean) 还将 $X_{ji}$ 接到 $\langle v_j,H_i\rangle$。把 $S$ 的升序列表写成 $u$、$i$、$w$ 三段。设 $K=S\setminus\{i\}$，若 $j\notin K$，将 $i$ 或替代它的 $j$ 提到首位都越过同一段 $u$，故两符号相乘为 $1$。若 $j\in K$，交替性及前置系数的重复约定同时给零。由 $S\leftrightarrow K$ 的双射求和，得到 $\langle v_j,H_i\rangle=X_{ji}$，进而 $X_{ii}=x_i$。正交投影减去的是全部其它列的这组系数。草稿间使用预期正式模块 `SYK.ParsevalPair` 等名称。迁入 `output/SYK/` 后可用 [ParsevalRotationAudit](../draft/ParsevalRotationAudit.lean) 查看全部假设与公理。未过构建前只作推导记录。
 
 ## 上游复用
 

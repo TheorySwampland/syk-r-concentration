@@ -1,6 +1,5 @@
 module
 
-public import SYK.MomentQuadraticTail
 public import SYK.MomentUpper
 
 open SYK.Quadratic

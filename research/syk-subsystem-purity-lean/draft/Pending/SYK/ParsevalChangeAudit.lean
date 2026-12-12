@@ -1,6 +1,6 @@
 import SYK.ParsevalAudit
 import SYK.PrefixChange
-import SYK.ParsevalContraction
+import SYK.ParsevalPair
 
 #check @SYK.frameReduction_rotateColumns
 #check @SYK.sum_frameCoeff_sq_rotateColumns

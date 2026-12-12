@@ -1,15 +1,303 @@
 module
 
-public import SYK.MomentQuadratic
+public import SYK.Rotation
+public import Mathlib.Analysis.InnerProductSpace.Dual
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Abel
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.NoncommRing
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
 
 /-!
-# Dimension-free commutator estimates except for the explicit decay scale
+# Quadratic Majorana observables with the Euclidean coefficient norm
+
+A coefficient is a matrix of rows with the Frobenius norm. Its antisymmetric
+part is the only part contributing to the observable. On a skew matrix equal
+to the manuscript's matrix divided by `√2` the formula agrees with its
+upper-triangle sum. The norm bound follows by summing row norms and applying
+Cauchy-Schwarz, independently of a skew normal form.
+-/
+
+@[expose] public section
+
+noncomputable section
+
+open Matrix Real ResearchAtlas.Foundation.SYK
+open scoped InnerProductSpace Matrix Matrix.Norms.L2Operator
+
+namespace SYK.Quadratic
+
+/-- Frobenius coordinates for both input slots of a bivector. -/
+abbrev Coeff (n : ℕ) := PiLp 2 (fun _ : Fin (2*n) ↦ V n)
+
+/-- The prefactor `1/√(2N)`, with `N = 2n`. -/
+def scale (n : ℕ) : ℝ := (√2)⁻¹ * (√(2 * (n:ℝ)))⁻¹
+
+/-- The coordinate direction indexed by `a`. -/
+def axis (n : ℕ) (a : Fin (2*n)) : V n := EuclideanSpace.single a 1
+
+variable {n : ℕ}
+
+@[simp] lemma norm_axis (a : Fin (2*n)) : ‖axis n a‖ = 1 := by simp [axis]
+
+@[simp] lemma gamma_axis (a : Fin (2*n)) : gamma (axis n a) = majorana n a :=
+  gamma_single a
+
+@[simp] lemma inner_axis (a : Fin (2*n)) (v : V n) :
+    ⟪axis n a, v⟫_ℝ = v a := by simp [axis, EuclideanSpace.inner_single_left]
+
+lemma scale_nonneg (n : ℕ) : 0 ≤ scale n := by unfold scale; positivity
+
+lemma scale_mul_sqrt (hn : 0 < n) : scale n * √(2 * (n:ℝ)) = (√2)⁻¹ := by
+  rw [scale, mul_assoc, inv_mul_cancel₀ (by positivity : √(2*(n:ℝ)) ≠ 0), mul_one]
+
+lemma scale_le_rpow (hn : 0 < n) : scale n ≤ (2*(n:ℝ))^(-(1/2:ℝ)) := by
+  have hr : 1 ≤ √(2:ℝ) := by
+    simpa using sqrt_le_sqrt (by norm_num : (1:ℝ) ≤ 2)
+  rw [scale, rpow_neg (by positivity : (0:ℝ) ≤ 2*(n:ℝ)), ← sqrt_eq_rpow]
+  exact mul_le_of_le_one_left (by positivity) (inv_le_one_of_one_le₀ hr)
+
+/-- The Hermitian bivector `(i/2)[γ(v),γ(w)]`, defined also for dependent inputs. -/
+def generator (v w : V n) : SpinMat n :=
+  (1/2:ℝ) • (Complex.I • (gamma v * gamma w - gamma w * gamma v))
+
+lemma generator_hermitian (v w : V n) : (generator v w).IsHermitian := by
+  have h : (gamma v * gamma w - gamma w * gamma v)ᴴ =
+      -(gamma v * gamma w - gamma w * gamma v) := by
+    rw [conjTranspose_sub, conjTranspose_mul, conjTranspose_mul,
+      (gamma_hermitian v).eq, (gamma_hermitian w).eq, neg_sub]
+  rw [Matrix.IsHermitian, generator, conjTranspose_smul, conjTranspose_smul, h]
+  simp [Complex.star_def]
+
+lemma generator_swap (v w : V n) : generator v w = - generator w v := by
+  unfold generator
+  rw [← smul_neg, ← smul_neg, neg_sub]
+
+lemma generator_add (v w u : V n) : generator v (w + u) = generator v w + generator v u := by
+  unfold generator
+  rw [gamma_add, Matrix.mul_add, Matrix.add_mul,
+    show gamma v * gamma w + gamma v * gamma u - (gamma w * gamma v + gamma u * gamma v) =
+      (gamma v * gamma w - gamma w * gamma v) + (gamma v * gamma u - gamma u * gamma v)
+      by abel, smul_add, smul_add]
+
+lemma generator_smul (v w : V n) (c : ℝ) : generator v (c • w) = c • generator v w := by
+  unfold generator
+  rw [gamma_smul, Matrix.mul_smul, Matrix.smul_mul, ← smul_sub,
+    smul_comm Complex.I c, smul_comm (1/2:ℝ) c]
+
+lemma norm_generator_le (v w : V n) : ‖generator v w‖ ≤ ‖v‖ * ‖w‖ := by
+  rw [generator, norm_smul, norm_smul, Complex.norm_I, one_mul,
+    Real.norm_of_nonneg (by norm_num : (0:ℝ) ≤ 1/2)]
+  have h := (norm_sub_le (gamma v * gamma w) (gamma w * gamma v)).trans
+    (add_le_add (norm_mul_le _ _) (norm_mul_le _ _))
+  rw [norm_gamma, norm_gamma] at h
+  linarith only [h]
+
+/-- A real-linear family of Hermitian matrices. -/
+def quadratic (n : ℕ) : Coeff n →ₗ[ℝ] SpinMat n where
+  toFun B := scale n • ∑ a, generator (axis n a) (B a)
+  map_add' B C := by
+    simp only [PiLp.add_apply, generator_add, Finset.sum_add_distrib, smul_add]
+  map_smul' c B := by
+    simp only [RingHom.id_apply, PiLp.smul_apply, generator_smul, ← Finset.smul_sum]
+    exact smul_comm _ _ _
+
+lemma quadratic_apply (B : Coeff n) :
+    quadratic n B = scale n • ∑ a, generator (axis n a) (B a) := rfl
+
+lemma quadratic_hermitian (B : Coeff n) : (quadratic n B).IsHermitian := by
+  rw [Matrix.IsHermitian, quadratic_apply, conjTranspose_smul, star_trivial, conjTranspose_sum]
+  exact congrArg (scale n • ·) (Finset.sum_congr rfl fun a _ ↦ (generator_hermitian _ _).eq)
+
+lemma row_sum_le (B : Coeff n) : ∑ a, ‖B a‖ ≤ √(2*(n:ℝ)) * ‖B‖ := by
+  have hh := Finset.sum_mul_sq_le_sq_mul_sq Finset.univ (fun _ : Fin (2*n) ↦ (1:ℝ))
+    (fun a ↦ ‖B a‖)
+  rw [← sq_le_sq₀ (Finset.sum_nonneg (fun a _ ↦ norm_nonneg (B a))) (by positivity),
+    mul_pow, sq_sqrt (by positivity), PiLp.norm_sq_eq_of_L2 _ B]
+  simpa using hh
+
+lemma norm_quadratic_le (hn : 0 < n) (B : Coeff n) :
+    ‖quadratic n B‖ ≤ (√2)⁻¹ * ‖B‖ := by
+  rw [quadratic_apply, norm_smul, Real.norm_of_nonneg (scale_nonneg n)]
+  calc
+    _ ≤ scale n * ∑ a, ‖B a‖ := by
+      refine mul_le_mul_of_nonneg_left ((norm_sum_le _ _).trans ?_) (scale_nonneg n)
+      exact Finset.sum_le_sum fun a _ ↦ (norm_generator_le (axis n a) (B a)).trans_eq
+        (by rw [norm_axis, one_mul])
+    _ ≤ scale n * (√(2*(n:ℝ)) * ‖B‖) :=
+      mul_le_mul_of_nonneg_left (row_sum_le B) (scale_nonneg n)
+    _ = _ := by rw [← mul_assoc, scale_mul_sqrt hn]
+
+lemma norm_quadratic_sq_le (hn : 0 < n) {B : Coeff n} (hB : ‖B‖ ≤ 1) :
+    ‖quadratic n B‖^2 ≤ 1/2 := by
+  have hle := (norm_quadratic_le hn B).trans
+    (mul_le_of_le_one_right (by positivity) hB)
+  refine (pow_le_pow_left₀ (norm_nonneg _) hle 2).trans_eq ?_
+  rw [inv_pow, sq_sqrt (by norm_num : (0:ℝ) ≤ 2), one_div]
+
+end SYK.Quadratic
+
+end
+
+/-!
+## Exact upper-triangle coordinates of the variance test
+
+The manuscript uses one real coefficient per unordered pair. In the Hilbert
+space of all real matrices the map `B ↦ (B - Bᵀ)/√2`, read only above the
+diagonal, is a contraction with an isometric right inverse. The observables
+intertwine these maps exactly, with the original `1/√N` normalization.
+-/
+
+
+noncomputable section
+
+open Matrix Real ResearchAtlas.Foundation.SYK
+open scoped Matrix Matrix.Norms.L2Operator
+
+namespace SYK.Quadratic
+
+variable {n : ℕ}
+
+/-- Entries on and below the diagonal play no role in the next two formulas. -/
+abbrev Upper (n : ℕ) := Fin (2*n) → Fin (2*n) → ℝ
+
+def upperSq (n : ℕ) (U : Upper n) : ℝ :=
+  ∑ i, ∑ j, if i < j then (U i j)^2 else 0
+
+def upperQuadratic (n : ℕ) (U : Upper n) : SpinMat n :=
+  (√(2*(n:ℝ)))⁻¹ • ∑ i, ∑ j,
+    if i < j then U i j • (Complex.I • (majorana n i * majorana n j)) else 0
+
+def project (B : Coeff n) : Upper n := fun i j ↦ (B i j - B j i) / √2
+
+def liftUpper (n : ℕ) (U : Upper n) : Coeff n :=
+  WithLp.toLp 2 fun i ↦ WithLp.toLp 2 fun j ↦
+    if i < j then U i j / √2 else if j < i then -(U j i / √2) else 0
+
+lemma liftUpper_apply (U : Upper n) (i j : Fin (2*n)) :
+    liftUpper n U i j =
+      if i < j then U i j / √2 else if j < i then -(U j i / √2) else 0 := rfl
+
+lemma project_liftUpper (U : Upper n) {i j : Fin (2*n)} (h : i < j) :
+    project (liftUpper n U) i j = U i j := by
+  rw [project, liftUpper_apply, liftUpper_apply, ite_eq_left h, ite_eq_right h.not_gt,
+    ite_eq_left h, sub_neg_eq_add, ← add_div, div_div, mul_self_sqrt (by norm_num)]
+  ring
+
+private theorem fold_strict_triangle {ι α : Type*} [Fintype ι] [LinearOrder ι] [AddCommMonoid α]
+    (f : ι → ι → α) (h : ∀ i, f i i = 0) :
+    ∑ i, ∑ j, f i j = ∑ i, ∑ j, if i < j then f i j + f j i else 0 := by
+  let g := fun i j ↦ if i < j then f i j else 0
+  let k := fun i j ↦ if i < j then f j i else 0
+  have h₁ (i j : ι) : f i j = g i j + k j i := by
+    rcases lt_trichotomy i j with hj|rfl|hj
+    · simp [g,k,hj,hj.not_gt]
+    · simp [g,k,h]
+    · simp [g,k,hj,hj.not_gt]
+  have h₂ (i j : ι) : (if i < j then f i j + f j i else 0) = g i j + k i j := by
+    by_cases hij : i < j <;> simp [g,k,hij]
+  calc
+    _ = ∑ i, ∑ j, (g i j + k j i) :=
+      Finset.sum_congr rfl fun i _ ↦ Finset.sum_congr rfl fun j _ ↦ h₁ i j
+    _ = ∑ i, ∑ j, (g i j + k i j) := by
+      simp only [Finset.sum_add_distrib]
+      exact congrArg ((∑ i, ∑ j, g i j) + ·) (Finset.sum_comm (f := fun i j ↦ k j i))
+    _ = _ := Finset.sum_congr rfl fun i _ ↦ Finset.sum_congr rfl fun j _ ↦ (h₂ i j).symm
+
+lemma coeff_norm_sq (B : Coeff n) : ‖B‖^2 = ∑ i, ∑ j, B i j ^ 2 := by
+  rw [PiLp.norm_sq_eq_of_L2 _ B]
+  exact Finset.sum_congr rfl fun i _ ↦ EuclideanSpace.real_norm_sq_eq (B i)
+
+lemma project_contracts (B : Coeff n) : upperSq n (project B) ≤ ‖B‖^2 := by
+  let f := fun i j ↦ if i = j then (0:ℝ) else B i j ^ 2
+  rw [coeff_norm_sq]
+  refine le_trans (b := ∑ i, ∑ j, f i j) ?_ ?_
+  · rw [fold_strict_triangle f (by simp [f]), upperSq]
+    refine Finset.sum_le_sum fun i _ ↦ Finset.sum_le_sum fun j _ ↦ ?_
+    by_cases hij : i < j
+    · simp only [project, ite_eq_left hij, f, ite_eq_right hij.ne, ite_eq_right hij.ne',
+        div_pow, sq_sqrt (by norm_num : (0:ℝ) ≤ 2)]
+      nlinarith only [sq_nonneg (B i j + B j i)]
+    · simp only [ite_eq_right hij, le_refl]
+  · refine Finset.sum_le_sum fun i _ ↦ Finset.sum_le_sum fun j _ ↦ ?_
+    unfold f
+    split_ifs
+    · exact sq_nonneg _
+    · exact le_rfl
+
+lemma liftUpper_isometric (U : Upper n) : ‖liftUpper n U‖^2 = upperSq n U := by
+  rw [coeff_norm_sq, fold_strict_triangle (fun i j ↦ liftUpper n U i j ^ 2)
+    (by intro i; simp [liftUpper_apply]), upperSq]
+  refine Finset.sum_congr rfl fun i _ ↦ Finset.sum_congr rfl fun j _ ↦ ?_
+  by_cases hij : i < j
+  · simp only [liftUpper_apply, ite_eq_left hij, ite_eq_right hij.not_gt, neg_sq, div_pow,
+      sq_sqrt (by norm_num : (0:ℝ) ≤ 2)]
+    ring
+  · simp [hij]
+
+lemma generator_distinct {i j : Fin (2*n)} (hij : i ≠ j) :
+    generator (axis n i) (axis n j) = Complex.I • (majorana n i * majorana n j) := by
+  rw [generator, gamma_axis, gamma_axis, majorana_anticommute hij.symm, sub_neg_eq_add,
+    smul_add, smul_add, ← add_smul, show (1/2:ℝ) + 1/2 = 1 by norm_num, one_smul]
+
+lemma generator_expand_right (u v : V n) :
+    generator u v = ∑ j, v j • generator u (axis n j) := by
+  let L : V n →ₗ[ℝ] SpinMat n := {
+    toFun := generator u
+    map_add' := generator_add u
+    map_smul' := fun c w ↦ generator_smul u w c }
+  have hv : v = ∑ j, v j • axis n j := by
+    simpa only [axis, EuclideanSpace.basisFun_apply, EuclideanSpace.basisFun_repr] using
+      ((EuclideanSpace.basisFun (Fin (2*n)) ℝ).sum_repr v).symm
+  calc
+    _ = L v := rfl
+    _ = L (∑ j, v j • axis n j) := congrArg L hv
+    _ = _ := by rw [map_sum]; exact Finset.sum_congr rfl fun j _ ↦ map_smul L _ _
+
+lemma generator_expand_left (u v : V n) :
+    generator u v = ∑ i, u i • generator (axis n i) v := by
+  rw [generator_swap u v, generator_expand_right v u, ← Finset.sum_neg_distrib]
+  exact Finset.sum_congr rfl fun i _ ↦ by rw [← smul_neg, ← generator_swap]
+
+theorem quadratic_eq_upper (B : Coeff n) : quadratic n B = upperQuadratic n (project B) := by
+  let f := fun i j ↦ B i j • generator (axis n i) (axis n j)
+  have hd (i) : f i i = 0 := by simp [f, generator]
+  have he : quadratic n B = scale n • ∑ i, ∑ j, f i j := by
+    rw [quadratic_apply]
+    exact congrArg (scale n • ·) (Finset.sum_congr rfl fun i _ ↦ generator_expand_right _ _)
+  rw [he, fold_strict_triangle f hd, upperQuadratic]
+  simp only [Finset.smul_sum]
+  refine Finset.sum_congr rfl fun i _ ↦ Finset.sum_congr rfl fun j _ ↦ ?_
+  by_cases hij : i < j
+  · simp only [ite_eq_left hij, f]
+    rw [generator_swap (axis n j) (axis n i), smul_neg, ← sub_eq_add_neg, ← sub_smul,
+      generator_distinct hij.ne, project, smul_smul, smul_smul, scale]
+    congr 1
+    ring
+  · simp [hij]
+
+theorem quadratic_liftUpper (U : Upper n) : quadratic n (liftUpper n U) = upperQuadratic n U := by
+  rw [quadratic_eq_upper, upperQuadratic, upperQuadratic]
+  congr 1
+  refine Finset.sum_congr rfl fun i _ ↦ Finset.sum_congr rfl fun j _ ↦ ?_
+  by_cases hij : i < j
+  · rw [ite_eq_left hij, ite_eq_left hij, project_liftUpper U hij]
+  · simp [hij]
+
+end SYK.Quadratic
+
+end
+
+/-!
+## Dimension-free commutator estimates except for the explicit decay scale
 
 The double array of coefficients need not be skew. The two matrix-vector
 contractions are each bounded by the Frobenius norm times the Euclidean norm.
 -/
 
-@[expose] public section
 
 noncomputable section
 

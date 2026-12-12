@@ -29,18 +29,18 @@
 
 下列文件的核验状态见末表。
 
-* [MomentKraus](../draft/Pending/SYK/MomentKraus.lean) 令 $M=\sqrt{(I+Q)/2}$。由 $\|Q\|^2\le1/2$ 得 $I/9\preceq M^2\preceq I$，算符单调性给 $M\succeq I/3$，故 $\|I-M\|\le2/3$。令 $C=[M,X]$，恒等式 $2C=(I-M)C+C(I-M)+[M^2,X]$ 给 $\|C\|\le3\|[Q,X]\|/4$。两个分支合计扰动至多 $3\|[Q,X]\|/2$。
+* [MomentKraus](../draft/Pending/SYK/MomentMeasurement.lean) 令 $M=\sqrt{(I+Q)/2}$。由 $\|Q\|^2\le1/2$ 得 $I/9\preceq M^2\preceq I$，算符单调性给 $M\succeq I/3$，故 $\|I-M\|\le2/3$。令 $C=[M,X]$，恒等式 $2C=(I-M)C+C(I-M)+[M^2,X]$ 给 $\|C\|\le3\|[Q,X]\|/4$。两个分支合计扰动至多 $3\|[Q,X]\|/2$。
 * [MomentMeasurement](../draft/Pending/SYK/MomentMeasurement.lean) 使用密度矩阵 $\rho$，实均值为 $\operatorname{Re}\operatorname{Tr}(\rho X)$，后验态为 $M\rho M/p$，另一分支代入 $-Q$。目标依次是正半定、归一化、两个带权位移和全部 Hermitian 测试上的非选择性扰动界。
-* [MomentQuadratic](../draft/Pending/SYK/MomentQuadratic.lean)、[MomentCoordinates](../draft/Pending/SYK/MomentCoordinates.lean) 和 [MomentUpper](../draft/Pending/SYK/MomentUpper.lean) 在 $N=2n$ 的实矩阵空间中用 Frobenius 范数。设 $B_a$ 是第 $a$ 行，$e_a$ 是标准基，$T(x,y)=\mathrm i[\gamma(x),\gamma(y)]/2$。则
+* [MomentQuadratic](../draft/Pending/SYK/MomentCommutator.lean)、[MomentCoordinates](../draft/Pending/SYK/MomentCommutator.lean) 和 [MomentUpper](../draft/Pending/SYK/MomentUpper.lean) 在 $N=2n$ 的实矩阵空间中用 Frobenius 范数。设 $B_a$ 是第 $a$ 行，$e_a$ 是标准基，$T(x,y)=\mathrm i[\gamma(x),\gamma(y)]/2$。则
     $$
     Q(B)=\frac1{\sqrt{2N}}\sum_a T(e_a,B_a)
         =\frac{\mathrm i}{\sqrt N}\sum_{a<b}\frac{B_{ab}-B_{ba}}{\sqrt2}\gamma_a\gamma_b.
     $$
     投影到上三角系数的映射是压缩，反向把 $U_{ab}/\sqrt2$ 放入上三角、负转置放入下三角即为等距右逆。因此全矩阵单位球和原稿上三角单位球产生完全相同的观测量。行三角不等式与 Cauchy–Schwarz 给 $\|Q(B)\|\le\|B\|_F/\sqrt2$。
-* [MomentCommutator](../draft/Pending/SYK/MomentCommutator.lean) 与 [MomentObservable](../draft/Pending/SYK/MomentObservable.lean) 用 CAR 先消去单个 $\gamma(v)$，剩下 $B$ 与 $B^{\mathsf T}$ 对 $v$ 的两次收缩，故交换子范数至多 $4\|v\|/\sqrt{2N}$。对另一个单位球内二次观测量的交换子范数至多 $8N^{-1/2}$，对 $2m$ 列中任意一个偶单项式至多 $8mN^{-1/2}$。空集和被宇称平均消除的奇项也包括在内。
-* [MomentQuadraticState](../draft/Pending/SYK/MomentQuadraticState.lean) 与 [MomentQuadraticTail](../draft/Pending/SYK/MomentQuadraticTail.lean) 把上述单步界代入 $\delta=N^{-1/8}$ 的方差判据。均值扰动 $12N^{-1/2}$ 使得 $N^{1/4}\ge48$ 时可保证单步增益 $\delta^2/2$。累积纯度误差使用每步 $24m\cdot 2^{2m} N^{-1/2}$。结论 `uniform_purity_tail_of_good_tilt` 的剩余输入是好态上的倾斜集中 `GoodTilt m`。
-* [合成草稿](../draft/Moment/MomentAssembly.lean) 将好态的 `UniformResidualFrames` 条件代入 [ResidualCutoff](../draft/Pending/SYK/ResidualCutoff.lean)，再经 [Consequence](../output/SYK/Consequence.lean) 连接最优率、全谱及全带。最优率还需匹配下界 `HaarLower`，全带正常数阈值还需空带消失 `EmptyBandVanishes`。所需好事件另见 [联合测试草稿](../draft/TwoCopy/SYK/GoodTilt.lean)，仅以实际构建和公理检查作为核验依据。
-* [投影备选](../draft/Moment/MomentAngularResidual.lean) 及其依赖给出前两槽的协方差与投影额外代价 $2\sqrt k$。[旋转与外幂路线](../draft/Rotation/RotationFullResidual.lean) 有更强的平方界并能直接接入置换符号。
+* [MomentCommutator](../draft/Pending/SYK/MomentCommutator.lean) 与 [MomentObservable](../draft/Pending/SYK/MomentUpper.lean) 用 CAR 先消去单个 $\gamma(v)$，剩下 $B$ 与 $B^{\mathsf T}$ 对 $v$ 的两次收缩，故交换子范数至多 $4\|v\|/\sqrt{2N}$。对另一个单位球内二次观测量的交换子范数至多 $8N^{-1/2}$，对 $2m$ 列中任意一个偶单项式至多 $8mN^{-1/2}$。空集和被宇称平均消除的奇项也包括在内。
+* [MomentQuadraticState](../draft/Pending/SYK/MomentUpper.lean) 与 [MomentQuadraticTail](../draft/Pending/SYK/MomentUpper.lean) 把上述单步界代入 $\delta=N^{-1/8}$ 的方差判据。均值扰动 $12N^{-1/2}$ 使得 $N^{1/4}\ge48$ 时可保证单步增益 $\delta^2/2$。累积纯度误差使用每步 $24m\cdot 2^{2m} N^{-1/2}$。结论 `uniform_purity_tail_of_good_tilt` 的剩余输入是好态上的倾斜集中 `GoodTilt m`。
+* [合成草稿](../draft/Moment/MomentAssembly.lean) 将好态的 `UniformResidualFrames` 条件代入 [ResidualCutoff](../draft/TwoCopy/SYK/ResidualCover.lean)，再经 [Consequence](../output/SYK/Consequence.lean) 连接最优率、全谱及全带。最优率还需匹配下界 `HaarLower`，全带正常数阈值还需空带消失 `EmptyBandVanishes`。所需好事件另见 [联合测试草稿](../draft/TwoCopy/SYK/GoodTilt.lean)，仅以实际构建和公理检查作为核验依据。
+* [投影备选](../draft/Moment/MomentAngularResidual.lean) 及其依赖给出前两槽的协方差与投影额外代价 $2\sqrt k$。[旋转与外幂路线](../draft/Rotation/RotationResidualOperator.lean) 有更强的平方界并能直接接入置换符号。
 
 ## 上游
 

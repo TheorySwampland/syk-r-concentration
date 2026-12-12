@@ -77,7 +77,7 @@ def group(k):
         return 'upstream'
     if 'Audit' in k:
         return 'query'
-    if k in ['SYK.Sphere', 'SYK.SphereBeta', 'SYK.Spectrum', 'SYK.RotationWeight', 'SYK.TiltRotation']:
+    if k in ['SYK.Sphere', 'SYK.SphereBeta', 'SYK.Spectrum', 'SYK.RotationWeight', 'SYK.TiltStein']:
         return 'adaptation'
     return 'local'
 

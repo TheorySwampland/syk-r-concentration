@@ -1,6 +1,6 @@
 module
 
-public import SYK.EmptyBandCore
+public import SYK.EmptyBand
 public import SYK.GaussianTrace
 public import SYK.QuarticTrace
 

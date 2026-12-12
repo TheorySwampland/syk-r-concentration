@@ -1,7 +1,6 @@
 module
 
 public import SYK.TiltPairTail
-public import SYK.TiltPairL
 
 /-! Exact types and transitive axiom checks for this stage. -/
 

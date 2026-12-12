@@ -74,12 +74,12 @@ For the alternative variance proof, set $P_i=\tau(V_iH^3)$ and $R=T_4-\mathbb E 
 
 | 模块 | 关键声明 | 数学内容 |
 | --- | --- | --- |
-| [EmptyBandCore](../draft/Pending/SYK/EmptyBandCore.lean) | `spectralMean_eq_trace`, `empty_spectral_inequality`, `measureReal_empty_of_moments` | 实迹与谱平均、逐点多项式估计、一般测度上的概率界 |
+| [EmptyBandCore](../draft/Pending/SYK/EmptyBand.lean) | `spectralMean_eq_trace`, `empty_spectral_inequality`, `measureReal_empty_of_moments` | 实迹与谱平均、逐点多项式估计、一般测度上的概率界 |
 | [EmptyBand](../draft/Pending/SYK/EmptyBand.lean) | `empty_band_moment_inequality`, `empty_band_bound`, `empty_band_tendsto_of_moments` | 真实谱，暂以 `EmptyBandMoments` 为显式条件 |
 | [GaussianTrace](../draft/Pending/SYK/GaussianTrace.lean) | `Gauss.integral_coord_mul`, `Gauss.integral_sq_diagQuad` | 原始高斯坐标乘积律、积分分部、对角二次型 |
 | [EmptyBandSecond](../draft/Pending/SYK/EmptyBandSecond.lean) | `evenMoment_second_l2` | $\mathbb E(T_2-1)^2=2/M$，使用 [QuarticTrace](../output/SYK/QuarticTrace.lean) |
-| [TraceAlgebra](../draft/Pending/SYK/TraceAlgebra.lean) | `Gauss.current_sum_sq_le`, `Gauss.sum_curvature`, `Gauss.sum_sq_divWeight` | Bessel 及对角化 |
-| [TraceCalculus](../draft/Pending/SYK/TraceCalculus.lean) | `Gauss.partial_current`, `Gauss.partial_quartic` | 坐标导数、乘积和迹的可积性 |
+| [TraceAlgebra](../draft/Pending/SYK/TraceVariance.lean) | `Gauss.current_sum_sq_le`, `Gauss.sum_curvature`, `Gauss.sum_sq_divWeight` | Bessel 及对角化 |
+| [TraceCalculus](../draft/Pending/SYK/TraceVariance.lean) | `Gauss.partial_current`, `Gauss.partial_quartic` | 坐标导数、乘积和迹的可积性 |
 | [TraceVariance](../draft/Pending/SYK/TraceVariance.lean) | `Gauss.integral_quartic_centered`, `Gauss.quartic_variance` | 适用已给正交、缩放平方、共轭标量与六阶界的矩阵族 |
 | [EmptyBandFourth](../draft/Pending/SYK/EmptyBandFourth.lean) | `evenMoment_four_l2_of_sixth` | 接入四次 SYK 的实际归一化与符号规则 |
 | [EmptyBandLimit](../draft/Pending/SYK/EmptyBandLimit.lean) | `empty_band_moments`, `empty_band_vanishes`, `central_band_of_fullPurityRate` | 经 [QuarticMoment](../draft/Pending/SYK/QuarticMoment.lean) 提供的四、六阶期望接回全带。最后一项另要求全谱纯度上界。 |

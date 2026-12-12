@@ -1,5 +1,5 @@
 module
-public import SYK.BlockData
+public import SYK.GoodTilt
 
 set_option pp.universes true
 set_option pp.funBinderTypes true

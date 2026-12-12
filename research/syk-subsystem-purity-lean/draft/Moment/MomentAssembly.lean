@@ -1,7 +1,7 @@
 module
 
-public import SYK.MomentQuadraticTail
-public import SYK.ResidualCutoff
+public import SYK.MomentUpper
+public import SYK.ResidualCover
 public import SYK.Consequence
 
 /-!

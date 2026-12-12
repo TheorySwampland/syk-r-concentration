@@ -1,5 +1,5 @@
 import SYK.AdaptiveTest
-import SYK.ResidualCutoff
+import SYK.ResidualCover
 
 #check @SYK.adaptive_residual_tail
 #check @SYK.HasResidualFrame

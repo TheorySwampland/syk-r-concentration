@@ -1,7 +1,7 @@
 module
 
 public import SYK.RotationForm
-public import SYK.ParsevalContraction
+public import SYK.ParsevalPair
 import Mathlib.Data.List.Nodup
 
 /-!

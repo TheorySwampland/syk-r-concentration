@@ -1,8 +1,8 @@
 module
 
-public import SYK.MomentCoordinates
+public import SYK.MomentCommutator
 public import SYK.MomentCovariance
-public import SYK.MomentQuadraticState
+public import SYK.MomentUpper
 public import SYK.ColumnMoment
 
 /-!
