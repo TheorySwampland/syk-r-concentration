@@ -7,3 +7,5 @@ import SYK.ResidualTest
 import SYK.MomentGain
 import SYK.SphereFrame
 import SYK.Selected
+import SYK.Consequence
+import SYK.LogSpectrum
