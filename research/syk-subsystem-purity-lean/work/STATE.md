@@ -90,3 +90,5 @@
 
 * `SYK.Quadratic.good_iff_upper` 把全矩阵 Frobenius 实现还原为 $\sum_{a<b}B_{ab}^2\le1$ 下的原二次算子方差约束 $N^{-1/8}$。`purity_split` 在 $N^{1/4}\ge48$ 下证明同一分裂适用于所有标架。有限前缀不参与极限。
 * `uniform_purity_tail_of_good_tilt` 已将全部混态上界归约至 `GoodTilt m`。此条件要求对每个 $c,\varepsilon,\delta>0$，当 $n$ 足够大时，上述低方差类中的每个态在权重 $D^{cN}$ 归一化后的概率律下均满足 $\Pr\{D>\max(1,4c/(1+2c))^m+\varepsilon\}\le\delta$。条件的证明仍需单列估计、双列余项、替换与有限覆盖。MomentUpper 有战术风格提示。
+
+04:53 UTC。`+SYK.TiltAudit` 退出 0。[20 项实录](audit/TiltAudit.txt) 均只列标准三项。增量 TiltStein 301 行混合改编文件 2.7 秒，Tilt 391 行 3.9 秒，TiltTransport 389 行 5.0 秒及查询 46 行 1.5 秒。有未用节变量和战术风格提示。球面分部积分在任意正交不变的单位球面随机向量上成立，正收缩二次型的倾斜残差二阶矩方向界常数为 $(16+4(N+1-d))(1+k)/N$，这里 $d$ 是自由球面底空间的实维数、$k=2c$。接到实际 Majorana 列的步骤单独验收。

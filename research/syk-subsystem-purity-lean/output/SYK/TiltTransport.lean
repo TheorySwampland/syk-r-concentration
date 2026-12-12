@@ -301,6 +301,7 @@ private theorem tilted_iff_comparison {L : X → ℝ} {S : Set X}
     (hw : Integrable (fun ω => exp (L (f ω))) μ) (C : ℝ) :
     (μ.tilted (L ∘ f)).real (f ⁻¹' S) ≤ C ↔
       (∫ ω, comparison L S C (f ω) ∂μ) ≤ 0 := by
+  change Integrable (fun ω => exp ((L ∘ f) ω)) μ at hw
   have hZ := integral_exp_pos hw
   rw [comparison_comp]
   unfold comparison

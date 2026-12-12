@@ -79,7 +79,7 @@ lemma beta_le {k : ℝ} (hk : 0 ≤ k) {x : E} (hx : ‖x‖ = 1) :
 lemma score_eq {k : ℝ} (hk : 0 ≤ k) (v x : E) :
     Q.score k v x = Q.beta k x * ⟪v,Q.residual k x⟫ := by
   rw [score, residual, predictor, inner_sub_right, real_inner_smul_right]
-  field_simp [(Q.beta_pos hk x).ne'] <;> ring
+  field_simp [(Q.beta_pos hk x).ne']
 
 lemma score_sq_ge {k : ℝ} (hk : 0 ≤ k) (v x : E) :
     ⟪v,Q.residual k x⟫ ^ 2 ≤ Q.score k v x ^ 2 := by
@@ -91,7 +91,9 @@ lemma q_contDiff : ContDiff ℝ 1 Q.q := contDiff_id.inner ℝ Q.M.contDiff
 lemma score_contDiff (k : ℝ) (v : E) : ContDiff ℝ 1 (Q.score k v) := by
   have hq := Q.q_contDiff
   unfold score beta
-  fun_prop
+  exact ((contDiff_const.add (contDiff_const.mul hq)).mul
+    (contDiff_const.inner ℝ contDiff_id)).sub
+      (contDiff_const.mul (contDiff_const.inner ℝ Q.M.contDiff))
 
 lemma weight_contDiff {A : ℝ} (hA : 0 < A) (p : ℝ) : ContDiff ℝ 1 (Q.weight A p) := by
   have h : ∀ x, A * (1 + Q.q x) ≠ 0 := fun x =>
@@ -137,7 +139,6 @@ lemma weight_fderiv {A : ℝ} (hA : 0 < A) (p : ℝ) (x w : E) :
   rw [hd]
   simp only [smul_apply, smul_eq_mul, Q.q_fderiv]
   field_simp
-  <;> ring
 
 end Form
 end SYK.Tilt
@@ -374,7 +375,8 @@ theorem residual_secondMoment [IsProbabilityMeasure μ] (hU : Measurable U)
       (cost N (Module.finrank ℝ E) k / N) := by
   have hwi : Integrable (fun ω => Real.exp (p * Real.log (A * (1 + Q.q (U ω))))) μ :=
     integrable_sphere hU hu (Q.weight_contDiff hA p).continuous
-  have hZ : 0 < ∫ ω, Q.weight A p (U ω) ∂μ := integral_exp_pos hwi
+  have hZ : 0 < ∫ ω, Real.exp (p * Real.log (A * (1 + Q.q (U ω)))) ∂μ :=
+    integral_exp_pos hwi
   intro v
   have hν := Q.law_probability (μ := μ) hU hu hA p
   have hf : Continuous fun x => ⟪v,Q.residual k x⟫^2 :=
