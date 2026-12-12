@@ -10,7 +10,7 @@
 * `research-atlas-comparator` 的源定义固定于 `72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b`。对比到 `7ef5dba19eafb45ca622c236980032d7e76ab6a7`，第 63 题及共享 SYK 文件未变。题面评审只验陈述，挑战声明仍有占位，未带入交付。先前题面 `c239c9dc470205da00724fa3d3b5600855714993` 在旧研究单元和 Comparator 副本中仅有链接改写。
 * 本仓 `research/syk-strong-subsystem-eth/` 固定于 `411fd04ba45ef1d7f078fe6322e1879fbd144ae1`。复用 `work/selected-subsystem-eth.md` 的式 (1)–(7)，明确非空偶集及高斯方向与半径的独立性，增加期望选集大小版本。单谱可与 `2a42bc063500161827d075c5dac8dc182c114a87` 的 `research/syk-sine2-universality/work/finite-n-foundation.md` 对照。本稿单模常数仅比较本文的两种方法，未纳入旧稿另一路未独立认证的相互作用极化界。
 * 复核记录 `research-discussion/zoo/lean/review/syk-update.md` 的 SHA-256 为 `04e12d0e4930c26a86086b970d1eaeccbaf30d230bb4e3929a057a4cbdfe7686`，与本仓 `cd9d6fedd62c86d23bf8b3290c4fe60b0cebda4f` 的 `research/syk-subsystem-purity-lean/input/review/syk-update.md` 相同。该次复核未覆盖最大本征值推广或逐列保真度。两项均在本稿另作纸面复核。
-* 研究入口 `research-atlas-cache/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/ATTEMPT.md`。下表固定该目录的源版本。后续的谱序、秩和逆能隙条件没有用作无条件结论。
+* 研究入口 `research-atlas-cache/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/ATTEMPT.md`。下表固定该目录的源版本。复查至 `b6332332dfecfbf0e615f47268dd46af53b7051a`，入口更新了研究进展和未解条件，所用五篇数学稿与 `source.md` 均无变更。后续的谱序、秩和逆能隙条件没有用作无条件结论。
 
 | 资料 | 提交 | 使用范围 |
 | --- | --- | --- |
@@ -29,9 +29,9 @@
 
 ## 形式化快照
 
-本仓 `research/syk-subsystem-purity-lean/` 在 `287c3577424d8fbd22578b6fb9a7fb5898b0a9c7` 给出原式 (6) 的实际系综定理。`60b101ad4193d1f0b5f6225ff5a956ff86f2f219` 给出全谱转移及全带条件推论。`bbf0bda6528a7bfc5fa15697f447905ef6b28359` 给出单模式锐率、真空下界和有限样本全谱与全带推论。`c512fe32c8b2ad64b92669c3542cd4300d0afe78` 包括全体本征球面事件的可测性与由矩估计推出空带消失的条件引理。`d186288d25910927f80cfaedc657e036e201b588` 已接入任意固定模式数的真空纯度下界。`d2881f39b2c9a13492e9e23546213847905a893d` 覆盖二阶迹的均方与四、六阶期望。采用 `0b2ddb442874361c267fd217415240336ee38740` 的 `output/` 和 `work/audit/`，还包含单次测量的扰动和均值关系。104 个源码模块是十八个已存档目标的本地导入闭包。Lake 配置去掉不用的入口和库，其余锁文件、源码与历史输出按字节保留。多模式成对交事件、完整方差分裂、倾斜集中与空带的候选不作为已通过的 Lean 定理。要续接时先查正式提交和实际输出，不能把 `draft/` 中已写出的目标当作完成。
+本仓 `research/syk-subsystem-purity-lean/` 在 `287c3577424d8fbd22578b6fb9a7fb5898b0a9c7` 给出原式 (6) 的实际系综定理。`60b101ad4193d1f0b5f6225ff5a956ff86f2f219` 给出全谱转移及全带条件推论。`bbf0bda6528a7bfc5fa15697f447905ef6b28359` 给出单模式锐率、真空下界和有限样本全谱与全带推论。`c512fe32c8b2ad64b92669c3542cd4300d0afe78` 包括全体本征球面事件的可测性与由矩估计推出空带消失的条件引理。`d186288d25910927f80cfaedc657e036e201b588` 已接入任意固定模式数的真空纯度下界。`d2881f39b2c9a13492e9e23546213847905a893d` 覆盖二阶迹的均方与四、六阶期望。`0b2ddb442874361c267fd217415240336ee38740` 给出单次测量的扰动和均值关系。`425334c370f3b5e339039da7719b18af284257cd` 含四阶迹方差、空带概率趋零、多模式保留角度上确界的有限界和单模式无条件正常数全带上界。`31686a1683fc40f7f8a768055115501432d85a0d` 把纯度上界归约到 `GoodTilt m`，实际二次观测量的分裂已编译。采用 `bab1c048a1a110d39fe6200e9124bb35f299b441` 的 `output/` 和 `work/audit/`，新增球面正收缩二次型的残差估计。119 个源码模块是二十三个已存档目标的本地导入闭包，附 286 条公理输出。Lake 配置去掉不用的入口和库，其余锁文件、源码与历史输出按字节保留。多模式三个观测量的交事件、整组标架的倾斜集中和超指数带内质量估计均未计为 Lean 成果。要续接时先查正式提交和实际输出，不能把 `draft/` 中已写出的目标当作完成。
 
-四份入口在本机默认配置及独立 TeX Live 副本中均已实际编译。长稿只核日志、缺字、溢出、引文与双语一致性。独立副本不加载用户 TeX 树，使用 amsthm 回退。未启动 Lean 编译或内核重放。追加了上游 Qatlib 原始 NOTICE 和 Kitware 源许可。私有定义可在此私阅本内独立读取。公开前需确认署名、题面及解答对外许可范围。
+正文定稿于 `0fcb568477a3e6d127d1c250d8d1243512d78c7b`。四份入口在本机默认配置及独立 TeX Live 副本中均已实际编译。300 组双语片段、83 个编号标签和 19 条引文已核对。长稿只核日志、缺字、溢出、引文与双语一致性。独立副本不加载用户 TeX 树，使用 amsthm 回退。未启动 Lean 编译或内核重放。追加了上游 Qatlib 原始 NOTICE 和 Kitware 源许可。私有定义可在此私阅本内独立读取。公开前需确认署名、题面及解答对外许可范围。
 
 ## 恢复
 
