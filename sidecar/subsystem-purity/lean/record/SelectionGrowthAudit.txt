@@ -1,0 +1,100 @@
+Source   SYK/SelectionGrowthAudit.lean
+SHA-256  e4d42728c1612e4fef6b163efee82325ae3c93f4a49b005832806532fe317fe4
+Log      verify-SelectionGrowthAudit.log
+Status   Target built
+
+info: SYK/SelectionGrowthAudit.lean:9:0: @SYK.energyList_couplingRotation : ∀ {n : ℕ} (R : SYK.Frame n),
+  Eq.{1} (LinearMap.det.{0, 0} ↑(LinearIsometryEquiv.toLinearEquiv.{0, 0, 0, 0} R)) 1 →
+    ∀ (J : SYK.Disorder n), Eq.{1} (SYK.energyList n (SYK.couplingRotation R J)) (SYK.energyList n J)
+info: SYK/SelectionGrowthAudit.lean:10:0: 'SYK.energyList_couplingRotation' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionGrowthAudit.lean:12:0: @SYK.rotationInvariant_spectralSelection : ∀ {n : ℕ} (T : (SYK.Level n → ℝ) → Finset.{0} (SYK.Level n)),
+  SYK.RotationInvariant (SYK.spectralSelection n T)
+info: SYK/SelectionGrowthAudit.lean:13:0: 'SYK.rotationInvariant_spectralSelection' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionGrowthAudit.lean:15:0: @SYK.energyWindow_selection : ∀ {n : ℕ} {W : Set.{0} ℝ},
+  MeasurableSet.{0} W →
+    SYK.MeasurableSelection.{0, 0} (SYK.energyWindow n W) ∧ SYK.RotationInvariant (SYK.energyWindow n W)
+info: SYK/SelectionGrowthAudit.lean:16:0: 'SYK.energyWindow_selection' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionGrowthAudit.lean:18:0: @SYK.MeasurableSelection.real_card.{u_1,
+    u_2} : ∀ {Ω : Type u_1} {ι : Type u_2} [inst : MeasurableSpace.{u_1} Ω] [Fintype.{u_2} ι] {S : Ω → Finset.{u_2} ι},
+  SYK.MeasurableSelection.{u_1, u_2} S → Measurable.{u_1, 0} fun (x : Ω) => ↑(Finset.card.{u_2} (S x))
+info: SYK/SelectionGrowthAudit.lean:19:0: 'SYK.MeasurableSelection.real_card' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionGrowthAudit.lean:21:0: @SYK.measurable_cappedSelection : ∀ {n : ℕ} {S : SYK.Disorder n → Finset.{0} (SYK.Level n)},
+  SYK.MeasurableSelection.{0, 0} S → ∀ (L : ℝ), SYK.MeasurableSelection.{0, 0} (SYK.cappedSelection S L)
+info: SYK/SelectionGrowthAudit.lean:22:0: 'SYK.measurable_cappedSelection' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionGrowthAudit.lean:24:0: @SYK.invariant_cappedSelection : ∀ {n : ℕ} {S : SYK.Disorder n → Finset.{0} (SYK.Level n)},
+  SYK.RotationInvariant S → ∀ (L : ℝ), SYK.RotationInvariant (SYK.cappedSelection S L)
+info: SYK/SelectionGrowthAudit.lean:25:0: 'SYK.invariant_cappedSelection' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionGrowthAudit.lean:27:0: @SYK.selected_defect_of_angular : ∀ {m : ℕ} (j : ℕ),
+  LT.lt.{0} m (ResearchAtlas.Foundation.SYK.spinCount j) →
+    ∀
+      (S :
+        SYK.Disorder (ResearchAtlas.Foundation.SYK.spinCount j) →
+          Finset.{0} (SYK.Level (ResearchAtlas.Foundation.SYK.spinCount j))),
+      SYK.MeasurableSelection.{0, 0} S →
+        SYK.RotationInvariant S →
+          ∀ {L b u r : ℝ},
+            LE.le.{0} 0 L →
+              LE.le.{0} 0 b →
+                LE.le.{0} 0 u →
+                  LE.le.{0} r (HAdd.hAdd.{0, 0, 0} (HPow.hPow.{0, 0, 0} u 2) 1) →
+                    (∀ (ρ : SYK.Density (ResearchAtlas.Foundation.SYK.spinCount j)),
+                        LE.le.{0}
+                          (MeasureTheory.Measure.real.{0} (SYK.frameLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+                            (Set.ofPred.{0} fun (R : SYK.Frame (ResearchAtlas.Foundation.SYK.spinCount j)) =>
+                              LT.lt.{0} r (SYK.samplePurity m (ResearchAtlas.Foundation.SYK.spinCount j) ρ R)))
+                          b) →
+                      LE.le.{0}
+                        (MeasureTheory.Measure.real.{0}
+                          (ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+                          (Set.ofPred.{0}
+                            fun
+                              (J :
+                                ResearchAtlas.Foundation.SYK.Quartet (ResearchAtlas.Foundation.SYK.spinCount j) → ℝ) =>
+                            LT.lt.{0} u (SYK.selectedDefect m (ResearchAtlas.Foundation.SYK.spinCount j) S J)))
+                        (HAdd.hAdd.{0, 0, 0}
+                          (MeasureTheory.Measure.real.{0}
+                            (ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+                            (Set.ofPred.{0}
+                              fun
+                                (J :
+                                  ResearchAtlas.Foundation.SYK.Quartet (ResearchAtlas.Foundation.SYK.spinCount j) →
+                                    ℝ) =>
+                              LT.lt.{0} L ↑(Finset.card.{0} (S J))))
+                          (HMul.hMul.{0, 0, 0} L b))
+info: SYK/SelectionGrowthAudit.lean:28:0: 'SYK.selected_defect_of_angular' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionGrowthAudit.lean:30:0: SYK.selectionCut_zero : ∀ (m : ℕ), Eq.{1} (SYK.selectionCut m 0) 0
+info: SYK/SelectionGrowthAudit.lean:31:0: 'SYK.selectionCut_zero' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionGrowthAudit.lean:33:0: SYK.selectionCut_full : ∀ (m : ℕ), Eq.{1} (SYK.selectionCut m (HDiv.hDiv.{0, 0, 0} (Real.log 2) 2)) (SYK.defectCut m)
+info: SYK/SelectionGrowthAudit.lean:34:0: 'SYK.selectionCut_full' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionGrowthAudit.lean:36:0: SYK.syk_selected_growth : ∀ (m : ℕ),
+  LE.le.{0} 1 m →
+    ∀
+      (S :
+        (j : ℕ) →
+          SYK.Disorder (ResearchAtlas.Foundation.SYK.spinCount j) →
+            Finset.{0} (SYK.Level (ResearchAtlas.Foundation.SYK.spinCount j))),
+      (∀ (j : ℕ), SYK.MeasurableSelection.{0, 0} (S j)) →
+        (∀ (j : ℕ), SYK.RotationInvariant (S j)) →
+          ∀ (a : ℝ),
+            LE.le.{0} 0 a →
+              SYK.SizeRate S a →
+                ∀ (ε : ℝ),
+                  LT.lt.{0} 0 ε →
+                    Filter.Tendsto.{0, 0}
+                      (fun (j : ℕ) =>
+                        (ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+                          (Set.ofPred.{0}
+                            fun
+                              (J :
+                                ResearchAtlas.Foundation.SYK.Quartet (ResearchAtlas.Foundation.SYK.spinCount j) → ℝ) =>
+                            GT.gt.{0} (SYK.selectedDefect m (ResearchAtlas.Foundation.SYK.spinCount j) (S j) J)
+                              (HAdd.hAdd.{0, 0, 0}
+                                (√(HSub.hSub.{0, 0, 0}
+                                    (HPow.hPow.{0, 0, 0}
+                                      (HSub.hSub.{0, 0, 0} 2
+                                        (Real.exp (HDiv.hDiv.{0, 0, 0} (Neg.neg.{0} (HMul.hMul.{0, 0, 0} 2 a)) ↑m)))
+                                      m)
+                                    1))
+                                ε)))
+                      Filter.atTop.{0} (nhds.{0} 0)
+info: SYK/SelectionGrowthAudit.lean:37:0: 'SYK.syk_selected_growth' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

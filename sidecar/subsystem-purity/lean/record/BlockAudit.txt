@@ -1,0 +1,116 @@
+Source   SYK/BlockAudit.lean
+SHA-256  810c455a8d5efa6820e4f489b5873d178dd93ea520e5d60744dc1a01f3a1ff73
+Log      verify-BlockAudit.log
+Status   Target built
+
+info: SYK/BlockAudit.lean:9:0: @SYK.exists_isotropic_complements.{u_1} : ∀ {E : Type u_1} [inst : NormedAddCommGroup.{u_1} E]
+  [inst_1 : InnerProductSpace.{0, u_1} ℝ E] [FiniteDimensional.{0, u_1} ℝ E]
+  (L : LinearMap.{0, 0, u_1, u_1} (RingHom.id.{0} ℝ) E E),
+  (∀ (x y : E), Eq.{1} (Inner.inner.{0, u_1} ℝ (L x) y) (Neg.neg.{0} (Inner.inner.{0, u_1} ℝ x (L y)))) →
+    ∃ (K : Submodule.{0, u_1} ℝ E),
+      (∀ (v : E), Membership.mem.{u_1, u_1} K v → Membership.mem.{u_1, u_1} (Submodule.orthogonal.{0, u_1} K) (L v)) ∧
+        ∀ (v : E), Membership.mem.{u_1, u_1} (Submodule.orthogonal.{0, u_1} K) v → Membership.mem.{u_1, u_1} K (L v)
+info: SYK/BlockAudit.lean:10:0: 'SYK.exists_isotropic_complements' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/BlockAudit.lean:12:0: @SYK.compressed_basis.{u_1} : ∀ {E : Type u_1} [inst : NormedAddCommGroup.{u_1} E]
+  [inst_1 : InnerProductSpace.{0, u_1} ℝ E] [FiniteDimensional.{0, u_1} ℝ E]
+  (X : LinearMap.{0, 0, u_1, u_1} (RingHom.id.{0} ℝ) E E),
+  LinearMap.IsSymmetric.{0, u_1} X →
+    ∀ (K : Submodule.{0, u_1} ℝ E),
+      ∃ (b : OrthonormalBasis.{0, 0, u_1} (Fin (Module.finrank.{0, u_1} ℝ ↥K)) ℝ ↥K),
+        ∀ (i j : Fin (Module.finrank.{0, u_1} ℝ ↥K)), Ne.{1} i j → Eq.{1} (Inner.inner.{0, u_1} ℝ (↑(b i)) (X ↑(b j))) 0
+info: SYK/BlockAudit.lean:13:0: 'SYK.compressed_basis' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/BlockAudit.lean:15:0: @SYK.paired_basis.{u_1} : ∀ {E : Type u_1} [inst : NormedAddCommGroup.{u_1} E] [inst_1 : InnerProductSpace.{0, u_1} ℝ E]
+  [FiniteDimensional.{0, u_1} ℝ E] {d : ℕ},
+  Eq.{1} (Module.finrank.{0, u_1} ℝ E) d →
+    ∀ (L X : LinearMap.{0, 0, u_1, u_1} (RingHom.id.{0} ℝ) E E),
+      (∀ (x y : E), Eq.{1} (Inner.inner.{0, u_1} ℝ (L x) y) (Neg.neg.{0} (Inner.inner.{0, u_1} ℝ x (L y)))) →
+        LinearMap.IsSymmetric.{0, u_1} X →
+          ∃ (b : OrthonormalBasis.{0, 0, u_1} (Fin d) ℝ E) (I : Finset.{0} (Fin d)),
+            ∀ (i j : Fin d),
+              Ne.{1} i j →
+                (Membership.mem.{0, 0} I i ↔ Membership.mem.{0, 0} I j) →
+                  Eq.{1} (Inner.inner.{0, u_1} ℝ (b i) (L (b j))) 0 ∧ Eq.{1} (Inner.inner.{0, u_1} ℝ (b i) (X (b j))) 0
+info: SYK/BlockAudit.lean:16:0: 'SYK.paired_basis' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/BlockAudit.lean:18:0: @SYK.compact_test_list.{u_1, u_2,
+    u_3} : ∀ {P : Type u_1} {C : Type u_2} {Z : Type u_3} [inst : TopologicalSpace.{u_1} P] [Finite.{u_3 + 1} Z]
+  (K : Set.{u_1} P),
+  IsCompact.{u_1} K →
+    ∀ (test : C → Z → P → ℝ),
+      (∀ (c : C) (z : Z), Continuous.{u_1, 0} (test c z)) →
+        (∀ (p : P), Membership.mem.{u_1, u_1} K p → ∃ (c : C), ∀ (z : Z), Eq.{1} (test c z p) 0) →
+          ∀ {η : ℝ},
+            LT.lt.{0} 0 η →
+              ∃ (F : Finset.{u_2} C),
+                ∀ (p : P),
+                  Membership.mem.{u_1, u_1} K p →
+                    ∃ (c : C), Membership.mem.{u_2, u_2} F c ∧ ∀ (z : Z), LT.lt.{0} (abs.{0} (test c z p)) η
+info: SYK/BlockAudit.lean:19:0: 'SYK.compact_test_list' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/BlockAudit.lean:21:0: @SYK.adaptive_good_event.{u_1,
+    u_2} : ∀ {C : Type u_1} {Ω : Type u_2} [inst : MeasurableSpace.{u_2} Ω] (ν : MeasureTheory.Measure.{u_2} Ω)
+  [MeasureTheory.IsFiniteMeasure.{u_2} ν] (F : Finset.{u_1} C) (act : C → Ω → Ω),
+  (∀ (c : C), MeasureTheory.MeasurePreserving.{u_2, u_2} (act c) ν ν) →
+    ∀ (G : Set.{u_2} Ω),
+      MeasurableSet.{u_2} G →
+        ∀ (allowed : Ω → C → Prop),
+          (∀ (ω : Ω), ∃ (c : C), Membership.mem.{u_1, u_1} F c ∧ allowed ω c) →
+            ∃ (A : Set.{u_2} Ω),
+              MeasurableSet.{u_2} A ∧
+                LE.le.{0} (MeasureTheory.Measure.real.{u_2} ν (Compl.compl.{u_2} A))
+                    (HMul.hMul.{0, 0, 0} (↑(Finset.card.{u_1} F))
+                      (MeasureTheory.Measure.real.{u_2} ν (Compl.compl.{u_2} G))) ∧
+                  ∀ (ω : Ω),
+                    Membership.mem.{u_2, u_2} A ω → ∃ (c : C), allowed ω c ∧ Membership.mem.{u_2, u_2} G (act c ω)
+info: SYK/BlockAudit.lean:22:0: 'SYK.adaptive_good_event' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/BlockAudit.lean:24:0: @SYK.uniform_adaptive_event.{u_1, u_2, u_3, u_4, u_5,
+    u_6} : ∀ {P : Type u_1} {C : Type u_2} {Z : Type u_3} [inst : TopologicalSpace.{u_1} P] {ι : Type u_4}
+  {l : Filter.{u_4} ι} {Ω : ι → Type u_5} {X : ι → Type u_6} [inst_1 : (i : ι) → MeasurableSpace.{u_5} (Ω i)]
+  (ν : (i : ι) → X i → MeasureTheory.Measure.{u_5} (Ω i))
+  [∀ (i : ι) (x : X i), MeasureTheory.IsFiniteMeasure.{u_5} (ν i x)] [Finite.{u_3 + 1} Z] (K : Set.{u_1} P),
+  IsCompact.{u_1} K →
+    ∀ (test : C → Z → P → ℝ),
+      (∀ (c : C) (z : Z), Continuous.{u_1, 0} (test c z)) →
+        (∀ (p : P), Membership.mem.{u_1, u_1} K p → ∃ (c : C), ∀ (z : Z), Eq.{1} (test c z p) 0) →
+          ∀ (data : (i : ι) → X i → Ω i → P) (act : (i : ι) → C → Ω i → Ω i),
+            (∀ᶠ (i : ι) in l, ∀ (x : X i) (ω : Ω i), Membership.mem.{u_1, u_1} K (data i x ω)) →
+              (∀ᶠ (i : ι) in l,
+                  ∀ (x : X i) (c : C), MeasureTheory.MeasurePreserving.{u_5, u_5} (act i c) (ν i x) (ν i x)) →
+                ∀ (good : (i : ι) → X i → Set.{u_5} (Ω i)),
+                  (∀ (ε : ℝ),
+                      LT.lt.{0} 0 ε →
+                        ∀ᶠ (i : ι) in l,
+                          ∀ (x : X i),
+                            MeasurableSet.{u_5} (good i x) ∧
+                              LE.le.{0} (MeasureTheory.Measure.real.{u_5} (ν i x) (Compl.compl.{u_5} (good i x))) ε) →
+                    ∀ {η δ : ℝ},
+                      LT.lt.{0} 0 η →
+                        LT.lt.{0} 0 δ →
+                          ∀ᶠ (i : ι) in l,
+                            ∀ (x : X i),
+                              ∃ (A : Set.{u_5} (Ω i)),
+                                MeasurableSet.{u_5} A ∧
+                                  LE.le.{0} (MeasureTheory.Measure.real.{u_5} (ν i x) (Compl.compl.{u_5} A)) δ ∧
+                                    ∀ (ω : Ω i),
+                                      Membership.mem.{u_5, u_5} A ω →
+                                        ∃ (c : C),
+                                          (∀ (z : Z), LT.lt.{0} (abs.{0} (test c z (data i x ω))) η) ∧
+                                            Membership.mem.{u_5, u_5} (good i x) (act i c ω)
+info: SYK/BlockAudit.lean:25:0: 'SYK.uniform_adaptive_event' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/BlockAudit.lean:27:0: SYK.compact_smallPairs : ∀ (m : ℕ) (C : ℝ), IsCompact.{0} (SYK.smallPairs m C)
+info: SYK/BlockAudit.lean:28:0: 'SYK.compact_smallPairs' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/BlockAudit.lean:30:0: @SYK.exists_zero_blockTest : ∀ {m : ℕ} (C : ℝ) (p : SYK.SmallPair m),
+  Membership.mem.{0, 0} (SYK.smallPairs m C) p →
+    ∃ (q : SYK.BasisChoice m),
+      ∀ (z : Prod.{0, 0} (Fin (HMul.hMul.{0, 0, 0} 2 m)) (Fin (HMul.hMul.{0, 0, 0} 2 m))),
+        Eq.{1} (SYK.blockTest q z p) 0
+info: SYK/BlockAudit.lean:31:0: 'SYK.exists_zero_blockTest' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/BlockAudit.lean:33:0: SYK.finite_block_choices : ∀ (m : ℕ) (C : ℝ) {η : ℝ},
+  LT.lt.{0} 0 η →
+    ∃ (F : Finset.{0} (SYK.BasisChoice m)),
+      ∀ (p : SYK.SmallPair m),
+        Membership.mem.{0, 0} (SYK.smallPairs m C) p →
+          ∃ (q : SYK.BasisChoice m),
+            Membership.mem.{0, 0} F q ∧
+              ∀ (i j : Fin (HMul.hMul.{0, 0, 0} 2 m)),
+                Ne.{1} j i →
+                  (Membership.mem.{0, 0} q.2 i ↔ Membership.mem.{0, 0} q.2 j) → LT.lt.{0} (SYK.pairEntry q p i j) η
+info: SYK/BlockAudit.lean:34:0: 'SYK.finite_block_choices' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

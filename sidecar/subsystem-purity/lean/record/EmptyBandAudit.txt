@@ -1,6 +1,6 @@
 Source   SYK/EmptyBandAudit.lean
 SHA-256  28a983be4b7e42d5d013ce741396a3019e3a885d4b7d144701ede0929b7bde8c
-Log      verify-EmptyBandAudit.log
+Log      verify-BandFiniteAudit.log
 Status   Target built
 
 info: SYK/EmptyBandAudit.lean:8:0: @spectralMean_eq_trace : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {A : Matrix ι ι ℂ}

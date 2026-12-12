@@ -1,0 +1,157 @@
+Source   SYK/MajoranaAudit.lean
+SHA-256  4fe59a731854d4dfe3c545407375dd6ef1bf2c467433410206f6f509ecc987bc
+Log      build-1797047393971769000.log
+Status   Target built, other targets failed
+
+info: SYK/MajoranaAudit.lean:12:0: @majorana_hermitian : ∀ {n : ℕ} (a : Fin (HMul.hMul.{0, 0, 0} 2 n)),
+  Matrix.IsHermitian.{0, 0} (ResearchAtlas.Foundation.SYK.majorana n a)
+info: SYK/MajoranaAudit.lean:13:0: @majorana_mul_self : ∀ {n : ℕ} (a : Fin (HMul.hMul.{0, 0, 0} 2 n)),
+  Eq.{1} (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.majorana n a) (ResearchAtlas.Foundation.SYK.majorana n a)) 1
+info: SYK/MajoranaAudit.lean:14:0: @majorana_anticommute : ∀ {n : ℕ} {a b : Fin (HMul.hMul.{0, 0, 0} 2 n)},
+  Ne.{1} a b →
+    Eq.{1} (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.majorana n a) (ResearchAtlas.Foundation.SYK.majorana n b))
+      (Neg.neg.{0}
+        (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.majorana n b) (ResearchAtlas.Foundation.SYK.majorana n a)))
+info: SYK/MajoranaAudit.lean:15:0: @majorana_pair : ∀ {n : ℕ} (j : Fin n),
+  Eq.{1}
+    (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.majorana n (evenIndex j))
+      (ResearchAtlas.Foundation.SYK.majorana n (oddIndex j)))
+    (HSMul.hSMul.{0, 0, 0} Complex.I (siteZ j))
+info: SYK/MajoranaAudit.lean:16:0: @parity_majorana : ∀ {n : ℕ} (a : Fin (HMul.hMul.{0, 0, 0} 2 n)),
+  Eq.{1} (HMul.hMul.{0, 0, 0} (parity n) (ResearchAtlas.Foundation.SYK.majorana n a))
+    (Neg.neg.{0} (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.majorana n a) (parity n)))
+info: SYK/MajoranaAudit.lean:17:0: @mul_wordOf_generator.{u_1,
+    u_2} : ∀ {ι : Type u_1} {σ : Type u_2} [inst : LinearOrder.{u_1} ι] [inst_1 : Fintype.{u_2} σ]
+  [inst_2 : DecidableEq.{u_2 + 1} σ] (β : ι → Matrix.{u_2, u_2, 0} σ σ ℂ),
+  (∀ ⦃i j : ι⦄,
+      Ne.{u_1 + 1} i j →
+        Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} (β i) (β j)) (Neg.neg.{u_2} (HMul.hMul.{u_2, u_2, u_2} (β j) (β i)))) →
+    ∀ (i : ι) (s : Finset.{u_1} ι),
+      Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} (β i) (wordOf.{u_1, u_2} β s))
+        (ite.{u_2 + 1} (Membership.mem.{u_1, u_1} s i ↔ Even.{0} (Finset.card.{u_1} s))
+          (Neg.neg.{u_2} (HMul.hMul.{u_2, u_2, u_2} (wordOf.{u_1, u_2} β s) (β i)))
+          (HMul.hMul.{u_2, u_2, u_2} (wordOf.{u_1, u_2} β s) (β i)))
+info: SYK/MajoranaAudit.lean:18:0: @trace_wordOf_orthogonal.{u_1,
+    u_2} : ∀ {ι : Type u_1} {σ : Type u_2} [inst : LinearOrder.{u_1} ι] [inst_1 : Fintype.{u_2} σ]
+  [inst_2 : DecidableEq.{u_2 + 1} σ] [inst_3 : Fintype.{u_1} ι],
+  Even.{0} (Fintype.card.{u_1} ι) →
+    ∀ (β : ι → Matrix.{u_2, u_2, 0} σ σ ℂ),
+      (∀ (i : ι), Matrix.IsHermitian.{0, u_2} (β i)) →
+        (∀ (i : ι), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} (β i) (β i)) 1) →
+          (∀ ⦃i j : ι⦄,
+              Ne.{u_1 + 1} i j →
+                Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} (β i) (β j))
+                  (Neg.neg.{u_2} (HMul.hMul.{u_2, u_2, u_2} (β j) (β i)))) →
+            ∀ (s t : Finset.{u_1} ι),
+              Eq.{1}
+                (Matrix.trace.{u_2, 0}
+                  (HMul.hMul.{u_2, u_2, u_2} (Matrix.conjTranspose.{0, u_2, u_2} (wordOf.{u_1, u_2} β s))
+                    (wordOf.{u_1, u_2} β t)))
+                (ite.{1} (Eq.{u_1 + 1} s t) (↑(Fintype.card.{u_2} σ)) 0)
+info: SYK/MajoranaAudit.lean:19:0: @trace_word_orthogonal : ∀ {n : ℕ} (s t : Finset.{0} (Fin (HMul.hMul.{0, 0, 0} 2 n))),
+  Eq.{1} (Matrix.trace.{0, 0} (HMul.hMul.{0, 0, 0} (Matrix.conjTranspose.{0, 0, 0} (word s)) (word t)))
+    (ite.{1} (Eq.{1} s t) (HPow.hPow.{0, 0, 0} 2 n) 0)
+info: SYK/MajoranaAudit.lean:20:0: @quartic_pair : ∀ {n : ℕ} {i j : Fin n} (h : LT.lt.{0} i j),
+  Eq.{1} (quartetProduct (pairedQuartet h)) (Neg.neg.{0} (HMul.hMul.{0, 0, 0} (siteZ i) (siteZ j)))
+info: SYK/MajoranaAudit.lean:21:0: @exists_pair_separating : ∀ {n : ℕ},
+  Odd.{0} n →
+    ∀ {x y : ResearchAtlas.Foundation.SYK.Spin n},
+      Eq.{1} (∏ j, ResearchAtlas.Foundation.SYK.zSign (x j)) 1 →
+        Eq.{1} (∏ j, ResearchAtlas.Foundation.SYK.zSign (y j)) 1 →
+          Ne.{1} x y →
+            ∃ i j,
+              LT.lt.{0} i j ∧
+                Ne.{1}
+                  (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.zSign (x i))
+                    (ResearchAtlas.Foundation.SYK.zSign (x j)))
+                  (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.zSign (y i))
+                    (ResearchAtlas.Foundation.SYK.zSign (y j)))
+info: SYK/MajoranaAudit.lean:22:0: @quartetProduct_orthogonal : ∀ {n : ℕ} (a b : ResearchAtlas.Foundation.SYK.Quartet n),
+  Eq.{1} (Matrix.trace.{0, 0} (HMul.hMul.{0, 0, 0} (quartetProduct a) (quartetProduct b)))
+    (ite.{1} (Eq.{1} a b) (HPow.hPow.{0, 0, 0} 2 n) 0)
+info: SYK/MajoranaAudit.lean:23:0: @parity_comm_hamiltonian : ∀ {n : ℕ} (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+  Eq.{1} (HMul.hMul.{0, 0, 0} (parity n) (ResearchAtlas.Foundation.SYK.hamiltonian n J))
+    (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J) (parity n))
+info: SYK/MajoranaAudit.lean:24:0: @hamiltonian_hermitian : ∀ {n : ℕ} (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+  Matrix.IsHermitian.{0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J)
+info: SYK/MajoranaAudit.lean:26:0: 'SYK.majorana_hermitian' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:27:0: 'SYK.majorana_mul_self' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:28:0: 'SYK.majorana_anticommute' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:29:0: 'SYK.majorana_pair' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:30:0: 'SYK.parity_majorana' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:31:0: 'SYK.mul_wordOf_generator' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:32:0: 'SYK.trace_wordOf_orthogonal' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:33:0: 'SYK.trace_word_orthogonal' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:34:0: 'SYK.quartic_pair' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:35:0: 'SYK.exists_pair_separating' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:36:0: 'SYK.quartetProduct_orthogonal' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:37:0: 'SYK.parity_comm_hamiltonian' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:38:0: 'SYK.hamiltonian_hermitian' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:39:0: card_quartet : ∀ (n : ℕ),
+  Eq.{1} (Fintype.card.{0} (ResearchAtlas.Foundation.SYK.Quartet n)) ((HMul.hMul.{0, 0, 0} 2 n).choose 4)
+info: SYK/MajoranaAudit.lean:40:0: 'SYK.card_quartet' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:41:0: @positiveBlock_mul : ∀ {n : ℕ}
+  {A : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ},
+  Eq.{1} (HMul.hMul.{0, 0, 0} (parity n) A) (HMul.hMul.{0, 0, 0} A (parity n)) →
+    ∀ (B : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+      Eq.{1} (positiveBlock (HMul.hMul.{0, 0, 0} A B)) (HMul.hMul.{0, 0, 0} (positiveBlock A) (positiveBlock B))
+info: SYK/MajoranaAudit.lean:42:0: 'SYK.positiveBlock_mul' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:43:0: @trace_positive_block : ∀ {n : ℕ}
+  (A : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+  Eq.{1} (HMul.hMul.{0, 0, 0} 2 (Matrix.trace.{0, 0} (positiveBlock A)))
+    (HAdd.hAdd.{0, 0, 0} (Matrix.trace.{0, 0} A) (Matrix.trace.{0, 0} (HMul.hMul.{0, 0, 0} (parity n) A)))
+info: SYK/MajoranaAudit.lean:44:0: 'SYK.trace_positive_block' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:45:0: @evenQuartic_orthogonal : ∀ {n : ℕ},
+  LT.lt.{0} 8 (HMul.hMul.{0, 0, 0} 2 n) →
+    ∀ (a b : ResearchAtlas.Foundation.SYK.Quartet n),
+      Eq.{1} (Matrix.trace.{0, 0} (HMul.hMul.{0, 0, 0} (evenQuartic a) (evenQuartic b)))
+        (ite.{1} (Eq.{1} a b) (↑(Fintype.card.{0} (EvenSpin n))) 0)
+info: SYK/MajoranaAudit.lean:46:0: 'SYK.evenQuartic_orthogonal' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:47:0: @evenHamiltonian_second : ∀ {n : ℕ},
+  LT.lt.{0} 8 (HMul.hMul.{0, 0, 0} 2 n) →
+    ∀ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+      Eq.{1}
+        (HDiv.hDiv.{0, 0, 0} (Matrix.trace.{0, 0} (HPow.hPow.{0, 0, 0} (evenHamiltonian n J) 2)).re
+          ↑(Fintype.card.{0} (EvenSpin n)))
+        (HDiv.hDiv.{0, 0, 0} (∑ a, HPow.hPow.{0, 0, 0} (J a) 2) ↑((HMul.hMul.{0, 0, 0} 2 n).choose 4))
+info: SYK/MajoranaAudit.lean:48:0: 'SYK.evenHamiltonian_second' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:49:0: @TauCeti.Probability.integral_eval_mul_prod_pi_gaussianReal.{u_1, u_2,
+    u_3} : ∀ {ι : Type u_1} {κ : Type u_2} [inst : DecidableEq.{u_1 + 1} ι] [inst_1 : Fintype.{u_2} κ]
+  [inst_2 : DecidableEq.{u_2 + 1} κ] {𝕜 : Type u_3} [inst_3 : RCLike.{u_3} 𝕜] (s : Finset.{u_1} ι)
+  (L : ι → ContinuousLinearMap.{0, 0, u_2, u_3} (RingHom.id.{0} ℝ) (κ → ℝ) 𝕜) (c : ι → 𝕜) (k : κ),
+  Eq.{u_3 + 1}
+    (∫ (x : κ → ℝ),
+      HMul.hMul.{u_3, u_3, u_3} (↑(x k))
+        (∏ i ∈ s,
+          HAdd.hAdd.{u_3, u_3, u_3} ((L i) x)
+            (c i)) ∂MeasureTheory.Measure.pi.{u_2, 0} fun x => ProbabilityTheory.gaussianReal 0 1)
+    (∑ i ∈ s,
+      HMul.hMul.{u_3, u_3, u_3} ((L i) (Pi.single.{u_2, 0} k 1))
+        (∫ (x : κ → ℝ),
+          ∏ j ∈ Finset.erase.{u_1} s i,
+            HAdd.hAdd.{u_3, u_3, u_3} ((L j) x)
+              (c j) ∂MeasureTheory.Measure.pi.{u_2, 0} fun x => ProbabilityTheory.gaussianReal 0 1))
+info: SYK/MajoranaAudit.lean:50:0: 'TauCeti.Probability.integral_eval_mul_prod_pi_gaussianReal' depends on axioms: [propext,
+ Classical.choice.{u},
+ Quot.sound.{u}]
+info: SYK/MajoranaAudit.lean:51:0: @TauCeti.Probability.integral_clm_mul_prod_pi_gaussianReal.{u_1, u_2,
+    u_3} : ∀ {ι : Type u_1} {κ : Type u_2} [inst : DecidableEq.{u_1 + 1} ι] [inst_1 : Fintype.{u_2} κ]
+  [inst_2 : DecidableEq.{u_2 + 1} κ] {𝕜 : Type u_3} [inst_3 : RCLike.{u_3} 𝕜] (s : Finset.{u_1} ι)
+  (L₀ : ContinuousLinearMap.{0, 0, u_2, u_3} (RingHom.id.{0} ℝ) (κ → ℝ) 𝕜)
+  (L : ι → ContinuousLinearMap.{0, 0, u_2, u_3} (RingHom.id.{0} ℝ) (κ → ℝ) 𝕜) (c : ι → 𝕜),
+  Eq.{u_3 + 1}
+    (∫ (x : κ → ℝ),
+      HMul.hMul.{u_3, u_3, u_3} (L₀ x)
+        (∏ i ∈ s,
+          HAdd.hAdd.{u_3, u_3, u_3} ((L i) x)
+            (c i)) ∂MeasureTheory.Measure.pi.{u_2, 0} fun x => ProbabilityTheory.gaussianReal 0 1)
+    (∑ i ∈ s,
+      HMul.hMul.{u_3, u_3, u_3}
+        (∑ k, HMul.hMul.{u_3, u_3, u_3} (L₀ (Pi.single.{u_2, 0} k 1)) ((L i) (Pi.single.{u_2, 0} k 1)))
+        (∫ (x : κ → ℝ),
+          ∏ j ∈ Finset.erase.{u_1} s i,
+            HAdd.hAdd.{u_3, u_3, u_3} ((L j) x)
+              (c j) ∂MeasureTheory.Measure.pi.{u_2, 0} fun x => ProbabilityTheory.gaussianReal 0 1))
+info: SYK/MajoranaAudit.lean:52:0: 'TauCeti.Probability.integral_clm_mul_prod_pi_gaussianReal' depends on axioms: [propext,
+ Classical.choice.{u},
+ Quot.sound.{u}]

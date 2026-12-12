@@ -1,6 +1,6 @@
 Source   SYK/EmptyBandSecondAudit.lean
 SHA-256  2bcb735623d172ad29cba209cdbd63a89b9869cd81a631cfbfb9cfb4e2c9d5e7
-Log      verify-EmptyBandSecondAudit.log
+Log      verify-BandFiniteAudit.log
 Status   Target built
 
 info: SYK/EmptyBandSecondAudit.lean:7:0: @Gauss.integral_coord_mul : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {i : ι} {f g : (ι → ℝ) → ℝ},

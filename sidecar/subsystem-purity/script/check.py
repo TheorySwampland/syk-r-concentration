@@ -1,5 +1,6 @@
 """Check the review files, bilingual formula pairs and numerical examples offline."""
 import argparse
+import csv
 from collections import Counter
 from fractions import Fraction
 from hashlib import sha256
@@ -14,7 +15,8 @@ PDF = ROOT / "output" / "pdf"
 DOCUMENTS = ("paper-zh", "paper-en", "significance-zh", "significance-en")
 EXPECTED = {
     "thm:frame": "1.1", "thm:selection": "7.3", "eq:selected-cap": "7.2", "thm:band": "8.1",
-    "eq:one": "8.5", "thm:fidelity": "9.3", "thm:lower": "10.1", "eq:raw": "11.1",
+    "eq:marginal": "1.7", "eq:preview": "1.10", "eq:selection-size": "7.3",
+    "eq:band-rate": "8.1", "eq:syk-purity": "8.2", "eq:one": "8.5", "thm:fidelity": "9.3", "thm:lower": "10.1", "eq:raw": "11.1",
 }
 
 
@@ -82,6 +84,7 @@ def check_source():
     for kind in ("paper", "significance"):
         zh = (TEX / f"{kind}-zh.tex").read_text(encoding="utf-8")
         en = (TEX / f"{kind}-en.tex").read_text(encoding="utf-8")
+        require(r"\Chinesetrue" in zh and r"\Chinesefalse" in en, f"Check the language switch for {kind}")
         require(zh.replace(r"\Chinesetrue", r"\Chinesefalse") == en, f"Different content drivers for {kind}")
 
 
@@ -144,20 +147,86 @@ def check_archive(entries):
             if link.is_file():
                 require(link.relative_to(ROOT).as_posix() in entries, f"Linked file outside manifest in {name}")
     modules = {key[5:-5].replace("/", ".") for key in entries if key.startswith("lean/") and key.endswith(".lean")}
+    imports = {}
     for module in modules:
         path = ROOT / "lean" / (module.replace(".", "/") + ".lean")
         source = path.read_text(encoding="utf-8")
+        require("Challenge" not in module, f"Unexpected module {module}")
+        imports[module] = set()
         for dep in re.findall(r"^(?:public\s+)?(?:meta\s+)?import\s+([A-Za-z0-9_.]+)", source, re.M):
-            require(dep in modules or dep == "Mathlib" or dep.startswith("Mathlib."), f"Missing import of {dep} in {module}")
-    records = sorted(name for name in entries if name.startswith("lean/record/"))
-    for name in records:
+            if dep == "Mathlib" or dep.startswith("Mathlib."):
+                continue
+            require(dep in modules, f"Missing import of {dep} in {module}")
+            imports[module].add(dep)
+    require(imports.get("SYK.DeliveryAudit") == {"SYK"}, "Check the single-import audit")
+    proof, pending = set(), {"SYK"}
+    while pending:
+        module = pending.pop()
+        proof.add(module)
+        pending.update(imports[module] - proof)
+    audits = {m for m in modules if m.endswith("Audit")}
+    require(proof.isdisjoint(audits) and modules == proof | audits, "Check the public import closure")
+    records = {name for name in entries if name.startswith("lean/record/") and name.endswith("Audit.txt")}
+    require(records == {"lean/record/" + m.split(".")[-1] + ".txt" for m in audits}, "Missing target record")
+    for name in sorted(records):
         receipt = (ROOT / name).read_text(encoding="utf-8")
         stamp = re.search(r"^Source\s+(\S+)\s+SHA-256\s+([0-9a-f]{64})", receipt)
-        if stamp:
-            target, fingerprint = stamp.groups()
-            require("lean/" + target in entries, f"Missing source for {name}")
-            require(sha256((ROOT / "lean" / target).read_bytes()).hexdigest() == fingerprint, f"Stale record {name}")
-    print(f"Local links, imports of {len(modules)} packaged modules and source digests in {len(records)} archived records checked")
+        require(stamp and re.search(r"^Status\s+Target built", receipt, re.M), f"Missing source or status in {name}")
+        target, fingerprint = stamp.groups()
+        require("lean/" + target in entries and Path(target).stem == Path(name).stem, f"Missing source for {name}")
+        require(sha256((ROOT / "lean" / target).read_bytes()).hexdigest() == fingerprint, f"Stale record {name}")
+    print(f"Local links, {len(proof)} modules in the public import and {len(records)} audit source digests checked")
+    check_delivery()
+    check_record_index(imports, audits)
+
+
+def check_record_index(imports, audits):
+    """Compare archived source and transcript fingerprints with the build indices."""
+    folder = ROOT / "lean" / "record"
+
+    def rows(name):
+        with (folder / name).open(encoding="utf-8", newline="") as handle:
+            return list(csv.DictReader(handle, delimiter="\t"))
+
+    sources = rows("Module.tsv")
+    require({r["module"] for r in sources} == set(imports), "Source index differs from the recorded tree")
+    for row in sources:
+        module = row["module"]
+        path = ROOT / "lean" / (module.replace(".", "/") + ".lean")
+        require(sha256(path.read_bytes()).hexdigest() == row["sha256"], f"Index mismatch in {module}")
+        require(set(row["local-imports"].split()) - {"-"} == imports[module], f"Import mismatch in {module}")
+    receipts = rows("Receipt.tsv")
+    require({r["module"] for r in receipts} == audits, "Incomplete transcript index")
+    total = Counter()
+    for row in receipts:
+        entry = row["module"].split(".")[-1]
+        data = (folder / (entry + ".txt")).read_bytes()
+        require(sha256(data).hexdigest() == row["transcript-sha256"], f"Index mismatch in {entry}")
+        total[entry] = int(row["axioms"])
+        if entry == "DeliveryAudit":
+            log = (folder / "Delivery.log").read_bytes()
+            require(sha256(log).hexdigest() == row["log-sha256"], "Build log digest mismatch")
+            require(data.split(b"\n\n", 1)[1].strip() in log, "Declaration output differs from the log")
+    axioms = rows("Axiom.tsv")
+    require(Counter(row["module"] for row in axioms) == total, "Axiom index counts differ")
+    print(f"Source and transcript indices agree, {len(axioms)} saved axiom outputs, original delivery log matched")
+
+
+def check_delivery():
+    """Match saved text to the twenty queries. This does not execute Lean."""
+    source = (ROOT / "lean/SYK/DeliveryAudit.lean").read_text(encoding="utf-8")
+    record = (ROOT / "lean/record/DeliveryAudit.txt").read_text(encoding="utf-8")
+    queries = re.findall(r"^#check @(\S+)", source, re.M)
+    prints = re.findall(r"^#print axioms (\S+)", source, re.M)
+    types = re.findall(r"^info: SYK/DeliveryAudit\.lean:\d+:0: @?(SYK\.[\w.]+) :", record, re.M)
+    listed = re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", record)
+    require(len(set(queries)) == len(queries) == 20 and queries == prints == types == [n for n, _ in listed],
+            "Unexpected declarations in the single-import record")
+    for name, text in listed:
+        axioms = {a.strip() for a in re.sub(r"\.\{u\}", "", text).split(",")}
+        require(axioms == {"propext", "Classical.choice", "Quot.sound"}, f"Check recorded axioms of {name}")
+    print("20 saved declaration names and axiom lists match the single-import audit")
+
 
 
 def run(*command):
@@ -171,6 +240,8 @@ def check_pdf(directory):
         require("A4" in meta and "Title:" in meta, f"Page size or title missing in {name}")
         require(not re.search(r"^Author:[ \t]*\S", meta, re.M), f"Unexpected author in {name}")
         body = run("pdftotext", "-layout", path, "-")
+        has_han = bool(re.search(r"[\u3400-\u9fff]", body))
+        require(has_han == name.endswith("-zh"), f"Check the selected language of {name}")
         require(not any(mark in meta + body for mark in ("??", "\ufffd", "file://", "localhost")), f"Check text and metadata in {name}")
         require(not re.search(r"/(?:home|Users)/[^/]+/", meta + body), f"Local path in {name}")
         pages = int(re.search(r"^Pages:\s+(\d+)", meta, re.M).group(1))

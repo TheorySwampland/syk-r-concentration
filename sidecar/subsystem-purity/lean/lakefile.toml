@@ -15,7 +15,6 @@ leanOptions.relaxedAutoImplicit = false
 
 [[lean_lib]]
 name = "SYK"
-globs = ["SYK.+"]
 leanOptions.autoImplicit = false
 leanOptions.relaxedAutoImplicit = false
 

@@ -1,0 +1,302 @@
+Source   SYK/SimpleAudit.lean
+SHA-256  404fa33f89f5b06625458e2ec163d035868ff766293d2611917cd0f98f92b195
+Log      verify-SimpleAudit.log
+Status   Target built
+
+info: SYK/SimpleAudit.lean:13:0: @SYK.evenHamiltonian_hermitian : ∀ {n : ℕ} (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+  Matrix.IsHermitian.{0, 0} (SYK.evenHamiltonian n J)
+info: SYK/SimpleAudit.lean:14:0: 'SYK.evenHamiltonian_hermitian' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:15:0: @SYK.evenQuartet : {n : ℕ} →
+  ResearchAtlas.Foundation.SYK.Quartet n → Matrix.{0, 0, 0} (SYK.EvenSpin n) (SYK.EvenSpin n) ℂ
+info: SYK/SimpleAudit.lean:16:0: 'SYK.evenQuartet' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:17:0: SYK.evenHamiltonian_eq_pencil : ∀ (n : ℕ), Eq.{1} (SYK.evenHamiltonian n) (SYK.pencil.{0, 0} SYK.evenQuartet)
+info: SYK/SimpleAudit.lean:18:0: 'SYK.evenHamiltonian_eq_pencil' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:19:0: SYK.continuous_evenHamiltonian : ∀ (n : ℕ), Continuous.{0, 0} (SYK.evenHamiltonian n)
+info: SYK/SimpleAudit.lean:20:0: 'SYK.continuous_evenHamiltonian' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:21:0: @SYK.evenQuartet_separates : ∀ {n : ℕ},
+  Odd.{0} n →
+    LE.le.{0} 4 (HMul.hMul.{0, 0, 0} 2 n) →
+      ∀ (x y : SYK.EvenSpin n),
+        Ne.{1} x y →
+          ∃ (a : ResearchAtlas.Foundation.SYK.Quartet n),
+            Matrix.IsDiag.{0, 0} (SYK.evenQuartet a) ∧ Ne.{1} (SYK.evenQuartet a x x) (SYK.evenQuartet a y y)
+info: SYK/SimpleAudit.lean:22:0: 'SYK.evenQuartet_separates' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:23:0: @SYK.ae_simple_evenHamiltonian : ∀ {n : ℕ},
+  Odd.{0} n →
+    LE.le.{0} 4 (HMul.hMul.{0, 0, 0} 2 n) →
+      ∀ᵐ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) ∂ResearchAtlas.Foundation.SYK.couplingLaw n,
+        Function.Injective.{1, 1} (Matrix.IsHermitian.eigenvalues₀.{0, 0} (SYK.evenHamiltonian_hermitian J))
+info: SYK/SimpleAudit.lean:24:0: 'SYK.ae_simple_evenHamiltonian' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:25:0: SYK.ae_simple_spinCount : ∀ (j : ℕ),
+  ∀ᵐ (J :
+    ResearchAtlas.Foundation.SYK.Quartet (ResearchAtlas.Foundation.SYK.spinCount j) →
+      ℝ) ∂ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j),
+    Function.Injective.{1, 1} (Matrix.IsHermitian.eigenvalues₀.{0, 0} (SYK.evenHamiltonian_hermitian J))
+info: SYK/SimpleAudit.lean:26:0: 'SYK.ae_simple_spinCount' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:27:0: SYK.orderedEnergy : (n : ℕ) → Fin (Fintype.card.{0} (SYK.EvenSpin n)) → (ResearchAtlas.Foundation.SYK.Quartet n → ℝ) → ℝ
+info: SYK/SimpleAudit.lean:28:0: 'SYK.orderedEnergy' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:29:0: @SYK.orderedEnergy_antitone : ∀ {n : ℕ} (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+  Antitone.{0, 0} fun (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))) => SYK.orderedEnergy n i J
+info: SYK/SimpleAudit.lean:30:0: 'SYK.orderedEnergy_antitone' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:31:0: SYK.continuous_orderedEnergy : ∀ (n : ℕ) (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))),
+  Continuous.{0, 0} (SYK.orderedEnergy n i)
+info: SYK/SimpleAudit.lean:32:0: 'SYK.continuous_orderedEnergy' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:33:0: SYK.measurable_orderedEnergy : ∀ (n : ℕ) (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))),
+  Measurable.{0, 0} (SYK.orderedEnergy n i)
+info: SYK/SimpleAudit.lean:34:0: 'SYK.measurable_orderedEnergy' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:35:0: SYK.orderedStates : (n : ℕ) →
+  Fin (Fintype.card.{0} (SYK.EvenSpin n)) →
+    (ResearchAtlas.Foundation.SYK.Quartet n → ℝ) → Set.{0} (ResearchAtlas.Foundation.SYK.Spin n → ℂ)
+info: SYK/SimpleAudit.lean:36:0: 'SYK.orderedStates' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:37:0: @SYK.normSq_restrict_even : ∀ {n : ℕ} {ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ},
+  (∀ (w : ResearchAtlas.Foundation.SYK.Spin n),
+      Eq.{1} (HMul.hMul.{0, 0, 0} (∏ j : Fin n, ResearchAtlas.Foundation.SYK.zSign (w j)) (ψ w)) (ψ w)) →
+    Eq.{1} (∑ w : SYK.EvenSpin n, Complex.normSq (ψ ↑w))
+      (∑ w : ResearchAtlas.Foundation.SYK.Spin n, Complex.normSq (ψ w))
+info: SYK/SimpleAudit.lean:38:0: 'SYK.normSq_restrict_even' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:39:0: @SYK.mulVec_restrict_even : ∀ {n : ℕ} (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ)
+  {ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ},
+  (∀ (w : ResearchAtlas.Foundation.SYK.Spin n),
+      Eq.{1} (HMul.hMul.{0, 0, 0} (∏ j : Fin n, ResearchAtlas.Foundation.SYK.zSign (w j)) (ψ w)) (ψ w)) →
+    ∀ (w : SYK.EvenSpin n),
+      Eq.{1} (Matrix.mulVec.{0, 0, 0} (SYK.evenHamiltonian n J) (fun (x : SYK.EvenSpin n) => ψ ↑x) w)
+        (Matrix.mulVec.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J) ψ ↑w)
+info: SYK/SimpleAudit.lean:40:0: 'SYK.mulVec_restrict_even' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:41:0: @SYK.restrict_even_ne_zero : ∀ {n : ℕ} {ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ},
+  Eq.{1} (∑ w : ResearchAtlas.Foundation.SYK.Spin n, Complex.normSq (ψ w)) 1 →
+    (∀ (w : ResearchAtlas.Foundation.SYK.Spin n),
+        Eq.{1} (HMul.hMul.{0, 0, 0} (∏ j : Fin n, ResearchAtlas.Foundation.SYK.zSign (w j)) (ψ w)) (ψ w)) →
+      Ne.{1} (fun (x : SYK.EvenSpin n) => ψ ↑x) 0
+info: SYK/SimpleAudit.lean:42:0: 'SYK.restrict_even_ne_zero' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:43:0: @SYK.exists_orderedEnergy_eq : ∀ {n : ℕ} {J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ}
+  {ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ} {E : ℝ},
+  Eq.{1} (∑ w : ResearchAtlas.Foundation.SYK.Spin n, Complex.normSq (ψ w)) 1 →
+    (∀ (w : ResearchAtlas.Foundation.SYK.Spin n),
+        Eq.{1} (HMul.hMul.{0, 0, 0} (∏ j : Fin n, ResearchAtlas.Foundation.SYK.zSign (w j)) (ψ w)) (ψ w)) →
+      Eq.{1} (Matrix.mulVec.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J) ψ) (HSMul.hSMul.{0, 0, 0} (↑E) ψ) →
+        ∃ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))), Eq.{1} (SYK.orderedEnergy n i J) E
+info: SYK/SimpleAudit.lean:44:0: 'SYK.exists_orderedEnergy_eq' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:45:0: @SYK.evenExtend : {n : ℕ} → (SYK.EvenSpin n → ℂ) → ResearchAtlas.Foundation.SYK.Spin n → ℂ
+info: SYK/SimpleAudit.lean:46:0: 'SYK.evenExtend' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:47:0: @SYK.evenExtend_val : ∀ {n : ℕ} (v : SYK.EvenSpin n → ℂ) (x : SYK.EvenSpin n), Eq.{1} (SYK.evenExtend v ↑x) (v x)
+info: SYK/SimpleAudit.lean:48:0: 'SYK.evenExtend_val' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:49:0: @SYK.evenExtend_parity : ∀ {n : ℕ} (v : SYK.EvenSpin n → ℂ) (w : ResearchAtlas.Foundation.SYK.Spin n),
+  Eq.{1} (HMul.hMul.{0, 0, 0} (∏ j : Fin n, ResearchAtlas.Foundation.SYK.zSign (w j)) (SYK.evenExtend v w))
+    (SYK.evenExtend v w)
+info: SYK/SimpleAudit.lean:50:0: 'SYK.evenExtend_parity' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:51:0: @SYK.hamiltonian_mulVec_parity : ∀ {n : ℕ} (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ)
+  {ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ},
+  (∀ (w : ResearchAtlas.Foundation.SYK.Spin n),
+      Eq.{1} (HMul.hMul.{0, 0, 0} (∏ j : Fin n, ResearchAtlas.Foundation.SYK.zSign (w j)) (ψ w)) (ψ w)) →
+    ∀ (w : ResearchAtlas.Foundation.SYK.Spin n),
+      Eq.{1}
+        (HMul.hMul.{0, 0, 0} (∏ j : Fin n, ResearchAtlas.Foundation.SYK.zSign (w j))
+          (Matrix.mulVec.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J) ψ w))
+        (Matrix.mulVec.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J) ψ w)
+info: SYK/SimpleAudit.lean:52:0: 'SYK.hamiltonian_mulVec_parity' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:53:0: @SYK.hamiltonian_evenExtend : ∀ {n : ℕ} (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) (v : SYK.EvenSpin n → ℂ),
+  Eq.{1} (Matrix.mulVec.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J) (SYK.evenExtend v))
+    (SYK.evenExtend (Matrix.mulVec.{0, 0, 0} (SYK.evenHamiltonian n J) v))
+info: SYK/SimpleAudit.lean:54:0: 'SYK.hamiltonian_evenExtend' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:55:0: SYK.orderedStates_nonempty : ∀ (n : ℕ) (i : Fin (Fintype.card.{0} (SYK.EvenSpin n)))
+  (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ), Set.Nonempty.{0} (SYK.orderedStates n i J)
+info: SYK/SimpleAudit.lean:56:0: 'SYK.orderedStates_nonempty' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:57:0: @SYK.orderedStates_phase_same : ∀ {n : ℕ} {J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ},
+  Function.Injective.{1, 1} (Matrix.IsHermitian.eigenvalues₀.{0, 0} (SYK.evenHamiltonian_hermitian J)) →
+    ∀ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))) {ψ φ : ResearchAtlas.Foundation.SYK.Spin n → ℂ},
+      Membership.mem.{0, 0} (SYK.orderedStates n i J) ψ →
+        Membership.mem.{0, 0} (SYK.orderedStates n i J) φ →
+          ∃ (c : ℂ), Eq.{1} (Norm.norm.{0} c) 1 ∧ Eq.{1} φ (HSMul.hSMul.{0, 0, 0} c ψ)
+info: SYK/SimpleAudit.lean:58:0: 'SYK.orderedStates_phase_same' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:59:0: SYK.ae_orderedStates_phase_same : ∀ (j : ℕ),
+  ∀ᵐ (J :
+    ResearchAtlas.Foundation.SYK.Quartet (ResearchAtlas.Foundation.SYK.spinCount j) →
+      ℝ) ∂ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j),
+    ∀ (i : Fin (Fintype.card.{0} (SYK.EvenSpin (ResearchAtlas.Foundation.SYK.spinCount j))))
+      (ψ : ResearchAtlas.Foundation.SYK.Spin (ResearchAtlas.Foundation.SYK.spinCount j) → ℂ),
+      Membership.mem.{0, 0} (SYK.orderedStates (ResearchAtlas.Foundation.SYK.spinCount j) i J) ψ →
+        ∀ (φ : ResearchAtlas.Foundation.SYK.Spin (ResearchAtlas.Foundation.SYK.spinCount j) → ℂ),
+          Membership.mem.{0, 0} (SYK.orderedStates (ResearchAtlas.Foundation.SYK.spinCount j) i J) φ →
+            ∃ (c : ℂ), Eq.{1} (Norm.norm.{0} c) 1 ∧ Eq.{1} φ (HSMul.hSMul.{0, 0, 0} c ψ)
+info: SYK/SimpleAudit.lean:60:0: 'SYK.ae_orderedStates_phase_same' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:61:0: @SYK.normSq_sum_mulVec_unitary.{u_1} : ∀ {σ : Type u_1} [inst : Fintype.{u_1} σ] [inst_1 : DecidableEq.{u_1 + 1} σ]
+  {W : Matrix.{u_1, u_1, 0} σ σ ℂ},
+  Membership.mem.{u_1, u_1} (Matrix.unitaryGroup.{u_1, 0} σ ℂ) W →
+    ∀ (v : σ → ℂ), Eq.{1} (∑ x : σ, Complex.normSq (Matrix.mulVec.{0, u_1, u_1} W v x)) (∑ x : σ, Complex.normSq (v x))
+info: SYK/SimpleAudit.lean:62:0: 'SYK.normSq_sum_mulVec_unitary' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:63:0: @SYK.parity_intertwine_adjoint : ∀ {n : ℕ}
+  {U : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ},
+  Eq.{1} (HMul.hMul.{0, 0, 0} U (SYK.parity n)) (HMul.hMul.{0, 0, 0} (SYK.parity n) U) →
+    Eq.{1} (HMul.hMul.{0, 0, 0} (Matrix.conjTranspose.{0, 0, 0} U) (SYK.parity n))
+      (HMul.hMul.{0, 0, 0} (SYK.parity n) (Matrix.conjTranspose.{0, 0, 0} U))
+info: SYK/SimpleAudit.lean:64:0: 'SYK.parity_intertwine_adjoint' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:65:0: @SYK.hamiltonian_intertwine_adjoint : ∀ {n : ℕ} {J J' : ResearchAtlas.Foundation.SYK.Quartet n → ℝ}
+  {U : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ},
+  Eq.{1} (HMul.hMul.{0, 0, 0} U (ResearchAtlas.Foundation.SYK.hamiltonian n J))
+      (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J') U) →
+    Eq.{1} (HMul.hMul.{0, 0, 0} (Matrix.conjTranspose.{0, 0, 0} U) (ResearchAtlas.Foundation.SYK.hamiltonian n J'))
+      (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J) (Matrix.conjTranspose.{0, 0, 0} U))
+info: SYK/SimpleAudit.lean:66:0: 'SYK.hamiltonian_intertwine_adjoint' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:67:0: @SYK.evenHamiltonian_charpoly_eq_of_intertwine : ∀ {n : ℕ} {J J' : ResearchAtlas.Foundation.SYK.Quartet n → ℝ}
+  {U : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ},
+  Membership.mem.{0, 0} (Matrix.unitaryGroup.{0, 0} (ResearchAtlas.Foundation.SYK.Spin n) ℂ) U →
+    Eq.{1} (HMul.hMul.{0, 0, 0} U (SYK.parity n)) (HMul.hMul.{0, 0, 0} (SYK.parity n) U) →
+      Eq.{1} (HMul.hMul.{0, 0, 0} U (ResearchAtlas.Foundation.SYK.hamiltonian n J))
+          (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J') U) →
+        Eq.{1} (Matrix.charpoly.{0, 0} (SYK.evenHamiltonian n J)) (Matrix.charpoly.{0, 0} (SYK.evenHamiltonian n J'))
+info: SYK/SimpleAudit.lean:68:0: 'SYK.evenHamiltonian_charpoly_eq_of_intertwine' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:69:0: @SYK.orderedEnergy_eq_of_charpoly_eq : ∀ {n : ℕ} {J J' : ResearchAtlas.Foundation.SYK.Quartet n → ℝ},
+  Eq.{1} (Matrix.charpoly.{0, 0} (SYK.evenHamiltonian n J)) (Matrix.charpoly.{0, 0} (SYK.evenHamiltonian n J')) →
+    ∀ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))), Eq.{1} (SYK.orderedEnergy n i J) (SYK.orderedEnergy n i J')
+info: SYK/SimpleAudit.lean:70:0: 'SYK.orderedEnergy_eq_of_charpoly_eq' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:71:0: @SYK.orderedEnergy_eq_of_intertwine : ∀ {n : ℕ} {J J' : ResearchAtlas.Foundation.SYK.Quartet n → ℝ}
+  {U : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ},
+  Membership.mem.{0, 0} (Matrix.unitaryGroup.{0, 0} (ResearchAtlas.Foundation.SYK.Spin n) ℂ) U →
+    Eq.{1} (HMul.hMul.{0, 0, 0} U (SYK.parity n)) (HMul.hMul.{0, 0, 0} (SYK.parity n) U) →
+      Eq.{1} (HMul.hMul.{0, 0, 0} U (ResearchAtlas.Foundation.SYK.hamiltonian n J))
+          (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J') U) →
+        ∀ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))), Eq.{1} (SYK.orderedEnergy n i J) (SYK.orderedEnergy n i J')
+info: SYK/SimpleAudit.lean:72:0: 'SYK.orderedEnergy_eq_of_intertwine' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:73:0: @SYK.orderedStates_map_of_intertwine : ∀ {n : ℕ} {J J' : ResearchAtlas.Foundation.SYK.Quartet n → ℝ}
+  {U : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ},
+  Membership.mem.{0, 0} (Matrix.unitaryGroup.{0, 0} (ResearchAtlas.Foundation.SYK.Spin n) ℂ) U →
+    Eq.{1} (HMul.hMul.{0, 0, 0} U (SYK.parity n)) (HMul.hMul.{0, 0, 0} (SYK.parity n) U) →
+      Eq.{1} (HMul.hMul.{0, 0, 0} U (ResearchAtlas.Foundation.SYK.hamiltonian n J))
+          (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J') U) →
+        ∀ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))) {ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ},
+          Membership.mem.{0, 0} (SYK.orderedStates n i J) ψ →
+            Membership.mem.{0, 0} (SYK.orderedStates n i J') (Matrix.mulVec.{0, 0, 0} U ψ)
+info: SYK/SimpleAudit.lean:74:0: 'SYK.orderedStates_map_of_intertwine' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:75:0: @SYK.orderedStates_image_of_intertwine : ∀ {n : ℕ} {J J' : ResearchAtlas.Foundation.SYK.Quartet n → ℝ}
+  {U : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ},
+  Membership.mem.{0, 0} (Matrix.unitaryGroup.{0, 0} (ResearchAtlas.Foundation.SYK.Spin n) ℂ) U →
+    Eq.{1} (HMul.hMul.{0, 0, 0} U (SYK.parity n)) (HMul.hMul.{0, 0, 0} (SYK.parity n) U) →
+      Eq.{1} (HMul.hMul.{0, 0, 0} U (ResearchAtlas.Foundation.SYK.hamiltonian n J))
+          (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n J') U) →
+        ∀ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))),
+          Eq.{1}
+            (Set.image.{0, 0} (fun (ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ) => Matrix.mulVec.{0, 0, 0} U ψ)
+              (SYK.orderedStates n i J))
+            (SYK.orderedStates n i J')
+info: SYK/SimpleAudit.lean:76:0: 'SYK.orderedStates_image_of_intertwine' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:77:0: SYK.orderedStates_subset_allStates : ∀ (n : ℕ) (i : Fin (Fintype.card.{0} (SYK.EvenSpin n)))
+  (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ), SYK.orderedStates n i J ⊆ SYK.allStates n J
+info: SYK/SimpleAudit.lean:78:0: 'SYK.orderedStates_subset_allStates' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:79:0: SYK.allStates_eq_iUnion_orderedStates : ∀ (n : ℕ) (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+  Eq.{1} (SYK.allStates n J) (⋃ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))), SYK.orderedStates n i J)
+info: SYK/SimpleAudit.lean:80:0: 'SYK.allStates_eq_iUnion_orderedStates' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:81:0: @SYK.mem_bandStates_iff_ordered : ∀ {n : ℕ} {J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ}
+  {ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ},
+  Membership.mem.{0, 0} (ResearchAtlas.Atlas0063SykStrongSubsystemEth.bandStates n J) ψ ↔
+    ∃ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))),
+      Membership.mem.{0, 0} (Set.Icc.{0} (-1) 1) (SYK.orderedEnergy n i J) ∧
+        Membership.mem.{0, 0} (SYK.orderedStates n i J) ψ
+info: SYK/SimpleAudit.lean:82:0: 'SYK.mem_bandStates_iff_ordered' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:83:0: @SYK.bandStates_nonempty_iff_ordered : ∀ {n : ℕ} {J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ},
+  Set.Nonempty.{0} (ResearchAtlas.Atlas0063SykStrongSubsystemEth.bandStates n J) ↔
+    ∃ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))),
+      Membership.mem.{0, 0} (Set.Icc.{0} (-1) 1) (SYK.orderedEnergy n i J)
+info: SYK/SimpleAudit.lean:84:0: 'SYK.bandStates_nonempty_iff_ordered' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:85:0: @SYK.measurableSet_exists_ordered_gt : ∀ {n : ℕ} (i : Fin (Fintype.card.{0} (SYK.EvenSpin n)))
+  {f : (ResearchAtlas.Foundation.SYK.Spin n → ℂ) → ℝ},
+  Continuous.{0, 0} f →
+    ∀ (t : ℝ),
+      MeasurableSet.{0}
+        (Set.ofPred.{0} fun (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) =>
+          ∃ (ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ),
+            Membership.mem.{0, 0} (SYK.orderedStates n i J) ψ ∧ LT.lt.{0} t (f ψ))
+info: SYK/SimpleAudit.lean:86:0: 'SYK.measurableSet_exists_ordered_gt' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:87:0: @SYK.fullPurityBad_eq_iUnion_ordered : ∀ {m n : ℕ} (h : LT.lt.{0} m n) (r : ℝ),
+  Eq.{1} (SYK.fullPurityBad m n r)
+    (⋃ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))),
+      Set.ofPred.{0} fun (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) =>
+        ∃ (ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ),
+          Membership.mem.{0, 0} (SYK.orderedStates n i J) ψ ∧ LT.lt.{0} r (SYK.localPurity m n (LT.lt.le.{0} h) ψ))
+info: SYK/SimpleAudit.lean:88:0: 'SYK.fullPurityBad_eq_iUnion_ordered' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:89:0: SYK.energyList : (n : ℕ) → (ResearchAtlas.Foundation.SYK.Quartet n → ℝ) → Fin (Fintype.card.{0} (SYK.EvenSpin n)) → ℝ
+info: SYK/SimpleAudit.lean:90:0: 'SYK.energyList' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:91:0: SYK.continuous_energyList : ∀ (n : ℕ), Continuous.{0, 0} (SYK.energyList n)
+info: SYK/SimpleAudit.lean:92:0: 'SYK.continuous_energyList' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:93:0: SYK.spectralSelection : (n : ℕ) →
+  ((Fin (Fintype.card.{0} (SYK.EvenSpin n)) → ℝ) → Finset.{0} (Fin (Fintype.card.{0} (SYK.EvenSpin n)))) →
+    (ResearchAtlas.Foundation.SYK.Quartet n → ℝ) → Finset.{0} (Fin (Fintype.card.{0} (SYK.EvenSpin n)))
+info: SYK/SimpleAudit.lean:94:0: 'SYK.spectralSelection' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:95:0: @SYK.measurable_spectralSelection : ∀ {n : ℕ}
+  (S : (Fin (Fintype.card.{0} (SYK.EvenSpin n)) → ℝ) → Finset.{0} (Fin (Fintype.card.{0} (SYK.EvenSpin n)))),
+  (∀ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))),
+      MeasurableSet.{0}
+        (Set.ofPred.{0} fun (e : Fin (Fintype.card.{0} (SYK.EvenSpin n)) → ℝ) => Membership.mem.{0, 0} (S e) i)) →
+    ∀ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))),
+      MeasurableSet.{0}
+        (Set.ofPred.{0} fun (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) =>
+          Membership.mem.{0, 0} (SYK.spectralSelection n S J) i)
+info: SYK/SimpleAudit.lean:96:0: 'SYK.measurable_spectralSelection' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:97:0: @SYK.invariant_spectralSelection.{u_1} : ∀ {n : ℕ} {G : Type u_1}
+  (T : G → (ResearchAtlas.Foundation.SYK.Quartet n → ℝ) → ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+  (∀ (g : G),
+      ∀ᵐ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) ∂ResearchAtlas.Foundation.SYK.couplingLaw n,
+        ∃ (U : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+          Membership.mem.{0, 0} (Matrix.unitaryGroup.{0, 0} (ResearchAtlas.Foundation.SYK.Spin n) ℂ) U ∧
+            Eq.{1} (HMul.hMul.{0, 0, 0} U (SYK.parity n)) (HMul.hMul.{0, 0, 0} (SYK.parity n) U) ∧
+              Eq.{1} (HMul.hMul.{0, 0, 0} U (ResearchAtlas.Foundation.SYK.hamiltonian n J))
+                (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n (T g J)) U)) →
+    ∀ (S : (Fin (Fintype.card.{0} (SYK.EvenSpin n)) → ℝ) → Finset.{0} (Fin (Fintype.card.{0} (SYK.EvenSpin n))))
+      (g : G),
+      ∀ᵐ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) ∂ResearchAtlas.Foundation.SYK.couplingLaw n,
+        Eq.{1} (SYK.spectralSelection n S (T g J)) (SYK.spectralSelection n S J)
+info: SYK/SimpleAudit.lean:98:0: 'SYK.invariant_spectralSelection' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:99:0: SYK.energyWindow : (n : ℕ) →
+  Set.{0} ℝ → (ResearchAtlas.Foundation.SYK.Quartet n → ℝ) → Finset.{0} (Fin (Fintype.card.{0} (SYK.EvenSpin n)))
+info: SYK/SimpleAudit.lean:100:0: 'SYK.energyWindow' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:101:0: @SYK.mem_energyWindow : ∀ {n : ℕ} (W : Set.{0} ℝ) (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ)
+  (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))),
+  Membership.mem.{0, 0} (SYK.energyWindow n W J) i ↔ Membership.mem.{0, 0} W (SYK.orderedEnergy n i J)
+info: SYK/SimpleAudit.lean:102:0: 'SYK.mem_energyWindow' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:103:0: SYK.measurable_energyWindow : ∀ (n : ℕ) {W : Set.{0} ℝ},
+  MeasurableSet.{0} W →
+    ∀ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))),
+      MeasurableSet.{0}
+        (Set.ofPred.{0} fun (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) =>
+          Membership.mem.{0, 0} (SYK.energyWindow n W J) i)
+info: SYK/SimpleAudit.lean:104:0: 'SYK.measurable_energyWindow' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:105:0: @SYK.invariant_energyWindow.{u_1} : ∀ {n : ℕ} {G : Type u_1}
+  (T : G → (ResearchAtlas.Foundation.SYK.Quartet n → ℝ) → ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+  (∀ (g : G),
+      ∀ᵐ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) ∂ResearchAtlas.Foundation.SYK.couplingLaw n,
+        ∃ (U : Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+          Membership.mem.{0, 0} (Matrix.unitaryGroup.{0, 0} (ResearchAtlas.Foundation.SYK.Spin n) ℂ) U ∧
+            Eq.{1} (HMul.hMul.{0, 0, 0} U (SYK.parity n)) (HMul.hMul.{0, 0, 0} (SYK.parity n) U) ∧
+              Eq.{1} (HMul.hMul.{0, 0, 0} U (ResearchAtlas.Foundation.SYK.hamiltonian n J))
+                (HMul.hMul.{0, 0, 0} (ResearchAtlas.Foundation.SYK.hamiltonian n (T g J)) U)) →
+    ∀ (W : Set.{0} ℝ) (g : G),
+      ∀ᵐ (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ) ∂ResearchAtlas.Foundation.SYK.couplingLaw n,
+        Eq.{1} (SYK.energyWindow n W (T g J)) (SYK.energyWindow n W J)
+info: SYK/SimpleAudit.lean:106:0: 'SYK.invariant_energyWindow' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:107:0: SYK.bandStates_eq_iUnion_window : ∀ (n : ℕ) (J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ),
+  Eq.{1} (ResearchAtlas.Atlas0063SykStrongSubsystemEth.bandStates n J)
+    (⋃ (i : Fin (Fintype.card.{0} (SYK.EvenSpin n))),
+      ⋃ (_ : Membership.mem.{0, 0} (SYK.energyWindow n (Set.Icc.{0} (-1) 1) J) i), SYK.orderedStates n i J)
+info: SYK/SimpleAudit.lean:108:0: 'SYK.bandStates_eq_iUnion_window' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:109:0: @SYK.vecMulVec_smul_phase : ∀ {n : ℕ} {c : ℂ},
+  Eq.{1} (Norm.norm.{0} c) 1 →
+    ∀ (ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ),
+      Eq.{1} (Matrix.vecMulVec.{0, 0, 0} (HSMul.hSMul.{0, 0, 0} c ψ) (Star.star.{0} (HSMul.hSMul.{0, 0, 0} c ψ)))
+        (Matrix.vecMulVec.{0, 0, 0} ψ (Star.star.{0} ψ))
+info: SYK/SimpleAudit.lean:110:0: 'SYK.vecMulVec_smul_phase' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:111:0: @SYK.marginal_smul_phase : ∀ {m n : ℕ} (h : LE.le.{0} m n) {c : ℂ},
+  Eq.{1} (Norm.norm.{0} c) 1 →
+    ∀ (ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ),
+      Eq.{1} (ResearchAtlas.Atlas0063SykStrongSubsystemEth.marginal m n h (HSMul.hSMul.{0, 0, 0} c ψ))
+        (ResearchAtlas.Atlas0063SykStrongSubsystemEth.marginal m n h ψ)
+info: SYK/SimpleAudit.lean:112:0: 'SYK.marginal_smul_phase' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:113:0: @SYK.defect_smul_phase : ∀ {m n : ℕ} (h : LE.le.{0} m n) {c : ℂ},
+  Eq.{1} (Norm.norm.{0} c) 1 →
+    ∀ (ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ),
+      Eq.{1} (ResearchAtlas.Atlas0063SykStrongSubsystemEth.defect m n h (HSMul.hSMul.{0, 0, 0} c ψ))
+        (ResearchAtlas.Atlas0063SykStrongSubsystemEth.defect m n h ψ)
+info: SYK/SimpleAudit.lean:114:0: 'SYK.defect_smul_phase' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SimpleAudit.lean:115:0: @SYK.localPurity_smul_phase : ∀ {m n : ℕ} (h : LE.le.{0} m n) {c : ℂ},
+  Eq.{1} (Norm.norm.{0} c) 1 →
+    ∀ (ψ : ResearchAtlas.Foundation.SYK.Spin n → ℂ),
+      Eq.{1} (SYK.localPurity m n h (HSMul.hSMul.{0, 0, 0} c ψ)) (SYK.localPurity m n h ψ)
+info: SYK/SimpleAudit.lean:116:0: 'SYK.localPurity_smul_phase' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

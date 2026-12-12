@@ -1,4 +1,8 @@
-ℹ [6585/6586] Built SYK.TwoCopyAudit (2.4s)
+Source   SYK/TwoCopyAudit.lean
+SHA-256  3a18c85b07db8d3b8eaa82626c28cb9abf725a766589421f134d459631a45b30
+Log      build-1797046931189417000.log
+Status   Target built, other targets failed
+
 info: SYK/TwoCopyAudit.lean:11:0: @frameCoeff : {n : Type u_1} →
   {ι : Type u_2} → [Fintype n] → [DecidableEq n] → [LinearOrder ι] → Matrix n n ℂ → (ι → Matrix n n ℂ) → Finset ι → ℝ
 info: SYK/TwoCopyAudit.lean:12:0: @phased_trace_real : ∀ {n : Type u_1} {ι : Type u_2} [inst : Fintype n] [inst_1 : DecidableEq n]

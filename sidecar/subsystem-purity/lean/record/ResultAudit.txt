@@ -1,0 +1,79 @@
+Source   SYK/ResultAudit.lean
+SHA-256  dfc138ee5b036356ca0512eb188c32710e6c5be0aa25173fcd54309c95ac0aae
+Log      verify-ResultAudit.log
+Status   Target built
+
+info: SYK/ResultAudit.lean:9:0: SYK.haar_purity_extremum : ∀ (m : ℕ),
+  LE.le.{0} 1 m →
+    ∀ (r : ℝ),
+      LT.lt.{0} 1 r →
+        LT.lt.{0} r (HPow.hPow.{0, 0, 0} 2 m) →
+          (∀ᶠ (n : ℕ) in Filter.atTop.{0}, LT.lt.{0} 0 (SYK.worstAngular m n r)) ∧
+            Filter.Tendsto.{0, 0}
+              (fun (n : ℕ) => HDiv.hDiv.{0, 0, 0} (Real.log (SYK.worstAngular m n r)) (HMul.hMul.{0, 0, 0} 2 ↑n))
+              Filter.atTop.{0}
+              (nhds.{0}
+                (HMul.hMul.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} (↑m) 2)
+                  (Real.log (HSub.hSub.{0, 0, 0} 2 (HPow.hPow.{0, 0, 0} r (HDiv.hDiv.{0, 0, 0} 1 ↑m))))))
+info: SYK/ResultAudit.lean:10:0: 'SYK.haar_purity_extremum' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ResultAudit.lean:12:0: SYK.vacuum_purity_rate : ∀ (m : ℕ),
+  LE.le.{0} 1 m →
+    ∀ (r : ℝ),
+      LT.lt.{0} 1 r →
+        LT.lt.{0} r (HPow.hPow.{0, 0, 0} 2 m) →
+          (∀ᶠ (n : ℕ) in Filter.atTop.{0}, LT.lt.{0} 0 (SYK.vacuumProbability m n r)) ∧
+            Filter.Tendsto.{0, 0}
+              (fun (n : ℕ) => HDiv.hDiv.{0, 0, 0} (Real.log (SYK.vacuumProbability m n r)) (HMul.hMul.{0, 0, 0} 2 ↑n))
+              Filter.atTop.{0}
+              (nhds.{0}
+                (HMul.hMul.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} (↑m) 2)
+                  (Real.log (HSub.hSub.{0, 0, 0} 2 (HPow.hPow.{0, 0, 0} r (HDiv.hDiv.{0, 0, 0} 1 ↑m))))))
+info: SYK/ResultAudit.lean:13:0: 'SYK.vacuum_purity_rate' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ResultAudit.lean:15:0: SYK.syk_full_spectrum_rate : ∀ (m : ℕ), LE.le.{0} 1 m → SYK.FullSpectrumRate m
+info: SYK/ResultAudit.lean:16:0: 'SYK.syk_full_spectrum_rate' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ResultAudit.lean:18:0: SYK.syk_full_spectrum_purity : ∀ (m : ℕ),
+  LE.le.{0} 1 m →
+    ∀ (r : ℝ),
+      LT.lt.{0} 1 r →
+        LT.lt.{0} r (HPow.hPow.{0, 0, 0} 2 m) →
+          LE.le.{0}
+            (Filter.limsup.{0, 0}
+              (fun (j : ℕ) =>
+                HMul.hMul.{0, 0, 0} (↑(Inv.inv.{0} (SYK.speed j)))
+                  ((ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+                      (SYK.fullPurityBad m (ResearchAtlas.Foundation.SYK.spinCount j) r)).log)
+              Filter.atTop.{0})
+            ↑(HAdd.hAdd.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} (Real.log 2) 2)
+                (HMul.hMul.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} (↑m) 2)
+                  (Real.log (HSub.hSub.{0, 0, 0} 2 (HPow.hPow.{0, 0, 0} r (HDiv.hDiv.{0, 0, 0} 1 ↑m))))))
+info: SYK/ResultAudit.lean:19:0: 'SYK.syk_full_spectrum_purity' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ResultAudit.lean:21:0: SYK.syk_central_band_bound : ∀ (m : ℕ),
+  LE.le.{0} 1 m →
+    ∀ (ε : ℝ),
+      LT.lt.{0} 0 ε →
+        Filter.Tendsto.{0, 0}
+          (fun (j : ℕ) =>
+            (ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+              (Set.ofPred.{0}
+                fun (J : ResearchAtlas.Foundation.SYK.Quartet (ResearchAtlas.Foundation.SYK.spinCount j) → ℝ) =>
+                GT.gt.{0}
+                  (ResearchAtlas.Atlas0063SykStrongSubsystemEth.worstDefect m (ResearchAtlas.Foundation.SYK.spinCount j)
+                    J)
+                  (HAdd.hAdd.{0, 0, 0}
+                    (√(HSub.hSub.{0, 0, 0}
+                        (HPow.hPow.{0, 0, 0}
+                          (HSub.hSub.{0, 0, 0} 2 (HPow.hPow.{0, 0, 0} 2 (Neg.neg.{0} (Inv.inv.{0} ↑m)))) m)
+                        1))
+                    ε)))
+          Filter.atTop.{0} (nhds.{0} 0)
+info: SYK/ResultAudit.lean:22:0: 'SYK.syk_central_band_bound' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/ResultAudit.lean:24:0: SYK.syk_central_band_constant : ∀ (m : ℕ),
+  LE.le.{0} 1 m →
+    LT.lt.{0} 0
+        √(HSub.hSub.{0, 0, 0}
+            (HPow.hPow.{0, 0, 0} (HSub.hSub.{0, 0, 0} 2 (HPow.hPow.{0, 0, 0} 2 (Neg.neg.{0} (Inv.inv.{0} ↑m)))) m) 1) ∧
+      LT.lt.{0}
+        (√(HSub.hSub.{0, 0, 0}
+            (HPow.hPow.{0, 0, 0} (HSub.hSub.{0, 0, 0} 2 (HPow.hPow.{0, 0, 0} 2 (Neg.neg.{0} (Inv.inv.{0} ↑m)))) m) 1))
+        1
+info: SYK/ResultAudit.lean:25:0: 'SYK.syk_central_band_constant' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

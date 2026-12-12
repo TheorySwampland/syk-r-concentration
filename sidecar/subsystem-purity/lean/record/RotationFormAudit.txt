@@ -1,0 +1,43 @@
+Source   SYK/RotationFormAudit.lean
+SHA-256  060e537625d060ea91f64ee9ab65fb662800727e5137abe2adad2a1beb70cabc
+Log      verify-RotationResidualAudit.log
+Status   Target built
+
+info: SYK/RotationFormAudit.lean:13:0: @SYK.angularForm_apply : ∀ {n k : ℕ} (ρ : SYK.SpinMat n) (v : Fin k → SYK.V n),
+  Eq.{1} ((SYK.angularForm ρ k) v)
+    (ite.{1} (Even.{0} k)
+      (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} Complex.I (HDiv.hDiv.{0, 0, 0} k 2))
+          (Matrix.trace.{0, 0} (HMul.hMul.{0, 0, 0} ρ ((SYK.gammaAlt n k) v)))).re
+      0)
+info: SYK/RotationFormAudit.lean:14:0: 'SYK.angularForm_apply' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationFormAudit.lean:15:0: @SYK.angularForm_of_orthogonal : ∀ {n k : ℕ} (ρ : SYK.SpinMat n) {v : Fin k → SYK.V n},
+  (Pairwise.{0} fun (i j : Fin k) => Eq.{1} (Inner.inner.{0, 0} ℝ (v i) (v j)) 0) →
+    Eq.{1} ((SYK.angularForm ρ k) v)
+      (ite.{1} (Even.{0} k)
+        (HMul.hMul.{0, 0, 0} (HPow.hPow.{0, 0, 0} Complex.I (HDiv.hDiv.{0, 0, 0} k 2))
+            (Matrix.trace.{0, 0} (HMul.hMul.{0, 0, 0} ρ (SYK.gammaProd v)))).re
+        0)
+info: SYK/RotationFormAudit.lean:16:0: 'SYK.angularForm_of_orthogonal' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationFormAudit.lean:17:0: @SYK.angularForm_eq_frameCoeff.{u_1} : ∀ {n : ℕ} {ι : Type u_1} [inst : LinearOrder.{u_1} ι] (ρ : SYK.SpinMat n)
+  {f : ι → SYK.V n},
+  Orthonormal.{0, 0, u_1} ℝ f →
+    ∀ (s : Finset.{u_1} ι),
+      Eq.{1}
+        ((SYK.angularForm ρ (Finset.card.{u_1} s)) (Function.comp.{1, u_1 + 1, 1} f ⇑(Finset.orderEmbOfFin.{u_1} s ⋯)))
+        (SYK.frameCoeff.{0, u_1} ρ (Function.comp.{u_1 + 1, 1, 1} SYK.gamma f) s)
+info: SYK/RotationFormAudit.lean:18:0: 'SYK.angularForm_eq_frameCoeff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationFormAudit.lean:19:0: @SYK.abs_angularForm_le : ∀ {n k : ℕ} (ρ : SYK.SpinMat n),
+  Matrix.PosSemidef.{0, 0} ρ →
+    Eq.{1} (Matrix.trace.{0, 0} ρ) 1 →
+      ∀ (v : Fin k → SYK.V n), LE.le.{0} (abs.{0} ((SYK.angularForm ρ k) v)) (∏ i : Fin k, Norm.norm.{0} (v i))
+info: SYK/RotationFormAudit.lean:20:0: 'SYK.abs_angularForm_le' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/RotationFormAudit.lean:21:0: @SYK.angularForm_sub_le : ∀ {n k : ℕ} (ρ : SYK.SpinMat n),
+  Matrix.PosSemidef.{0, 0} ρ →
+    Eq.{1} (Matrix.trace.{0, 0} ρ) 1 →
+      ∀ (v w : Fin k → SYK.V n),
+        LE.le.{0} (abs.{0} (HSub.hSub.{0, 0, 0} ((SYK.angularForm ρ k) v) ((SYK.angularForm ρ k) w)))
+          (HMul.hMul.{0, 0, 0}
+            (HMul.hMul.{0, 0, 0} (↑k)
+              (HPow.hPow.{0, 0, 0} (Max.max.{0} (Norm.norm.{0} v) (Norm.norm.{0} w)) (HSub.hSub.{0, 0, 0} k 1)))
+            (Norm.norm.{0} (HSub.hSub.{0, 0, 0} v w)))
+info: SYK/RotationFormAudit.lean:22:0: 'SYK.angularForm_sub_le' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

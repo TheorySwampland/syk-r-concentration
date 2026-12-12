@@ -1,4 +1,8 @@
-ℹ [6759/6760] Built SYK.TransferAudit (1.4s)
+Source   SYK/TransferAudit.lean
+SHA-256  8f9f43145f3fbd68d7d3f805dde5cd5bff9279fe970946623ba539b7c3e27368
+Log      build-1797047155241631000.log
+Status   Target built, other targets failed
+
 info: SYK/TransferAudit.lean:10:0: @section_transfer : ∀ {X : Type u_1} {G : Type u_2} [inst : MeasurableSpace X] [inst_1 : MeasurableSpace G]
   (μ : MeasureTheory.Measure X) (ν : MeasureTheory.Measure G) [MeasureTheory.IsProbabilityMeasure μ]
   [MeasureTheory.IsProbabilityMeasure ν] (A : Set X) (E : Set (X × G)),

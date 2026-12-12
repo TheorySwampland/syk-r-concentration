@@ -27,10 +27,12 @@ In the quartic ensemble the full-spectrum trace-norm bound has a strictly positi
 
 * [结论和证明对照 · Claim and evidence map](mapping.md) links theorems to the mathematical argument and distinguishes conditional implications from completed proofs.
 * [已有工作和查重 · Comparison](comparison.md) records the scope of earlier Gaussian laws, moment estimates, SYK results and public formalization catalogues.
-* [局部 Lean 形式化及复现 · Partial Lean formalization](lean/README.md) contains the original source modules and historical outputs. The selection theorem with a deterministic almost-sure cap is compiled for the actual ensemble. The finite reduction for the full-spectrum purity tail, the one-mode sharp purity rate and the vacuum purity lower exponent for all fixed mode counts are compiled. The same archive establishes that the empty-band probability vanishes and gives the one-mode central-band threshold $1/\sqrt2+\varepsilon$. The general sharp rate and the superexponential band-mass estimate are proved on paper. No complete-problem Comparator acceptance is claimed.
+* [Lean 核验范围与复现 · Lean evidence and reproduction](lean/README.md) identifies the [twenty declarations](lean/record/DeliveryAudit.txt) checked through [one import](lean/SYK.lean) at `4d1de96db67f5b2de3bd6b906a8a253f723b0650`. For each fixed $m\ge1$ the builds cover the exact purity exponent, attainment by the vacuum, the full-spectrum upper exponent, the positive band threshold $P_m$ and the selection bound under size control in probability. For one mode they also establish the exact finite beta law.
 * [来源归属与许可 · Attribution and permission](NOTICE.md) identifies reused material and licences. This copy is for private review.
 
-两版论文共用显示公式、定理编号与参考文献，页码可以不同。第 3 节证明条件投影的均方界，第 4 节处理依赖样本的坐标选择和两组替换，第 5 节完成上界，第 6 节给出同一标架上的真空下界。第 7 节单独处理同一子系统、选态量词与空带。
+对任意固定 $m$，一般态纯度上界的倾斜截断条件已在 Lean 中证明。式 (8.2) 是全谱纯度的上率，式 (1.10) 是闭带的正常数上界。三项共同角度率、式 (8.1) 的联合事件、带内谱质量的超指数界、保真度和四次下界仍由纸面证明给出。没有第 63 题的完整证明或 Comparator 验收。
+
+四份 PDF 各自单语。上表四个 TeX 入口在载入共用正文前设置 `\ifChinese`，由 `\Bi{中文}{English}` 选择一个语言分支。两版论文共用显示公式、定理编号与参考文献，页码可以不同。第 3 节证明条件投影的均方界，第 4 节处理依赖样本的坐标选择和两组替换，第 5 节完成上界，第 6 节给出同一标架上的真空下界。第 7 节单独处理同一子系统、选态量词与空带。第 11 节给出固定模式数下依概率控制选集大小的阈值公式。
 
 ## Reproduction · 独立复现
 
@@ -57,6 +59,6 @@ export SOURCE_DATE_EPOCH=1797033600 TZ=UTC
 uv run --no-project python -B script/check.py --compiled
 ```
 
-Each entry begins with a XeLaTeX engine marker for installations whose `latexmk` already honors it. The script compares bilingual inline formulas, reference keys, theorem and equation numbers, the worked example, table values, PDF metadata, embedded fonts and reference links. The pairing check enumerates finitely many examples from Lemma 10.2. None of these checks replaces the mathematical proof or a proof-assistant build.
+Each entry begins with a XeLaTeX engine marker for installations whose `latexmk` already honors it. The script compares bilingual inline formulas, reference keys, theorem and equation numbers, the worked example, table values, PDF metadata, embedded fonts and reference links. It also enumerates finite pairing examples from Lemma 10.2 and matches the archived declaration names and axiom lists to the twenty queries in the single-import audit. It compares that transcript with its [original build log](lean/record/Delivery.log) and checks the source and transcript digests in the [evidence index](lean/README.md). None of these checks replaces the mathematical proof or a proof-assistant build.
 
 独立审阅只需清单中的文件和清单本身。构建目录、SyncTeX、个人配置及版本库历史不属于交付物。Lean 的复现方法和已有构建记录分列在 [Lean 说明](lean/README.md) 中。打包期间没有启动 Lean 编译或独立内核复验。

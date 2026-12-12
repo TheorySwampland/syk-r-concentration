@@ -1,6 +1,6 @@
 Source   SYK/MarginalAudit.lean
 SHA-256  30976bfa3d249f5483dc6bbcfc0c3f6766832280cd6806afc40653d4fd775452
-Log      verify-EmptyBandAudit.log
+Log      verify-BandFiniteAudit.log
 Status   Target built
 
 info: SYK/MarginalAudit.lean:14:0: @SYK.joinSpin : {m n : ℕ} →
@@ -279,35 +279,3 @@ info: SYK/MarginalAudit.lean:118:0: @SYK.localPurity_mem_Icc : ∀ {m n : ℕ} (
   Eq.{1} (∑ w : ResearchAtlas.Foundation.SYK.Spin n, Complex.normSq (ψ w)) 1 →
     Membership.mem.{0, 0} (Set.Icc.{0} 1 (HPow.hPow.{0, 0, 0} 2 m)) (SYK.localPurity m n h ψ)
 info: SYK/MarginalAudit.lean:119:0: 'SYK.localPurity_mem_Icc' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
-  (hA : A.IsHermitian) (k : ℕ), spectralMean hA.eigenvalues₀ k = (A ^ k).trace.re / ↑(Fintype.card ι)
-  0 < Fintype.card ι →
-    (∀ (i : ι), x i ∉ Set.Icc (-1) 1) →
-      ∀ (u : ℝ), 1 ≤ (1 + 2 * u) * spectralMean x 2 - (2 * u + u ^ 2) * spectralMean x 4 + u ^ 2 * spectralMean x 6
-  0 < u → 1 ≤ (1 + 2 * u) * A - (2 * u + u ^ 2) * B + u ^ 2 * C → A ≤ 1 + u → 2 ≤ B → 1 ≤ u * C
-  [MeasureTheory.IsFiniteMeasure μ] (S : Set Ω) (A B C : Ω → ℝ) {a b c d u : ℝ},
-  0 < u →
-    (∀ ω ∈ S, 1 ≤ (1 + 2 * u) * A ω - (2 * u + u ^ 2) * B ω + u ^ 2 * C ω) →
-      MeanSquareBound μ A 1 a →
-        MeanSquareBound μ B d b →
-          5 / 2 ≤ d →
-            (∀ (ω : Ω), 0 ≤ C ω) →
-              MeasureTheory.Integrable C μ → ∫ (ω : Ω), C ω ∂μ ≤ c → μ.real S ≤ a / u ^ 2 + 4 * b + u * c
-  0 < n →
-    ∀ {J : ResearchAtlas.Foundation.SYK.Quartet n → ℝ},
-      ¬(ResearchAtlas.Atlas0063SykStrongSubsystemEth.bandStates n J).Nonempty →
-        ∀ (u : ℝ), 1 ≤ (1 + 2 * u) * evenMoment n 2 J - (2 * u + u ^ 2) * evenMoment n 4 J + u ^ 2 * evenMoment n 6 J
-  0 < n →
-    EmptyBandMoments n →
-      ∀ {u : ℝ},
-        0 < u →
-          (ResearchAtlas.Foundation.SYK.couplingLaw n).real
-              {J | ¬(ResearchAtlas.Atlas0063SykStrongSubsystemEth.bandStates n J).Nonempty} ≤
-            2 / ↑((2 * n).choose 4) / u ^ 2 + 4 * (240 / ↑((2 * n).choose 4)) + u * 15
-    EmptyBandMoments (ResearchAtlas.Foundation.SYK.spinCount j)) →
-  Filter.Tendsto
-    (fun j =>
-      (ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
-        {J |
-          ¬(ResearchAtlas.Atlas0063SykStrongSubsystemEth.bandStates (ResearchAtlas.Foundation.SYK.spinCount j)
-                J).Nonempty})
-    Filter.atTop (nhds 0)
