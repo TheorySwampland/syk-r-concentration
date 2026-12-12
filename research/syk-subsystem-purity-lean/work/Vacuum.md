@@ -2,7 +2,7 @@
 
 ## 核验状态
 
-2026-12-12 04:00 UTC。真空部分启动于 03:42 UTC。新增证明源码 814 行，另有审核入口 65 行，按物理文件计。仅有第一轮 [Vacuum.lean](../output/SYK/Vacuum.lean) 初编记录（批次 `1797047236683103000`，4.6 秒），因复数偏序、单元矩阵展开、定义可见性和改写位置等未通过，源码已修订。Owner 调整优先级后暂停提交构建。**修订版及其它模块均待实编、公理和声明核验，暂不计为通过。** 先核验 [VacuumAudit.lean](../output/SYK/VacuumAudit.lean) 的两份证明模块，再核验 [VacuumMaximumAudit.lean](../output/SYK/VacuumMaximumAudit.lean) 的有限尺寸附加结论。单元锁与队列服从 Owner 最新指示。
+真空的 [确定性代数](audit/VacuumAudit.txt)、[逐对概率](audit/PairAudit.txt)、[大偏差下界](audit/VacuumLimitAudit.txt) 与 [单模有限尺寸极值](audit/VacuumMaximumAudit.txt) 均通过。精确分布见 [Beta 尾界](audit/PairBetaAudit.txt)。下方另列的变分备选稿不参与正式证明。
 
 ## 确定性下界
 

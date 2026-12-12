@@ -58,22 +58,22 @@ The finite-dimensional proof bounds the real part of the product of two ordered 
 
 10 个证明模块共 1,129 行，另计 4 个核验模块。上述 22 个声明的 `#print axioms` 均只列出 `propext`、`Classical.choice`、`Quot.sound`。每次合并构建中其它模块当时有错误，表格仅记录单独通过的模块。本组不对应整个 Atlas Challenge，未运行整题 Comparator。构建方式见 [项目恢复说明](../output/README.md)。
 
-## 续接
+## 概率接口
 
-截至 2026-12-12 03:56 UTC，[AdaptiveTest](../output/SYK/AdaptiveTest.lean) 与 [ResidualCutoff](../output/SYK/ResidualCover.lean) 已提交主端等待 [AdaptiveAudit](../output/SYK/AdaptiveAudit.lean) 增量核验。两模块增加 303 行待验源码。前者按固定有限维子空间的正交基处理随残差自适应选取的测试列，后者从可测好事件内逐样本的 `HasResidualFrame` 转到统一倾斜上界及指数尾。未证明完整旋转几何、真实系综的概率结论或原题。
+[AdaptiveTest](../output/SYK/AdaptiveTest.lean) 控制位于固定有限维子空间的依样本测试列，[ResidualCover](../output/SYK/ResidualCover.lean) 从可测好事件中的见证得到统一倾斜上界。[7 项传递公理](audit/AdaptiveAudit.txt) 已核到标准三项。
 
 ## 上界接续
 
-2026-12-12 04:20 UTC。按降优先级指令，以下部分仅作源码、数学与接口核对，未由本分支再次运行 Lean。已验收结果止于上表。需区分实际通过的 `purity_le_of_residual_tests` 与依赖下列接头的 `goodTilt`。
+`purity_le_of_residual_tests` 是逐点不等式。以下各步完成其所需测试，并在 [倾斜上界](audit/GoodTiltAudit.txt) 验证 `goodTilt`。
 
-* **先核对小模块。** [AdaptiveTest](../output/SYK/AdaptiveTest.lean) 和 [ResidualCutoff](../output/SYK/ResidualCover.lean) 的单独入口为 [AdaptiveAudit](../output/SYK/AdaptiveAudit.lean)。`adaptive_residual_tail` 假设测试位置固定、早先替换列落在一个固定的秩至多 $H$ 的子空间、这些列长度至多 $C\ge1$。它们可以任意依赖残差。正交基展开一个位置，若复模超过 $\varepsilon$，至少有一个基方向的测试超过 $\varepsilon/((H+1)C)$。以 $H+1$ 代替 $H$ 允许零空间。对 $|J|$ 个先前位置归纳，损失不超过 $[(H+1)((H+1)C)^2]^{|J|}$。这里不把条件二阶矩假设移到依样本选择的向量上。
+* **自适应测试。** [AdaptiveTest](../output/SYK/AdaptiveTest.lean) 和 [ResidualCutoff](../output/SYK/ResidualCover.lean) 的单独入口为 [AdaptiveAudit](../output/SYK/AdaptiveAudit.lean)。`adaptive_residual_tail` 假设测试位置固定、早先替换列落在一个固定的秩至多 $H$ 的子空间、这些列长度至多 $C\ge1$。它们可以任意依赖残差。正交基展开一个位置，若复模超过 $\varepsilon$，至少有一个基方向的测试超过 $\varepsilon/((H+1)C)$。以 $H+1$ 代替 $H$ 允许零空间。对 $|J|$ 个先前位置归纳，损失不超过 $[(H+1)((H+1)C)^2]^{|J|}$。这里不把条件二阶矩假设移到依样本选择的向量上。
 * **固定一列。** [ColumnSurrogate](../output/SYK/ColumnSurrogate.lean) 以 `colTrial` 保留原来的 $F_S$、$X_{\ell j}$、$\alpha_j$，仅在 Riesz 向量与投影项里替换第 $i$ 列。令其输入为 $b_i$ 得到 $p_{ij}=b_{j\mid i}$。差值包含 $-X_{ij}g_i$。[SurrogateBound](../output/SYK/SurrogateTest.lean) 的 `colSurrogate_error` 为式 (17) 给出显式估计。参数 $k=2c$、$\|g_i\|,\|\Gamma g_i\|\le T$、全部余项模长至多 $\varepsilon$ 时，误差至多 $kT(|L_{ji}|+|X_{ij}|)+k2^{2m}\varepsilon$。
 * **条件依赖与秩。** [SurrogateSpan](../output/SYK/SurrogateTest.lean) 中 $d=2m$。固定其余列后，$b_i$ 落在其余列与所有 $B_{S,i}$ 张成的空间内，使用至多 $d+2^d$ 个生成元。每一对 $(j,S)$ 再取一个常量和该空间在两槽线性映射下的像，给出共同秩界 $H=d+2^d+d2^d(d+2^d+1)$。把长度大于 4 的 $p_{ij}$ 置零仍属于此空间。若 $\|b_j\|\le2$，该操作不增加它与 $b_j$ 的距离。[SurrogateMeasurable](../output/SYK/SurrogateTest.lean) 给出可测性，[SurrogateTest](../output/SYK/SurrogateTest.lean) 将 $C=4$ 的自适应估计作用于倾斜标架纤维。这里 $H$ 不随总自旋数增长，足以令每项的代价趋零。
 * **固定标架测试。** [FixedProbe](../output/SYK/FixedProbeTail.lean) 与 [FixedProbeTail](../output/SYK/FixedProbeTail.lean) 对接 Tilt 分支的 `colPred_cutoff_tail`、`pairRemainder_tail`，以及这里的 `colProbe_tail`。容差 $0<t<1$，长度测试以 $t/2$ 代入，故 $\|b_i\|^2\le Y(c)+t$，从而 $T=3$ 足够。两槽误差以 $\varepsilon=t/(2c2^{2m}+1)$ 代入。按 $i$、$(i,j,S)$、$(i,S,J)$ 取三个有限并集。目标 `uniform_fixed_probe` 的状态类型正是 `{ρ : Density n // Quadratic.Good n ρ}`。
-* **有限旋转与最终接口。** [ResidualCover](../output/SYK/ResidualCover.lean) 只对紧的小矩阵对取有限旋转列表。选组后若同组 $|L_{ji}|+|X_{ij}|\le2t$，则同组误差至多 $6c(2t)+t$。取 $t=\eta/(12c+1)$ 使它不超过 $\eta$。所有旋转分别保持原测度并保持纯度，因而也保持倾斜概率。取有限交后逐点选组，免去可测选基。[ProbePenalty](../output/SYK/GoodTilt.lean) 保留两个矩阵项的指标次序。[GoodTilt](../output/SYK/GoodTilt.lean) 的目标为 `SYK.Tilt.goodTilt m hm : SYK.Quadratic.GoodTilt m` 及 `SYK.Tilt.haar_purity_upper`。后者包含方差分解和对数矩转移，目标量词是对固定 $m,r,\eta$，充分大的每个 $n$ 上同时覆盖所有输入密度矩阵。未完成核验前，这些只作为证明草稿。
+* **有限旋转与最终接口。** [ResidualCover](../output/SYK/ResidualCover.lean) 只对紧的小矩阵对取有限旋转列表。选组后若同组 $|L_{ji}|+|X_{ij}|\le2t$，则同组误差至多 $6c(2t)+t$。取 $t=\eta/(12c+1)$ 使它不超过 $\eta$。所有旋转分别保持原测度并保持纯度，因而也保持倾斜概率。取有限交后逐点选组，免去可测选基。[ProbePenalty](../output/SYK/GoodTilt.lean) 保留两个矩阵项的指标次序。[GoodTilt](../output/SYK/GoodTilt.lean) 的目标为 `SYK.Tilt.goodTilt m hm : SYK.Quadratic.GoodTilt m` 及 `SYK.Tilt.haar_purity_upper`。后者包含方差分解和对数矩转移，目标量词是对固定 $m,r,\eta$，充分大的每个 $n$ 上同时覆盖所有输入密度矩阵。该接口已通过。
 
-**恢复顺序。** 本分支的扩展置于 [draft/TwoCopy/SYK](../draft/TwoCopy/SYK/)。在隔离恢复副本中保留 `output` 已有文件，将这些源文件按同名模块映射至 `SYK/`，其它分支草稿也遵循其模块名。先核 `AdaptiveAudit`。再配合 `TiltColumn` 核 `ColumnSurrogate`、`SurrogateSpan`、`SurrogateBound`，配合 `TiltBound` 核 `SurrogateMeasurable`、`SurrogateTest`。随后接入 `AdaptiveCover`、`TiltPairTail`、`MomentQuadraticTail`、`TiltPairL`、`ParsevalGradient` 和 `BlockAction`、`BlockData`。最终 [GoodTiltAudit](../output/SYK/GoodTiltAudit.lean) 是此链的类型与传递公理入口。编译由主端按 [单元入口](../ENTRY.md) 的资源约束安排。
+[代用列](../output/SYK/ColumnSurrogate.lean)、[测试尾界](../output/SYK/SurrogateTest.lean)、[固定标架事件](../output/SYK/FixedProbeTail.lean) 与 [最终上界](../output/SYK/GoodTilt.lean) 均已纳入正式项目。
 
 **核验摘录。** 追加核查的完整声明分别见 [ReplacementAudit](audit/ReplacementAudit.txt)、[AtlasReplacementAudit](audit/AtlasReplacementAudit.txt) 和 [ResidualAudit](audit/ResidualAudit.txt)。这些日志覆盖替换引理、确定性推论及固定测试的条件估计，不覆盖上述新增扩展。
 
-2026-12-12 04:21 UTC 的静态核对从 `SYK.GoodTiltAudit` 出发，按模块名合并单元内正式源码与各分支草稿。可追到 100 个 `SYK` 模块，未见本地导入缺失或循环，引用的 Mathlib 模块在锁定版本可找到。此次还比对了 `pairRemainder_tail`、`colL_eq_contractionL`、`colH_inner_flip`、`samplePurity_testedFrame` 与 `penalty_le_of_blockTest` 的参数次序。该检查不替代 Lean 构建。待验扩展正文共 1,479 行，其中前两模块 303 行，`draft/TwoCopy/SYK/` 内另有 1,176 行。审计源码另计。
+[小矩阵与右作用](audit/BlockDataAudit.txt) 和 [最终倾斜](audit/GoodTiltAudit.txt) 覆盖这一扩展的 23 项类型和公理。

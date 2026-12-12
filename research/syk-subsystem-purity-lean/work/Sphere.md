@@ -1,6 +1,6 @@
 # 球面、标架和单模式纯度
 
-2026-12-12 04:01 UTC，lean-63。此页区分曾通过的模块、接续源码和实际完成的审计。之后的核验如有更新，见 [STATE.md](STATE.md)。
+本页列出球面部分的精确估计，最早版本与当前结果分别记录。交付范围见 [状态](STATE.md)。
 
 ## 结论边界
 
@@ -10,8 +10,8 @@
 * [Sphere](../output/SYK/Sphere.lean) 的 `sphere_tail` 适用于 $d\ge1,\ \|v\|\le1,\ x>0$。用双曲余弦的非负偶数级数和 Markov 不等式，得到 $\Pr(|\langle v,U\rangle|>x)\le 2\exp(-d x^2/2)$，不要求奇数矩为零。对应[选态稿](../input/original/selected-subsystem-eth.md)式 (1)。
 * [SphereBeta](../output/SYK/SphereBeta.lean) 的 `sphere_inner_sq_law` 在 $d\ge2$、单位 $v$ 下识别坐标平方为 $\operatorname{Beta}(1/2,(d-1)/2)$。两边的原点矩相同，利用有界变量的复 MGF 幂级数和 Mathlib 分布唯一性。对 $d\ge3$、$0\le a<b<1$，`sphere_interval_mass` 给出 $\Pr(a<|\langle v,U\rangle|<b)\ge (b^2-a^2)(1-b^2)^{d/2}/2$。对应[角度稿](../input/angular.md)式 (17) 后的真空构造，使用固定开区间，随后令端点靠近阈值。
 * [SphereFrame](../output/SYK/SphereFrame.lean) 与 [SphereHaar](../output/SYK/SphereHaar.lean) 在原概率空间证明 `RightFrame.independent_map`、`independent_integral` 和 `independent_sections`。右乘替换某列的反射时，其余支撑列的张成空间 $K$ 保持不动。取 $K^\perp$ 上的独立 Haar 逆像后，`haar_radial` 提供偶矩条件。对每个原标架只需存在一个单位球内的表示向量，不要求其随标架可测。随机替换映射本身联合可测。支撑 $s$ 的余空间维数为 $\dim E-|s|+1$，可用 `frame_multilinear_tail` 或更一般的 `frame_tail_of_component`。这里是 $O(E)$ 的 Haar 标架，正向修正与保宇称提升由其它模块负责。
-* [SphereCoefficient](../output/SYK/SphereCoefficient.lean) 将上述抽象上界应用于 Atlas 的 `gamma` 和任意正半定、迹一矩阵。取排序支撑的第一项作新方向。由 `frameCoeff_abs_le_one` 和 `frameCoeff_gamma_update` 得有界线性表示，不需要输入为单一本征向量。`rotatedPrefix_tail` 把指数换成选态稿式 (3) 所需的 $N-2m+1$，尚须配合 Parseval、可测选集、单谱和保律才是式 (6)。
-* [SphereSharp](../output/SYK/SphereSharp.lean) 与 [SphereOne](../output/SYK/SphereOne.lean) 给出单模式候选。对 $b>0$、$0\le q<1$，令 $p$ 为 $\operatorname{Beta}(1/2,b)$ 密度。换元 $z=q+(1-q)u\ge u$ 时，$z^{-1/2}\le u^{-1/2}$ 且 $1-z=(1-q)(1-u)$，故 $(1-q)p(z)\le(1-q)^b p(u)$。积分得 $\Pr(X^2>q)\le(1-q)^{(d-1)/2}$，其中 $X$ 是长度至多一的测试向量与球面随机向量的内积。单模宇称平均后只有恒等项和二阶项，故 $D=1+F_{\{0,1\}}^2$。固定一列后 $d=2n-1$，因而在 $n\ge2$、$1\le t<2$ 时任意混态均有 $\Pr(D>t)\le (2-t)^{n-1}$。对应[纯度稿](../input/purity.md)式 (2) 的单模式上界，`one_purity_upper` 中每个尺寸的态可以不同，速率按 $2n$ 归一。不能从一列界推出一般模式数的最优率。
+* [SphereCoefficient](../output/SYK/SphereCoefficient.lean) 将上述抽象上界应用于 Atlas 的 `gamma` 和任意正半定、迹一矩阵。取排序支撑的第一项作新方向。由 `frameCoeff_abs_le_one` 和 `frameCoeff_gamma_update` 得有界线性表示，不需要输入为单一本征向量。`rotatedPrefix_tail` 把指数换成选态稿式 (3) 所需的 $N-2m+1$，配合 Parseval、可测选集、单谱和保律得到 [式 (6)](Selected.md)。
+* [SphereSharp](../output/SYK/SphereSharp.lean) 与 [SphereOne](../output/SYK/SphereOne.lean) 给出单模式估计。对 $b>0$、$0\le q<1$，令 $p$ 为 $\operatorname{Beta}(1/2,b)$ 密度。换元 $z=q+(1-q)u\ge u$ 时，$z^{-1/2}\le u^{-1/2}$ 且 $1-z=(1-q)(1-u)$，故 $(1-q)p(z)\le(1-q)^b p(u)$。积分得 $\Pr(X^2>q)\le(1-q)^{(d-1)/2}$，其中 $X$ 是长度至多一的测试向量与球面随机向量的内积。单模宇称平均后只有恒等项和二阶项，故 $D=1+F_{\{0,1\}}^2$。固定一列后 $d=2n-1$，因而在 $n\ge2$、$1\le t<2$ 时任意混态均有 $\Pr(D>t)\le (2-t)^{n-1}$。对应[纯度稿](../input/purity.md)式 (2) 的单模式上界，`one_purity_upper` 中每个尺寸的态可以不同，速率按 $2n$ 归一。不能从一列界推出一般模式数的最优率。
 
 ## 上游使用
 
@@ -23,7 +23,7 @@
 
 * 截至 03:49 UTC，已实际构建的 5 个球面模块合计 1,024 行，含上述适配。各模块最近的成功构建分别为 SphereMoment 2.6 秒、Sphere 3.2 秒、SphereFrame 2.7 秒、SphereBeta 3.3 秒、SphereHaar 2.3 秒。包含其它请求的联合 Lake 进程均有失败，故不能称整批通过。原始输出节选见 [prior.log](../draft/Sphere/prior.log)。
 * 随后为锐尾抽出 `lastLinear_of_component`，并开放两条密度计算、加上 `beta_region_mass`。两份旧文件按本轮编辑逆推，见 [prior.patch](../draft/Sphere/prior.patch) 与 [prior.sha256](../draft/Sphere/prior.sha256)，仅用于区分先前构建与当前版本。补丁方向从本阶段源码回到早先版本，已逐行核对补丁上下文和目标 SHA-256。该哈希只核对还原文件，未在还原后另行运行 Lean。
-* 截至 04:01 UTC 共 1,473 行证明源码和 60 行核验入口，含原来的 5 模块、两个上游适配，无整文件外部源码拷贝计入。当前源码仍待核验。此前 `SphereCoefficient` 的复数偏序作用域与维数改写报错已据日志修改。新增锐尾和单模式尚未编译。Owner 暂缓子代理编译后未再提交任务，未取得完整类型及公理核验输出。[SphereAudit](../output/SYK/SphereAudit.lean) 覆盖球面及 Clifford 上尾，[SphereOneAudit](../output/SYK/SphereOneAudit.lean) 覆盖锐尾与单模式。后续由主端按当时有效资源要求单次核验。本文不将计划审计视作已经通过。
+* 正式版已通过 [球面及 Clifford 尾界](audit/SphereAudit.txt) 和 [锐尾与单模上界](audit/SphereOneAudit.txt)。对应 Beta 区域质量、任意混态和逐尺寸量词均已核验。
 * 本部分没有导入 Challenge。结果只涉及球面与 Haar 旋转，未处理闭带、简并及空带概率。不能独立交付 Atlas 全题或将单模式结论推广至全部固定模式数。
 
 ## Manuscript note

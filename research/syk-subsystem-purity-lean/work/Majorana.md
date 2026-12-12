@@ -12,7 +12,7 @@
 
 * [Majorana](../output/SYK/Majorana.lean) 的 `jwPhase_toggle` 给出零基编号下翻转 $j$ 改变第 $a$ 个振幅符号的充要阈值 $2j<a$。`majorana_hermitian`、`majorana_mul_self`、`majorana_anticommute`、`parity_majorana` 和 `majorana_pair` 提供 [选态稿](../input/original/selected-subsystem-eth.md) 式 (1)–(2) 与 [角度稿](../input/angular.md) 真空段共享的模型基础。
 * [Word](../output/SYK/Word.lean) 的 `trace_wordOf_orthogonal` 只要求有限维 Hermitian 对合两两反对易，生成元数为偶数，支撑集按固定线性序排列。生成元逐个共轭所得的符号区分各支撑。迹内积对角元为矩阵维数，未归一化。这是 [纯度稿](../input/purity.md) 式 (2) 前的 Clifford 展开的正交部分。
-* `quartic_pair` 给出原始四次乘积为 $-Z_i Z_j$，与 Hamiltonian 的整体负号相消。`exists_pair_separating` 给出 [有限维原稿](../input/original/finite-n-foundation.md) “A commuting subspace” 的正宇称符号分离，前提是自旋数为奇数。它只提供单谱见证所需的分离点。判别式及高斯零集仍需另外证明。
+* `quartic_pair` 给出原始四次乘积为 $-Z_i Z_j$，与 Hamiltonian 的整体负号相消。`exists_pair_separating` 给出 [有限维原稿](../input/original/finite-n-foundation.md) “A commuting subspace” 的正宇称符号分离，前提是自旋数为奇数。它只提供单谱见证所需的分离点。结式及高斯零集的证明见 [单谱](Spectrum.md)。
 
 ## 正宇称迹
 
@@ -33,18 +33,18 @@ $$
 
 ## 过渡到空带估计
 
-下列部分在 2026-12-12 04:01 UTC 仍待总端核验。此处记录手稿到源码的对应，避免把源码存在当作证明完成。
+四次迹、空带估计和交叉符号现已在保留的原模型中核验。可查 [四次与六次矩](audit/QuarticAudit.txt) 和 [重叠公式](audit/MajoranaOverlapAudit.txt)。
 
 * [QuarticCrossing](../output/SYK/QuarticMoment.lean) 定义 `crossingSign`。任意两项对易或反对易，不相交时一定对易。固定第一项后，与之相交的四元组数至多 $4\binom{N-1}{3}$。因 $N\binom{N-1}{3}=4\binom N4$，相交比例至多 $16/N$，故平均符号至少 $1-32/N$。
 * [QuarticWick](../output/SYK/QuarticMoment.lean) 用 `integral_eval_mul_prod_pi_gaussianReal` 保留重复指标的三类四阶配对。一般坐标乘积的期望由递推可知非负。逐项取酉矩阵有序乘积的迹实部上界，得到任意非交换酉矩阵高斯和的非负整数次迹矩上界，见 `Wick.trace_pow_integral_le`。六阶右侧在标量和上施用 `integral_clm_mul_prod_pi_gaussianReal` 三次得到 $15M^3$，再除以 $M^3$。
 * [QuarticMoment](../output/SYK/QuarticMoment.lean) 中 `evenMoment_four_formula` 对应两个平面配对与一个交叉配对。`evenMoment_four_bounds` 的目标为 $3-32/N\le \mathbb E\tau H^4\le 3$。`evenMoment_four_lower` 取 $N\ge 64$，供空带论证使用 $5/2$ 的固定门槛。`evenMoment_six_upper` 的目标是 $\mathbb E\tau H^6\le15$。`evenMoment_integrable` 明示这些迹矩的可积性。
-* [符号与极限补充稿](../output/SYK/MajoranaOverlap.lean) 继续把矩阵定义的交换符号写为 $(-1)^{|I\cap K|}$，提出与手稿逐字对应的交叉项公式及期望趋于 3 的声明。此文件单独存放，未编译。
+* [符号与极限](../output/SYK/MajoranaOverlap.lean) 把矩阵定义的交换符号写为 $(-1)^{|I\cap K|}$，并证明交叉项公式及四阶迹期望趋于 3。
 * [QuarticAudit](../output/SYK/QuarticAudit.lean) 是这三份增量的类型与公理检查入口。四次矩方差和从矩到空带概率的桥梁由独立的 EmptyBand 文件完成。
 
 ## 核验记录
 
-2026-12-12 03:44 至 03:52 UTC 分批构建。Majorana、Word、QuarticTrace 共 780 行自写 Lean 源码，另有 525 行移植与 52 行 [MajoranaAudit](../output/SYK/MajoranaAudit.lean)。审计中的 20 条声明均仅依赖 `propext`、`Classical.choice`、`Quot.sound`，包含两个直接复用的高斯递推。核对 [完整类型和公理输出](../draft/MajoranaAudit.log)。这些声明的构建行来自组合批次，整个批次另有未通过的模块。QuarticCrossing 此前仅有私有乘积符号引理留下化简目标，已改写，尚未重核。根据降优先指令不另行排队。上述证明未声称整题成立，未对 Atlas 的整题声明执行 Comparator。
+Majorana、Word、QuarticTrace 含 780 行本地源码，另有 TauCeti 高斯递推适配。[20 条声明](audit/MajoranaAudit.txt) 均仅依赖 `propext`、`Classical.choice`、`Quot.sound`，含两个直接复用的高斯递推。后续 [实际空带结论](audit/EmptyBandLimitAudit.txt) 用到相同四元组正交公式。原题的零极限未提交 Comparator。
 
 ## English note
 
-The spin chain uses the original Atlas matrices. The full-space trace pairing of ascending Clifford words is diagonal, with diagonal entry $2^n$. On the positive sector, a spare generator makes the parity-weighted trace of any two quartic words vanish for $2n>8$. The restricted matrices therefore retain orthogonality with diagonal entry $2^{n-1}$. The finite second-moment identity keeps the exact binomial normalization. These statements hold before the random couplings are drawn. The higher-moment files are separate and pending verification.
+The spin chain uses the original Atlas matrices. The full-space trace pairing of ascending Clifford words is diagonal, with diagonal entry $2^n$. On the positive sector, a spare generator makes the parity-weighted trace of any two quartic words vanish for $2n>8$. The restricted matrices therefore retain orthogonality with diagonal entry $2^{n-1}$. The finite second-moment identity keeps the exact binomial normalization. These statements hold before the random couplings are drawn. The higher moments and the exact intersection sign are verified separately in the same representation.

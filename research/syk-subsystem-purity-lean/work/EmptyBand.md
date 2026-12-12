@@ -75,7 +75,7 @@ For the alternative variance proof, set $P_i=\tau(V_iH^3)$ and $R=T_4-\mathbb E 
 | 模块 | 关键声明 | 数学内容 |
 | --- | --- | --- |
 | [EmptyBandCore](../output/SYK/EmptyBand.lean) | `spectralMean_eq_trace`, `empty_spectral_inequality`, `measureReal_empty_of_moments` | 实迹与谱平均、逐点多项式估计、一般测度上的概率界 |
-| [EmptyBand](../output/SYK/EmptyBand.lean) | `empty_band_moment_inequality`, `empty_band_bound`, `empty_band_tendsto_of_moments` | 真实谱，暂以 `EmptyBandMoments` 为显式条件 |
+| [EmptyBand](../output/SYK/EmptyBand.lean) | `empty_band_moment_inequality`, `empty_band_bound`, `empty_band_tendsto_of_moments` | 真实谱，`EmptyBandMoments` 在本步作为显式条件，随后由 `empty_band_moments` 证明 |
 | [GaussianTrace](../output/SYK/GaussianTrace.lean) | `Gauss.integral_coord_mul`, `Gauss.integral_sq_diagQuad` | 原始高斯坐标乘积律、积分分部、对角二次型 |
 | [EmptyBandSecond](../output/SYK/EmptyBandSecond.lean) | `evenMoment_second_l2` | $\mathbb E(T_2-1)^2=2/M$，使用 [QuarticTrace](../output/SYK/QuarticTrace.lean) |
 | [TraceAlgebra](../output/SYK/TraceVariance.lean) | `Gauss.current_sum_sq_le`, `Gauss.sum_curvature`, `Gauss.sum_sq_divWeight` | Bessel 及对角化 |
@@ -88,7 +88,7 @@ For the alternative variance proof, set $P_i=\tau(V_iH^3)$ and $R=T_4-\mathbb E 
 
 * 使用 [TauCeti 一维积分分部](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/Probability/Distributions/Gaussian/IntegrationByParts/Basic.lean) 与 [坐标重抽样](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/Probability/Distributions/Gaussian/MomentRecursion.lean) 的本地最小移植，见 [代码](../output/TauCeti/Probability/Distributions/Gaussian/MomentRecursion.lean) 与 [许可](../output/license/TauCeti)。坐标分部恒等式推广到满足显式可积性条件的任意实值可微测试函数。
 * [TauCeti 的有界求导版本](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/Probability/Distributions/Gaussian/Poincare.lean) 不能直接用于四次多项式。[完整版本](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/Probability/Concentration/Poincare/Gaussian/Basic.lean) 依赖光滑截断、张量化与等距推前。[GDM GaussianMoments](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Probability/Moments/GaussianMoments.lean) 给欧氏范数四阶矩，但这里还需要有权对角形式的精确方差。上式的直接积分分部可共用已经引入的上游片段。
-* 截至 2026-12-12 03:59 UTC，上游 `MomentRecursion` 和 `SYK.QuarticTrace` 在批次 `1797047155241631000` 通过编译。该批 `EmptyBandCore` 报错两处，已补 `Pi.pow_apply` 与明确被积函数，尚待复编。其余新写的空带链尚未验收。[EmptyBandAudit](../output/SYK/EmptyBandAudit.lean) 仅导入偏迹审计和带矩条件的空带极限。[EmptyBandSecondAudit](../output/SYK/EmptyBandSecondAudit.lean) 单独检查二次型与二阶矩。[EmptyBandLimitAudit](../output/SYK/EmptyBandLimitAudit.lean) 合并上述检查与最终候选链。后续只由主端按 Owner 的最新队列安排核验。所有未核验结论按稿件处理。
+* 早期对谱平均和积分的两处类型改写已修复，完整核验见下节。
 
 ## 验收
 

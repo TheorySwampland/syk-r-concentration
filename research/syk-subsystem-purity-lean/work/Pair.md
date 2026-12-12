@@ -4,7 +4,7 @@
 
 ## 核验范围
 
-2026-12-12 03:49 UTC 左右，单线程增量日志 `1797047236683103000` 第 378 行显示 `✔ [6803/6824] Built SYK.PairFrame (3.3s)`。该批次另有其它模块失败，不能称整批通过。此后本端遵从 Owner 的排队调整，不自行排入编译。`PairFrame` 已编译，其余本页所列模块及公理清单在本次记录时仍待主端核验。2026-12-12 04:01 UTC 时 Pair 系列共 1,037 行，其中 969 行为自写源码和说明，另有 68 行审计入口。后续以主端最新构建与公理记录为准。
+有限维单对、任意固定模式数的逐对归纳、真空下界及单模精确 Beta 尾均已核验。原分支拆分后的同一证明见 [模块索引](Module.md)，各结论按下表的声明区分。
 
 | 模块 | 主要声明和证明用途 |
 | --- | --- |
@@ -16,9 +16,9 @@
 | [PairVacuum](../output/SYK/PairVacuum.lean) | `SYK.vacuum_purity_base` 含固定真空和正前因子。`vacuum_purity_exp_lower` 保留固定真空的指数下界。`vacuum_purity_witness` 接入 `PurityWitnessLower`。 |
 | [PairOneRate](../output/SYK/PairOneRate.lean) | 单模精确角度率，真实正宇称全谱指数界，含空带项的有限样本上界及假设 `EmptyBandVanishes` 的极限。 |
 | [PairBeta](../output/SYK/PairBeta.lean) | `Pair.skew_square_law` 给任意 Borel 集的精确 Beta 概率。`one_mode_sup_beta` 结合 [VacuumMaximum](../output/SYK/VacuumMaximum.lean) 的有限维随机序比较，得到整个单模尾函数。 |
-| [PairAudit](../output/SYK/PairAudit.lean)、[PairOneAudit](../output/SYK/PairOneAudit.lean)、[PairBetaAudit](../output/SYK/PairBetaAudit.lean) | 多对几何、单模极限与有限维等式的独立类型与传递公理命令。待主端按在用的单队列规则检查。 |
+| [PairAudit](audit/PairAudit.txt)、[PairOneAudit](audit/PairOneAudit.txt)、[PairBetaAudit](audit/PairBetaAudit.txt) | 多对几何、单模极限与有限维等式，共 22 次传递公理检查，均为标准三项。 |
 
-短编可先检查 `+SYK.Pair` 的前缀几何部分；`+SYK.PairAudit` 同时依赖 `SYK.Purity`、`SYK.VacuumPair` 和 `SYK.MomentWitness`。本页不把备好的 `#print axioms` 命令当作已取得的审计结果。
+[VacuumLimitAudit](audit/VacuumLimitAudit.txt) 从径向参数换回任意纯度阈值。[ResultAudit](audit/ResultAudit.txt) 给出了真空概率和最坏概率的相同极限。
 
 ## 推导
 
@@ -48,7 +48,7 @@ $$
 
 在 $n\ge 2$ 时，真空的 $D-1$ 条件于首列精确服从 $\operatorname{Beta}(1/2,n-1)$。因为 $Ju_0$ 在首列的正交补中已经是单位向量，其坐标平方是 $2n-1$ 维欧氏空间的球面坐标平方。任意态只能缩短同一坐标的测试向量，故对每个实数 $r$，所有混态中最大的单模尾概率恰为该 Beta 律在 $(r-1,\infty)$ 上的质量。此结论保留严格不等号。它进一步给出任意态一致的单模角度率 $\tfrac12\log(2-r)$，$1<r<2$。
 
-[PairOneRate](../output/SYK/PairOneRate.lean) 的角度极限直接使用 [SphereOne](../output/SYK/SphereOne.lean) 和单对区间下界；有限维 Beta 等式单独成支。对 $N=8k+2$、$n=N/2$，取 $1\le r<2$ 和 $0\le u<1$，候选有限样本界为
+[PairOneRate](../output/SYK/PairOneRate.lean) 的角度极限直接使用 [SphereOne](../output/SYK/SphereOne.lean) 和单对区间下界；有限维 Beta 等式单独成支。对 $N=8k+2$、$n=N/2$，取 $1\le r<2$ 和 $0\le u<1$，已验证的有限样本界为
 
 $$
 \begin{aligned}
@@ -59,11 +59,11 @@ $$
 \end{aligned}
 $$
 
-第二行是说在原题约定下，空带仍单列失败一次。只有另证空带概率趋零后，才能对 $u=1/\sqrt2+\varepsilon$ 得到所需的正常数界。
+第二行是说在原题约定下，空带仍单列失败一次。[`empty_band_vanishes`](../output/SYK/EmptyBandLimit.lean) 已在题面系综上证明空带概率趋零。[`one_mode_central_band`](../output/SYK/BandFinite.lean) 给出 $1/\sqrt2+\varepsilon$ 处的结论，对每个 $\varepsilon>0$ 都成立。
 
 ## English statement
 
-For fixed $m\ge1$, $1<t<2$, and $\eta>0$, the positive-parity Jordan–Wigner vacuum has, for all sufficiently large $n$, Haar-frame probability at least $\exp\{2n[(m/2)\log(2-t)-\eta]\}$ of normalized reduced purity strictly larger than $t^m$. The argument resamples one column at a time. A new pair costs a factor at least $(s^2-a^2)(1-s^2)^n/4$ for any fixed $\sqrt{t-1}<b<a<s<1$ and a sufficiently small fixed tolerance. The vacuum is a witness for the worst single-state probability. This construction makes no claim that the vacuum occurs as a selected SYK eigenstate. At one mode the candidate exact finite-size tail is the upper tail of a beta distribution with parameters $1/2$ and $n-1$, evaluated at $r-1$. The finite-size formula and the multi-pair induction are pending compilation.
+For fixed $m\ge1$, $1<t<2$, and $\eta>0$, the positive-parity Jordan–Wigner vacuum has, for all sufficiently large $n$, Haar-frame probability at least $\exp\{2n[(m/2)\log(2-t)-\eta]\}$ of normalized reduced purity strictly larger than $t^m$. The argument resamples one column at a time. A new pair costs a factor at least $(s^2-a^2)(1-s^2)^n/4$ for any fixed $\sqrt{t-1}<b<a<s<1$ and a sufficiently small fixed tolerance. The vacuum is a witness for the worst single-state probability. This construction makes no claim that the vacuum occurs as a selected SYK eigenstate. At one mode and $n\ge 2$ the exact finite-size tail is the upper tail of a beta distribution with parameters $1/2$ and $n-1$, evaluated at $r-1$.
 
 ## 复用
 

@@ -2,15 +2,15 @@
 
 ## 核验边界
 
-2026-12-12 04:23 UTC。此处仅记录**待验收的源码和数学推导**。本分支约于 03:44 UTC 开始上游逐行核对。降优先级前的编译申请未进入实际 Lean 构建，之后遵照单队列安排未再提交。`Tilt*` 已构建模块数为零，实际类型、公理输出和 Comparator 结果均为空。下文提到的定理名均指候选源码位置。原稿链接见 [输入及勘误](../input/README.md) 和 [纯度稿](../input/purity.md)，本分支未改动 Atlas 定义，也没有引入 `Challenge`。
+[单列理论](audit/TiltAudit.txt)、[实际标架](audit/TiltBoundAudit.txt) 和 [两列余项](audit/TiltPairAudit.txt) 均已通过，原版 Atlas 模型保持不变。各入口的真实输出含全部参数与传递公理。
 
-| 层次 | 新增正文行 | 审计入口 | 拟检查声明数 |
-| --- | ---: | --- | ---: |
-| 有限维不变球面与二次倾斜 | 见下项合计 | [TiltAudit](../output/SYK/TiltAudit.lean) | 20 |
-| 实际混态、Haar 标架与单列长度 | 前两项共 1,773 | [TiltBoundAudit](../output/SYK/TiltBoundAudit.lean) | 20 |
-| 两列变分、实际余项与 $L$ | 336 | [TiltPairAudit](../output/SYK/TiltPairAudit.lean) | 11 |
+| 层次 | 直接模块 | 审计入口 | 声明数 |
+| --- | --- | --- | ---: |
+| 有限维不变球面与二次倾斜 | TiltStein、Tilt、TiltTransport | [TiltAudit](../output/SYK/TiltAudit.lean) | 20 |
+| 实际混态、Haar 标架与单列长度 | TiltColumn、ParsevalForm、TiltBound | [TiltBoundAudit](../output/SYK/TiltBoundAudit.lean) | 20 |
+| 两列变分、实际余项与 $L$ | TiltPairTail | [TiltPairAudit](../output/SYK/TiltPairAudit.lean) | 11 |
 
-共 15 个正文文件 2,109 行，含注释、导入和下述 OpenAI 适配。另有 3 个审计文件 121 行。4 个上游查阅原件不计入新增正文。静态检查按本单元目录映射展开，3 个审计入口分别能找到 9、43、72 个 `SYK` 模块，计入口本身。未见缺失导入、循环或显式占位，51 对 `#check @...` 与 `#print axioms` 相互配套。静态检查不能判定 Lean 接受证明，也不能判定各声明实际依赖的公理。
+三组 51 项检查均只见标准三项。下列早期文件名按 [模块索引](Module.md) 对应到正式源码。四个上游查阅原件不计入新增正文。
 
 ## 数学结果
 
@@ -31,7 +31,7 @@ $$
               -\frac{N S_a^2}{1+q}\right).
 $$
 
-* 用 $|S_a|\le 2(1+k)\|a\|$、$|dS_a(x)t_a|\le 8(1+k)\|a\|^2$、$1\le\beta$ 和 $1+q\le2$，在 $N>0$、$r\le N+1$ 时，[`Form.residual_secondMoment`](../output/SYK/Tilt.lean) 的候选结论为
+* 用 $|S_a|\le 2(1+k)\|a\|$、$|dS_a(x)t_a|\le 8(1+k)\|a\|^2$、$1\le\beta$ 和 $1+q\le2$，在 $N>0$、$r\le N+1$ 时，[`Form.residual_secondMoment`](../output/SYK/Tilt.lean) 给出
 
 $$
  \mathbb E_{\nu_c}\langle a,g\rangle^2
@@ -42,7 +42,7 @@ $$
 
 * [投影与线性像](../output/SYK/TiltTransport.lean) 对任意含 $\operatorname{im}M$ 的固定子空间 $P$ 求和，得到 $\mathbb E\|\pi_Px-b\|^2\le C\dim P$。对固定线性算子 $L$，则有 $\mathbb E\|Lg\|^2\le C\|L\|_F^2$。这些都是冻结其余列以后的估计。应用时允许为每个固定标架另选 $P$、$L$ 或正交基。
 * [长度界](../output/SYK/TiltTransport.lean) 设 $u=\langle x,b\rangle$、$y=\|b\|^2$。由 $\|Mx\|^2\le q$ 得 $y\le ku-(1+k)u^2$。同时 $|u-y|\le(1+k)\|\pi_Px-b\|$。记 $Y=\max(0,(k-1)/(1+k))$。若 $|u-y|\le\delta^2$，则 $u\le Y+\delta$，进而 $y\le Y+\delta+\delta^2$。这一推导也包括 $k=1$ 和秩零。
-* [实际标架](../output/SYK/TiltBound.lean) 中，`colPred_cutoff_tail` 使用 [精确支撑数与 Gram 构造](../output/SYK/ParsevalForm.lean)。任意 $1\le m\le n$、正交初始标架、任意固定混态、$c\ge0$ 及 $\delta>0$ 时，候选界为
+* [实际标架](../output/SYK/TiltBound.lean) 中，`colPred_cutoff_tail` 使用 [精确支撑数与 Gram 构造](../output/SYK/ParsevalForm.lean)。任意 $1\le m\le n$、正交初始标架、任意固定混态、$c\ge0$ 及 $\delta>0$ 时，界为
 
 $$
  \nu_c\{\|b_i\|^2>Y+\delta+\delta^2\}
@@ -61,14 +61,14 @@ $$
 
 ## 原稿对应
 
-| 原稿 | 候选源码及范围 |
+| 原稿 | 已核验源码及范围 |
 | --- | --- |
 | (3)–(5) | [TiltColumn](../output/SYK/TiltColumn.lean) 的 `colRep_inner` 给全空间 Riesz 表示，`colFixed_update` 给不变的 $A_i$。[TiltFibre](../output/SYK/TiltBound.lean) 的 `pull` 在冻结列的正交补上作投影，`column_fibre` 对所有新列输入给出质量、平方和、梯度和预测向量四个等式。用到了 `frame_column_le_half`。 |
 | (6)–(7) 与 (17) | [TiltPair](../output/SYK/TiltPairTail.lean) 复用 [双列置首](../output/SYK/RotationGradient.lean)。同一置换符号进入 `pairScale` 与余项，固定次序为 $j,i$。[TiltPairL](../output/SYK/TiltPairTail.lean) 的 `colL_eq_contractionL` 通过删除和重插两个下标得到 (7)，含 $L_{ii}=0$。 |
 | (10)–(13) | 用球面分部积分直接得到 (11) 残差的二阶矩和 (12) 的有限尾界。没有形式化 (10) 再给定 $z_i$ 时的条件分布，也未重演 (13) 的 Laplace 极大点紧性论证。`Form.projection_error_tail` 可取 $P=\operatorname{im}M$。 |
 | (14)–(15) | `predictor_cone` 与 `predictor_inner_error` 给出推导 (15) 所需的两条确定性估计。`cutoff_identity` 给出 $1+Y=\max(1,4c/(1+2c))$。 |
 | 单列到全标架 | [TiltTransport](../output/SYK/TiltTransport.lean) 复用 `RightFrame.independent_integral`。对原权重先乘回归一化分母，积分 $1_S w-Cw$。只要求实际事件及权重联合可测。[TiltPurity](../output/SYK/TiltBound.lean) 的 `frameTilt_initial` 与 `tilted_column_event` 对齐 `samplePurity` 与原始正交 Haar 标架。 |
-| (16) 及以后 | `Fibre.residual_moment` 针对给定其余列的每个固定测试方向。`column_operator_tail` 要求算子不随新列变化且实际事件可测。应用到取决于新列的测试需要另证有限维张成或类似控制。后续 [固定测试](../output/SYK/FixedProbeTail.lean) 使用双列尾界和长度界。 |
+| (16) 及以后 | `Fibre.residual_moment` 针对给定其余列的每个固定测试方向。`column_operator_tail` 要求算子不随新列变化且实际事件可测。[有限维张成](../output/SYK/SurrogateTest.lean) 负责取决于新列的测试。后续 [固定测试](../output/SYK/FixedProbeTail.lean) 使用双列尾界和长度界。 |
 
 以上估计没有断言各残差独立，也没有单独证明 (9)、任意态纯度最优尾率、全带推论或原题趋零目标。
 
@@ -77,12 +77,12 @@ $$
 * [OpenAI SphereIntegration](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Analysis/AffineBernstein/SphereIntegration.lean#L63-L127) 的 63–127 行移植至 `TiltRotation`。其中 63–118、122–127 共 62 行原样保留，微分证明用当前工具链的 `convert!`。同文件后半的紧集积分求导和 [SphereDivergence](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Analysis/AffineBernstein/SphereDivergence.lean) 的基向量求和步骤针对任意不变样本和 $C^1$ 全局试函数重新实现。原版使用 `volume.toSphere`、球面子类型和光滑函数。原版锁 Lean 4.34.1 与 mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612`，本地按 [Atlas 工具链](../input/atlas/lean-toolchain) 4.37.0-rc1 和 mathlib `31ce06eaadf4a200c0e1407c5f10953cf606b8f8` 写入。参见 [OpenAI Apache 2.0](../output/license/OpenAI)。
 * [GDM CoordinateByParts](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Probability/Moments/SphericalKhinchin/CoordinateByParts.lean) 处理单坐标及维数平移，不能直接覆盖有偏轴二次项的权重。[RotationAveraging](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Geometry/Sphere/RotationAveraging.lean) 可接球面测度，但会引入整条球面分布依赖，本分支直接使用已写入的 `haar_direction_map`。两文件均只查阅。对应 Lean 4.36.0，mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`，参见 [PaperLib Apache 2.0](../output/license/PaperLib)。Anthropic 及其它专业项目见 [单元查重记录](Upstream.md)。没有从外部导入候选定理、公理或题面。
 * 上列四个原文件在 [draft/Tilt](../draft/Tilt/) 中。从单元根目录运行 `shasum -a 256 -c draft/Tilt/SHA256SUMS` 已全部匹配。两份许可与本机固定版本索引副本逐字节一致。
-* 主端按 [入口](../ENTRY.md) 当前资源安排逐模块验收，先 `SYK.TiltAudit`，再 `SYK.TiltBoundAudit`。可单独从 `SYK.TiltRotation`、`SYK.TiltQuadratic` 定位求导接口问题。若正文统一转移至草稿区，在隔离副本中按文件名恢复到 `output/SYK/`。
-* 第三层额外恢复 [Rotation](Rotation.md) 所列 `RotationResidual`、`RotationBivector`、`RotationResidualGood`、`RotationFullResidual`、`RotationResidualOperator`、`RotationTilt`、`RotationGradient`，以及 [ColumnSurrogate](../output/SYK/ColumnSurrogate.lean)、[SurrogateBound](../output/SYK/SurrogateTest.lean)、[ParsevalPair](../output/SYK/ParsevalPair.lean) 和 [四个 TiltPair 文件](../draft/Tilt/SYK/)。这些文件按模块名共同放入 `output/SYK/` 后，`SYK.TiltPairAudit` 可作为拟验收入口。`SYK.TiltPairTail` 本身无需 `ParsevalPair`。上游查阅原件不进入 Lean 搜索路径。
+* 旋转求导和球面积分分部见 [TiltStein](../output/SYK/TiltStein.lean)，二次型与残差界见 [Tilt](../output/SYK/Tilt.lean)，转为原标架概率见 [TiltTransport](../output/SYK/TiltTransport.lean)。
+* [TiltPairTail](../output/SYK/TiltPairTail.lean) 导入 [旋转](Rotation.md) 和 [收缩](Parseval.md) 的相应模块。上游查阅原件不进入 Lean 搜索路径。
 
 ## English proof note
 
-This is an uncompiled proof draft. A fixed input density matrix and an orthonormal frame determine a one-column quadratic after all other columns are frozen. Pull the coefficient gradients back to the orthogonal complement and normalize their Gram sum by $A_i$. The resulting self-adjoint operator satisfies $\|Mx\|^2\le\langle x,Mx\rangle$. The exact predictor in (11) is $kMx/[1+(1+k)q]$, with $k=2c$ and $q=\langle x,Mx\rangle$.
+A fixed input density matrix and an orthonormal frame determine a one-column quadratic after all other columns are frozen. Pull the coefficient gradients back to the orthogonal complement and normalize their Gram sum by $A_i$. The resulting self-adjoint operator satisfies $\|Mx\|^2\le\langle x,Mx\rangle$. The exact predictor in (11) is $kMx/[1+(1+k)q]$, with $k=2c$ and $q=\langle x,Mx\rangle$.
 
 For any test vector $a$, apply spherical integration by parts to $wS_a$, where $w=D^{cN}$ and $S_a=[1+(1+k)q]\langle a,x-b\rangle$. The negative square in the displayed identity absorbs the residual. The dimension correction is $N+1-r=2m$ because the tilt uses the full ambient size. This gives a uniform directional second moment of at most $(16+8m)(1+2c)\|a\|^2/N$. Summing in an orthonormal basis of the image controls (12), even if the rank changes. The deterministic inequality $y\le ku-(1+k)u^2$ then yields the cutoff in (15). The argument bypasses the conditional disintegration in (10) and the Laplace estimate in (13).
 

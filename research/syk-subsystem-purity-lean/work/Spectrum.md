@@ -38,5 +38,5 @@ For $n=4(j+1)+1$, the principal submatrix on the computational words with $\prod
 
 * 2026-12-12 03:25–03:53 UTC，按原 proof.lock 规则已构建 `SYK.EvenSpace`、`SYK.Spectrum`、`SYK.SpectrumOrdered`、`SYK.SimpleWitness`、`SYK.SimpleEven`、`SYK.SimpleBand`、`SYK.SimpleCovariance`。这七个本地文件合计 865 行，含注释和极短的上游适配。另有原样上游零集模块 137 行和裁取的 `SYK.SpectrumWeyl` 419 行。按已编译的单模块计，合批中的其它任务有失败。
 * [基础审计](../output/SYK/SpectrumAudit.lean) 67 行，24 项类型和公理逐项核对，见 [Lean 记录](../draft/Spectrum/audit.txt)。这 24 项均只依赖 `propext`、`Classical.choice` 和 `Quot.sound`。该审计初次构建于批次 `1797047236683103000`，记录取自 `1797047393971769000` 的回放。
-* `SYK.SimpleSelection` 89 行待复验。批次 `1797047393971769000` 在 `mem_energyWindow` 的成员判别处留下一个目标。现已改用显式 `Finset.mem_filter`，未重新编译。[实例审计](../output/SYK/SimpleAudit.lean) 116 行、52 项尚未验收，故上述实例的传递公理尚未计为已核。主端按当前单队列规则增量构建 `+SYK.SimpleAudit` 可覆盖上述范围。有完整 Lake 记录后在单元根目录运行 `uv run --no-project draft/SpectrumRecord.py` 可归并审计文本。
+* [SimpleSelection](../output/SYK/SimpleSelection.lean) 的谱序选择、能量窗口和闭带等式已通过。[52 项实例记录](audit/SimpleAudit.txt) 和 [24 项基础记录](audit/SpectrumAudit.txt) 的传递公理只列标准三项。实际四阶旋转下的不变性见 [SelectionGrowth](../output/SYK/SelectionGrowth.lean)。
 * 这组声明仅覆盖谱论与事件层，没有宣称原题收敛，也不匹配原题 Comparator 的完整目标。未给共享账号的总额度变动分摊任务成本。

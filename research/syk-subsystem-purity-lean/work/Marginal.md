@@ -15,7 +15,7 @@
 | 纯度稿式 (25) | `fullPurityBad`, `mem_fullPurityBad_iff_lt_sSup`, `measurableSet_fullPurityBad` | 全谱超阈是存在一个正宇称单位本征向量超阈。非空谱上与上确界表述等价。$n\le m$ 时此辅助事件为空。 |
 | 纯度稿式 (1) 的事件归约 | `exists_worstDefect`, `lt_worstDefect_iff`, `measurableSet_empty_band`, `measurable_worstDefect`, `band_bad_subset_full` | 若 $m<n$, $t\ge0$, $r\le t^2+1$，则 $\{\Delta>t\}\subseteq\{\mathcal E=\varnothing\}\cup\{\exists\psi\text{ 全谱}, D(\psi)>r\}$。空带且 $t<2$ 时确实超阈，$t=2$ 时无此贡献。$n\le m$ 保持原题值 2。 |
 
-闭图投影把闭的额外态条件变为耦合样本上的闭集，严格超阈取有理数分割后为可数个闭集的并。该部分不使用几乎处处单谱。要把整条能级的角度概率归约到某个代表态，仍需单谱和旋转协变。
+闭图投影把闭的额外态条件变为耦合样本上的闭集，严格超阈取有理数分割后为可数个闭集的并。该部分不使用几乎处处单谱。整条能级的角度概率归约另用 [单谱](Spectrum.md) 和 [旋转协变](Orbit.md)。
 
 ## English statement
 
@@ -33,6 +33,6 @@ For the quartic ensemble the graphs of the normalized positive-parity eigenstate
 
 ## 核验
 
-2026-12-12 03:39 UTC，批次 `1797046536895576000` 已编译 `SYK.Marginal`，耗时 4.2 秒。03:49 UTC，批次 `1797047236683103000` 已编译 `SYK.Band`，耗时 2.3 秒。两批都包含其它未通过模块，以上仅指这两个已成功的目标。新增正文共 555 行，检查另计。完整签名和传递公理待主端在 [MarginalAudit](../output/SYK/MarginalAudit.lean) 中验收。
+Marginal 与 Band 共 555 行，含正半定、奇异值、紧性和全部单位本征向量的可测事件。[53 项实录](audit/MarginalAudit.txt) 已通过，仅依赖标准三项。简并处的定义先于任何单谱假设。
 
-该部分提供确定性和可测性步骤，仍须另接随机标架尾率、谱并集与 [空带概率](EmptyBand.md)。未匹配完整 Atlas 声明，未运行 Comparator。
+与 [标架转移](Orbit.md)、[空带概率](EmptyBand.md) 接合后的真实系综结论见 [主定理](audit/ResultAudit.txt)。原题的零极限未提交 Comparator。

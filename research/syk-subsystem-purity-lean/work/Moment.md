@@ -39,7 +39,7 @@
     投影到上三角系数的映射是压缩，反向把 $U_{ab}/\sqrt2$ 放入上三角、负转置放入下三角即为等距右逆。因此全矩阵单位球和原稿上三角单位球产生完全相同的观测量。行三角不等式与 Cauchy–Schwarz 给 $\|Q(B)\|\le\|B\|_F/\sqrt2$。
 * [MomentCommutator](../output/SYK/MomentCommutator.lean) 与 [MomentObservable](../output/SYK/MomentUpper.lean) 用 CAR 先消去单个 $\gamma(v)$，剩下 $B$ 与 $B^{\mathsf T}$ 对 $v$ 的两次收缩，故交换子范数至多 $4\|v\|/\sqrt{2N}$。对另一个单位球内二次观测量的交换子范数至多 $8N^{-1/2}$，对 $2m$ 列中任意一个偶单项式至多 $8mN^{-1/2}$。空集和被宇称平均消除的奇项也包括在内。
 * [MomentQuadraticState](../output/SYK/MomentUpper.lean) 与 [MomentQuadraticTail](../output/SYK/MomentUpper.lean) 把上述单步界代入 $\delta=N^{-1/8}$ 的方差判据。均值扰动 $12N^{-1/2}$ 使得 $N^{1/4}\ge48$ 时可保证单步增益 $\delta^2/2$。累积纯度误差使用每步 $24m\cdot 2^{2m} N^{-1/2}$。结论 `uniform_purity_tail_of_good_tilt` 的剩余输入是好态上的倾斜集中 `GoodTilt m`。
-* [合成草稿](../draft/Moment/MomentAssembly.lean) 将好态的 `UniformResidualFrames` 条件代入 [ResidualCutoff](../output/SYK/ResidualCover.lean)，再经 [Consequence](../output/SYK/Consequence.lean) 连接最优率、全谱及全带。最优率还需匹配下界 `HaarLower`，全带正常数阈值还需空带消失 `EmptyBandVanishes`。所需好事件另见 [联合测试草稿](../output/SYK/GoodTilt.lean)，仅以实际构建和公理检查作为核验依据。
+* [合成草稿](../draft/Moment/MomentAssembly.lean) 将好态的 `UniformResidualFrames` 条件代入 [ResidualCutoff](../output/SYK/ResidualCover.lean)，再经 [Consequence](../output/SYK/Consequence.lean) 连接最优率、全谱及全带。正式合成使用 [真空下界](../output/SYK/VacuumLimit.lean)、[空带消失](../output/SYK/EmptyBandLimit.lean) 和 [联合测试](../output/SYK/GoodTilt.lean)，见 [主定理](../output/SYK/Result.lean)。
 * [投影备选](../draft/Moment/MomentAngularResidual.lean) 及其依赖给出前两槽的协方差与投影额外代价 $2\sqrt k$。[旋转与外幂路线](../output/SYK/RotationResidualOperator.lean) 有更强的平方界并能直接接入置换符号。
 
 ## 上游
@@ -51,13 +51,10 @@
 
 ## 核验
 
-截至 2026-12-12 04:21 UTC，旧锁末批已自然结束，后续按入口中降优先要求仅由主端提交验收。
-
-| 路径 | 范围 | 证据 |
+| 部分 | 类型与公理 | 验收结论 |
 | --- | --- | --- |
-| [MomentAudit](../output/SYK/MomentAudit.lean) | 自写分析 1,080 行，另有 TauCeti 原件 64 行 | 增量编译已通过 Moment、MomentRate、MomentUniform、MomentLimit、MomentTree、MomentSplit、MomentScale、MomentGain、MomentWitness 及 MomentTilted。批号 `1797046536895576000`、`1797046931189417000`、`1797047393971769000` 分别构建了其中的模块。同批有其他失败，未将整次命令列为通过。MomentWitness 后续只将两个未使用的形参重命名。类型与公理复核仍待主端执行。 |
-| [MomentMeasurementAudit](../output/SYK/MomentMeasurementAudit.lean) | Kraus 与矩阵后验 | 旧锁编译 Kraus 时仅报告一处纯加法式无法使用 `noncomm_ring`，已改 `abel`，修后未编。矩阵后验未编。 |
-| [MomentQuadraticAudit](../output/SYK/MomentQuadraticAudit.lean) | 二次族、坐标等价、交换子及应用 | 未编译。先有 Measurement，再接本仓 Rotation 和 Purity。 |
-| [draft/Moment](../draft/Moment/) | 872 行，含组合入口及替代证明 | 未编译。文件按 `SYK.<文件名>` 导入。若启用备选路线，先放入项目的 `SYK/` 源目录。 |
+| 对数矩及分裂分析 | [22 项](audit/MomentAudit.txt) | 倾斜截断、对数矩步进、树深与代价、指数率 |
+| 测量与后验 | [7 项](audit/MomentMeasurementAudit.txt) | 正平方根、交换子界、后验态与扰动 |
+| 二次测试族 | [11 项](audit/MomentQuadraticAudit.txt) | 上三角等价、均值范数、分裂、给定低方差倾斜界时的一般上界 |
 
-整个 `output/SYK/Moment*.lean` 为 2,344 行，扣 64 行原样移植和 102 行检查，净新增 2,178 行。三个检查文件分别列出 22、7 和 11 项类型与公理查询。上述核验分层独立记录。当前不得据此声称无条件一般尺寸最优率或完整 ETH。
+三组均已通过。原先的 `GoodTilt` 条件在 [最终倾斜链](audit/GoodTiltAudit.txt) 中证明。这里只把 [独立备选路线](../draft/Moment/) 的 872 行保留为未验草稿。正式证明的合成方式见 [Result](../output/SYK/Result.lean)。

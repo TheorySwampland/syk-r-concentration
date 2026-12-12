@@ -49,11 +49,11 @@ $$
  L_{ji}=2^m\operatorname{Im}\operatorname{Tr}(B N_i(C_j(B))).
 $$
 
-令 $B'=W^*BW$，则 $C_i(B')=W^* C_{Oe_i}(B)W$。将 $C$ 换作 $N$ 同理。迹的酉不变性及上述两个表达式分别对两方向实双线性，故得到稿中式 (8) 的 $X(VO)=O^{\mathsf T} X(V)O$、$L(VO)=O^{\mathsf T} L(V)O$。上述推导只用局部矩阵，不依赖固定阶外幂的换基和补子式。倾斜分布下的概率估计仍需另证。
+令 $B'=W^*BW$，则 $C_i(B')=W^* C_{Oe_i}(B)W$。将 $C$ 换作 $N$ 同理。迹的酉不变性及上述两个表达式分别对两方向实双线性，故得到稿中式 (8) 的 $X(VO)=O^{\mathsf T} X(V)O$、$L(VO)=O^{\mathsf T} L(V)O$。上述推导只用局部矩阵，不依赖固定阶外幂的换基和补子式。倾斜分布下的概率估计见 [单列与双列余项](Tilt.md)。
 
 [符号核验](../draft/ParsevalCheck.py) 在 $m=1,2,3$ 的确定性半正定混合输入上逐项比较迹和有序系数和。2026-12-12 03:58 UTC 本机运行通过，$X$、$L$ 各比对 56 个有序元素，同时检查 $D$、$x_i$ 与式 (5)。此为相位约定的有限检验。
 
-[ParsevalContraction](../output/SYK/ParsevalPair.lean) 处理单指标，双指标及矩阵换基的待验收草稿为 [ParsevalPair](../output/SYK/ParsevalPair.lean)、[ParsevalCovariance](../output/SYK/ParsevalRotation.lean)、[ParsevalRotation](../output/SYK/ParsevalRotation.lean)。[ParsevalInsertion](../output/SYK/ParsevalGradient.lean) 和 [ParsevalGradient](../output/SYK/ParsevalGradient.lean) 还将 $X_{ji}$ 接到 $\langle v_j,H_i\rangle$。把 $S$ 的升序列表写成 $u$、$i$、$w$ 三段。设 $K=S\setminus\{i\}$，若 $j\notin K$，将 $i$ 或替代它的 $j$ 提到首位都越过同一段 $u$，故两符号相乘为 $1$。若 $j\in K$，交替性及前置系数的重复约定同时给零。由 $S\leftrightarrow K$ 的双射求和，得到 $\langle v_j,H_i\rangle=X_{ji}$，进而 $X_{ii}=x_i$。正交投影减去的是全部其它列的这组系数。草稿间使用预期正式模块 `SYK.ParsevalPair` 等名称。迁入 `output/SYK/` 后可用 [ParsevalRotationAudit](../output/SYK/ParsevalRotationAudit.lean) 查看全部假设与公理。未过构建前只作推导记录。
+[ParsevalPair](../output/SYK/ParsevalPair.lean) 处理单、双指标收缩。[ParsevalRotation](../output/SYK/ParsevalRotation.lean) 证明小矩阵同时协变。[ParsevalGradient](../output/SYK/ParsevalGradient.lean) 将这些公式接到自由标架的梯度，重复指标按零处理。
 
 ## 上游复用
 
@@ -69,5 +69,5 @@ $$
 [ParsevalAudit](../output/SYK/ParsevalAudit.lean) 给出完整类型与传递公理检查，[ParsevalChangeAudit](../output/SYK/ParsevalChangeAudit.lean) 另查标架变换。均以锁定 Lean 4.37.0-rc1 与 Mathlib `31ce06ea` 为准。
 
 * 2026-12-12 03:38、03:46、03:49 UTC，分别构建通过 ParsevalBasis、ParsevalWord 与 Prefix。对应日志为 `1797046536895576000`、`1797047155241631000` 与 `1797047236683103000`。最后一批的 Parseval 仅在 `Complex.ofReal_nonneg` 名称处报错，现已改用 `Complex.zero_le_real`。同批其余目标的状态另计。
-* 截至 03:57 UTC，后续模块仍待主端短编，尚未验收 Parseval 核心与公理。严格遵守 Owner 最新的统一队列，不由子端提交。当前主线 832 行，另有旋转与收缩实现及草稿，统计不含审计。
-* 04:02 UTC 增加独立的单列二次型构造 154 行，尚未编译。
+* [局部纯度](audit/ParsevalAudit.txt)、[标架变换](audit/ParsevalChangeAudit.txt) 和 [协变](audit/ParsevalRotationAudit.txt) 分别有 20、3、10 项传递公理，均已核到标准三项。
+* [单列二次型](../output/SYK/ParsevalForm.lean) 的构造和维数界在 [TiltBoundAudit](audit/TiltBoundAudit.txt) 中通过。
