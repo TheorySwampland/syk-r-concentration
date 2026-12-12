@@ -54,6 +54,35 @@ def closure(keys):
 
 
 @cache
+def receipts():
+    # Match individual successful targeted builds, including every local source
+    # they imported. Lake may reuse a hash-identical object with an older mtime.
+    result = {}
+    logs = sorted((out / '.lake').glob('verify-*.log'), key=lambda p: p.stat().st_mtime_ns)
+    for log in logs:
+        m = re.fullmatch(r'verify-([A-Za-z0-9]+)(?:-[0-9]+)?\.log', log.name)
+        if not m:
+            continue
+        key = 'SYK.' + m.group(1)
+        if key not in sources:
+            continue
+        data = log.read_text(errors='replace')
+        if 'Build completed successfully' not in data or 'error: build failed' in data:
+            continue
+        if not re.search(r'(?:Built|Replayed) ' + re.escape(key) + r'\b', data):
+            continue
+        deps = closure([key])
+        if any(not sources[k].is_relative_to(out)
+               or sources[k].stat().st_mtime_ns > log.stat().st_mtime_ns
+               or not (lake / sources[k].relative_to(out).with_suffix('.olean')).exists()
+               for k in deps):
+            continue
+        for k in deps:
+            result.setdefault(k, log.name)
+    return result
+
+
+@cache
 def status(k):
     p = sources[k]
     if not p.is_relative_to(out):
@@ -61,6 +90,8 @@ def status(k):
     obj = lake / p.relative_to(out).with_suffix('.olean')
     if not obj.is_file():
         return 'no-object'
+    if k in receipts():
+        return 'object'
     if p.stat().st_mtime_ns > obj.stat().st_mtime_ns:
         return 'modified'
     if any(status(dep) != 'object' for dep in imports[k]):
@@ -86,11 +117,11 @@ def main():
     args = sys.argv[1:]
     all_files = closure(sources)
     if args == ['--manifest']:
-        print('module\tgroup\tlines\tSHA-256')
+        print('module\tgroup\tlines\tSHA-256\tsuccessful-target-log')
         for k in sorted(sources):
             if sources[k].is_relative_to(out):
                 print(k, group(k), len(texts[k].splitlines()),
-                      sha256(sources[k].read_bytes()).hexdigest(), sep='\t')
+                      sha256(sources[k].read_bytes()).hexdigest(), receipts().get(k, '-'), sep='\t')
         return
     if args:
         for arg in args:

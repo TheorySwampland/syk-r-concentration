@@ -91,7 +91,7 @@ theorem one_purity_finite {n : ℕ} (hn : 2 ≤ n) (ρ : Density n)
     ring
   rw [he, Real.rpow_natCast, show 1 - (t-1) = 2-t by ring] at hu
   refine le_trans ?_ hu
-  apply measureReal_mono
+  refine measureReal_mono ?_ (measure_ne_top _ _)
   intro R hR
   change t < samplePurity 1 n ρ R at hR
   rw [samplePurity_one_eq h] at hR

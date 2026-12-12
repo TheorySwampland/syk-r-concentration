@@ -1,0 +1,79 @@
+Source   SYK/SphereOneAudit.lean
+SHA-256  b7e900f1fde2c43e860cc43ee056ecc0ed6c7ee3c2e9fee1dfa0880722413008
+Log      verify-SphereOneAudit.log
+Status   Target built
+
+info: SYK/SphereOneAudit.lean:9:0: @beta_half_upper_mass : ∀ {b q : ℝ},
+  0 < b → 0 ≤ q → q < 1 → (ProbabilityTheory.betaMeasure (1 / 2) b).real (Set.Ioc q 1) ≤ (1 - q) ^ b
+info: SYK/SphereOneAudit.lean:10:0: 'SYK.beta_half_upper_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereOneAudit.lean:11:0: @sphere_sq_tail : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω] [inst_1 : NormedAddCommGroup E]
+  [inst_2 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [inst_4 : MeasurableSpace E] [BorelSpace E]
+  {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure μ] (U : Ω → E),
+  Measurable U →
+    (∀ (ω : Ω), ‖U ω‖ = 1) →
+      RadialEvenMoment μ U →
+        2 ≤ Module.finrank ℝ E →
+          ∀ {v : E},
+            ‖v‖ ≤ 1 →
+              ∀ {q : ℝ},
+                0 ≤ q → q < 1 → μ.real {ω | q < inner ℝ v (U ω) ^ 2} ≤ (1 - q) ^ ((↑(Module.finrank ℝ E) - 1) / 2)
+info: SYK/SphereOneAudit.lean:12:0: 'SYK.sphere_sq_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereOneAudit.lean:13:0: @frame_sq_tail_of_last_linear : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω]
+  [inst_1 : NormedAddCommGroup E] [inst_2 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [inst_4 : MeasurableSpace E]
+  [BorelSpace E] {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure μ] {R : Ω → E ≃ₗᵢ[ℝ] E},
+  RightFrame μ R →
+    (∀ (z : E), Measurable fun ω => (R ω) z) →
+      ∀ {K : Submodule ℝ E} {v : ↥Kᗮ},
+        ‖v‖ = 1 →
+          2 ≤ Module.finrank ℝ ↥Kᗮ →
+            ∀ {f : (E → E) → ℝ},
+              Measurable f →
+                LastLinear R v f →
+                  ∀ {q : ℝ},
+                    0 ≤ q →
+                      q < 1 → μ.real {ω | q < (f fun z => (R ω) z) ^ 2} ≤ (1 - q) ^ ((↑(Module.finrank ℝ ↥Kᗮ) - 1) / 2)
+info: SYK/SphereOneAudit.lean:14:0: 'SYK.frame_sq_tail_of_last_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereOneAudit.lean:15:0: @frame_sq_tail_of_component : ∀ {Ω : Type u_1} {E : Type u_2} [inst : MeasurableSpace Ω] [inst_1 : NormedAddCommGroup E]
+  [inst_2 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [inst_4 : MeasurableSpace E] [BorelSpace E]
+  {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure μ] {R : Ω → E ≃ₗᵢ[ℝ] E} {ι : Type u_3}
+  [inst_7 : DecidableEq ι] {X : ι → E} {s : Finset ι} {i : ι},
+  RightFrame μ R →
+    (∀ (z : E), Measurable fun ω => (R ω) z) →
+      Orthonormal ℝ X →
+        i ∈ s →
+          s.card < Module.finrank ℝ E →
+            ∀ {G : (ι → E) → ℝ},
+              Measurable G →
+                (∀ (a b : ι → E), (∀ j ∈ s, a j = b j) → G a = G b) →
+                  (∀ (a : ι → E), ∃ L, ∀ (y : E), G (Function.update a i y) = L y) →
+                    (∀ (a : ι → E), (∀ (j : ι), ‖a j‖ = 1) → (Orthonormal ℝ fun j => a ↑j) → |G a| ≤ 1) →
+                      ∀ {q : ℝ},
+                        0 ≤ q →
+                          q < 1 →
+                            μ.real {ω | q < (G fun j => (R ω) (X j)) ^ 2} ≤
+                              (1 - q) ^ ((↑(Module.finrank ℝ E) - ↑s.card) / 2)
+info: SYK/SphereOneAudit.lean:16:0: 'SYK.frame_sq_tail_of_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereOneAudit.lean:17:0: @frameCoeff_gamma_sq_tail : ∀ {n : ℕ} {ι : Type u_1} [inst : LinearOrder ι] [Fintype ι]
+  (ρ : Matrix (ResearchAtlas.Foundation.SYK.Spin n) (ResearchAtlas.Foundation.SYK.Spin n) ℂ),
+  ρ.PosSemidef →
+    ρ.trace = 1 →
+      ∀ (X : ι → V n),
+        Orthonormal ℝ X →
+          ∀ {s : Finset ι},
+            s ≠ ∅ →
+              s.card < 2 * n →
+                ∀ {q : ℝ},
+                  0 ≤ q →
+                    q < 1 →
+                      (orthogonalHaar (V n)).real {R | q < frameCoeff ρ (fun i => gamma (R (X i))) s ^ 2} ≤
+                        (1 - q) ^ ((2 * ↑n - ↑s.card) / 2)
+info: SYK/SphereOneAudit.lean:18:0: 'SYK.frameCoeff_gamma_sq_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereOneAudit.lean:19:0: @samplePurity_one_eq : ∀ {n : ℕ} (h : 1 ≤ n) (ρ : Density n) (R : Frame n),
+  samplePurity 1 n ρ R = 1 + frameCoeff (↑ρ) (rotatedPrefix h R) {0, 1} ^ 2
+info: SYK/SphereOneAudit.lean:20:0: 'SYK.samplePurity_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereOneAudit.lean:21:0: @one_purity_finite : ∀ {n : ℕ},
+  2 ≤ n →
+    ∀ (ρ : Density n) {t : ℝ}, 1 ≤ t → t < 2 → (frameLaw n).real {R | t < samplePurity 1 n ρ R} ≤ (2 - t) ^ (n - 1)
+info: SYK/SphereOneAudit.lean:22:0: 'SYK.one_purity_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/SphereOneAudit.lean:23:0: one_purity_upper : UniformPurityTail frameLaw (samplePurity 1) (fun n => 2 * ↑n) 1 Filter.atTop
+info: SYK/SphereOneAudit.lean:24:0: 'SYK.one_purity_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

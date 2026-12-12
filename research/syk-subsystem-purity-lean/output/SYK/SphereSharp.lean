@@ -100,7 +100,7 @@ theorem sphere_sq_tail (U : Ω → E) (hU : Measurable U)
   rw [← sphere_inner_sq_law μ U hU hunit hinv hd hw, Measure.real,
     Measure.map_apply (by fun_prop) measurableSet_Ioc] at H
   refine le_trans (b := μ.real ((fun ω ↦ ⟪w, U ω⟫^2) ⁻¹' Ioc q 1)) ?_ H
-  apply measureReal_mono
+  refine measureReal_mono ?_ (measure_ne_top _ _)
   intro ω hω
   change q < ⟪v, U ω⟫^2 at hω
   change q < ⟪w, U ω⟫^2 ∧ ⟪w, U ω⟫^2 ≤ 1
