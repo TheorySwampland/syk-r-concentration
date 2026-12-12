@@ -110,3 +110,9 @@
 
 * `+SYK.ParsevalRotationAudit` 退出 0。ParsevalRotation 及 ParsevalGradient 共 537 行，增量 6.7、1.4 秒，查询 26 行 2.3 秒。[12 个类型、10 次传递公理](audit/ParsevalRotationAudit.txt) 仅列标准三项。小矩阵的协变及重复列为零的带序收缩已接至标架梯度。部分节变量和战术有提示。
 * `+SYK.TiltPairAudit` 退出 0。ColumnSurrogate、SurrogateTest 和 TiltPairTail 共 939 行，增量 1.3、1.8、1.7 秒，查询 28 行 0.952 秒。[11 项实录](audit/TiltPairAudit.txt) 仅标准三项。验证了实际标架上低方差条件下的双列残差尾界和 $L$ 的符号。测试的最终并集以及两份态组合仍待主端验收。
+
+## 无条件上界
+
+05:05 UTC。`+SYK.GoodTiltAudit` 退出 0。新增 FixedProbeTail、GoodTilt 正文 589 行，增量 1.9、2.1 秒，另有 73 行查询。[小矩阵接合](audit/BlockDataAudit.txt) 12 项、[倾斜与混态](audit/GoodTiltAudit.txt) 11 项传递公理均只列标准三项。少量战术风格提示见本地日志。
+
+`SYK.Tilt.goodTilt` 现已证明，前提仅为正整数模式数。`SYK.Tilt.haar_purity_upper` 对 $m\ge1$、$1<r<2^m$、$\eta>0$，在所有充分大 $n$ 同时量化所有密度矩阵，给 $\exp(2n[(m/2)\log(2-r^{1/m})+\eta])$ 的概率上界。没有低方差或未知极限前提。局部两组与小矩阵传递代码见 [GoodTilt](../output/SYK/GoodTilt.lean)。

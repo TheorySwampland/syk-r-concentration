@@ -189,7 +189,7 @@ private theorem finite_failure_le {Ω α : Type*} [MeasurableSpace Ω] [Fintype 
     _ ≤ μ.real (⋃ i, bad i) := measureReal_mono hs
     _ ≤ ∑ i, μ.real (bad i) := measureReal_iUnion_fintype_le bad
     _ ≤ ∑ _ : α, a := Finset.sum_le_sum fun i _ => h i
-    _ = _ := by simp
+    _ = (Fintype.card α : ℝ) * a := by simp
 
 /-- A fixed-frame good event with a uniform, explicit upper bound on its
 failure probability under the original purity tilt. -/

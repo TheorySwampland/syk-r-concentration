@@ -1,0 +1,153 @@
+Source   SYK/GoodTiltAudit.lean
+SHA-256  67ae125b7299aee6088b9781ff8ab9f409ee0f4c8f544c56ea05901162e8f37b
+Log      verify-GoodTiltAudit.log
+Status   Target built
+
+info: SYK/GoodTiltAudit.lean:9:0: @SYK.Tilt.colPred_sub_surrogate : ∀ {m n : ℕ} (ρ : SYK.SpinMat n) (v : Fin (HMul.hMul.{0, 0, 0} 2 m) → SYK.V n)
+  {i j : Fin (HMul.hMul.{0, 0, 0} 2 m)} (k : ℝ),
+  Ne.{1} i j →
+    ∀ (ℓ : SYK.Tilt.Active j → ℝ) (Γ : SYK.V n → SYK.V n),
+      have g := SYK.Tilt.colError ρ v k i;
+      have L := ∑ s : SYK.Tilt.Active j, HMul.hMul.{0, 0, 0} (SYK.Tilt.colCoeff ρ v ↑s) (ℓ s);
+      Eq.{1} (HSub.hSub.{0, 0, 0} (SYK.Tilt.colPred ρ v k j) (SYK.Tilt.colSurrogate ρ v k i j))
+        (HSMul.hSMul.{0, 0, 0} (SYK.Tilt.colAlpha ρ v k j)
+          (HAdd.hAdd.{0, 0, 0}
+            (HSub.hSub.{0, 0, 0} (HSMul.hSMul.{0, 0, 0} L (Γ g)) (HSMul.hSMul.{0, 0, 0} (SYK.Tilt.colX ρ v i j) g))
+            (∑ s : SYK.Tilt.Active j,
+              HSMul.hSMul.{0, 0, 0} (SYK.Tilt.colCoeff ρ v ↑s)
+                (HSub.hSub.{0, 0, 0} (SYK.Tilt.colSlot ρ v i j (↑s) g) (HSMul.hSMul.{0, 0, 0} (ℓ s) (Γ g))))))
+info: SYK/GoodTiltAudit.lean:10:0: @SYK.Tilt.finrank_surrogateSpan : ∀ {m n : ℕ} (ρ : SYK.SpinMat n) (v : Fin (HMul.hMul.{0, 0, 0} 2 m) → SYK.V n)
+  (i : Fin (HMul.hMul.{0, 0, 0} 2 m)),
+  LE.le.{0} (Module.finrank.{0, 0} ℝ ↥(SYK.Tilt.surrogateSpan ρ v i)) (SYK.Tilt.surrogateRank m)
+info: SYK/GoodTiltAudit.lean:11:0: @SYK.Tilt.colProbe_tail : ∀ {m n : ℕ} {X : Fin (HMul.hMul.{0, 0, 0} 2 m) → SYK.V n} {i : Fin (HMul.hMul.{0, 0, 0} 2 m)}
+  {c ε : ℝ} {s J : Finset.{0} (Fin (HMul.hMul.{0, 0, 0} 2 m))},
+  LE.le.{0} 1 m →
+    LE.le.{0} m n →
+      Orthonormal.{0, 0, 0} ℝ X →
+        ∀ (ρ : SYK.Density n),
+          LE.le.{0} 0 c →
+            LT.lt.{0} 0 ε →
+              Membership.mem.{0, 0} s i →
+                J ⊆ s →
+                  i ∉ J →
+                    LE.le.{0}
+                      (MeasureTheory.Measure.real.{0} (SYK.Tilt.frameTilt X ρ c)
+                        (Set.ofPred.{0} fun (R : SYK.Frame n) =>
+                          LT.lt.{0} ε
+                            (Norm.norm.{0}
+                              (SYK.Tilt.colProbe (↑ρ) (Function.comp.{1, 1, 1} (⇑R) X) (HMul.hMul.{0, 0, 0} 2 c) i s
+                                J))))
+                      (HMul.hMul.{0, 0, 0} (SYK.Tilt.probeCost m ε) (SYK.Tilt.columnCost m n c))
+info: SYK/GoodTiltAudit.lean:12:0: @SYK.Tilt.fixedProbe_failure : ∀ {m n : ℕ} {c t : ℝ},
+  LE.le.{0} 1 m →
+    LE.le.{0} m n →
+      ∀ {X : Fin (HMul.hMul.{0, 0, 0} 2 m) → SYK.V n},
+        Orthonormal.{0, 0, 0} ℝ X →
+          ∀ (ρ : SYK.Density n),
+            SYK.Quadratic.Good n ρ →
+              LT.lt.{0} 0 c →
+                Membership.mem.{0, 0} (Set.Ioo.{0} 0 1) t →
+                  LE.le.{0}
+                    (MeasureTheory.Measure.real.{0} (SYK.Tilt.frameTilt X ρ c)
+                      (Compl.compl.{0}
+                        (Set.ofPred.{0} fun (R : SYK.Frame n) =>
+                          SYK.Tilt.fixedProbe ρ c t (Function.comp.{1, 1, 1} (⇑R) X))))
+                    (SYK.Tilt.fixedFailure m n c t)
+info: SYK/GoodTiltAudit.lean:13:0: SYK.Tilt.uniform_fixed_probe : ∀ (m : ℕ),
+  LE.le.{0} 1 m →
+    SYK.UniformFixedResidualTests.{0, 0, 0} SYK.frameLaw
+      (fun (n : ℕ) (x : SYK.Tilt.LowState n) => SYK.samplePurity m n ↑x)
+      (fun (x : ℕ) (x_1 : SYK.Tilt.LowState x) => ↑↑x_1) (fun (n : ℕ) => HMul.hMul.{0, 0, 0} 2 ↑n) m
+      (fun (n : ℕ) (x : SYK.Tilt.LowState n) (c : ℝ) (R : SYK.Frame n) =>
+        SYK.Tilt.frameData (↑x) c (SYK.Tilt.testedFrame m n R))
+      (fun (n : ℕ) (x : SYK.Tilt.LowState n) (R : SYK.Frame n) =>
+        SYK.Tilt.pairPenalty (↑x) (SYK.Tilt.testedFrame m n R))
+      (fun (c : ℝ) => HMul.hMul.{0, 0, 0} 6 c) Filter.atTop.{0}
+info: SYK/GoodTiltAudit.lean:14:0: @SYK.uniform_residual_frames_of_cover.{u_1, u_2, u_3, u_4, u_5,
+    u_6} : ∀ {κ : Type u_1} {l : Filter.{u_1} κ} {Ω : κ → Type u_2} {G : κ → Type u_3}
+  [inst : (i : κ) → MeasurableSpace.{u_2} (Ω i)] {nSpin : κ → ℕ} (μ : (i : κ) → MeasureTheory.Measure.{u_2} (Ω i))
+  (D : (i : κ) → G i → Ω i → ℝ)
+  (ρ :
+    (i : κ) →
+      G i →
+        Matrix.{0, 0, 0} (ResearchAtlas.Foundation.SYK.Spin (nSpin i)) (ResearchAtlas.Foundation.SYK.Spin (nSpin i)) ℂ)
+  (N : κ → ℝ) (m : ℕ) (Q : (i : κ) → G i → ℝ → Ω i → SYK.ReplacementData m (nSpin i))
+  (a : (i : κ) → G i → Ω i → Fin (HMul.hMul.{0, 0, 0} 2 m) → Fin (HMul.hMul.{0, 0, 0} 2 m) → ℝ) (B : ℝ → ℝ)
+  {P : Type u_4} {C : Type u_5} {Z : Type u_6} [inst_1 : TopologicalSpace.{u_4} P] [Finite.{u_6 + 1} Z]
+  (K : Set.{u_4} P),
+  IsCompact.{u_4} K →
+    ∀ (test : C → Z → P → ℝ),
+      (∀ (q : C) (z : Z), Continuous.{u_4, 0} (test q z)) →
+        (∀ (p : P), Membership.mem.{u_4, u_4} K p → ∃ (q : C), ∀ (z : Z), Eq.{1} (test q z p) 0) →
+          ∀ (data : (i : κ) → G i → Ω i → P) (act : (i : κ) → C → Ω i → Ω i)
+            (pickGroup : C → Finset.{0} (Fin (HMul.hMul.{0, 0, 0} 2 m))),
+            (∀ᶠ (i : κ) in l, ∀ (x : G i) (ω : Ω i), Membership.mem.{u_4, u_4} K (data i x ω)) →
+              (∀ᶠ (i : κ) in l, ∀ (q : C), MeasureTheory.MeasurePreserving.{u_2, u_2} (act i q) (μ i) (μ i)) →
+                (∀ᶠ (i : κ) in l,
+                    ∀ (x : G i),
+                      Measurable.{u_2, 0} (D i x) ∧ ∀ (q : C) (ω : Ω i), Eq.{1} (D i x (act i q ω)) (D i x ω)) →
+                  (∀ᶠ (i : κ) in l,
+                      ∀ (x : G i) (ω : Ω i) (q : C) (t : ℝ),
+                        LT.lt.{0} 0 t →
+                          (∀ (z : Z), LT.lt.{0} (abs.{0} (test q z (data i x ω))) t) →
+                            ∀ (j k : Fin (HMul.hMul.{0, 0, 0} 2 m)),
+                              Ne.{1} k j →
+                                (Membership.mem.{0, 0} (pickGroup q) j ↔ Membership.mem.{0, 0} (pickGroup q) k) →
+                                  LE.le.{0} (a i x (act i q ω) j k) (HMul.hMul.{0, 0, 0} 2 t)) →
+                    (∀ (c : ℝ),
+                        LT.lt.{0} 0 c →
+                          ∀ᶠ (i : κ) in l,
+                            ∀ (x : G i) (ω : Ω i),
+                              Orthonormal.{0, 0, 0} ℝ (Q i x c ω).v ∧
+                                Eq.{1} (D i x ω)
+                                  (∑ s : Finset.{0} (Fin (HMul.hMul.{0, 0, 0} 2 m)),
+                                    HPow.hPow.{0, 0, 0}
+                                      (SYK.frameCoeff.{0, 0} (ρ i x) (Function.comp.{1, 1, 1} SYK.gamma (Q i x c ω).v)
+                                        s)
+                                      2)) →
+                      (∀ (c : ℝ), LT.lt.{0} 0 c → LE.le.{0} 0 (B c)) →
+                        SYK.UniformFixedResidualTests.{u_1, u_2, u_3} μ D ρ N m Q a B l →
+                          SYK.UniformResidualFrames.{u_1, u_2, u_3} μ D ρ N m l
+info: SYK/GoodTiltAudit.lean:15:0: @SYK.Tilt.pairPenalty_eq : ∀ {m n : ℕ} (ρ : SYK.Density n) {v : Fin (HMul.hMul.{0, 0, 0} 2 m) → SYK.V n},
+  Orthonormal.{0, 0, 0} ℝ v →
+    ∀ (i j : Fin (HMul.hMul.{0, 0, 0} 2 m)),
+      Eq.{1} (SYK.Tilt.pairPenalty ρ v i j)
+        (HAdd.hAdd.{0, 0, 0} (abs.{0} (SYK.contractionL.{0, 0} (↑ρ) (Function.comp.{1, 1, 1} SYK.gamma v) j i))
+          (abs.{0} (SYK.contractionX.{0, 0} (↑ρ) (Function.comp.{1, 1, 1} SYK.gamma v) i j)))
+info: SYK/GoodTiltAudit.lean:16:0: SYK.Tilt.good_residual_frames : ∀ (m : ℕ),
+  LE.le.{0} 1 m →
+    SYK.UniformResidualFrames.{0, 0, 0} SYK.frameLaw (fun (n : ℕ) (x : SYK.Tilt.LowState n) => SYK.samplePurity m n ↑x)
+      (fun (x : ℕ) (x_1 : SYK.Tilt.LowState x) => ↑↑x_1) (fun (n : ℕ) => HMul.hMul.{0, 0, 0} 2 ↑n) m Filter.atTop.{0}
+info: SYK/GoodTiltAudit.lean:17:0: SYK.Tilt.goodTilt : ∀ (m : ℕ), LE.le.{0} 1 m → SYK.Quadratic.GoodTilt m
+info: SYK/GoodTiltAudit.lean:18:0: SYK.Tilt.uniform_haar_upper : ∀ (m : ℕ),
+  LE.le.{0} 1 m →
+    SYK.UniformPurityTail.{0, 0, 0} SYK.frameLaw (SYK.samplePurity m) (fun (n : ℕ) => HMul.hMul.{0, 0, 0} 2 ↑n) m
+      Filter.atTop.{0}
+info: SYK/GoodTiltAudit.lean:19:0: SYK.Tilt.haar_purity_upper : ∀ (m : ℕ),
+  LE.le.{0} 1 m →
+    ∀ {r η : ℝ},
+      LT.lt.{0} 1 r →
+        LT.lt.{0} r (HPow.hPow.{0, 0, 0} 2 m) →
+          LT.lt.{0} 0 η →
+            ∀ᶠ (n : ℕ) in Filter.atTop.{0},
+              ∀ (ρ : SYK.Density n),
+                LE.le.{0}
+                  (MeasureTheory.Measure.real.{0} (SYK.frameLaw n)
+                    (Set.ofPred.{0} fun (R : SYK.Frame n) => LT.lt.{0} r (SYK.samplePurity m n ρ R)))
+                  (Real.exp
+                    (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑n)
+                      (HAdd.hAdd.{0, 0, 0}
+                        (HMul.hMul.{0, 0, 0} (HDiv.hDiv.{0, 0, 0} (↑m) 2)
+                          (Real.log (HSub.hSub.{0, 0, 0} 2 (HPow.hPow.{0, 0, 0} r (HDiv.hDiv.{0, 0, 0} 1 ↑m)))))
+                        η)))
+info: SYK/GoodTiltAudit.lean:20:0: 'SYK.Tilt.colPred_sub_surrogate' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/GoodTiltAudit.lean:21:0: 'SYK.Tilt.finrank_surrogateSpan' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/GoodTiltAudit.lean:22:0: 'SYK.Tilt.colProbe_tail' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/GoodTiltAudit.lean:23:0: 'SYK.Tilt.fixedProbe_failure' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/GoodTiltAudit.lean:24:0: 'SYK.Tilt.uniform_fixed_probe' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/GoodTiltAudit.lean:25:0: 'SYK.uniform_residual_frames_of_cover' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/GoodTiltAudit.lean:26:0: 'SYK.Tilt.pairPenalty_eq' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/GoodTiltAudit.lean:27:0: 'SYK.Tilt.good_residual_frames' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/GoodTiltAudit.lean:28:0: 'SYK.Tilt.goodTilt' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/GoodTiltAudit.lean:29:0: 'SYK.Tilt.uniform_haar_upper' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/GoodTiltAudit.lean:30:0: 'SYK.Tilt.haar_purity_upper' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

@@ -129,11 +129,11 @@ def matrixAction (M : Matrix (Fin (2*m)) (Fin (2*m)) ℝ) : V m →L[ℝ] V m :=
 
 theorem inner_matrixAction (M : Matrix (Fin (2*m)) (Fin (2*m)) ℝ) (x y : V m) :
     ⟪x, matrixAction M y⟫_ℝ = ∑ i, ∑ j, x i * y j * M i j := by
-  simp only [matrixAction, _root_.sum_apply, ContinuousLinearMap.smul_apply, rankOne_apply,
+  simp only [matrixAction, _root_.sum_apply, _root_.smul_apply, rankOne_apply,
     inner_sum, real_inner_smul_right, EuclideanSpace.inner_single_left,
     EuclideanSpace.inner_single_right]
   refine Finset.sum_congr rfl fun i _ => Finset.sum_congr rfl fun j _ => ?_
-  simp only [map_one, one_mul, mul_one, starRingEnd_apply, star_trivial]
+  simp only [map_one, one_mul, starRingEnd_apply, star_trivial]
   ring
 
 theorem matrixAction_skew (M : Matrix (Fin (2*m)) (Fin (2*m)) ℝ)
@@ -160,8 +160,8 @@ theorem norm_matrixAction_le (M : Matrix (Fin (2*m)) (Fin (2*m)) ℝ)
   unfold matrixAction blockBound
   refine (norm_sum_le _ _).trans (Finset.sum_le_sum fun i _ =>
     (norm_sum_le _ _).trans (Finset.sum_le_sum fun j _ => ?_))
-  simpa only [norm_smul, norm_rankOne, EuclideanSpace.norm_single, norm_one,
-    mul_one, Real.norm_eq_abs] using hM i j
+  have he (k : Fin (2*m)) : ‖(EuclideanSpace.single k 1 : V m)‖ = 1 := by simp
+  simpa only [norm_smul, norm_rankOne, he, mul_one, Real.norm_eq_abs] using hM i j
 
 theorem orderedCoeff_abs_le_one (ρ : Density n) {v : Fin (2*m) → V n}
     (hv : Orthonormal ℝ v) (l : List (Fin (2*m))) :
@@ -192,12 +192,13 @@ theorem blockData_mem (h : m ≤ n) (ρ : Density n) (R : Frame n) :
   · simp only [contractionL, Matrix.of_apply]
     refine (Finset.abs_sum_le_sum_abs _ _).trans (Finset.sum_le_sum fun s _ => ?_)
     rw [abs_mul]
-    exact mul_le_one₀ (ho _) (abs_nonneg _)
-      (frameCoeff_abs_le_one _ _ ρ.property.1 ρ.property.2 hh hs s)
+    refine (mul_le_of_le_one_left (abs_nonneg _) ?_).trans ?_
+    · exact ho _
+    · exact frameCoeff_abs_le_one _ _ ρ.property.1 ρ.property.2 hh hs s
   · simp only [contractionX, Matrix.of_apply]
     refine (Finset.abs_sum_le_sum_abs _ _).trans (Finset.sum_le_sum fun s _ => ?_)
     rw [abs_mul]
-    exact mul_le_one₀ (ho _) (abs_nonneg _) (ho _)
+    refine (mul_le_of_le_one_left (abs_nonneg _) ?_).trans ?_ <;> exact ho _
 
 /-- Covariance transfers both matrix entries to one fixed rotation. -/
 theorem pairPenalty_blockAct (h : m ≤ n) (ρ : Density n) (R : Frame n)

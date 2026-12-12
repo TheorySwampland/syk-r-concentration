@@ -1,4 +1,10 @@
-import SYK.GoodTilt
+module
+public import SYK.BlockDataAudit
+
+set_option pp.universes true
+set_option pp.funBinderTypes true
+set_option pp.piBinderTypes true
+set_option pp.fullNames true
 
 #check @SYK.Tilt.colPred_sub_surrogate
 #check @SYK.Tilt.finrank_surrogateSpan
