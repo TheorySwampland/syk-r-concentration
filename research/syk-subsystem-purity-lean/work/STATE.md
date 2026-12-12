@@ -83,3 +83,10 @@
 
 * [空带概率趋零和四阶方差](EmptyBand.md) 已在实际耦合律证明。单模全带阈值 $\sqrt{1/2}+\varepsilon$ 无额外假设。任意 $m$ 的无条件有限界由 `syk_band_finite` 给出，含显式角度上确界。
 * 余下主线已缩至 `HaarUpper m`。一旦对所有固定 $m\ge1$ 证明该上界，可直接用实际空带与真空结果闭合 (2)、(25)、(1)。这三条仍区别于 Atlas 趋零目标。
+
+## 一般态的测量归约
+
+04:52 UTC。`+SYK.MomentQuadraticAudit` 退出 0。MomentCommutator 及 MomentUpper 共 775 行正文，增量 3.8、4.2 秒，另有 82 行查询。[分析 22 项](audit/MomentAudit.txt)、[测量 7 项](audit/MomentMeasurementAudit.txt) 和 [二次族 11 项](audit/MomentQuadraticAudit.txt) 传递公理均只见标准三项。见 [方差归约](Moment.md)。
+
+* `SYK.Quadratic.good_iff_upper` 把全矩阵 Frobenius 实现还原为 $\sum_{a<b}B_{ab}^2\le1$ 下的原二次算子方差约束 $N^{-1/8}$。`purity_split` 在 $N^{1/4}\ge48$ 下证明同一分裂适用于所有标架。有限前缀不参与极限。
+* `uniform_purity_tail_of_good_tilt` 已将全部混态上界归约至 `GoodTilt m`。此条件要求对每个 $c,\varepsilon,\delta>0$，当 $n$ 足够大时，上述低方差类中的每个态在权重 $D^{cN}$ 归一化后的概率律下均满足 $\Pr\{D>\max(1,4c/(1+2c))^m+\varepsilon\}\le\delta$。条件的证明仍需单列估计、双列余项、替换与有限覆盖。MomentUpper 有战术风格提示。

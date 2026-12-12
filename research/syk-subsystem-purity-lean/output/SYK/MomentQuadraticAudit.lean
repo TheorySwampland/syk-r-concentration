@@ -1,6 +1,7 @@
 module
 
 public import SYK.MomentUpper
+public import SYK.MomentAudit
 
 open SYK.Quadratic
 

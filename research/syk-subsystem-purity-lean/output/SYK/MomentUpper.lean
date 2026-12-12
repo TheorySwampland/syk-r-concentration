@@ -166,7 +166,7 @@ theorem step_of_not_good (h : m ≤ n) (hn : 0 < n) (ρ : Density n) (hx : ¬ Go
     MeasurementStep ρ (fun x : Density n ↦ meanVector x.val) (tested h)
       ((2*(n:ℝ))^(-(1/8:ℝ))) (12 * (2*(n:ℝ))^(-(1/2:ℝ)))
       (12 * (m:ℝ) * (2*(n:ℝ))^(-(1/2:ℝ))) := by
-  simp only [Good, not_forall, Classical.not_imp, not_le] at hx
+  simp only [Good, not_forall, not_le] at hx
   obtain ⟨B,hB,hV⟩ := hx
   let Q := quadratic n B
   have hQ : Q.IsHermitian := quadratic_hermitian B
@@ -221,7 +221,8 @@ theorem purity_split (h : m ≤ n) (hn : 0 < n)
     (tested_bound h) (fun x ↦ meanVector_sq_le hn x.val x.property.1 x.property.2)
     (rpow_nonneg hN.le (-(1/8:ℝ))) (by positivity : 0 ≤ 12 * (m:ℝ) * (2*(n:ℝ))^(-(1/2:ℝ)))
     hsmall (step_of_not_good h hn)
-  simpa only [potential, varianceGain, stepConstant, mul_assoc] using hh
+  rw [show potential n = (fun x : Density n => ‖meanVector x.val‖ ^ 2) from rfl]
+  simpa only [varianceGain, stepConstant, mul_assoc] using hh
 
 end SYK.Quadratic
 

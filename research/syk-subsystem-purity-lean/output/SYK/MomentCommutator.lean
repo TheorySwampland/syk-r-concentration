@@ -56,7 +56,7 @@ lemma scale_mul_sqrt (hn : 0 < n) : scale n * √(2 * (n:ℝ)) = (√2)⁻¹ := 
 
 lemma scale_le_rpow (hn : 0 < n) : scale n ≤ (2*(n:ℝ))^(-(1/2:ℝ)) := by
   have hr : 1 ≤ √(2:ℝ) := by
-    simpa using sqrt_le_sqrt (by norm_num : (1:ℝ) ≤ 2)
+    simp
   rw [scale, rpow_neg (by positivity : (0:ℝ) ≤ 2*(n:ℝ)), ← sqrt_eq_rpow]
   exact mul_le_of_le_one_left (by positivity) (inv_le_one_of_one_le₀ hr)
 
@@ -70,7 +70,8 @@ lemma generator_hermitian (v w : V n) : (generator v w).IsHermitian := by
     rw [conjTranspose_sub, conjTranspose_mul, conjTranspose_mul,
       (gamma_hermitian v).eq, (gamma_hermitian w).eq, neg_sub]
   rw [Matrix.IsHermitian, generator, conjTranspose_smul, conjTranspose_smul, h]
-  simp [Complex.star_def]
+  rw [star_trivial, Complex.star_def, Complex.conj_I, neg_smul]
+  simp only [smul_neg, neg_neg]
 
 lemma generator_swap (v w : V n) : generator v w = - generator w v := by
   unfold generator
@@ -379,7 +380,7 @@ lemma norm_rows_inner_le (B : Coeff n) (v : V n) :
   let w : V n := WithLp.toLp 2 fun a ↦ ⟪B a, v⟫_ℝ
   have he : (∑ a, ⟪B a, v⟫_ℝ • gamma (axis n a)) = gamma w := by
     rw [gamma_eq_sum_real w]
-    simp only [gamma_axis, w, PiLp.toLp_apply]
+    simp only [gamma_axis, w]
   rw [he, norm_gamma, ← sq_le_sq₀ (norm_nonneg _) (by positivity), mul_pow,
     EuclideanSpace.real_norm_sq_eq w, PiLp.norm_sq_eq_of_L2 _ B, Finset.sum_mul]
   refine Finset.sum_le_sum fun a _ ↦ ?_
@@ -428,7 +429,7 @@ theorem norm_comm_quadratic_le (hn : 0 < n) {B C : Coeff n} (hB : ‖B‖ ≤ 1)
     ‖comm (quadratic n B) (quadratic n C)‖ ≤ 8 * (2*(n:ℝ))^(-(1/2:ℝ)) := by
   have hs := scale_nonneg n
   have hroot : 1 ≤ √(2:ℝ) := by
-    simpa using sqrt_le_sqrt (by norm_num : (1:ℝ) ≤ 2)
+    simp
   have hcoeff : scale n * ∑ a, ‖C a‖ ≤ 1 := by
     calc
       _ ≤ scale n * (√(2 * (n:ℝ)) * ‖C‖) :=

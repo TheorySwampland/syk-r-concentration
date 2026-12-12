@@ -1,0 +1,62 @@
+Source   SYK/MomentQuadraticAudit.lean
+SHA-256  49d4c0567ba30930849d9fb2ab3fb2911cc94921fd50316c0f716e49d52adbca
+Log      verify-MomentQuadraticAudit.log
+Status   Target built
+
+info: SYK/MomentQuadraticAudit.lean:8:0: quadratic : (n : ℕ) → Coeff n →ₗ[ℝ] SYK.SpinMat n
+info: SYK/MomentQuadraticAudit.lean:9:0: 'SYK.Quadratic.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentQuadraticAudit.lean:10:0: @norm_quadratic_sq_le : ∀ {n : ℕ}, 0 < n → ∀ {B : Coeff n}, ‖B‖ ≤ 1 → ‖(quadratic n) B‖ ^ 2 ≤ 1 / 2
+info: SYK/MomentQuadraticAudit.lean:11:0: 'SYK.Quadratic.norm_quadratic_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentQuadraticAudit.lean:12:0: @norm_comm_gamma_le : ∀ {n : ℕ} {B : Coeff n},
+  ‖B‖ ≤ 1 → ∀ (v : SYK.V n), ‖SYK.Quadratic.comm ((quadratic n) B) (SYK.gamma v)‖ ≤ 4 * scale n * ‖v‖
+info: SYK/MomentQuadraticAudit.lean:13:0: 'SYK.Quadratic.norm_comm_gamma_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentQuadraticAudit.lean:14:0: @norm_comm_quadratic_le : ∀ {n : ℕ},
+  0 < n →
+    ∀ {B C : Coeff n},
+      ‖B‖ ≤ 1 → ‖C‖ ≤ 1 → ‖SYK.Quadratic.comm ((quadratic n) B) ((quadratic n) C)‖ ≤ 8 * (2 * ↑n) ^ (-(1 / 2))
+info: SYK/MomentQuadraticAudit.lean:15:0: 'SYK.Quadratic.norm_comm_quadratic_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentQuadraticAudit.lean:16:0: @norm_comm_observable_le : ∀ {m n : ℕ},
+  0 < n →
+    ∀ {v : Fin (2 * m) → SYK.V n},
+      Orthonormal ℝ v →
+        ∀ (s : Finset (Fin (2 * m))) {B : Coeff n},
+          ‖B‖ ≤ 1 → ‖SYK.Quadratic.comm ((quadratic n) B) (observable v s)‖ ≤ 8 * ↑m * (2 * ↑n) ^ (-(1 / 2))
+info: SYK/MomentQuadraticAudit.lean:17:0: 'SYK.Quadratic.norm_comm_observable_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentQuadraticAudit.lean:18:0: @meanVector_sq_le : ∀ {n : ℕ},
+  0 < n → ∀ (ρ : SYK.SpinMat n), Matrix.PosSemidef ρ → Matrix.trace ρ = 1 → ‖meanVector ρ‖ ^ 2 ≤ 1 / 2
+info: SYK/MomentQuadraticAudit.lean:19:0: 'SYK.Quadratic.meanVector_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentQuadraticAudit.lean:20:0: @step_of_not_good : ∀ {m n : ℕ} (h : m ≤ n),
+  0 < n →
+    ∀ (ρ : SYK.Density n),
+      ¬Good n ρ →
+        SYK.MeasurementStep ρ (fun x => meanVector ↑x) (tested h) ((2 * ↑n) ^ (-(1 / 8))) (12 * (2 * ↑n) ^ (-(1 / 2)))
+          (12 * ↑m * (2 * ↑n) ^ (-(1 / 2)))
+info: SYK/MomentQuadraticAudit.lean:21:0: 'SYK.Quadratic.step_of_not_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentQuadraticAudit.lean:22:0: @purity_split : ∀ {m n : ℕ},
+  m ≤ n →
+    0 < n →
+      48 ≤ (2 * ↑n) ^ (1 / 4) →
+        SYK.PuritySplit (SYK.samplePurity m n) (Good n) (potential n) (2 ^ m) (1 / 2) (SYK.varianceGain (2 * ↑n))
+          (stepConstant m * (2 * ↑n) ^ (-(1 / 2)))
+info: SYK/MomentQuadraticAudit.lean:23:0: 'SYK.Quadratic.purity_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentQuadraticAudit.lean:24:0: uniform_purity_tail_of_good_tilt : ∀ (m : ℕ),
+  0 < m → GoodTilt m → SYK.UniformPurityTail SYK.frameLaw (SYK.samplePurity m) (fun n => 2 * ↑n) m Filter.atTop
+info: SYK/MomentQuadraticAudit.lean:25:0: 'SYK.Quadratic.uniform_purity_tail_of_good_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentQuadraticAudit.lean:26:0: angular_probability_bounds : ∀ (m : ℕ),
+  0 < m →
+    GoodTilt m →
+      ∀ {r : ℝ},
+        1 < r →
+          r < 2 ^ m →
+            SYK.PurityWitnessLower SYK.frameLaw (SYK.samplePurity m) (fun n => 2 * ↑n) m Filter.atTop (r ^ (1 / ↑m)) →
+              ∀ (δ : ℝ),
+                0 < δ →
+                  ∀ᶠ (n : ℕ) in Filter.atTop,
+                    SYK.supPurityProbability (SYK.frameLaw n) (SYK.samplePurity m n) r ∈
+                      Set.Icc (Real.exp (2 * ↑n * (↑m / 2 * Real.log (2 - r ^ (1 / ↑m)) - δ)))
+                        (Real.exp (2 * ↑n * (↑m / 2 * Real.log (2 - r ^ (1 / ↑m)) + δ)))
+info: SYK/MomentQuadraticAudit.lean:27:0: 'SYK.Quadratic.angular_probability_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SYK/MomentQuadraticAudit.lean:28:0: @good_iff_upper : ∀ {n : ℕ} (ρ : SYK.Density n),
+  Good n ρ ↔
+    ∀ (U : Upper n), upperSq n U ≤ 1 → SYK.Measurement.variance (↑ρ) (upperQuadratic n U) ≤ (2 * ↑n) ^ (-(1 / 8))
+info: SYK/MomentQuadraticAudit.lean:29:0: 'SYK.Quadratic.good_iff_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
