@@ -133,3 +133,11 @@
 * `+SYK.PairBetaAudit` 通过，新增正文 409 行，增量分别为 1.7、1.9、1.4、1.6 秒。新增审计 71 行，[球面](audit/SphereAudit.txt)、[单模极大](audit/VacuumMaximumAudit.txt) 和 [Beta 精确律](audit/PairBetaAudit.txt) 共 22 项。对每个 $n\ge1$ 和每个实阈值，单模的有限尺寸上确界由全零真空达到。$n\ge2$ 时等于 $\mathrm{Beta}(1/2,n-1)$ 在 $(r-1,\infty)$ 的质量。多模只断言真空达到相同指数。
 * `+SYK.SimpleAudit` 通过，新增 SimpleSelection 89 行 1.2 秒、查询 116 行 1.0 秒。[谱基础](audit/SpectrumAudit.txt) 及 [实际能量表](audit/SimpleAudit.txt) 共 76 项，含闭带等于按能量窗选择后所有整条本征球面的并。
 * 05:10 对照 Atlas 仓 `7ef5dba1`，两份模型模块、原 Challenge 文本、工具链、Lake 配置与原依赖清单同封存输入逐字一致。无新增同题部分声明。05:07 共享周余量读数为 72%。
+
+## 规模插值与等式复核
+
+05:18 UTC。已在 [规模插值](Growth.md) 将原选态族与最优纯度指数合用。下列三次单目标退出 0，所列公理检查均只有标准三项。
+
+* `+SYK.SelectionGrowthAudit` 通过 SelectionGrowth 200 行及查询 37 行，增量 2.5、0.896 秒。[10 项实录](audit/SelectionGrowthAudit.txt)。可测不变选集的基数仅需满足对所有 $\eta>0$，超过 $e^{(a+\eta)N}$ 的概率趋零，$a\ge0$。对应高概率缺陷阈值为 $\sqrt{(2-e^{-2a/m})^m-1}$ 加任意正余量。该式未声称是实际 SYK 本征态的最佳阈值。有未用简化参数提示。
+* `+SYK.SelectionEndpointAudit` 通过正文 122 行及查询 22 行，增量 1.3、0.897 秒。[5 项实录](audit/SelectionEndpointAudit.txt)。验证选态稿式 (7) 的全部常数，依概率次指数选集趋零、全谱端点规模，以及实际选窗事件与原空带约定的准确关系。
+* `+SYK.MajoranaOverlapAudit` 通过正文 102 行及查询 13 行，增量 1.2、0.921 秒。[5 项实录](audit/MajoranaOverlapAudit.txt)。补齐原稿 $(-1)^{|I\cap K|}$ 交叉符号的精确公式及 $\mathbb E\tau H^4\to3$。

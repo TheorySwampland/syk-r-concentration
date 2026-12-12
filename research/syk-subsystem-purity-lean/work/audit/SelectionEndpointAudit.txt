@@ -1,0 +1,87 @@
+Source   SYK/SelectionEndpointAudit.lean
+SHA-256  3bc6d0ce238113a2178ce727a7ea8fb9c86990d3cafba0dae55229b60b3e9b5d
+Log      verify-SelectionEndpointAudit.log
+Status   Target built
+
+info: SYK/SelectionEndpointAudit.lean:9:0: @SYK.syk_selected_quantile : ∀ {m : ℕ} (j : ℕ),
+  LE.le.{0} 1 m →
+    LT.lt.{0} m (ResearchAtlas.Foundation.SYK.spinCount j) →
+      ∀
+        (S :
+          SYK.Disorder (ResearchAtlas.Foundation.SYK.spinCount j) →
+            Finset.{0} (SYK.Level (ResearchAtlas.Foundation.SYK.spinCount j))),
+        SYK.MeasurableSelection.{0, 0} S →
+          SYK.RotationInvariant S →
+            ∀ {k : ℕ},
+              (∀ᵐ (J :
+                  SYK.Disorder
+                    (ResearchAtlas.Foundation.SYK.spinCount
+                      j)) ∂ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j),
+                  LE.le.{0} (Finset.card.{0} (S J)) k) →
+                ∀ {t : ℝ},
+                  LT.lt.{0} 0 t →
+                    LE.le.{0}
+                      (MeasureTheory.Measure.real.{0}
+                        (ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+                        (Set.ofPred.{0}
+                          fun
+                            (J : ResearchAtlas.Foundation.SYK.Quartet (ResearchAtlas.Foundation.SYK.spinCount j) → ℝ) =>
+                          GT.gt.{0} (SYK.selectedDefect m (ResearchAtlas.Foundation.SYK.spinCount j) S J)
+                            √(HMul.hMul.{0, 0, 0}
+                                (HDiv.hDiv.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑(SYK.K m))
+                                  (HAdd.hAdd.{0, 0, 0} (HSub.hSub.{0, 0, 0} (SYK.speed j) (HMul.hMul.{0, 0, 0} 2 ↑m))
+                                    1))
+                                (HAdd.hAdd.{0, 0, 0}
+                                  (Real.log (HMul.hMul.{0, 0, 0} (HMul.hMul.{0, 0, 0} 2 ↑(SYK.K m)) ↑(Max.max.{0} 1 k)))
+                                  t))))
+                      (Real.exp (Neg.neg.{0} t))
+info: SYK/SelectionEndpointAudit.lean:10:0: 'SYK.syk_selected_quantile' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionEndpointAudit.lean:12:0: @SYK.sizeRate_of_subexponential : ∀
+  {S :
+    (j : ℕ) →
+      SYK.Disorder (ResearchAtlas.Foundation.SYK.spinCount j) →
+        Finset.{0} (SYK.Level (ResearchAtlas.Foundation.SYK.spinCount j))}
+  {k : ℕ → ℕ},
+  (∀ (j : ℕ),
+      ∀ᵐ (J :
+        SYK.Disorder
+          (ResearchAtlas.Foundation.SYK.spinCount
+            j)) ∂ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j),
+        LE.le.{0} (Finset.card.{0} (S j J)) (k j)) →
+    SYK.SubexponentialSize k → SYK.SizeRate S 0
+info: SYK/SelectionEndpointAudit.lean:13:0: 'SYK.sizeRate_of_subexponential' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionEndpointAudit.lean:15:0: SYK.sizeRate_full : ∀
+  (S :
+    (j : ℕ) →
+      SYK.Disorder (ResearchAtlas.Foundation.SYK.spinCount j) →
+        Finset.{0} (SYK.Level (ResearchAtlas.Foundation.SYK.spinCount j))),
+  SYK.SizeRate S (HDiv.hDiv.{0, 0, 0} (Real.log 2) 2)
+info: SYK/SelectionEndpointAudit.lean:16:0: 'SYK.sizeRate_full' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionEndpointAudit.lean:18:0: SYK.syk_selected_subexponential_in_probability : ∀ (m : ℕ),
+  LE.le.{0} 1 m →
+    ∀
+      (S :
+        (j : ℕ) →
+          SYK.Disorder (ResearchAtlas.Foundation.SYK.spinCount j) →
+            Finset.{0} (SYK.Level (ResearchAtlas.Foundation.SYK.spinCount j))),
+      (∀ (j : ℕ), SYK.MeasurableSelection.{0, 0} (S j)) →
+        (∀ (j : ℕ), SYK.RotationInvariant (S j)) →
+          SYK.SizeRate S 0 →
+            ∀ (ε : ℝ),
+              LT.lt.{0} 0 ε →
+                Filter.Tendsto.{0, 0}
+                  (fun (j : ℕ) =>
+                    (ResearchAtlas.Foundation.SYK.couplingLaw (ResearchAtlas.Foundation.SYK.spinCount j))
+                      (Set.ofPred.{0}
+                        fun (J : ResearchAtlas.Foundation.SYK.Quartet (ResearchAtlas.Foundation.SYK.spinCount j) → ℝ) =>
+                        GT.gt.{0} (SYK.selectedDefect m (ResearchAtlas.Foundation.SYK.spinCount j) (S j) J) ε))
+                  Filter.atTop.{0} (nhds.{0} 0)
+info: SYK/SelectionEndpointAudit.lean:19:0: 'SYK.syk_selected_subexponential_in_probability' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+info: SYK/SelectionEndpointAudit.lean:21:0: @SYK.band_exceedance_iff_selection : ∀ {m n : ℕ},
+  LT.lt.{0} m n →
+    ∀ (J : SYK.Disorder n) {u : ℝ},
+      LE.le.{0} 0 u →
+        (LT.lt.{0} u (ResearchAtlas.Atlas0063SykStrongSubsystemEth.worstDefect m n J) ↔
+          ¬Set.Nonempty.{0} (ResearchAtlas.Atlas0063SykStrongSubsystemEth.bandStates n J) ∧ LT.lt.{0} u 2 ∨
+            LT.lt.{0} u (SYK.selectedDefect m n (SYK.energyWindow n (Set.Icc.{0} (-1) 1)) J))
+info: SYK/SelectionEndpointAudit.lean:22:0: 'SYK.band_exceedance_iff_selection' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]

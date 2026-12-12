@@ -100,8 +100,3 @@ theorem evenMoment_four_limit :
     (hn.mono fun _ h => (evenMoment_four_bounds h).2)
 
 end SYK
-
-#check @SYK.evenMoment_four_overlaps
-#print axioms SYK.evenMoment_four_overlaps
-#check @SYK.evenMoment_four_limit
-#print axioms SYK.evenMoment_four_limit
