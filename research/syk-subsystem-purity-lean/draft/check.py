@@ -23,7 +23,6 @@ try:
 except BlockingIOError:
     raise SystemExit("Another check is active. No request retained.")
 os.set_inheritable(gate.fileno(), True)
-lock = Path.home() / "Project/Research/research-task/.state/lock/lean.lock"
-cmd = ["/usr/bin/lockf", "-k", str(lock)] + "/usr/bin/nice -n 12 /usr/bin/env LEAN_NUM_THREADS=1".split() + sys.argv[1:]
+cmd = "/usr/bin/nice -n 12 /usr/bin/env LEAN_NUM_THREADS=1".split() + sys.argv[1:]
 print(" ".join(cmd), flush=True)
 os.execv(cmd[0], cmd)

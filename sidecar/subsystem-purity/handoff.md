@@ -62,17 +62,16 @@ shasum -a 256 tmp/first-review.zip
 
 ## 恢复
 
-以下从本目录执行。每次只排一份 TeX 文档。这个前缀只属于共享工作区，不写入审阅稿。
+以下从本目录执行。每次只排一份 TeX 文档。
 
 ```sh
-root=$(cd ../../../.. && pwd)
 export SOURCE_DATE_EPOCH=1797033600 TZ=UTC
 mkdir -p tmp/local
 printf '%s\n' '\usepackage{yurie-thm}' > tmp/local/majorana-theorem-local.tex
 export TEXINPUTS="$PWD/tmp/local:"
 for doc in paper-en paper-zh significance-en significance-zh
 do
-    /usr/bin/lockf -k "$root/research-task/.state/lock/tex.lock" /usr/bin/nice -n 12 latexmk -halt-on-error -file-line-error -interaction=nonstopmode "tex/$doc.tex" || exit 1
+    /usr/bin/nice -n 12 latexmk -halt-on-error -file-line-error -interaction=nonstopmode "tex/$doc.tex" || exit 1
 done
 uv run --no-project python -B script/check.py --compiled
 ```

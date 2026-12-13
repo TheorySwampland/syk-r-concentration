@@ -35,14 +35,11 @@
 * 本地与独立编译均核过 174 对语言段、每语种 537 处段内公式、68 个编号标签、22 条书目。末轮日志无未定义引用、溢出或缺字。校验了嵌入字体、链接、元数据、文字提取和页数。两份说明另作单页检查。长稿未逐页目检。下列重现命令以本目录为工作目录，已对独立解包件执行，四份 PDF 均逐字节一致。跨 TeX 发行版只要求排版与内容等价。
 
 ```sh
-root=$(cd ../../../.. && pwd)
-export TEX_LOCK="$root/research-task/.state/lock/tex.lock"
-export LOCKF=/usr/bin/lockf NICE=/usr/bin/nice
 shasum -a 256 -c SHA256SUMS
 sh script/reproduce.sh --compare
 ```
 
-脚本逐份在 `latexmk` 前加 `/usr/bin/lockf -k "$TEX_LOCK" /usr/bin/nice -n 12`，外层勿再加锁。复原匿名包可在本目录运行下式，先写到本目录的临时区。使用子树而非提交对象，避免 ZIP 注释泄露提交信息。
+复原匿名包可在本目录运行下式，先写到本目录的临时区。使用子树而非提交对象，避免 ZIP 注释泄露提交信息。
 
 ```sh
 mkdir -p tmp
