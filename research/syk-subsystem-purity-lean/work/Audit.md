@@ -5,7 +5,7 @@
 2026-12-12 05:20 UTC，已在本单元 `output/` 实际增量构建 [`SYK.DeliveryAudit`](../output/SYK/DeliveryAudit.lean)，退出码为 0。[原始日志](audit/Delivery.log) 的 SHA-256 为 `3ce6461ae075e86f36ee1ed87402d5d8f22cab19a6816bbd54b3d1269fb74c25`。该入口只导入 [`SYK`](../output/SYK.lean)。[20 条完整类型与公理实录](audit/DeliveryAudit.txt) 的 SHA-256 为 `71f1372d0d8feb50110872451255090947fd918cf4e0c4ba9b93037c09c5723d`。对应 Lean 源码、项目配置和本条实录固定在 `4d1de96db67f5b2de3bd6b906a8a253f723b0650`。后续整理只涉及记录、索引、说明和许可。
 
 ```sh
-/usr/bin/lockf -k /Users/Reiko/Project/Research/research-discussion/zoo/resource/ising.lock /usr/bin/nice -n 12 /usr/bin/env LEAN_NUM_THREADS=1 lake build +SYK.DeliveryAudit
+/usr/bin/lockf -k $HOME/Project/Research/research-task/.state/lock/lean.lock /usr/bin/nice -n 12 /usr/bin/env LEAN_NUM_THREADS=1 lake build +SYK.DeliveryAudit
 ```
 
 * 实际使用 Lean 4.37.0-rc1 和 mathlib `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`。用共享包覆盖和已构建对象增量执行。最后这次 `SYK` 用时 4.9 秒，`SYK.DeliveryAudit` 用时 1.0 秒。日志末尾的 7,048 个 Lake 作业包含缓存、依赖和其他构建动作。

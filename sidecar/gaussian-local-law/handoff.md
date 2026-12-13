@@ -14,7 +14,7 @@
 
 | 固定版本 | 稿件与范围 |
 | --- | --- |
-| `c90a7bd78cf6312a3e61812d22794e7ed2063f02` | `equality.md` 的 Ward 路线在紧能区给出 $N^{-3/4+\delta}$ 以上的精确高斯主项。`research-discussion/zoo/lean/review/syk-density.md` 的 SHA-256 为 `aeeb7324d1e78caabd78eb597dad35124f7cc1a53d8d9b1817f886101cb071b2`。该次复核仅覆盖所述早期范围，不覆盖后来证明。更早 `dbf46db6be8c4e27c3ae9aa3ed6e4c3c6bd59cd0` 对 `overlap.md` 的转置修正也不在本版证明链内。 |
+| `c90a7bd78cf6312a3e61812d22794e7ed2063f02` | `equality.md` 的 Ward 路线在紧能区给出 $N^{-3/4+\delta}$ 以上的精确高斯主项。`research-task/task/research-swarm/lean/review/syk-density.md` 的 SHA-256 为 `aeeb7324d1e78caabd78eb597dad35124f7cc1a53d8d9b1817f886101cb071b2`。该次复核仅覆盖所述早期范围，不覆盖后来证明。更早 `dbf46db6be8c4e27c3ae9aa3ed6e4c3c6bd59cd0` 对 `overlap.md` 的转置修正也不在本版证明链内。 |
 | `54be330de945a5990366a57fe6f3d552a4141e91` | `block.md` 先求和标记再估范数，推进至 $N^{-3/2+\delta}$。 |
 | `1cc3352e7415213f34f42f5623cc11ea96bb40f5` | `tilt.md` 在更细高度给同阶界，并在窗口与 $N^{-5/2}$ 之比趋于无穷时给出高概率夹界。夹界自身不能确定极限常数。 |
 | `23be99a4417180d4a48bd9c9ec5876fe72759f73` | 第 63 题 `propagation.md` (1)、(23)，`frequency.md` (3)，`purity.md` (23)，`time.md` (5)。同一无偏置四次无序。`window.md` 的短频处理用于核对。双副本原稿已有带任意小正幂损失的修正全轴分布高概率界。已核对并向来源两方共享重叠，正文第 2、3 节和文献 [11] 明记归属。 |
@@ -36,7 +36,7 @@
 
 ```sh
 root=$(cd ../../../.. && pwd)
-export TEX_LOCK="$root/research-discussion/zoo/resource/tex.lock"
+export TEX_LOCK="$root/research-task/.state/lock/tex.lock"
 export LOCKF=/usr/bin/lockf NICE=/usr/bin/nice
 shasum -a 256 -c SHA256SUMS
 sh script/reproduce.sh --compare

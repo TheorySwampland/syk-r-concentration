@@ -9,7 +9,7 @@
 * 官方作者仓 `chimingchang/theoretical-physics-research-atlas` 的默认分支为 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`。`research/problems/63-syk-strong-subsystem-eth.md` 最后修改于 `910426d7740b4e0619e1a30ddbe3ef35f5fa4212`，Git blob `534f458011827cab9c7d2b3d2f72915dc552a344`。默认分支在线文件和本地镜像、缓存一致，SHA-256 为 `b4ef87b16afeccfd0aaf1b87e9416b50f747cb8b6a2e22c9fed84141aaebccb2`。对该仓按 SYK、subsystem、63 查 issue 和 PR，未找到更改此题的勘误。
 * `research-atlas-comparator` 的源定义固定于 `72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b`。对比到 `7ef5dba19eafb45ca622c236980032d7e76ab6a7`，第 63 题及共享 SYK 文件未变。题面评审只验陈述，挑战声明仍有占位，未带入交付。先前题面 `c239c9dc470205da00724fa3d3b5600855714993` 在旧研究单元和 Comparator 副本中仅有链接改写。
 * 本仓 `research/syk-strong-subsystem-eth/` 固定于 `411fd04ba45ef1d7f078fe6322e1879fbd144ae1`。复用 `work/selected-subsystem-eth.md` 的式 (1)–(7)，明确非空偶集及高斯方向与半径的独立性，增加期望选集大小版本。单谱可与 `2a42bc063500161827d075c5dac8dc182c114a87` 的 `research/syk-sine2-universality/work/finite-n-foundation.md` 对照。本稿单模常数仅比较本文的两种方法，未纳入旧稿另一路未独立认证的相互作用极化界。
-* 复核记录 `research-discussion/zoo/lean/review/syk-update.md` 的 SHA-256 为 `04e12d0e4930c26a86086b970d1eaeccbaf30d230bb4e3929a057a4cbdfe7686`，与本仓 `cd9d6fedd62c86d23bf8b3290c4fe60b0cebda4f` 的 `research/syk-subsystem-purity-lean/input/review/syk-update.md` 相同。该次复核未覆盖最大本征值推广或逐列保真度。两项均在本稿另作纸面复核。
+* 复核记录 `research-task/task/research-swarm/lean/review/syk-update.md` 的 SHA-256 为 `04e12d0e4930c26a86086b970d1eaeccbaf30d230bb4e3929a057a4cbdfe7686`，与本仓 `cd9d6fedd62c86d23bf8b3290c4fe60b0cebda4f` 的 `research/syk-subsystem-purity-lean/input/review/syk-update.md` 相同。该次复核未覆盖最大本征值推广或逐列保真度。两项均在本稿另作纸面复核。
 * 研究入口 `research-atlas-cache/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/ATTEMPT.md`。下表固定该目录的源版本。复查至 `b6332332dfecfbf0e615f47268dd46af53b7051a`，入口更新了研究进展和未解条件，所用五篇数学稿与 `source.md` 均无变更。后续的谱序、秩和逆能隙条件没有用作无条件结论。
 
 | 资料 | 提交 | 使用范围 |
@@ -72,7 +72,7 @@ printf '%s\n' '\usepackage{yurie-thm}' > tmp/local/majorana-theorem-local.tex
 export TEXINPUTS="$PWD/tmp/local:"
 for doc in paper-en paper-zh significance-en significance-zh
 do
-    /usr/bin/lockf -k "$root/research-discussion/zoo/resource/tex.lock" /usr/bin/nice -n 12 latexmk -halt-on-error -file-line-error -interaction=nonstopmode "tex/$doc.tex" || exit 1
+    /usr/bin/lockf -k "$root/research-task/.state/lock/tex.lock" /usr/bin/nice -n 12 latexmk -halt-on-error -file-line-error -interaction=nonstopmode "tex/$doc.tex" || exit 1
 done
 uv run --no-project python -B script/check.py --compiled
 ```

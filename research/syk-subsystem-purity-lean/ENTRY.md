@@ -26,7 +26,7 @@
 
 * 资源为共享 M2 八核、24 GiB，参考仓、数学库和上游索引只读，文件操作限本单元。
 * 允许联网查重和获取依赖，可安排 GPT-6.3-Astra 子代理。只分批提交本目录，保留并行改动与既有同步机制，不推送、不移除 remote、不发布。
-* 复用锁定 mathlib 与 Lake overrides。按 03:50 UTC 降优先指令暂停大批构建和整套重放，只由主端进行必要的短编或直接交付验收，在 `output/` 给一条实际命令加前缀 `/usr/bin/lockf -k /Users/Reiko/Project/Research/research-discussion/zoo/resource/ising.lock /usr/bin/nice -n 12 /usr/bin/env LEAN_NUM_THREADS=1`，不得嵌套。codex1 周额度低于 1% 时保留续接点。
+* 复用锁定 mathlib 与 Lake overrides。按 03:50 UTC 降优先指令暂停大批构建和整套重放，只由主端进行必要的短编或直接交付验收，在 `output/` 给一条实际命令加前缀 `/usr/bin/lockf -k $HOME/Project/Research/research-task/.state/lock/lean.lock /usr/bin/nice -n 12 /usr/bin/env LEAN_NUM_THREADS=1`，不得嵌套。codex1 周额度低于 1% 时保留续接点。
 
 ## 证明推进
 
