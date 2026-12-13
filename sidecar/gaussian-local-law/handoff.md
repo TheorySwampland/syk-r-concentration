@@ -5,7 +5,7 @@
 ## 版本
 
 * 仓内目录为 `Topic/syk-r-concentration/sidecar/gaussian-local-law/`。稿件内容提交为 `f194b09b7178a4789f4696bf6ba0c2345aee6f76`，该提交的子目录树为 `ea979c40d198548bf86dfc80b5d23641d5ce0b6a`。归档提交仅加入[审阅包](output/gaussian-local-law.zip)与本交接。可从仓根执行 `git log -1 --format=%H -- sidecar/gaussian-local-law/output/gaussian-local-law.zip` 取归档提交。
-* [匿名入口](README.md) · [对应关系](mapping.md) · [题面与查重](comparison.md) · [归属与许可](NOTICE.md) · [校验清单](SHA256SUMS)。审阅包 SHA-256 为 `e7ea28934dd089c81305ae526ac3bd2e3a15148d637c9ae113bcecd87716e6eb`。清单自身 SHA-256 为 `ebe0d700af3fdbebbe47071f46cb7a51fce411967ca9a735fc6996d0917b786c`。
+* [匿名入口](README.md) · [对应关系](mapping.md) · [题面与查重](comparison.md) · [归属与许可](NOTICE.md) · [校验清单](SHA256SUMS)。审阅包 SHA-256 为 `e7ea28934dd089c81305ae526ac3bd2e3a15148d637c9ae113bcecd87716e6eb`。清单自身 SHA-256 为 `ebe0d700af3fdbebbe47071f46cb7a51fce411967ca9a735fc6996d0917b786c`，属交付时；此后撤销全机锁只更新了清单中 `README.md` 与 `script/reproduce.sh` 两行。
 * 中文论文 [14 页](output/pdf/paper-zh.pdf)，英文论文 [15 页](output/pdf/paper-en.pdf)，[中文说明](output/pdf/significance-zh.pdf)与[英文说明](output/pdf/significance-en.pdf)各 1 页。四份均为单语。公共参考文献沿用原题名与学者署名。匿名包中不存在内部交接、私仓地址、作者资料、编译副产物、外部源码或提交注释。
 
 ## 数学截点

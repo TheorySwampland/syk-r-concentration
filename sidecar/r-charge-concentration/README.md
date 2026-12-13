@@ -52,11 +52,11 @@ sh reproduce.sh
 python3 -B check.py --build
 ```
 
-[reproduce.sh](reproduce.sh) builds the four entry points sequentially in `tex/.aux/`, leaving the delivered PDFs untouched. It uses XeLaTeX, `latexmk -norc` and a fixed timestamp. [style.tex](tex/style.tex) uses `amsthm` as a fallback if the optional local theorem package is absent. A full TeX Live 2025 distribution supplies the standard packages, STIX Two, Libertinus and Fandol. On a shared macOS host, setting `TEX_LOCK` to the designated lock file runs each build separately under `lockf` at nice level 12. No outer lock is needed.
+[reproduce.sh](reproduce.sh) builds the four entry points sequentially in `tex/.aux/`, leaving the delivered PDFs untouched. It uses XeLaTeX, `latexmk -norc` and a fixed timestamp. [style.tex](tex/style.tex) uses `amsthm` as a fallback if the optional local theorem package is absent. A full TeX Live 2025 distribution supplies the standard packages, STIX Two, Libertinus and Fandol. No outer lock is needed.
 
 `--build` checks the final logs, labels, citation coverage and bibliography numbers in the two languages. The supplied documents were compiled with TeX Live 2025 and `latexmk` 4.87. A second build using the standard theorem environment produced the same theorem, equation and reference numbers. Font and engine versions can affect pagination and PDF bytes. `--same-pdf` additionally compares the local files byte for byte with the delivered PDFs when using the delivery toolchain.
 
-排版结果写入 `tex/.aux/`，保留交付的四份 PDF。可由完整的 TeX Live 2025 环境重现，缺少可选本地定理宏包时自动采用标准 `amsthm`。在共用的 macOS 主机上，可用环境变量 `TEX_LOCK` 指定共用锁文件，由脚本逐份加锁，无须外层锁。`--build` 核对最终日志、标签和引文。两套环境的定理、公式及参考文献编号相同，字体与引擎版本可能影响分页和文件字节。使用交付时的工具链时，可另用 `--same-pdf` 逐字节比较。
+排版结果写入 `tex/.aux/`，保留交付的四份 PDF。可由完整的 TeX Live 2025 环境重现，缺少可选本地定理宏包时自动采用标准 `amsthm`。`--build` 核对最终日志、标签和引文。两套环境的定理、公式及参考文献编号相同，字体与引擎版本可能影响分页和文件字节。使用交付时的工具链时，可另用 `--same-pdf` 逐字节比较。
 
 ### Review archive · 审阅包
 

@@ -7,10 +7,5 @@ for target in paper-en paper-zh significance-en significance-zh
 do
     set -- latexmk -norc -xelatex -outdir=.aux -halt-on-error \
         -interaction=nonstopmode -file-line-error "$target.tex"
-    if test -n "${TEX_LOCK:-}"
-    then
-        /usr/bin/lockf -k "$TEX_LOCK" /usr/bin/nice -n 12 "$@"
-    else
-        "$@"
-    fi
+    "$@"
 done

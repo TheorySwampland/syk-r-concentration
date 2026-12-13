@@ -30,7 +30,7 @@ shasum -a 256 -c SHA256SUMS
 sh script/reproduce.sh
 ```
 
-The [script](script/reproduce.sh) verifies the [manifest](SHA256SUMS), builds the four documents serially under `tex/.aux/`, and checks the new logs and PDFs without replacing the delivered files. It uses `uv run --no-project --offline` when available, otherwise `python3`. On systems with BSD `lockf` one can supply `TEX_LOCK` to share a lock across builds. The lock is taken separately for each document.
+The [script](script/reproduce.sh) verifies the [manifest](SHA256SUMS), builds the four documents serially under `tex/.aux/`, and checks the new logs and PDFs without replacing the delivered files. It uses `uv run --no-project --offline` when available, otherwise `python3`. The lock is taken separately for each document.
 
 The reference build used TeX Live 2025 and `latexmk` 4.87. With a matching typesetting environment, `sh script/reproduce.sh --compare` additionally compares normalized extracted text including page numbers. Font or distribution changes may alter line and page breaks. Binary identity is checked only for the packaged files. For an inspection without typesetting, run `python3 -B script/check.py`.
 

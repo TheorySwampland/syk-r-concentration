@@ -17,11 +17,7 @@ check_copy() {
     fi
 }
 compile_document() {
-    if [ -n "${TEX_LOCK:-}" ]; then
-        "${LOCKF:-lockf}" -k "$TEX_LOCK" "${NICE:-nice}" -n 12 "$@"
-    else
-        "$@"
-    fi
+    "$@"
 }
 if [ "$#" -gt 1 ]; then
     printf '%s\n' 'Usage: sh script/reproduce.sh [--compare]' >&2
