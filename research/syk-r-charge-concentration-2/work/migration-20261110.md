@@ -2,7 +2,7 @@
 
 The repository moved from `$HOME/Project/Research/syk-r-concentration/` to `$HOME/Project/Research/Topic/syk-r-concentration/` on 2026-11-10, when `$HOME/Project/Research/` was split into category directories. The full mapping is `$HOME/Project/Research/.archive/migration/migration.yaml`.
 
-1173 files in this unit still record the old path: 1168 JSON and 5 stdout, under `work/`. They are pinned by hashes in other records, or carry hashes of their own that may cover the recorded paths, so they keep their original bytes.
+1119 files in this unit still record the old path: 1114 JSON and 5 stdout, under `work/`. They are pinned by hashes in other records, so they keep their original bytes.
 
 Read `$HOME/Project/Research/syk-r-concentration/` in them as `$HOME/Project/Research/Topic/syk-r-concentration/`.
 
