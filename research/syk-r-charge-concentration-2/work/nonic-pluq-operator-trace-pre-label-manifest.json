@@ -6,53 +6,53 @@
   "source_dimension": 17802,
   "leading_dimension": 17802,
   "original_input": {
-    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-101-cross-block.bin",
+    "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-finite-case-101-cross-block.bin",
     "sha256": "8b1523a2526853f02175fbca041f19c97f7436fa680913424841554b43ea2ab0",
     "bytes": 16497120
   },
   "failed_input": {
-    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-trace-v2-call000001-input.f32",
+    "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-pluq-trace-v2-call000001-input.f32",
     "sha256": "386c9e2ef360ccdf1c6707aefea1d6d387a06b24c7498436281078097ed7392b",
     "bytes": 316911204
   },
   "trace_certificate": {
-    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-trace-v2.json",
+    "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-trace-v2.json",
     "sha256": "eaaa41ee8c4fa5fcbf2dcc9467615e12bcfb78417999d8626d6de79284aa73b2",
     "bytes": 15584
   },
   "code": {
     "source": {
-      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-engine.cpp",
+      "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-engine.cpp",
       "sha256": "8e584da2d9b6caf6397a8fe51474cbb020e085fcfae25d580fd181c1aad78c70",
       "bytes": 23871
     },
     "overlay": {
-      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-overlay/ffpack_pluq.inl",
+      "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-overlay/ffpack_pluq.inl",
       "sha256": "fb4d199c559cef7a1e7777e349bd11523700013cdd2b59dc33a4c15c2d33e7a0",
       "bytes": 27986
     },
     "arithmetic": {
-      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-arithmetic.hpp",
+      "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-arithmetic.hpp",
       "sha256": "851efa42c0bbb9895157cdec18a3ae436e0f862e3100501af8fc7edfb3df9c3a",
       "bytes": 10989
     },
     "permutation": {
-      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-permutation.hpp",
+      "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-permutation.hpp",
       "sha256": "88f32ddf90e94a46d60a562ceca06f40fdeff3e807c31cf1f7c705974ab6a61d",
       "bytes": 6744
     },
     "native_wrapper": {
-      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-wrapper.hpp",
+      "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-wrapper.hpp",
       "sha256": "338341a1573afe2729f11704320fc7c4e030d47cd3e7f814795eadc5b191f9d0",
       "bytes": 14577
     },
     "backend": {
-      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-wall-rank-engine.cpp",
+      "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-wall-rank-engine.cpp",
       "sha256": "a636de0de438e201b12bc4be7905e4affa1d5ebdad2d58d409ddc7a1e86f1d07",
       "bytes": 22398
     },
     "wrapper": {
-      "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-trace.py",
+      "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-trace.py",
       "sha256": "811dedbd6c773019689f48ee8aee73becc1b40fcd6334cdd42d5be271b9332b3",
       "bytes": 7734
     }
@@ -2262,7 +2262,7 @@
   "build_key_sha256": "bd85b9b0e5fee8fe9c41e3ca42138f8c7b15116aadab472ea47af5a118e3a305",
   "build_command": [
     "clang++",
-    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-engine.cpp",
+    "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-pluq-operator-engine.cpp",
     "-o",
     "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/nonic-pluq-operator-trace-engine-bd85b9b0e5fee8fe9c41",
     "-std=c++17",

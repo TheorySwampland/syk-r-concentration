@@ -9,17 +9,17 @@
   "full_B_rank_recomputed": false,
   "deficient_rank_is_preserved": true,
   "preparation_manifest": {
-    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-101-minor-diagnostic-manifest.json",
+    "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-101-minor-diagnostic-manifest.json",
     "sha256": "a79ef462c9625b3b4aa2e44017f754ef79c10792e356dd6bc2f41453954ce5e4",
     "bytes": 2324
   },
   "factor_certificate": {
-    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-101-minor-diagnostic-factor.json",
+    "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-101-minor-diagnostic-factor.json",
     "sha256": "a66a0e8db035976717482e2fb6b248f52b886ec4d87fcae3f8dac40c3c0cee81",
     "bytes": 1048299
   },
   "factor": {
-    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-101-minor-diagnostic-factor.f32",
+    "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-101-minor-diagnostic-factor.f32",
     "sha256": "2c63d72d5b8ab563b42517e46da6a868922460131aac44259537a3bce11dacca",
     "bytes": 1217312100
   },
@@ -28,7 +28,7 @@
     "run",
     "--no-project",
     "python",
-    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-wall-rank-engine.py",
+    "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-wall-rank-engine.py",
     "--rows",
     "17445",
     "--cols",
@@ -36,11 +36,11 @@
     "--prime",
     "251",
     "--input",
-    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-101-minor-diagnostic-minor.bin",
+    "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-101-minor-diagnostic-minor.bin",
     "--factor-output",
-    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-101-minor-diagnostic-factor.f32",
+    "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/tmp/nonic-mixed-101-minor-diagnostic-factor.f32",
     "--output",
-    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-101-minor-diagnostic-factor.json",
+    "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-mixed-101-minor-diagnostic-factor.json",
     "--timeout-seconds",
     "300"
   ],

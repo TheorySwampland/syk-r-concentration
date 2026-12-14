@@ -2,32 +2,32 @@
   "status": "corrected launch succeeded",
   "command": [
     "/Users/Reiko/.local/share/uv/python/cpython-3.14-macos-aarch64-none/bin/python3.14",
-    "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.py"
+    "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.py"
   ],
   "started_utc": "2026-10-20T12:09:16.134670+00:00",
   "wall_seconds": 0.27250320895109326,
   "return_code": 0,
   "timeout": false,
-  "stdout": "{\n  \"status\": \"complete exact bounded whole-block degree-flow census\",\n  \"output\": \"/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.json\",\n  \"bytes\": 1681279,\n  \"sha256\": \"8c24f1811ffeac0a0bff133b81160a0bc1684e47f3af78ed8050a62dc55fb507\",\n  \"elapsed_seconds\": 0.2400105829583481,\n  \"peak_resident_bytes\": 29769728,\n  \"polynomial_cache_count\": 75,\n  \"case\": [\n    {\n      \"case_id\": \"w584\",\n      \"normalizer_orbit_count\": 36,\n      \"degree_network_count\": 1116,\n      \"network_with_positive_deficiency\": 0,\n      \"weighted_degree_flow_raw_deficiency\": 0,\n      \"cohomology_lower_bound_before_parity\": 0,\n      \"universal_cohomology_lower_bound_with_parity\": 88,\n      \"universal_raw_kernel_lower_bound_with_incoming_density\": 5544,\n      \"excludes_cohomology_target_105\": false\n    },\n    {\n      \"case_id\": \"w576\",\n      \"normalizer_orbit_count\": 30,\n      \"degree_network_count\": 930,\n      \"network_with_positive_deficiency\": 0,\n      \"weighted_degree_flow_raw_deficiency\": 0,\n      \"cohomology_lower_bound_before_parity\": 0,\n      \"universal_cohomology_lower_bound_with_parity\": 96,\n      \"universal_raw_kernel_lower_bound_with_incoming_density\": 5552,\n      \"excludes_cohomology_target_105\": false\n    }\n  ]\n}\n",
+  "stdout": "{\n  \"status\": \"complete exact bounded whole-block degree-flow census\",\n  \"output\": \"/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.json\",\n  \"bytes\": 1681279,\n  \"sha256\": \"8c24f1811ffeac0a0bff133b81160a0bc1684e47f3af78ed8050a62dc55fb507\",\n  \"elapsed_seconds\": 0.2400105829583481,\n  \"peak_resident_bytes\": 29769728,\n  \"polynomial_cache_count\": 75,\n  \"case\": [\n    {\n      \"case_id\": \"w584\",\n      \"normalizer_orbit_count\": 36,\n      \"degree_network_count\": 1116,\n      \"network_with_positive_deficiency\": 0,\n      \"weighted_degree_flow_raw_deficiency\": 0,\n      \"cohomology_lower_bound_before_parity\": 0,\n      \"universal_cohomology_lower_bound_with_parity\": 88,\n      \"universal_raw_kernel_lower_bound_with_incoming_density\": 5544,\n      \"excludes_cohomology_target_105\": false\n    },\n    {\n      \"case_id\": \"w576\",\n      \"normalizer_orbit_count\": 30,\n      \"degree_network_count\": 930,\n      \"network_with_positive_deficiency\": 0,\n      \"weighted_degree_flow_raw_deficiency\": 0,\n      \"cohomology_lower_bound_before_parity\": 0,\n      \"universal_cohomology_lower_bound_with_parity\": 96,\n      \"universal_raw_kernel_lower_bound_with_incoming_density\": 5552,\n      \"excludes_cohomology_target_105\": false\n    }\n  ]\n}\n",
   "stderr": "",
   "source_before": {
-    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.py",
+    "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.py",
     "bytes": 21166,
     "sha256": "f210ada9439539d918c3c7537aa10fe5c2673690b250c9916ae56f2366730aa4"
   },
   "source_after": {
-    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.py",
+    "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.py",
     "bytes": 21166,
     "sha256": "f210ada9439539d918c3c7537aa10fe5c2673690b250c9916ae56f2366730aa4"
   },
   "prior_failed_launch": {
-    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow-failed-launch.json",
+    "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow-failed-launch.json",
     "bytes": 1498,
     "sha256": "681fd35aa260677efce4990720051d7f1fb9e6dcf66b48c327de931c5ceae05e"
   },
   "authorization": "Root authorized exactly one corrected fixed batch after cache-key normalization, preserving 66 orbits and 2046 graphs.",
   "result": {
-    "path": "/Users/Reiko/Project/Research/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.json",
+    "path": "/Users/Reiko/Project/Research/Topic/syk-r-concentration/research/syk-r-charge-concentration-2/work/nonic-five-fano-33-degree-flow.json",
     "bytes": 1681279,
     "sha256": "8c24f1811ffeac0a0bff133b81160a0bc1684e47f3af78ed8050a62dc55fb507"
   }
