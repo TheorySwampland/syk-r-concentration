@@ -27,7 +27,7 @@ M_h:P_p\longrightarrow(T_N)_{2p},\qquad x\longmapsto hx.
 \tag{1}
 $$
 
-All statements below retain (1). The inherited [balanced Frobenius theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-balanced-frobenius.md) already excludes positivity of nonzero first-power primitive forms. The new [commutator and locality theorem](hodge-commutator.md) treats the different forms obtained by lowering one of the two source factors.
+All statements below retain (1). The inherited [balanced Frobenius theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-balanced-frobenius.md) already excludes positivity of nonzero first-power primitive forms. The new [commutator and locality theorem](hodge-commutator.md) treats the different forms obtained by lowering one of the two source factors.
 
 ## Exact Hodge norm component
 

@@ -2,7 +2,7 @@
 
 Status: complete proposed derivation, awaiting independent review. Every eigenstate of either actual diagonal cavity bath remains exponentially nearly orthogonal to the cubic outlier space after arbitrary coherent Clifford dressing through a sufficiently small fixed fraction of all Majorana labels. The eigenstate index and all dressing coefficients may be chosen after seeing the cubic disorder. This strengthens individual bath-eigenvector avoidance, but does not bound outlier weight for an unrestricted eigenvector of the full coupled Hamiltonian.
 
-The [entry](../ENTRY.md) was reread in full. The proof uses the exponential outlier-rank estimate from [small-rank-bath-leakage.md](small-rank-bath-leakage.md) and the raw random-spin matrix-coefficient moment in [He, Section 3, equation labeled `lll`](../input/arxiv-2609.35024v1/source/SYK_delocalization.tex). It applies that moment to an orthonormal basis of each entire dressing space, rather than summing estimates over a possibly ill-conditioned collection of dressed vectors. No exact diagonalization is needed.
+The [entry](../ENTRY.md) was reread in full. The proof uses the exponential outlier-rank estimate from [small-rank-bath-leakage.md](small-rank-bath-leakage.md) and the raw random-spin matrix-coefficient moment in [He, Section 3, equation labeled `lll`](../input/arxiv-2609.35024v1/README.md). It applies that moment to an orthonormal basis of each entire dressing space, rather than summing estimates over a possibly ill-conditioned collection of dressed vectors. No exact diagonalization is needed.
 
 ## Actual bath and outlier projection
 

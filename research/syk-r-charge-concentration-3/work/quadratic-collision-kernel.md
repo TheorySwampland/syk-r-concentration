@@ -113,7 +113,7 @@ $$
 [0,N-2r+\ell-1].
 $$
 
-The inherited [generic weighted-lowering theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/weighted-lowering-generic.md) gives
+The inherited [generic weighted-lowering theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/weighted-lowering-generic.md) gives
 
 $$
 \dim\ker(f_u^\ell:P_r(T_N)\to P_{r-\ell}(T_N))

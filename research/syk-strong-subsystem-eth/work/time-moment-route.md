@@ -118,7 +118,7 @@ The estimate can be centered at any real time, because $\operatorname{ad}_H^r(A(
 
 ## Stronger supplied Jacobian regularity
 
-The shorter range (5) is not the best available regularity result for every related observable. The supplied [fast-mixing source](../input/arxiv-2610.05953v1/source/main.tex), Corollary `cor:jacobian_high_probability`, lines 1142–1189, proves on one event of probability at least $1-2e^{-N}$ that
+The shorter range (5) is not the best available regularity result for every related observable. The supplied [fast-mixing source](../input/arxiv-2610.05953v1/README.md), Corollary `cor:jacobian_high_probability`, lines 1142–1189, proves on one event of probability at least $1-2e^{-N}$ that
 
 $$
 \|F_r\|\le(133J)^r\qquad\text{for every }r\ge1,

@@ -198,7 +198,7 @@ h=\lambda_p\sum_{u=0}^p(-1)^u\binom{p+u-1}{u}L_C^uL_D^{p-u},
 \qquad \operatorname{sgn}\lambda_p=(-1)^p.
 $$
 
-This is the pinned [balanced Frobenius witness](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-balanced-frobenius.md). On a separate primitive pair $(i,j)$, set $A=p-2i$, $B=2p-1-2j$, and $t=p-i-j$. Its global primitive lift exists for $0\le t\le\min(A,B)$ and has coefficients of alternating sign $(-1)^v$. Weighted deletion obeys
+This is the pinned [balanced Frobenius witness](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-balanced-frobenius.md). On a separate primitive pair $(i,j)$, set $A=p-2i$, $B=2p-1-2j$, and $t=p-i-j$. Its global primitive lift exists for $0\le t\le\min(A,B)$ and has coefficients of alternating sign $(-1)^v$. Weighted deletion obeys
 
 $$
 f_CK_t=-t(B-t+1)K_{t-1}.

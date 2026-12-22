@@ -66,7 +66,7 @@ At $d=0$, the complete list is $M_{1,0}$ and $M_{0,2}$. At $d=1$, it is $M_{2,0}
 | --- | --- | --- | --- |
 | $0$ | $(h,0,1)$ | $M_{1,0}$ | [Bare-channel anisotropy](../../syk-r-charge-concentration-3/work/spin-compound-anisotropy.md), $h\ge3$ |
 | $0$ | $(h-1,2,0)$ | $M_{0,2}$ | [Adjacent primitive injection](../../syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md), equation (16), $h\ge2$ |
-| $1$ | $(h-1,0,2)$ | $M_{2,0}$ | [Complete first-interior scalar injection](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-response-nine/work/first-interior-compound.md), Theorem 1.1, $h\ge4$ |
+| $1$ | $(h-1,0,2)$ | $M_{2,0}$ | [Complete first-interior scalar injection](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-response-nine/work/first-interior-compound.md), Theorem 1.1, $h\ge4$ |
 | $1$ | $(h-2,2,1)$ | $M_{1,2}$ | [Complete first-depth injection](first-depth-axial.md), $h\ge3$ |
 | $1$ | $(h-3,4,0)$ | $M_{0,4}$ | [Complete depth-zero label-four injection](depth-zero-four-injection.md), equation (14), $h\ge3$ |
 

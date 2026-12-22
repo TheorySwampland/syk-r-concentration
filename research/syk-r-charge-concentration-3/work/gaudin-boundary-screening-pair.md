@@ -2,7 +2,7 @@
 
 Date: 2026-10-28. Status: the exact adjoint-screening formula, finite-boundary correction, and obstruction to a bare screening intertwiner below are proved; independent review is pending. The scalar $\gamma_{p-1}$ is not evaluated, and its nonvanishing remains open.
 
-The unit [entry](../ENTRY.md), [signed alternant pairing](gaudin-alternant-pairing.md), and [screening projection](gaudin-screening-projection.md) were read in full. The actual stable operator and its invertibility in degree $p$ are inherited from the pinned [stable-accretivity theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-stable-accretivity.md), read from its local research-atlas-cache copy. The finite boundary geometry is treated separately in [the Hodge-pair note](gaudin-boundary-hodge-pair.md). No cofactor determinant or finite-parameter rank calculation is used here.
+The unit [entry](../ENTRY.md), [signed alternant pairing](gaudin-alternant-pairing.md), and [screening projection](gaudin-screening-projection.md) were read in full. The actual stable operator and its invertibility in degree $p$ are inherited from the pinned [stable-accretivity theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-stable-accretivity.md), read from its local research-atlas-cache copy. The finite boundary geometry is treated separately in [the Hodge-pair note](gaudin-boundary-hodge-pair.md). No cofactor determinant or finite-parameter rank calculation is used here.
 
 ## Stable operator and two kinds of mode
 

@@ -2,7 +2,7 @@
 
 Status: exact sampler identities and a uniform iid eigenstate escape estimate, awaiting independent review. Energy dephasing of the infinite-temperature Majorana sampler still gives a classical chain with gap between $4$ and $8$ for every nonzero quartic Hamiltonian. The actual filtered Gibbs sampler expels every central iid eigenstate at total jump rate of order $N$. Narrowing an unbiased filter to vanishing physical energy width forces its gap to vanish. These facts isolate a missing energy-resolution step; none proves strong subsystem ETH.
 
-The [entry](../ENTRY.md), [input authority](../input/README.md), and [problem](../input/63-syk-strong-subsystem-eth.md) were read in full. The sampler formula below is from the supplied [Cai–Zhan–Zlokapa source](../input/arxiv-2610.05953v1/source/main.tex), its definition `eq:lindblad` and the following jump formula. The existing [quartic-square theorem](quartic-square-channel.md) is used at its stated operator-norm scope. The derivations here do not repeat its proof or the source's mixing proof.
+The [entry](../ENTRY.md), [input authority](../input/README.md), and [problem](../input/63-syk-strong-subsystem-eth.md) were read in full. The sampler formula below is from the supplied [Cai–Zhan–Zlokapa source](../input/arxiv-2610.05953v1/README.md), its definition `eq:lindblad` and the following jump formula. The existing [quartic-square theorem](quartic-square-channel.md) is used at its stated operator-norm scope. The derivations here do not repeat its proof or the source's mixing proof.
 
 ## Normalization and jump
 

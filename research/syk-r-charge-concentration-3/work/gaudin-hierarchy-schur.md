@@ -20,7 +20,7 @@ G=\pi_{p-1}(W^{p-1}),\quad H=\pi_p(W^p),\quad
 Q=\pi_{p-1}f(W^p),\quad B_0=-\frac Q{p+1}.
 $$
 
-All coefficients use the same old-site weight vector. The inherited [forced-kernel theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-forced-kernel.md) gives
+All coefficients use the same old-site weight vector. The inherited [forced-kernel theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-forced-kernel.md) gives
 
 $$
 \boxed{I=M_{LG}:E\xrightarrow{\sim}T'_{2p-1}}

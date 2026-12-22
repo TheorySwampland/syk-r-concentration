@@ -288,6 +288,6 @@ Its proof controls unitary times only up to \(c\sqrt N\). The integral for \(\et
 * [Residual chaos gap](residual-chaos-gap.md): the exact low-chaos module removed by \(Q_4\).
 * [Mehler bound](mehler-bound.md): normalized Gram derivative estimates and Gaussian semigroup convention.
 * [Fiber-compatible removal](fiber-compatible-removal.md): the global regularized projection and its signed drift bound.
-* [Supplied local-law source](../input/arxiv-2608.03771v3/source/main.tex): the averaged Gaussian-profile estimate used in (14).
+* [Supplied local-law source](../input/arxiv-2608.03771v3/README.md): the averaged Gaussian-profile estimate used in (14).
 
 The new tail bounds, projected profile, and covariance consequences are analytic derivations. The only finite enumeration used for their normalization is recorded separately in fifth-chaos-insertion.md.

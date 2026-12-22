@@ -29,7 +29,7 @@ whose relations are the full coefficient orbit of
 (x+2ty+t^2z)^{s+1}(e+tf)^{2c}.
 \]
 
-No source relation is discarded when \(c\ge2\). The accepted [complete body theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/higher-label-shadow.md), Sections 1–2, supplies
+No source relation is discarded when \(c\ge2\). The accepted [complete body theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/higher-label-shadow.md), Sections 1–2, supplies
 
 \[
 \Delta:M_d\xrightarrow{\sim}M_{d+2},
@@ -45,7 +45,7 @@ and the multiplication-compatible full null window
 \tag{3}
 \]
 
-The same window for \(c=1\), including its raising action, is retained in [the second-label-two body theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-three-space/work/higher-depth-shadow.md), Sections 1 and 4.
+The same window for \(c=1\), including its raising action, is retained in [the second-label-two body theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-three-space/work/higher-depth-shadow.md), Sections 1 and 4.
 
 For a nonzero highest vector \(\gamma\in M_d\), put \(\rho(\gamma)=\dim S_2\gamma\). Equations (2)–(3) give the complete elementary trichotomy
 
@@ -260,7 +260,7 @@ Its two-step successor has the full form \(p x^{s-1}ye^2+q x^sef\). The accepted
 \tag{19}
 \]
 
-This condition also holds at \(s=1\), either by the same displayed multiplication calculation or the complete [depth-one table](body-label-two.md). The accepted [actual canonical-plane injection](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-three-space/work/all-depth-five-shadow.md), Proposition 3.1, excludes (19) for the very same spin net at every \(s\ge1\).
+This condition also holds at \(s=1\), either by the same displayed multiplication calculation or the complete [depth-one table](body-label-two.md). The accepted [actual canonical-plane injection](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-three-space/work/all-depth-five-shadow.md), Proposition 3.1, excludes (19) for the very same spin net at every \(s\ge1\).
 
 For \(c=1,s=0\), the source is \(V_2\), and (13) forces \(\gamma=e^2\), \(\beta=ef\), up to common scaling. The first Cartan relations give \(x\beta=-y\gamma\), whereas (18) would require the unequal scalar \(a_n=-(n-4)/(2(n-1))\). This excludes the depth-zero case as well.
 

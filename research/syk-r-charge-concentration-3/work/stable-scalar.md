@@ -16,7 +16,7 @@ Its established accretivity makes the inverse well-defined. The actual rectangle
 
 ## Dependency
 
-The actual operator and finite-variable identification are in the pinned [rectangle operator](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-rectangle-operator.md). Stable invertibility and the scalar criterion are retained from [parity-sensitive accretivity](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/parity-sensitive-accretivity.md), especially Section 7. These unchanged claims were used without a new independent review.
+The actual operator and finite-variable identification are in the pinned [rectangle operator](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-rectangle-operator.md). Stable invertibility and the scalar criterion are retained from [parity-sensitive accretivity](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/parity-sensitive-accretivity.md), especially Section 7. These unchanged claims were used without a new independent review.
 
 Write $D_r=h_r^\perp$ and $d=n+1$. The elementary generators are algebraically independent, so the products $e_\lambda=\prod_i e_{\lambda_i}$ for partitions $\lambda\vdash d$ form a basis of $\Lambda_d$.
 

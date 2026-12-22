@@ -218,7 +218,7 @@ Therefore
 \tag{14}
 \]
 
-For any fixed positive smoothing height, the residual tends to zero. The limiting equation $m'+zm+1=0$, with the Stieltjes normalization, is the equation of the standard Gaussian density. This is consistent with the more refined differential-equation approach in the supplied [local-law source](../input/arxiv-2608.03771v3/source/main.tex).
+For any fixed positive smoothing height, the residual tends to zero. The limiting equation $m'+zm+1=0$, with the Stieltjes normalization, is the equation of the standard Gaussian density. This is consistent with the more refined differential-equation approach in the supplied [local-law source](../input/arxiv-2608.03771v3/README.md).
 
 Equation (13) also explains why scalarization is the wrong macroscopic closure. Replacing $\mathcal S(G)$ by $m_NI$ leads to a quadratic semicircle equation. Replacing it by $G$ gives the Gaussian differential equation and is consistent with the near-commutativity of fixed-degree quartic interactions. The exact commutator remainder specifies what such a replacement costs.
 

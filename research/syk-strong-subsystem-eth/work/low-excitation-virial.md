@@ -153,7 +153,7 @@ $$
 \tag{7}
 $$
 
-This follows from its displayed estimate `eq:visconti`, $\|R_{a,\phi}\|_{\mathrm{HS}}\le C_a m^{a/2}\|\phi\|^2$, where $m$ is the particle number, followed by the rectangular transition-matrix argument in `eq:boundQab`. In that argument one retains the actual particle numbers instead of replacing them by the mode count. See [the supplied source](../input/arxiv-2608.03771v3/source/main.tex), proof of Proposition `pro:maincliffpro`, and [the transition-matrix explanation](cubic-frame-concentration.md).
+This follows from its displayed estimate `eq:visconti`, $\|R_{a,\phi}\|_{\mathrm{HS}}\le C_a m^{a/2}\|\phi\|^2$, where $m$ is the particle number, followed by the rectangular transition-matrix argument in `eq:boundQab`. In that argument one retains the actual particle numbers instead of replacing them by the mode count. See [the supplied source](../input/arxiv-2608.03771v3/README.md), proof of Proposition `pro:maincliffpro`, and [the transition-matrix explanation](cubic-frame-concentration.md).
 
 There are only finitely many particle-number shifts in (6). Applying (7) sector by sector and using Cauchy–Schwarz over equal shifts gives
 

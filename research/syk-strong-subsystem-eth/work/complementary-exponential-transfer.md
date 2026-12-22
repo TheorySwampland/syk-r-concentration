@@ -132,7 +132,7 @@ Testing $\mathcal D\ge gP_w$ on $v$ proves the upper bound in (7); the lower bou
 
 ### Locating the logarithmically detuned eigenvalue
 
-The supplied [Benigni–Cipolloni local law](../input/arxiv-2608.03771v3/source/main.tex), theorem labeled theo:locallaw, is sufficient to locate that eigenvalue without the logarithmic loss of a sharp-counting formula. Uniformly on a fixed compact center range and at all imaginary resolutions above $(\log L)^\epsilon/\sqrt L$, it bounds the normalized Stieltjes imaginary part above by a fixed constant and below by a positive constant when the resolution tends to zero.
+The supplied [Benigni–Cipolloni local law](../input/arxiv-2608.03771v3/README.md), theorem labeled theo:locallaw, is sufficient to locate that eigenvalue without the logarithmic loss of a sharp-counting formula. Uniformly on a fixed compact center range and at all imaginary resolutions above $(\log L)^\epsilon/\sqrt L$, it bounds the normalized Stieltjes imaginary part above by a fixed constant and below by a positive constant when the resolution tends to zero.
 
 For completeness, let $\ell\asymp(\log L)/\sqrt L$ be the desired original-energy interval radius and use smoothing $h=\ell/B$ for a sufficiently large fixed $B$. The local law is applicable, for example with $\epsilon=1/2$. Its upper bound gives $\mu_G([E-u,E+u])\le Cu$ for every $u\ge h$ up to a fixed scale, and the trivial total-mass bound handles larger $u$. A dyadic decomposition outside $[E-\ell,E+\ell]$ therefore bounds that region's contribution to $\operatorname{Im}m_G(E+ih)$ by
 

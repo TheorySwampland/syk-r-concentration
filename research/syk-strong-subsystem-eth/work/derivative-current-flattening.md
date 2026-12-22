@@ -41,7 +41,7 @@ In particular $C=\delta H$, $E=\delta^2H$, and $\delta^3H$ have full block norms
 
 ## Partial trace of the Liouville Jacobian
 
-The supplied [Cai–Zhan–Zlokapa source](../input/arxiv-2610.05953v1/source/main.tex), equation labeled eq:mdef and Corollary cor:jacobian_high_probability, defines
+The supplied [Cai–Zhan–Zlokapa source](../input/arxiv-2610.05953v1/README.md), equation labeled eq:mdef and Corollary cor:jacobian_high_probability, defines
 
 $$
 \mathsf M(A,B)_{ij}(X)

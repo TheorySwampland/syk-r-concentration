@@ -135,7 +135,7 @@ $$
 
 The first summand can be realized by the canonical Clebsch–Gordan isotypic complement of the Cartan summand; thus $I_B\cong V_{2h}\oplus V_{2h-2}$ and $\dim I_B=4h$. This uses the body action only, and remains a fixed splitting when the auxiliary net varies.
 
-The accepted [critical invariant-quadratic theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/higher-label-shadow.md) gives the full isomorphism
+The accepted [critical invariant-quadratic theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/higher-label-shadow.md) gives the full isomorphism
 
 $$
 Q:M_{h-1}=S_{h-1}\otimes V_2\xrightarrow{\sim}M_{h+1}.

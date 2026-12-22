@@ -68,7 +68,7 @@ Primitive products of degrees a,b have no primitive component below $|a-b|$. Ind
 
 ## Available generic multiplication facts
 
-The pinned [forced-kernel theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-forced-kernel.md), applied to degree $q-1$ on $3q$ sites, gives on a common actual-weight open:
+The pinned [forced-kernel theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-forced-kernel.md), applied to degree $q-1$ on $3q$ sites, gives on a common actual-weight open:
 
 $$
 J:T_{q-1}\to T_{2q-2}\text{ and }J:T_q\to T_{2q-1}
@@ -85,7 +85,7 @@ L^3J:T_{q-1}\longrightarrow T_{2q+1}\text{ is an isomorphism}.
 \tag{6}
 $$
 
-The pinned [balanced primitive Frobenius theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-balanced-frobenius.md) additionally gives nondegeneracy of
+The pinned [balanced primitive Frobenius theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-balanced-frobenius.md) additionally gives nondegeneracy of
 
 $$
 \mathcal B_1(x,y)=\mathcal F_{3q}(LJxy)\quad(x,y\in P_q),

@@ -175,7 +175,7 @@ $$
 
 where before reduction $F_S(v)=\prod_{s\in S}(v-a_s)$. Reducing each polynomial column modulo $F_S$ leaves its evaluations unchanged; the ordinary Vandermonde determinant cancels. This proves (8) for arbitrary degrees of $B$, not merely the resultant degree range.
 
-Insert the actual projector beta formula for $h_I$ from the pinned [rectangle action](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-rectangle-operator.md), together with the factor $\prod_{i\in I}F_Y(a_i)$ from the rational-Vandermonde cancellation. The remaining factor on the output alphabet is exactly the product in (7). Finally the global symmetric relation gives $F_S$ in (6). This proves (7) and its descent to the finite Grassmannian quotient.
+Insert the actual projector beta formula for $h_I$ from the pinned [rectangle action](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-rectangle-operator.md), together with the factor $\prod_{i\in I}F_Y(a_i)$ from the rational-Vandermonde cancellation. The remaining factor on the output alphabet is exactly the product in (7). Finally the global symmetric relation gives $F_S$ in (6). This proves (7) and its descent to the finite Grassmannian quotient.
 
 The higher-width corrections are exactly the remainders modulo $F_S$ in (7). They are not obtained by extending a scalar moment formula across a zero denominator.
 
@@ -233,7 +233,7 @@ Their coefficients agree through degree $p$: after transposing the first rectang
 
 Consequently (9)--(10) identify the full constant block of source degree $D_s-d$, for $d\le p$, with the signed Poincaré adjoint of the entire degree-$d$ rectangle block.
 
-The inherited [stable-degree theorem, equation (18)](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-stable-accretivity.md) injects $\Psi_p$ in every degree $0\le d\le p-1$. Its source and target in those degrees have the same dimension. Therefore:
+The inherited [stable-degree theorem, equation (18)](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-stable-accretivity.md) injects $\Psi_p$ in every degree $0\le d\le p-1$. Its source and target in those degrees have the same dimension. Therefore:
 
 **Upper constant-block theorem.** For every $p\ge2$,
 

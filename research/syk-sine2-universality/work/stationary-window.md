@@ -302,7 +302,7 @@ This route improves the formulation of the gap: proving the normalized weighted 
 ## Source
 
 * [Bourgade–Huang, *Loop Equations Characterize Random Matrix Statistics*, arXiv:2607.07617v1](https://arxiv.org/abs/2607.07617v1): Assumption 1.4 specifies the hierarchy; Theorem 1.9 turns its normalized approximate form into vague point-process convergence. Its normalization is intensity \(1/\pi\). The source was accessed on 2026-11-15.
-* [Supplied Benigni–Cipolloni source](../input/arxiv-2608.03771v3/source/main.tex), Theorem `theo:locallaw` and the mean estimate preceding its proof: mesoscopic input for (10)–(14).
+* [Supplied Benigni–Cipolloni source](../input/arxiv-2608.03771v3/README.md), Theorem `theo:locallaw` and the mean estimate preceding its proof: mesoscopic input for (10)–(14).
 * [Microscopic route](microscopic-route.md): exact covariance channel, radial mode, and energy-local transition identities used here.
 
 The finite-marginal and conditional Spin calculations were developed with the `dbm_coefficients` subagent. No independent review is claimed.

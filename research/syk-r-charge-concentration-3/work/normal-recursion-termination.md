@@ -4,7 +4,7 @@ Date: 2026-10-28. Status: the determinant identity, depth obstruction, finite pe
 
 The true source-corrected recursion has two distinct stopping questions. A fully splitting mixed curve can stop only after a depth that grows with q; the current augmented determinant fixes its exact total valuation if the unknown projected-power constant is nonzero. A reciprocal C-only pencil instead has an exact finite closure test for polynomial kernel sections, and already contains an actual free graph kernel. Consequently neither a fixed number of successful normal calculations nor joint faithfulness of intrinsic moment operators can supply termination by itself.
 
-The new determinant formula is for the **current augmented collision square**. The general principle that Vandermonde divisibility forces increasing normal order was already proved at the older two-cluster base in the pinned [normal-order note](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-normal-order.md); it is not being claimed as a new principle here.
+The new determinant formula is for the **current augmented collision square**. The general principle that Vandermonde divisibility forces increasing normal order was already proved at the older two-cluster base in the pinned [normal-order note](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-normal-order.md); it is not being claimed as a new principle here.
 
 No finite model instance, numerical exterior rank, or independent re-review is used. Full determinant nonvanishing and RC remain unresolved.
 

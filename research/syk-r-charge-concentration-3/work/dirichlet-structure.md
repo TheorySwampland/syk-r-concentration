@@ -12,7 +12,7 @@ V_n=\mathbb C[X_1,\ldots,X_{n+1}]^{S_{n+1}}_{\deg_{X_i}\le n},
 W_n=\mathbb C[Y_1,\ldots,Y_n]^{S_n}_{\deg_{Y_i}\le n+2}.
 $$
 
-The [pinned actual rectangle formula](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-rectangle-operator.md) supplies the covariant family
+The [pinned actual rectangle formula](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-rectangle-operator.md) supplies the covariant family
 
 $$
 \mu_j(Y)=\frac{e_j(Y\sqcup Y)}{\binom{2n}{j}},\qquad
@@ -51,7 +51,7 @@ V_n\otimes\operatorname{Sym}^n\mathbb C^2\longrightarrow W_n.
 \tag{3}
 $$
 
-The argument below retains this actual family. It does not use the ordinary-multiplication factorization excluded by the [pinned symmetrization obstruction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/rectangle-symmetrization-obstruction.md).
+The argument below retains this actual family. It does not use the ordinary-multiplication factorization excluded by the [pinned symmetrization obstruction](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/rectangle-symmetrization-obstruction.md).
 
 ## Apolar reconstruction
 

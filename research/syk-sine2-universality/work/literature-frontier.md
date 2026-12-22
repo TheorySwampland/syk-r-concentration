@@ -10,7 +10,7 @@ The strongest directly applicable eigenvalue input is mesoscopic. The strongest 
 
 ## Local-law input
 
-The source for the formulas in this section is the supplied [Benigni–Cipolloni author source](../input/arxiv-2608.03771v3/source/main.tex), especially `eq:alphanqasymp`, `theo:locallaw`, `cor:counting`, and `cor:sff`. Its $q=4$ Clifford phase is $i^6=-1$, so its normalized Hamiltonian and parity convention agree with the problem. Its positive-parity dimension is $D_N=2^{N/2-1}$.
+The source for the formulas in this section is the supplied [Benigni–Cipolloni author source](../input/arxiv-2608.03771v3/README.md), especially `eq:alphanqasymp`, `theo:locallaw`, `cor:counting`, and `cor:sff`. Its $q=4$ Clifford phase is $i^6=-1$, so its normalized Hamiltonian and parity convention agree with the problem. Its positive-parity dimension is $D_N=2^{N/2-1}$.
 
 Write
 
@@ -46,7 +46,7 @@ The spectral form factor corollary reaches times of order $\sqrt{\log N}$ in thi
 
 ## Eigenvector input
 
-The supplied [He author source](../input/arxiv-2609.35024v1/source/SYK_delocalization.tex), Theorem 1.1, applies to every even $2\le q\le N-2$, with Gaussian coefficients. The omitted Hamiltonian normalization affects eigenvalues but not eigenvectors. Let $L=2^{N/2}$ and let $w\in\mathbb C^L$ be any deterministic unit vector, fixed independently of the Hamiltonian. The theorem states
+The supplied [He author source](../input/arxiv-2609.35024v1/README.md), Theorem 1.1, applies to every even $2\le q\le N-2$, with Gaussian coefficients. The omitted Hamiltonian normalization affects eigenvalues but not eigenvectors. Let $L=2^{N/2}$ and let $w\in\mathbb C^L$ be any deterministic unit vector, fixed independently of the Hamiltonian. The theorem states
 
 \[
 \mathbb P\left(\max_\alpha |\langle u_\alpha,w\rangle|

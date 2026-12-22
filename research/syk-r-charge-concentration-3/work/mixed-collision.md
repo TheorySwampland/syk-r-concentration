@@ -70,7 +70,7 @@ $$
 
 The new gain $\mathcal G_q$ is positive for every $q\ge4$. The even case retains the preceding bare-source second gain; the odd case uses both the full surviving middle/highest graph and the highest-only first-normal kernel at its boundary. The independent highest-source calculation is proved in [the two-copy second-normal note](highest-mixed-second.md).
 
-The ranks in (1) are explicit. By the pinned [weighted-lowering theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/weighted-lowering-generic.md),
+The ranks in (1) are explicit. By the pinned [weighted-lowering theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/weighted-lowering-generic.md),
 
 $$
 \rho_{q,i}=\mu_q(i)-B_{q,i,2},
@@ -477,7 +477,7 @@ g_0(\mathrm{id}\otimes f_w)(\mu(q)v+\nu(q)u),\qquad\nu(q)\ne0.
 \tag{30}
 $$
 
-Here v denotes the middle coordinate and u the normalized one-step highest coordinate; these are source coordinates, not the C direction in (29). The exact scalars and source normalization are in the pinned [three-cluster calculation](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-three-cluster-normal.md), equations (23)–(26).
+Here v denotes the middle coordinate and u the normalized one-step highest coordinate; these are source coordinates, not the C direction in (29). The exact scalars and source normalization are in the pinned [three-cluster calculation](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-three-cluster-normal.md), equations (23)–(26).
 
 Use the full kernel graph $u=-\mu(q)v/\nu(q)$ together with the highest-only subspace $(0,u)$ for $u\in P_s(T_C)\otimes\ker f_w$. The graph's middle coordinate is unrestricted. The one-step highest source has initial odd coordinate zero. Its first C derivative consequently has zero odd row, and the nonzero old odd column in the one-lowering target forces the relevant first odd-source correction to vanish. Therefore its C² contribution to (26) is zero. The graph preserves the middle detector (28) exactly, while $\Theta_A$ independently detects the highest-only kernel by (28a).
 

@@ -13,7 +13,7 @@ J_N=\sqrt{\frac{N^4}{6\binom N4}}\longrightarrow2,
 \qquad \kappa_N=133J_N.
 $$
 
-The supplied fast-mixing source proves, on an event of probability at least $1-2e^{-N}$, that its block Hilbert–Schmidt superoperator $\mathsf M(\gamma,\gamma)$ has norm at most $\kappa_N$ in this normalization. Its filtering proof, [source lines 727–743](../input/arxiv-2610.05953v1/source/main.tex), then gives the following consequence:
+The supplied fast-mixing source proves, on an event of probability at least $1-2e^{-N}$, that its block Hilbert–Schmidt superoperator $\mathsf M(\gamma,\gamma)$ has norm at most $\kappa_N$ in this normalization. Its filtering proof, [source lines 727–743](../input/arxiv-2610.05953v1/README.md), then gives the following consequence:
 
 $$
 \boxed{

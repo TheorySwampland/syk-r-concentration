@@ -2,7 +2,7 @@
 
 Date: 2026-11-01. Status: the body classification and pencil calculation below have complete symbolic derivations. They are not an independent review. They concern the full multiplicity module, including its entire target relation image. The companion [actual rank two argument](positive-label-rank-two.md) uses the exceptional plane identified here; this body calculation alone does not prove RC.
 
-The [entry](../ENTRY.md) was read in full. The accepted input is the [higher depth body theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-three-space/work/higher-depth-shadow.md), together with the [full invariant quadratic isomorphism](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/higher-label-shadow.md). No finite physical $(q,N)$ enumeration or numerical rank certificate is used.
+The [entry](../ENTRY.md) was read in full. The accepted input is the [higher depth body theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-three-space/work/higher-depth-shadow.md), together with the [full invariant quadratic isomorphism](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/higher-label-shadow.md). No finite physical $(q,N)$ enumeration or numerical rank certificate is used.
 
 ## Full module
 

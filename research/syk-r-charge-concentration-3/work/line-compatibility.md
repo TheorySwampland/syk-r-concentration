@@ -6,7 +6,7 @@ The coefficients omitted by a fixed symplectic-line restriction enter its transv
 
 ## Actual line map
 
-Use the setup and notation of [the dimension theorem](syzygy-geometry.md), and the inherited [symplectic-line reduction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-line-pencil.md).
+Use the setup and notation of [the dimension theorem](syzygy-geometry.md), and the inherited [symplectic-line reduction](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-line-pencil.md).
 
 Let $U=\langle e,f\rangle\oplus W$ be symplectic, with $L=ef+L_W$, and let the four coefficient forms have degrees
 

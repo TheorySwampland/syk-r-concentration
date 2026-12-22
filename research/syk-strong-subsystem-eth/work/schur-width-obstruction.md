@@ -135,7 +135,7 @@ Conversely $\mathcal D\ge\eta I$ always gives $g_*\ge\eta$. This proves (1). The
 
 Condition (5) is an interval of width comparable to $L^{-1/2+\alpha}$ in the variance-one spectrum of $G$. Its center stays in a fixed compact central interval, since $|a|\le E_*\sqrt L$ and $\lambda_4^r\to1$.
 
-The supplied [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/source/main.tex), its theorem labeled theo:locallaw and the quantitative counting corollary immediately following it, control these intervals uniformly in either parity sector. One can use smoothing resolution $h=L^{-1/2+\alpha/2}$ in original energy units. This lies above the required $(\log L)^\epsilon L^{-1/2}$ scale. The sharp-window smoothing error is
+The supplied [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/README.md), its theorem labeled theo:locallaw and the quantitative counting corollary immediately following it, control these intervals uniformly in either parity sector. One can use smoothing resolution $h=L^{-1/2+\alpha/2}$ in original energy units. This lies above the required $(\log L)^\epsilon L^{-1/2}$ scale. The sharp-window smoothing error is
 
 $$
 O\!\left(L^{-\alpha/2}\log L\right)=o(1),

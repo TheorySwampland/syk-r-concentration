@@ -274,7 +274,7 @@ The small-shadow non-null three-space is therefore a genuine linear multiplicati
 
 ## The same actual net excludes both alternatives
 
-If the three-space is wholly contained in $\operatorname{Ann}_x$, the accepted [full null-window injection](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/higher-label-actual.md), Section 3, already excludes every raw source on it, with arbitrary coefficient rank. Its polynomial source degree is $c-1<h-1$ by the physical range.
+If the three-space is wholly contained in $\operatorname{Ann}_x$, the accepted [full null-window injection](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/higher-label-actual.md), Section 3, already excludes every raw source on it, with arbitrary coefficient rank. Its polynomial source degree is $c-1<h-1$ by the physical range.
 
 In the other alternative, write the actual tensor as
 

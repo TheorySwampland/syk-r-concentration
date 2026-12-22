@@ -53,7 +53,7 @@ $$
 D\sup_{\|u\|=1}\mathbb E\max_j|\langle u,\psi_j(H)\rangle|^2\right\}.
 $$
 
-The supremum is over deterministic vectors. The supplied [He theorem](../input/arxiv-2609.35024v1/source/SYK_delocalization.tex), Theorem 1.1, gives
+The supremum is over deterministic vectors. The supplied [He theorem](../input/arxiv-2609.35024v1/README.md), Theorem 1.1, gives
 
 $$
 \Lambda_N\le\exp[C\sqrt{N\log N}]=\exp[o(N)]

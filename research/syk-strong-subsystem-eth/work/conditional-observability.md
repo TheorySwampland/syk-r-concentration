@@ -102,7 +102,7 @@ $$
 \tag{5}
 $$
 
-The supplied fixed-even-degree coefficient estimate in the [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/source/main.tex), Proposition `pro:maincliffpro`, implies for fixed even $s$ and any unit $v$ that
+The supplied fixed-even-degree coefficient estimate in the [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/README.md), Proposition `pro:maincliffpro`, implies for fixed even $s$ and any unit $v$ that
 
 $$
 \|\Sigma_s(|v\rangle\langle v|)\|\leq C_sN^{-s/2}.

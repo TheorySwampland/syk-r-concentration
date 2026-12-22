@@ -2,7 +2,7 @@
 
 Date: 2026-10-28. Status: the exact dimension budget, unavoidable polynomial-kernel bounds, and minimal-index restrictions below are proved. No uniform upper bound for the actual linear kernel and no small-kernel witness are obtained. Independent mathematical review remains pending.
 
-The unit [entry](../ENTRY.md) was reread in full. The setup was read in [joint-column-separation.md](joint-column-separation.md) and in the pinned [symplectic-line reduction](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-line-pencil.md), read locally by `git show` at that exact commit. No finite parameter instance or numerical rank was computed.
+The unit [entry](../ENTRY.md) was reread in full. The setup was read in [joint-column-separation.md](joint-column-separation.md) and in the pinned [symplectic-line reduction](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/symplectic-line-pencil.md), read locally by `git show` at that exact commit. No finite parameter instance or numerical rank was computed.
 
 ## The fixed actual quotient
 

@@ -22,7 +22,7 @@ $$
 \tag{2}
 $$
 
-The even-$q$ version is Proposition `pro:maincliffpro` in the supplied [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/source/main.tex), with proof at lines 2307–2460. The extension to odd $q$ uses the same argument, detailed here so that an unstated odd-degree theorem is not being assumed.
+The even-$q$ version is Proposition `pro:maincliffpro` in the supplied [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/README.md), with proof at lines 2307–2460. The extension to odd $q$ uses the same argument, detailed here so that an unstated odd-degree theorem is not being assumed.
 
 Write the bath Fock space as the direct sum of particle-number sectors. For a fixed-particle-number vector $\psi$, the fermionic reduced-density-matrix input used in that source is
 

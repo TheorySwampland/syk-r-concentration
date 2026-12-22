@@ -112,7 +112,7 @@ The construction also explains why a small residual, or a perturbation small in 
 
 ### Source scope
 
-The parity-sector global law used above is stated in the supplied [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/source/main.tex), introduction and the parity-sector local-law/counting result. No microscopic spacing estimate is required in this proof; the reference to level spacing explains the failed inference and is not used as a theorem.
+The parity-sector global law used above is stated in the supplied [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/README.md), introduction and the parity-sector local-law/counting result. No microscopic spacing estimate is required in this proof; the reference to level spacing explains the failed inference and is not used as a theorem.
 
 ## Sharp quadratic control
 

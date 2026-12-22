@@ -271,5 +271,5 @@ Neither alternative follows from a fixed-N finite central density, a high-probab
 
 * [Coherent drift](coherent-drift.md): exact Ward reduction and the adaptive operator bound used in (2).
 * [Coherent cutoff](coherent-cutoff.md): the \(e^{-cN^2}\) lower tail used to remove the cutoff in (5a).
-* [Supplied Benigni–Cipolloni source](../input/arxiv-2608.03771v3/source/main.tex), Theorem `theo:locallaw` and concentration estimate `eq:concentsimple`: the dyadic event (9)–(10).
+* [Supplied Benigni–Cipolloni source](../input/arxiv-2608.03771v3/README.md), Theorem `theo:locallaw` and concentration estimate `eq:concentsimple`: the dyadic event (9)–(10).
 * [Stationary window](stationary-window.md): full normalized loop criterion, whose integration constants are retained in the target theorem.

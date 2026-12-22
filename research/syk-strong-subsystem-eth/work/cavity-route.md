@@ -326,7 +326,7 @@ When $\eta\sqrt N\to\infty$, the right side is $o_{\Pr}(1)$ uniformly over eigen
 
 ## Comparison with the supplied bath law
 
-Theorem 1.4 of the supplied [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/source/main.tex), labeled `theo:locallaw` in the source, starts at
+Theorem 1.4 of the supplied [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/README.md), labeled `theo:locallaw` in the source, starts at
 
 $$
 \eta\ge(\log L)^\varepsilon\sqrt{\alpha_{L,4}},

@@ -66,7 +66,7 @@ Consequently
 \end{aligned}
 \]
 
-The last estimate is exactly the accepted [stable accretivity bound](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-stable-accretivity.md). No condition that \(\widehat J_\nu\) be an \(\omega\)-eigenvector is needed: the displayed positive-minus-negative identity holds before any involution acts on the lower vector.
+The last estimate is exactly the accepted [stable accretivity bound](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/projected-power-stable-accretivity.md). No condition that \(\widehat J_\nu\) be an \(\omega\)-eigenvector is needed: the displayed positive-minus-negative identity holds before any involution acts on the lower vector.
 
 Thus deleting any set of complete rank-one Jack channels leaves an invertible operator. Every principal coordinate compression of every such residual operator is also strictly accretive. This strengthens the previous deletion of one positive \(r=1\) channel to arbitrary mixed-channel packets.
 

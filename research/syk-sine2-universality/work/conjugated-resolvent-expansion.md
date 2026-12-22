@@ -181,7 +181,7 @@ This particular coefficient is $O(N^{-2})$; the general transfer insertion only 
 
 The required derivative bounds do not follow by differentiating the leading local law alone. They follow from the *higher-order mean expansion* already supplied to this unit.
 
-In the pinned [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/source/main.tex), Proposition `pro:higherstab` gives
+In the pinned [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/README.md), Proposition `pro:higherstab` gives
 
 \[
 |m_N(z)-\Phi_R(z)|

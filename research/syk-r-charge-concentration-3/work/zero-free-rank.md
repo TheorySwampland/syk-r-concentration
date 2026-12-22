@@ -48,11 +48,11 @@ $$
 \tag{2}
 $$
 
-This is a bound after the actual base quotient, uniformly over the full source. The proof uses the inherited [ordered Gram incidence theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/pencil-ordered-gram.md) and its actual tensor normalization. The stronger codimension follows by retaining a uniform evaluation-rank floor.
+This is a bound after the actual base quotient, uniformly over the full source. The proof uses the inherited [ordered Gram incidence theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/pencil-ordered-gram.md) and its actual tensor normalization. The stronger codimension follows by retaining a uniform evaluation-rank floor.
 
 ## Evaluation floor before the shared-base incidence
 
-The inherited [source-border theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/pencil-source-border.md) proves
+The inherited [source-border theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/pencil-source-border.md) proves
 
 $$
 \operatorname{rank}(\theta\mapsto F_\theta u)\ge R_s

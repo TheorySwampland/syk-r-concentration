@@ -72,7 +72,7 @@ Each fully Wick-paired Clifford word is scalar, so the same argument applies to 
 
 ## Pinned profile coefficient and actual Fourier decay
 
-The pinned [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/source/main.tex), Definition `def:thetas` and its following cumulant identity, defines $c_r\alpha^r=-\kappa_{2r+2}$. Equation (3) gives
+The pinned [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/README.md), Definition `def:thetas` and its following cumulant identity, defines $c_r\alpha^r=-\kappa_{2r+2}$. Equation (3) gives
 
 \[
 |c_r|\le(2r+1)!!\,2^r(r+1)^{r-1},

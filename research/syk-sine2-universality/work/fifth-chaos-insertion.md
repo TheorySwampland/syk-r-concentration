@@ -290,7 +290,7 @@ Indeed its coefficient tensor is zero unless \(A\triangle B_1\triangle\cdots\tri
 
 * [One-body control](one-body-control.md): the old raw fields, their normalized Gram event, and derivative estimates.
 * [Residual chaos gap](residual-chaos-gap.md): the actual equivariant-module gap used in (17).
-* [Supplied local-law source](../input/arxiv-2608.03771v3/source/main.tex), Lemma `lem:expect`: the averaged Gaussian-profile estimate used in (12).
+* [Supplied local-law source](../input/arxiv-2608.03771v3/README.md), Lemma `lem:expect`: the averaged Gaussian-profile estimate used in (12).
 * [Fifth-chaos graph calculation](fifth-chaos-graph.py): exact finite enumeration underlying (5)–(7).
 
 The new calculation is exact combinatorics and analytic estimation. No random numerical experiment was performed.

@@ -194,7 +194,7 @@ This improves the earlier mean trace lower bound: almost all dark directions hav
 
 ## Removing spectral defects from independent bath eigenvectors
 
-The exponentially small defect rank has a rigorous consequence using the supplied [He eigenvector theorem](../input/arxiv-2609.35024v1/source/SYK_delocalization.tex), Theorem 1.1. Conditional on the cubic disorder, an orthonormal basis of the defect subspace is deterministic and independent of $G$. The theorem states that for any deterministic unit vector, simultaneously over bath eigenvectors,
+The exponentially small defect rank has a rigorous consequence using the supplied [He eigenvector theorem](../input/arxiv-2609.35024v1/README.md), Theorem 1.1. Conditional on the cubic disorder, an orthonormal basis of the defect subspace is deterministic and independent of $G$. The theorem states that for any deterministic unit vector, simultaneously over bath eigenvectors,
 
 $$
 |\langle u_j,v\rangle|

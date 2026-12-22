@@ -30,7 +30,7 @@ J_L=\sqrt{\frac{L^3}{6\binom L4}},\qquad
 \kappa_L=133J_L,\qquad a_L=\sqrt L\,\kappa_L.
 $$
 
-The supplied [Cai–Zhan–Zlokapa source](../input/arxiv-2610.05953v1/source/main.tex), Corollary `cor:jacobian_high_probability` and its proof, supplies one event of probability at least $1-2e^{-L}$ on which
+The supplied [Cai–Zhan–Zlokapa source](../input/arxiv-2610.05953v1/README.md), Corollary `cor:jacobian_high_probability` and its proof, supplies one event of probability at least $1-2e^{-L}$ on which
 
 $$
 \|F_m\|\le\kappa_L^m,

@@ -381,7 +381,7 @@ No finite-N numerical calculation was used in these arguments.
 
 ## Source
 
-* [Supplied Benigni–Cipolloni source](../input/arxiv-2608.03771v3/source/main.tex), the mean local law and its counting corollary: Gaussian spectral profile at polynomial resolution.
+* [Supplied Benigni–Cipolloni source](../input/arxiv-2608.03771v3/README.md), the mean local law and its counting corollary: Gaussian spectral profile at polynomial resolution.
 * [Tropp, *User-friendly tail bounds for sums of random matrices*, arXiv:1004.4389v7](https://arxiv.org/abs/1004.4389v7), Theorem 4.1 and §4.4: the matrix Gaussian-series bound used in (11). Primary text accessed on 2026-11-15.
 * [Quartic norm concentration](quartic-norm-concentration.md): signed matching identity, concentration of \(Y\) and \(X\).
 * [Coherent mode](coherent-mode.md): exact covariance projection and cubic trace moment.

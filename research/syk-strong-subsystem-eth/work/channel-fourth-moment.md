@@ -56,7 +56,7 @@ These are operator inequalities, rather than normalized trace estimates. They re
 
 ## Supplied input
 
-The supplied [Cai–Zhan–Zlokapa source](../input/arxiv-2610.05953v1/source/main.tex), Corollary `cor:jacobian_high_probability` and its proof at lines 1142–1189, give on one event of probability at least $1-2e^{-L}$
+The supplied [Cai–Zhan–Zlokapa source](../input/arxiv-2610.05953v1/README.md), Corollary `cor:jacobian_high_probability` and its proof at lines 1142–1189, give on one event of probability at least $1-2e^{-L}$
 
 $$
 \|F_m\|\le(133J)^m,

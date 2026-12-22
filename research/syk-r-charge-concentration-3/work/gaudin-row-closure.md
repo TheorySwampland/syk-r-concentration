@@ -41,7 +41,7 @@ $$
 
 Filter $\mathcal A$ by total polynomial degree in the $U_i$. The coefficient parameters $a_i$ are fixed scalars in this filtration.
 
-Intersect this open with the generic rank open from the pinned [weighted-lowering theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/weighted-lowering-generic.md), Corollary 2, for all $f_a:P_r\to P_{r-1}$ with $1\le r\le p$. The theorem applies because $N\ge3r-1$ in this range. The intersection is nonempty by irreducibility of the full site parameter space. No assertion about all distinct configurations is required for this presentation.
+Intersect this open with the generic rank open from the pinned [weighted-lowering theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/3849a09/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/weighted-lowering-generic.md), Corollary 2, for all $f_a:P_r\to P_{r-1}$ with $1\le r\le p$. The theorem applies because $N\ge3r-1$ in this range. The intersection is nonempty by irreducibility of the full site parameter space. No assertion about all distinct configurations is required for this presentation.
 
 ## Exact relation algebra
 

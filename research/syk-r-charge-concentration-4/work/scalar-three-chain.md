@@ -194,7 +194,7 @@ $$
 \langle x^2,xy,xz+6y^2\rangle=G_x^{\rm sc}.
 $$
 
-The accepted [scalar witness theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/scalar-spin.md) already excludes the entire restriction to this exceptional three-space for the same reducible witness, retaining all auxiliary coefficients. Thus the exceptional bottom-zero case is also closed.
+The accepted [scalar witness theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/work/scalar-spin.md) already excludes the entire restriction to this exceptional three-space for the same reducible witness, retaining all auxiliary coefficients. Thus the exceptional bottom-zero case is also closed.
 
 ## The mixed block
 

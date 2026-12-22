@@ -359,5 +359,5 @@ The displayed quantitative statement retains the \(X\) cutoff. The subsequent [i
 
 * [Translation Ward](translation-ward.md), equations (14) and (20): the exact adaptive drift and cutoff-aware coherent contraction.
 * [Quartic norm concentration](quartic-norm-concentration.md): the signed matching tensor and \(\operatorname{Var}Y\le14y_N^2/M\).
-* [Supplied Benigni–Cipolloni source](../input/arxiv-2608.03771v3/source/main.tex), the deterministic quartic operator estimate used in its isotropic local law: \(\|\sum_A\theta_AQ_A\|\le C N\|\theta\|_2\).
+* [Supplied Benigni–Cipolloni source](../input/arxiv-2608.03771v3/README.md), the deterministic quartic operator estimate used in its isotropic local law: \(\|\sum_A\theta_AQ_A\|\le C N\|\theta\|_2\).
 * [Tropp, *User-friendly tail bounds for sums of random matrices*, arXiv:1004.4389v7](https://arxiv.org/abs/1004.4389v7), Theorem 4.1: conditional Gaussian-series norm control. The variance computation (9) and the decoupling step (8) are specific derivations in this note.

@@ -59,7 +59,7 @@ $$
 \tag{3}
 $$
 
-The fixed-degree coefficient inequality from the supplied [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/source/main.tex) gives $\|A_4\|\leq C N\|A_4\|_{2,\tau}$. Consequently
+The fixed-degree coefficient inequality from the supplied [Benigni–Cipolloni source](../input/arxiv-2608.03771v3/README.md) gives $\|A_4\|\leq C N\|A_4\|_{2,\tau}$. Consequently
 
 $$
 \boxed{

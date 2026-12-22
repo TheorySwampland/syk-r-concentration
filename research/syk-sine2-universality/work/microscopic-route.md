@@ -327,7 +327,7 @@ The provided fixed-direction eigenvector delocalization theorem does not imply (
 ## Source
 
 * [Authoritative proposition](../input/05-syk-sine2-universality.md).
-* [Benigni–Cipolloni supplied source](../input/arxiv-2608.03771v3/source/main.tex), Theorem `theo:locallaw`, Corollary `cor:counting`, and definition `eq:alphanqasymp`: the local law reaches \(\eta\gtrsim(\log N)^\varepsilon N^{-1/2}\), with deterministic error \(\alpha^{R+1}\eta^{-2R-2}\) and fluctuation error \(\sqrt{\log M}/(\sqrt M\eta^{3/2})\). No finite order in that expansion reaches the exponentially small spacing scale.
+* [Benigni–Cipolloni supplied source](../input/arxiv-2608.03771v3/README.md), Theorem `theo:locallaw`, Corollary `cor:counting`, and definition `eq:alphanqasymp`: the local law reaches \(\eta\gtrsim(\log N)^\varepsilon N^{-1/2}\), with deterministic error \(\alpha^{R+1}\eta^{-2R-2}\) and fluctuation error \(\sqrt{\log M}/(\sqrt M\eta^{3/2})\). No finite order in that expansion reaches the exponentially small spacing scale.
 * [Dyson, 1962](https://doi.org/10.1063/1.1703862) is the original matrix Brownian-motion mechanism. Equations (18)–(21) above are direct SYK-specific perturbation calculations, not applications of a universality theorem from that source.
 * [Altland–Bagrets, 2018](https://arxiv.org/abs/1712.05073) connects Clifford modes to long-time spectral correlations. The channel calculation here is elementary algebra; no uncontrolled sigma-model approximation is used to infer the point-process limit.
 

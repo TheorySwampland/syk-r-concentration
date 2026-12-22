@@ -6,7 +6,7 @@ The subsequent [spin-window construction](spin-window-outlier-obstruction.md) sh
 
 The later [actual iid window lower bound](outlier-window-lower-bound.md) goes further: the physical Jacobian controls intensity-energy commutators and makes a persisting deeper outlier generate almost fully outlying central windows at widths $r/\sqrt L$ with $r\to\infty$. Thus the broad-window avoidance condition below would force operator-level disappearance of deeper outliers. Their existence probability is unknown; the exact-state and resolvent results in this note remain at their stated quantifiers.
 
-The [entry](../ENTRY.md) was reread in full. The new step uses the Hermitian mixed-CAR similarity in [Cai–Zhan–Zlokapa, equation `eq:sim` and Corollary `cor:jacobian_high_probability`](../input/arxiv-2610.05953v1/source/main.tex), together with the retained [dressing theorem](cubic-outlier-dressing.md). It avoids the dimension loss in reconstructing a single imaginary-time Majorana from a whole operator column. No numerical calculation is needed.
+The [entry](../ENTRY.md) was reread in full. The new step uses the Hermitian mixed-CAR similarity in [Cai–Zhan–Zlokapa, equation `eq:sim` and Corollary `cor:jacobian_high_probability`](../input/arxiv-2610.05953v1/README.md), together with the retained [dressing theorem](cubic-outlier-dressing.md). It avoids the dimension loss in reconstructing a single imaginary-time Majorana from a whole operator column. No numerical calculation is needed.
 
 ## Physical normalization and local pinching
 
