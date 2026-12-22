@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #39](39-syk-r-charge-concentration.md) | [theoretical-physics-research-atlas](https://github.com/yuriever/theoretical-physics-research-atlas/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/problems/39-syk-r-charge-concentration.md)，提交 `a5bb996` | 最高权威 |
+| [Physics Atlas #39](39-syk-r-charge-concentration.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/problems/39-syk-r-charge-concentration.md)，提交 `a5bb996` | 最高权威 |
 | 本仓库旧单元的成果入口：[syk-r-charge-concentration-2](../../syk-r-charge-concentration-2/output/RESULT.md) | 本仓库，提交 `6a5d7c2` | 研究记录，按其标注的证据状态采用 |
 | research-atlas-cache 中接续旧单元的尝试的成果入口：[20261027-primitive-detection](https://github.com/ACACIA0047/research-atlas-cache/blob/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/output/RESULT.md) | [ACACIA0047/research-atlas-cache](https://github.com/ACACIA0047/research-atlas-cache/tree/3849a09b2b61bb6bf30c028093dedc8b27f6e213/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection)，提交 `3849a09` | 研究记录，按其标注的证据状态采用 |
 

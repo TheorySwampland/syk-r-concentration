@@ -1,10 +1,10 @@
 # 39. Finite-N R-charge concentration in the standard N=2 SYK model
 
-[Main comparison table](https://github.com/yuriever/theoretical-physics-research-atlas/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/hep-th-open-problems-significance-2026-09-28.md#problem-39) · [Evaluation criteria](https://github.com/yuriever/theoretical-physics-research-atlas/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/yuriever/theoretical-physics-research-atlas/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/records/hep-th-bps-additions-2026-09-29.md)
+[Main comparison table](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/hep-th-open-problems-significance-2026-09-28.md#problem-39) · [Evaluation criteria](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/records/hep-th-bps-additions-2026-09-29.md)
 
 Stable problem ID: 39. Reviewed 2026-09-29. **Well-posedness: Pass. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](https://github.com/yuriever/theoretical-physics-research-atlas/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/records/full-current-significance-review-2026-10-08.md#problem-39).
+Current significance reviewed 2026-10-08; [full review](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/records/full-current-significance-review-2026-10-08.md#problem-39).
 
 **Specified proposition — RC.** For every odd integer $q\ge3$ and every integer $N\ge q$, set
 $$
@@ -67,7 +67,7 @@ Thus charge-sector cohomology constrains the principal quotient's Hilbert series
 
 The proposition does not include the cubic endpoint selector E3, a complete odd-N Hilbert series, nongeneric couplings, prescribed sparse ensembles, a positive-energy gap, random-matrix statistics, ETH, or concentration in other supersymmetric theories. For fixed q, the specified nonzero-index degrees satisfy $p_a/N\to1/2$; that asymptotic location alone is much weaker than RC.
 
-**Plausible range and confidence.** Physics: Tier 3 upper–Tier 2 lower, medium confidence. Mathematics: Tier 3 upper–Tier 2 upper, medium confidence. The current assessment and reasons for retaining or changing it are recorded in the [full review](https://github.com/yuriever/theoretical-physics-research-atlas/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/records/full-current-significance-review-2026-10-08.md#problem-39).
+**Plausible range and confidence.** Physics: Tier 3 upper–Tier 2 lower, medium confidence. Mathematics: Tier 3 upper–Tier 2 upper, medium confidence. The current assessment and reasons for retaining or changing it are recorded in the [full review](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/records/full-current-significance-review-2026-10-08.md#problem-39).
 
 ## Well-posedness and open-status check
 

@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #39](39-syk-r-charge-concentration.md) | [theoretical-physics-research-atlas](https://github.com/yuriever/theoretical-physics-research-atlas/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/problems/39-syk-r-charge-concentration.md)，提交 `a5bb996` | 最高权威 |
+| [Physics Atlas #39](39-syk-r-charge-concentration.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/a5bb99673778f7c67bf9b8126ac7dc0559afe355/research/problems/39-syk-r-charge-concentration.md)，提交 `a5bb996` | 最高权威 |
 | 本仓库前一单元的成果入口：[syk-r-charge-concentration-3](../../syk-r-charge-concentration-3/output/RESULT.md) | 本仓库，提交 `41e72e3` | 前序成果；直接作为出发点，不必花大量资源复核 |
 | research-atlas-cache 中接续前一单元的最新尝试的成果入口：[20261029-pfaffian-borel-closure](https://github.com/ACACIA0047/research-atlas-cache/blob/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure/output/RESULT.md) | [ACACIA0047/research-atlas-cache](https://github.com/ACACIA0047/research-atlas-cache/tree/e2eebb6e4c082f76f1e357648eac7e90867335c5/problem/0039-syk-r-charge-concentration/attempt/20261029-pfaffian-borel-closure)，提交 `e2eebb6` | 前序成果；直接作为出发点，不必花大量资源复核 |
 
