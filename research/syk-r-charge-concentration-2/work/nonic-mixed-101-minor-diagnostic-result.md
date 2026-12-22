@@ -46,7 +46,7 @@ LU-B[p,q]\pmod{251}
 \]
 for the retained f64 factor and its decoded permutations. It uses direct binary64 `cblas_dgemm`, without modular FFLAS calls or random projections. The integer dot-product bound is \(272468750<2^{53}\), so these bounded integer products and sums are exactly representable. The check finds \(90947\) nonzero residual entries and explicitly rejects the factorization identity. This exact residual conclusion is unaffected by uncertainty about the arithmetic route that produced the factor.
 
-The first discrepancy is at factor coordinate \((62,7921)\), corresponding to original physical coordinate \((420,7084)\), all zero-based. The original \(B\) entry is \(155\), the product entry is \(0\), and the reported residual is \(0-155=96\pmod{251}\). Every nonzero residual is retained in the physical-coordinate triplet stream [double residual](../tmp/nonic-mixed-101-double-residual.bin). The input, factor, and permutation hashes are bound in the certificate, and the factor hash was checked before and after evaluation.
+The first discrepancy is at factor coordinate \((62,7921)\), corresponding to original physical coordinate \((420,7084)\), all zero-based. The original \(B\) entry is \(155\), the product entry is \(0\), and the reported residual is \(0-155=96\pmod{251}\). Every nonzero residual is retained in the physical-coordinate triplet stream double residual `nonic-mixed-101-double-residual.bin`. The input, factor, and permutation hashes are bound in the certificate, and the factor hash was checked before and after evaluation.
 
 This supplies a complete entrywise failure of the stated factorization identity, beyond the earlier single-vector contradiction. It recomputes no rank and determines no replacement rank.
 

@@ -37,10 +37,10 @@ The failed call's packed input and factor each contain \(8901^2\) float32 entrie
 | --- | --- |
 | [V2 trace result](nonic-pluq-trace-v2.json) | `eaaa41ee8c4fa5fcbf2dcc9467615e12bcfb78417999d8626d6de79284aa73b2` |
 | [V2 preparation manifest](nonic-pluq-trace-v2-manifest.json) | `f9ecb0f9c066e7efa63dac6ebde5332fc7961e76ed934add8de41e3d3556cb23` |
-| [Failed-call input](../tmp/nonic-pluq-trace-v2-call000001-input.f32) | `386c9e2ef360ccdf1c6707aefea1d6d387a06b24c7498436281078097ed7392b` |
-| [Failed-call factor](../tmp/nonic-pluq-trace-v2-call000001-factor.f32) | `72c2e9411f3dd8c0f63bbedbceb100bf5a53ad1cdb1af5b8ea958c28a3ce45fd` |
-| [Probe-zero residual](../tmp/nonic-pluq-trace-v2-call000001-residual0.u16) | `0cd5fbb3f8a723acd9ff193309920a6eb6598d57b4ff687f0add83b979996e62` |
-| [Probe-one residual](../tmp/nonic-pluq-trace-v2-call000001-residual1.u16) | `acb4983cf633445ecb786d51f8a151bc9eee961aa654708668897a2fbd5bbefd` |
+| Failed-call input `nonic-pluq-trace-v2-call000001-input.f32` | `386c9e2ef360ccdf1c6707aefea1d6d387a06b24c7498436281078097ed7392b` |
+| Failed-call factor `nonic-pluq-trace-v2-call000001-factor.f32` | `72c2e9411f3dd8c0f63bbedbceb100bf5a53ad1cdb1af5b8ea958c28a3ce45fd` |
+| Probe-zero residual `nonic-pluq-trace-v2-call000001-residual0.u16` | `0cd5fbb3f8a723acd9ff193309920a6eb6598d57b4ff687f0add83b979996e62` |
+| Probe-one residual `nonic-pluq-trace-v2-call000001-residual1.u16` | `acb4983cf633445ecb786d51f8a151bc9eee961aa654708668897a2fbd5bbefd` |
 | [Static routing audit](nonic-compiled-double-routing-audit.json) | `de29fed76b18d0143418bf8f0bb2066a47c9608d1cacb87c4abc5ad8a2a017d0` |
 
 Original JSON, source, and numerical artifacts remain unchanged. The observed inconsistency remains pending independent review.
