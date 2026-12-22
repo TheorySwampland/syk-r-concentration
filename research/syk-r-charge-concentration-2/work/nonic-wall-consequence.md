@@ -20,7 +20,7 @@ C=\beta+x\gamma
 
 has \(H_C^{11}=0\). The lower gap and the one-variable cone also give \(H_C^j=0\) for \(j\le10\). Top-wedge duality gives the upper gap, so the complete support at \(N=32\) lies in \([12,20]\), exactly its allowed nonic window. Euler indices then give the full RC multiplicities.
 
-Separate orbit witnesses suffice for the premise only after every orbit has a certified bound whose weighted sum is at most \(454\), and all their rank opens are in the same selected coefficient family. That common-open argument is recorded in the [mixed-orbit ledger note](nonic-mixed-grading-next.md#global-ledger). Partial orbit closure alone does not establish the premise.
+Separate orbit witnesses suffice for the premise only after every orbit has a certified bound whose weighted sum is at most \(454\), and all their rank opens are in the same selected coefficient family. That common-open argument is recorded in the [mixed-orbit ledger note](nonic-mixed-grading-next.md). Partial orbit closure alone does not establish the premise.
 
 ## Propagation scope
 

@@ -195,7 +195,7 @@ P=b\mathscr K,\qquad N=P_K\cap(S\otimes\widehat B),
 \qquad K=\operatorname{Frac}(S).
 $$
 
-Write $h=\operatorname{rank}N$, $\det N=S(-a)$, and let $\beta:\mathscr K\to N$ be the actual multiplication map. The [actual Plücker bound](actual-principal-simplicity-and-forced-gram-divisor-20261027.md#a-linear-plucker-image-is-too-small) gives $a\ge2$ when $r>h+1$.
+Write $h=\operatorname{rank}N$, $\det N=S(-a)$, and let $\beta:\mathscr K\to N$ be the actual multiplication map. The [actual Plücker bound](actual-principal-simplicity-and-forced-gram-divisor-20261027.md#a-linear-plücker-image-is-too-small) gives $a\ge2$ when $r>h+1$.
 
 Assume $h=3$ and take a hypothetical nonzero $z\in N_1$. The determinant pairing defines an alternating map
 

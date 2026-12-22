@@ -162,7 +162,7 @@ x\in R,\ G\in E_{q-3}\}.
 \tag{14}
 $$
 
-For the actual polynomial factor module $\mathcal P_b=b\mathscr K_\gamma$, the [coefficient-span transpose identity](actual-projection-coefficient-syzygy-burden-20261027.md#actual-coefficient-span) identifies $V_b$ with $(\mathcal P_b)_2^*$. Combining it with (14) gives
+For the actual polynomial factor module $\mathcal P_b=b\mathscr K_\gamma$, the [coefficient-span transpose identity](actual-projection-coefficient-syzygy-burden-20261027.md) identifies $V_b$ with $(\mathcal P_b)_2^*$. Combining it with (14) gives
 
 $$
 \boxed{

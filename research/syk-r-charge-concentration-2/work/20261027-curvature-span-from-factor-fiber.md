@@ -54,7 +54,7 @@ Z_b\longrightarrow H^q,
 \tag{5}
 $$
 
-is exactly $e$. Indeed, the actual transpose pairing identifies this rank with $b:K_x\to bH^q$, where $K_x$ is the factor kernel in $H^q$. The quadratic generators of $\mathscr K_\gamma$ evaluate onto $K_x$, so the latter rank is the generic fiber rank of $\mathcal P_b$. This is the fiberwise version of the [raw coefficient-span identity](actual-projection-coefficient-syzygy-burden-20261027.md#actual-coefficient-span). In particular, $e\ge1$.
+is exactly $e$. Indeed, the actual transpose pairing identifies this rank with $b:K_x\to bH^q$, where $K_x$ is the factor kernel in $H^q$. The quadratic generators of $\mathscr K_\gamma$ evaluate onto $K_x$, so the latter rank is the generic fiber rank of $\mathcal P_b$. This is the fiberwise version of the [raw coefficient-span identity](actual-projection-coefficient-syzygy-burden-20261027.md). In particular, $e\ge1$.
 
 ## General annihilator bound
 
